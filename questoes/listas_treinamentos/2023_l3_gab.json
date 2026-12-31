@@ -1,0 +1,163 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2023-2023L3GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. Dissipação por ondas gravitacionais (10 pontos)\n\nA emissão de ondas gravitacionais por sistemas binários estelares causa uma dissipação energética no sistema, uma vez que a energia radiada por essas ondas é retirada da energia orbital do sistema binário. Esse processo faz com que as estrelas se aproximem gradualmente uma da outra e que suas órbitas encolham ao longo do tempo. Como resultado, a taxa de emissão de ondas gravitacionais aumenta, causando uma dissipação ainda maior de energia. Esse processo continua até que as estrelas eventualmente colidam ou se fundam em uma única estrela.\n\nA dissipação energética devido à emissão de ondas gravitacionais é um importante fenômeno astrofísico que tem implicações em várias áreas da física, incluindo a astrofísica estelar, a evolução galáctica e a cosmologia. Nesse problema, analisaremos certas propriedades dessa dissipação, bem como suas influências na evolução do sistema.",
+      "dicas": [
+        "Use a expressão da energia orbital para sistemas binários.",
+        "Considere que o processo de colisão ocorre quando $a \\to 0$."
+      ],
+      "resolucao": "Solução:\n\n(a) Para um sistema binário, temos a seguinte expressão para a energia do sistema:\n\n$$E = -\\frac{G M_\\mu}{2a}$$\n\nOnde $M = M_1 + M_2$ é a massa do binário, $\\mu = \\frac{M_1 M_2}{M_1 + M_2}$ sua massa reduzida e $a = a_1 + a_2$ seu semi-eixo maior. Vamos, então, derivar a energia com relação ao tempo, tendo em mente que $M$ e $\\mu$ são constantes:\n\n$$\\frac{dE}{dt} = \\frac{G M_\\mu}{2a^2} \\frac{da}{dt}$$\n\nAssim, igualamos a expressão acima com a expressão dada no enunciado substituindo os devidos valores de $M$ e $\\mu$:\n\n$$\\frac{G M_1 M_2}{2a^2} \\frac{da}{dt} = -\\frac{32 G^4 M_1^2 M_2^2 (M_1 + M_2)}{5 c^5 a^5}$$\n\nAssim, isolando $\\frac{da}{dt}$, teremos:\n\n$$\\frac{da}{dt} = -\\frac{64 G^3 M_1 M_2 (M_1 + M_2)}{5 c^5 a^3}$$\n\n(b) Para esse item, basta integrarmos a expressão encontrada no item anterior:\n\n$$\\int_{a_0}^{0} \\frac{da}{a^3} = -\\frac{64 G^3 M_1 M_2 (M_1 + M_2)}{5 c^5} \\int_{0}^{t_0} dt$$\n\nPor simplificação, consideramos que o contato ocorre com $a \\to 0$ na equação acima. Sendo assim, teremos a seguinte expressão:\n\n$$\\frac{a_0^4}{4} = \\frac{64 G^3 M_1 M_2 (M_1 + M_2)}{5 c^5 t_0}$$\n\n(c) Para esse caso, teremos $M_1 = M_2 = M_d$ e $t_0 = 13 \\text{ Gyr}$. Sendo assim:\n\n$$a_0 = \\left(\\frac{512 G^3 M_d^3}{5 c^5 t_0}\\right)^{1/4}$$\n\nSubstituindo os valores numéricos, obtemos $a_0 = 2.5 \\times 10^9 \\text{ m} = 0.017 \\text{ UA}$",
+      "ferramentas": [
+        "Expressão da energia orbital para sistemas binários",
+        "Integração de equações diferenciais"
+      ],
+      "capituloRelacionado": "M2 · Cap. 03 — Equação Vis-Viva e Transferência de Hohmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2023-2023L3GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Curva de rotação galáctica (10 pontos)\n\nA principal evidência de que a matéria escura desempenha um importantíssimo papel na dinâmica de galáxias é o formato da curva de rotação galáctica, que corresponde ao plot da velocidade orbital de estrelas visíveis (ou gás) em função da distância radial ao centro da galáxia. Aqui, estudaremos a discrepância existente entre as curvas observada e prevista teoricamente (quando não consideramos a existência de matéria escura). Considere uma galáxia esférica de raio $R_0$ (i.e., pouquíssimas estrelas estão a uma distância $r \\geq R_0$ do centro). Assuma que todas as estrelas possuem massa $m$, movem-se em órbitas circulares e que estão distribuídas uniformemente pela galáxia, com densidade numérica $\\eta$. Utilize a mecânica newtoniana.\n\n(a) Caso a galáxia seja composta apenas por estrelas, encontre a velocidade orbital $V(r)$ e esboce o gráfico de $V(r)$ versus $r$. Apresente em seu esboço o comportamento para $r < R_0$ e $r \\geq R_0$.\n\nAbaixo, temos o comportamento observado (simplificado) de uma típica curva de rotação galáctica. Note que a velocidade apresenta um crescimento linear para $r < R_0$, e se mantém constante para $r \\geq R_0$. Ao comparar com o esboço feito no item passado, percebe-se facilmente a diferença, a qual pode ser explicada com base na existência de matéria escura.\n\n(b) Com base no gráfico mostrado, determine a densidade de matéria escura $\\rho(r)$ na galáxia para as regiões (i) $r < R_0$ e (ii) $r \\geq R_0$. Assuma uma distribuição esfericamente simétrica de matéria escura.",
+      "dicas": [
+        "Use o teorema das cascas para determinar a massa interna à esfera de raio $r$.",
+        "Para $r < R_0$, a velocidade orbital cresce linearmente com $r$; para $r \\geq R_0$, é constante."
+      ],
+      "resolucao": "Solução:\n\n(a) Primeiramente, encontremos a forma geral para a velocidade orbital de uma estrela qualquer. A força gravitacional atuando na estrela atua como resultante centrípeta, logo:\n\n$$\\frac{GM(r)m}{r^2} = mV^2 \\Rightarrow V = \\sqrt{\\frac{GM(r)}{r}}$$\n\nNote que a força gravitacional depende apenas da massa interna à esfera de raio $r$, pelo teorema das cascas. Estudemos agora os intervalos separadamente.\n\n(i) $r < R_0$:\n\nAqui, a massa encarcerada num raio $r$ é $M(r) = \\eta m \\cdot \\frac{4}{3}\\pi r^3$. Substituindo:\n\n$$V(r) = \\sqrt{\\frac{G \\cdot \\eta m \\cdot \\frac{4}{3}\\pi r^3}{r}} = \\sqrt{\\frac{4\\pi G \\eta m}{3} r^2} = r \\sqrt{\\frac{4\\pi G \\eta m}{3}}$$\n\n(ii) $r \\geq R_0$:\n\nConforme o enunciado informa, pouquíssimas estrelas estão a uma distância maior do que $R_0$ do centro, de forma que a massa contida em um raio $r \\geq R_0$ é praticamente igual à massa contida no raio $R_0$, i.e., $M(R_0) = \\eta m \\cdot \\frac{4}{3}\\pi R^3_0$. Logo:\n\n$$V(r) = \\sqrt{\\frac{G \\cdot \\eta m \\cdot \\frac{4}{3}\\pi R^3_0}{r}}$$\n\nO esboço a ser feito deve se parecer com a seguinte figura:\n\n![Curva de rotação galáctica típica observada (modelo simplificado)](https://github.com/paralax-competition/astronomia/blob/main/listas_treinamentos/ltrein_2023_2023l3ga_q02_fig1.png)\n\n(b) Novamente, estudemos os intervalos separadamente.\n\n(i) $r < R_0$:\n\nA análise dinâmica será a mesma do item (a); no entanto, agora devemos incluir a massa de matéria escura, ou seja:\n\n$$M(r) = \\eta m \\cdot \\frac{4}{3}\\pi r^3 + M^{\\text{escura}}(r)$$\n\nChamando de $M^{\\text{escura}}(r)$ a massa de matéria escura contida no raio $r$:\n\n$$\\frac{dM(r)}{dr} = 4\\pi \\eta m r^2 + \\frac{dM^{\\text{escura}}}{dr}$$\n\nComo a distribuição de matéria escura é esfericamente simétrica, podemos escrever que $\\frac{dM^{\\text{escura}}(r)}{dr} = 4\\pi r^2 \\rho(r)$. Logo:\n\n$$\\rho(r) = \\frac{1}{4\\pi r^2} \\frac{dM(r)}{dr} - \\eta m$$\n\nDo gráfico apresentado, extraímos que $V(r) = V_0 \\frac{r}{R_0}$ nesse intervalo. Sendo assim, basta utilizar esse resultado em conjunto com a equação (1) para obter $\\frac{dM}{dr}$:\n\n$$V^2 = \\frac{GM(r)}{r} \\Rightarrow M(r) = \\frac{V_0^2 r^3}{G R_0^2}$$\n\nEntão, derivando em relação a $r$:\n\n$$\\frac{dM(r)}{dr} = 3 \\frac{V_0^2 r^2}{G R_0^2}$$\n\nSubstituindo na equação (2):\n\n$$\\rho(r) = \\frac{3 V_0^2}{4\\pi G R_0^2} - \\eta m$$\n\nNote que a distribuição de matéria escura é então homogênea para $r < R_0$.\n\n(ii) $r \\geq R_0$:\n\nO procedimento é completamente análogo ao intervalo anterior. Para $r \\geq R_0$, a massa associada às estrelas contida em um raio $r$ agora é apenas a massa das estrelas contidas no raio $R_0$: $M(r) = \\eta m \\cdot \\frac{4}{3}\\pi R^3_0$. Logo:\n\n$$\\frac{dM(r)}{dr} = 0$$\n\nTemos do gráfico que $V(r) = V_0$, logo:\n\n$$M(r) = \\frac{V_0^2 r}{G}$$\n\nPor fim, substituindo em $\\rho(r)$:\n\n$$\\rho(r) = \\frac{V_0^2}{4\\pi G r^2}$$\n\n![Figura 1 (Página 5)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l3ga_q02_fig1.png)\n\n![Figura 2 (Página 6)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l3ga_q02_fig2.png)",
+      "ferramentas": [
+        "Mecânica newtoniana (força gravitacional centrípeta)",
+        "Teorema das cascas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia"
+    },
+    {
+      "id": "LTREIN-2023-2023L3GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. Estrutura estelar (10 pontos)\n\nNessa questão, considere uma estrela de raio R com distribuição de gás tal que a densidade a uma distância r do centro estelar $\\rho(r)$ é dada por:\n\n$$\\rho(r) = \\begin{cases}\n\n\\rho_0, | \\text{se } r \\leq R/5\n\n  \\frac{\\rho_0}{r} + \\frac{R}{5}, & \\text{se } r > R/5\n\n\\end{cases}$$\n\nem que $\\rho_0$ é uma constante.\n\n(a) Sendo $L(r)$ a luminosidade a uma distância $r$ do centro da estrela (isto é, a quantidade de energia por segundo que irradia de uma esfera de raio $r$ centrada no centro estelar) e assumindo que:\n\n$$\\frac{dL}{dr} = K \\rho(r)$$\n\nem que $K$ é uma constante e $m(r)$ a massa dentro de uma esfera de raio $r$, encontre uma expressão para $L(0)$ em função de $R$, da temperatura efetiva $T_{\\text{ef}}$, $K$, $\\rho_0$ e outras constantes fundamentais.\n\nAinda, argumente qual deve ser o valor esperado de $L(0)$ e com isso encontre uma expressão para $K$.\n\nOs principais mecanismos de transferência de calor no interior de uma estrela são a radiação e a convecção. Desprezando efeitos de convecção, a condutividade térmica $k$ no interior de uma estrela devido ao processo de difusão dos fótons é dada por:\n\n$$k = \\frac{16\\sigma}{3} \\left( \\frac{T(r)}{r^3} \\right) \\kappa(r) \\rho(r)$$\n\nem que $\\kappa(r)$ é a opacidade do gás e $T(r)$ é a temperatura, ambos a uma distância $r$ do centro estelar.\n\n(b) Considerando que a opacidade segue a lei de opacidade de Kramers, isto é, que ela é dada por:\n\n$$\\kappa(r) = \\kappa_0 \\frac{\\rho(r)}{(T(r))^{3.5}}$$\n\nem que $\\kappa_0$ é uma constante, encontre uma expressão para a temperatura $T_C$ no centro da estrela em função de $T(R/5)$. Comente como seria o procedimento para obter $T(R/5)$ em função da temperatura efetiva $T_{\\text{ef}} = T(R)$ (basta comentar brevemente o que deveria ser feito, não é necessário realizar os cálculos).",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n(a) Pela regra da cadeia, temos:\n\n$$\\frac{dL}{dr} = \\frac{dL}{dm} \\cdot \\frac{dm}{dr} = K \\rho(r)$$\n\nem que $m(r)$ é a massa dentro de uma esfera de raio $r$.\n\nPara $r \\leq R/5$, temos:\n\n$$\\rho(r) = \\rho_0$$\n\nPortanto, integrando da origem até $r$:\n\n$$L(r) = L(0) + \\frac{4}{3}\\pi r^3 K \\rho_0^2$$\n\nPara $r > R/5$, temos:\n\n$$\\rho(r) = \\frac{\\rho_0}{r} + \\frac{R}{5}$$\n\nIntegrando da distância $r$ até o raio $R$:\n\n$$L(R) - L(r) = \\frac{4\\pi R^2 K \\rho_0^2}{5^2} (R - r)$$\n\nComo $L(R)$ é a luminosidade na superfície da estrela, temos:\n\n$$L(R) = 4\\pi R^2 \\sigma T_{\\text{ef}}^4$$\n\nPortanto, para $r > R/5$:\n\n$$L(r) = 4\\pi R^2 \\sigma T_{\\text{ef}}^4 + \\frac{4\\pi K \\rho_0^2}{5^2} (R - r)$$\n\nComo o valor calculado de $L(R/5)$ deve ser o mesmo quando substituirmos $r = R/5$ em cada uma das duas expressões obtidas para $L(r)$, obtemos que:\n\n$$L(0) + \\frac{4\\pi}{3} (R/5)^3 K \\rho_0^2 = 4\\pi R^2 \\sigma T_{\\text{ef}}^4 - \\frac{16\\pi}{5^3} R^3 K \\rho_0^2$$\n\nPortanto:\n\n$$L(0) = 4\\pi R^2 \\sigma T_{\\text{ef}}^4 - \\frac{5^2 \\pi}{3} (R/5)^3 K \\rho_0^2$$\n\nDevemos esperar que $L(0)$ seja zero, pois a luminosidade no centro da estrela deve ser nula. Isso implica:\n\n$$K = \\frac{375 \\sigma T_{\\text{ef}}^4}{R \\rho_0^2}$$\n\n(b) Pela equação de condução de calor, temos que a luminosidade a uma distância $r$ do centro é dada por:\n\n$$L(r) = -4\\pi r^2 k \\frac{dT}{dr}$$\n\nSubstituindo os resultados obtidos no item (a), além das expressões da opacidade e densidade, obtemos a equação diferencial para $T(r)$:\n\nPara $r \\leq R/5$:\n\n$$\\frac{dT}{dr} = -\\frac{\\rho_0^4 \\kappa_0 K r}{16 \\sigma T^{6.5}}$$\n\nIntegrando de $T_C$ até $T(R/5)$:\n\n$$\\int_{T_C}^{T(R/5)} T^{6.5} dT = -\\frac{\\rho_0^4 \\kappa_0 K}{16 \\sigma} \\int_0^{R/5} r dr$$\n\nResolvendo:\n\n$$T_{(R/5)}^{7.5} - T_C^{7.5} = -\\frac{\\rho_0^4 \\kappa_0 K}{32 \\sigma} (R/5)^2$$\n\nSubstituindo $K$:\n\n$$T_C = \\left( T_{(R/5)}^{7.5} + \\frac{225 \\rho_0^2 \\kappa_0 R}{832} T_{\\text{ef}}^4 \\right)^{2/15}$$\n\nPara obter $T(R/5)$, basta integrar a equação de $dT/dr$ do raio $R/5$ até o raio $R$, isolando $T(R/5)$. As integrais obtidas podem ser facilmente calculadas.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2023-2023L3GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. Alinhamento (15 pontos)\n\nNo dia juliano 2460,000, as estrelas de um sistema binário e o exoplaneta que as orbitava alinharam seus centros para um observador na Terra, como na imagem abaixo:\n\n![Figura 3](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l3ga_q04_fig1.png)\n\nSabendo disso e que o fluxo da luz refletida pelo planeta medido na Terra no dia juliano 2578,125 é $F_T \\approx 1.24 \\times 10^{-17} \\text{ W/m}^2$. Qual é a luminosidade da estrela A?\n\nDados: $T_{\\text{binário}} = 135$ dias; $T_{\\text{exoplaneta}} = 315$ dias; $M_A = 3.00 \\times 10^{30}$ kg; $M_B = 1.50 \\times 10^{30}$ kg;\n\n$D_{\\text{Terra-sistema}} = 1$ pc; $D_{A-\\text{exoplaneta}}^\\prime = 4.18 \\times 10^{10}$ (unidade não especificada); $p = 0.4$ (albedo geométrico do exoplaneta);\n\n$R_A > R_B > R_{\\text{exoplaneta}} = 3000$ km\n\n(Considere que as órbitas são circulares, tem mesmo sentido e são edge-on)",
+      "dicas": [
+        "Use a relação de proporção para calcular os ângulos de rotação dos corpos.",
+        "O cálculo da área iluminada do exoplaneta envolve metade de um círculo e metade de uma elipse."
+      ],
+      "resolucao": "Solução:\n\nPrimeiro devemos utilizar regra de 3 para calcular quanto cada corpo se mexeu o que nos permitirá descobrir suas posições relativas e quanto da luz que ilumina o planeta é refletida para a Terra. $\\theta = t \\times 360^\\circ / T$ portanto: $\\theta_{\\text{exoplaneta}} = 135^\\circ$, $\\theta_{\\text{binário}} = 315^\\circ$\n\nCom base nisso podemos desenhar as seguintes figuras:\n\n![Figura 4](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l3ga_q04_fig2.png)\n\nPodemos ver pela figura que o semicírculo azul \"aponta\" na direção da estrela B e o semicírculo preto \"aponta\" na direção da Terra, portanto o ângulo que um está rotacionado em relação ao outro é igual a $\\gamma = 180^\\circ - \\alpha$, ou seja, o ângulo entre B e D com o centro no exoplaneta é igual a $45^\\circ$.\n\n![Figura 5](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l3ga_q04_fig3.png)\n\nNa figura da esquerda podemos ver que a área iluminada do exoplaneta consiste em metade de um círculo e metade de uma elipse, área essa que pode ser calculada utilizando a figura da esquerda da seguinte forma:\n\n$b = R \\times \\sin(45^\\circ) = R / \\sqrt{2}$\n\n$\\text{Área} = \\frac{\\pi R^2}{2} \\times (1/\\sqrt{2} + 1)$\n\nA partir disso, podemos concluir que:\n\n$\\frac{\\pi R^2}{2} \\times (1/\\sqrt{2} + 1) = F_T \\times \\text{Área do exoplaneta}$\n\nEscrevendo $F_r$ em função do fluxo recebido pelo planeta temos que:\n\n$F_r = \\frac{(1/\\sqrt{2} + 1)^2}{2} \\times F_A \\times \\pi R^2_{\\text{exoplaneta}}$\n\nSubstituindo $F_A$ por $L_A / (4 \\pi D^2_{A-\\text{exoplaneta}})$, obtemos:\n\n$F_T = \\frac{(1/\\sqrt{2} + 1)^2}{2} \\times \\frac{L_A}{4 \\pi D^2_{A-\\text{exoplaneta}}} \\times \\pi R^2_{\\text{exoplaneta}} / (\\pi D^2_{\\text{Terra-sistema}})$\n\nSimplificando e substituindo os valores, temos:\n\n$L_A = 3.83 \\times 10^{26} \\text{ W}$",
+      "ferramentas": [
+        "Regra de três para cálculo angular",
+        "Área iluminada do exoplaneta (metade de um círculo + metade de uma elipse)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    }
+  ]
+}

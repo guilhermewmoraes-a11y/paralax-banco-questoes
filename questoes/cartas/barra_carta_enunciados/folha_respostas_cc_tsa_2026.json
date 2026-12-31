@@ -1,0 +1,91 @@
+{
+  "arquivo_origem": "Folha_Respostas_CC_TSA_2026.pdf",
+  "fonte": "Barra Carta",
+  "ano": 2026,
+  "gerado_em": "2026-12-19T15:38:08",
+  "tipo_projecao": "Mista",
+  "hemisferio": "Misto",
+  "instrumentos": [
+    "régua",
+    "transferidor",
+    "compasso",
+    "lápis"
+  ],
+  "etnoastronomia": false,
+  "cultura_etno": "",
+  "carta_limpa_disponivel": false,
+  "precisa_original_limpo": true,
+  "paginas_carta_300dpi": [
+    {
+      "pagina": 1,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/folha_respostas_cc_tsa_2026_p01_300dpi.png",
+      "largura_px": 2481,
+      "altura_px": 3508,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0042
+    },
+    {
+      "pagina": 2,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/folha_respostas_cc_tsa_2026_p02_300dpi.png",
+      "largura_px": 2481,
+      "altura_px": 3508,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0042
+    },
+    {
+      "pagina": 3,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/folha_respostas_cc_tsa_2026_p03_300dpi.png",
+      "largura_px": 2481,
+      "altura_px": 3508,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0042
+    },
+    {
+      "pagina": 4,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/folha_respostas_cc_tsa_2026_p04_300dpi.png",
+      "largura_px": 2481,
+      "altura_px": 3508,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0042
+    },
+    {
+      "pagina": 5,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/folha_respostas_cc_tsa_2026_p05_300dpi.png",
+      "largura_px": 2481,
+      "altura_px": 3508,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0042
+    },
+    {
+      "pagina": 6,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/folha_respostas_cc_tsa_2026_p06_300dpi.png",
+      "largura_px": 2481,
+      "altura_px": 3508,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0042
+    },
+    {
+      "pagina": 7,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/folha_respostas_cc_tsa_2026_p07_300dpi.png",
+      "largura_px": 2481,
+      "altura_px": 3508,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0042
+    }
+  ],
+  "questoes": []
+}

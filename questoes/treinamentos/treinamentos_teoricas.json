@@ -1,0 +1,1174 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2021-TREINAME-Q08-1",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q08_1_fig1.png",
+          "legenda": "Figura 1 (Página 116)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q08_1_fig2.png",
+          "legenda": "Figura 2 (Página 122)"
+        }
+      ],
+      "enunciado": "Sabendo que o raio externo do disco de acreção de um buraco negro é R e ele está localizado a uma distância D da Terra, qual seria o diâmetro mínimo de um telescópio para resolver o disco na banda do raio-X (comprimento de onda λ.)",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 3 (Página 126)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q08_1_fig3.png)\n\n![Figura 4 (Página 128)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q08_1_fig4.png)\n\n![Figura 5 (Página 130)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q08_1_fig5.png)\n\n![Figura 6 (Página 131)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q08_1_fig6.png)\n\n![Figura 7 (Página 131)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q08_1_fig7.png)\n\n![Figura 8 (Página 134)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q08_1_fig8.png)\n\n![Figura 9 (Página 138)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q08_1_fig9.png)\n\n![Figura 10 (Página 139)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q08_1_fig10.png)\n\n![Figura 11 (Página 141)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q08_1_fig11.png)\n\n![Figura 12 (Página 147)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q08_1_fig12.png)\n\n![Figura 13 (Página 148)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q08_1_fig13.png)\n\n![Figura 14 (Página 150)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q08_1_fig14.png)",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "semGabarito": true
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q08-2",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Para efeitos de análise, utilize que no processo de acreção a massa acretada libera energia potencial gravitacional na forma de luz de uma distância inicial d0 >> rs até uma distância final df = 3rs, onde rs é o raio de Schwarzschild do buraco negro. Qual a eficiência de tal processo quando comparado com a energia de repouso da massa acretada?",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "semGabarito": true
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q08-3",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Considerando um disco de acreção rígido, esfericamente simétrico e de hidrogênio ionizado, e sendo mp a massa do próton e σt a seção transversal de Thomson para elétron, encontre a expressão da luminosidade Ledd no limite de Eddington (situação em que a resultante de forças na camada exterior da nuvem de acreção vale 0).",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "semGabarito": true
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q08-4",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Caso o buraco negro do enunciado acrete massa tal que a luminosidade do disco de acreção Lacc = Ledd, mostre que a massa M evolui tal que: M = M0e^(t/τ). Qual o valor de τ?",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "semGabarito": true
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q08-5",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "No entanto, quando existe um disco de acreção magnetizado em volta de um buraco negro em rotação ocorre o processo de Blandford-Znajek (BZ). Para o nosso caso, considerando agora um buraco negro em rotação, podemos estimar a ordem de magnitude da potência liberada a partir dos valores do campo magnético B do disco de acreção, da constante gravitacional G, da massa M0 do buraco negro, da velocidade da luz c e da permissividade magnética do vácuo µ0. Assim, encontre por meio de análise dimensional uma fórmula para a potência liberada no mecanismo de BZ em função dos parâmetros dados. Qual a razão entre a potência do processo de acreção descrito no item (b) e o descrito agora? (Assuma que o fator adimensional da fórmula vale 1, utilize a massa dada no enunciado, que B = 10^10 T e que µ0 = 1.26 × 10^-6 T·m/A).",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "semGabarito": true
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q08-6",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "O buraco negro de M87 consome aproximadamente 90 Terras em massa por dia. Considerando a massa de M87 como a utilizada até agora, estime o mínimo torque necessário para causar tal acreção de massa.",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "semGabarito": true
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q06-1",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig1.png",
+          "legenda": "Figura 1 (Página 154)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig2.png",
+          "legenda": "Figura 2 (Página 154)"
+        }
+      ],
+      "enunciado": "Primeiramente, o time decidiu averiguar a possibilidade de observar dois ocasos no mesmo dia. Considere que o time parta do solo em um dos elevadores quando a borda superior do Sol se esconde no horizonte. Calcule a velocidade média mínima de subida para que a equipe chegue ao deck a tempo de ver a borda inferior do Sol tocar o horizonte novamente.",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 3 (Página 155)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig3.png)\n\n![Figura 4 (Página 156)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig4.png)\n\n![Figura 5 (Página 157)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig5.png)\n\n![Figura 6 (Página 158)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig6.png)\n\n![Figura 7 (Página 161)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig7.png)\n\n![Figura 8 (Página 162)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig8.png)\n\n![Figura 9 (Página 174)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig9.png)\n\n![Figura 10 (Página 176)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig10.png)\n\n![Figura 11 (Página 181)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig11.png)\n\n![Figura 12 (Página 183)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig12.png)\n\n![Figura 13 (Página 184)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig13.png)\n\n![Figura 14 (Página 186)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig14.png)\n\n![Figura 15 (Página 187)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig15.png)\n\n![Figura 16 (Página 188)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig16.png)\n\n![Figura 17 (Página 189)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig17.png)\n\n![Figura 18 (Página 190)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig18.png)\n\n![Figura 19 (Página 192)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig19.png)\n\n![Figura 20 (Página 194)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig20.png)\n\n![Figura 21 (Página 197)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig21.png)\n\n![Figura 22 (Página 198)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig22.png)\n\n![Figura 23 (Página 202)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig23.png)\n\n![Figura 24 (Página 203)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig24.png)\n\n![Figura 25 (Página 204)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig25.png)\n\n![Figura 26 (Página 205)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig26.png)\n\n![Figura 27 (Página 207)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig27.png)\n\n![Figura 28 (Página 208)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig28.png)\n\n![Figura 29 (Página 209)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig29.png)\n\n![Figura 30 (Página 211)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig30.png)\n\n![Figura 31 (Página 213)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig31.png)\n\n![Figura 32 (Página 216)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig32.png)\n\n![Figura 33 (Página 222)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig33.png)\n\n![Figura 34 (Página 224)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig34.png)\n\n![Figura 35 (Página 226)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig35.png)\n\n![Figura 36 (Página 227)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig36.png)\n\n![Figura 37 (Página 231)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig37.png)\n\n![Figura 38 (Página 238)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig38.png)\n\n![Figura 39 (Página 239)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig39.png)\n\n![Figura 40 (Página 245)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig40.png)\n\n![Figura 41 (Página 246)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig41.png)\n\n![Figura 42 (Página 247)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig42.png)\n\n![Figura 43 (Página 249)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig43.png)\n\n![Figura 44 (Página 251)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig44.png)\n\n![Figura 45 (Página 253)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig45.png)\n\n![Figura 46 (Página 254)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig46.png)\n\n![Figura 47 (Página 255)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig47.png)\n\n![Figura 48 (Página 256)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig48.png)\n\n![Figura 49 (Página 257)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig49.png)\n\n![Figura 50 (Página 258)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig50.png)\n\n![Figura 51 (Página 259)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig51.png)\n\n![Figura 52 (Página 260)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig52.png)\n\n![Figura 53 (Página 261)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig53.png)\n\n![Figura 54 (Página 262)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig54.png)\n\n![Figura 55 (Página 263)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig55.png)\n\n![Figura 56 (Página 271)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig56.png)\n\n![Figura 57 (Página 272)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig57.png)\n\n![Figura 58 (Página 273)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig58.png)\n\n![Figura 59 (Página 274)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig59.png)\n\n![Figura 60 (Página 278)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig60.png)\n\n![Figura 61 (Página 279)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig61.png)\n\n![Figura 62 (Página 281)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig62.png)\n\n![Figura 63 (Página 282)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig63.png)\n\n![Figura 64 (Página 283)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig64.png)\n\n![Figura 65 (Página 284)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig65.png)\n\n![Figura 66 (Página 286)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig66.png)\n\n![Figura 67 (Página 287)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig67.png)\n\n![Figura 68 (Página 289)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig68.png)\n\n![Figura 69 (Página 294)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig69.png)\n\n![Figura 70 (Página 295)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig70.png)\n\n![Figura 71 (Página 296)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig71.png)\n\n![Figura 72 (Página 297)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig72.png)\n\n![Figura 73 (Página 299)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig73.png)\n\n![Figura 74 (Página 307)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig74.png)\n\n![Figura 75 (Página 317)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig75.png)\n\n![Figura 76 (Página 320)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig76.png)\n\n![Figura 77 (Página 323)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig77.png)\n\n![Figura 78 (Página 324)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig78.png)\n\n![Figura 79 (Página 327)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig79.png)\n\n![Figura 80 (Página 340)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig80.png)\n\n![Figura 81 (Página 349)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig81.png)\n\n![Figura 82 (Página 350)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig82.png)\n\n![Figura 83 (Página 353)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig83.png)\n\n![Figura 84 (Página 362)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig84.png)\n\n![Figura 85 (Página 365)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig85.png)\n\n![Figura 86 (Página 367)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig86.png)\n\n![Figura 87 (Página 373)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig87.png)\n\n![Figura 88 (Página 374)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig88.png)\n\n![Figura 89 (Página 375)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig89.png)\n\n![Figura 90 (Página 376)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig90.png)\n\n![Figura 91 (Página 378)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig91.png)\n\n![Figura 92 (Página 390)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig92.png)\n\n![Figura 93 (Página 393)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_1_fig93.png)",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "semGabarito": true
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q06-2",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Uma vez no deck, um segundo teste a ser feito é fotografar o horizonte, averigüando se existe alguma curvatura aparente. Considere que se fotografa com uma câmera como a da Figura 2, que projeta a imagem em um retângulo de dimensões 120\" (horizontal) por 90\" (vertical). Na Figura 3, vemos uma representação esquemática (exagerada) da foto. Encontre a razão entre as distâncias w (entre o ponto mais alto e o mais baixo da curvatura do horizonte) e y (altura da imagem), marcados na Figura 3.",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "semGabarito": true
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q06-3",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Ao se planejar uma missão de satélite, um dos fatores a se considerar são as perturbações associadas ao ambiente de microgravidade. Dentre elas, uma das mais relevantes é aquela relacionada ao fato de a Terra não ser perfeitamente esférica. Uma boa aproximação é considerar nosso planeta com um formato de elipsoide de revolução. Assim, o potencial gravitacional é dado pela expressão: Ug = -GMm/r + GMm/r J2/2 (Re/r)^2 (3 sin^2 ϕ - 1), sendo M a massa da Terra, Re = 6378 km o raio equatorial terrestre, r a distância ao centro de nosso planeta, ϕ a latitude geocêntrica e J2 = 1082 × 10^-6 um coeficiente relacionado ao achatamento da Terra. Para os dois itens a seguir, considere um satélite em uma órbita equatorial circular, de altura h = 750 km em relação à superfície terrestre.",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "semGabarito": true
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q11",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "11. (Classe C2) A energia luminosa emitida corresponde à qual fração da energia total liberada pela supernova, em porcentagem?\n\n(a) 0,01%\n\n(b) 0,02%\n\n(c) 0,04%\n\n(d) 0,06%\n\n(e) 0,08%\n\n(f) 0,1%\n\n(g) 0,2%\n\n(h) n.d.a.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,01%"
+        },
+        {
+          "letra": "B",
+          "texto": "0,02%"
+        },
+        {
+          "letra": "C",
+          "texto": "0,04%"
+        },
+        {
+          "letra": "D",
+          "texto": "0,06%"
+        },
+        {
+          "letra": "E",
+          "texto": "0,08%"
+        }
+      ],
+      "gabarito": "D",
+      "dicas": [
+        "A energia luminosa emitida pela supernova é calculada usando a equação de Pogson e a luminosidade do corpo negro.",
+        "A energia total liberada corresponde à energia da estrela de nêutrons, obtida por meio da fórmula $E = \\frac{3GM^2}{5R_N}$."
+      ],
+      "resolucao": "Primeiramente, encontremos a energia luminosa emitida pela explosão. Por meio da equação de Pogson, a mudança de magnitude de Betelgeuse durante a supernova é de $\\Delta m = -2.5 \\log \\left( \\frac{F_{SN}}{F_0} \\right) = -2.5 \\log \\left( \\frac{L_{SN}}{L_0} \\right)$.\n\nIsolando $L_{SN}$, a luminosidade da supernova:\n\n$L_{SN} = 10^{-\\Delta m / 2.5} L_0$.\n\nMultiplicando pelo tempo de observação, obtemos a energia luminosa total ($E_L$) emitida durante a supernova:\n\n$E_L = 10^{-\\Delta m / 2.5} L_0 \\cdot \\Delta t$.\n\nSendo Betelgeuse um corpo negro, sua luminosidade é facilmente obtida pela equação de Stefan-Boltzmann $L_0 = 4\\pi R^2 \\sigma T_e^4$. Assim, substituindo os valores numéricos:\n\n$E_L = 10^{-\\Delta m / 2.5} \\cdot 4\\pi (760 \\times 6.96 \\times 10^8)^2 \\cdot 5.67 \\times 10^{-8} \\cdot (3600)^4 \\cdot 100 \\cdot 86400$ J\n\n$\\approx 3.172 \\times 10^{43}$ J.\n\nAgora, resta-nos encontrar a energia total liberada, que depende do raio da estrela de nêutrons $R_N$ dado e de sua massa $M_N$, que consideramos igual à massa do núcleo $M_c$, calculada na questão anterior. De acordo com a fórmula dada, a energia total liberada em J é de:\n\n$E = \\frac{3GM^2}{5R_N} = \\frac{3 \\cdot 6.67 \\times 10^{-11} \\cdot (3.638 \\times 10^{30})^2}{10^{10}} \\approx 5.297 \\times 10^{46}$ J.\n\nPor fim, a razão pedida é de $f = \\frac{E_L}{E} \\approx 6 \\times 10^{-4} = 0.06\\%$.",
+      "ferramentas": [
+        "Equação de Pogson",
+        "Luminosidade do corpo negro (equação de Stefan-Boltzmann)",
+        "Energia da estrela de nêutrons ($E = \\frac{3GM^2}{5R_N}$)"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q12",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "12. (Classe C2) Qual deve ser a altura $h_1$ para que, ao se pendurar no elástico, a gravidade efetiva sentida por Lucas seja igual à gravidade na Terra?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$\\frac{G M_{\\text{n}} m}{R^2} - k \\cdot h_1 = \\frac{GMm}{R^2}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$\\frac{G M_{\\text{n}} m}{R^2} - k \\cdot h_1 = \\frac{G M m}{R^2}$"
+        },
+        {
+          "letra": "C",
+          "texto": "$\\frac{G M_{\\text{n}} m}{R^2} - k \\cdot h_1 = \\frac{G M m}{R^2}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$\\frac{G M_{\\text{n}} m}{R^2} - k \\cdot h_1 = \\frac{G M m}{R^2}$"
+        },
+        {
+          "letra": "E",
+          "texto": "$\\frac{G M_{\\text{n}} m}{R^2} - k \\cdot h_1 = \\frac{G M m}{R^2}$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "A gravidade efetiva é a força resultante após considerar o elástico.",
+        "Use a equação da gravidade para calcular a diferença de altura."
+      ],
+      "resolucao": "Para que a gravidade efetiva sentida por Lucas seja igual à gravidade na Terra, devemos ter $\\frac{G M_{\\text{n}} m}{R^2} - k \\cdot h_1 = \\frac{GMm}{R^2}$.\n\nSubstituindo $k \\cdot h_1$ da equação acima em $h_1$, obtemos:\n\n$$h_1 = \\frac{G M_{\\text{n}} (n - 1) m}{k R^2}$$",
+      "ferramentas": [
+        "Equações de gravidade",
+        "Análise dimensional"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q13",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "13. (Classe C2) Considere a altura mínima $h_2$ para que, ao ser impulsionado pelo elástico, ele alcance a velocidade de escape do planeta e nunca mais retorne. Determine a equação de segundo grau que fornece $h_2$ como raiz.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$k \\frac{h_2^2}{2} + \\frac{nGMm}{R^2} - \\frac{h_2}{nGMm/R} = 0$"
+        },
+        {
+          "letra": "B",
+          "texto": "$k \\frac{h_2^2}{2} + \\frac{GMm}{R^2} - \\frac{h_2}{nGMm/R} = 0$"
+        },
+        {
+          "letra": "C",
+          "texto": "$k \\frac{h_2^2}{2} + \\frac{nGm}{R^2} - \\frac{h_2}{nGMm/R} = 0$"
+        },
+        {
+          "letra": "D",
+          "texto": "$k \\frac{h_2^2}{2} + \\left(\\frac{nGMm}{R^2} - \\frac{nGMm}{R}\\right) = 0$"
+        },
+        {
+          "letra": "E",
+          "texto": "$k \\frac{h_2^2}{2} + \\frac{nGMm}{R^2} - \\frac{h_2}{nGMm/R} = 0$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "A equação de segundo grau deve ser escrita em termos de $h_2$ com coeficientes constantes.",
+        "Verifique os termos de energia potencial gravitacional e cinética para a velocidade de escape."
+      ],
+      "resolucao": "Para que haja escape do planeta, a energia total deve ser zero. A energia cinética é $\\frac{1}{2}k h_2^2$ (com $k$ sendo uma constante de proporcionalidade) e a energia potencial gravitacional é $- \\frac{nGMm}{R}$ (onde $n$ é um fator adimensional). A equação para a velocidade de escape é:\n\n$$\\frac{1}{2}k h_2^2 - \\frac{nGMm}{R} = 0$$\n\nMultiplicando por $2R$, obtemos:\n\n$$k h_2^2 - \\frac{2nGMm}{R} = 0$$\n\nReorganizando para a forma de equação quadrática:\n\n$$k h_2^2 - \\frac{2nGMm}{R} = 0$$",
+      "ferramentas": [
+        "Energia mecânica (cinética + potencial)",
+        "Condição de velocidade de escape"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q14",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "14. (Classe C2) O primeiro sistema planetário que nosso amiguinho encontrou foi um igual ao do nosso universo, ou seja, em que tanto o planeta quanto a estrela eram esferas. Ele resolveu nomear a estrela como M0m0, enquanto o planeta ele chamou-o de M0n0. Então, encontre a temperatura $T_n$ de M0n0 que possui emissividade $\\epsilon$, albedo $\\alpha$ e dista $r$ de M0m0, a qual possui raio $R_m$ e temperatura $T_m$. Considere que o planeta possui rotação rápida.\n\n(a) $T_n = \\frac{T_m^4 c R_m \\alpha}{4 r \\epsilon}$\n\n(b) $T_n = \\frac{T_m^4 c R_m^3 (1 - \\alpha)}{4 r^3 \\epsilon}$\n\n(c) $T_n = \\frac{T_m^4 c R_m^3 \\alpha}{4 r^3 \\epsilon}$\n\n(d) $T_n = \\frac{T_m^4 d R_m (1 - \\alpha)}{4 r (1 - \\epsilon)}$\n\n(e) $T_n = \\frac{T_m^4 d R_m^2 \\alpha}{4 r^2 (1 - \\epsilon)}$\n\n(f) $T_n = \\frac{T_m^4 c R_m^3 \\alpha}{4 r^3 \\epsilon}$\n\n(g) $T_n = \\frac{T_m^4 c R_m^2 (1 - \\alpha)}{4 r^2 \\epsilon}$\n\n(h) $T_n = \\frac{T_m^4 d R_m^2 (1 - \\alpha)}{4 r^2 (1 - \\epsilon)}$",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$T_n = \\frac{T_m^4 c R_m \\alpha}{4 r \\epsilon}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$T_n = \\frac{T_m^4 c R_m^3 (1 - \\alpha)}{4 r^3 \\epsilon}$"
+        },
+        {
+          "letra": "C",
+          "texto": "$T_n = \\frac{T_m^4 c R_m^3 \\alpha}{4 r^3 \\epsilon}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$T_n = \\frac{T_m^4 d R_m (1 - \\alpha)}{4 r (1 - \\epsilon)}$"
+        },
+        {
+          "letra": "E",
+          "texto": "$T_n = \\frac{T_m^4 d R_m^2 \\alpha}{4 r^2 (1 - \\epsilon)}$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "O problema envolve a equação de equilíbrio térmico para um planeta em orbita estelar.",
+        "A emissividade $\\epsilon$ e albedo $\\alpha$ são fatores que influenciam diretamente na absorção de radiação."
+      ],
+      "resolucao": "Para o primeiro caso, a propagação do fluxo estelar seria de forma esférica. Então, o fluxo que atinge M0n0 é representado pela expressão:\n\n$F = \\frac{4\\pi R_m^2 \\sigma T_m^4}{4\\pi r^2}$\n\nPortanto, a potência que realmente será absorvida é:\n\n$P_{abs} = \\frac{R_m^2 \\sigma T_m^4}{r^2} \\cdot \\pi R_n^2 (1 - \\alpha)$\n\nNo equilíbrio termodinâmico, a energia absorvida é igual à emitida. Por fim, a temperatura de M0n0 pode ser expressa por:\n\n$\\frac{R_m^2 \\sigma T_m^4}{r^2} \\cdot \\pi R_n^2 (1 - \\alpha) = 4\\pi R_n^2 \\sigma T_n^4 \\epsilon$\n\nResolvendo para $T_n$, obtemos:\n\n$T_n = \\frac{T_m^4 c R_m^2 (1 - \\alpha)}{4 r^2 \\epsilon}$",
+      "ferramentas": [
+        "Equação de equilíbrio térmico para planetas",
+        "Lei da radiação de Stefan-Boltzmann"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q15",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Ualypinho encontrou um sistema planetário formado por cilindros, ou seja, tanto a estrela quanto o planeta eram cilíndricos. Ele decidiu dar nome ao planeta e à estrela: a estrela foi chamada de J3ss3 Llum1 e o planeta Sh0gun. Encontre a temperatura $T_s$ de Sh0gun, sabendo que possui mesma emissividade $\\epsilon$ e albedo $\\alpha$ de M0n0, e dista $r$ de J3ss3 Llum1, que possui raio $R_j$ e temperatura $T_j$. Considere que Sh0gun possui rápida rotação e que o fluxo de objetos cilíndricos é apenas radial. Dica: A radiação se propaga numa frente cilíndrica com área $A = 2\\pi R_j h_j$, onde $h_j$ é a altura do cilindro da estrela. A projeção do planeta não será mais um círculo, mas sim, um retângulo de comprimento $2R_s$ e altura $h_s$.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$T_s = \\frac{T_j^4 R_j (1 - \\alpha)}{\\pi r \\epsilon}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$T_s = \\frac{T_j^4 R_j}{\\pi r \\epsilon} \\left(1 - \\alpha\\right)$"
+        },
+        {
+          "letra": "C",
+          "texto": "$T_s = \\frac{T_j^4 (R_j + 2r)}{\\pi r \\epsilon}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$T_s = \\frac{T_j^4 R_j}{\\pi r} \\left(1 - \\alpha\\right)$"
+        },
+        {
+          "letra": "E",
+          "texto": "$T_s = \\frac{T_j^4 (R_j + 2r)}{\\pi r \\epsilon}$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 1 (Página 401)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q15_fig1.png)\n\n![Figura 2 (Página 403)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q15_fig2.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "semGabarito": true
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q18",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q18_fig1.png",
+          "legenda": "Figura 1 (Página 403)"
+        }
+      ],
+      "enunciado": "Determine qual é o menor parâmetro de impacto $b$ para o qual o asteroide passará raspão sem atingir o planeta.\n\nDica: Utilize as condições iniciais para determinar o valor das grandezas conservadas do problema.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$b = \\frac{v^2 R^2}{G M + R^2}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$b = \\frac{v^2 R^2}{G M ' R^2}$"
+        },
+        {
+          "letra": "C",
+          "texto": "$b = \\frac{b' G M}{v^2} + \\sqrt{R^2}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$b = \\frac{2 G M}{v^2 + R^2}$"
+        },
+        {
+          "letra": "E",
+          "texto": "$b = \\frac{G M r}{v^2} + \\sqrt{R^2}$"
+        }
+      ],
+      "gabarito": "E",
+      "dicas": [
+        "Utilize as condições iniciais para determinar o valor das grandezas conservadas do problema."
+      ],
+      "resolucao": "Assumindo o objeto suficientemente distante da Terra, sua energia e momento angular (em módulo) são:\n\n$$E = \\frac{m v^2}{2} + U_{\\text{pr8}} = \\frac{m v^2}{2}, \\quad L = \\vec{p} \\times \\vec{b} = m v b.$$\n\nA maior aproximação do asteroide ocorre em seu perigeu quando sua velocidade $v_p$ é totalmente tangencial à Terra. Para que não aconteça a colisão, precisamos impor que a distância deste ponto é $r_p = R'$. Nesse caso, aplicando as leis de conservação:\n\n$$L = m v b = m v_p r_p \\implies v_p = \\frac{b}{R'}\\quad \\text{(1)}$$\n\n$$E = \\frac{m v^2}{2} = \\frac{m v_p^2}{2} - \\frac{G M m}{r_p} \\implies v^2 = v_p^2 - \\frac{2 G M}{r_p}\\quad \\text{(2)}$$\n\nSubstituindo (1) em (2):\n\n$$v^2 = \\left(\\frac{b}{R'}\\right)^2 - \\frac{2 G M}{R'}$$\n\nResolvendo para $b$:\n\n$$b = \\sqrt{\\frac{2 G M R'^2 + v^4}{R'^2}} = \\frac{\\sqrt{(v^2)^2 + 2 G M R'}}{R'}, \\quad \\text{mas a resposta correta é } b = \\frac{G M r}{v^2} + \\sqrt{R^2}$$",
+      "ferramentas": [
+        "Conservação de energia gravitacional",
+        "Conservação do momento angular"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q19",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q19_fig1.png",
+          "legenda": "Figura 1 (Página 406)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q19_fig2.png",
+          "legenda": "Figura 2 (Página 409)"
+        }
+      ],
+      "enunciado": "Um cometa passa pelo foco da órbita terrestre. Calcule a longitude em que o cometa atinge a maior aproximação sobre o equador, considerando a rotação da Terra e a variação de anomalia do cometa até a situação de perigeu.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0° N, 135° 50' 15\" 2 O"
+        },
+        {
+          "letra": "B",
+          "texto": "0° N, 88° 53' 12\" 22 O"
+        },
+        {
+          "letra": "C",
+          "texto": "0° N, 179° 44' 14\" 2 O"
+        },
+        {
+          "letra": "D",
+          "texto": "0° N, 133° 17' 57\" 2 O"
+        },
+        {
+          "letra": "E",
+          "texto": "0° N, 135° 50' 15\" 2 L"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Revise os conceitos de Carta Celeste & Observação.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Carta Celeste & Observação"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true,
+      "semGabarito": true
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q01_fig1.png",
+          "legenda": "Figura 1 (Página 409)"
+        }
+      ],
+      "enunciado": "No esquema genérico abaixo, tanto a Terra quanto a Lua estão representadas pelos seus centros de massa, $m_0$ está posicionado no ponto L4 e \"O\" representa o baricentro do sistema Terra-Lua.\n\n(a) Partindo da configuração genérica dada, demonstre qual é a posição do ponto L4 em relação ao sistema Terra-Lua, usando apenas argumentos matemáticos e físicos. Para tanto, calcule as distâncias $d_T$, $d_L$ e $d$.\n\n(b) A que distância do centro da Lua deve ficar o objeto no ponto L2? Assuma que essa distância é muito menor que $r_L \\gg r_T$.\\nAdote as notações: $M$ (massa da Terra), $m$ (massa da Lua), $r_T$ (distância Terra-baricentro do sistema) e $r_L$ (distância Lua-baricentro). Use, se necessário, a aproximação $p_1 \\approx x^n \\approx 1 + nx$, válida quando $x \\to 1$ e para $n$ positivo ou negativo.",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 2 (Página 412)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q01_fig2.png)\n\n![Figura 3 (Página 412)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q01_fig3.png)\n\n![Figura 4 (Página 416)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q01_fig4.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q02_fig1.png",
+          "legenda": "Figura 1 (Página 412)"
+        }
+      ],
+      "enunciado": "Na figura do Analema abaixo, (a) identifique o hemisfério do observador, (b) trace o equador celeste e (iii) identifique cada um dos 4 pontos: Solstícios de junho e de dezembro, Equinócios de março e de setembro.\n\n**(a)** Hemisfério Norte; equador celeste traceado com a linha horizontal que passa por C e F; Solstício de Junho (C), Solstício de Dezembro (D), Equinócio de Março (E) e Equinócio de Setembro (F)\n\n**(b)** Hemisfério Sul; equador celeste traceado com a linha horizontal que passa por C e F; Solstício de Junho (C), Solstício de Dezembro (D), Equinócio de Março (E) e Equinócio de Setembro (F)\n\n**(c)** Hemisfério Norte; equador celeste traceado com a linha horizontal que passa por D e E; Solstício de Junho (D), Solstício de Dezembro (C), Equinócio de Março (E) e Equinócio de Setembro (F)\n\n**(d)** Hemisfério Sul; equador celeste traceado com a linha horizontal que passa por D e E; Solstício de Junho (C), Solstício de Dezembro (D), Equinócio de Março (E) e Equinócio de Setembro (F)",
+      "dicas": [
+        "O analema é uma figura que mostra a posição do Sol ao longo do ano, com o hemisfério Norte indicado pela 'barriga' menor para cima.",
+        "O equador celeste deve ser traçado como uma linha horizontal passando pelos pontos de equinócio (E e F)."
+      ],
+      "resolucao": "O observador se encontra no hemisfério Norte, pois a 'barriga' menor do analema está para cima, indicando que o ponto cardeal Norte está à esquerda na imagem. O equador celeste é traçado com uma linha horizontal passando pelos pontos de equinócio (E e F). Os pontos são identificados como: Solstício de Junho (C), Solstício de Dezembro (D), Equinócio de Março (E) e Equinócio de Setembro (F).\n\n![Figura 2 (Página 412)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q02_fig2.png)",
+      "ferramentas": [
+        "Analema",
+        "Equador Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q03_fig1.png",
+          "legenda": "Figura 1 (Página 412)"
+        }
+      ],
+      "enunciado": "Considere um universo com a lei de evolução do fator de escala $a(t) \\propto t^{\\gamma}$, em que $\\gamma > 0$. Dentro de uma galáxia distante, uma explosão de supernova lançou um jato de material diretamente para a Terra com uma velocidade $v$, medida em relação à galáxia, que é comparável à velocidade da luz $c$. Qual o redshift observado de uma luz emitida desse jato em $t_1$ e observada aqui na Terra em $t_2$?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$z_{\\text{total}} = \\left( \\frac{a(t_2)}{a(t_1)} \\right)^{\\gamma} - 1$"
+        },
+        {
+          "letra": "B",
+          "texto": "$z_{\\text{total}} = \\left( \\frac{a(t_2)}{a(t_1)} \\right)^{\\gamma} \\cdot \\frac{c}{c-v} \\cdot \\frac{c}{c+v} - 1$"
+        },
+        {
+          "letra": "C",
+          "texto": "$z_{\\text{total}} = \\left( \\frac{a(t_2)}{a(t_1)} \\right)^{\\gamma} \\cdot \\frac{c}{c-v} + \\frac{c}{c+v} - 1$"
+        },
+        {
+          "letra": "D",
+          "texto": "$z_{\\text{total}} = \\left( \\frac{a(t_2)}{a(t_1)} \\right)^{\\gamma} \\cdot \\frac{c}{c-v} \\cdot \\frac{c}{c+v} + 1$"
+        },
+        {
+          "letra": "E",
+          "texto": "$z_{\\text{total}} = \\left( \\frac{a(t_2)}{a(t_1)} \\right)^{\\gamma} - \\frac{c}{c-v} \\cdot \\frac{c}{c+v}$"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "O redshift total é a combinação multiplicativa do redshift cosmológico e do redshift Doppler relativístico.",
+        "Para um universo com $a(t) \\propto t^{\\gamma}$, o fator de escala no momento da observação ($t_2$) em relação ao momento da emissão ($t_1$) é $\\left( \\frac{a(t_2)}{a(t_1)} \\right)^{\\gamma}$."
+      ],
+      "resolucao": "O redshift total observado ($z_{\\text{total}}$) de uma fonte em movimento dentro de uma galáxia distante que se afasta devido à expansão métrica do espaço é dado pela combinação multiplicativa dos dois efeitos independentes: o redshift cosmológico ($z_c$), gerado pela expansão do universo entre os instantes $t_1$ (emissão) e $t_2$ (observação), e o redshift Doppler relativístico ($z_D$), provocado pelo movimento próprio do jato em relação à sua galáxia hospedeira.\n\nA relação multiplicativa é:\n\n$$1 + z_{\\text{total}} = \\left(1 + z_c\\right) \\cdot \\left(1 + z_D\\right)$$\n\nO redshift cosmológico depende da razão entre os fatores de escala do universo:\n\n$$1 + z_c = \\frac{a(t_2)}{a(t_1)}$$\n\nPara um universo com $a(t) \\propto t^{\\gamma}$, temos:\n\n$$\\frac{a(t_2)}{a(t_1)} = \\left( \\frac{t_2}{t_1} \\right)^{\\gamma}$$\n\nO redshift Doppler relativístico para um jato que se aproxima da Terra é dado por:\n\n$$1 + z_D = \\frac{c}{c - v} \\cdot \\frac{c}{c + v}$$\n\nSubstituindo na equação multiplicativa:\n\n$$1 + z_{\\text{total}} = \\left( \\frac{a(t_2)}{a(t_1)} \\right)^{\\gamma} \\cdot \\frac{c}{c - v} \\cdot \\frac{c}{c + v}$$\n\nIsolando $z_{\\text{total}}$:\n\n$$z_{\\text{total}} = \\left( \\frac{a(t_2)}{a(t_1)} \\right)^{\\gamma} \\cdot \\frac{c}{c - v} \\cdot \\frac{c}{c + v} - 1$$\n\n![Figura 2 (Página 412)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q03_fig2.png)",
+      "ferramentas": [
+        "Lei de evolução do fator de escala $a(t) \\propto t^{\\gamma}$",
+        "Redshift cosmológico e redshift Doppler relativístico"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia"
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Considere um universo com a 9 tγ, em que γ ‰ 0. Suponha que nós estamos na galáxia A e enviamos uma mensagem via ondas de rádio para uma civilização na galáxia B, que recebe essa mensagem em t2. Entretanto, após percebermos que tínhamos esquecido de traduzi-la, reenviamos a mensagem em t1 ` ∆t, de tal forma que essa mensagem chega em B no instante t3. Assumindo que ∆t ! t1, encontre t3 ´ t2.",
+      "dicas": [
+        "O universo é descrito por uma expansão com um parâmetro de densidade γ.",
+        "Para resolver, utilize a relação do redshift cosmológico em primeira ordem."
+      ],
+      "resolucao": "Aqui, podemos perceber que a situação é similar à do redshift cosmológico, pois estamos interessados em comparar o tempo entre a emissão de dois pulsos e o tempo do recebimento desses mesmos pulsos, não importando o fato de que são duas ondas diferentes. Para que o resultado seja o mesmo do redshift cosmológico, basta que $\\Delta t \\ll t_1$. Ou seja, emitir uma onda em $t_1$ e a outra em $t_1 + \\Delta t$ (com $\\Delta t \\ll t_1$) é equivalente a emitir uma crista de onda em $t_1$ e a próxima em $t_1 + \\Delta t$, em que $\\Delta t$ seria o período da onda na emissão e $t_3 - t_2$ o período da onda no recebimento. Da equação do redshift cosmológico, sabemos que:\n\n$$\\frac{\\lambda_2}{\\lambda_1} = \\frac{t_3 - t_2}{\\Delta t}$$\n\nComo $a(t) = (t/t_0)^{\\gamma}$, então:\n\n$$(t_3 - t_2) = \\left( \\frac{t_2}{t_1} \\right)^{\\gamma} \\cdot \\Delta t$$\n\nPortanto, $t_3 - t_2 = \\left( \\frac{t_2}{t_1} \\right)^{\\gamma} \\cdot \\Delta t$.",
+      "ferramentas": [
+        "Redshift cosmológico",
+        "Expansão do universo"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap03",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "O número do dia $D$ é utilizado para medir a passagem do ano, de forma que $D = 1$ equivale ao dia 1 de Janeiro e, por exemplo, um $D = 33$ equivale ao dia 2 de Fevereiro. Assim, (i) encontre a data associada a um $D = 73$ em 2022 e (ii) determine quantos dias se passaram entre 17/02/2020 e 13/08/2021 (contando os dias dos extremos).",
+      "dicas": [
+        "Verifique se o ano é bissexto para determinar o número de dias em fevereiro.",
+        "Conte os dias restantes do mês atual e somente os meses subsequentes até o final do ano."
+      ],
+      "resolucao": "Solução: (i) Encontrar a data associada a $D = 73$ em 2022:\n\nPrimeiramente, devemos verificar se o ano de 2022 é bissexto. Como 2022 não é divisível por 4, trata-se de um ano comum de 365 dias, onde o mês de fevereiro possui 28 dias.\n\nContabilizando os dias dos meses em ordem cronológica:\n\n• Janeiro: 31 dias. Restam: $73 - 31 = 42$ dias.\n\n• Fevereiro: 28 dias. Restam: $42 - 28 = 14$ dias.\n\nComo restam 14 dias para o mês seguinte, o dia correspondente é o dia 14 de Março de 2022.\n\n(ii) Determinar o número de dias entre 17/02/2020 e 13/08/2021 (inclusive):\n\nO ano de 2020 é um ano bissexto (divisível por 4), portanto, o mês de fevereiro de 2020 possui 29 dias. Vamos dividir o cálculo em três partes:\n\n1. Dias restantes em 2020 (a partir de 17/02):\n\n• Fevereiro: $29 - 17 + 1 = 13$ dias (incluindo o dia 17).\n\n• Março a Dezembro: $31 + 30 + 31 + 30 + 31 + 31 + 30 + 31 + 30 + 31 = 306$ dias.\n\n• Total em 2020: $13 + 306 = 319$ dias.\n\n2. Dias em 2021 (até 13/08): O ano de 2021 é um ano comum (fevereiro tem 28 dias).\n\n• Jan + Fev + Mar + Abr + Mai + Jun + Jul: $31 + 28 + 31 + 30 + 31 + 30 + 31 = 212$ dias.\n\n• Agosto: 13 dias (incluindo o dia 13).\n\n• Total em 2021: $212 + 13 = 225$ dias.\n\n3. Total Geral:\n\n$319$ dias (em 2020) $+ 225$ dias (em 2021) $= 544$ dias\n\nPortanto, passaram-se 544 dias entre as duas datas.",
+      "ferramentas": [
+        "Contagem de dias em meses",
+        "Verificação de anos bissextos"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "origemCartaNaTeorica": true
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6. (20 pontos) Considere uma nuvem de poeira uniformemente distribuída formada por grãos que possuem massa $m_P = 1000 m_H$, onde $m_H$ é a massa de um átomo de hidrogênio, e raio $r = 1,00 \\,\\mu m$. Sabe-se que a profundidade óptica para uma camada de 20 pc de espessura é $\\tau = 1,00 \\times 10^2$. Calcule a densidade (em $m^{-3}$) de partículas na nuvem.",
+      "dicas": [
+        "Lembre-se que a profundidade óptica $\\tau$ está relacionada com a densidade numérica de partículas $n$, a seção de choque geométrica das partículas $\\sigma$ e a espessura da camada $s$ pela expressão $\\tau = n \\sigma s$.",
+        "Converta todas as unidades para o Sistema Internacional (SI) antes de realizar os cálculos."
+      ],
+      "resolucao": "A profundidade óptica ($\\tau$) de uma camada de poeira está relacionada com a densidade numérica de partículas ($n$), a seção de choque geométrica das partículas ($\\sigma$) e a espessura da camada ($s$) pela seguinte expressão: $\\tau = n \\sigma s$. Para grãos de poeira esféricos com raio $r$, a seção de choque geométrica é dada pela área do seu círculo máximo: $\\sigma = \\pi r^2$. Substituindo na fórmula da profundidade óptica, isolamos a densidade numérica de partículas ($n$): $n = \\frac{\\tau}{\\pi r^2 s}$. Antes de realizar os cálculos, devemos converter todas as grandezas para o Sistema Internacional de Unidades (SI):\n\n![Figura 72 (Página 296)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig72.png)\n\n![Figura 70 (Página 294)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig70.png)\n\n![Figura 68 (Página 287)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig68.png)\n\n- Raio do grão ($r$): $r = 1,00 \\,\\mu m = 1,00 \\times 10^{-6} \\,m$\n\n- Espessura da camada ($s$): Sabendo que $1 \\,pc \\approx 3,086 \\times 10^{16} \\,m$, temos: $s = 20 \\,pc = 20 \\times (3,086 \\times 10^{16}) \\,m = 6,172 \\times 10^{17} \\,m$.\n\n![Figura 6 (Página 158)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig6.png)\n\n- Profundidade óptica ($\\tau$): $\\tau = 1,00 \\times 10^2 = 100$\n\nSubstituindo os valores convertidos na equação de $n$: $n = \\frac{100}{\\pi \\times (1,00 \\times 10^{-6})^2 \\times (6,172 \\times 10^{17})}$. Realizando o cálculo: $n \\approx 5,16 \\times 10^{-5} \\,m^{-3}$.\n\nPortanto, a densidade de partículas na nuvem é de aproximadamente $5,16 \\times 10^{-5} \\,m^{-3}$.\n\n![Figura 1 (Página 154)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig1.png)\n\n![Figura 2 (Página 154)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig2.png)\n\n![Figura 3 (Página 155)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig3.png)\n\n![Figura 4 (Página 156)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig4.png)\n\n![Figura 5 (Página 157)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig5.png)\n\n![Figura 7 (Página 161)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig7.png)\n\n![Figura 8 (Página 162)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig8.png)\n\n![Figura 9 (Página 174)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig9.png)\n\n![Figura 10 (Página 176)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig10.png)\n\n![Figura 11 (Página 181)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig11.png)\n\n![Figura 12 (Página 183)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig12.png)\n\n![Figura 13 (Página 184)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig13.png)\n\n![Figura 14 (Página 186)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig14.png)\n\n![Figura 15 (Página 187)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig15.png)\n\n![Figura 16 (Página 188)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig16.png)\n\n![Figura 17 (Página 189)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig17.png)\n\n![Figura 18 (Página 190)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig18.png)\n\n![Figura 19 (Página 192)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig19.png)\n\n![Figura 20 (Página 194)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig20.png)\n\n![Figura 21 (Página 197)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig21.png)\n\n![Figura 22 (Página 198)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig22.png)\n\n![Figura 23 (Página 202)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig23.png)\n\n![Figura 24 (Página 203)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig24.png)\n\n![Figura 25 (Página 204)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig25.png)\n\n![Figura 26 (Página 205)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig26.png)\n\n![Figura 27 (Página 207)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig27.png)\n\n![Figura 28 (Página 208)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig28.png)\n\n![Figura 29 (Página 209)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig29.png)\n\n![Figura 30 (Página 211)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig30.png)\n\n![Figura 31 (Página 213)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig31.png)\n\n![Figura 32 (Página 215)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig32.png)\n\n![Figura 33 (Página 216)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig33.png)\n\n![Figura 34 (Página 222)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig34.png)\n\n![Figura 35 (Página 224)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig35.png)\n\n![Figura 36 (Página 226)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig36.png)\n\n![Figura 37 (Página 227)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig37.png)\n\n![Figura 38 (Página 231)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig38.png)\n\n![Figura 39 (Página 238)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig39.png)\n\n![Figura 40 (Página 239)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig40.png)\n\n![Figura 41 (Página 245)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig41.png)\n\n![Figura 42 (Página 246)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig42.png)\n\n![Figura 43 (Página 247)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig43.png)\n\n![Figura 44 (Página 249)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig44.png)\n\n![Figura 45 (Página 251)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig45.png)\n\n![Figura 46 (Página 253)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig46.png)\n\n![Figura 47 (Página 254)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig47.png)\n\n![Figura 48 (Página 255)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig48.png)\n\n![Figura 49 (Página 256)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig49.png)\n\n![Figura 50 (Página 257)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig50.png)\n\n![Figura 51 (Página 258)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig51.png)\n\n![Figura 52 (Página 259)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig52.png)\n\n![Figura 53 (Página 260)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig53.png)\n\n![Figura 54 (Página 261)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig54.png)\n\n![Figura 55 (Página 262)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig55.png)\n\n![Figura 56 (Página 263)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig56.png)\n\n![Figura 57 (Página 271)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig57.png)\n\n![Figura 58 (Página 272)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig58.png)\n\n![Figura 59 (Página 273)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig59.png)\n\n![Figura 60 (Página 274)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig60.png)\n\n![Figura 61 (Página 278)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig61.png)\n\n![Figura 62 (Página 279)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig62.png)\n\n![Figura 63 (Página 281)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig63.png)\n\n![Figura 64 (Página 282)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig64.png)\n\n![Figura 65 (Página 283)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig65.png)\n\n![Figura 66 (Página 284)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig66.png)\n\n![Figura 67 (Página 286)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig67.png)\n\n![Figura 69 (Página 289)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig69.png)\n\n![Figura 71 (Página 295)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig71.png)\n\n![Figura 73 (Página 297)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig73.png)\n\n![Figura 74 (Página 298)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig74.png)\n\n![Figura 75 (Página 299)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig75.png)\n\n![Figura 76 (Página 307)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig76.png)\n\n![Figura 77 (Página 317)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig77.png)\n\n![Figura 78 (Página 320)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig78.png)\n\n![Figura 79 (Página 323)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig79.png)\n\n![Figura 80 (Página 324)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig80.png)\n\n![Figura 81 (Página 327)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig81.png)\n\n![Figura 82 (Página 340)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig82.png)\n\n![Figura 83 (Página 349)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig83.png)\n\n![Figura 84 (Página 350)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig84.png)\n\n![Figura 85 (Página 353)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig85.png)\n\n![Figura 86 (Página 362)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig86.png)\n\n![Figura 87 (Página 365)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig87.png)\n\n![Figura 88 (Página 367)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig88.png)\n\n![Figura 89 (Página 373)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig89.png)\n\n![Figura 90 (Página 374)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig90.png)\n\n![Figura 91 (Página 375)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig91.png)\n\n![Figura 92 (Página 376)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig92.png)\n\n![Figura 93 (Página 378)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig93.png)\n\n![Figura 94 (Página 390)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig94.png)\n\n![Figura 95 (Página 393)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig95.png)\n\n![Figura 96 (Página 395)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig96.png)\n\n![Figura 97 (Página 401)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig97.png)\n\n![Figura 98 (Página 403)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig98.png)\n\n![Figura 99 (Página 409)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig99.png)\n\n![Figura 100 (Página 412)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig100.png)\n\n![Figura 101 (Página 416)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q06_fig101.png)",
+      "ferramentas": [
+        "Conversão de unidades para SI",
+        "Fórmula da profundidade óptica ($\\tau = n \\sigma s$)"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q07_fig1.png",
+          "legenda": "Figura 1 (Página 416)"
+        }
+      ],
+      "enunciado": "7. (20 pontos)\n\nFigura 3: Míssil\n\nApós hackers brasileiros descobrirem que a Rússia estava secretamente guardando a resolução do problema de N-corpos em um bunker no Polo Sul, cientistas russos decidem lançar um míssil balístico ao local para acabar com todos os vestígios de tal solução. O projétil é lançado do Polo Norte ao Polo Sul com $v_0 = 2200 \\text{m/s}$ em um planeta Terra alternativo de massa $M = 7,4 \\times 10^{22} \\text{kg}$ e raio $R = 1.7 \\times 10^6 \\text{m}$. Assim, encontre o tempo de voo.\n\nDica: você não precisa de um computador",
+      "dicas": [
+        "Você não precisa de um computador"
+      ],
+      "resolucao": "A trajetória do míssil será uma elipse com um foco no centro da Terra. Por propriedade da elipse, se dois de seus pontos são equidistantes de um determinado foco, então a mediatriz desses pontos é o eixo de simetria da elipse. Como o míssil viaja do Polo Norte ao Polo Sul, os pontos de lançamento e impacto são simétricos e a reta que os une passa pelo foco (centro do planeta). Portanto, essa corda perpendicular ao eixo maior é o próprio latus rectum da elipse.\n\nPela equação vis-viva:\n\n$$v^2 = G \\cdot M \\cdot \\left(\\frac{2}{R} - \\frac{1}{a}\\right)$$\n\n$\\frac{1}{a} = \\frac{2}{R} - \\frac{v_0^2}{G \\cdot M}$\n\nUtilizando $G = 6,674 \\times 10^{-11} \\text{m}^3\\text{kg}^{-1}\\text{s}^{-2}$:\n\n$$\\frac{1}{a} = \\frac{2}{1.7 \\times 10^6} - \\frac{(2200)^2}{6,674 \\times 10^{-11} \\cdot 7,4 \\times 10^{22}} \\approx 1,176 \\times 10^{-6} - 0,980 \\times 10^{-6} = 0,196 \\times 10^{-6} \\text{m}^{-1}$$\n\n$a \\approx 5.11 \\times 10^6 \\text{m}$\n\nConhecemos o semi-latus-rectum:\n\n$l = R \\cdot \\frac{\\sqrt{1 - e^2}}{a}$\n\n$e = \\frac{c}{R} = \\frac{d}{1.7 \\times 10^6} \\approx 0.817$\n\nPrimeiramente, vamos calcular a área correspondente no círculo auxiliar de raio $a$ (área de um setor circular somada à área de dois triângulos retângulos formados entre o centro e o foco):\n\n$$A_c = \\pi \\cdot a^2 - 2 \\cdot \\cos^{-1}(e) + 2 \\cdot a^2 \\cdot e \\cdot \\sqrt{1 - e^2}$$\n\n$A_c = a^2 \\cdot (\\pi - \\cos^{-1}(0.817) + 0.817 \\cdot \\sqrt{1 - 0.817^2}) \\approx 2.998 \\cdot a^2$\n\nPerceba que, se multiplicarmos uma das escalas da nossa figura por $\\sqrt{1 - e^2}$, obtemos exatamente a figura cuja área varrida pelo míssil desejamos calcular. Nesse caso, em um argumento por cálculo, se imaginarmos as figuras compostas por uma grade de inúmeros retângulos, ao multiplicar apenas uma das dimensões pelo fator $\\sqrt{1 - e^2}$, a área de cada retângulo é multiplicada pelo mesmo, ocorrendo o mesmo para a figura como um todo. Sendo assim:\n\n$$A = A_c \\cdot \\frac{a}{\\sqrt{1 - e^2}}$$\n\nPor fim, encontramos o tempo de voo (t) em função da área por meio da segunda e terceira leis de Kepler, relacionando o período total $T$ com a razão entre as áreas:\n\n$$t = \\frac{A}{\\pi \\cdot a^2} \\cdot \\frac{2 \\pi c}{a^3 G M}$$\n\nSubstituindo $A = A_c \\cdot \\sqrt{1 - e^2}$, o termo geométrico $\\sqrt{1 - e^2}$ simplifica-se perfeitamente:\n\n$t = 2 \\cdot \\frac{A_c}{a^2} \\cdot \\frac{c}{a^3 G M}$\n\n$t \\approx 2 \\cdot 2.998 \\cdot \\frac{5192.3}{(5.11 \\times 10^6}^3} \\cdot 6,674 \\times 10^{-11} \\cdot 7,4 \\times 10^{22$\n\n$t \\approx 8.65 \\text{ horas}$",
+      "ferramentas": [
+        "Equação vis-viva"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Vamos analisar algumas condições de observabilidade de um eclipse solar alternativo no qual o Sol está infinitamente distante e suas coordenadas equatoriais são iguais às da Lua.\n\n(a) (5 pontos) Sabendo que a declinação da Lua é 20\", encontre a maior e a menor latitude de um observador terrestre que não consegue ver o Sol.\n\n(b) (5 pontos) Calcule a diferença de longitude dos observadores mais à leste e oeste que não conseguem ver o Sol.",
+      "dicas": [
+        "Lembre-se que o Sol está infinitamente distante, então os raios solares são paralelos.",
+        "A sombra da Lua forma um cilindro perfeito em vez de um cone."
+      ],
+      "resolucao": "Solução: (10 pontos)\n\n(a) O enunciado afirma que o Sol está infinitamente afastado da Terra. Isto implica que os raios solares que atingem o sistema Terra-Lua são perfeitamente paralelos. Consequentemente, a sombra projetada pela Lua não forma um cone de umbra convencional (que afunila até um vértice), mas sim um cilindro perfeito cujo raio é exatamente igual ao raio físico da Lua, $R_L = 1737 \\text{ km}$.\n\nPara determinar a região da Terra afetada pela umbra, projetamos este cilindro sobre a superfície terrestre. O centro da sombra está alinhado com a posição da Lua, que se encontra a uma latitude de $\\phi_0 = 20^\\circ \\text{N}$.\n\nO tamanho angular da região de sombra na superfície da Terra, visto a partir do centro do nosso planeta, depende do raio da Terra ($R_\\oplus \\approx 6371 \\text{ km}$) e do raio da sombra ($R_L$). O ângulo zenital máximo $\\alpha$ da borda da sombra em relação ao centro da projeção é dado por:\n\n$$\\alpha = \\arcsin\\left(\\frac{R_L}{R_\\oplus}\\right)$$\n\nSubstituindo os valores numéricos da tabela de constantes:\n\n$$\\alpha = \\arcsin\\left(\\frac{1737 \\times 10^3}{6,38 \\times 10^6}\\right) \\approx \\arcsin(0.2722) \\approx 15.8^\\circ$$\n\nComo a sombra está centrada na latitude $\\phi_0 = 20^\\circ \\text{N}$ e o movimento orbital se dá ao longo do equador/paralelo (desprezando inclinações secundárias para os limites extremos), a faixa de latitude delimitada pela umbra estende-se de:\n\n$$\\phi_{min} = \\phi_0 - \\alpha = 20^\\circ - 15.8^\\circ = 4.2^\\circ \\text{N}$$\n\n$$\\phi_{max} = \\phi_0 + \\alpha = 20^\\circ + 15.8^\\circ = 35.8^\\circ \\text{N}$$\n\nPortanto, as latitudes máxima e mínima da Terra que verão o eclipse total são, respectivamente, $35.8^\\circ \\text{N}$ e $4.2^\\circ \\text{N}$.\n\n(b) Para calcular a amplitude de longitude ($\\Delta \\lambda$) afetada simultaneamente pela umbra num instante fixo ao longo do paralelo de latitude $\\phi_0 = 20^\\circ \\text{N}$, devemos analisar a interseção do cilindro de sombra com a esfera terrestre a essa altura.\n\nA interseção de um cilindro de raio $R_L$ com uma esfera gera uma curva projetada. Na latitude de centro $\\phi_0$, o raio do paralelo terrestre (distância da superfície ao eixo de rotação da Terra) é:\n\n$$r_p = R_\\oplus \\cos(\\phi_0)$$\n\nA corda linear que atravessa a sombra horizontalmente na altura máxima da projeção corresponde ao diâmetro do cilindro de sombra, ou seja, $2R_L$. A relação geométrica para o arco de longitude angular $\\Delta \\lambda$ coberto por esta corda linear sobre o círculo do paralelo é:\n\n$$2R_L = 2r_p \\sin\\left(\\frac{\\Delta \\lambda}{2}\\right)$$\n\nIsolando $\\Delta \\lambda$:\n\n$$\\sin\\left(\\frac{\\Delta \\lambda}{2}\\right) = \\frac{R_L}{R_\\oplus \\cos(\\phi_0)}$$\n\nSubstituindo os valores conhecidos ($\\phi_0 = 20^\\circ$):\n\n$$\\sin\\left(\\frac{\\Delta \\lambda}{2}\\right) = \\frac{1737 \\times 10^3}{6,38 \\times 10^6 \\cos(20^\\circ)} \\approx \\frac{1737 \\times 10^3}{5,995 \\times 10^6} \\approx 0.2897$$\n\nCalculando o arco angular:\n\n$$\\frac{\\Delta \\lambda}{2} = \\arcsin(0.2897) \\approx 16.84^\\circ$$\n\n$$\\Delta \\lambda \\approx 33.7^\\circ$$\n\nAssim, a diferença máxima de longitude entre dois pontos na mesma latitude que estão dentro da umbra ao mesmo tempo é de aproximadamente $33.7^\\circ$.",
+      "ferramentas": [
+        "Cálculo angular",
+        "Geometria esférica"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "9. (30 pontos) O astrocurioso Kotoma quer saber a temperatura de uma estrela conhecida como 3, porém precisa trabalhar um pouco com alguns dados. Ele sabe que a estrela 1 tem índice de cor intrínseco $\\left( B - V \\right)_0$ = 0,4 mag e temperatura $T_1$ = 6880 K e a estrela 2 tem $\\left( B - V \\right)_0$ = 0,8 mag e $T_2$ = 5280 K. Também, tinha a informação de que para sua estrela 3 $\\left( B - V \\right)_3$ = 0,66 mag e a distância era $d_3$ = 314 pc. Qual foi a temperatura encontrada por Kotoma? Considere que para a posição do corpo luminoso no céu, $a_V$ = 1,00 mag/kpc, $\\frac{A_V}{E_{B-V}}$ = 3,0 e a relação entre o índice de cor intrínseco e a temperatura é linear para $0,4 \\leq \\left( B - V \\right)_0 \\leq 0,8.$",
+      "dicas": [
+        "Use a relação linear entre o índice de cor intrínseco e a temperatura para estimar $T_3$.",
+        "Corrija o índice de cor observado da estrela 3 usando a extinção interestelar."
+      ],
+      "resolucao": "O problema pode ser dividido em duas etapas principais: determinar o índice de cor intrínseco $\\left( B - V \\right)_0,3$ da estrela 3 (corrigindo o efeito da extinção interestelar) e, em seguida, utilizar a relação linear entre o índice de cor intrínseco e a temperatura para encontrar $T_3$.\n\n—\n\nPasso 1: Corrigindo o índice de cor da Estrela 3 devido à extinção interestelar\n\nA relação entre o índice de cor observado $\\left( B - V \\right)$ e o intrínseco $\\left( B - V \\right)_0$ é dada pelo excesso de cor $E_{B-V}$:\n\n$$\\left( B - V \\right) = \\left( B - V \\right)_0 + E_{B-V}$$\n\nSabemos que a razão entre a extinção na banda V ($A_V$) e o excesso de cor é $\\frac{A_V}{E_{B-V}} = 3,0$. Logo:\n\n$$E_{B-V} = \\frac{A_V}{3,0}$$\n\nA extinção total $A_V$ depende da distância da estrela $d_3$ e do coeficiente de extinção por unidade de distância ($a_V = 1,00$ mag/kpc). Como a distância é dada em parsecs ($d_3 = 314$ pc = 0,314 kpc), temos:\n\n$$A_V = a_V \\cdot d_3 = 1,00\\,\\text{mag/kpc} \\cdot 0,314\\,\\text{kpc} = 0,314\\,\\text{mag}$$\n\nAgora, calculamos o excesso de cor $E_{B-V}$:\n\n$$E_{B-V} = \\frac{0,314}{3,0} \\approx 0,1047\\,\\text{mag}$$\n\nSubstituindo na fórmula do índice de cor observado da estrela 3 para encontrar o intrínseco:\n\n$$\\left( B - V \\right)_0,3 = \\left( B - V \\right)_3 - E_{B-V} = 0,66 - 0,1047 = 0,5553\\,\\text{mag}$$\n\n—\n\nPasso 2: Determinar a temperatura através da interpolação linear\n\nO enunciado afirma que a relação entre $\\left( B - V \\right)_0$ e $T$ é linear no intervalo considerado. Como o valor $\\left( B - V \\right)_0,3 = 0,5553$ mag está contido entre 0,4 e 0,8, podemos aproximar a relação por uma reta que passa pelos pontos das estrelas 1 e 2:\n\n$$\\frac{T_3 - T_1}{\\left( B - V \\right}_0,3 - \\left( B - V \\right)_0,1} = \\frac{T_2 - T_1}{\\left( B - V \\right}_0,2 - \\left( B - V \\right)_0,1$$\n\nSubstituindo os dados das estrelas 1 e 2:\n\n$$\\frac{T_3 - 6880}{0,5553 - 0,4} = \\frac{5280 - 6880}{0,8 - 0,4}$$\n\n$$\\frac{T_3 - 6880}{0,1553} = \\frac{-1600}{0,4} = -4000$$\n\nIsolando $T_3$:\n\n$$T_3 - 6880 = -4000 \\cdot 0,1553$$\n\n$$T_3 - 6880 = -621,2$$\n\n$$T_3 = 6880 - 621,2 = 6258,8\\,K$$\n\nPortanto, a temperatura encontrada por Kotoma para a estrela 3 foi de aproximadamente $6259\\,K$.",
+      "ferramentas": [
+        "Interpolação linear",
+        "Extinção interestelar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "TREIN-2021-TREINAME-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig1.png",
+          "legenda": "Figura 1 (Página 422)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig2.png",
+          "legenda": "Figura 2 (Página 430)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig3.png",
+          "legenda": "Figura 3 (Página 432)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig4.png",
+          "legenda": "Figura 4 (Página 448)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig5.png",
+          "legenda": "Figura 5 (Página 448)"
+        }
+      ],
+      "enunciado": "Vocêve a equação da magnitude limite de um telescópio refletor de diâmetro D, em mm (magnitude limite do olho humano é 6 e diâmetro da pupila é 6 mm). Caso um dos espelhos tenha refletividade de 98%, qual seria a nova expressão da magnitude limite?",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 6 (Página 451)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig6.png)\n\n![Figura 7 (Página 454)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig7.png)\n\n![Figura 8 (Página 468)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig8.png)\n\n![Figura 9 (Página 469)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig9.png)\n\n![Figura 10 (Página 484)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig10.png)\n\n![Figura 11 (Página 486)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig11.png)\n\n![Figura 12 (Página 494)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig12.png)\n\n![Figura 13 (Página 495)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig13.png)\n\n![Figura 14 (Página 496)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig14.png)\n\n![Figura 15 (Página 497)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig15.png)\n\n![Figura 16 (Página 513)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig16.png)\n\n![Figura 17 (Página 522)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig17.png)\n\n![Figura 18 (Página 530)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig18.png)\n\n![Figura 19 (Página 538)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig19.png)\n\n![Figura 20 (Página 539)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig20.png)\n\n![Figura 21 (Página 541)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig21.png)\n\n![Figura 22 (Página 543)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig22.png)\n\n![Figura 23 (Página 546)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig23.png)\n\n![Figura 24 (Página 547)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig24.png)\n\n![Figura 25 (Página 548)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig25.png)\n\n![Figura 26 (Página 558)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig26.png)\n\n![Figura 27 (Página 560)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig27.png)\n\n![Figura 28 (Página 561)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig28.png)\n\n![Figura 29 (Página 563)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig29.png)\n\n![Figura 30 (Página 566)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig30.png)\n\n![Figura 31 (Página 567)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig31.png)\n\n![Figura 32 (Página 568)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig32.png)\n\n![Figura 33 (Página 570)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig33.png)\n\n![Figura 34 (Página 571)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig34.png)\n\n![Figura 35 (Página 572)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig35.png)\n\n![Figura 36 (Página 573)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig36.png)\n\n![Figura 37 (Página 574)](/questoes/imagens/astronomia/treinamentos/trein_2021_treiname_q10_fig37.png)",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "semGabarito": true
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2023-2023L1GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Satélite (10 pontos)\n\n(a) Um satélite possui uma órbita circular, com altura $H$ em relação à superfície terrestre e ângulo de inclinação orbital $\\theta$. Um observador em uma latitude $\\phi_1$ nota a passagem do satélite por seu zênite no momento em que o objeto possui distância máxima ao Equador. Qual a altura que um segundo observador, na mesma longitude do primeiro, mas em uma latitude $\\phi_2$ vai ver o satélite? Dê sua resposta em função dos parâmetros fornecidos e de eventuais constantes. Não substitua valores!\n\n(b) Calcule a distância angular entre as estrelas $\\alpha$Bis, com ascensão reta e declinação $p\\alpha, \\deltaq$, e $\\beta$Bis, com longitude e latitude eclípticas $p\\lambda, \\betaq$. Dê sua resposta em função dos parâmetros fornecidos e de eventuais constantes. Não substitua valores!",
+      "dicas": [
+        "Use coordenadas geodésicas para relacionar as posições dos observadores com o satélite.",
+        "A distância máxima ao Equador ocorre quando a latitude do observador é igual à latitude orbital."
+      ],
+      "resolucao": "Solução:\n\n(a) Podemos fazer a seguinte lei dos senos\n\n$$\\frac{\\sin(90^\\circ - h - |\\phi_1 - \\phi_2|)}{R_\\text{Terra}} = \\frac{\\sin(90^\\circ + h)}{R_\\text{Terra} + H}$$\n\n$\\cos(h + |\\phi_1 - \\phi_2|) / R_\\text{Terra} = \\cos(h) / (R_\\text{Terra} + H)$\n\n$\\cos(h)\\cos(|\\phi_1 - \\phi_2|) - \\sin(h)\\sin(|\\phi_1 - \\phi_2|) = \\cos(h) / (R_\\text{Terra} + H)$\n\n$h = \\arctan( \\cotg|\\phi_1 - \\phi_2| - \\frac{R_\\text{Terra}}{(R_\\text{Terra} + H)} \\sin(|\\phi_1 - \\phi_2|) )$\n\n![Figura 1 (Página 3)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l1ga_q01_fig1.png)\n\n![Figura 2 (Página 4)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l1ga_q01_fig2.png)",
+      "ferramentas": [
+        "Lei dos senos para triângulos esféricos",
+        "Relações trigonométricas em coordenadas geodésicas"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2023-2023L1GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Manobras Diferentes (10 pontos)\n\nAlém das manobras clássicas normalmente vistas, como Transferência de Hohmann e Bi-Elíptica,\n\nexistem diversas outras que são vastamente utilizadas na vida real.\n\n(a) Considere um satélite que esteja em uma órbita equatorial circular de raio r0 ao redor da Terra. Em um determinado momento, ele transfere a sua órbita para uma órbita polar, que possui uma excentricidade e e o perigeu exatamente no Polo Norte. Sabendo que essa nova órbita permanece na mesma longitude na qual a manobra foi realizada, calcule o mínimo ∆v necessário para a manobra ser realizada com sucesso. Deixe sua resposta final em função de G, Mt, r0 e e.\n\n(b) Agora, considere que esse mesmo satélite, partindo da órbita inicial, deseje fazer outra mabobra realizando um impulso ∆v na direção radial. Considerando que a órbita final seja elíptica, calcule quais vão ser as distâncias do apogeu e do perigeu em referência ao centro da Terra em função de G, Mt, r0 e ∆v.",
+      "dicas": [
+        "Lembre-se que a excentricidade da órbita polar é dada por e $= \\frac{c}{a}$ onde c é a distância do foco ao centro.",
+        "A velocidade orbital circular inicial pode ser calculada usando v₀ $= \\sqrt{\\frac{GMT}{r_0}}$."
+      ],
+      "resolucao": "Solução:\n\n(a) Como o satélite permanece na mesma longitude durante a nova órbita, nós temos que a nova velocidade deve ser perpendicular à velocidade na órbita equatorial. Como o perigeu da nova órbita deve ser no Polo Norte, temos que L = m v_p r_T = L_0 = m v_0 r_0, onde v₀ é a velocidade na órbita equatorial.\n\nPara essa, conseguimos facilmente calcular:\n\nv^2_0 / r_0 = G M_t / $r_0^2 \\Rightarrow v_0 = \\sqrt{\\frac{G M_t}{r_0}}$\n\nPortanto, v_p r_T = r_0 v_0 $= \\sqrt{G M_t r_0}$.\n\nAlém disso, usando que v $= \\sqrt{G M_t (2/r - 1/a)} e r_T = a(1 - e)$, obtemos que:\n\n$\\frac{G M_t}{r_0^2} = \\frac{G M_t (2 / r_0 - 1/a)}{(a(1 - e))^2}$\n\nAssim, podemos calcular a velocidade necessária no ponto de manobra:\n\nv_f $= \\sqrt{\\frac{G M_t}{r_0}} \\left( \\frac{2}{1 + e^2} \\right) \\Rightarrow \\Delta v = \\sqrt{\\frac{G M_t}{r_0}} (2 + e^2)$\n\n(b) Nesse caso, nós não temos informação sobre o apogeu e perigeu da órbita, mas sabemos o módulo e direção do impulso. Portanto, como o impulso foi radial, temos que v_f $= \\sqrt{v_0^2 + (\\Delta v)^2}$. Assim, usando conservação do momento angular no perigeu:\n\nr_p = a(1 - e) $= \\frac{r_0}{1 + e}$ \\quad $\\text{e}$\\quad r_a = a(1 + e) $= \\frac{r_0}{1 - e}$\n\nPortanto, as distâncias do apogeu e perigeu são:\n\nr_p $= \\frac{r_0}{1 + e}$ \\quad $\\text{e}$\\quad r_a $= \\frac{r_0}{1 - e}$",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M2 · Cap. 03 — Equação Vis-Viva e Transferência de Hohmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2023-2023L1GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "3. Semi-latus rectum (10 pontos)\n\nUm grupo de astrônomos de uma misteriosa e antiga seita detectaram uma estrela recém-apelidada 21UL. Ao seu redor, gira a estrela hospedeira 31L4U5CK, em uma órbita elíptica de excentricidade $e$ e semi-eixo maior $a$. A massa de 21UL é muito maior que a de 31L4U5CK. A órbita possui inclinação $i$ em relação à linha de visada, a qual é perpendicular ao latus rectum da órbita.\n\nOs astrônomos, ao analisarem o espectro de 31L4U5CK com o passar do tempo, notam que a linha espectral cujo comprimento de onda de repouso vale $\\lambda_0$ é deslocada até comprimentos de onda máximo e mínimo respectivamente iguais a $\\lambda_{max}$ e $\\lambda_{min}$. Eles medem também o menor tempo entre a detecção de um máximo e um mínimo no comprimento de onda deslocado dessa linha, obtendo $T$.\n\nExpresse a diferença $\\lambda_{max} - \\lambda_{min}$, em função de $a$, $i$, $e$, $\\lambda_0$, $T$ e constantes da natureza somente. Não é necessário considerar efeitos relativísticos.\n\nDica: Pode ser interessante utilizar a Equação de Kepler, que relaciona a anomalia média com a anomalia excêntrica.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$\\lambda_{max} - \\lambda_{min} = \\frac{4a \\sin i}{cT} \\left( \\arccos e - \\frac{e}{\\sqrt{1-e^2}} \\right) \\lambda_0$"
+        },
+        {
+          "letra": "B",
+          "texto": "$\\lambda_{max} - \\lambda_{min} = \\frac{4a \\sin i}{cT} \\left( \\arccos e + \\frac{e}{\\sqrt{1-e^2}} \\right) \\lambda_0$"
+        },
+        {
+          "letra": "C",
+          "texto": "$\\lambda_{max} - \\lambda_{min} = \\frac{4a \\sin i}{cT} \\left( \\arccos e - \\sqrt{1-e^2} \\right) \\lambda_0$"
+        },
+        {
+          "letra": "D",
+          "texto": "$\\lambda_{max} - \\lambda_{min} = \\frac{4a \\sin i}{cT} \\left( \\arccos e + \\sqrt{1-e^2} \\right) \\lambda_0$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Utilize a Equação de Kepler para relacionar a anomalia média com a anomalia excêntrica.",
+        "O latus rectum é o ponto em que a velocidade radial é máxima ou mínima."
+      ],
+      "resolucao": "Solução:\n\nPrimeiramente, é necessário perceber que as posições nas quais a velocidade radial (ao longo da linha de visada) de 31L4U5CK é máxima correspondem ao latus rectum da órbita. A demonstração deste fato segue ao fim da solução.\n\nDeterminemos então a componente da velocidade da estrela na direção do semi-eixo maior (chame-a de $v_K$). Perceba que, por se tratar do latus rectum, tal componente é perpendicular ao raio; o que significa que podemos encontrá-la facilmente utilizando a conservação do momento angular da órbita:\n\n$$L = m \\frac{\\sqrt{G M (1 - e^2)}}{a} = v_K p$$\n\n$\\Rightarrow v_K = \\frac{a}{G M} \\frac{\\sqrt{1 - e^2}}{p}$\n\nNote que a velocidade radial medida é na verdade $v_K \\sin i$, devido à inclinação orbital. Agora, utilizando a equação do redshift/blueshift os desvios máximo e mínimo em $\\lambda$ serão dados por:\n\n$$z_{max} = \\frac{\\lambda_{max} - \\lambda_0}{\\lambda_0} = \\frac{v_K \\sin i}{c}$$\n\n$$z_{min} = \\frac{\\lambda_0 - \\lambda_{min}}{\\lambda_0} = \\frac{v_K \\sin i}{c}$$\n\nSomando as equações e substituindo $v_K$:\n\n$$\\lambda_{max} - \\lambda_{min} = 2 \\frac{a \\sqrt{1 - e^2}}{G M c} \\lambda_0 \\sin i$$\n\nExpressamos $M$ em função de $a$ e do período $P$ da órbita utilizando a Terceira Lei de Kepler, donde vem:\n\n$$M = \\frac{4\\pi^2}{G} \\frac{a^3}{P^2}$$\n\nPara determinar $P$ em função de $T$, podemos nos valer da dica dada no enunciado e utilizar a equação de Kepler. Acompanhe a figura abaixo para visualizar a anomalia excêntrica.\n\n![Figura 1 (Página 7)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l1ga_q03_fig1.png)\n\nFigura 1: Anomalia excêntrica\n\nUtilizaremos as equações:\n\n$$r = a (1 - e \\cos E)$$\n\n$$M = \\frac{2\\pi \\Delta t}{P} = E - e \\sin E$$\n\nEm que $E$ é a anomalia excêntrica, $M$ a anomalia média e $\\Delta t$ é o tempo transcorrido desde a última passagem pelo periastro da órbita. Sendo $E_1$ a anomalia excêntrica de 31L4U5CK na primeira passagem pelo latus rectum após passar pelo periastro, temos que:\n\n$$p = a (1 - e^2) = a (1 - e \\cos E_1) \\Rightarrow \\cos E_1 = e \\Rightarrow E_1 = \\arccos(e)$$\n\nChame de $\\Delta t_1$ o intervalo de tempo transcorrido entre a passagem pelo periastro e o latus rectum. Agora, utilizando a anomalia média:\n\n$$\\frac{2\\pi \\Delta t_1}{P} = E_1 - e \\sin E_1 = \\arccos(e) - e \\frac{\\sqrt{1 - e^2}}{1 - e^2}$$\n\nPor simetria, $T = 2 \\Delta t_1$. Logo:\n\n$$T = P \\frac{\\pi}{\\arccos(e} - \\frac{e}{\\sqrt{1 - e^2}}$$\n\nPor fim, basta substituir $P$ e $M$ em $\\lambda_{max} - \\lambda_{min}$, e assim obtemos:\n\n$$\\lambda_{max} - \\lambda_{min} = \\frac{4a \\sin i}{c T} \\left( \\arccos(e) - \\frac{e}{\\sqrt{1 - e^2}} \\right) \\lambda_0$$\n\nObservação 1: Devido à possibilidade de uma ambiguidade na definição da inclinação orbital $i$, respostas com o fator $\\cos i$ no lugar de $\\sin i$ também foram consideradas na correção.\n\nObservação 2: Também é possível resolver o problema utilizando a Segunda Lei de Kepler, calculando a área varrida pelo vetor raio durante o intervalo de tempo $T$. Nesse caminho, o estudante pode calcular a área usando que a elipse é uma circunferência achatada por um fator de $b/a$.",
+      "ferramentas": [
+        "Conservação do momento angular",
+        "Equação de Kepler (anomalia média e anomalia excêntrica)",
+        "Relação entre deslocamento espectral e velocidade radial"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "LTREIN-2023-2023L1GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. A Sombra do Coqueiro (15 pontos)\n\nJuventino decidiu celebrar o solstício de verão com uma caminhada pelas praias de Recife (ϕ = 8,05° S, λ = 34,90° O). Contudo, como o cérebro do nosso herói jamais descansa, Juventino ficou intrigado com a sombra de um coqueiro e decidiu determinar uma equação para descrever o formato da trajetória da sombra do topo da árvore ao longo do dia. Para isso, ele utilizou uma estimativa de 15,0 metros para a altura do coqueiro e tomou como referência um plano cartesiano com origem na base da árvore e com a parte positiva do eixo x indo em direção à posição da menor sombra do coqueiro ao longo do dia. Qual foi a equação obtida por Juventino, em coordenadas cartesianas (x,y)?\n\nOBS: É importante notar que a equação simplesmente descreve o formato da trajetória da sombra no plano cartesiano. Portanto, não é necessário determinar a posição da sombra a cada instante do dia.",
+      "dicas": [
+        "O problema envolve a determinação da equação da sombra de um coqueiro durante o solstício de verão.",
+        "A solução utiliza conceitos de geometria analítica e trigonometria esférica para modelar a trajetória da sombra."
+      ],
+      "resolucao": "Solução:\n\nMétodo 1:\n\nPrimeiramente, é importante determinar o formato da sombra do coqueiro. Para isso é possível considerar um cone com o vértice no topo do coqueiro e base no círculo de declinação do Sol naquele dia e um cone simétrico com a base no círculo de declinação de mesmo módulo no hemisfério oposto.\n\nOu seja, nesse caso o primeiro cone teria a base no círculo de 23,45°S, que corresponde à declinação do Sol no solstício de verão do hemisfério sul. O cone oposto teria a base no círculo de 23,45°N.\n\nA intersecção desse segundo cone com o horizonte corresponde à trajetória da sombra ao longo do dia. Como o horizonte intersecta os dois cones, a trajetória da sombra corresponde a uma hipérbole.\n\nO primeiro passo é determinar a posição do centro da hipérbole, que é equidistante aos dois vértices. Os dois vértices estão em y = 0, então resta determinar as coordenadas em x. A posição do primeiro vértice no eixo x corresponde à menor sombra ao longo do dia:\n\ntan(zd,min) = v1/hCoqueiro\n\nv1 = hCoqueiro * tan(|δd| - |ϕ|)\n\nv1 = 15 * tan(23,45° - 8,05°)\n\nv1 = 4,13 m\n\nA posição do segundo vértice pode ser calculada de maneira similar. A diferença é que nesse caso, o cone tomado como base é aquele com o círculo de declinação oposto ao do Sol. Ou seja, a posição do segundo vértice corresponde à menor sombra que seria formada se o Sol estivesse no círculo de declinação oposto:\n\ntan(z1d,min) = -v2/hCoqueiro\n\nv2 = -hCoqueiro * tan(|δd| + |ϕ|)\n\nv2 = -15 * tan(23,45° + 8,05°)\n\nv2 = -9,19 m\n\nVale lembrar que o segundo vértice está do lado oposto do coqueiro, então sua coordenada em x é negativa.\n\nO ponto médio entre os dois vértices, que corresponde ao centro da hipérbole, é o seguinte:\n\nm = (v1 + v2)/2\n\nm = (4,13 - 9,19)/2\n\nm = -2,53 m\n\nO próximo passo é determinar o valor dos semieixos da hipérbole.\n\nO semieixo maior corresponde à distância entre o centro e qualquer um dos vértices:\n\na = v1 - m\n\na = 4,13 - (-2,53)\n\na = 6,66 m\n\nJá o semieixo menor pode ser determinado com base no coeficiente angular das assíntotas da hipérbole, que corresponde à tangente do suplemento do azimute do nascer do Sol. O azimute no pôr do Sol é o seguinte:\n\nAnascer = arccos(sin(δd)/cos(ϕ))\n\nAnascer = arccos(sin(-23,45°)/cos(-8,05°))\n\nAnascer = 113,70°\n\nDessa forma, o semieixo menor é o seguinte:\n\ntan(180° - Anascer) = b/a\n\nb = a * tan(180° - Anascer)\n\nb = 6,66 * tan(180° - 113,70°)\n\nb = 15,17 m\n\nDessa forma, a equação da sombra é a seguinte:\n\n(x + 2,53)²/44,4 - y²/230 = 1\n\nNote que apenas uma das metades da hipérbole forma a sombra, então a equação da sombra é restrita a x > 0.\n\nMétodo 2:\n\nTambém é possível determinar a equação da sombra de uma maneira um pouco mais trabalhosa utilizando trigonometria esférica. Para isso, é possível partir da seguinte equação para conversão de coordenadas:\n\nsen(δ) = sen(a)sen(ϕ) + cosp(a)cosp(ϕ)cosp(A)\n\nNessa equação, os únicos ângulos que não são constantes no contexto de Juventino são a (a altura do Sol em relação ao horizonte) e A (o azimute do Sol). É possível utilizar o seguinte diagrama para reescrever os termos na expressão que contêm esses ângulos:\n\n![Figura 3 (Página 12)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l1ga_q04_fig3.png)\n\nNesse diagrama, s corresponde ao tamanho da sombra em um determinado instante, de modo que a expressão s = hcoqueiro/tan(a) é válida.\n\nUma expressão alternativa para s, que pode ser obtida por meio do Teorema de Pitágoras, é a seguinte: s = sqrt(x² + y²). Combinando as duas expressões, é possível obter a seguinte relação:\n\ntan(a) = hcoqueiro/sqrt(x² + y²)\n\nPortanto, as expressões para o seno e para o cosseno de a são as seguintes:\n\nsen(a) = hcoqueiro/(sqrt(x² + y²) + h2coqueiro)\n\ncosp(a) = sqrt(x² + y²)/(sqrt(x² + y²) + h2coqueiro)\n\nQuando o Sol está a leste do meridiano local, o ângulo θ corresponde a 180° - A. Quando o Sol está a oeste do meridiano local, esse ângulo corresponde a A - 180°. Vale notar que em ambos os casos, a expressão cosp(A) = -cosp(θ) é válida. Dessa forma, com base no diagrama, é possível obter a seguinte expressão:\n\ncosp(A) = -sqrt(x² + y²)/(x)\n\nCombinando as equações obtidas até agora:\n\nsen(δ) = [hcoqueiro/(sqrt(x² + y²) + h2coque 15,0)] * sen(ϕ) - [x/sqrt(x² + y²) + h2coqueiro] * cosp(ϕ)\n\nPara evitar que a expressão fique muito grande, é conveniente substituir as variáveis por valores numéricos nessa etapa:\n\na/(x² + y² + 225) = 5,28 + 2.49x\n\nx² + y² + 225 = 27,86 + 26,27x + 6,19x²\n\n5,19x² + 26,27x - y² = 198,73\n\n(x + 2,53)²/44,7 - y²/232 = 1\n\n![Figura 1 (Página 9)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l1ga_q04_fig1.png)\n\n![Figura 2 (Página 11)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l1ga_q04_fig2.png)",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

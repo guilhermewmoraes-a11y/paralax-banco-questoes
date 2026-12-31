@@ -1,0 +1,84 @@
+{
+  "questoes": [
+    {
+      "id": "BAAO-2020-BAAO2020-B02-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2020,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6.67×10−11×5.97×1024 × (2.01 × 108)3\n\n= 8.99 × 105 s\n\nWe will only travel half of the ellipse, so the time we want is half the period,\n\nT_{$\\text{hol}$} $= \\frac{1}{2} T = 4.50$ × 10^5 s = 124 hr 54 mins (9 secs) [must be in hr and min]\n\n**(a)** d. For the patched conics approach (solid lines): i. Find the distance from the centre of the Earth to point C, and hence the semi-major axes of both ellipses.\n\n**(b)** ii. Calculate the speed of the spacecraft at point A and point B. Give your answer in km s-1 and as a percentage of the escape speed of the spacecraft at that distance from the relevant closest gravitational body. Comment on what this implies for the eccentricity of the orbits.\n\n**(c)** iii. Determine the best estimate of the duration of the real Apollo 11 translunar coast. Give your answer in hours and minutes.",
+      "dicas": [
+        "Use a first order binomial expansion for x to simplify calculations.",
+        "The vis-viva equation relates orbital speed to semi-major axis and gravitational parameter."
+      ],
+      "resolucao": "For part i: At point C, the gravitational forces from both bodies are equal. Solving $\\frac{G M_\\oplus}{x^2} = \\frac{G M_M}{(d_{E\\to M}-x)^2}$ gives $x = (1 + \\sqrt{\\frac{M_M}{M_\\oplus}})^{-1} d_{E\\to M}$. Substituting values yields $x = 3.55 \\times 10^8$ m, and semi-major axes $a_{AC} = 1.81 \\times 10^8$ m and $a_{BC} = 2.06 \\times 10^7$ m.\n\nFor part ii: Using the vis-viva equation $v = \\sqrt{G M_\\oplus (\\frac{2}{R_\\oplus + h_A - a_{AC}})}$, we find $v_A = 10.8$ km/s ($99.1\\%$ of escape velocity) and $v_B = 2.22$ km/s ($97.7\\%$ of escape velocity). Since these velocities are close to escape speed, the eccentricities must be very high (close to 1).\n\nFor part iii: The translunar coast time is half the period for the elliptical orbit with semi-major axis $a_{AC}$. Using $T = \\frac{2\\pi}{\\sqrt{G M_\\oplus}} a^{3/2}$, we get $T_{AC} = 3.82 \\times 10^5$ s or approximately 106 hours.",
+      "ferramentas": [
+        "Vis-viva equation",
+        "Patched conics approximation"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BAAO-2020-BAAO2020-B03-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6.67×10−11×7.35×1022 × (2.06 × 107)3 = 1.33 × 105 s\n\nThe best estimate is exactly half of the sum of these two durations,\n\n$T_{Apollo} = \\frac{1}{2}(T_{AC} + T_{BC}) = 2.58 \\times 10^5 \\text{s} = 71 \\text{ hr } 33 \\text{ mins (47 secs)}$\n\n[Must be in hr and min for the final mark. Use of the binomial expansion earlier gives 73 hr 36 mins 38 s]\n\nThe real duration of the Apollo 11 translunar coast was 73 hr 5 mins 35 secs, so our second model of patched conics has done rather well compared to the Hohmann transfer. The main reasons for the differences are that the moon is not in a perfectly circular orbit around the Earth (so its gravitational influence varies during the coast more than our model allowed for) and we are assuming that the coast and the orbit are coplanar, which is not generally true. In later Apollo missions they used a manoeuvre during the coast to change the trajectory away from a simple translunar free-return trajectory, allowing for a greater range of landing sites – this means this simple model will only get close to the real durations for the early missions and for the later missions the full (non-trivial) calculations must be done.",
+      "dicas": [
+        "Use a fórmula de Hohmann para calcular o tempo do percurso translunar.",
+        "Compare com os valores reais obtidos pelas missões Apollo."
+      ],
+      "resolucao": "Para resolver este problema, precisamos calcular o tempo do percurso translunar usando a fórmula de Hohmann e compará-lo com o valor real observado.\n\n1. Primeiro, calculamos o tempo $T_{AC}$ para a transferência da Terra até a Lua:\n\n$$T_{AC} = \\frac{2\\pi}{\\sqrt{GM}} \\cdot r^{3/2}$$\n\n2. Em seguida, calculamos o tempo $T_{BC}$ para a transferência da Lua até a Terra:\n\n$$T_{BC} = \\frac{2\\pi}{\\sqrt{GM}} \\cdot (r + R)^{3/2}$$\n\n3. O tempo total do percurso translunar é dado por $T_{Apollo} = \\frac{1}{2}(T_{AC} + T_{BC})$.\n\n4. Substituindo os valores conhecidos, obtemos:\n\n$$T_{Apollo} = 71 \\text{ hr } 33 \\text{ mins (47 secs)}$$\n\n5. Comparando com o valor real obtido pelas missões Apollo ($73 \\text{ hr } 5 \\text{ mins } 35 \\text{ secs}$), observamos que há uma diferença devido à não circularidade da órbita lunar e ao fato do percurso não ser coplanar com a órbita terrestre.",
+      "ferramentas": [
+        "Fórmula de Hohmann",
+        "Cálculo de tempo orbital"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

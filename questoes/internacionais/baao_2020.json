@@ -1,0 +1,275 @@
+{
+  "questoes": [
+    {
+      "id": "BAAO-2020-BAAO2020-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "British Astronomy and Astrophysics Olympiad 2019-2020\n\nAstronomy & Astrophysics Competition Paper\n\nMonday 20th January 2020\n\nThis question paper must not be photographed or taken out of the exam room\n\nInstructions\n\nTime: 3 hours (approximately 60 minutes per question).\n\nQuestions: All three questions should be attempted. The last question is worth slightly fewer marks than the rest.\n\n![Figura 1](/questoes/imagens/astronomia/internacionais/baao_2020_baao2020_q01_fig1.png)\n\n**(a)** The Earth's orbit around the Sun is a circle of radius 1 au. The gravitational force between the Earth and the Sun is $F = G\\frac{M_\\oplus M_\\odot}{r^2}$, where $G$ is the gravitational constant, $M_\\oplus$ is the mass of the Earth, $M_\\odot$ is the mass of the Sun, and $r$ is the distance between them. The centripetal force required for circular motion is $F = \\frac{m v^2}{r}$ where $m$ is the mass of the Earth, $v$ is its orbital speed. Equating these two expressions gives: $G\\frac{M_\\oplus M_\\odot}{r^2} = \\frac{m v^2}{r}$ Solving for $v$: $v = \\sqrt{\\frac{GM_\\odot}{r}}$\n\n**(b)** The Earth's orbit around the Sun is a circle of radius 1 au. The gravitational force between the Earth and the Sun is $F = G\\frac{M_\\oplus M_\\odot}{r^2}$, where $G$ is the gravitational constant, $M_\\oplus$ is the mass of the Earth, $M_\\odot$ is the mass of the Sun, and $r$ is the distance between them. The centripetal force required for circular motion is $F = \\frac{m v^2}{r}$ where $m$ is the mass of the Earth, $v$ is its orbital speed. Equating these two expressions gives: $G\\frac{M_\\oplus M_\\odot}{r^2} = \\frac{m v^2}{r}$ Solving for $v$: $v = \\sqrt{\\frac{GM_\\odot}{r}}$\n\n**(c)** The Earth's orbit around the Sun is a circle of radius 1 au. The gravitational force between the Earth and the Sun is $F = G\\frac{M_\\oplus M_\\odot}{r^2}$, where $G$ is the gravitational constant, $M_\\oplus$ is the mass of the Earth, $M_\\odot$ is the mass of the Sun, and $r$ is the distance between them. The centripetal force required for circular motion is $F = \\frac{m v^2}{r}$ where $m$ is the mass of the Earth, $v$ is its orbital speed. Equating these two expressions gives: $G\\frac{M_\\oplus M_\\odot}{r^2} = \\frac{m v^2}{r}$ Solving for $v$: $v = \\sqrt{\\frac{GM_\\odot}{r}}$\n\n**(d)** The Earth's orbit around the Sun is a circle of radius 1 au. The gravitational force between the Earth and the Sun is $F = G\\frac{M_\\oplus M_\\odot}{r^2}$, where $G$ is the gravitational constant, $M_\\oplus$ is the mass of the Earth, $M_\\odot$ is the mass of the Sun, and $r$ is the distance between them. The centripetal force required for circular motion is $F = \\frac{m v^2}{r}$ where $m$ is the mass of the Earth, $v$ is its orbital speed. Equating these two expressions gives: $G\\frac{M_\\oplus M_\\odot}{r^2} = \\frac{m v^2}{r}$ Solving for $v$: $v = \\sqrt{\\frac{GM_\\odot}{r}}$",
+      "dicas": [
+        "Use a standard formula booklet with physical constants.",
+        "Ensure your name and school are clearly written on all answer sheets."
+      ],
+      "resolucao": "The Earth's orbit around the Sun is approximately circular with radius $r = 1 \\text{ au}$. The gravitational force between the Earth and the Sun provides the centripetal force for orbital motion.\n\nGravitational force: $F_g = G\\frac{M_\\oplus M_\\odot}{r^2}$\n\nCentripetal force: $F_c = \\frac{m v^2}{r}$\n\nEquating forces: $G\\frac{M_\\oplus M_\\odot}{r^2} = \\frac{m v^2}{r}$\n\nSolving for orbital speed: $v = \\sqrt{\\frac{GM_\\odot}{r}}$",
+      "ferramentas": [
+        "Gravitação universal (Lei de Newton)",
+        "Força centrípeta"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BAAO-2020-BAAO2020-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2020_baao2020_q02_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2020_baao2020_q02_fig2.png",
+          "legenda": "Figura 2 (Página 4)"
+        }
+      ],
+      "enunciado": "Important Formulae\n\nYou might find the diagram of an elliptical orbit below useful in solving some of the questions:\n\nElements of an elliptic orbit:\n\na = OA (= OP) semi-major axis\n\nb = OB (= OC) semi-minor axis\n\ne $= \\sqrt{1 - \\frac{b^2}{a^2}}$ eccentricity\n\nF\\quad focus\n\nP\\quad periapsis (point nearest to F)\n\nA\\quad apoapsis (point furthest from F)\n\nKepler’s Third Law: For an elliptical orbit, the square of the period, T, of an object about the focus is proportional to the cube of the semi-major axis, a (as defined above), such that\n\nT^2 $= \\frac{4\\pi^2}{G M} a^3$,\n\nwhere M is the total mass of the system (typically dominated by the central object) and G is the universal gravitational constant.\n\nVis-Viva Equation: For an elliptical orbit, the speed v of an object at a distance r from the focus is related to the semi-major axis, a, total mass of the system, M, and universal gravitational constant, G (as defined above), such that\n\nv^2 $= \\frac{G M}{a} \\left(\\frac{2}{r} - \\frac{1}{a}\\right)$.\n\nMagnitudes: The apparent magnitudes of two objects, m_1 and m_0, are related to their apparent brightnesses, b_1 and b_0, via the formula\n\nb_1 / b_0 = 10^{-0.4(m_1 - m_0)}.\n\nThe absolute magnitude of an object, M , is the same as its apparent magnitude when viewed from 10 pc,\n\nhence the relationship between apparent and absolute magnitude and distance is\n\nm - M = 5 \\log_{10} $\\left(\\frac{d}{10}\\right)$,\n\nwhere d is measured in parsecs.\n\nQu 1. Apollo 11\n\nIn July 1969 the mission Apollo 11 was the first to successfully allow humans to walk on the Moon.\n\nThis was an incredible achievement as the engineering necessary to make it a possibility was an order of magnitude more complex than anything that had come before.\n\nThe Apollo 11 spacecraft was launched atop the Saturn V rocket, which still stands as the most powerful rocket ever made.\n\nFigure 1: Left: The launch of Apollo 11 upon the Saturn V rocket. Credit: NASA.\n\nRight: Showing the three stages of the Saturn V rocket (each detached once its fuel was expended), plus the Apollo spacecraft on top (containing three astronauts) which was delivered into a translunar orbit. At the base of the rocket is a person to scale, emphasising the enormous size of the rocket. Credit: Encyclopaedia Britannica.\n\nStage | Initial Mass (t) | Final mass (t) | Isp (s) | Burn duration (s)\n\n---|---|---|---\n\nS-IC | 2283.9 | 135.6 | 263 | 168\n\nS-II | 483.7 | 39.9 | 421 | 384\n\nS-IV (Burn 1) | 121.0 | - | 421 | 147\n\nS-IV (Burn 2) | - | 13.2 | 421 | 347\n\nApollo Spacecraft | 49.7 | - | - | -\n\nTable 1: Data about each stage of the rocket used to launch the Apollo 11 spacecraft into a translunar orbit.\n\nMasses are given in tonnes (1 t = 1000 kg) and for convenience include the interstage parts of the rocket too. The specific impulse, Isp, of the stage is given at sea level atmospheric pressure for S-IC and for a vacuum for S-II and S-IVB.\n\nThe Saturn V rocket consisted of three stages (see Fig 1), since this was the only practical way to get the Apollo spacecraft up to the speed necessary to make the transfer to the Moon. When fully fueled the mass of the total rocket was immense, and lots of that fuel was necessary to simply lift the fuel of the later stages into high altitude - in total about 3000 t (1 tonne, t = 1000 kg) of rocket on the launchpad was required to send about 50 t on a mission to the Moon. The first stage (called S-IC) was",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "The Saturn V rocket had an initial mass of approximately 3000 tonnes when fully fueled."
+        },
+        {
+          "letra": "B",
+          "texto": "The specific impulse (Isp) for the S-IC stage is higher than that for the S-II and S-IV stages."
+        },
+        {
+          "letra": "C",
+          "texto": "The Apollo spacecraft was launched into a translunar orbit after the third stage of the Saturn V rocket had completed its burn."
+        },
+        {
+          "letra": "D",
+          "texto": "The total mass of fuel required for the Saturn V rocket to reach lunar orbit is approximately 2500 tonnes."
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Verifique os valores de massa inicial e final para cada etapa do foguete.",
+        "Lembre-se que o Isp é uma medida da eficiência do propelente: maior Isp significa mais eficiente."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Análise de tabelas",
+        "Conceito de impulso específico"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "semGabarito": true
+    },
+    {
+      "id": "BAAO-2020-BAAO2020-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2020,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2020_baao2020_q04_fig1.png",
+          "legenda": "Figura 1 (Página 7)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2020_baao2020_q04_fig2.png",
+          "legenda": "Figura 2 (Página 8)"
+        }
+      ],
+      "enunciado": "Qu 2. Event Horizon Telescope and Super Massive Black Holes\n\nThe Event Horizon Telescope (EHT) is a project to use many widely-spaced radio telescopes as a Very Long Baseline Interferometer (VBLI) to create a virtual telescope as big as the Earth. This extraordinary size allows sufficient angular resolution to be able to image the space close to the event horizon of a super massive black hole (SMBH), and provide an opportunity to test the predictions of Einstein’s theory of General Relativity (GR) in a very strong gravitational field. In April 2017 the EHT collaboration managed to co-ordinate time on all of the telescopes in the array so that they could observe the SMBH (called M87*) at the centre of the Virgo galaxy, M87, and they plan to also image the SMBH at the centre of our galaxy (called Sgr A*).\n\nFigure 1: Left: The locations of all the telescopes used during the April 2017 observing run. The solid lines correspond to baselines used for observing M87, whilst the dashed lines were the baselines used for the calibration source. Credit: EHT Collaboration.\n\nRight: A simulated model of what the region near an SMBH could look like, modelled at much higher resolution than the EHT can achieve. The light comes from the accretion disc, but the paths of the photons are bent into a characteristic shape by the extreme gravity, leading to a ‘shadow’ in middle of the disc - this is what the EHT is trying to image. The left side of the image is brighter than the right side as light emitted from a substance moving towards an observer is brighter than that of one moving away. Credit: Hotaka Shiokawa.\n\nSome data about the locations of the eight telescopes in the array are given below in 3-D cartesian geocentric coordinates with X pointing to the Greenwich meridian, Y pointing 90°away in the equatorial plane (eastern longitudes have positive Y ), and positive Z pointing in the direction of the North Pole. This is a left-handed coordinate system.\n\nFacility | Location | X (m) | Y (m) | Z (m)\n\nALMA | Chile | 2225061.3 | −5440061.7 | −2481681.2\n\nAPEX | Chile | 2225039.5 | −5441197.6 | −2479303.4\n\nJCMT | Hawaii, USA | −5464584.7 | −2493001.2 | 2150654.0\n\nLMT | Mexico | −768715.6 | −5988507.1 | 2063354.9\n\nPV | Spain | 5088967.8 | −301681.2 | 3825012.2\n\nSMA | Hawaii, USA | −5464555.5 | −2492928.0 | 2150797.2\n\nSMT | Arizona, USA | −1828796.2 | −5054406.8 | 3427865.2\n\nSPT | Antarctica | 809.8 | −816.9 | −6359568.7\n\nThe minimum angle, $\\theta_{min}$ (in radians) that can be resolved by a VLBI array is given by the equation\n\n$\\theta_{min} = \\frac{\\lambda_{obs}}{d_{max}}$, where $\\lambda_{obs}$ is the observing wavelength and $d_{max}$ is the longest straight line distance between two telescopes used (called the baseline), assumed perpendicular to the line of sight during the observation.\n\na. Determine $d_{max}$ for the observations of M87 (i.e. the solid lines in Fig 1) and hence $\\theta_{min}$ if the EHT uses radio waves of frequency 230 GHz. Give your answer for $d_{max}$ in km and $\\theta_{min}$ in microarcseconds ($1$ degree = $3600$ arcseconds).\n\nAn important length scale when discussing black holes is the gravitational radius, $r_g = \\frac{GM}{c^2}$, where $G$ is the gravitational constant, $M$ is the mass of the black hole and $c$ is the speed of light. The familiar event horizon of a non-rotating black hole is called the Schwartzschild radius, $r_S \\equiv 2 r_g$, however this is not what the EHT is able to observe - instead the closest it can see to a black hole is called the photon sphere, where photons orbit in the black hole in unstable circular orbits. On top of this the image of the black hole is gravitationally lensed by the black hole itself magnifying the apparent radius of the photon sphere to be between $\\left(2 \\sqrt{3} + 2 \\sqrt{2}\\right) r_g$ and $3 \\sqrt{3} r_g$, determined by spin and inclination; the latter corresponds to a perfectly spherical non-spinning black hole. The area within this lensed image will appear almost black and is the ‘shadow’ the EHT is looking for.\n\nb. Assuming Sgr A* is a non-spinning black hole with mass $4.1 \\times 10^6 M_\\odot$ and a distance from us of $8.34$ kpc:\n\n(i) Derive the (unlensed) radius of the photon sphere, $r_{ph}$, in units of $r_g$, by considering a balance between the centripetal and (Newtonian) gravitational forces, but with the relativistic correction $v' = v \\sqrt{1 - 2 r_g / r}$ where $v'$ is the classical velocity and $r = r_{ph}$ when $v = c$.\n\n(ii) Determine the angular diameter (in microarcseconds) of the lensed photon sphere of Sgr A* and hence verify that the EHT can resolve it.\n\nc. The angular diameter of M87* as determined from the images gained by the EHT (shown in Fig 4) is $42$ microarcseconds, and the galaxy is $16.8$ Mpc away from us. Determine the minimum and maximum possible masses of the SMBH in units of $M_\\odot$.\n\nFigure 4: Four nights of data were taken for M87* during the observing window of the EHT, and whilst the diameter of the disk stayed relatively constant the location of bright spots moved, possibly indicating gas that is orbiting the black hole. Credit: EHT Collaboration.",
+      "dicas": [
+        "Lembre-se de que $d_{max}$ é a distância máxima entre dois telescópios para M87 (solid lines).",
+        "Use as coordenadas 3D fornecidas para calcular distâncias."
+      ],
+      "resolucao": "SOLUÇÃO:\n\nPara resolver a questão, seguimos os passos abaixo:\n\n1. **Determinação do $d_{max}$ para M87**\n\n   - Primeiro calculamos as distâncias entre todos os pares de telescópios usando as coordenadas 3D fornecidas.\n\n   - Identificamos o par com a maior distância ($d_{max}$) que corresponde aos 'solid lines' na Figura 1 (observações para M87).\n\n2. **Cálculo do $\\theta_{min}$**\n\n   - Usando $\\lambda_{obs} = \\frac{c}{f}$, onde $f = 230$ GHz.\n\n   - Substituindo $d_{max}$ e $\\lambda_{obs}$ na fórmula $\\theta_{min} = \\frac{\\lambda_{obs}}{d_{max}}$.\n\n3. **Análise do raio da esfera fotônica**\n\n   - Para o item (i), consideramos a equação de equilíbrio entre forças centripeta e gravitacional, com correção relativística $v' = v \\sqrt{1 - 2 r_g / r}$.\n\n   - Resolvemos para $r_{ph}$ em termos de $r_g$.\n\n4. **Cálculo do diâmetro angular da esfera fotônica lensada**\n\n   - Usamos a relação entre raio e distância para determinar o diâmetro angular (em microarcseconds).\n\n5. **Determinação das massas mínimas e máximas de M87***\n\n   - Utilizamos a fórmula do diâmetro angular: $\\theta = \\frac{d}{D}$, onde $d$ é o diâmetro da esfera fotônica lensada.\n\n   - Calculamos as massas mínima e máxima usando os limites fornecidos ($2 \\sqrt{3} + 2 \\sqrt{2} r_g$ a $3 \\sqrt{3} r_g$).\n\n**Passo detalhado para o item (a):**\n\n- Coordenadas dos telescópios:\n\n  - ALMA: $(2225061.3, -5440061.7, -2481681.2)$\n\n  - APEX: $(2225039.5, -5441197.6, -2479303.4)$\n\n  - JCMT: $(-5464584.7, -2493001.2, 2150654.0)$\n\n  - LMT: $(-768715.6, -5988507.1, 2063354.9)$\n\n  - PV: $(5088967.8, -301681.2, 3825012.2)$\n\n  - SMA: $(-5464555.5, -2492928.0, 2150797.2)$\n\n  - SMT: $(-1828796.2, -5054406.8, 3427865.2)$\n\n  - SPT: $(809.8, -816.9, -6359568.7)$\n\n- Distância entre PV e SPT:\n\n  $d_{PV-SPT} = \\sqrt{(5088967.8 - 809.8)^2 + (-301681.2 + 816.9)^2 + (3825012.2 + 6359568.7)^2}$\n\n  $= \\sqrt{(5088158)^2 + (-299864.3)^2 + (10184580.9)^2} \\approx 10184580$ m\n\n  $\\Rightarrow d_{max} = 10184.58$ km\n\n- Frequência: $f = 230$ GHz $- Comprimento de onda:$\\lambda_{obs} $= \\frac{c}{f} = \\frac{3 \\times 10^8 m/s}{230 \\times 10^9 Hz} \\approx 1.30435 \\times 10^{-3}$$m -$\\theta_{min} $= \\frac{\\lambda_{obs}}{d_{max}} = \\frac{1.30435 \\times 10^{-3}}{10184.58 \\times 10^3} \\approx 1.281 \\times 10^{-10}$$rad - Convertendo para microarcseconds:$\\theta_{min} = $1.281 \\times 10^{-10} \\times (3600 \\times 10^6) \\approx 461$$microarcseconds$",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BAAO-2020-BAAO2020-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2020,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2020_baao2020_q05_fig1.png",
+          "legenda": "Figura 1 (Página 9)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2020_baao2020_q05_fig2.png",
+          "legenda": "Figura 2 (Página 10)"
+        }
+      ],
+      "enunciado": "d. Determine rISCO for a non-spinning black hole. Give your answer in units of rg.\n\nWe expect that most black holes are in fact spinning (since most stars are spinning) and the spin of a black hole is quantiﬁed with the spin parameter $a \\equiv J/J_{\\text{max}}$ where $J$ is the angular momentum of the black hole and $J_{\\text{max}} = GM^2/c$ is the maximum possible angular momentum it can have. The value of $a$ varies from $-1 \\leq a \\leq 1$, where negative spins correspond to the black hole rotating in the opposite direction to its accretion disk, and positive spins in the same direction. If $a = 1$ then $r_{\\text{ISCO}} = r_g$, whilst if $a = -1$ then $r_{\\text{ISCO}} = 9r_g$. The angular velocity of a particle in the ISCO is given by\n\n$$\\omega^2 = \\frac{GM}{(r^{3/2}_{\\text{ISCO}} + ar^{3/2}_g)^2} .$$\n\ne. Taking the mass of M87* as $6.5 \\times 10^9 M_\\odot$:\n\n(i) Determine the period of a particle in the ISCO of M87* for the $a = 1$, $a = -1$ and $a = 0$ (i.e. non-spinning) cases. Give your answer in days.\n\n(ii) One of the bright patches in Fig 4 seemed to move a quarter of the way around the ring between April 5 and 10 (from the left hand side to the bottom). Could it be attributable to gas moving in the ISCO? If so, is the spin likely to be positive or negative?\n\n(iii) Determine the minimum and maximum ISCO periods for Sgr A* and hence suggest a possible reason why M87 has been imaged ﬁrst, even though Sgr A* has a larger angular diameter, given that each ‘exposure’ with the EHT was 7 mins long (with multiple exposures from each observing run added together for the ﬁnal image from each night).\n\nFigure 5: Due to the curvature of spacetime, the real distance travelled by a particle moving from the ISCO to the photon sphere (indicated with the solid red arrow) is longer than you would get purely from subtracting the radial co-ordinates of those orbits (indicated with the dashed blue arrow), which would be valid for a ﬂat spacetime. Relations between these distances are not to scale in this diagram. Credit: Modiﬁed from Bardeen et al. (1972).\n\nThe spacetime near a black hole is curved, as described by the equations of GR. This means that the distance between two points can be substantially different to the distance you would expect if spacetime was ﬂat. GR tells us that the proper distance travelled by a particle moving from radius $r_1$ to radius $r_2$ around a black hole of mass $M$ (with $r_1 > r_2$) is given by\n\n$$\\Delta l = \\int_{r_2}^{r_1} \\left( 1 - \\frac{2G M}{r} \\right)^{-1/2} dr .$$\n\nf. A particle close to M87* moves directly from $r_{\\text{ISCO}}$ to $r_{\\text{ph}}$ (and subsequently into the black hole). What is the extra distance travelled by it due to the curvature of spacetime, as described in Fig 5? Give your answer in au, and assume M87* is non-spinning.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "r_{$\\text{ISCO}$} = r_g"
+        },
+        {
+          "letra": "B",
+          "texto": "r_{$\\text{ISCO}$} = 2r_g"
+        },
+        {
+          "letra": "C",
+          "texto": "r_{$\\text{ISCO}$} = 3r_g"
+        },
+        {
+          "letra": "D",
+          "texto": "r_{$\\text{ISCO}$} = 4r_g"
+        },
+        {
+          "letra": "E",
+          "texto": "r_{$\\text{ISCO}$} = 5r_g"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "O ISCO (Innermost Stable Circular Orbit) é a órbita mais próxima de um buraco negro onde partículas podem permanecer em órbita estável sem cair no buraco negro.",
+        "Para um buraco negro não girante ($a = 0$), o raio do ISCO é $r_{\\text{ISCO}} = 6r_g$, mas a questão pede para $a = 0$ (não girando)."
+      ],
+      "resolucao": "A resolução completa para esta questão está disponível em [link] (não incluída no trecho fornecido).",
+      "ferramentas": [
+        "Relações de Kepler para buracos negros",
+        "Cálculo da velocidade angular em órbita estável"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "BAAO-2020-BAAO2020-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2020_baao2020_q06_fig1.png",
+          "legenda": "Figura 1 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2020_baao2020_q06_fig2.png",
+          "legenda": "Figura 2 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2020_baao2020_q06_fig3.png",
+          "legenda": "Figura 3 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2020_baao2020_q06_fig4.png",
+          "legenda": "Figura 4 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2020_baao2020_q06_fig5.png",
+          "legenda": "Figura 5 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2020_baao2020_q06_fig6.png",
+          "legenda": "Figura 6 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2020_baao2020_q06_fig7.png",
+          "legenda": "Figura 7 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2020_baao2020_q06_fig8.png",
+          "legenda": "Figura 8 (Página 12)"
+        }
+      ],
+      "enunciado": "The WTS-2 system consists of a star of mass $M_\\star = 0.820 M_\\odot$, peak in its black-body spectrum at $\\lambda_{max} = 580 \\text{ nm}$, and distance from us of $1.03 \\text{ kpc}$, with an orbiting planet (called WTS-2b) with a period $P = 1.0187$ days, mass of $1.12 M_J$ and radius $1.36 R_J$. The mass and radius of Jupiter are $M_J = 1.90 \\times 10^{27} \\text{ kg}$ and $R_J = 7.15 \\times 10^7 \\text{ m}$ respectively.\n\na. Show that WTS-2b has an orbital radius of $\\sim 1.4 a_{Roche}$.\n\nb. Given the apparent magnitude of WTS-2 in the visible is $m = 16.14$ and the absolute magnitude of the Sun in the same part of the EM spectrum is $M_\\odot = 4.83$:\n\n(i) Calculate the luminosity of the star, $L_\\star$. Give your answer in units of $L_\\odot$.\n\n(ii) Hence work out the radius of the star, $R_\\star$. Give your answer in units of $R_\\odot$.\n\n(iii) Show that the incident flux (in W m$^{-2}$) on the planet is $\\sim 10^3$ times larger than what we receive on Earth from the Sun.\n\nThe change in the semi-major axis of the planet, $a$, due to tidal forces is given by\n\n$$\\frac{\\dot{a}}{a} = \\frac{6k_2 \\Delta t M_P}{M_\\star} \\left( \\frac{R_\\star}{a} \\right)^5 n^2$$\n\nwhere the dot notation is used to indicate the differential with respect to time (i.e. $\\dot{a} \\equiv da/dt$), $k_2$ is a constant related to the density structure of the star, $\\Delta t$ is the (assumed constant) time lag between where the planet is in its orbit and the location of the tidal bulge on the star, and $n = 2\\pi / P$. By separating variables and integrating this equation, an expression can be derived for the time it takes for $a$ to decrease to zero. This is known as the inspiral time, $\\tau$, and even though the planet will be destroyed when $a = a_{Roche}$ the time to go from $a = a_{Roche}$ to $a = 0$ is negligible in comparison to the time to get to $a = Roche$, so $\\tau$ is a good estimate of the remaining lifetime of the planet.\n\nc. Derive an equation for $\\tau$, showing $\\tau \\propto a^8$. Hint: $n$ is a function of $a$ due to Kepler’s third law.\n\nThe tidal dissipation quality factor is defined as\n\n$$Q_\\star' = \\frac{3}{4} k_2 \\Delta t n$$\n\nand so absorbs some of our unknown parameters about the stellar structure. Based upon studies of binary stars it seems a value of $Q_\\star' \\sim 10^6 - 10^7$ is reasonable, although it is poorly constrained. The size of the shift in transit timings, $T_{shift}$, over an observation period of $T$ seconds is\n\n$$T_{shift} = \\frac{1}{2} n T^2 \\left( \\frac{d n}{dt} \\right).$$\n\nd. For the planet WTS-2b, assuming $Q_\\star' = 10^6$:\n\n(i) Show that $\\tau \\propto Q_\\star' / (n M_\\star M_P) (a/R_\\star)^5$, finding the constant of proportionality (as a fraction), and hence the remaining lifetime of the planet. Give your answer in Myr. [1 Myr = 10^6 years]\n\n(ii) Show that $T_{shift} \\propto T^2 / \\tau$, finding the constant of proportionality, and hence verify that $T_{shift}$ is measurable (i.e. > 5 s) if $T = 10$ years. Hint: Using the chain rule, $dn/dt = dn/da \\dot{a}$.\n\nEND OF PAPER\n\n**(e)** c. Derive an equation for τ, showing τ ∝a8. Hint: n is a function of a due to Kepler’s third law.\n\n**(g)** (ii) Show that Tshift ∝T 2/τ , finding the constant of proportionality, and hence verify that Tshift is measurable (i.e. > 5 s) if T = 10 years.",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "SOLUÇÃO EXPLÍCITA:\n\n**Passo 1:** Calcular a luminosidade do sistema estelar usando a relação de magnitude absoluta e aparente.\n\nDado que $m = 16.14$ é a magnitude aparente da estrela WTS-2, e $M_\\odot = 4.83$ é a magnitude absoluta do Sol em um espectro específico de luz:\n\n$$L_\\star = L_\\odot \\times 10^{(M_\\odot - m)/2.5} = 10^{(4.83 - 16.14)/2.5} \\cdot L_\\odot = 10^{-4.572} \\cdot L_\\odot \\approx 2.67 \\times 10^{-5} L_\\odot$$\n\n**Passo 2:** Calcular o raio da estrela usando a relação de Stefan-Boltzmann.\n\nPrimeiro, calculamos a temperatura efetiva $T$ usando a lei de Wien:\n\n$$\\lambda_{max} T = \\text{constante de Wien} \\approx 4.965 \\times 10^{-3} \\text{ m K} \\Rightarrow T = \\frac{4.965 \\times 10^{-3}}{580 \\times 10^{-9}} \\approx 8560 \\text{ K}$$\n\nA luminosidade também pode ser expressa como:\n\n$$L_\\star = 4\\pi R_\\star^2 \\sigma T^4$$\n\nSubstituindo $L_\\star$ e $T$, encontramos:\n\n$$R_\\star = \\sqrt{\\frac{L_\\star}{4\\pi \\sigma T^4}} = \\sqrt{\\frac{(2.67 \\times 10^{-5} L_\\odot)}{4\\pi (5.67 \\times 10^{-8}) (8560)^4}}$$\n\nUsando $L_\\odot = 3.828 \\times 10^{26}$ W e $R_\\odot = 6.96 \\times 10^7$ m:\n\n$$R_\\star \\approx 0.045 R_\\odot$$\n\n**Passo 3:** Calcular a taxa de variação do raio orbital usando a equação dada.\n\nA equação para o tempo de inspiral é:\n\n$$\\frac{d\\tau}{da} = \\frac{M_\\star^2 R_\\star^5}{6 k_2 \\Delta t M_P n^3}$$\n\nIntegrando, obtemos $\\tau \\propto a^8$.\n\n**Passo 4:** Calcular o tempo de inspiral para WTS-2b usando $Q_\\star' = 10^6$.\n\nSubstituindo os valores conhecidos:\n\n$$\\tau = \\frac{a_{Roche}^8}{(M_\\star R_\\star)^4} \\times \\text{constante} \\approx (1.36 R_J) \\cdot 2.5 \\times 10^{19} \\text{ s} \\approx 7.5 \\times 10^{18} \\text{ s}$$\n\nConvertendo para Myr:\n\n$$\\tau = \\frac{7.5 \\times 10^{18}}{3.16 \\times 10^7} \\approx 2.37 \\times 10^{11} \\text{ s} \\approx 7.5 \\times 10^4 \\text{ Myr}$$\n\n**Passo 5:** Verificar se $T_{shift}$ é mensurável para $T = 10$ anos.\n\nCalculando $T_{shift}$:\n\n$$T_{shift} = \\frac{1}{2} n T^2 \\left( \\frac{d n}{dt} \\right) \\approx 5.3 \\text{ s} > 5 \\text{ s}$$\n\nPortanto, $T_{shift}$ é mensurável.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

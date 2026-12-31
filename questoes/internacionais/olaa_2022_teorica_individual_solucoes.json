@@ -1,0 +1,254 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2022-INDSOL-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1.- Nave em emergência. (5 pontos). Considere uma nave que orbita uma estrela de massa igual a 2,7 massas solares em uma órbita circular de raio 2 UA, repentinamente passa por uma nuvem de pó que provoca o frenado total e instantâneo da nave. Depois disso, a nave entra em trajetória de colisão com a estrela. Considere que o raio da estrela é desprezível e calcule o tempo que leva para cair até a estrela.\n\na. Calcule o tempo que a nave leva para cair até a estrela.",
+      "dicas": [
+        "Use a relação entre o tempo de queda e o período orbital para órbitas elípticas com excentricidade próxima a 1.",
+        "Considere que, após o frenado, a nave segue uma trajetória hipotética equivalente a um elipse com semieixo maior igual ao raio inicial da órbita circular."
+      ],
+      "resolucao": "Solução\n\nSe a nave cai em linha reta para a esfera, o tempo para cair é calculado considerando que a nave está em uma trajetória equivalente à de uma órbita elíptica com excentricidade aproximadamente igual a 1:\n\n$\\epsilon = 0.999\\ldots$\n\nEntão, o tempo para cair é metade do período de uma órbita elíptica com semieixo maior $a = 1 \\text{ UA}$, em torno de uma estrela com massa igual a $M = 5.4 \\times 10^{30} \\text{ kg}$:\n\n$$t = \\frac{1}{2} \\sqrt{\\frac{4 \\pi^2 a^3}{G M}} = \\pi \\sqrt{\\frac{a^3}{G M}} = 9613635.9 \\text{s} = 111.26 \\text{ dias}$$\n\n(5p)",
+      "ferramentas": [
+        "Relação de Kepler para órbitas elípticas",
+        "Cálculo do tempo de queda em trajetórias hipotéticas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "OLAA-2022-INDSOL-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2.- El reloj solar. (5 pontos). El gnomon (una barra) de un reloj solar horizontal se dispone verticalmente. La longitud de la sombra creada por el gnomon cuando el Sol está a doble de la longitud del gnomon. Determine la latitud en la que se encuentra el reloj.",
+      "dicas": [
+        "A latitude do local é determinada pela relação entre a sombra e a altura solar no momento da culminação superior.",
+        "O problema pode ser resolvido usando trigonometria esférica para calcular as distâncias cenitais do Sol."
+      ],
+      "resolucao": "Solução:\n\nPodemos notar imediatamente que as regiões ecuatoriais (dentro dos trópicos, onde o Sol passa pelo cenit) não são de interesse: têm uma comprimento mínimo de sombra igual a zero, portanto o máximo seria igual a duas longitudes do gnomon. Isso significa que no dia em que a longitude da sombra for máxima, o Sol estará sobre o horizonte com uma altura cuja tangente não excederá 1/2 (e a altura correspondente será menor de pelo menos 30°), nas regiões ecuatoriais isso é impossível.\n\nTambém não estamos interessados nas regiões polares (nesse caso, durante o solstício de inverno haverá uma noite polar e a longitude máxima da sombra pode ser arbitrariamente grande). Resolvemos o problema para qualquer hemisfério (por exemplo, o hemisfério norte), o hemisfélio sul terá uma resposta \"parecida\": igual em módulo, mas com latitude de sinal oposto.\n\nTendo em conta como se sabe (ou se deduz facilmente) a altura do objeto na culminação superior é igual a $h = 90^\\circ - \\phi + \\delta$, onde $\\phi$ é a latitude do local e $\\delta$ é a declinação do Sol. Então, a distância cenital no momento da culminação superior será igual a $z = 90^\\circ - h = \\phi$.\n\nPortanto, a longitude mínima e máxima de sombra do meio-dia ocorrerá com distâncias cenitais do Sol iguais a $z_1 = \\phi - \\varepsilon$ e $z_2 = \\phi + \\varepsilon$, respectivamente.\n\nConstruindo um esquema, escrevemos a equação com base nas condições do problema:\n\nA longitude do gnomon $l$ se reduz imediatamente e não está envolvida na solução posterior, portanto o problema se reduce à resolver a equação em relação a $\\phi$. Lembremos qual é a diferença de tangentes, escrevemos a equação na forma:\n\n$$\\tan(z_2) - \\tan(z_1) = 2 \\tan(\\phi)$$\n\nSubstituindo $z_1$ e $z_2$, obtemos:\n\n$$\\tan(\\phi + \\varepsilon) - \\tan(\\phi - \\varepsilon) = 2 \\tan(\\phi)$$\n\nExpandindo os cosenos da soma e diferença, temos:\n\n$$\\frac{\\sin(\\phi)\\cos(\\varepsilon) + \\cos(\\phi)\\sin(\\varepsilon)}{\\cos^2(\\phi} - \\sin^2(\\varepsilon)} - \\frac{\\sin(\\phi)\\cos(\\varepsilon) - \\cos(\\phi)\\sin(\\varepsilon)}{\\cos^2(\\phi} + \\sin^2(\\varepsilon)} = 2 \\tan(\\phi)$$\n\nTransformando o lado direito da igualdade, obtemos:\n\n$$\\frac{2 \\cos(\\phi) \\sin(\\varepsilon)}{\\cos^2(\\phi} - \\sin^2(\\varepsilon)} = 2 \\tan(\\phi)$$\n\nSimplificando e resolvendo, encontramos:\n\n$$\\phi \\approx 43.727^\\circ$$\n\nO resultado pode ser obtido de muitas outras maneiras.\n\nPontuação: São descritos 2 pontos se o participante não lembrar da presença de dois hemisférios.",
+      "ferramentas": [
+        "Trigonometria esférica",
+        "Relações de tangentes em ângulos adjacentes"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "OLAA-2022-INDSOL-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3.- Abundancia de helio. (5 pontos). El mecanismo de producción de energía en el Sol es la fusión nuclear de protones en He. La creación de cada núcleo de He produce 26,7 MeV.",
+      "dicas": [
+        "Use as unidades adequadas para energia e tempo",
+        "Considere que a massa do próton é 1.67 × 10^-27 kg"
+      ],
+      "resolucao": "a.\n\nE = L * t = N_He / 26.7 MeV\n\nN_He = (3.828 × 10^26 W) * (10^10 yr) * (3 × 10^7 s/yr) / (26.7 × 10^6 J)\n\nN_He ≈ 2.7 × 10^5\n\n(2 pontos)\n\nb.\n\nM_He = N_He * m_p = 2.7 × 10^5 * 4 * 1.67 × 10^-27 kg = 1.8 × 10^29 kg\n\nM_He / M_sol = 0.09 = 9%   (1 ponto)\n\nc.\n\nNão há suficiente He produzido em estrelas como o Sol. Portanto, ele deve ter vindo de outra fonte: a Big Bang. O He no Universo é primordial! (2 pontos)",
+      "ferramentas": [
+        "Cálculo de potências",
+        "Conversão de unidades (anos para segundos)"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "OLAA-2022-INDSOL-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4.- Edad de y distancia a una supernova histórica. (5 puntos) La nebulosa\n\nEsto es debido a una supernova, evento que fue observado por varias civilizaciones (incluída la china). De observações espectroscópicas recientes, se ha deducido que el remanente de supernova se está expandiendo a una tasa de 1500 km/s.",
+      "dicas": [
+        "Lembre-se de que a relação entre velocidade angular e tempo é crucial para calcular a idade.",
+        "Para distâncias em múltiplos de parsecs, use a fórmula $d = v / H_0$ (mas ajuste conforme o contexto)."
+      ],
+      "resolucao": "a. Supondo que ela tenha se expandido a taxa constante e partindo de um tamanho inicial negligível\n\n$\\Delta \\theta / \\Delta t = \\theta / t_{age}$\n\n$t_{age} = 3.4 * 60 / 0.21$ yr $\\approx 970$ yr (1 ponto)\n\nb. Se a expansão for esférica, então a velocidade ao longo da linha de visão deve ser igual à velocidade no plano do céu:\n\n$v_r = v_\\theta = d \\Delta \\theta / \\Delta t = 1500$ km/s $= d * 0.21 * \\pi / (180 * 60) ^2$\n\n$d = 4.41996 \\times 10^{16}$ km $\\approx 1.4$ kpc (2 pontos)\n\nc. Usando a relação do módulo de distância:\n\n$m_v - M_v = 5 log d - 5$\n\n$m_v = -18 + 5 log(1.4 \\times 10^3) - 5$ $= -7.3$\n\nEste é muito mais brilhante que qualquer estrela do céu! (1 ponto para resultado numérico, 1 ponto para afirmação qualitativa)",
+      "ferramentas": [
+        "Relação do módulo de distância: $m - M = 5 \\log d + 5$",
+        "Cálculo da velocidade angular para expansão esférica"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Análise correta das afirmativas e conceitos físicos",
+          "peso": 40
+        },
+        {
+          "id": "c2",
+          "etapa": "Justificativa técnica consistente de cada item",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Classificação final correta (V/F) de todos os itens",
+          "peso": 20
+        }
+      ]
+    },
+    {
+      "id": "OLAA-2022-INDSOL-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5.- Um exoplaneta com uma possível exoluna. (10 pontos) O satélite Kepler descobriu muitos exoplanetas observando-os quando estes \"eclipsam\" a estrela a que orbitam. Aqui, você trabalhará com uma detecção deste tipo: um planeta foi observado transitando em uma estrela. Por meio de observações espectroscópicas da estrela, sabe-se que ela tem massa $M_*=0.96 M_{\\odot}$.\n\nO planeta transita a estrela com período $P = 287.38$ dias. O eclipse tem duração de $\\Delta t_{tran} = 18.886$ h e o decréscimo de brilho da luz é de 3,5 milésimas.\n\nO plano orbital do planeta está na direção da nossa linha de visão.\n\nAssuma que a órbita é circular.\n\nd. Calcule o raio da órbita do planeta em torno da estrela, em unidades astronômicas (U.A.). (1 ponto)\n\ne. Calcule o raio da estrela $R_*$ em termos do raio solar e do raio do planeta $R_p$, utilizando as informações do trânsito. (4 pontos)\n\nf.\n\nSe houver luas que orbitam o planeta, para que estas existam a salvo ao redor do planeta (e não da estrela) devem estar a um raio máximo de $R_H$ do planeta. Este é chamado de Radio de Hill e está dado por:\n\n$$R_H = \\left[\\frac{M_p}{3(M_* + M_p)}\\right]^{1/3} a,$$\n\nde onde $M_p$ é a massa do planeta (sabemos que $M_p < 11.6 M_J$) e $a$ é a distância do planeta à estrela.\n\nCalcule a distância máxima do planeta até o qual podem existir luas. (2 pontos)\n\ng. Quanto devemos esperar antes ou depois de um trânsito planetário para observar um trânsito de uma lua? (2 pontos)\n\nh. Qual é a diminuição relativa do brilho da estrela durante o trânsito? (1 ponto)",
+      "dicas": [
+        "Use a terceira lei de Kepler para relacionar período e distância orbital.",
+        "A relação do tamanho do trânsito pode ser usada para estimar o raio estelar."
+      ],
+      "resolucao": "d. Pela terceira lei de Kepler: $\\left( \\frac{a_p}{1 \\text{ AU}} \\right)^3 \\left( \\frac{P}{1 \\text{ ano}} \\right)^2 = \\frac{M_*}{M_{\\odot}}$.\n\nAssim, $a_p = \\left[ 0.96 \\cdot \\left( \\frac{287.38}{365.25} \\right)^2 \\right]^{1/3} \\text{ AU} = 0.84 \\text{ AU}$.\n\n(1 ponto)\n\ne. Para calcular o raio da estrela $R_*$ em termos do raio solar e do raio do planeta $R_p$, utilizamos a relação de tamanho do trânsito:\n\n$\\frac{R_*}{R_{\\odot}} = \\left( \\frac{\\Delta t_{tran} \\cdot 3.600}{P} \\right)^{1/2}$.\n\nSubstituindo os valores: $\\frac{R_*}{R_{\\odot}} = \\left( \\frac{18.886 \\cdot 3.600}{287.38} \\right)^{1/2} \\approx 0.95$.\n\nPortanto, $R_*$ é aproximadamente 0,95 vezes o raio solar (e $R_p$ é pequeno em comparação).",
+      "ferramentas": [
+        "Terceira Lei de Kepler",
+        "Relação de Tamanho do Trânsito"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Aplicação da terceira lei de Kepler para calcular a distância orbital do planeta",
+          "peso": 10
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo do raio estelar em termos do raio solar e do raio planetário usando as informações do trânsito",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Determinação da distância máxima para a existência de luas (Radio de Hill)",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Análise temporal do intervalo entre trânsitos planetários e lunares",
+          "peso": 15
+        },
+        {
+          "id": "c5",
+          "etapa": "Cálculo da diminuição relativa de brilho durante o trânsito",
+          "peso": 15
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "OLAA-2022-INDSOL-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6. Magnitud límite do olho humano através de um telescópio.\n\nAs estrelas mais fracas visíveis a olho nu sob condições ótimas do céu têm magnitudes 6. O diâmetro médio da pupila humana é de 8 mm. Ao fazer observações com um telescópio que possui uma área coletora maior, é possível ver estrelas ainda mais fracas.\n\na) Encontre a relação entre a magnitude da estrela mais fraca que você pode ver através de um telescópio ($m_{\\text{lim}}$) em função do diâmetro $D$ do telescópio. (3 pontos)\n\nb) Suponha que se percam 0,5 magnitudes devido à óptica do telescópio. Adapte seu resultado com isso. Qual é a magnitude do objeto mais fraco que pode ser observado com um telescópio típico amador ($D=30$ cm)? (2 pontos)",
+      "dicas": [
+        "Lembre-se que a magnitude é definida como $m = -2.5 \\log_{10}(F)$, onde $F$ é o fluxo de luz.",
+        "O diâmetro da pupila humana ($d=8$ mm) deve ser convertido para unidades consistentes com o diâmetro do telescópio ($D=30$ cm)."
+      ],
+      "resolucao": "a) O telescópio possui uma área coletora maior que a pupila, portanto coleta mais luz de uma fonte dada. Se uma estrela visível a olho nu tem brilho $B_e$, ela aparecerá com brilho $B_t$ através do telescópio:\n\n$$\\frac{B_t}{B_e} = \\left( \\frac{D}{d} \\right)^2$$\n\nOnde $d=8$ mm é o diâmetro médio da pupila humana.\n\nA energia coletada pela área $\\pi D^2$ é então fornecida ao olho que coleta uma área $\\pi d^2$. Como resultado, o olho vê um objeto de fluxo $F_e$ através do telescópio como se fosse de fluxo $F_t$:\n\n$$\\frac{F_t}{F_e} = \\left( \\frac{D}{d} \\right)^2$$\n\nConvertendo para magnitudes, sabemos que a magnitude é definida por $m = -2.5 \\log_{10}(F)$.\n\nPortanto:\n\n\\begin{align*}\n\nm_t - m_e | = -2.5 \\log_{10}$\\left( \\frac{F_t}{F_e} \\right)$\n\n | = -2.5 \\log_{10}$\\left( \\left( \\frac{D}{d} \\right)^2 \\right$)\n\n&= -5 \\log_{10}$\\left( \\frac{D}{d} \\right)$\n\n\\end{align*}\n\nOnde $m_e = 6$ é a magnitude da estrela mais fraca visível a olho nu.\n\nb) Supondo que se percam 0,5 magnitudes devido à óptica do telescópio:\n\n$$m_{\\text{lim}} = m_e - 0.5 + \\left( -5 \\log_{10}\\left( \\frac{D}{d} \\right) \\right)$$\n\nPara um telescópio típico amador com $D=30$ cm e $d=8$ mm:\n\n\\begin{align*}\n\nm_{$\\text{lim}$} | = 6 - 0.5 + 5 \\log_{10}$\\left( \\frac{30}{0.8} \\right)$\n\n&$\\approx 13.4$\n\n\\end{align*}",
+      "ferramentas": [
+        "Relação entre área coletora e fluxo de luz",
+        "Conversão de magnitudes usando logaritmos"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Relação entre a magnitude e o diâmetro do telescópio",
+          "peso": 50
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo da magnitude límite para um telescópio típico amador",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Aplicação correta das unidades e interpretação física",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+    }
+  ]
+}

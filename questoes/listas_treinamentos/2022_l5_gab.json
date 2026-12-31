@@ -1,0 +1,213 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2022-2022L5GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. (Evolução de sistemas binários com transferência de massa - 10 pontos)\n\nSistemas binários estelares possuem evoluções um pouco diferenciadas das de estrelas solitárias, devido as interações entre cada componente do sistema. Quando uma das estrelas do sistema binário inicia sua expansão natural ao sair da sequência principal, existe a chance de ela começar a despejar massa em sua companheira, pois sua superfície ultrapassa sua região de influência gravitacional. A esta região damos o nome de lóbulo Roche, e podemos aproximá-lo com uma esfera.\n\nEm sistemas binários de órbitas aproximadamente circulares, com apenas uma estrela preenchendo seu lóbulo de Roche $R_{\\text{L}}$, a taxa de transferência de massa (em kg/s) entre as componentes do sistema é dada por:\n\n$$9M_d = -A \\frac{dM_d}{P} \\left( \\frac{\\Delta R}{R_L} \\right)^3$$\n\nOnde $M_d$ é a massa da estrela doadora, $P$ o período do sistema,\n\n$\\frac{\\Delta R}{R_L} = \\frac{R_d - R_L}{R_L}$ o excesso fracionário de raio da estrela que está doando massa ($R_d$ é seu raio) e $A$ uma constante de ordem 10. Sabendo disso, responda as seguintes questões:\n\na) (6 pontos) Considere um sistema binário de semi-eixo maior $a$ e período orbital $P$ em que a transferência de massa é conservativa, ou seja, toda massa desprendida da estrela doadora é depositada na estrela receptora e que a órbita do sistema é perfeitamente circular. Considere que o binário é composto por uma estrela doadora de massa $M_d$ e raio $R_d$ e uma estrela receptora de massa $M_r$. Descreva a evolução orbital do sistema encontrando:\n\n• $\\frac{d a}{dt}$ em função do excesso fracionário da estrela doadora $\\frac{\\Delta R}{R_L} = \\frac{R_d - R_L}{R_L}$, do semi-eixo maior $a$, da razão $q = \\frac{M_d}{M_r}$, do período $P$ e da constante $A$;\n\n• $\\frac{d P}{dt}$ em função do excesso fracionário da estrela doadora, da razão $q = \\frac{M_d}{M_r}$ e da constante $A$.\n\nIsto é, encontre como o semi-eixo maior $a$ e o período $P$ do sistema variam no tempo. Considere que o momento angular de rotação de cada estrela é desprezível quando comparado com o momento angular total do sistema.",
+      "dicas": [
+        "Lembre-se que a taxa de transferência de massa é dada por $9M_d = -A \\frac{dM_d}{P} (\\Delta R / R_L)^3$.",
+        "Use a terceira lei de Kepler para relacionar o período e o semi-eixo maior do sistema."
+      ],
+      "resolucao": "Solução:\n\na) Sendo $\\omega$ a velocidade angular do sistema, temos pela terceira lei de Kepler que:\n\n$$P^2 = \\frac{4\\pi^2}{G (M_d + M_r)} a^3 \\quad \\Rightarrow \\quad 4\\pi^2 = G (M_d + M_r) \\frac{a^3}{P^2}$$\n\nOnde o subscrito $d$ se refere à estrela doadora e o $r$ à receptora. Como o momento angular associado a rotação das estrelas ao redor do próprio eixo pode ser desprezado, o momento angular total $L$ do sistema é igual a soma do momento angular de cada uma das estrelas ao redor do centro de massa do sistema:\n\n$$L = M_d v_d a + M_r v_r a$$\n\nPara encontrar $\\frac{da}{dt}$ e $\\frac{dP}{dt}$, utilizamos o fato de que o sistema é conservativo (não perde massa ou momento angular). A taxa de variação da massa doadora é dada por:\n\n$$\\frac{dM_d}{dt} = -A \\frac{dM_d}{P} \\left( \\frac{\\Delta R}{R_L} \\right)^3$$\n\nSubstituindo na equação do momento angular e aplicando as condições de conservação, obtemos:\n\n$$\\frac{da}{dt} = -2a \\frac{A}{P} \\left( \\frac{M_d}{M_r} - 1 \\right) \\left( \\frac{\\Delta R}{R_L} \\right)^3$$\n\n$$\\frac{dP}{dt} = -3 \\frac{A}{P} \\left( \\frac{M_d}{M_r} - 1 \\right) \\left( \\frac{\\Delta R}{R_L} \\right)^3$$",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "LTREIN-2022-2022L5GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l5ga_q02_fig1.png",
+          "legenda": "Figura 1 (Página 10)"
+        }
+      ],
+      "enunciado": "2. (Sistemas Binários - 10 pontos)\n\nParte A: Parâmetros Orbitais\n\n<<<PAGINA 10>>>\n\nConsidere dois corpos no plano, como mostra a figura abaixo:\n\nA.1) (2.5 pontos) Caso houvesse um corpo de massa $m_x$ no centro de massa e só esse corpo tivesse ação sobre $m_i$ ($i \\in \\{1,2\\}$), qual deveria ser o valor de $m_x$ para que a órbita de $m_i$ seja igual ao do caso anterior? Denote como $m_j$ a outra componente do sistema binário.\n\nA.2) (4 pontos) Prove, sem utilizar a técnica de órbitas relativas, que a órbita é uma cônica e encontre os valores de $a_1$ e $e_1$ em função da velocidade $v_{p,1}$ (velocidade de 1 no periélio) e $L$, a mínima separação entre as componentes. Após isso, mostre que $m_1a_1 = m_2a_2$ e que $e_1 = e_2 = e$.\n\nParte B: Órbitas Relativas\n\nB.1) (2.5 pontos) Escreva a equação da energia mecânica total do sistema em função da velocidade relativa $V$ de uma estrela vista da outra, de $M$, a soma das massas das componentes, $\\mu = \\frac{m_1m_2}{m_1 + m_2}$, a massa reduzida do sistema e $L$ a distância entre as componentes.\n\nB.2) (1 ponto) Reinterprete o resultado a partir do conceito de órbita relativa. O que cada parâmetro significa?",
+      "dicas": [
+        "{'texto': 'O centro de massa é definido como $\\\\vec{x}_{CM} = \\\\frac{m_1 \\\\vec{r}_1 + m_2 \\\\vec{r}_2}{m_1 + m_2}$.'}",
+        "{'texto': '$\\\\mu = \\\\frac{m_1 m_2}{m_1 + m_2}$ é a massa reduzida do sistema, que permite simplificar o problema de dois corpos para um corpo orbitando outro.'}"
+      ],
+      "resolucao": "Solução:\n\nA.1) Sabe-se que: $|\\vec{F}| = \\frac{Gm_1m_2}{(r_{1} + r_{2})^2}$\n\nConsidere que o ponto entre as massas é o centro de massa. Se definirmos o centro de massa como a origem do plano cartesiano, nesse exemplo notaremos que: $\\vec{x}_{CM} = 0 = \\frac{m_1\\vec{r}_1 + m_2\\vec{r}_2}{m_1 + m_2}$\n\nAssim descobrimos que:\n\n$m_1\\vec{r}_1 + m_2\\vec{r}_2 = 0$ (Equação 1)\n\nAgora considerando a força que atua sobre o corpo de massa $m_i$:\n\n$\\vec{F}_{ji} = - \\frac{Gm_im_j}{(r_i + r_j}^2} \\hat{r}_i$\n\nPerceba que, pela equação (1) podemos reescrever $r_j$ como $\\frac{m_ir_i}{m_j}$, daí faremos o seguinte:\n\n$\\vec{F}_{ji} = - \\frac{Gm_im_j}{(r_i + \\frac{m_ir_i}{m_j})^2} \\hat{r}_i = - \\frac{Gm_im_j^3}{(m_i + m_j}^2 r_i^2} \\hat{r}_i$\n\nNo caso de uma massa $m_x$ imóvel e central: $\\vec{F}_{ji} = - \\frac{Gm_im_x}{r_i^2} \\hat{r}_i$\n\nDessa forma percebe-se que:\n\n$m_x = \\frac{m_j^3}{(m_i + m_j}^2$\n\nA.2) Nessa análise a órbita do corpo $i$ é \"idêntica\" à essa órbita fictícia onde o corpo central fica fixo no centro de massa. Esse resultado é ótimo pois assim nos certificamos que a órbita de cada componente do binário é uma elipse, já que podemos aplicar as notáveis leis de Kepler.\n\nAtravés dessa técnica vamos tentar encontrar alguns parâmetros das órbitas de cada componente. Primeiro podemos encontrar o semieixo maior da órbita pela equação da energia mecânica total:\n\n$\\frac{1}{2}m_1v^2_{p,1} - \\frac{Gm_1m_j^3}{(m_i + m_j}^2 r_{p,1}} = - \\frac{Gm_1m_j^3}{2(m_i + m_j}^2 a_1$\n\nComo $m_ir_{p,1} = m_jr_{p,2}$ e $r_{p,1} + r_{p,2} = L$, encontramos que:\n\n$r_{p,1} = \\frac{m_jL}{m_i + m_j}$\n\nDaí encontramos que:\n\n$a_1 = \\frac{Gm_j^3L}{2(m_i + m_j}^2} - \\frac{v^2_{p,1} L (m_i + m_j)}{Gm_j^2$\n\nSabemos, pela equação vis-viva, que:\n\n$v_p = \\sqrt{\\frac{Gm_3}{(m_1 + m_2}^2}} \\left( 2a(1 - e) - \\frac{1}{a} \\right)$\n\n$\\implies v_{p,1} r_{p,1} = \\frac{Gm_j^3}{(m_i + m_j}^2 a_1 (1 - e_1)$\n\nAssim:\n\n$e_1^2 = 1 - \\frac{2v^2_{p,1} L (m_i + m_j)}{Gm_j^2} + \\frac{v^4_{p,1}L^2(m_i + m_j)^2}{G^2m_j^4}$\n\nSimplificando a expressão:\n\n$e_1 = \\frac{v^2_{p,1} L (m_i + m_j)}{Gm_j^2} - 1$\n\nSalta aos olhos que: $v^2_{p1} = \\left(\\frac{m_i v_{p,1}}{m_j}\\right)^2$. Assim:\n\n$e_1 = \\frac{(m_i v_{p,1})^2 L (m_i + m_j)}{Gm_j^3} - 1$\n\nSe fizermos o mesmo procedimento para o corpo $m_2$ (basta inverter os índices):\n\n$e_1 = \\frac{(m_2 v_{p,2})^2 L (m_i + m_j)}{Gm_i^3} - 1$\n\nMas como $m_i v_{p,1} = m_j v_{p,2}$, notamos que, como todas as expressões são idênticas:\n\n$e_1 = e_2$\n\nComo, no periélio: $m_i a_i (1 - e) = m_j a_j (1 - e)$\n\nE $e_1 = e_2$: $m_i a_i = m_j a_j$.\n\nB.1) Nessa situação, a posição relativa de $m_2$ em relação a $m_1$ é $\\vec{L} = \\vec{r}_2 - \\vec{r}_1$ e a velocidade relativa é (desconsiderando casos relativísticos) $\\vec{V} = \\vec{v}_2 - \\vec{v}_1$, mas na verdade o que realmente importará em nossa análise é o módulo desses parâmetros ($L = r_1 + r_2$ e $V = v_1 + v_2$).\n\nDessa forma, iremos escrever a equação de energia para o sistema em função desses parâmetros relativos:\n\n$E_m = \\frac{1}{2}m_2v^2_2 + \\frac{1}{2}m_1v^2_1 - \\frac{Gm_1m_2}{r_1 + r_2}$\n\nNote que: $V = v_2 + m_2 v_2 / m_1$, portanto: $v_2 = \\frac{m_1 V}{m_1 + m_2}$, logo, analogamente, $v_1 = \\frac{m_2 V}{m_1 + m_2}$\n\nDefina ainda $M = m_1 + m_2$\n\n$E_m = \\frac{1}{2} \\frac{m_2^2 m_1}{M^2} V^2 + \\frac{1}{2} \\frac{m_1^2 m_2}{M^2} V^2 - \\frac{Gm_1m_2}{R}$\n\nSimplificando:\n\n$E_m = \\frac{1}{2} \\mu V^2 - \\frac{G \\mu M}{R}$\n\nSendo $\\mu = \\frac{m_1 m_2}{m_1 + m_2}$, a massa reduzida do sistema.\n\nB.2) Perceba que a relação anterior é idêntica à relação de um corpo de massa $\\mu$ orbitando um corpo central imóvel de massa $M$, com os parâmetros relativos (distância entre os corpos ($L$) e a velocidade relativa entre eles ($V$)), assim a órbita relativa de uma estrela em relação à outra pode ser modelada a partir de tal órbita auxiliar.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2022-2022L5GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. (Supernova - 10 pontos) Duas estrelas de massas M1 e M2, que podem ser consideradas pontuais, realizam órbitas circulares ao redor do baricentro do sistema com um período T0. A estrela M1 subitamente explode e perde uma massa ∆M. Podemos assumir que a explosão ocorre instantaneamente e é isotrópica em relação à estrela M1, de forma que a velocidade instantânea da estrela de massa M 1 \" M1 - ∆M é igual à velocidade da estrela de massa M1 imediatamente antes da explosão, e que a massa ejetada pela explosão não possui nenhum efeito na estrela de massa M2. Desprezando efeitos relativísticos:\n\n(a) (1 ponto) Encontre a distância r0 entre M1 e M2 antes da explosão, em termos de M1, M2 e T0.\n\n(b) (2 pontos) Encontre a velocidade do centro de massa das estrelas M 1 e M2 após a explosão, em termos de M1, M2, ∆M e r0. Você não precisa substituir a expressão para r0 encontrada anteriormente em sua resposta.\n\n(c) (7 pontos) Se M 1 e M2 ainda se orbitam após a explosão, encontre o período T1 da órbita, em termos de M1, M2, ∆M e T0. Determine a perda de massa mínima ∆Mmin - em termos de M1 e M2 - para que o sistema seja gravitacionalmente desligado após a perda de massa.\n\n(Dica: você pode querer utilizar o resultado do item B1 da questão passada)",
+      "dicas": [
+        "Use a Terceira Lei de Kepler para sistemas binários no item (a)",
+        "Calcule a velocidade do centro de massa após a explosão usando conservação da quantidade de movimento no item (b)"
+      ],
+      "resolucao": "Solução:\n\n(a) Pela Terceira Lei de Kepler para sistemas binários:\\nT^2_0 / r^3_0 = 4π^2 / [G(M1 + M2)]\\nOu seja:\\nr0 = (G T^2_0 (M1 + M2) / 4π^2)^(1/3)\n\n(b) Sendo v1 e v2 as velocidades de cada estrela antes da explosão, temos:\\nM1 v1 + M2 v2 = 0\\nComo as velocidades das massas M1 e M2 após a explosão continuam sendo v1 e v2, podemos encontrar a velocidade v_CM do centro de massa por:\\nM1 v1 + M2 v2 = (M1 + M2) v_CM\\nUsando v1 = -M2 / M1 * v2 e M1 = M1 - ∆M, temos, em módulo:\\nv_CM = (∆M M2) / [(M1 + M2 - ∆M)] * sqrt(G r0 (M1 + M2))\n\n(c) Como o centro de massa do sistema M1 + M2 está em movimento, para analisar a órbita das componentes em torno do CM, é interessante entrar no seu referencial. No referencial do CM, então, pode-se mostrar (vide solução da questão passada da lista) que a energia mecânica total do sistema é:\\nE = μ [1/2 v_rel^2 - G M / r0]\\nSendo μ = M1 M2 / (M1 + M2) a massa reduzida do sistema, M = M1 + M2 a massa total e v_rel = v1 + v2 (elas se movem em sentidos opostos) a velocidade de uma estrela em relação à outra. Logo:\\nE = 1/2 [M1 M2 / (M1 + M2)] (v1 + v2)^2 - G M1 M2 / r0\n\nSubstituindo v1 e v2:\\nE = G [M1 M2 / (M1 + M2)] [(M1 + M2) / r0]^2 * (∆M^2 / (M1 + M2)) - G M1 M2 / r0\\nSimplificando:\\nE = G M1 M2 / (2 r0^2) [2∆M - M1 - M2] / (M1 + M2)\n\nPor fim, usando a expressão para o período T1 em função do semi-eixo maior a1:\n\nT^2_1 / a3_1 = 4π^2 / [G(M1 + M2)]\\nSubstituindo a1 e resolvendo:\\nT1 = [(2∆M/(M1+M2) - 1)^(-3/2) * (1 - ∆M/(M1+M2))] * T0\n\nPara que o sistema seja gravitacionalmente desligado, é necessário que a perda de massa mínima ∆Mmin satisfaça:\n\n2∆Mmin - M1 - M2 = 0\\nOu seja:\n\n∆Mmin = (M1 + M2)/2",
+      "ferramentas": [
+        "Terceira Lei de Kepler para sistemas binários",
+        "Conservação da quantidade de movimento"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2022-2022L5GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. (Contando Binários - 10 pontos)\n\nSuponha que, em nossa galáxia, exista uma classe especial de sistemas binários cujas componentes são idênticas ao Sol e estão separadas de $d \\geq 1$ UA entre si. A concentração de tais sistemas é assumida constante no corpo galáctico e igual à $n = 0,001 \\text{ pc}^{-3}$.\n\nExistem observatórios em ambos os hemisférios da Terra que possuem:\n\n• Um fotômetro que consegue identificar estrelas de até 15 mag e possui uma acurácia de $0,001$ mag;\n\n• Um espectrógrafo de resolução espectral $\\frac{\\Delta \\lambda}{\\lambda_0} = 10^{-5}$ e magnitude limite de 12 mag;\n\n• Um astrógrafo com uma resolução angular de $0,1\"$ e magnitude limite de 20 mag.\n\nCom base nos dados acima, calcule a quantidade de sistemas binários dessa classe que serão identificados como visuais, eclipsantes e espectroscópicos, respectivamente. Explique quaisquer aproximações realizadas. Desconsidere quaisquer fontes de extinção.",
+      "dicas": [
+        "Use a relação entre resolução angular e distância para determinar o limite máximo de distância para binários visuais",
+        "Calcule o ângulo mínimo necessário para um eclipse ser observável com base na acurácia do fotômetro"
+      ],
+      "resolucao": "Solução:\n\n• Binários visuais: em algum momento, a linha que conecta as duas estrelas de um binário será perpendicular à nossa linha de visada. Tendo em vista que a resolução angular do astrógrafo é de $\\theta = 0,1\"$, podemos encontrar um limite superior para a distância em que podemos identificá-los:\n\n$$\\theta \\leq \\phi = \\frac{a}{d} \\quad \\Rightarrow \\quad d_0 = \\frac{a}{\\theta} = \\frac{1 \\text{ UA}}{0,1\"} = 10 \\text{ pc}$$\n\nNessa distância, a magnitude aparente de cada estrela será igual à sua magnitude absoluta ($M_d = 4,80$), o que é mais do que suficiente para identificação. Sendo assim, o número de binários visuais observáveis será:\n\n$$N_v = n \\cdot \\frac{4}{3\\pi d_0^3} \\approx 4 \\text{ sistemas binários}$$\n\n• Binários eclipsantes: como a acurácia do fotômetro é de $0,001$ mag, bem pequena, podemos assumir, com boa aproximação, que apenas um pequeno eclipse já é capaz de ser identificado, isto é, os discos estelares precisam apenas se tocar. Sendo assim, o ângulo $\\gamma$ da linha conectando as estrelas e a linha de visada poderá ser expresso por:\n\n$$\\gamma = 2R_d / a \\approx 0,0094 \\text{ rad}$$\n\nEsses eclipses podem ser observados se o eixo de rotação das estrelas estiver orientado sobre uma esfera dentro de um anel fino com largura angular $2\\gamma$, perpendicular à direção do observador. Com isso, a probabilidade de um eclipse ocorrer é a razão entre a área deste anel e a área da esfera (razão equivalente a usar ângulo sólido). A área do anel será a área da esfera menos duas calotas esféricas, isto é, $4\\pi R^2 \\sin(\\gamma)$, que pode ser expressa aproximadamente por $4\\pi R^2 \\gamma$. Sendo assim:\n\n$$p_e = \\frac{4\\pi R^2 \\gamma}{4\\pi R^ 2} = \\gamma \\approx 0,0094$$\n\nAinda, para que um sistema binário seja observável, é necessário que sua magnitude total seja menor ou igual a 15 mag.\n\nPara a magnitude absoluta total do sistema, podemos escrever:\n\n$$M_{tot} - M_d = -2,5 \\log(2) \\quad \\Rightarrow \\quad M_{tot} = 4,80 - 0,7526 = 4,0474$$\n\nAssim, sabendo que a magnitude aparente total não pode passar de 15:\n\n$$m_{tot} - M_{tot} = 5 \\log(d_e) - 5 \\quad \\Rightarrow \\quad d_e = 10^{-0,2(M_{tot} - 15)} + 1 \\approx 1550 \\text{ pc}$$\n\nAssim, obtemos:\n\n$$N_e = n \\cdot p_e \\cdot \\frac{4}{3\\pi d_e^3} \\approx 1,5 \\times 10^5 \\text{ sistemas binários}$$\n\n• Binários espectroscópicos: primeiro, encontraremos a velocidade orbital de cada estrela no sistema binário. Pela Terceira Lei de Kepler, o período orbital é dado por:\n\n$$T = \\frac{2\\pi}{\\sqrt{G M_d / a^3}}$$\n\nJá que as estrelas se distanciam de $a/2$ do centro de massa do sistema, a velocidade será dada por:\n\n$$v = \\frac{2\\pi (a/2)}{T} = \\sqrt{\\frac{G M_d}{a}}$$\n\nComo as estrelas viajam em sentidos distintos, a velocidade relativa de ambas é duas vezes maior que a calculada acima. Além disso, a órbita do sistema binário pode possuir inclinação $i$ e estar orientada com uma longitude do nó ascendente, $\\Phi$, de 0 a $2\\pi$ rad.\n\nMesmo que $\\Phi$ possa variar, a velocidade radial relativa máxima observada possui um valor mínimo, que será:\n\n$$v_{rel} = 2v \\cdot \\sin(i)$$\n\nPelo deslocamento Doppler, devemos ter $\\frac{\\Delta \\lambda}{\\lambda_0} = \\frac{v_{rel}}{c}$.\n\nAssim, pela resolução espectral limite do equipamento, podemos encontrar o mínimo valor possível da inclinação $i$:\n\n$$10^{-5} \\leq \\frac{2 \\sin(i)}{\\sqrt{G M_d / a}} \\quad \\Rightarrow \\quad i_{min} \\approx 0,071 \\text{ rad}$$\n\nSendo assim, com a mesma lógica do que foi feito anteriormente, o ângulo sólido que permite a observação cobre quase toda a esfera, com exceção de um pequeno anel de $4\\pi i$ esferorradianos. Assim, esses sistemas binários serão observados com uma probabilidade de:\n\n$$p_s = 1 - i \\approx 0,93$$\n\nAinda, a magnitude dos sistemas precisa ser inferior a 12 mag. Portanto, podemos calcular a máxima distância em que os mesmos podem ser observados:\n\n$$d_s = 10^{-0,2(M_{tot} - 12)} + 1 \\approx 400 \\text{ pc}$$\n\nO número de sistemas que podem ser identificados é, portanto:\n\n$$N_s = n \\cdot p_s \\cdot \\frac{4}{3\\pi d_s^3} \\approx 2,3 \\times 10^5 \\text{ sistemas binários}$$\n\n![Figura 1 (Página 16)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l5ga_q04_fig1.png)\n\n![Figura 2 (Página 18)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l5ga_q04_fig2.png)$$",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "LTREIN-2022-2022L5GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap02",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l5ga_q05_fig1.png",
+          "legenda": "Figura 1 (Página 18)"
+        }
+      ],
+      "enunciado": "5. (Pontos lagrangianos - 10 pontos) Os pontos lagrangianos são pontos nos quais, caso uma pequena massa de teste de massa $m \\ll m_1$, $m_2$ seja neles posicionada, sua órbita teria mesma velocidade angular que o sistema, isto é, teria mesmo período orbital e portanto iria \"acompanhar\" as revoluções do binário. Prepare-se para as contas!\n\nConsidere o sistema binário tal que, num dado momento o corpo $m_1$ se localiza a uma distância $r$ do centro de massa (CM) e $m_2$ a uma distância $R$. Considere o ponto A da figura como uma pequena massa de prova de maneira que ela possui uma órbita em torno do centro de massa de mesmo período que binário e igual a $T$. Desejamos encontrar quais os parâmetros que permitem a existência dessa órbita.\n\nNos seguintes itens serão desenvolvidos esforços a fim de determinar uma maneira de encontrar os pontos lagrangianos coplanares e não colineares ao segmento de reta que liga os corpos $m_1$ e $m_2$, mais conhecidos como L4 e L5. Os dois pontos que satisfazem essa condição são simétricos em relação ao segmento de reta anteriormente citado. Assim, só precisamos encontrar um deles.\n\nPara essa questão usaremos o artifício de que a órbita de A pode ser equivalentemente descrita pela atração causada por um corpo localizado no CM com massa $m_x$, que será encontrada no decorrer dos cálculos. Para isso defina $D = \\frac{d_1 + d_2}{2}$ e $L = r + R$.\n\n**Figura 1 (Página 18)**\n\n**(a)** (a) (1 ponto) Dadas as forças gravitacionais de $m_1$ e $m_2$ sobre A, encontre uma relação para as componentes paralelas $a \\vec{d} =$ \\overrightarrow{A - CM}$e para as perpendiculares$$a \\vec{d}$$.$\n\n**(b)** (b) (3 pontos) Encontre a relação entre $d_1$ e $d_2$. Assim encontre o valor de $D$ em função de $d$, $m_x$, $m_1$ e $m_2$.\n\n**(c)** (c) (1,5 pontos) Relacione o valor de $a_x$ com $a_1$, $a_2$, $m_1$, $m_2$ e $m_x$ a partir da terceira de Kepler, sendo $a_1$ e $a_2$ o semieixo maior das órbitas de $m_1$ e $m_2$.\n\n**(d)** (d) (1 ponto) Encontre o valor da excentricidade da órbita de A a partir do cálculo das posições de periastro e apoastro da órbita de A. Dica: Lembre-se da relação de $d$ com $L$.\n\n**(e)** (e) (2,5 pontos) Finalmente relacione as diferentes equações para o cálculo de $a_x$ encontradas e determine o valor de $m_x$. Mostre ainda o valor de $\\cos(\\theta)$ e $d$. Perceba que como o valor do ângulo $\\theta$ é constante o objeto permanece com posição angular constante no referencial do binário, que é justamente a condição para o ponto lagrangiano!\n\n**(f)** (f) (1 ponto) Mostre que $D = L$. Assim discuta sobre um método prático de localizar os pontos L4 e L5.",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 2 (Página 20)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l5ga_q05_fig2.png)",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 02 — Triângulo de Posição e Trigonometria Esférica",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    }
+  ]
+}

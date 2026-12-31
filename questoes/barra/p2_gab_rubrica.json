@@ -1,0 +1,391 @@
+{
+  "questoes": [
+    {
+      "id": "BARRA-2025-P2GABRUB-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. A Terra numa casca de noz (5 pontos) Seu Isaías Nilson foi uma das grandes mentes brasileiras apagadas na memória do tempo. No início do século XVIII, o cientista desenvolveu a teoria clássica da gravitação, e explorou um modelo de óptica física no qual a luz é composta de pequenas partículas de baixa massa. Desse modo, pensou na possibilidade de um corpo a partir de cuja superfície a luz não poderia escapar. Utilizando o modelo proposto, determine qual deveria ser o raio da Terra para que ela fosse um objeto desse tipo. Considere uma partícula de luz saindo da superfície com a velocidade c presente na tabela de constantes.",
+      "dicas": [
+        "Lembre-se que a velocidade de escape é dada por $v_e = \\sqrt{\\frac{2GM}{R}}$.",
+        "Para um objeto que não permite que a luz escapa, a velocidade de escape deve ser igual à velocidade da luz ($c$)."
+      ],
+      "resolucao": "Solução:\n\nUtilizando o modelo apresentado, basta igualar a velocidade de escape da Terra à velocidade da luz:\n\n$c^2 = \\frac{2GM}{R}$\n\n$R = \\frac{2GM}{c^2}$\n\nGrade de Correção:\n\n+ 2 Expressão para a velocidade de escape da Terra\n\n+ 2 Igualar a velocidade de escape com a velocidade da luz\n\n+ 1 Valor numérico correto",
+      "ferramentas": [
+        "Fórmula da velocidade de escape",
+        "Relação entre massa e raio para objetos com velocidade de escape igual à velocidade da luz (singularidade)"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BARRA-2025-P2GABRUB-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "2. A Terra um pouco maior que uma casca de noz (10 pontos) Em 2022, um artigo da Universidade Federal do Rio de Janeiro e da Secretaria de Educação do Estado do Piauí revisitou o antigo experimento de Erastóstenes. Em resumo, aproveitando-se que as cidades do Rio de Janeiro e de Teresina estão praticamente à mesma longitude, as instituições mediram, simultaneamente, a inclinação dos raios solares durante a culminação superior do Sol.\n\nNo Rio de Janeiro, um gnômon vertical de 5,1 cm produziu uma sombra de 1,1 cm para o sul. Já em Teresina, um gnômon vertical de 8,5 cm produziu uma sombra de 0,8 cm para o norte. Sabendo que a distância entre as cidades é próxima de 2000 km, estime o raio da Terra. Utilize somente as informações do enunciado, i.e., não consulte a folha de constantes nessa questão. Respostas sem justificativa não serão pontuadas.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6371 km"
+        },
+        {
+          "letra": "B",
+          "texto": "6400 km"
+        },
+        {
+          "letra": "C",
+          "texto": "6500 km"
+        },
+        {
+          "letra": "D",
+          "texto": "6700 km"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "Use o experimento de Erastóstenes para calcular os ângulos solares em ambas as cidades.",
+        "A soma dos ângulos α1 e α2 corresponde à diferença angular entre os dois pontos na superfície terrestre."
+      ],
+      "resolucao": "Solução:\n\nPodemos representar o problema a partir da figura:\n\n![Figura 1 (Página 5)](/questoes/imagens/astronomia/barra/barra_2025_p2gabrub_q02_fig1.png)\n\nOs ângulos α1 e α2 podem ser calculados pelas informações do gnômon::\n\nα1 = arctan(0,8 / 8,5)\n\nα2 = arctan(1,1 / 5,1)\n\nDesse modo, o raio terrestre pode ser calculado como:\n\nR = d / (α1 + α2) [em radianos]\n\nGrade de Correção\n\n+ 2 Desenho da situação, mostrando que as sombras estão em direções opostas\n\n+ 2 α1 = arctan(0,8 / 8,5)\n\n+ 2 α2 = arctan(1,1 / 5,1)\n\n+ 1 Considerar α1 + α2\n\n+ 2 R = d / (α1 + α2) [em radianos]\n\n– 1 Considerou a divisão anterior sem converter para radianos\n\n+ 1 Valor final correto, dentro do intervalo [6,3; 6,7] × 10³ km",
+      "ferramentas": [
+        "Trigonometria esférica",
+        "Relação de Erastóstenes para estimar o raio da Terra"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BARRA-2025-P2GABRUB-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2025,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. Galáxia de Bode (10 pontos)\n\nA Galáxia de Bode (M81) é uma galáxia espiral na constelação da Ursa Maior. Observações espectroscópicas indicam que o comprimento de onda da sua linha de absorção Hα é de 6565,6 Å. Sabendo disso,\n\nresponda:\n\n(a) (5 pontos) Qual a distância até a galáxia, em Mpc (megaparsecs)?\n\n(b) (5 pontos) Se a galáxia possui um diâmetro angular de 26,9 minutos de arco, qual o seu diâmetro físico, em anos-luz?",
+      "dicas": [
+        "Use a fórmula do redshift $z = \\frac{\\lambda_{obs} - \\lambda_0}{\\lambda_0}$ para encontrar o deslocamento.",
+        "Lembre-se que $1 \\text{ pc} = 3.26 \\text{ anos-luz}$ e $1 \\text{ rad} = 206265'$."
+      ],
+      "resolucao": "Solução:\n\n(a) O seu redshift é:\n\n$z = \\frac{\\lambda_{obs} - \\lambda_{H_\\alpha}}{\\lambda_{H_\\alpha}} = \\frac{6565.3 - 6560}{6560} = 8.5366 \\times 10^{-4}$\n\nEm que utilizamos o valor de repouso do comprimento de onda da linha Hα da folha de constantes. Agora, pela Lei de Hubble, a velocidade de recessão da galáxia é dada por $v = H_0 d$.\n\nMas a velocidade pode ser encontrada por meio do redshift calculado como $v = cz$. Assim:\n\n$cz = H_0 d \\Rightarrow d = \\frac{cz}{H_0} = \\frac{(3 \\times 10^5) \\cdot (8.5366 \\times 10^{-4})}{67.8} \\approx 3.78 \\times 10^6 \\text{ Mpc}$\n\n(b) Sabendo o seu diâmetro angular $\\theta$ e a distância $d$ até a galáxia, o seu diâmetro físico $D$ será:\n\n$D = d \\cdot \\theta$\n\nPara obtermos o diâmetro em anos-luz, convertemos a distância para anos-luz (sabendo que $1 \\text{ pc} = 3.26 \\text{ anos-luz}$):\n\nd = $3.78 \\times 10^6 \\cdot 3.26$ = $1.23 \\times 10^7 \\text{ anos-luz}$\n\nE o ângulo para radianos, utilizando que $1 \\text{ rad} = 206265'$. Note, ademais, que o diâmetro angular foi dado em minutos de arco, e não segundos; lembre-se que $1^\\circ = 60'$.\n\nAssim:\n\n$\\theta = \\frac{26.9 \\cdot 60}{206265} = 7.825 \\times 10^{-3}$\n\nPor fim:\n\n$D = (1.23 \\times 10^7) \\cdot (7.825 \\times 10^{-3}) \\approx 96.4 \\text{ anos-luz}$",
+      "ferramentas": [
+        "Lei de Hubble",
+        "Conversão de unidades (comprimento de onda, ângulo angular)"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BARRA-2025-P2GABRUB-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2025,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. De Olho no Sombreiro (20 pontos) Larissa acaba de adquirir seu mais novo telescópio, um dobsoniano f/4 de 200 mm de diâmetro, equipado com uma ocular de distância focal 10 mm.\n\n(a) (15 pontos) Larissa tenta apontar para M104 (δ = 11°37'12.3\" ; α = 12h39m59,4s), mas inicialmente observa apenas uma região escura. Eventualmente, sem mover o telescópio, a galáxia começa a aparecer, até atravessar o campo de visão (passando pelo seu centro) e desaparecer. O tamanho angular de M104 é de 8,71, e o tempo decorrido (desde que M104 começa a aparecer até o último momento em que alguma parte dela é visível) foi ∆t = 3 min 13 s. Determine o campo de visão utilizado.\n\n(b) (5 pontos) Larissa começa a se arrepender de suas escolhas quando percebe que 3 minutos é pouco tempo para uma observação. Dê um exemplo de montagem que ela poderia ter preferido a fim de manter o campo visual, mas sem sofrer com esse problema. Seja específico em seu exemplo, ao invés de recorrer a uma classificação geral.",
+      "dicas": [
+        "O campo de visão é calculado como a diferença entre o tamanho angular do dia sideral e o tamanho angular da galáxia.",
+        "Use a fórmula: FOV = (3600 / ∆t) - tamanho angular da galáxia."
+      ],
+      "resolucao": "Solução:\n\n(a) Primeiramente, vamos calcular a velocidade angular da galáxia com relação ao eixo polar.\n\nPara isso, precisamos utilizar o dia sideral:\n\n$\\omega_{polar} = \\frac{21600}{1}$\n\nA rigor, precisamos utilizar a velocidade angular com relação ao observador, o que inclui considerar a declinação. Como a estrela está próxima ao Equador, é possível argumentar que essa etapa não interfere consideravelmente no resultado final. Contudo, caso esse argumento não apareça explicitamente na resolução, é necessário realizar o cálculo:\n\n\\nconsiderar que a galáxia percorreu seu tamanho angular até ficar inteiramente visível, depois o campo de visível, até desaparecer completamente. Portanto, o campo de visão é FOV = 47,31 - 8,71 = 38,61 arcmin.\n\n(b) Qualquer tipo de montagem equatorial será aceita como resposta desse item. Uma possibilidade é a montagem germânica.",
+      "ferramentas": [
+        "Cálculo angular",
+        "Conversão de unidades"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "origemCartaNaTeorica": true
+    },
+    {
+      "id": "BARRA-2025-P2GABRUB-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap02",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2025_p2gabrub_q05_fig1.png",
+          "legenda": "Figura 1 (Página 9)"
+        }
+      ],
+      "enunciado": "5. LL Aqr (30 pontos) Um binário é chamado eclipsante quando, na perspectiva de um observador na Terra, as estrelas passam uma em frente da outra (eclipsando uma a outra), de modo a barrar parcial ou integralmente a luz da companheira por alguns instantes. A seguir, está representada a curva de luz do sistema binário eclipsante LL Aquarii. Quando não há eclipse, a magnitude aparente de LL Aqr é $m_0 = 9,23$ mag.\n\n![Legenda](https://astronomiaolimpica.paralax.io/barra/2025/p2gabrub_q05_fig1.png)\n\n**Termos da figura:** Curva de luz (Light curve); LL Aqr (LL Aquarii); SOUTHWORTH, J. 2013\n\n**(a)** (10 pontos) Seja $m_1$ a magnitude de uma das componentes do binário, determine a magnitude $m_2$ da outra componente em função de $m_1$ e $m_0$. Determine a magnitude de cada componente do binário para cada uma das hipóteses:\n\n**(b)** (10 pontos) A estrela de menor temperatura também é a de menor raio.\n\n**(c)** (10 pontos) A estrela de maior temperatura é a de menor raio.",
+      "dicas": [
+        "Use a equação de Pogson para relacionar magnitudes e fluxos.",
+        "O eclipse ocorre quando uma estrela oculta a outra, alterando temporariamente a magnitude aparente."
+      ],
+      "resolucao": "Solução:\n\n(a) Seja $F_1$ o fluxo da primeira componente e $F_2$ o fluxo da segunda. Pela equação de Pogson,\n\n$$m_0 - m_1 = -2,5 \\log\\left(1 + \\frac{F_2}{F_1}\\right)$$\n\n$$m_2 - m_1 = -2,5 \\log\\left(\\frac{F_2}{F_1}\\right)$$\n\nComparando as equações, obtemos:\n\n$$10^{(m_1-m_0)/2.5} - 1 = 10^{(m_1-m_2)/2.5}$$\n\nPortanto,\n\n$$m_2 = m_1 - 2.5 \\log\\left(10^{(m_1-m_0)/2.5} - 1\\right)$$\n\n(b) Nesse caso, a ocultação da menor estrela ocorre na menor variação de magnitude, i.e., em $\\Delta m_1 = 0,40$ mag. A maior estrela, portanto, tem magnitude $m_1 = m_0 + \\Delta m_1 = 9,63$ mag.\n\nJá a magnitude da menor estrela é descoberta pela expressão anteriormente obtida:\n\n$$m_2 = m_1 - 2.5 \\log\\left(10^{(m_1-m_0)/2.5} - 1\\right) = 10,5$ $mag$$\n\n(c) Nesse caso, a ocultação da menor estrela ocorre na maior variação de magnitude, i.e., em $\\Delta m_1 = 0,65$ mag. A maior estrela, portanto, tem magnitude $m_1 = m_0 + \\Delta m_1 = 9,88$ mag.\n\nJá a magnitude da menor estrela é descoberta pela expressão anteriormente obtida:$$m_2 = m_1 - $2.5 \\log\\left$(10^{(m_1-m_0)/2.5} - $1\\right$) = 10,1$$mag$$",
+      "ferramentas": [
+        "Equação de Pogson para magnitudes aparentes",
+        "Relações entre fluxo e magnitude"
+      ],
+      "capituloRelacionado": "M1 · Cap. 02 — Triângulo de Posição e Trigonometria Esférica",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BARRA-2025-P2GABRUB-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2025_p2gabrub_q06_fig1.png",
+          "legenda": "Figura 1 (Página 13)"
+        }
+      ],
+      "enunciado": "6. Elon Mosca e sua Lua (30 pontos) Preocupado com a chegada alheia na Lua, Elon Mosca decide ejetá-la radialmente de sua órbita em torno da Terra, o que será feito por meio de uma colisão com um projétil com o menor momento linear $\\p$ possível, desde que atendendo às condições propostas. Qual será o módulo de $\\vec{p}$ (em kg m s$^{-1}$) e o valor absoluto (em graus) do ângulo $\\theta$ entre a direção radial terrestre e o vetor velocidade do projétil? Considere que a colisão é perfeitamente inelástica e que as únicas interações gravitacionais ocorrem entre a Terra e a Lua, cuja órbita é suposta circular.\n\n![Legenda](astronomia/barra/barra_2025_p2gabrub_q06_fig1.png)\n\n**Termos da figura:** Semi-eixo maior (Semimajor axis); Distância (Distance); ...",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "p $= \\frac{M_L}{\\sqrt[3]{G M_T}} \\cdot d$, \\quad $\\theta = 45^\\circ$"
+        },
+        {
+          "letra": "B",
+          "texto": "p $= \\frac{2 M_L}{\\sqrt[3]{G M_T}} \\cdot d$, \\quad $\\theta = 45^\\circ$"
+        },
+        {
+          "letra": "C",
+          "texto": "p $= \\frac{M_L}{\\sqrt[3]{G M_T}} \\cdot d$, \\quad $\\theta = 60^\\circ$"
+        },
+        {
+          "letra": "D",
+          "texto": "p $= \\frac{2 M_L}{\\sqrt[3]{G M_T}} \\cdot d$, \\quad $\\theta = 60^\\circ$"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "O momento linear tangencial da Lua deve ser anulado para evitar a mudança na órbita circular.",
+        "A velocidade de escape radial é necessária para ejetar a Lua do sistema terrestre."
+      ],
+      "resolucao": "Para cumprir com a condição enunciada, é necessário, primeiramente, anular o momento linear tangencial da Lua:\n\n\\$np \\cdot \\cos{\\theta} = M_L \\frac{G M_T}{d^2} \\cdot \\frac{d}{T} - L$$\n\n\\nAlém disso, é necessário fornecer um momento linear radial suficiente para o escape da Lua:\n\n\\$np \\cdot \\sin{\\theta} = M_L \\frac{2 G M_T}{d^2} \\cdot \\frac{d}{T} - L$$\n\n\\nAssim, determinamos o módulo de $p$:\n\n\\np^2 = $(p \\cdot \\cos{\\theta})^2 + (p \\cdot \\sin{\\theta}$)^2\n\n\\np^2 = $M_L \\frac{3 G M_T}{d^2} - L$\n\n\\nPor fim, calculamos o ângulo $\\theta$:\n\n\\ntan{$\\theta$} $= \\frac{p \\cdot \\sin{\\theta}}{p \\cdot \\cos{\\theta}}$\n\n$\\theta = arctan(2) \\approx 63.4^\\circ$",
+      "ferramentas": [
+        "Análise de momento linear em sistemas orbitais",
+        "Cálculo do momento angular para ejeção radial"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BARRA-2025-P2GABRUB-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "7. Supernovas Super-luminosas (40 pontos) Em 2019, uma pesquisa detectou e estudou uma amostra de Supernovas Super-luminosas, em especial as de tipo I (SLSNe I), com dados da missão Dark Energy Survey (DES). Como os valores de redshift são consideráveis, a lei de Hubble já não é uma boa aproximação para as distâncias luminosas. Para três dos eventos estudados, as distâncias, calculadas pelo modelo ΛCDM, são entregues na tabela a seguir.\n\nÍndice | Nome | z | Distância Luminosa (Gpc)\n\n1 | DES15C3hav | 0,390 | 2,11\n\n2 | DES16C3dmp | 0,565 | 3,28\n\n3 | DES14C1rhg | 0,481 | 2,73\n\nPara esses mesmos três eventos, seguem (na próxima página) as curvas de luz na banda r, i.e., a magnitude aparente em função do tempo (em dias) nesse filtro. A linha tracejada só indica quando o evento foi classificado como SLSN I.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2025_p2gabrub_q07_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2025_p2gabrub_q07_fig2.png)\n\n**(a)** (10 pontos) Determine a magnitude absoluta de pico para as SLSNe I em questão.\n\n**(b)** (10 pontos) A título de comparação, estime a magnitude absoluta bolométrica da Via Láctea, supondo que ela abrigue 500 bilhões de estrelas, e que a estrela média tenha um décimo da luminosidade solar.\n\n**(c)** (10 pontos) Os histogramas a seguir (na próxima página) comparam a quantidade de SLSNe I em função da magnitude absoluta do pico, utilizando dessa vez a banda 4000. À esquerda, estão representados os eventos encontrados com os dados do DES; à direita, os eventos que já estavam presentes na literatura antes do estudo. Estime a magnitude absoluta média das SLNe I para cada uma das amostras, ou seja, as encontradas com dados do DES e as pré-existentes na literatura. Dado: Uma das formas de estimar o valor médio de um histograma é encontrando a linha vertical que divide o gráfico em duas figuras de áreas iguais.\n\n**(d)** (10 pontos) Tanto visualmente quanto pelo resultado do item anterior, observamos que as amostras têm distribuições distintas. Contudo, magnitudes absolutas são características intrínsecas dos eventos (ou seja, independem do instrumento óptico). Sendo assim, elenque um motivo que poderia explicar por que as amostras coletadas com o DES se distinguem daquelas na literatura anterior. Justificativas por ruídos estatísticos não serão pontuadas.",
+      "dicas": [
+        "Use a equação do módulo de distância para converter magnitudes aparentes em absolutas.",
+        "Compare com a luminosidade solar e use a relação de Pogson para estimar a magnitude bolométrica da Via Láctea."
+      ],
+      "resolucao": "Solução:\n\n(a) Aplicando a equação do módulo de distância: $m_r = M_r + 5 \\log d - 5$.\n\nSeguem as magnitudes de pico medidas nos gráficos fornecidos:\n\nm_{r,1} = $21.5 \\pm 0.2\\text{ mag}$,\\quad m_{r,2} = $21.2 \\pm 0.2\\text{ mag}$,\\quad m_{r,3} = $21.9 \\pm 0.2\\text{ mag}$\n\nAssim:\n\n$M_{r,1} = -20.1 \\pm 0.2\\text{ mag}$,\n\n$M_{r,2} = -21.4 \\pm 0.2\\text{ mag}$,\n\n$M_{r,3} = -20.3 \\pm 0.2\\text{ mag}$\n\n(b) A luminosidade da Via Láctea pode ser calculada:\n\n$L = 500 \\times 10^9 \\text{ estrelas} \\times 0.1 L_{\\odot}\\text{ estrela}$\n\n$L = 50 \\times 10^9 L_{\\odot}$\n\nPodemos comparar sua magnitude com a do Sol, pela equação de Pogson:\n\n$M = M_d - 2.5 \\log (L / L_{\\odot})$\n\n$M = 4.83 - 2.5 \\log (50 \\times 10^9)$\n\n$M = -21.9\\text{ mag}$\n\nPercebemos que a magnitude de uma Supernova Super-luminosa de tipo I pode ser comparável à magnitude de uma galáxia do tamanho da nossa.\n\n(c) Para estimar a magnitude média de uma amostra, podemos fazer a média das magnitudes centrais dos intervalos, ponderadas pela quantidade de eventos no intervalo. Isso seria equivalente a determinar a reta vertical que divide o histograma em duas figuras de áreas iguais.\n\n$M_{4000,DES} = \\frac{(-19.25)\\times 3 + (-19.75)\\times 3 + (-20.25)\\times 4 + (-20.75)\\times 6}{1+3+3+4+6}$\n\n$M_{4000,DES} = -20.9 \\text{ mag}$\n\n$M_{4000,LIT} = \\frac{(-20.25)\\times 2 + (-20.75)\\times 1 + (-21.25)\\times 5 + (-21.75)\\times 4}{2+1+5+4}$\n\n$M_{4000,LIT} = -21.5 \\text{ mag}$\n\n(d) O desenvolvimento de novas tecnologias, de fato, não altera a física ao nosso redor, mas nos permite observá-la com melhor profundidade. Para a resposta desse item, qualquer uma entre duas respostas é válida: (i) as SLSNe I de menor luminosidade sempre existiram em maior predominância no nosso campo de visão, porém era mais difícil de detectá-las com a tecnologia disponível; ou (ii) com a melhoria tecnológica, foi possível observar um Universo mais distante, portanto mais antigo, no qual circunstâncias como a evolução química interferiram no mecanismo das SLSNe I.",
+      "ferramentas": [
+        "Equação do módulo de distância",
+        "Relação de Pogson para magnitudes"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BARRA-2025-P2GABRUB-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2025_p2gabrub_q08_fig1.png",
+          "legenda": "Figura 1 (Página 20)"
+        }
+      ],
+      "enunciado": "8. Arrancando elétrons (40 pontos) Investigaremos nessa questão um importante efeito atômico com grandes consequências no perfil químico de estruturas astronômicas: a ionização. Mais especificamente, utilizaremos o He como exemplo para entender sua ionização dentro de um contexto termodinâmico, e algumas consequências para a espectroscopia.\n\nA energia de ionização, $\\chi_1$, é definida pela energia necessária para expelir um elétron $e^-$ de certo átomo $AI$, tornando-o um íon $AII$ \" $A$` . De modo geral, chamamos de $\\chi_i$ a energia necessária para provocar a i-ésima ionização, isto é: $AI \\rightleftharpoons AI^{i+} + i e^-$. A principal equação teórica para o tratamento da ionização no contexto de equilíbrio térmico é a denominada equação de Saha. Podemos usar essa equação para traçar a curva de abundância de cada íon do He, isto é, a curva de $N_i/N_{total}$:\n\nFigura 5: Concentração das espécies no plasma em função da temperatura.\n\nA simulação utilizou uma pressão de $P_e = 20 \\text{ N/m}^2$, energias de ionização $\\chi_1 = 24,6 \\text{ eV}$ e $\\chi_2 = 54,4 \\text{ eV}$ (1eV = $1,602 \\times 10^{-19} \\text{ J}$), e pesos estatísticos $g_1 = 1$, $g_2 = 2$ e $g_3 = 1. Assinale aos seguintes itens V ou F se as afirmações forem verdadeiras ou falsas, respectivamente (justifique brevemente sua resposta):$\n\n**(a)** (5 pontos) Na temperatura de 30.000 K, as três espécies apresentam aproximadamente a mesma abundância no plasma.\n\n**(b)** (5 pontos) A partir de 20.000 K basicamente todo átomo se encontra de alguma forma ionizado.\n\n**(c)** (5 pontos) Em alguma temperatura consideravelmente maior que 50.000 K, é esperada a queda da fração do íon He III e dominância do íon He IV.\n\n**(d)** (5 pontos) Existe uma temperatura na qual se observam as três espécies em quantidades significativas (acima de 0.5%).\n\n**(e)** (5 pontos) Existem duas temperaturas nas quais metade das partículas no plasma são íons He II.\n\n**(f)** (5 pontos) No núcleo de uma estrela (onde a pressão eletrônica é maior), esperamos que a ionização aconteça a temperaturas maiores que na superfície.\n\n**(g)** (5 pontos) Quanto maior a temperatura de um corpo celeste, mais intensas são as linhas de emissão do íon He II.\n\n**(h)** (5 pontos) Nebulosas com fortes linhas de He II são tipicamente nebulosas planetárias. Dado: Esse tipo de nebulosa atinge em seu centro temperaturas entre 16.000 K e 25.000 K, ao contrário de nebulosas de reflexão ou absorção pT $\\approx$ 10.000 Kq ou do meio interestelar morno pT $\\sim$ 10^5 Kq.",
+      "dicas": [
+        "Verifique a curva de abundância do He em função da temperatura para identificar as temperaturas críticas.",
+        "Lembre-se que o Hélio só tem dois elétrons, portanto não pode ter íons além de He II."
+      ],
+      "resolucao": "Solução:\n\na) F O gráfico de He I indica que a esta temperatura a abundância deste é praticamente nula.\n\nb) V A fração de íons He II e He III dominam sobre o átomo He I a partir dessa temperatura.\n\nc) F O Hélio é um elemento com apenas dois elétrons, tornando impossível sua ionização a partir de He III.\n\nd) F Em todo valor da abscissa do gráfico, existe ao menos uma espécie com fração abaixo de 0,5%.\n\ne) V Nos pontos onde o gráfico de He II cruza He I e He III, a fração desse íon é aproximadamente 1/2 do plasma.\n\nf) V A uma dada temperatura, o aumento da pressão eletrônica implica uma maior taxa de recombinação elétron-íon, aumentando a fração de espécies menos ionizadas, deslocando as temperaturas de ionização para valores mais altos. Alternativamente, podemos formular a resposta em termos de cinética química. Quando o sistema está em equilíbrio: $AI \\rightleftharpoons AI^{i+} + i e^-$, o aumento da pressão parcial de elétrons desloca o equilíbrio para o estado menos ionizado: $AI$, fazendo com que a igualdade das frações de $AI$ e $AI^{i+}$ ocorra à temperaturas mais altas.\n\ng) F A princípio o aumento de temperatura colabora com a intensidade das linhas do íon, mas quando esta é alta o suficiente para anular a população de He II, não existem fontes para a produção dessas linhas no espectro\n\nh) V As nebulosas de reflexão e absorção são frias demais para apresentar fortes linhas do íon He II, enquanto o meio interestelar morno atinge temperaturas muito maiores que a ionização completa dessa espécie. Assim, uma fonte de emissão de He II provavelmente é uma nebulosa planetária, com temperaturas em torno do pico de abundância do íon.\n\nGrade de Correção: + 5 pontos a cada resposta e justificativa corretas. Pontuações não foram atribuídas na ausência de justificativa ou sobre justificativas erradas.",
+      "ferramentas": [
+        "Equação de Saha para ionização",
+        "Análise de curvas de abundância em função da temperatura"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BARRA-2025-P2GABRUB-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2025_p2gabrub_q10_fig1.png",
+          "legenda": "Figura 1 (Página 27)"
+        }
+      ],
+      "enunciado": "10. Erro de perspectiva (75 pontos) Trevisan reside no planeta DV-41, que orbita uma estrela de massa $M \\approx 4 M_d$ e magnitude aparente $m_e \\approx -27$ mag a uma distância $3 \\text{ UA}$. Ele procurava asteroides troianos do seu planeta, os quais se localizam no ponto de estabilidade L4 (à frente do planeta DV-41). Analisando atentamente, Trevisan identificou um asteroide na mesma linha de visada de L4, mas que se movimentava de forma diferente dos demais. Pesquisando em sua base de dados, descobriu que o asteroide se chamava PL-01 e possuía uma órbita circular, porém de raio maior que a do planeta DV-41.\n\nNa base de dados, ele também descobriu que a última vez que essa configuração de alinhamento entre o planeta e o asteroide ocorreu foi $4,55 \\text{ UA}$\n\nDica:\n\nTrevisan não gosta de números, apenas de contas literais!\n\npara evitar descontos de dupla penalização entre os itens, desenvolva todo o raciocínio de cada item sem substituir valores numéricos,\n\ne apenas no final substitua os valores para a resposta final. Uma quantidade pequena da pontuação é atribuída ao valor numérico correto, enquanto que a maior parte da pontuação é dada ao chegar nas expressões literais corretas.\n\nFigura 7: Representação da situação da órbita. Os troianos ocupam o ponto chamado L4, um dos quais forma um triângulo equilátero com DV-41 e a estrela. A outra possibilidade de formação de um triângulo equilátero é chamada L5. Para distinguir entre os pontos, perceba que L4 está \"à frente\" da órbita, enquanto L5 estaria \"atrás\".\n\n**(a)** (4 pontos) Determine o período orbital de PL-01.\n\n**(b)** (20 pontos) Determine a distância do asteroide até o planeta DV-41.\n\n**(c)** (9 pontos) Determine o ângulo de separação, centrado na estrela, entre o planeta e o asteroide na situação de alinhamento com L4.\n\n**(d)** (14 pontos) Determine o tempo necessário para que o asteroide se alinhe com L4 novamente.\n\n**(e)** (6 pontos) Determine o tempo desde o alinhamento do asteroide com L4 até seu alinhamento com L5. Trevisan quis tirar uma foto do asteroide em seu ponto de maior aproximação. Para isso, ele decidiu utilizar um telescópio de 500 mm de foco, acoplado a uma CCD com pixels de 10 $\\mu$m e a um motor que corrige a rotação de DV-41 (ou seja, para os itens a seguir, desconsidere os esfeitos de rotação do planeta).\n\n**(f)** (16 pontos) Determine a velocidade angular de PL-01 em relação ao céu de fundo, visto de DV-41, no ponto de maior aproximação.\n\n**(g)** (6 pontos) Determine o maior tempo de exposição para que o asteroide não se mova o equivalente a um pixel na imagem do CCD.",
+      "dicas": [
+        "{'texto': 'Trevisan não gosta de números, apenas de contas literais!'}"
+      ],
+      "resolucao": "Solução:\n\n(a) O asteroide possui semi-eixo maior $a_A \\approx 4,55 \\text{ UA}$. Aplicando a terceira lei de Kepler,\n\n$$T^2 = \\frac{a^3}{M}$$\n\n$\\Rightarrow T_A = \\sqrt{\\frac{a^3}{M}} = \\sqrt{\\frac{(4,55)^3}{4 M_d}} \\approx 4,85 \\text{ anos}$\n\n(b) Sabendo que o asteroide está na mesma linha de visada do ponto lagrangiano L4, e que este está a $60^\\circ$ à frente na órbita do planeta, é possível desenhar a seguinte situação:\n\n![Figura 2 (Página 28)](/questoes/imagens/astronomia/barra/barra_2025_p2gabrub_q10_fig2.png)\n\nAplicando a lei dos cossenos para determinar $d_1$,\n\n$$a_A^2 = a_P^2 + d_1^2 - 2 a_P d_1 \\cos(\\theta)$$\n\nResolvendo a equação de segundo grau,\n\n$$d_1 = \\frac{a_P \\pm \\sqrt{a_P^2 - 4(a_A^2 - a_P^2)}}{2}$$\n\nSimplificando,\n\n$$d_1 = \\frac{-a_P + \\sqrt{4a_A^2 - 3a_P^2}}{2}$$\n\nSabendo que $d_1 > 0$ e que a distância até o asteroide é $d = d_1 + a_P$,\n\n$$d = a_P + \\frac{-a_P + \\sqrt{4a_A^2 - 3a_P^2}}{2} = \\frac{a_P + \\sqrt{4a_A^2 - 3a_P^2}}{2} \\approx 5,24 \\text{ UA}$$\n\n(c) Aplicando a lei dos senos para determinar $\\alpha$,\n\n$$\\frac{\\sin(\\alpha)}{d_1} = \\frac{\\sin(120^\\circ)}{a_A}$$\n\n$\\Rightarrow \\alpha = \\arcsin\\left(\\frac{\\sqrt{3}}{2} \\cdot \\frac{d_1}{a_A}\\right) \\approx 25,2^\\circ$\n\nO ângulo de separação entre o PL-01 e DV-41 é $\\beta = \\alpha + 60^\\circ \\approx 85,2^\\circ$.\n\n(d) O período para que isso volte a ocorrer é o período sinódico, dado por\n\n$$\\frac{1}{T_S} = \\frac{1}{T_P} - \\frac{1}{T_A}$$\n\nSubstituindo $T_P = 2\\pi \\sqrt{\\frac{a_P^3}{GM}}$ e $T_A = 2\\pi \\sqrt{\\frac{a_A^3}{GM}}$,\n\n$$T_S = \\frac{1}{\\left|\\frac{1}{T_P} - \\frac{1}{T_A}\\right|} \\approx 5,46 \\text{ anos}$$\n\n(e) A diferença angular é $\\Delta \\theta = 2\\beta$. Sabendo que a velocidade angular relativa é dada por $\\omega_s = \\frac{2\\pi}{T_S}$, o tempo será\n\n$$\\Delta t = \\frac{\\Delta \\theta}{\\omega_s} = \\frac{2\\beta}{\\frac{2\\pi}{T_S}} = \\frac{T_S \\cdot 2\\beta}{360^\\circ} \\approx 2,65 \\text{ anos}$$\n\n(f) A velocidade angular é dada por $\\omega = \\frac{v}{d}$, onde $v$ é a velocidade relativa entre o planeta e o asteroide. Assim,\n\nv_P $= \\sqrt{\\frac{GM}{a_P}}$, \\quad v_A $= \\sqrt{\\frac{GM}{a_A}}$\n\n$$v = |v_P - v_A| = \\sqrt{GM} \\left( a_P^{-1/2} - a_A^{-1/2} \\right)$$\n\nA distância é $d = a_A - a_P$. Portanto,\n\n$$\\omega = \\frac{\\sqrt{GM}(a_P^{-1/2} - a_A^{-1/2})}{a_A - a_P} \\approx 0,880 \\text{ rad/ano}$$\n\n(g) A escala de placa do telescópio é dada por $s = \\frac{1}{500 \\text{ mm}} = 0,002 \\text{ rad/mm}$.\n\nPara percorrer o equivalente a um pixel ($10 \\mu$m), é necessário um deslocamento angular de $\\Delta \\theta = s \\cdot 10 \\mu m = 2 \\times 10^{-5} \\text{ rad}$.\n\nO tempo de exposição é $t = \\frac{\\Delta \\theta}{\\omega} = \\frac{2 \\times 10^{-5}}{0,880} \\approx 717 \\text{ s} = 11,9 \\text{ min}$",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

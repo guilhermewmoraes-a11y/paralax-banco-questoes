@@ -1,0 +1,364 @@
+{
+  "questoes": [
+    {
+      "id": "USAAAO-2023-SECONDEX-B01-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2023,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. (10 pontos) White Dwarfs são estrelas em sua última fase de vida que não colapsam apenas pela pressão de degeneração eletrônica. Essa pressão é uma força para fora exercida pelos elétrons dentro da estrela, que são fermiões sujeitos ao princípio de exclusão de Pauli. Podemos encontrar seu valor através da seguinte fórmula, derivada da teoria dos gases de fermiões:\n\n$p_{\\text{electron}} = \\frac{2}{3} \\frac{\\hbar^2}{5m_e} (3\\pi^2 n)^{2/3}$,\n\nonde $n$ é a densidade de elétrons na estrela. Essa pressão equilibra a pressão gravitacional interna, dada por:\n\n$p_{\\text{grav}} = - \\frac{G M^2}{5 R}$,\n\nonde $G$ é a constante gravitacional e $R$ é o raio da estrela.\n\n(a) (8 pontos) Se a estrela contém núcleos com número atômico $Z$ e massa nuclear $A$, qual é o valor da densidade do white dwarf em função de sua massa total $M$, $A$, $Z$ e outras constantes fundamentais?\n\n(b) (2 pontos) Encontre o valor de $k$ na relação $M \\propto V^k$, onde $V$ é o volume da estrela.",
+      "dicas": [
+        "Lembre-se de que a densidade do white dwarf é inversamente proporcional à massa total da estrela.",
+        "Use as relações entre número de átomos, massa nuclear e densidade para expressar $n$ em termos de $\\rho$."
+      ],
+      "resolucao": "Solução:\n\n(a) Para obter a pressão eletrônica em função da densidade, utilizamos que $n = \\frac{N Z}{V}$, onde $N$ é o número de átomos na estrela. Como podemos considerar que apenas os prótons e neutrons contribuem para a massa do átomo, temos que $N = \\frac{M}{A m_p}$, e assim $n = \\frac{Z \\rho}{A m_p}$. Além disso, como $\\rho = \\frac{M}{\\frac{4}{3}\\pi R^3}$, então:\n\n$R^3 = \\frac{3 M}{4 \\pi \\rho}$.\n\nPortanto, equilibrando a pressão eletrônica e gravitacional (condição para existência do white dwarf), obtemos o valor da densidade:\n\n$\\frac{\\hbar^2}{5 m_e} (3\\pi^2 n)^{2/3} = \\frac{G M^{2}}{5 R}$.\n\nSubstituindo $n$ e resolvendo, encontramos que a densidade é dada por:\n\n$\\rho = \\left( \\frac{108 \\pi^3 \\hbar^6}{5 G^2 m_e^2 A^{5/3} Z^{5/3}} \\right)^{1/4}$.\n\n(b) A partir do item (a), vemos que $\\rho \\propto M^{-2}$. Portanto, $k = -2$ e $M V$ é uma constante para white dwarfs.",
+      "ferramentas": [
+        "Teoria dos gases de fermiões",
+        "Equilíbrio de pressão eletrônica e gravitacional"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2023-SECONDEX-B02-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. (10 pontos) A Grande Nuvem de Magalhães (LMC) é uma galáxia com um deslocamento vermelho de $z \\approx 8,75 \\times 10^{-4}$.",
+      "dicas": [
+        "Use a relação $z = \\frac{v}{c}$ para calcular a velocidade radial.",
+        "A Lei de Hubble é válida apenas para galáxias distantes; a LMC está muito próxima."
+      ],
+      "resolucao": "Resolução:\n\n(a) É possível usar a seguinte expressão para determinar a velocidade radial da LMC:\n\n$z = \\frac{v}{c}$\n\n$v = cz$\n\nv $= 2,998 \\times 10^8 \\times 8,75 \\times 10^{-4}$\n\nv $= 2,62 \\times 10^5 \\text{ m/s}$\n\nComo o deslocamento vermelho é positivo, a galáxia está se afastando do Sistema Solar.\n\n(b) Utilizando a Lei de Hubble:\n\n$v = H_0 d$\n\nd $= \\frac{v}{H_0}$\n\nd $= \\frac{2,62 \\times 10^5}{70 \\times 10^3}$\n\nd $= 3,7 \\text{ Mpc}$\n\n(c) A Lei de Hubble é válida apenas para galáxias distantes. O deslocamento vermelho da LMC é extremamente baixo, o que indica que ela está muito próxima do Sistema Solar. O problema de usar a Lei de Hubble com galáxias próximas é que os efeitos gravitacionais têm um impacto significativo nas velocidades, tornando impreciso o cálculo que considera apenas a velocidade de expansão do Universo. Para galáxias distantes, esses efeitos são negligíveis comparados à velocidade resultante da expansão do Universo, mas não é o caso para a LMC.",
+      "ferramentas": [
+        "Relação entre deslocamento vermelho e velocidade radial",
+        "Lei de Hubble"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2023-SECONDEX-B03-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. (15 pontos) Culmination Time\n\n(a) (12 pontos) Em Lubbock, Texas ($\\lambda = 101^\\circ 53'1\"$, $\\phi = 33^\\circ 35'1\"$) em 22 de setembro, qual é a hora local do culminação superior de Vega ($\\alpha = 18 \\text{h} 37 \\text{m}$, $\\delta = 38^\\circ 47'1\"$)? O fuso horário de Lubbock é CDT (UTC-5). Suponha que a equação do tempo seja 6 minutos no momento relevante, na convenção de hora solar média menos hora verdadeira.\n\n(b) (3 pontos) Nome os dois fatores primários que contribuem para a equação do tempo e dê uma explicação breve de porquê cada um faz com que o tempo solar difira do tempo médio.",
+      "dicas": [
+        "Use o conceito de hora sidereal local e relação entre ascensão reta e culminação superior.",
+        "Lembre-se da diferença entre hora solar verdadeira e média, considerando a equação do tempo."
+      ],
+      "resolucao": "3. (15 pontos) Culmination Time\n\n(a) 22 de setembro é o equinócio de outono, portanto, a ascensão reta do Sol é 12 horas.\n\nPor $\\Theta = h + \\alpha$, onde $\\Theta$ é a hora sidereal local, $h$ é o ângulo horário e $\\alpha$ é a ascensão reta, a hora sidereal local no momento da culminação superior de Vega (ângulo horário 0) é $\\Theta = \\alpha_{Vega}$.\n\nPortanto, o ângulo horário do Sol é $\\alpha_{Vega} - 12$ horas e a hora solar verdadeira é $\\alpha_{Vega}$.\n\nAplicando a equação do tempo (ET), a hora solar média é $\\alpha_{Vega} - ET$.\n\nA hora solar verde da Greenwich é, portanto, $\\alpha_{Vega} - ET - \\lambda$, usando a convenção de longitude positiva a leste. Para converter para fusos horários, subtrai-se 5 horas (o fuso horário de Lubbock é CDT, UTC-5).\n\nRealizando os cálculos:\n\n$18 \\text{h} 37 \\text{m} - 6 \\text{min} + 101^\\circ 53'1\" - 5 \\text{h} = 20:19$.\n\n(b) Os dois fatores primários são:\n\n- **Eccentricidade da órbita terrestre**: o Sol não se move no céu a uma velocidade angular constante em relação às estrelas de fundo, diferentemente do Sol médio.\n\n- **Obliquidade do eixo ecuatorial**: o Sol está na eclíptica, enquanto o Sol médio está na equador; a velocidade angular do Sol não é sempre paralela à equador, contribuindo para a não uniformidade no aumento da ascensão reta.",
+      "ferramentas": [
+        "Cálculo de hora sidereal local",
+        "Relação entre ascensão reta e culminação superior"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2023-SECONDEX-B04-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2023,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. (20 points) Hyperfine splitting\n\nThe 21cm spectral line of hydrogen is a result of the interaction between the electron’s and proton’s quantum mechanical spin (known as hyperfine splitting).\n\nThe spins can be either aligned or anti-aligned. When a hydrogen atom decays from the higher energy state to the lower energy state, a photon is emitted with energy equal to the energy difference in these two states.\n\nThe intrinsic magnetic moment of the electron $\\mu_e$ is approximately equal to the Bohr magneton $\\mu_B = \\frac{e\\hbar}{2m_e}$, and the intrinsic magnetic moment of the proton $\\mu_p$ is roughly $\\frac{2.8 e\\hbar}{2m_p}$. Electrons and protons (and any particles with spin $\\frac{1}{2}$) have permanent magnetic dipole moments $\\vec{m}$ with magnitude equal to the intrinsic magnetic moment.\n\n**(a)** (5 points) Consider two classical magnetic dipoles $\\vec{m}_1$, $\\vec{m}_2$ separated by a distance $\\vec{r} = r \\hat{r}$. The magnetic field from a perfect magnetic dipole $\\vec{m}$ is $\\vec{B} = \\frac{\\mu_0}{4\\pi} \\frac{3(\\vec{m} \\cdot \\hat{r}) \\vec{r}}{r^3} - \\frac{\\vec{m}}{r^3}$. The potential energy of a magnetic dipole in an external magnetic field $\\vec{B}$ (e.g. the field created by the other dipole) is $U = -\\vec{m} \\cdot \\vec{B}$. Using these two formulas together, what is the interaction energy $U_{int}$ of the interaction between two magnetic dipoles $\\vec{m}_1$, $\\vec{m}_2$ separated by a distance $\\vec{r} = r \\hat{r}$?\n\n**(b)** (6 points) In our case, we can assume that $r$ is the Bohr radius $a_0$, and both $\\vec{m}_1$ and $\\vec{m}_2$ are oriented perpendicularly to $\\vec{r}$. What is the interaction energy $U_{int}$ between the magnetic moments of the proton and the electron? Write your answer in terms of $\\vec{m}_p \\cdot \\vec{m}_e$.\n\n**(c)** (2 points) Which state is the lower energy state: the state where the spins are aligned, or the state where the spins are anti-aligned?\n\n**(d)** (7 points) The energy of the photon emitted by the transition between these two states is equal to the energy difference in the two states. What value would you predict for the wavelength of the 21cm spectral line? (You should get the right answer to within an order of magnitude, but note that we are treating a quantum mechanical system classically and so there will be large errors.)",
+      "dicas": [
+        "Lembre-se que o momento magnético intrínseco é proporcional ao spin.",
+        "O cálculo da energia de interação entre dipolos magnéticos requer atenção aos termos vetoriais."
+      ],
+      "resolucao": "Solution:\n\n(a) The interaction energy between the pair of magnetic dipoles is equal to the potential energy of one of the dipoles due to the other dipole’s magnetic field. We can write this as\n\n$U_{int} = -\\vec{m}_1 \\cdot \\vec{B}(\\vec{m}_2) = -\\vec{m}_1 \\cdot \\frac{\\mu_0}{4\\pi} \\left( \\frac{3(\\vec{m}_2 \\cdot \\hat{r}) \\vec{r}}{r^3} - \\frac{\\vec{m}_2}{r^3} \\right) = -\\frac{\\mu_0}{4\\pi} \\left( \\frac{3(\\vec{m}_1 \\cdot \\hat{r})(\\vec{m}_2 \\cdot \\hat{r})}{r^3} - \\frac{\\vec{m}_1 \\cdot \\vec{m}_2}{r^3} \\right)$\n\nIt’s good to check - this expression is symmetrical in $\\vec{m}_1$ and $\\vec{m}_2$, so it didn’t matter which of the dipoles we used to do the calculation.\n\n(b) Since $\\vec{m}_1$ and $\\vec{m}_2$ are perpendicular to $\\vec{r}$, the $\\vec{m} \\cdot \\vec{r}$ terms vanish and the expression simplifies dramatically. If we plug in $a_0$ for the radius $r$, then the interaction energy becomes:\n\n$U_{int} = \\frac{\\mu_0}{4\\pi a_0^3} \\vec{m}_p \\cdot \\vec{m}_e$\n\n(c) $\\vec{m}_p \\cdot \\vec{m}_e$ is positive if the spins are aligned and negative if they are anti-aligned. Since $U_{int}$ is proportional to $\\vec{m}_p \\cdot \\vec{m}_e$, we can see that the higher energy state has the spins aligned while the lower energy state has the spins anti-aligned.\n\n(d) The magnitude of $\\vec{m}$ for the electron or proton is just equal to the intrinsic magnetic moment. This means that the aligned state has interaction energy\n\n$E^+ = \\frac{\\mu_0}{4\\pi a_0^3} \\mu_e \\mu_p$\n\nand the anti-aligned state has interaction energy\n\n$E^- = - \\frac{\\mu_0}{4\\pi a_0^3} \\mu_e \\mu_p$\n\nThe energy of the emitted photon is equal to the energy difference in these two states, which is\n\n$\\Delta E = E^+ - E^- = 2 \\frac{\\mu_0}{4\\pi a_0^3} \\mu_e \\mu_p = \\frac{\\mu_0}{4\\pi a_0^3} \\cdot \\frac{2.8 (e \\hbar)^2}{m_e m_p}$\n\n$= 1.1 \\times 10^{-6}\\,\\text{eV}$\n\nThe energy of a photon is $E = \\frac{hc}{\\lambda}$, so the corresponding wavelength of this photon is 112 cm.\n\n(As it turns out, this is off from the correct value by a factor of exactly $\\frac{16}{3}$, which can only be explained by quantum mechanics. Specifically, the wavefunctions of the nucleus and electron actually overlap, whereas we assumed they were discrete point particles with a well-defined separation.)",
+      "ferramentas": [
+        "Mecânica clássica dos dipolos magnéticos",
+        "Relações entre momento magnético e spin"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2023-SECONDEX-B05-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2023,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. (20 points) Astrophysics studies both the smallest and largest scales of physics. The latter is one of the main focuses of cosmology. Here, we look into the former - the role of quantum mechanics in the astrophysics of stars. For this problem, assume that the Sun’s core has a proton number density of\n\n![Legenda](/questoes/imagens/astronomia/internacionais/usaaao_2023_secondex_b05_q02_fig1.png)\n\n**(a)** (2 pontos) Suponha que dois núcleos de hidrogênio (prótons) estejam se movendo um para o outro com energia cinética inicial igual e esta energia cinética inicial venha da energia térmica média de um gás ideal, qual seria a temperatura Tclassical necessária para \"fusão\" ocorrer? Em mecânica quântica, partículas são descritas por funções de onda ψ, cujos módulos ao quadrado |ψ|² governam a probabilidade de encontrar a partícula em um estado particular (por exemplo, tendo uma posição, momento ou energia específica). Partículas se comportam como ondas com comprimento de onda dado pela comprimento de onda de Broglie λ = h/p, onde p é o momento da partícula e h é a constante de Planck. É conveniente definir p = ℏk, onde k é o vetor de onda e ℏ = h/(2π).\n\n**(b)** (2 pontos) Calcule o comprimento de onda de Broglie λdB em fm (1 fm = 10^{-15} m) para um próton com a energia térmica média de um gás ideal na temperatura do núcleo do Sol, Tc. Na Figura 1, vemos que é claramente impossível clássicamente que um núcleo faça passar pelo potencial da barreira com U0 > E (energia potencial maior que a energia total). No entanto, mecânica quântica dá uma probabilidade não nula de \"tunel\" através da barreira. Para resolver ψ nas regiões antes, dentro e depois da barreira, podemos usar um ansatz ψ(x) = Ae^{ikx}, onde A é uma constante de normalização e k(x) $= \\sqrt{2m(E - V(x))}/$\\hbar.\n\n**(c)** (2 pontos) Em quais regiões da Figura 1 o valor de k é puramente real? Puramente imaginário?\n\n**(d)** (2 pontos) Modelando a reação principal de fusão do Sol como um único processo onde dois prótons e dois nêutrons se combinam para formar um núcleo He-4, calcule quantas unidades de energia são liberadas em uma única reação de fusão.\n\n**(e)** (6 pontos) Não todo colisão próton-próton resulta em fusão. Calcule a probabilidade Pfusion por próton necessária para sustentar a luminosidade atual do Sol. Você pode assumir que 1% da massa do Sol é composta de prótons disponíveis para fusão. Para esta parte, trate a reação de fusão como uma colisão entre dois prótons (ou seja, ignore os nêutrons). Assuma que a seção transversal para colisão é dada por πλ^2_{dB}, onde λdB é o comprimento de onda de Broglie correspondente a estar em equilíbrio térmico na temperatura Tc.\n\n**(f)** (6 pontos) Considere um próton (movendo-se) no potencial do outro (em repouso) no modelo simplificado 1D da Figura 1. Suponha que U0 seja dado pela energia de repulsão coulombiana dos dois núcleos para um parâmetro de impacto específico, onde um próton é repelido por força coulombiana com energia cinética inicial (fora da barreira) igual à energia térmica média E. Assumindo que a energia potencial V(x) = 0 fora da barreira, calcule a temperatura Tquantum tal que a probabilidade de prótons tunelarem através da barreira e fusão seja Pfusion.",
+      "dicas": [
+        "Use o modelo clássico para calcular a energia térmica média de um gás ideal.",
+        "O comprimento de onda de Broglie é crucial para entender a probabilidade quântica de tunelamento."
+      ],
+      "resolucao": "Solução:\n\n(a) Temos 2K $= \\frac{3k_B T_{classical}}{\\hbar}$.\n\n(b) Temos \\lambda_{dB} $= \\sqrt{\\frac{3k_B T_c}{m_p}}$.\n\n(c) Antes e depois da barreira, k é puramente real; dentro da barreira, k é puramente imaginário.\n\n(d) A deficiência de massa para a reação simplificada de fusão próton-próton é $\\Delta m = 29.7$ MeV/c^2, então o valor em energia é E $= \\Delta m c^2 = 29.7$ MeV.\n\n(e) O número de colisões por segundo é dado por R_c = $n_p \\pi$ \\lambda_{dB}$^2 \\frac{3k_B T_c}{m_p}$, onde n_p é a densidade de prótons. Para sustentar a luminosidade do Sol, precisamos que o número total de reações por segundo seja N = $8 \\times 10^{37} s^{-1}$. Assim, a probabilidade de fusão por próton é P_{fusion} $= \\frac{N}{n_p R_c}$.\n\n(f) A transmissão através da barreira segue como e^{$-2\\alpha b$}, onde $\\alpha = \\sqrt{\\frac{2m(U_0 - E)}{\\hbar^2}}$ é o termo imaginário. Com P_{fusion} = 10^{-31} e E $= \\frac{3k_B T_c}{2}$, encontramos que a temperatura T_{quantum} satisfaz a equação para a probabilidade de tunelamento.",
+      "ferramentas": [
+        "Comprimento de onda de Broglie",
+        "Tunelamento quântico"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2023-SECONDEX-B06-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. (25 pontos) Into the Wilds\n\nVocê é um astronauta explorando partes inexploradas do espaço em seu navio espacial confiável, quando de repente cai em uma porta mágica para outro universo!\n\nProcurando uma forma de voltar para casa, você voa até o sistema solar mais próximo. Assim como os sistemas solares normais, ele abriga vários planetas em órbita ao redor de uma estrela — exceto com uma pequena diferença: é minúsculo! A estrela tem apenas 4 quilômetros de diâmetro e o todo sistema solar poderia caber dentro de um pequeno país na Terra.\n\nVocê sabe sua astrofísica bem o suficiente para saber que isso deveria ser impossível! A única explicação é que alguma lei da física funciona diferente neste universo. Como você ainda está vivo, a química deve permanecer inalterada, então mecânica quântica e eletromagnetismo devem funcionar como você está acostumado.\n\nPortanto, o único coisa que pode ser diferente é a gravidade.\n\nVocê decide fazer alguns experimentos ao redor do sistema solar para descobrir exatamente o que difere sobre a gravidade aqui.\n\n(a) (10 pontos) Primeiro você mede os períodos orbitais ti e semi-eixos maiores ai dos planetas no sistema solar. Você nomeia os planetas P1 até P5, porque é incrivelmente inovador.\n\nSeus dados são os seguintes:\n\nPlanet | a (km) | t (minutos)\n\nP1 | 5.1 | 1:51\n\nP2 | 9.0 | 4:10\n\nP3 | 12.1 | 6:38\n\nP4 | 17.0 | 11:02\n\nP5 | 20.3 | 14:46\n\nCom base nesses dados, você acha que a gravidade aqui segue a lei de inverso quadrático? Justifique sua resposta com cálculos e/ou desenhando um gráfico adequado (não precisa ser muito formal com estatística aqui, qualquer argumento bem fundamentado pode garantir crédito completo).\n\n(b) (3 pontos) Se a massa da estrela é M e a constante gravitacional neste universo é G1, então qual é o valor de G1M?\n\n(c) (5 pontos) Após escapar险amente de ser devorado pela fauna local de P5, você penetra na atmosfera tempestuosa de P4 para descobrir que ele está quase inteiramente composto de água (ρ = 997 kg/m³) com um raio de 500 m. Enquanto está em seu navio flutuando na superfície da água, você experimenta uma gravidade pesada — 2 vezes o que você está acostumado na Terra.\n\nQual é a constante gravitacional neste universo?\n\n(d) (2 pontos) Qual é a massa do sistema solar estelar?\n\n(e) (5 pontos) Você nota que esta estrela parece amarelo-ora, sugerindo que sua temperatura superficial é um pouco menor do que o Sol. Tomando um espectro, você mede que a radiação espectral desta estrela pica em uma comprimento de onda de 916 nm.\n\nA vida útil de uma estrela pode ser estimada aproximadamente com base na luminosidade e na massa de combustível disponível para queimar*. Use um argumento simples de escala para estimar a vida útil deste sistema solar. Explique sua razão.\n\n(Hint: use o tempo de vida do Sol como referência, 10¹⁰ anos).\n\n*Uma calculação mais cuidadosa mostra que a temperatura no núcleo da estrela não seria suficiente para iniciar fusão nuclear, então física nuclear deve funcionar diferente aqui para permitir que a fusão seja possível. Vamos ignorar isso por este problema.",
+      "dicas": [
+        "Verifique se os dados de Kepler estão consistentes com a lei da gravitação.",
+        "Use as unidades corretas para calcular a constante gravitacional."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos analisar cada parte do problema.\n\n**Parte (a):**\n\nSe a gravidade segue a lei de inverso quadrático, então Kepler's third law deve se aplicar: $t^2 \\propto a^3$ para objetos orbitando ao redor da mesma massa. Calculamos o valor de $\\frac{t^2}{a^3}$ para cada planeta:\n\n| Planeta | $a$ (km) | $t$ (minutos) | $\\frac{t^2}{a^3}$ ($10^{-2} \\, \\text{min}^2 \\text{km}^{-3}$) |\n\n|---------|------------|-----------------|-----------------------------------------------|\n\n| P1      | 5.1        | 1:51             | 2.58                                          |\n\n| P2      | 9.0        | 4:10             | 2.38                                          |\n\n| P3      | 12.1       | 6:38             | 2.48                                          |\n\n| P4      | 17.0       | 11:02            | 2.47                                          |\n\n| P5      | 20.3       | 14:46            | 2.57                                          |\n\nO valor médio é $\\frac{t^2}{a^3} = 2.50 \\times 10^{-2} \\, \\text{min}^2 \\text{km}^{-3}$ com desvio padrão de $0.08 \\times 10^{-2} \\, \\text{min}^2 \\text{km}^{-3}$, o que é comparativamente pequeno e provavelmente apenas resultado de erros aleatórios na medição. Isso indica que os dados são consistentes com $\\frac{t^2}{a^3}$ sendo constante, ou seja, a gravidade segue a lei de inverso quadrático.\n\n**Parte (b):**\n\nDa terceira lei de Kepler:\n\n$$\\frac{t^2}{a^3} = \\frac{4\\pi^2}{G_1M}$$\n\nSubstituindo o valor médio $\\frac{t^2}{a^3} = 2.50 \\times 10^{-2} \\, \\text{min}^2 \\text{km}^{-3}$:\n\n$$G_1M = \\frac{4\\pi^2 a^3}{t^2} = 4.39 \\times 10^{8} \\, \\text{m}^3 \\text{s}^{-2}$$\n\n**Parte (c):**\n\nA massa de P4 é:\n\n$$m = \\frac{4}{3}\\pi r^3 \\rho = 5.22 \\times 10^{11} \\, \\text{kg}$$\n\nA aceleração gravitacional na superfície é $a = \\frac{G_1m}{r^2}$, então:\n\n$$G_1 = \\frac{ar^2}{m}$$\n\nCom $a = 2 \\times 9.81 \\, \\text{m/s}^2$ e $r = 500 \\, \\text{m}$:\n\n$$G_1 = 9.4 \\times 10^{-6} \\, \\text{m}^3 \\text{kg}^{-1} \\text{s}^{-2}$$\n\n**Parte (d):**\n\nA massa da estrela é:\n\n$$M = \\frac{G_1M}{G_1} = 4.7 \\times 10^{13} \\, \\text{kg}$$\n\n**Parte (e):**\n\nUsando a lei de Wien e o princípio da conservação de energia:\n\n$$L_{\\text{estrela}} = 4\\pi r^2 \\sigma T^4$$\n\nCom $T = \\frac{2898 \\, \\mu \\text{m} \\cdot \\text{K}}{916 \\, \\text{nm}}$:\n\n$$L_{\\text{estrela}} = 3.23 \\times 10^{14} \\, \\text{W}$$\n\nA vida útil é proporcional à massa dividida pela luminosidade:\n\n$$T_{\\text{estrela}} = \\frac{T_d M_d}{L_d} \\cdot \\frac{M_{\\text{estrela}}}{L_{\\text{estrela}}}$$\n\nCom $T_d = 10^{10}$ anos e $M_d$ para o Sol:\n\n$$T_{\\text{estrela}} \\approx 3 \\times 10^5 \\, \\text{anos}$$",
+      "ferramentas": [
+        "Lei de Kepler (terceira lei)",
+        "Cálculo da massa de um objeto esférico"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2023-SECONDEX-B07-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. (45 pontos) The Sundial II\n\nApós ganhar uma compreensão do solstício e como o caminho da sombra é uma reta nos equinócios, indo de Oeste para Leste, Leo agora quer criar o seu próprio.\n\nEm 6h da manhã em 20 de março, quando o Sol está nascente, Leo, que está em p40°N, 75°Wq, planta uma (reta) vara vertical no chão. Nesse momento, ele marca um (finito) segmento de reta no chão na direção da sombra da vara nesse momento, rotulando-o com o horário atual.\n\nCada hora depois disso, às horas, ele marca uma nova linha na direção atual da sombra. Para as próximas duas partes, mostre um cálculo ou explique sua resposta para receber crédito. Calcular valores específicos não é necessário, mas pode ajudar nas partes posteriores.\n\n(10 pontos)\n\n**(a)** O ângulo entre as linhas correspondentes a 12h e 13h é maior, igual ou menor que 15°?\n\n**(b)** O ângulo entre as linhas correspondentes a 17h e 18h é maior, igual ou menor que 15°? Em 18h, após desenhar sua última linha, o Sol se põe. Leo começa a limpar seu setup, removendo a vara. Para verificar seus cálculos contra experimento, Leo mede os ângulos entre pares de linhas no chão usando um prótimo muito preciso e obtém os seguintes valores (somas rolantes também são fornecidas): Linhas Ângulo (graus) De 6h (graus) 6h-7h 9,00570 9,00570 7h-8h 9,48468 18,49038 8h-9h 10,90026 29,39064 9h-10h 13,56767 42,95832 10h-11h 17,77405 60,73237 11h-12h 22,66646 83,39883 12h-13h 24,81144 108,21027 13h-14h 21,90336 130,11363 14h-15h 16,95555 147,06918 15h-16h 13,00713 160,07630 16h-17h 10,58101 170,65731 17h-18h 9,34269 180,00000 Notavelmente, ele encontra que eles se desviam dos valores que espera! Após verificar cuidadosamente seus cálculos e medidas e não encontrar discrepâncias, Leo suspeita que a vara pode ter sido ligeiramente inclinada. Infelizmente, ele já removeu a vara e agora não consegue medí-la diretamente. Para ajudar Leo, queremos reconstruir os parâmetros da inclinação da vara. Enquanto trabalha nas seguintes partes, lembre-se desse objetivo geral; pode ser útil pensar em todos os passos primeiro antes de prosseguir. Ignore a refração atmosférica e a equação do tempo. (35 pontos)\n\n**(c)** Para começar, defina um sistema de coordenadas 2-D para o chão, onde o eixo x aponta ao Norte e o eixo y aponta ao Leste. Escolha e indique claramente uma origem adequada.\n\n**(d)** Escolha um horário específico durante o dia quando o Sol está acima do horizonte. Em seu sistema de coordenadas, calcule as coordenadas da ponta da sombra. Indique claramente o horário escolhido e quais suposições foram feitas, justificando as suposições se não forem gerais.\n\n**(e)** A partir dessas coordenadas e outras informações, encontre uma condição sobre a localização do outro extremo da vara. Forneça sua resposta como uma equação linear na forma y = mx + b para alguns m, b.\n\n**(f)** Determine mais condições se necessário e resolva para encontrar as coordenadas do outro extremo da vara.\n\n**(g)** Determine o ângulo, em relação à vertical, que a vara estava inclinada e em qual direção. De acordo com o método escolhido, os pontos nas subpartes podem variar. Devido aos valores pequenos envolvidos, recomenda-se carregar cálculos até pelo menos 4 casas decimais. Respostas para a última parte serão inteiros. Não há crédito por palpites sem justificativa.",
+      "dicas": [
+        "Use o equinócio de primavera para calcular a velocidade angular do Sol (15° por hora).",
+        "O ângulo entre as linhas corresponde à diferença de azimute solar entre os horários."
+      ],
+      "resolucao": "Solução:\n\n(a) A primeira observação importante é que, como a vara está vertical e perpendicular ao chão, a linha da sombra aponta na direção oposta ao azimute do Sol no momento. Portanto, podemos comparar ângulos entre linhas comparando mudanças de azimute solar entre dois horários.\n\nComo 20 de março é o equinócio da primavera (o que também pode ser deduzido pelo problema mencionando o Sol nascente às 6h e seta às 6h), o Sol percorre um grande círculo no céu a uma taxa constante de 15° por hora. Seja C₁₂, C₁, C₅, C₆ pontos ao longo do grande círculo onde o Sol está às 12h, 13h, 17h e 18h respectivamente.\n\nComo o Sol nasce às 6h e se põe às 6h, sabemos que o tempo solar corresponde ao horário local (o que também é confirmado como 75°W está dentro do fuso horário). Portanto, a diferença de azimute entre C₁₂ e C₁ é maior que 15°.\n\n(b) O ângulo entre as linhas correspondentes a 17h e 18h é menor que 15°. Isso pode ser demonstrado usando triângulos esféricos, como o triângulo C₅H₅W onde H₅ é um ponto na superfície terrestre.\n\n(c) Para resolver este problema, existem dois métodos possíveis: 'Ponta da vara' ou 'Base da vara'. O método 'ponta da vara' define a origem como o ponto diretamente abaixo da ponta da vara. Este método é mais útil para calcular as posições das pontas de sombra.\n\n(d) Usando o método 'ponta da vara', introduzimos uma variável h₀ para a altura da ponta da vara acima do chão. Como o problema é invariante sob rescaling, podemos definir h₀ como um valor arbitrário positivo (que será dividido no final).\n\nPara determinar as coordenadas da ponta da sombra em um horário T horas após o meio-dia:\n\n- Calcule o azimute solar: EC = 15°(T + 6)\n\n- Use a lei dos cosenos esférico para encontrar o ângulo ZC\n\n- O ângulo de altitude é dado por h = 90° - ZC\n\n(e) A equação linear que descreve a posição do outro extremo da vara pode ser derivada usando as coordenadas das pontas de sombra e a relação entre altura e distância.\n\n(f) Resolvendo o sistema de equações obtido, encontramos as coordenadas do outro extremo da vara em função do horário escolhido.\n\n(g) O ângulo de inclinação da vara é calculado usando a diferença entre a posição real e a posição ideal (sem inclinação). Como os valores são pequenos, o cálculo deve ser feito com precisão até 4 casas decimais. A resposta final é um valor inteiro.\n\n![Figura 1 (Página 12)](/questoes/imagens/astronomia/internacionais/usaaao_2023_secondex_b07_q01_fig1.png)\n\n![Figura 2 (Página 14)](/questoes/imagens/astronomia/internacionais/usaaao_2023_secondex_b07_q01_fig2.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2023-SECONDEX-B08-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. (40 pontos) Um novo cometa interestelar está prestes a entrar no sistema solar, e Erez está muito animado para calcular alguns elementos keplerianos em sua aproximação e descobrir onde ele vai!\n\nO cometa, dubiado Scratcher Crab pela comunidade astronômica (por nenhum motivo particular), está se aproximando do sistema solar com uma velocidade de 29.8 km/s na direção de Altair, que tem coordenadas equatoriais α = 19h51m e δ = 8°51'. Se o cometa continuasse viajando em linha reta com sua velocidade atual, sua proximidade mais próxima do Sol seria a distância de 1 AU, e em 21 de março, ele passaria brevemente por conjunção superior.\n\nPara referência, segue um diagrama dos elementos orbitais. Note que o longitude do nó ascendente é medido a partir de Aries e o argumento do periastro é medido a partir do nó ascendente:\n\n![Legenda](/questoes/imagens/astronomia/internacionais/usaaao_2023_secondex_b08_q02_fig1.png)\n\n**(a)** Quais são a excentricidade e o semi-eixo maior da órbita?\n\n**(b)** Quais são a inclinação da órbita e o longitude do nó ascendente, ambos medidos com referência ao plano equatorial (não à eclíptica)?\n\n**(c)** Qual é a distância angular entre as trajetórias de entrada e saída do cometa?\n\n**(d)** Qual é o argumento do periastro?\n\n**(e)** Quais são as coordenadas equatoriais de saída do cometa?\n\n**(f)** Erez quer verificar seus cálculos fazendo algumas observações quando o cometa cruza o plano da eclíptica. Neste momento, qual é a movimento próprio do cometa no referencial do Sol (não da Terra)? Dê sua resposta em suas componentes equatoriais µα e µδ.",
+      "dicas": [
+        "Use o conceito de impact parameter para encontrar a excentricidade.",
+        "O plano orbital do cometa está no plano que contém o Sol, Altair e Aries (equinócio)."
+      ],
+      "resolucao": "Para resolver esta questão, utilizamos os seguintes passos:\n\n1. **Cálculo da excentricidade e semi-eixo maior**:\n\n   - Utilizamos a equação vis-viva para encontrar a energia específica: $\\epsilon = \\frac{v^2}{2} - \\frac{\\mu}{r}$.\n\n   - Como o cometa está se aproximando do Sol, temos que $r$ é infinito e portanto $\\epsilon = \\frac{v^2}{2}$.\n\n   - Substituindo os valores: $\\epsilon = \\frac{(29.8)^2}{2} = 441.02 \\text{ km}^2/\\text{s}^2$.\n\n   - O impact parameter é dado como $b = 1 \\text{ AU}$, que corresponde ao semi-eixo menor da órbita hipérbole: $b = a \\sqrt{1 - e^2}$.\n\n   - Para uma hipérbole, temos $p = \\frac{b^2}{a} = \\frac{1.496 \\times 10^{11}}{e}$ (em metros).\n\n2. **Inclinação da órbita e longitude do nó ascendente**:\n\n   - O plano orbital está no plano que contém o Sol, Altair e Aries.\n\n   - Portanto, o nó ascendente é $180^\\circ$ (Aries).\n\n   - Usando a relação de triângulo esférico para encontrar a inclinação: $i = \\cot^{-1}(\\cot(δ) \\sin(α))$, onde $α = 19h51m$ e $δ = 8^\\circ51'$.\n\n3. **Distância angular entre as trajetórias**:\n\n   - Para uma hipérbole com excentricidade $e = \\sqrt{2}$, a distância angular é de $90^\\circ$ (ou $270'`). 4. **Argumento do periastro**: - O argumento do periastro é calculado como$ω = $117^\\circ + 135^\\circ = 252^\\circ$$. 5. **Coordenadas equatoriais de saída**: - Usando a lei dos senos e cossenos esféricos, encontramos$δ_X = 4'34\"$e$α_X = 13h48m$. 6. **Movimento próprio no referencial do Sol**: - A velocidade perpendicular ao raio é calculada como$v_{$\\text{desc}$} $= \\frac{L}{r}$$, onde$L$é o momento angular e$r$é a distância do nó descendente. - O movimento próprio é dado por$|$\\vec{μ}$| $= \\frac{v_{\\text{desc}}}{r} = 4.059 \\text{ rad/s}$$, com componentes$µ_α = $0.082 \\text{ as/s}$$e$µ_δ = $-0.015 \\text{ as/s}$$.$",
+      "ferramentas": [
+        "Equações vis-viva",
+        "Relação de impact parameter para hipérboles",
+        "Triângulo esférico"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2023-SECONDEX-B09-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. (55 pontos) Finding Friends\n\nEm um futuro, a Terra é perfeitamente esférica e totalmente coberta por água. O marinheiro Andrew está em um barco inicialmente posicionado no equador de modo que γ, o equinócio vernal, esteja diretamente acima dele.\n\nEle observa uma estrela χ com coordenadas horizontais α e δ dadas por pα, δq = (15\", 10\"), onde \" representa minutos. Ele quer perseguir χ e precisa da sua ajuda.\n\nVocê pode assumir os seguintes valores numéricos para cada constante:\n\n• R‘ é o raio da Terra (mesmo valor atual).\n\n• ω = 2π/(24 horas) é a frequência angular terrestre.\n\n• Seu barco é muito rápido; sua velocidade máxima é |v| = ωR‘/4.\n\n• O equinócio vernal γ tem coordenadas celestiais p0\", 0\"q.\n\n• pα, δq = (15\", 10\").\n\n**(a)** (2 pontos) Calcule a distância angular entre γ e χ. Expressa sua resposta em graus. Em sua posição inicial, χ está acima do horizonte. À medida que ele navega para diferentes partes da planeta e o tempo passa, χ se move ao redor de seu céu noturno. Ele quer navegar seu barco para obter χ tão próximo possível do zênite. Para garantir eficiência máxima, ele precisa fazer alguns cálculos primeiro.\n\n**(b)** (2 pontos) Se ele não mover o barco de sua posição inicial, calcule a distância mínima ao zênite que χ atinge. Expressa sua resposta em graus. Observação: distância ao zênite é definida como a distância angular até o zênite.\n\n**(c)** (3 pontos) A partir de sua posição inicial quando γ está acima dele, ele direciona seu barco para norte e começa a navegar com velocidade |v|. χ primeiro cruza seu meridiano norte-sul ou o meridiano leste-oeste? Explique brevemente por que é assim.\n\n**(d)** (3 pontos) Calcule a distância ao zênite de χ quando ele primeira cruzar seu meridiano norte-sul. Expressa sua resposta em graus.\n\n**(e)** (15 pontos) Calcule a distância ao zênite de χ quando ele primeiro cruza seu meridiano leste-oeste. Expressa sua resposta em graus. Seja X o ponto em sua trajetória (no esfera celeste) onde χ atinge sua distância mínima ao zênite, e N o polo celeste norte. Note que X é um ponto na esfera celeste, não na Terra. Calcule =χXN. Expressa sua resposta em graus. Observação: Para esta parte apenas, você pode assumir que a declinação de X é pequena, portanto a aproximação.",
+      "dicas": [
+        "Use o teorema dos cossenos esférico para calcular distâncias angulares.",
+        "O zênite é definido como o ponto mais alto do céu; a distância ao zênite é angular."
+      ],
+      "resolucao": "Solução:\n\n(a) Seja N o polo celeste norte e d a distância desejada. O teorema dos cossenos esférico no triângulo △Nγχ dá:\n\n$$\\cos d = \\cos 90^\\circ \\cos (90^\\circ - \\delta) + \\sin 90^\\circ \\sin (90^\\circ - \\delta) \\cos \\alpha$$\n\n(b) Como χ está a leste, ele ainda não culminou. Se ele não se mover, o mínimo de distância ao zênite ocorre quando χ culmina.\n\nUma forma de calcular este valor é considerar a visão do horizonte: χ passa pela circunferência de declinação δ. Como ele está no equador, a equador celeste passa pelo zênite. Portanto, a distância mínima ao zênite é a distância entre a linha de declinação δ e o equador celeste, que é δ = 10\".\n\n(c) χ começa no quadrante nordeste do céu. Quando χ cruza o meridiano norte-sul, ele muda do hemisfério leste para oeste. Quando χ cruza o meridiano leste-oeste, ele muda do hemisfério norte para sul.\n\nEm tempo t, sua posição na esfera celeste é dada por (ωt, ωt/4), então pα, α/4q é um ponto em sua trajetória. Como α/4 < δ, χ culmina no céu norte dele. Portanto, χ passa o meridiano norte-sul antes do meridiano leste-oeste.\n\n(d) χ culmina quando tem a mesma ascensão right que Andrew, então ωt = α. A distância ao zênite é dada por:\n\n$$\\delta - \\alpha$$\n\n(e) Seja D sua posição na esfera celeste. Quando χ primeiro cruza o meridiano leste-oeste, D deve satisfazer =NDχ = $90^\\circ (como mostrado no diagrama abaixo)$. A linha vermelha no diagrama representa sua trajetória na esfera celeste (não é um círculo grande, portanto não podemos usá-la em nossos cálculos).\n\nPara calcular a distância ao zênite de χ quando ele primeiro cruza o meridiano leste-oeste:\n\n- A condição perpendicular implica que D é o vértice de outro círculo grande (chame Γ) que passa por ambos D e χ. Γ intersecta o equador em um ponto A, tal que DA = $90^\\circ$.\n\n- Como marcado no diagrama, sejam B e C os pés de χ e D do polo norte N, respectivamente (assim que =χBA = =DCA = $90^\\circ$). Como D é o vértice de Γ, DA = CA = $90^\\circ$.\n\n- Sabemos γB = α e γC = ωt, então AB = $90^\\circ + \\alpha - \\omega t$.\n\n- Também sabemos que χB = δ e DC $= \\omega t/4$.\n\nSeja ε = =χAB = =DAC. O teorema das quatro partes em ambos △χAB e △DAC dá:\n\n$$\\tan \\epsilon = \\frac{\\tan \\chi B}{\\sin AB} = \\frac{\\tan DC}{\\sin AC}$$\n\nSubstituindo valores conhecidos, isso reduz à equação:\n\n$$\\tan \\delta = \\cos (\\omega t - \\alpha) \\tan \\left( \\frac{\\omega t}{4} \\right)$$\n\nPara resolver numericamente para ωt, use iteração. Finalmente, a distância ao zênite é dada por:\n\n$$\\chi D = \\arccos \\left( \\sin \\delta \\sin \\left( \\frac{\\omega t}{4} \\right) + \\cos (\\omega t - \\alpha) \\cos \\delta \\cos \\left( \\frac{\\omega t}{4} \\right) \\right)$$\n\n(f) A distância ao zênite χX é mínima quando =χXγ = $90^\\circ$. Seja X1 o pé de X do polo norte N, então =NX1γ = $90^\\circ$. Se β = =NXχ:\n\n- N, X e X1 estão na mesma circunferência grande, =NXχ + =χXγ + =γXX1 = $180^\\circ$, o que implica =γXX1 = $90^\\circ - \\beta$.\n\n(g) Considere △NXχ. Sabemos os comprimentos de dois lados: Nχ = $90^\\circ - \\delta e NX = 90^\\circ - \\omega t/4$, e os valores dos ângulos adjacentes e opostos ( =N $= \\omega t - \\alpha e =X = \\beta$ ). Queremos encontrar o comprimento do ângulo de zênite, que é Xχ. Para resolver este problema, use a fórmula das quatro partes:\n\n$$\\sin \\left( \\frac{\\omega t}{4} \\right) \\cos (\\omega t - \\alpha) = \\cos \\left( \\frac{\\omega t}{4} \\right) \\cot (90^\\circ - \\delta) - \\sin (\\omega t - \\alpha) \\cot \\beta$$\n\nPara resolver numericamente para ωt, use iteração. A distância ao zênite é dada por:\n\n$$\\chi X = \\arccos \\left( \\sin \\delta \\sin \\left( \\frac{\\omega t}{4} \\right) + \\cos (\\omega t - \\alpha) \\cos \\delta \\cos \\left( \\frac{\\omega t}{4} \\right) \\right)$$\n\n![Figura 1 (Página 23)](/questoes/imagens/astronomia/internacionais/usaaao_2023_secondex_b09_q03_fig1.png)",
+      "ferramentas": [
+        "Teorema dos cossenos esférico",
+        "Cálculo de ângulos na esfera celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

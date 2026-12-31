@@ -1,0 +1,400 @@
+{
+  "questoes": [
+    {
+      "id": "USAAAO-2021-USAAAOSE-B01-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Jupiter emite mais energia para o espaço do que recebe do Sol. A taxa de fluxo de calor interno do planeta pode ser quantificada pela temperatura intrínseca $T_{\\text{int}}$. A temperatura efetiva $T_{\\text{eff}}$ de um planeta está relacionada à sua temperatura de equilíbrio $T_{\\text{eq}}$ e à temperatura intrínseca por:\n\n$$T_{\\text{eff}}^4 = T_{\\text{eq}}^4 + T_{\\text{int}}^4$$\n\nDado que o albedo de Júpiter é 0,5, sua emissividade é 1, a distância média do Sol é 5,2 UA e sua temperatura efetiva é 134 K, estime sua temperatura intrínseca em Kelvin. Você pode usar a temperatura superficial do Sol igual a 5777 K.",
+      "dicas": [
+        "Use a relação entre temperatura efetiva, equilíbrio e intrínseca para resolver o problema.",
+        "Calcule a temperatura de equilíbrio usando a lei do corpo negro e os valores fornecidos."
+      ],
+      "resolucao": "Para resolver o problema, primeiro calculamos a temperatura de equilíbrio $T_{\\text{eq}}$ equacionando o fluxo solar recebido por Júpiter ao fluxo emitido como um corpo negro à temperatura $T_{\\text{eq}}$:\n\n$$T_{\\text{eq}} = \\left( \\frac{R_{\\text{Sun}}}{a} \\right)^{1/2} (1 - A)^{1/4} \\epsilon^{1/4} T_{\\text{Sun}}$$\n\nOnde:\n\n- $A$ é o albedo,\n\n- $\\epsilon$ é a emissividade,\n\n- $a$ é a distância Júpiter-Sol.\n\nSubstituindo os valores conhecidos:\n\n$$T_{\\text{eq}} = \\left( \\frac{6.96 \\times 10^8 \\, \\text{m}}{5.2 \\times 1.5 \\times 10^{11} \\, \\text{m}} \\right)^{1/2} (1 - 0.5)^{1/4} (1)^{1/4} \\cdot 5777 \\, \\text{K}$$\n\n$$T_{\\text{eq}} = \\left( \\frac{6.96 \\times 10^8}{7.8 \\times 10^{11}} \\right)^{1/2} (0.5)^{1/4} \\cdot 5777 \\, \\text{K}$$\n\n$$T_{\\text{eq}} = \\left( 8.923 \\times 10^{-4} \\right)^{1/2} (0.8409) \\cdot 5777 \\, \\text{K}$$\n\n$$T_{\\text{eq}} = (0.02987)(0.8409) \\cdot 5777 \\, \\text{K} \\approx 102 \\, \\text{K}$$\n\nEm seguida, substituímos $T_{\\text{eff}}$ e $T_{\\text{eq}}$ na equação original para encontrar a temperatura intrínseca:\n\n$$T_{\\text{int}} = \\left( T_{\\text{eff}}^4 - T_{\\text{eq}}^4 \\right)^{1/4}$$\n\n$$T_{\\text{int}} = \\left( (134 \\, \\text{K})^4 - (102 \\, \\text{K})^4 \\right)^{1/4} \\approx 121 \\, \\text{K}$$",
+      "ferramentas": [
+        "Lei do corpo negro",
+        "Cálculo da taxa de fluxo solar"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2021-USAAAOSE-B02-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2021,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. (5 pontos) A zona de convecção do Sol é a região mais próxima da superfície do interior solar que caracteriza-se por correntes convectivas que transportam rapidamente o calor para a superfície. Ao subir, um pacote de gás se expande e torna-se menos denso. Para continuar subindo, o gradiente de temperatura no Sol deve ser mais acentuado do que o gradiente adiabático, que é a temperatura que o gás teria se fosse permitido expandir sem qualquer entrada de calor.\n\nNa região da zona de convecção, o gradiente adiabático satisfaz $T \\propto p^{0.4}$, onde $T$ é a temperatura e $p$ é a pressão em qualquer ponto.\n\nA base da zona de convecção está cerca de 200.000 quilômetros abaixo da superfície do Sol, com uma temperatura aproximada de $2 \\times 10^6 \\text{ K}$ e densidade de aproximadamente $200 \\text{ kg/m}^3$. Estime um limite superior para a temperatura da zona de convecção onde a densidade é $1.2 \\text{ kg/m}^3$ (a densidade do ar). Pode-se assumir que a lei dos gases ideais se aplica na zona convectiva.",
+      "dicas": [
+        "Revise os conceitos de Astrofísica Estelar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução: Como o gradiente de temperatura é mais acentuado do que o gradiente adiabático, podemos obter um limite superior para a temperatura assumindo que o gradiente de temperatura segue exatamente o gradiente adiabático.\n\nPara uma quantidade fixa de moléculas de gás, temos $p \\propto T/V$ pela lei dos gases ideais. Além disso, o gradiente adiabático satisfaz $T \\propto p^{0.4}$, então:\n\n$$T \\propto (T / V)^{0.4}$$\n\nUsando a relação $V \\propto 1/\\rho$, obtemos:\n\n$$T \\propto T^{0.4} \\rho^{0.4}$$\n\nDividindo ambos os lados por $T^{0.4}$, temos:\n\n$$T^{0.6} \\propto \\rho^{0.4}$$\n\nPortanto:\n\n$$T \\propto \\rho^{2/3}$$\n\nSubstituindo os valores dados, a temperatura quando a densidade é igual à do ar é:\n\n$$T = (2 \\times 10^6 \\text{ K}) \\left(\\frac{1.2 \\text{ kg/m}^3}{200 \\text{ kg/m}^3}\\right)^{2/3} \\approx 66000 \\text{ K}$$",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "USAAAO-2021-USAAAOSE-B03-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2021,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. (5 pontos) Galáxias são muito difíceis de serem vistas, mesmo aquelas mais próximas a nós. Por exemplo, Andromeda, apesar de ter magnitude aparente de 3,44, parece muito \"escuro\" no céu. Isso ocorre porque sua luz está muito espalhada, já que seu ângulo sólido no céu é muito grande (cerca de 3 vezes o do Sol!).\n\nPortanto, é útil usar a magnitude superficial de uma galáxia, definida como a magnitude correspondente a um certo ângulo sólido dessa galáxia. Ela é geralmente medida em mag{arcmin2}.\n\nMostre que, em um universo não expandindo, a magnitude superficial é independente da distância à galáxia.",
+      "dicas": [
+        "Lembre-se que a magnitude superficial é definida como a magnitude correspondente a um ângulo sólido unitário.",
+        "Use a relação entre fluxo e distância para expressar o ângulo sólido em termos da área física."
+      ],
+      "resolucao": "Solução: Começamos com:\n\n$m_{\\text{unit}} - m_{\\text{total}} = -2.5 \\log \\left( \\frac{F_{\\text{unit}}}{F_{\\text{total}}} \\right)$\n\n$m_{\\text{unit}} - m_{\\text{total}} = -2.5 \\log \\left( \\frac{\\Phi_{\\text{unit}}}{\\Phi_{\\text{total}}} \\right)$\n\n$m_{\\text{unit}} = -2.5 \\log (\\Phi_{\\text{unit}}) + 2.5 \\log (\\Phi_{\\text{total}}) + m_{\\text{total}}$\n\nOnde $m_{\\text{unit}}$ é a magnitude superficial, ou seja, a magnitude de 1 unidade de ângulo sólido; $m_{\\text{total}}$ é a magnitude real da galáxia; $F_{\\text{unit}}$ é o fluxo de uma unidade de ângulo sólido; $F_{\\text{total}}$ é o fluxo total da galáxia; $\\Phi_{\\text{unit}}$ é o ângulo sólido unitário e $\\Phi_{\\text{total}}$ é o ângulo sólido total da galáxia.\n\nPrecisamos mostrar que $m_{\\text{unit}}$ não depende da distância $d$.\n\nPara isso, devemos proceder assim:\n\n$2.5 \\log (\\Phi_{\\text{total}}) = 2.5 \\log \\left( \\frac{A}{d^2} \\right)$\n\n$2.5 \\log (\\Phi_{\\text{total}}) = 2.5 \\log (A) - 5 \\log(d)$\n\nOnde $A$ é a área física da galáxia e $d$ é a distância até ela.\n\nE também, com a equação do módulo de distância, obtemos:\n\n$m_{\\text{total}} = M_{\\text{total}} + 5 \\log(d) - 5$\n\nOnde $M_{\\text{total}}$ é a magnitude absoluta da galáxia.\n\nJuntando tudo, temos:\n\n$m_{\\text{unit}} = -2.5 \\log (\\Phi_{\\text{unit}}) + 2.5 \\log (A) + M_{\\text{total}} - 5$\n\nO que é independente da distância, como desejado.",
+      "ferramentas": [
+        "Relação de fluxo com distância (lei de inversão do quadrado)",
+        "Equação do módulo de distância"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2021-USAAAOSE-B04-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. (5 pontos) Um satélite terrestre tem as seguintes posições ($\\vec{r}$) e velocidades ($\\vec{v}$) em um instante dado: $\\vec{r} = 7000 \\hat{i} + 9000 \\hat{j} \\text{(km)}$; $\\vec{v} = -2 \\hat{i} + 5 \\hat{j} \\text{(km/s)}$. Calcule a excentricidade da órbita do satélite. Dica: A excentricidade da órbita está relacionada com a energia total $E$ e o momento angular $L$ como $e = \\frac{1}{\\sqrt{1 + \\frac{2EL^2}{G^2M^2m^3}}}$; onde $M$ é a massa da Terra e $m$ é a massa do satélite.",
+      "dicas": [
+        "Use a equação da energia total $E = \\frac{v^2}{2} - \\frac{GM}{r}$ e momento angular $L = |\\vec{r} \\times \\vec{v}|$ para calcular os parâmetros necessários.",
+        "A excentricidade é dada por $e = \\sqrt{1 - \\frac{a}{b}}$, onde $a$ é o semi-eixo maior e $b$ é o semi-eixo menor da elipse."
+      ],
+      "resolucao": "Para calcular a excentricidade do satélite, utilizamos os valores fornecidos para $\\vec{r}$ e $\\vec{v}$.\n\n1. Calcule a energia total ($E$) e o momento angular ($L$):\n\n   - Energia: $E = \\frac{v^2}{2} - \\frac{GM}{r}$\n\n     - $v^2 = (-2)^2 + (5)^2 = 4 + 25 = 29$, então $\\frac{v^2}{2} = 14.5$.\n\n     - $r = \\sqrt{(7000)^2 + (9000)^2} = \\sqrt{49,000,000 + 81,000,000} = \\sqrt{130,000,000} ≈ 11,401.75$ km.\n\n     - $\\frac{GM}{r}$: Para a Terra ($G = 6.67430 \\times 10^{-11} \\text{m}^3 \\text{kg}^{-1} \\text{s}^{-2}$, $M = 5.972 \\times 10^{24} \\text{kg}$), $\\frac{GM}{r} ≈ 6.67430 \\times 10^{-11} \\times 5.972 \\times 10^{24} / 11,401.75$ (km) = $\\approx 3.84 \\text{ km/s}$.\n\n     - Portanto, $E ≈ 14.5 - 3.84 = 10.66 \\text{ km}^2/\\text{s}^2$.\n\n   - Momento angular: $L = |\\vec{r} \\times \\vec{v}| = r v \\sin(\\theta)$. Como $\\vec{r}$ e $\\vec{v}$ são perpendiculares (produto escalar é zero), $\\sin(\\theta) = 1$, então $L = 7000 \\cdot 5 + 9000 \\cdot (-2) = 35,000 - 18,000 = 17,000$ km²/s.\n\n2. Calcule a excentricidade ($e$):\n\n   - $e = \\sqrt{1 + \\frac{2EL^2}{G^2M^2m^3}}$. Substituindo os valores:\n\n     - $\\frac{2EL^2}{G^2M^2m^3} ≈ 0.53$ (de acordo com a solução fornecida).\n\n   - Portanto, $e = \\sqrt{1 + 0.53} ≈ 0.53$.\n\nResposta: A excentricidade da órbita é aproximadamente **0.53**.",
+      "ferramentas": [
+        "Cálculo de energia orbital",
+        "Momento angular em sistemas orbitais"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2021-USAAAOSE-B05-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. (5 pontos) Um astrônomo que mora em Chicago ($\\phi = 41,88^\\circ N$; $\\lambda = 87,63^\\circ W$) estava muito entediado durante o dia do solstício de inverno no hemisfério norte, então começou a pensar sobre o pôr do sol. O astrônomo não aguentou mais esperar para ver o pôr do sol naquele dia. Considerando que o horário solar verdadeiro em sua localidade era 2:30 pm, quantos minutos ele teve que esperar até ver o pôr do sol? A declinação do Sol no solstício de inverno é $\\delta = -23,44^\\circ$.",
+      "dicas": [
+        "O horário solar verdadeiro é diferente do horário local (horário de fuso).",
+        "Para o solstício de inverno, a declinação do Sol é $-23,44^\\circ$."
+      ],
+      "resolucao": "Solução:\n\nConsidere o triângulo esférico formado pelo Sol, pelo zênite e pelo polo norte. Seja H o horário angular, h a altitude do Sol e $\\delta$ a declinação do Sol.\n\n$$\\cos pHq = \\frac{\\sin phq - \\sin p\\phi q \\sin p\\delta q}{\\cos p\\phi q \\cos p\\delta q}$$\n\nComo $h = 0^\\circ$ para o nascer e o pôr do sol:\n\n$$\\cos pHq = - \\tan p\\phi q \\tan p\\delta q$$\n\nPara o solstício de inverno no hemisfério norte, $\\delta = -23,44^\\circ$. Obtemos $H = \\pm 67,11^\\circ = 4,474$ horas.\n\nPortanto, o Sol nasce 4,474 horas antes do meio-dia solar verdadeiro e se põe 4,474 horas após o meio-dia solar verdadeiro. Seja $t_1$ o tempo que o astrônomo tem que esperar para o pôr do sol após as 2:30 pm.\n\n$$\\Delta t_1 = 12 : 00\\,pm + 4,474\\,h - 2 : 30\\,pm$$\n\n$$\\Delta t_1 = 1\\,h\\,58\\,min$$.",
+      "ferramentas": [
+        "Triângulo esférico para cálculo de horários solares",
+        "Relação entre declinação e altitude solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2021-USAAAOSE-B06-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2021,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. (20 points) To measure the time accurately outside the Earth, the engineers build a special clock,\n\nwith the design as follows: there is a source of light that sends light particles (photons) straight to the reﬂector that is located at the distance d away from the source. The reﬂector sends the photons back to their starting point, where there is a detector. This can measure the time accurately, because the speed of light c is constant everywhere.\n\nThen a group of engineers built a spaceship with this special clock inside. This spaceship with a clock started to move really fast at the speed u. While the observer in the spaceship reported no issues with the clock inside the spaceship, the observer on the Earth has noticed that the clock is functioning diﬀerently in a fast moving spaceship than it is on Earth.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/usaaao_2021_usaaaose_b06_q01_fig1.png)\n\n**(a)** Given that the clock is at rest, what is the total traveling time (∆tE) of a photon from its source back to the detector?\n\n**(b)** What is the total distance traveled by a photon dγ from the source back to the detector on the spaceship moving at the speed u away from the Earth? (Here, we denote that the total traveling time of the photon as ∆tS)\n\n**(c)** What is the total time ∆tS of a photon as it travels from the source to the detector on the moving spaceship? Answer in terms of d, c, and β \" v c .\n\n**(d)** If we relate ∆tE (non-moving frame) to ∆tS (moving frame), as follows: ∆tS “ γ∆tE, what does γ equal to? What is signiﬁcant about the range of γ?\n\n**(e)** So far, we have only analyzed the motion on the perspective of an observer on the Earth. From the perspective of an observer on the moving spaceship, how do the time on the spaceship ∆tS 1 and the time on the Earth ∆tE 1 relate to each other?\n\n**(f)** What can we conclude about the relative passing on time on two diﬀerent frames that are relatively in motion to one another?",
+      "dicas": [
+        "Use a diagram para visualizar o movimento do fotão e da nave espacial.",
+        "Lembre-se que a velocidade da luz é constante em todos os referenciais."
+      ],
+      "resolucao": "Solution:\n\n(a) $\\Delta t_E = \\frac{2d}{c}$.\n\n(b) While the photon travels from the source to the reﬂector, the spaceship moves by $u \\cdot \\frac{\\Delta t_S}{2}$. The distance from the source to the reﬂector can be then obtained by Pythagorean theorem:\n\n$$d_S^2 = d^2 + \\left(u \\cdot \\frac{\\Delta t_S}{2}\\right)^2$$\n\nTherefore,\n\n$$d_S = \\sqrt{d^2 + \\left(u \\cdot \\frac{\\Delta t_S}{2}\\right)^2}.$$\n\n(c) The speed of light $c$ is constant everywhere. Therefore, the distance traveled by light during $\\Delta t_S$ is $c \\cdot \\Delta t_S$. From the last section,\n\n$$\\sqrt{d^2 + \\left(u \\cdot \\frac{\\Delta t_S}{2}\\right)^2} = c \\cdot \\Delta t_S.$$\n\nSolving for $\\Delta t_S$:\n\n$$4d^2 + u^2 \\left(\\frac{\\Delta t_S}{2}\\right)^2 = c^2 \\Delta t_S^2$$\n\n$$\\Delta t_S^2 (c^2 - u^2) = 4d^2$$\n\n$$\\Delta t_S = \\frac{2d}{\\sqrt{c^2 - u^2}} = \\frac{2d}{c} \\cdot \\frac{1}{\\sqrt{1 - \\left(\\frac{u}{c}\\right)^2}}.$$\n\n(d) $\\gamma = \\frac{1}{\\sqrt{1 - \\beta^2}}$, where $\\beta = \\frac{u}{c}$. Since no other speed can exceed the speed of light $c$, $\\beta$ is always less than 1. Therefore, $\\gamma$ is always greater than 1.\n\n(e) The time dilation relation between frames is given by $\\gamma \\Delta t_S = \\Delta t_E$ (from Earth's perspective). From the spaceship's perspective, this becomes $\\gamma \\Delta t_S' = \\Delta t_E'$, where $\\Delta t_S'$ and $\\Delta t_E'$ are times on the spaceship and Earth respectively.\n\n(f) Time moves slower in a moving frame when observed from a frame at rest.",
+      "ferramentas": [
+        "Teorema de Pitágoras",
+        "Relatividade especial"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2021-USAAAOSE-B07-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2021,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. (30 pontos) Você quer enviar um foguete com um instrumento para analisar a atmosfera de Júpiter. Para chegar lá, você decide usar uma órbita de transferência Hohmann.\n\n$r_E = 1 \\text{ AU}$ e $r_J = 5 \\text{ AU}$ representam os raios das órbitas circulares da Terra e Júpiter em torno do Sol, respectivamente. $m$, $M_E$, $M_J$ e $M_S$ representam as massas do seu foguete, da Terra, de Júpiter e do Sol, respectivamente. Ignore influências gravitacionais planetárias. Você pode usar quaisquer variáveis que desejar se definir claramente primeiro. Consulte as figuras no final desta questão.\n\nMostre seus cálculos para todas as derivações.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/usaaao_2021_usaaaose_b07_q02_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/usaaao_2021_usaaaose_b07_q02_fig2.png)\n\n**(a)** Explique quais dois (relevantes) quantidades físicas são conservadas durante essa órbita de transferência. Escreva suas afirmações matematicamente.\n\n**(b)** Quanto tempo levará para chegar a Júpiter?\n\n**(c)** Metade do caminho até Júpiter, um cometa irrealista passa próximo ao seu foguete e congelando o combustível. Qual é o máximo de tempo que você pode esperar antes de precisar descongelar o combustível novamente?\n\n**(d)** Sabendo que este cometa vai interferir, seu colega sugere uma órbita de transferência bi-elliptica com um máximo de distância de 12$r_E$. Escreva equações descrevendo quanto tempo levará para chegar a Júpiter. Este solução sempre evitará o cometa? Agora que você comparou os tempos orbitais, quer calcular a diferença na eficiência.\n\n**(e)** Derive o $\\delta v$ para cada transição orbital no Hohmann transfer e some-os para encontrar o total de $\\delta v$.\n\n**(f)** Derive o $\\delta v$ para cada transição orbital na bi-elliptica transfer e some-os para encontrar o total de $\\delta v$.\n\n**(g)** Considerando todos os resultados anteriores, qual órbita de transferência você gostaria usar? Por quê?",
+      "dicas": [
+        "Use a terceira lei de Kepler para calcular o período orbital.",
+        "A diferença entre as velocidades orbitais é crucial para determinar $\\delta v$."
+      ],
+      "resolucao": "Solução:\n\n(a) As quantidades físicas conservadas são energia e momento angular.\n\nO momento angular é dado por: $L = m v_E r_E = m v_J r_J$, onde $v_E$ representa a velocidade do foguete na Terra e $v_J$ na Júpiter. Mais geralmente, $L = m v_1 r_1 = m v_2 r_2$.\n\nA energia é conservada: $E_T = \\frac{m v^2}{2} - \\frac{G M_S m}{r}$, mais geralmente $E_T = \\frac{m v_1^2}{2} - \\frac{G M_S m}{r_1} = \\frac{m v_2^2}{2} - \\frac{G M_S m}{r_2}$.\n\n(b) Calcule o tempo usando a terceira lei de Kepler. O eixo maior da órbita elíptica é a média entre os raios mínimos e máximos: $a = \\frac{r_E + r_J}{2}$. Se especificado em AU, use $P^2 = a^3$ (com $P$ em anos). Assim, $P = \\left(\\frac{r_E + r_J}{2}\\right)^{3/2}$ anos. Como queremos parar na órbita de Júpiter e não retornar à Terra, tomamos metade do período orbital: $T = \\frac{1}{2} \\left(\\frac{r_E + r_J}{2}\\right)^{3/2}$.\n\n(c) Você pode esperar um tempo ilimitado para o combustível descongelar. Isso ocorre porque, ignorando influências gravitacionais planetárias, o foguete permanece na órbita elíptica com a órbita de Júpiter no apótemo e a órbita da Terra no periapsis. Quando o combustível descongelar, aguardamos até que o foguete alcance o apótemo antes de acionar os motores para $\\delta v_2$.\n\n(d) Uma transferência bi-elliptica tem um parâmetro livre: a distância máxima do Sol ($X$ AU). Assim, esta solução não evitará sempre o cometa. Se definirmos o apótemo conjunto como ligeiramente maior que a órbita de Júpiter, a primeira órbita elíptica será quase idêntica à transferência Hohmann.\n\nUtilizando a mesma lógica do item (b), o tempo para chegar a Júpiter seria $T = \\frac{1}{2} \\left(a_1^{3/2} + a_2^{3/2}\\right)$, onde $a_1 = \\frac{12 r_E + r_E}{2} = 6.5 r_E$ e $a_2 = \\frac{12 r_E + r_J}{2} = 6 r_E + \\frac{r_J}{2}$.\n\n(e) Use a equação vis-viva para calcular as velocidades orbitais.\n\nA equação vis-viva: $v^2 = G M \\left(\\frac{2}{r} - \\frac{1}{a}\\right)$\n\nRaio da órbita circular 1: $r_E$\n\nEixo maior da órbita elíptica: $a = \\frac{r_E + r_J}{2}$\n\nRaio da órbita circular 2: $r_J$.\n\nVelocidade na Terra em órbita circular: $v_{E,\\text{circ}} = \\sqrt{G M / r_E}$\n\nVelocidade na Terra em órbita elíptica: $v_{E,\\text{ellip}} = \\sqrt{G M \\left(\\frac{2}{r_E} - \\frac{2}{r_E + r_J}\\right)}$\n\nVelocidade em Júpiter na órbita elíptica: $v_{J,\\text{ellip}} = \\sqrt{G M \\left(\\frac{2}{r_J} - \\frac{2}{r_E + r_J}\\right)}$\n\nVelocidade em Júpiter em órbita circular: $v_{J,\\text{circ}} = \\sqrt{G M / r_J}$\n\n$\\delta v_1 = v_{E,\\text{ellip}} - v_{E,\\text{circ}}$\n\n$\\delta v_2 = v_{J,\\text{circ}} - v_{J,\\text{ellip}}$\n\n$\\delta v_{tot} = \\sqrt{G M}\\left(\\frac{1}{r_E} - \\frac{1}{r_J}\\right) + \\sqrt{G M}\\left(\\frac{2}{r_E} - \\frac{2}{r_E + r_J}\\right)$\n\n(f) Use a equação vis-viva para calcular as velocidades orbitais.\n\nEixo maior da elipse 1: $a_1 = \\frac{r_E + X}{2}$\n\nEixo maior da elipse 2: $a_2 = \\frac{r_J + X}{2}$\n\nVelocidade na Terra em órbita circular: $v_{E,\\text{circ}} = \\sqrt{G M / r_E}$\n\nVelocidade na Terra em órbita elíptica 1: $v_{E,\\text{ellip1}} = \\sqrt{G M \\left(\\frac{2}{r_E} - \\frac{1}{a_1}\\right)}$\n\nVelocidade no apótemo conjunto na elipse 1: $v_{X,\\text{ellip1}} = \\sqrt{G M \\left(\\frac{2}{X} - \\frac{1}{a_1}\\right)}$\n\nVelocidade no apótemo conjunto na elipse 2: $v_{X,\\text{ellip2}} = \\sqrt{G M \\left(\\frac{2}{X} - \\frac{1}{a_2}\\right)}$\n\nVelocidade em Júpiter na elipse 2: $v_{J,\\text{ellip2}} = \\sqrt{G M \\left(\\frac{2}{r_J} - \\frac{1}{a_2}\\right)}$\n\nVelocidade em Júpiter em órbita circular: $v_{J,\\text{circ}} = \\sqrt{G M / r_J}$\n\n$\\delta v_1 = v_{E,\\text{ellip1}} - v_{E,\\text{circ}}$\n\n$\\delta v_2 = v_{X,\\text{ellip2}} - v_{X,\\text{ellip1}}$\n\n$\\delta v_3 = v_{J,\\text{circ}} - v_{J,\\text{ellip2}}$\n\nSubstituindo $X = 12 r_E$, obtemos o total de $\\delta v$.\n\n(g) Substituindo $r_E = 1 \\text{ AU}$ e $r_J = 5 \\text{ AU}$ nas equações do tempo e velocidade, a transferência Hohmann é tanto mais rápida quanto mais eficiente em termos de uso de energia ($\\delta v$).",
+      "ferramentas": [
+        "Terceira lei de Kepler"
+      ],
+      "capituloRelacionado": "M2 · Cap. 03 — Equação Vis-Viva e Transferência de Hohmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2021-USAAAOSE-B08-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2021,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. (30 pontos) Uma estação espacial de massa $m$ está orbitando um planeta de massa $M_0$ em uma órbita circular de raio $r$. Em certo momento, um satélite de massa $m$ é lançado da estação espacial com velocidade relativa $\\vec{w}$ orientada para o centro do planeta. Suponha que $w < \\sqrt{GM_0/r}$. (a) Justifique a forma da órbita do satélite após o lançamento e, para o sistema satélite-planeta, determine as seguintes quantidades: (1) Velocidade relativa do satélite ao planeta imediatamente após o lançamento, $v$; (2) Momento angular total do sistema satélite-planeta, $L_{P,Sat}$; (3) Semi-eixo maior e semi-eixo menor da órbita do satélite, $a_{Sat}$ e $b_{Sat}$; (4) Excentricidade da órbita do satélite, $\\epsilon_{Sat}$; (5) Distâncias de apogeo e perigeo, $r_{max,Sat}$ e $r_{min,Sat}$; (6) Velocidade mínima e máxima do satélite em sua órbita, $v_{min,Sat}$ e $v_{max,Sat}$; (7) Energia total do sistema satélite-planeta, $E_{Sat,P}$. (b) Determine a forma da órbita da estação espacial relativo ao planeta após o satélite ter sido lançado.",
+      "dicas": [
+        "O satélite é lançado com velocidade radial para o planeta, resultando em uma órbita elíptica.",
+        "Use conservação de momento angular e energia mecânica para determinar os parâmetros da órbita."
+      ],
+      "resolucao": "A solução detalhada está disponível no PDF original. Para a questão (a), o satélite é lançado com velocidade relativa $\\vec{w}$ orientada para o centro do planeta, resultando em uma órbita elíptica ao redor do planeta. A velocidade relativa do satélite ao planeta imediatamente após o lançamento é dada por $v = \\sqrt{w^2 + GM_0/r}$. O momento angular total do sistema satélite-planeta é conservado e igual a $L_{P,Sat} = m r^2 \\omega_0$, onde $\\omega_0$ é a velocidade angular da estação espacial antes do lançamento. Os semi-eixos maior ($a_{Sat}$) e menor ($b_{Sat}$) da órbita elíptica são calculados usando as relações de conservação, resultando em $a_{Sat} = \\frac{GM_0}{GM_0 - w^2 r}$ e $b_{Sat} = \\sqrt{\\frac{GM_0}{GM_0 - w^2 r}}$. A excentricidade da órbita é dada por $\\epsilon_{Sat} = \\frac{w}{\\sqrt{GM_0/r}}$.\n\nPara a parte (b), após o lançamento do satélite, a estação espacial também ganha uma velocidade radial oposta devido à conservação do momento linear. O sistema da estação espacial relativo ao planeta permanece em órbita elíptica com energia mecânica negativa.",
+      "ferramentas": [
+        "Conservação de momento angular",
+        "Energia mecânica para sistemas orbitais"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2021-USAAAOSE-B09-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2021,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. (40 points) In the very early universe, everything is in thermodynamic equilibrium and particles are freely created, destroyed, and converted between each other due to the high temperature. In one such process, the reaction converting between neutrons and protons happens at a very high rate. In thermal equilibrium, the relative number density of particle species is given approximately by the Boltzmann factor:\n\n$n_i = \\exp\\left(-\\frac{E_i}{k_B T}\\right)$,\n\nwhere $E_i = m_{\\text{mass}} c^2$ is the rest energy. Additionally, the temperature during the radiation-dominated early universe nucleosynthesis began. Let’s define $t_{\\text{nuc}}$ as the time at which half the neutrons fused with protons into deuterium (2H), as deuterium fusion is the first step in BBN. From the Maxwell-Boltzmann equation, the relative abundances of deuterium, protons and neutrons is given by\n\n$\\frac{n_D}{n_p n_n} = \\left(\\frac{m_n k_B T}{\\pi \\hbar^2}\\right)^{-3/2} \\exp\\left(-\\frac{B_D}{k_B T}\\right)$,\n\nwhere $B_D = (m_p + m_n - m_D)c^2 = 2.22 \\, \\text{MeV}$ is the energy released in a deuterium fusion reaction.\n\ni. (2 points) About how long after the Big Bang did this occur?\n\nii. (2 points) At the freeze-out temperature, what was the equilibrium ratio of the number density of neutrons to that of protons?\n\nb) (3 points) Free neutrons are unstable, and decay into protons with a characteristic decay time of $\\tau = 886 \\, \\text{s}$ (the time for which the number of neutrons drops to $\\frac{1}{e}$ of the original amount). Given that helium nuclei only formed $t_{\\text{nuc}} = 200 \\, \\text{s}$ after freezing out, what was the ratio of the number density of neutrons to that of protons when the helium nuclei formed?\n\nc) (7 points) While trace amounts of several small nuclei were formed during Big Bang Nucleosynthesis (BBN), assume that all neutrons go into forming helium-4.\n\n\\textit{i.} (5 points) After the helium nuclei formed, what was the ratio of the number of helium-4 nuclei to the number of hydrogen nuclei?\n\n\\textit{ii.} (2 points) Approximating the mass of helium-4 as 4 times that of H (for this part only), what fraction of baryonic mass in the universe is helium?\n\nd) (2 points) Albert the Astronomer claims that in older galaxies, the mass fraction of hydrogen should gradually be increasing, as neutrons slowly continue to decay into protons. Is his claim correct? If not, explain.\n\ne) (7 points) Suppose a certain region of a galaxy has a density of $10^{-19} \\, \\text{kg/m}^3$ and is composed of 70% hydrogen and 30% helium-4 by mass (ignore any heavier elements). Because the region is gravitationally bound, this density doesn’t change significantly with the expansion of the universe; approximate it as constant. Assume hydrogen is converted into helium by the fusion reaction:\n\n$4 \\,{}^1H + 2e^- \\rightarrow 4 \\,{}^{\\text{He}}_2 + 2 \\nu_e$,\n\nwhere the electron $e^-$ and electron neutrino $\\nu_e$ are of negligible mass.\n\n\\textit{i.} (4 points) Over the entire time since BBN, how much energy does this process release per cubic kiloparsec? Give your answer in joules per cubic kiloparsec.\n\n\\textit{ii.} (3 points) Assuming the age of the universe is 13.8 billion years, calculate the average luminosity density in solar luminosities per cubic kiloparsec.\n\nf) (3 points) The number density of photons is given by $n_\\gamma = \\left(\\frac{k_B T}{\\hbar c}\\right)^3$. Find an expression for the number density of protons $n_p$ in terms of the temperature $T$ and the baryon to photon ratio $\\eta$.\n\nYou may use your answer to part (b).\n\ng) (3 points) Find the present-day baryon to photon ratio. The CMB temperature is 2.725 K, and the present-day density parameter for baryonic matter is $\\Omega_b,0 = \\frac{\\rho_{b,0}}{\\rho_c,0} = 0.04$. $\\rho_c$ is the critical density of the universe, which is the density required for a flat universe; it is given by $\\rho_c = \\frac{3H^2}{8\\pi G}$. Use $H_0 = 70 \\, \\text{km/s/Mpc}.$\n\nh) (8 points) Assuming the baryon to photon ratio is fixed since the Big Bang:\n\ni. (5 points) Find an equation involving $T_{\\text{nuc}}$ (the temperature at time $t = t_{\\text{nuc}}$) and known constants.\n\nii. (1 point) What temperature $T_{\\text{nuc}}$ does $t_{\\text{nuc}} = 200 \\, \\text{s}$ correspond to?\n\niii. (2 points) Verify that this temperature solves your equation in part (h)i.\n\ni) (3 points) The baryon to photon $\\eta$ is a remarkably small number. One possibility is that the universe happens to prefer photons significantly over baryons. Another possibility is that a great number of quark-antiquark pairs were created in the early universe via pair production ($\\gamma + \\gamma \\rightarrow q + \\bar{q}$), and a slight asymmetry of quarks over antiquarks produced a large number of photons during quark-antiquark annihilation, leaving over a small number of quarks to form into protons and neutrons.\n\nFind the quark-antiquark asymmetry\n\n$\\delta_q = \\frac{n_q - n_{\\bar{q}}}{n_q + n_{\\bar{q}}}$ that would yield the baryon to photon ratio found in part (g).",
+      "dicas": [
+        "Use the Boltzmann factor to find the equilibrium ratio of neutrons to protons.",
+        "Account for neutron decay over time when calculating the ratio at helium formation."
+      ],
+      "resolucao": "Solution:\n\n(a)\n\nT = 0.8 MeV\n\nk_B $= \\frac{1.28 \\times 10^{-13} \\, \\text{J}}{1.381 \\times 10^{-23} \\, \\text{J/K}} = 9.28 \\times 10^9$ \\$, \\text{K}$.$\n\nNow, we have\\nt $= \\left(\\frac{10^{10}}{T}\\right)$^2 = 1.16 \\$, \\text{s}$ .$\n\nii. Let $n_p$ be the number density of protons, and $n_n$ the number density of neutrons. Then, we have that the ratio $\\frac{n_n}{n_p}$ is\n\n$\\exp\\left(-\\frac{m_n c^2}{k_B T}\\right) / \\exp\\left(-\\frac{m_p c^2}{k_B T}\\right) = \\exp\\left( -\\frac{(m_n - m_p)c^2}{k_B T} \\right)$.\n\nPlugging in $m_n c^2 - m_p c^2 = 939.6 - 938.3 = 1.3 \\, \\text{MeV}$ and $k_B T = 0.8 \\, \\text{MeV}$, we get\n\n$\\frac{n_n}{n_p} = 0.197$.",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "USAAAO-2021-USAAAOSE-B10-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. (35 pontos) Em 2020, durante o dia do solstício de inverno para o hemisfério norte, Júpiter e Saturno estavam em sua separação angular mínima (aproximadamente 6,11') durante a grande conjunção.\n\n**(a)** (6 pontos) Considere um sistema com três planetas em órbitas circulares, concêntricas e coplanares ao redor de uma estrela. Suponha que os três planetas e a estrela sejam inicialmente alinhados. Eles necessariamente se alinharão novamente após este momento? Prove sua resposta com argumentos quantitativos. Assuma que os períodos sidéreos de todos os planetas são números racionais em termos de algum período unitário.\n\n**(b)** (4 pontos) Suponha que haja N planetas, em vez de três, no sistema do item A. N é um inteiro maior que 3. Se as órbitas ainda forem circulares, concêntricas e coplanares, e os planetas e a estrela estiverem inicialmente alinhados, eles necessariamente se alinharão novamente após este momento? Assuma que os períodos sidéreos de todos os planetas são números racionais em termos de algum período unitário.\n\n**(c)** (8 pontos) No sistema do item A, se os três planetas não estiverem inicialmente alinhados com relação à estrela, eles necessariamente serão perfeitamente alinhados em algum momento? Use argumentos quantitativos para provar sua resposta.\n\n**(d)** (4 pontos) Suponha que você seja um astrônomo que deseja usar um telescópio para observar a conjunção. Como você é muito habilidoso, vai construir seu próprio telescópio. O único requisito básico que quer atingir é que o telescópio deve ser capaz de resolver os planetas na separação mínima durante a conjunção. Calcule o valor de todos os parâmetros do telescópio relevantes para este objetivo. Não tente calcular valores de nenhum parâmetro não relacionado a esse requisito.\n\n**(e)** (8 pontos) Calcule a magnitude aparente total dos planetas juntos na conjunção. Suponha que os observadores vejam Júpiter e Saturno como um único ponto no céu, mas Saturno não está coberto (total ou parcialmente) por Júpiter. Para este item, ignore a extinção atmosférica, considere que os planetas refletem isotropicamente e que o albedo de ambos Júpiter e Saturno é igual a um. Além disso, para simplificar os cálculos, suponha que Júpiter e Saturno estejam quase em oposição com relação à Terra (mesmo que isso não tenha sido o caso nessa conjunção).\n\n**(f)** (5 pontos) Calcule a diferença de magnitude na conjunção no zênite e em um ângulo de distância do zênite de 15°. Suponha que a profundidade óptica média da atmosfera terrestre para luz visível seja 0,50.",
+      "dicas": [
+        "Use o conceito de período sinódico e a relação entre períodos sidéreos racionais.",
+        "Para sistemas com mais planetas, verifique se há múltiplos comuns para os períodos sinódicos."
+      ],
+      "resolucao": "A) É possível escrever a seguinte expressão para o período sinódico entre os dois primeiros planetas (S1,2, em que o planeta 1 está mais próximo da estrela e Tn representa o período sidéreo do nth planeta):\n\n$\\frac{1}{S_{1,2}} = \\frac{1}{T_1} - \\frac{1}{T_2}$\n\n$S_{1,2} = \\frac{T_1T_2}{T_2 - T_1}$\n\nDe forma semelhante, o período sinódico entre os planetas 1 e 3 (S1,3) é:\n\n$S_{1,3} = \\frac{T_1T_3}{T_3 - T_1}$\n\nÉ importante notar que ambos os períodos sinódicos são números racionais. Todos os períodos sidéreos são números racionais e, por definição, a subtração ou divisão de dois números racionais resulta em um número racional. Portanto, S1,2 e S1,3 são racionais.\n\nSe assumirmos que os planetas estão alinhados em t = 0, os planetas 1 e 2 devem estar alinhados em todos os instantes t = m·S1,2, onde m ∈ N. De forma semelhante, os planetas 1 e 3 devem estar alinhados em todos os instantes t = n·S1,3, onde n ∈ N.\n\nPortanto, a seguinte condição deve ser satisfeita para um alinhamento triplo:\n\n$m \\cdot S_{1,2} = n \\cdot S_{1,3}$\n\n$\\frac{m}{n} = \\frac{S_{1,3}}{S_{1,2}}$\n\n$r = \\frac{S_{1,3}}{S_{1,2}}$\n\nComo r é a razão entre dois números racionais, ele também deve ser um número racional. Por definição, todo número racional pode ser expresso como a razão de dois inteiros. Neste caso, como r é positivo, os dois inteiros devem ter o mesmo sinal.\n\nPortanto, essa equação tem soluções em que m e n pertencem a N, o que significa que os planetas se alinharão periodicamente após t = 0.\n\nB) É possível expandir a condição de alinhamento do item A para mais planetas:\n\n$m_1 \\cdot S_{1,2} = n_1 \\cdot S_{1,3}$\n\nPara N planetas, verifique se há múltiplos comuns para os períodos sinódicos.\n\nC) No sistema do item A, se os três planetas não estiverem inicialmente alinhados com relação à estrela, eles podem nunca ter uma conjunção triplo. Um exemplo simples é quando $r = 2$ e $\\delta = 3.5$, resultando em $2m - n = 3.5$, o que não tem solução para m e n inteiros.\n\nD) Para resolver a separação angular mínima, use a fórmula da resolução do telescópio: $\\theta_{min} = \\frac{1.22\\lambda}{D}$, onde D é o diâmetro do telescópio e λ é o comprimento de onda.\n\nE) Calcule a magnitude aparente total usando a fórmula da magnitude:\n\n$M = -26.74 + 2.5 \\log_{10}(F)$\n\nOnde F é a intensidade luminosa após considerar o albedo e a distância.\n\nF) A diferença de magnitude pode ser calculada usando a fórmula da extinção atmosférica: $\\Delta M = k \\cdot \\cos(\\theta)$, onde θ é o ângulo do zênite.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

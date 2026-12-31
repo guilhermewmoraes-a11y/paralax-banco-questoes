@@ -1,0 +1,155 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2023-GRUPSOL-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m5-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2023_grupsol_q01_fig1.png",
+          "legenda": "Figura 1 (Página 1)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2023_grupsol_q01_fig2.png",
+          "legenda": "Figura 2 (Página 2)"
+        }
+      ],
+      "enunciado": "Galaxy disk rotation: GAIA data to determine rotational parameters of the Milky Way\n\nIn this exercise, you will explore some of the most important results of the GAIA satellite launched by ESA that uses astrometry to map the Milky Way. GAIA was placed in orbit in 2012 and in June 2022 it published its third catalog. You may ignore uncertainties as the method is schematic and the data is only read off of graphs/images that are not very accurate.\n\n1) Characterization of the rotation of galactic disk in the Sun’s neighborhood (Calculation of Oort’s constants)\n\nThe motion of the Sun in the galactic plane can be deduced from measuring the velocities of stars in its neighborhood. In this way we can characterize the rotation of the galactic disk, by calculating the rotational velocity near the Sun and how this velocity changes as we move away from the galactic center. The method was developed by Jan Oort about 100 years ago when it was realized that the Sun lies in a galaxy (like many others) and in the galactic plane.\n\na) Consider a star lying in the center of the galactic plane, at galactic longitude $l$ and distance $d$ from the Sun. Assume that both the star and the Sun move in a circular orbit around the galactic center and in the galactic plane. The Sun’s speed is $V_o$, that of the star $V$ and their distances from the galactic center are $R_o$ and $R$, respectively. With the aid of Figure 1, write down the star’s velocity components relative to the Sun, along the line connecting them $V_{sb,r}$, and perpendicular to it $V_{sb,t}$. Express these in terms of $V_o$, $V$, the galactic longitude $l$ and the angle $\\alpha$, as shown in figure 1.\n\nFigure 1: Sketch to assist in calculating the velocity of a star relative to the Sun due to their motion in the galactic plane [https://en.wikipedia.org/wiki/Oort_constants]\n\nThe observed components will be functions of $V_o$, $V$, $R_o$, $R$, $l$, $\\alpha$:\n\n$$V_{sb,r} = V \\cos(\\alpha) - V_o \\cos(90^\\circ - l) = V \\cos(\\alpha) - V_o \\sin(l)$$\n\n$$V_{sb,t} = V \\sin(\\alpha) - V_o \\cos(90^\\circ - l) = V \\sin(\\alpha) - V_o \\sin(l)$$",
+      "dicas": [
+        "Use a figura 1 para identificar os ângulos e relações geométricas necessárias.",
+        "Substitua as velocidades orbitais ($V = \\Omega R$, $V_o = \\Omega_o R_o$) para simplificar expressões."
+      ],
+      "resolucao": "Parte a:\n\nPara resolver este problema, precisamos expressar os componentes da velocidade relativa do estrela em relação ao Sol. Primeiro, observamos que o ângulo $\\alpha$ é formado entre a linha de conexão (que liga o Sol à estrela) e a direção radial do movimento orbital.\n\nDa figura 1:\n\n- O componente radial ($V_{sb,r}$) é dado pela diferença das velocidades radiais: $V \\cos(\\alpha)$ (velocidade da estrela) menos $V_o \\sin(l)$ (componente radial do Sol).\n\n- O componente transversal ($V_{sb,t}$) é dado pela diferença das velocidades transversais: $V \\sin(\\alpha)$ (velocidade da estrela) menos $V_o \\sin(l)$ (componente transversal do Sol).\n\nPortanto, os componentes são:\n\n$$V_{sb,r} = V \\cos(\\alpha) - V_o \\sin(l)$$\n\n$$V_{sb,t} = V \\sin(\\alpha) - V_o \\sin(l)$$\n\nParte b:\n\nSubstituindo as expressões das velocidades orbitais ($V = \\Omega R$ e $V_o = \\Omega_o R_o$), obtemos:\n\n$$V_{sb,r} = \\Omega R \\cos(\\alpha) - \\Omega_o R_o \\sin(l)$$\n\n$$V_{sb,t} = \\Omega R \\sin(\\alpha) - \\Omega_o R_o \\sin(l)$$\n\nParte c:\n\nPara eliminar $\\alpha$, utilizamos as relações geométricas da figura 1:\n\n- $R \\cos(l) = R_o \\cos(l)$ (relação entre a distância do Sol e a estrela)\n\n- $R \\sin(l) = R_o \\cos(l) - d$ (relação entre a distância do Sol, a estrela e o deslocamento angular)\n\nSubstituindo em $V_{sb,r}$ e $V_{sb,t}$:\n\n$$V_{sb,r} = (\\Omega - \\Omega_o) R_o \\sin(l)$$\n\n$$V_{sb,t} = (\\Omega - \\Omega_o) R_o \\cos(l) - \\Omega_o d$$\n\nParte d:\n\nPara estrelas próximas ao Sol, assumimos que a velocidade angular orbital é linear com a distância do centro galáctico:\n\n$$\\Omega = \\Omega_o + k_o (R - R_o)$$\n\nSubstituindo $R = R_o - d \\cos(l)$ na expressão de $V_{sb,r}$ e $V_{sb,t}$, obtemos os componentes em termos de $k_o$, $d$ e funções trigonométricas de $2l$.",
+      "ferramentas": [
+        "Relações trigonométricas básicas",
+        "Análise geométrica de movimento orbital"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 22
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 22
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 22
+        },
+        {
+          "id": "c4",
+          "etapa": "4",
+          "peso": 34
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "OLAA-2023-GRUPSOL-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m5-cap02",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "A = $-\\frac{1}{2} R_0$ \\omega_k, B = $-\\frac{1}{2} R_0$ \\omega_k $- \\Omega$ \\quad (3)\n\n(i) Express the relations you obtained in (d) in terms of the constants A and B.\n\n(15),(16)\n\n$V_{obs, r} = A \\frac{ds}{dt}$ (17) [1]\n\n$V_{obs, t} = A \\cos 2l + B \\beta$ (18) [2]\n\n(ii) Make a rough sketch of the tangential component divided by the distance of the star from the Sun $\\frac{V_{obs,t}}{d}$ as a function of the galactic longitude $l$ and indicate on the graph the constants $\\Alpha$ and $\\Beta$.\\nSketch $\\frac{V_{obs,t}}{d}$ vs $l$ should look like a cos (φ - π) and shifted vertically by -B. Thus, at $l=0$ it should have a min $\\frac{A}{d} = -B$ and at $\\frac{π}{2}$ a max $A-B$. [4]\n\n(iii) Explain shortly what the quantity in the y-axis corresponds to and how you can read off the values of Oort’s constants from the graph.\n\n$V_{obs,t}/d$ gives the angular speed on the plane of the sky. A is given by amplitude, B is given by the shift down on the y axis. [6]\\nPart e: [10]\\nOort’s constants describe the rotational motion of the galactic plane in the vicinity of the Sun. Specifically, their physical meaning is the following: $\\Alpha$ gives the measure of the shearing motion of the galactic disk (i.e., the extent at which parts of the disk at different distances from the center move at different angular velocity). $\\Beta$ describes the degree of vorticity of the disk (i.e., the presence of local swirling motion). Shear and vorticity are properties of fluid rather than groups of point masses. So this description looks at the disk as a fluid.\n\n(f) You can now use observations of stars in the Sun’s vicinity to calculate Oort’s constants and draw conclusions about the Sun's motion in the galactic plane and deduce the profile of the motion of the Galactic disk. You will use the most recent GAIA data. Fig 2 shows the plot of the apparent angular velocity of stars in the solar neighborhood. The two components of the apparent angular velocity are given (one along the galactic longitude and the other along the galactic latitude).\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2023_grupsol_q02_fig1.png)\n\n\\nFig 2: Proper motion of stars as function of galactic longitude. Upper panel shows the component along the galactic longitude, while the lower the component along the galactic latitude. For the plot, 385423 stars of spectral type B were used. The lines correspond to fits to the motion of stars at distance 500pc (dashed) and 2kpc (solid). [Gaia Collaboration, Creevey et al, arXiv:2206.05870]\n\n(i) What type of observations are required for such a plot and why do you think GAIA can supply high quality of this type of data?\\nThe graph gives the two components of the apparent angular speed of stars on the sky plane. For this reason the positions of stars at different instances must be recorded. GAIA has very high spatial resolution and is thus ideal for such (astrometric) observations. [4]\n\n(ii) For the plots, stars of spectral types O,B,A have been used . Can you think of a reason why?\\nThe analysis intends to describe the motion of the galactic disk. For this, the best traces will be stars in the galactic disk. Stars of spectral types O,B,A are young and have thus not had the time to leave the galactic disk. [3]\n\n(iii) Figure 2 shows the components of the proper motion of the stars in the sky as angular velocities. Based on the preparatory work you carried out in part (e-ii), read off from the graph the values that will permit the calculation of the Oort constants. The velocity component perpendicular to the plane of the sky will have one component along the galactic longitude $l$ and one along the galactic latitude $b$: $\\mu_t = (\\mu_l, \\mu_b)$. In the lower panel you can see that the component along the latitude is roughly equal to 0. Use it. Ignore uncertainties.\n\n$V_{obs,t}^2 = V_t^2 = V_{t,l}^2 + V_{t,b}^2$\n\n=> $V_{obs,t} = \\sqrt{0.5^2 + V_{t,b}^2}$\n\n= [0.5^2 + (4 cos 2l - 3)^2]^1/2 ~ $V_t, l$ [2]\\nSome readings: at $l=80^o$, A=-6; at $l = 280^o$, A=-8; at $l=180^o$, A=1. This gives $A_{min} = -7$, $\\Delta A$ = 4 mas y^{-1}$. [2]\\nOffset B = -7 + 4 = -3 =>$B = -3$mas y^{-1}. [2] (iv) Show that the conversion factor of mas yr^{-1} to km s^{-1} kpc^{-1} is 4.76.\\nUse$$\\theta = r/d$$to go to$$\\frac{\\Delta \\theta}{\\Delta t} = \\frac{\\upsilon}{d}$$:$$\\frac{\\theta [mas]}{[y]} = \\frac{r [AU]}{d [kpc]}$$=>$$\\frac{\\Delta \\theta}{\\Delta t} [\\frac{mas}{y}$] $= \\frac{\\Delta \\upsilon [km/s]}{d [kpc]}$$\\nIn order to convert speed from AU/y to km/s:$$\\upsilon$ [AU/y] $= \\frac{\\upsilon [1.5\\times 10^8 km/s]}{3.15\\times 10^7 s}$$= 4.76$$\\upsilon$ [km/s]$[4] (v) Using the result in (iv), express the values you obtained in (ii) in the standard units for the Oort constants of km s^{-1} kpc^{-1}.\\nA = 19 km s^{-1} kpc^{-1}; B = -14 km s^{-1} kpc^{-1} \\text{ (the analysis in the paper quotes A = 16, B=-12)} [3]\\nTotal part f: [20]\\ng) Using the values you obtained, calculate\\ni) the angular orbital velocity of the Sun$\\Omega_0$, and its period of rotation around the galactic center. Below are given two sets of answers based on A=19, B=-14 and in ( ) for A=15, B=-10:$\\Omega_0 = A - B = 33 km s^{-1} kpc^{-1}$[2]\\nFor the period the result in mas y^{-1} are more convenient:$\\Omega_0 = $7 \\text{mas } y^{-1}$$.$P $= \\frac{2\\pi}{\\Omega_0} = 3.7 \\times 10^8$$y. [2]\\nii) The Sun’s radial velocity$V_{$r,\\circ$}$(You may use as its distance from the galactic center$$8.23 \\pm 0.12$$kpc) and orbital period$V_o = \\Omega_0 R_0 = 270 km s^{-1}$[2]$",
+      "dicas": [
+        "Lembre-se que as constantes de Oort são definidas como $A = -\\frac{1}{2} R_0 \\omega_k$ e $B = -\\frac{1}{2} R_0 \\omega_k - \\Omega$.",
+        "Para converter unidades, use a relação: $1 \\text{ mas } y^{-1} = 4.76 \\text{ km s}^{-1} \\text{kpc}^{-1}$",
+        "O período de rotação é calculado usando $P = \\frac{2\\pi}{\\Omega_0}$."
+      ],
+      "resolucao": "A resolução completa da questão é desenvolvida conforme os passos abaixo:\n\n1. **Entendimento do problema**: A questão aborda a determinação dos constantes de Oort (A e B) usando observações de estrelas próximas ao Sol, com base nos dados da missão GAIA. As constantes de Oort descrevem o movimento rotacional do disco galáctico na vizinhança solar.\n\n2. **Relação das constantes**: A partir dos resultados obtidos no trecho (parte f), temos que:\n\n   - $A = 19 \\text{ km s}^{-1} \\text{kpc}^{-1}$\n\n   - $B = -14 \\text{ km s}^{-1} \\text{kpc}^{-1}$\n\n3. **Cálculo da velocidade orbital angular do Sol**:\n\n   - A velocidade orbital angular é dada por: $\\Omega_0 = A - B$\n\n     $$\\Omega_0 = 19 - (-14) = 33 \\text{ km s}^{-1} \\text{kpc}^{-1}$$\n\n   - Para calcular o período de rotação, convertemos a velocidade para unidades mais convenientes (mas/y):\n\n     $$\\Omega_0 = 7 \\text{ mas } y^{-1}$$\n\n     $$P = \\frac{2\\pi}{\\Omega_0} = \\frac{6.283}{7} \\approx 0.897 \\times 10^8 \\text{ anos} \\approx 3.7 \\times 10^8 \\text{ anos}$$\n\n4. **Cálculo da velocidade radial do Sol**:\n\n   - A velocidade orbital é dada por: $V_o = \\Omega_0 R_0$\n\n     $$V_o = (33 \\text{ km s}^{-1} \\text{kpc}^{-1}) \\times (8.23 \\text{ kpc}) \\approx 270 \\text{ km/s}$$\n\n5. **Conclusão**: Os resultados obtidos indicam que o Sol gira ao redor do centro galáctico com um período de aproximadamente $3.7 \\times 10^8$ anos e uma velocidade orbital de cerca de $270 \\text{ km/s}$.\n\n**Observações importantes**: A análise da constante de Oort (A) é crucial para entender a dinâmica do disco galáctico, já que ela descreve a deformação do movimento rotacional. A constante B, por sua vez, indica a presença de rotação local no disco.\n\n**Referências**: Os dados utilizados são baseados na análise da missão GAIA (Creevey et al., arXiv:2206.05870).",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "4",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia"
+    },
+    {
+      "id": "OLAA-2023-GRUPSOL-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2023_grupsol_q03_fig1.png",
+          "legenda": "Figura 1 (Página 6)"
+        }
+      ],
+      "enunciado": "iii) The rate of change of orbital speed of the galactic disk in the solar vicinity (Δυ/Δr)Ro.\n\nYou may use:\n\n$\\frac{dV}{dr} = \\Omega + r \\frac{d\\Omega}{dr}$\n\nEvaluated in the solar neighborhood: $\\left( \\frac{dV}{dr} \\right)$_o = \\Omega_o + $R_o \\left( \\frac{d\\Omega}{dr}\\right)$_o = \\Omega_o + R_o k_o = -(A+B) = 5 \\$, \\text{kkm/s}^2$ \\quad [4]$\n\nPart g [10]\n\n2) Rotation curve of the Milky Way from stars and the mass of the Milky Way. [35]\n\nNote: a function of the form $f(x) = C x^n$, where $n$ is Real, has a slope that depends on $x$; it is given $by \\frac{\\Delta f}{\\Delta x} = C n x^{n-1}$.\n\nIn this question, you will create various models for the rotational motion of the galactic disk.\n\nFirst, write down the orbital velocity of an object in circular orbit of radius $r$ and angular velocity $\\Omega$. Prepare a graph with axes: velocity vs radius where you will sketch all the cases below. You will study the following cases of disk rotation (models):\n\nI) like a solid body,\n\nII) According to Kepler’s 3rd law.\n\nIII) with constant orbital velocity\n\nIn each case,\n\n(i) Write down the angular velocity as a function of $r$: $\\Omega(r)$,\n\n(ii) Write down the velocity as a function of $r$ : $V(r)$\n\n(iii) Sketch the function $V$ versus $r$ in the graph that you prepared earlier.\n\n(iv) Evaluate the slope of the angular velocity $\\frac{d\\Omega}{dr}$  as a function of $r$ and $\\Omega$.\n\nI: solid body $\\Omega = \\text{const}$, $\\upsilon~ r$$, \\frac{d\\Omega}{dr} = 0$   ;    [3]\n\nII: $\\Omega ~ r^{-3/2}$, $\\upsilon~ r^{-1/2}$$, \\frac{d\\Omega}{dr}$ ~ $-\\frac{3}{2} r^{-5/2}$$; \\frac{1}{\\Omega} \\frac{d\\Omega}{dr} ~ -\\frac{3}{2} r^{-1}$   ;    [3]\n\nIII: $\\upsilon = \\text{const}$, $\\Omega ~ 1/r$$, \\frac{d\\Omega}{dr}$ ~ $-\\frac{\\upsilon}{2r^2}$$; \\frac{1}{\\Omega} \\frac{d\\Omega}{dr} ~ - r^{-1}$   ;    [3]\n\nGraph $v$ vs $r$: I: straight line going through 0; II: falling curve as $1/r^{1/2}$; III: horizontal line  ;    [3]\n\ni-iv total : [12]\n\nv) Predict (evaluate) the values of Oort’s constants ($\\text{Eq } 2$, $k_o = \\left( \\frac{d\\Omega}{dr} \\right)_R$ ) as a function of the radius $R$ and the orbital velocity.\n\nI: $k_o = 0$, $A = 0$, $B = - \\Omega_0$   ;    [3]\n\nII: $k_o = -\\frac{3}{2} \\frac{\\Omega_0}{R_0}$, $A = \\frac{3}{4}\\Omega_0$, $B = - \\frac{1}{4} \\Omega_0$; $B = -3A$   ;    [3]\n\nIII: $k_o = - \\frac{\\Omega_0}{R_0}$, $A = \\frac{1}{2}\\Omega_0$, $B = - \\frac{1}{2} \\Omega_0$; $B = -A$\n\nvi) By comparing your predictions in part (a,v) for each model with the values of Oort’s constants in the vicinity of the Sun that you obtained in Q1, which model do you think best describes the disk’s rotation in the vicinity of the Sun?\n\nFrom the values $A = 19$ and $B = -14$, it cannot be that I or II hold. They are closer to III [3]\n\nv and vi total : [12]\n\nb) In figure 4 you see the rotation curve of the Milky Way as this was constructed from measurements of stars of the Red Giant Branch, by GAIA (We have probably seen a similar rotation curve of the galaxy which however is based on measurement of hydrogen clouds via their emission line. This curve is the first one constructed based on observations of stars).\n\ni) What type of observations were necessary and why do you think that RGB stars were used for this curve?\n\nThese rely on radial velocity measurements. For these stars or RGB were used because they are bright so they can be seen at large distances. Because they are red, they will suffer less extinction [3]\n\nii) With reference to the models you constructed in part (a)\n\n(1) How do you describe the rotation curve in different distances from the galactic center?\n\nAt $R < 5 \\text{kpc}$ it rotates as solid body (model I)\n\nFor $R > 6 \\text{kpc}$ it shows a constant $\\upsilon$ (model III) [3]\n\n(2) Plotting the tangential and radial velocity components of RGB stars in the galactic plane reveals the presence of a bar that extends out to $5 \\text{kpc}$ from the galactic center. Is this compatible with the rotation curve?\n\nYes, the bar rotates as a solid body. [2]\n\nii total : [5]\n\niii) Calculate the mass of the part of the Milky Way that corresponds to the rotation curve of figure $4. \\frac{v^2}{R} = \\frac{G M}{R^2} \\Rightarrow M = \\frac{v^2 R}{G} =$ \\cdots $2.27 \\times 10^{11}$ \\$, \\text{M}_{\\odot}$ \\quad $(1.24 \\times 10^{11}$ \\$, \\text{M}_{\\odot}$)   [3]$$",
+      "dicas": [
+        "Lembre-se que a curva de rotação da Via Láctea descreve como a velocidade orbital varia com o raio do disco galáctico.",
+        "Os modelos I (solid body), II (Kepler) e III (velocidade constante) são fundamentais para entender a dinâmica do disco galáctico."
+      ],
+      "resolucao": "Para resolver esta questão discursiva sobre a curva de rotação da Via Láctea e os modelos de movimento orbital, seguimos os passos abaixo:\n\n**Passo 1: Entendendo o contexto**\n\nA questão aborda a análise dos modelos de rotação do disco galáctico próximo ao Sol, usando conceitos de mecânica celeste. O objetivo é comparar diferentes modelos teóricos com os dados observacionais da Via Láctea.\n\n**Passo 2: Modelos de rotação (parte a)**\n\nPara cada modelo, calculamos:\n\n- $\\Omega(r)$: velocidade angular em função do raio\n\n- $V(r)$: velocidade orbital em função do raio\n\n- $\\frac{d\\Omega}{dr}$: inclinação da curva de velocidade angular\n\n- Valores dos constantes de Oort ($k_o$, $A$, $B$)\n\n**Modelo I (Solid body)**\n\n- $\\Omega = \\text{constante} \\Rightarrow V(r) = r \\cdot \\Omega$\n\n- $\\frac{d\\Omega}{dr} = 0$ → curva horizontal para $\\frac{d\\Omega}{dr}$\n\n- $k_o = 0$, $A = 0$, $B = -\\Omega_0$ (já que $k_o = \\left( \\frac{d\\Omega}{dr}\\right)_R$)\n\n**Modelo II (Kepler)**\n\n- $\\Omega \\propto r^{-3/2} \\Rightarrow V(r) \\propto r^{-1/2}$\n\n- $\\frac{d\\Omega}{dr} = -\\frac{3}{2} r^{-5/2} \\cdot \\Omega_0$ (usando a relação dada)\n\n- $k_o = -\\frac{3}{2} \\frac{\\Omega_0}{R_0}$, $A = \\frac{3}{4}\\Omega_0$, $B = -\\frac{1}{4}\\Omega_0$ → $B = -3A$\n\n**Modelo III (Velocidade constante)**\n\n- $V(r) = \\text{constante} \\Rightarrow \\Omega \\propto 1/r$\n\n- $\\frac{d\\Omega}{dr} = -\\frac{v}{2r^2}$ → inclinação negativa\n\n- $k_o = -\\frac{\\Omega_0}{R_0}$, $A = \\frac{1}{2}\\Omega_0$, $B = -\\frac{1}{2}\\Omega_0$ → $B = -A$\n\n**Passo 3: Comparação com dados observacionais (parte b)**\n\n- Valores de Oort obtidos para o Sol ($A=19$, $B=-14$) não se encaixam nos modelos I ou II, mas estão próximos do modelo III.\n\n- Observações usando estrelas da Ramo Vermelho (RGB): são utilizadas por serem brilhantes e menos afetadas pela extinção.\n\n- A curva de rotação observada mostra que:\n\n  - $R < 5 \\text{kpc}$: modelo I (solid body)\n\n  - $R > 6 \\text{kpc}$: modelo III (velocidade constante)\n\n**Passo 4: Cálculo da massa (parte c)**\n\nPara calcular a massa do disco galáctico usando a curva de rotação:\n\n\\begin{align*}\n\n$\\frac{v^2}{R}$ | $= \\frac{G M}{R^2}$\n\nM &$= \\frac{v^2 R}{G}$\n\n\\end{align*}\n\nSubstituindo os valores observacionais ($v = 230 \\text{ km/s}$, $R = 8 \\text{kpc}$), obtemos:\n\n$$M = \\frac{(230)^2 \\cdot (8 \\times 10^3)}{4.3 \\times 10^{-5}} \\approx 2.27 \\times 10^{11} \\, \\text{M}_{\\odot}$$\n\n**Resumo final**: O modelo III é o mais adequado para a região próxima ao Sol ($R < 6 \\text{kpc}$), já que os valores de $A$ e $B$ estão próximos da previsão do modelo III. A massa estimada do disco galáctico é aproximadamente $2.27 \\times 10^{11} \\, \\text{M}_{\\odot}$.",
+      "ferramentas": [
+        "Relação de Kepler: $\\Omega \\propto r^{-3/2}$",
+        "Cálculo da massa usando a equação $M = v^2 R / G$"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 33
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 28
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 22
+        },
+        {
+          "id": "c4",
+          "etapa": "4",
+          "peso": 17
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    }
+  ]
+}

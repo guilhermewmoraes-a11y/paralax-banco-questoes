@@ -1,0 +1,94 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2021-GABARITO-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. Nascer do Sol Miguel vive em uma ilha isolada no oceano pacífico sul, em uma longitude $\\lambda = 176^09^{13}7,7\"$W. Ao longo do ano, o local onde o Sol nasce visto por Miguel varia $\\Delta A = 67^038^{1}$ no horizonte. Para os dois primeiros itens, desconsidere a refração atmosférica. Com essas informações, descubra:",
+      "dicas": [
+        "Use a lei dos senos para encontrar a latitude.",
+        "Calcule a diferença de longitude e ajuste o horário civil com base no fuso horário."
+      ],
+      "resolucao": "Solução:\n\na) Primeiro, faremos um diagrama do problema: Os pontos 1, 2 e 3 representam os pontos de nascer do Sol no solstício de verão, equinócios e solstício de inverno respectivamente. Dois círculos menores pontilhados foram desenhados para representar o caminho do Sol nos dois solstícios.\n\n![Figura 1 (Página 17)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2021_gabarito_q05_fig1.png)\n\nChamamos a diferença de azimute ao longo do ano dada no enunciado de $\\Delta A$. Isso corresponde ao arco entre 1 e 3. Pela simetria do problema, os arcos entre 1 e 2 tem medida igual ao entre 2 e 3, $\\Delta A/2$.\n\nCom essa informação, podemos encontrar o triângulo esférico para encontrar a latitude:\n\nUsando a lei dos senos:\n\n$$\\frac{\\sin \\varepsilon}{\\sin (90^\\circ - |\\phi|)} = \\frac{\\sin (\\Delta A/2)}{\\sin 90^\\circ}$$\n\n$|\\phi| = \\cos^{-1}\\left( \\frac{\\sin \\varepsilon}{\\sin (\\Delta A/2)} \\right)$\n\nComo Miguel está no hemisfério Sul, a latitude é negativa. Substituindo e resolvendo, obtemos:\n\n$\\phi = -44^021^{1}$\n\nProcurando com a latitude e a longitude, encontramos a ilha de Rangatira ou South East Island, ou ainda a ilha logo ao sudeste dessa.\n\nb) Novamente, fazendo um diagrama:\n\nUsando a lei dos senos:\n\n$$\\frac{\\sin(-H)}{\\sin 90^\\circ} = \\frac{\\sin(90^\\circ - \\Delta A/2)}{\\sin(90^\\circ + \\delta)}$$\n\nResolvendo para $H$: $H = -\\sin^{-1}\\left( \\frac{\\cos(\\Delta A/2)}{\\cos \\delta} \\right)$\n\nSubstituindo $\\delta = \\pm \\varepsilon$, obtemos $H = -4h 19min 38s$ para o solstício de inverno e $H = -7h 40min 22s$ para o solstício de verão.\n\nO fuso horário $UT+123/4$ é equivalente a $UT-111/4$. Esse fuso ficaria na longitude $\\lambda_0 = -180^\\circ + 3/4 \\cdot 15^\\circ = -168^\\circ 45^{1}$.\n\nA diferença entre $\\lambda_0$ e a longitude da ilha é $\\Delta \\lambda = 70^\\circ 24^{1} 38\"$. Logo, a hora civil está $70^\\circ 24^{1} 38\"$ (29min 38s) atrasada em relação à hora solar mais 12h.\n\nAssim, o tempo civil é $T_C = 12h + H + \\Delta \\lambda$, sendo $H$ o ângulo horário do Sol, obtemos $T_C = 8h 10min$ e $4h 49min$ para os dois solstícios.\n\nPortanto, o intervalo de horários em que o Sol pode nascer é de 4h 49 min a 8 h 10 min .\n\nc) Nos dois solstícios, o Sol estaria a um ângulo $r$ abaixo do horizonte ao nascer. Com essa refração o horário do nascer do Sol é adiantado em $t$.\n\nA velocidade angular do Sol nos dois casos é $\\omega \\cos \\varepsilon$, onde $\\omega$ é a velocidade do movimento diurno no equador celeste.\n\nComo os ângulos envolvidos são muito pequenos, podemos usar uma aproximação plana. Com isso, a componente vertical do movimento do Sol no tempo $t$ é aproximadamente $r = \\omega \\cos \\varepsilon t \\cdot \\cos |\\phi|$. Como $r$ é constante, $t$ é constante. Logo, os tempos do nascer do Sol variam pela mesma magnitude para os dois solstícios, não mudando o tamanho do intervalo .\n\nPodemos confirmar esse resultado mais rigorosamente usando geometria analítica, fazendo a intersecção dos círculos menores envolvidos.\n\n![Figura 2 (Página 18)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2021_gabarito_q05_fig2.png)\n\n![Figura 3 (Página 19)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2021_gabarito_q05_fig3.png)",
+      "ferramentas": [
+        "Lei dos senos esférico",
+        "Cálculo de horário solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2021-GABARITO-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2021_gabarito_q06_fig1.png",
+          "legenda": "Figura 1 (Página 21)"
+        }
+      ],
+      "enunciado": "6. Carta Celeste\n\nParte A Traçando o Analema\n\nShelldon, grande astrônomo e engenheiro contemporâneo, estava fazendo uma avaliação de sistemas ópticos.\n\nSubitamente, durante a checagem de qualidade dos equipamentos, um espelho primário de 8,2 m de diâmetro caiu em sua cabeça, fazendo com que ele perdesse a memória. Agora, o pesquisador não sabia sua localização, época do ano e sobrenome – em mãos, ele possuía apenas um astrolábio e uma carta celeste do local, que projetava um momento de hora solar média Hdmédio.\n\nNo verso de sua carta celeste, havia uma tabela com as coordenadas horizontais do Sol para cada mês do ano, visto por um observador naquela mesma localização. A única informação que Shelldon sabe é que ele está observando o céu de algum desses meses.\n\nData | Azimute | Altura\n\n21 de Janeiro | 82°52'104\" | 72°35'113\"\n\n21 de Fevereiro | 58°10'141\" | 67°56'128\"\n\n21 de Março | 38°01'151\" | 61°07'148\"\n\n21 de Abril | 0°20'104\" | 54°56'143\"\n\n21 de Maio | 359°35'105\" | 46°42'153\"\n\n21 de Junho | 1°16'153\" | 43°35'134\"\n\n21 de Julho | 2°56'125\" | 46°39'127\"\n\n21 de Agosto | 2°13'119\" | 55°08'115\"\n\n21 de Setembro | 31°39'110\" | 63°01'134\"\n\n21 de Outubro | 44°43'157\" | 73°35'154\"\n\n21 de Novembro | 77°41'106\" | 78°26'149\"\n\n21 de Dezembro | 76°07'124\" | 76°07'124\"\n\nUtilizando a tabela e a carta celeste da página seguinte, resolva os itens a seguir\n\n(A.1) Marque as posições do Sol na carta e trace o caminho que ele percorre durante o ano. A figura formada é conhecida como \"analema\".\n\n(A.2) Marque as posições do analema que indicam solstícios e equinócios. Em sua marcação, deixe claro qual o solstício (verão/inverno) e qual o equinócio (outono/primavera).\n\n(A.3) Estime a latitude do local de observação.\n\nParte B Que dia é hoje?\n\n(B.1) Na carta abaixo, trace a linha do equador (Eq) e a linha da eclíptica (EC).\n\n(B.2) Das informações no texto de apoio e da carta celeste, estime o mês de observação do céu acima.\n\nAo conferir em seu astrolábio, Shelldon chegou à conclusão que essa carta mostrava o céu do dia que ele estava observando.\n\n(B.3) Nesse caso, estime a declinação do Sol para essa data.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Verão"
+        },
+        {
+          "letra": "B",
+          "texto": "Inverno"
+        },
+        {
+          "letra": "C",
+          "texto": "Outono"
+        },
+        {
+          "letra": "D",
+          "texto": "Primavera"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "O analema é formado pelas posições do Sol ao longo do ano, com variações de azimute e altura.",
+        "Os solstícios ocorrem em junho (verão) e dezembro (inverno), enquanto os equinócios são em março (primavera) e setembro (outono)."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Carta Celeste",
+        "Tabela de Coordenadas Horizontais do Sol"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true,
+      "semGabarito": true
+    }
+  ]
+}

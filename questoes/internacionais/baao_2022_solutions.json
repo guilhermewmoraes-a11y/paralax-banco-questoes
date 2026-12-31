@@ -1,0 +1,296 @@
+{
+  "questoes": [
+    {
+      "id": "BAAO-2022-BAAO2022-B02-Q00",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_baao2022_b02_q00_fig2.png",
+          "legenda": "Figura 2 (Página 8)"
+        }
+      ],
+      "enunciado": "A figura abaixo mostra um modelo do núcleo do Sol com temperatura central $T_c$ e densidade média $\\rho_c$. O objetivo é estimar o tempo típico que um próton precisa esperar para undergoer fusão, considerando a taxa de reação de fusão.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/baao_2022_baao2022_b02_q00_fig1.png)\n\n**Termos da figura:** Semi-eixo maior (Semimajor axis); Distância (Distance); ...",
+      "dicas": [
+        "Use a expressão para a densidade do núcleo $\\rho_c = \\frac{p c m_p}{k_B T (2X + \\frac{3}{4}Y)}$ com os valores fornecidos.",
+        "Calcule o número de prótons por metro cúbico no centro do núcleo $n_p = \\frac{X \\rho_c}{m_p}$."
+      ],
+      "resolucao": "Para estimar o tempo típico que um próton precisa esperar para undergoer fusão, consideramos a taxa de reação de fusão.\n\nPrimeiro, calculamos a densidade do núcleo $\\rho_c$ usando os valores fornecidos:\n\n$$\\rho_c = \\frac{1.96 \\times 10^{16} \\times 1.67 \\times 10^{-27}}{1.38 \\times 10^{-23} \\times 9.80 \\times 10^6 \\times (2 \\times 0.70 + \\frac{3}{4} \\times 0.30)} = 1.49 \\times 10^5 \\, \\text{kg m}^{-3}.$$\n\nEm seguida, calculamos o número de prótons por metro cúbico no centro do núcleo:\n\n$$n_p = \\frac{X \\rho_c}{m_p} = \\frac{0.70 \\times 1.49 \\times 10^5}{1.27 \\times 10^{-27}} = 6.24 \\times 10^{31} \\, \\text{m}^{-3}.$$\n\nA taxa de fusão é dada por $\\frac{1}{n_p R}$, onde $R$ é a velocidade de reação. Usando os valores calculados para $n_p$ e $R$, obtemos:\n\n$$t = \\frac{1}{n_p R} = \\frac{1}{6.24 \\times 10^{31} \\times 1.98 \\times 10^{-50}} = 8.10 \\times 10^{17} \\, \\text{s}.$$\n\nConvertendo para anos:\n\n$$t = \\frac{8.10 \\times 10^{17}}{3.154 \\times 10^7} = 2.57 \\times 10^{10} \\, \\text{anos}.$$\n\nPortanto, o tempo típico que um próton precisa esperar para undergoer fusão é $\\boxed{2.57 \\times 10^{10}}$ anos.",
+      "ferramentas": [
+        "Cálculo de densidade nuclear",
+        "Conversão de unidades (s para anos)"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BAAO-2022-BAAO2022-B03-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_baao2022_b03_q06_fig1.png",
+          "legenda": "Figura 1 (Página 10)"
+        }
+      ],
+      "enunciado": "6.67×10−11×5.97×1024 (6.55 × 108)3\n\n= 5.28 × 106 s [allow ecf with their a]\n\n[1]\n\nWe want only half the period to get the time to go from apogee to perigee\n\n1/2 T = 2.64 × 106 s = 30.6 days     [must be in days for final mark]\n\n[1]\n\n[3]",
+      "dicas": [
+        "Use a fórmula da gravitação universal para calcular o período orbital.",
+        "Lembre-se que o tempo desejado é metade do período orbital."
+      ],
+      "resolucao": "Para resolver este problema, utilizamos a fórmula da gravitação universal para encontrar o período orbital de um satélite em torno da Terra. A equação geral é:\n\n$$T = 2\\pi \\sqrt{\\frac{a^3}{GM}}$$\n\nOnde:\n\n- $G$ é a constante gravitacional ($6.67×10^{-11} \\text{m}^3 \\text{kg}^{-1} \\text{s}^{-2}$)\n\n- $M$ é a massa da Terra ($5.97×10^{24} \\text{kg}$)\n\n- $a$ é o raio médio do órbita (aproximadamente $6.55 × 10^8 \\text{m}$ para este problema)\n\nSubstituindo os valores:\n\n$$T = 2\\pi \\sqrt{\\frac{(6.55×10^8)^3}{(6.67×10^{-11})(5.97×10^{24})}} = 5.28 × 10^6 \\text{s}$$\n\nComo o problema pede apenas metade do período para obter o tempo de transição entre apogeo e perigeu:\n\n$$\\frac{1}{2}T = 2.64 × 10^6 \\text{s} = 30.6 \\text{ dias}$$",
+      "ferramentas": [
+        "Fórmula da gravitação universal",
+        "Cálculo de raiz quadrada"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BAAO-2022-BAAO2022-Q06-1",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Hence, determine which of the three imaging instruments is diffraction limited for the greatest fraction of its wavelength range.\n\n\\nAt the critical wavelength, $\\theta_{FWHM}= 2 \\times plate scale (in rad)$\n\n$\\theta_{FWHM}= \\frac{1.03\\lambda}{D}$\n\n$\\therefore \\lambda= \\frac{D \\theta_{FWHM}}{1.03}$\n\n$\\therefore \\lambda_{crit}= \\frac{2 D \\times plate scale}{1.03}$\n\n\\nFor each instrument:\n\n$\\lambda_{crit, NIRCam-SW}= \\frac{2 \\times 6.0 \\times (0.031 \\times \\frac{\\pi}{3600 \\times 180})}{1.03} = 1.75 \\mu m$\n\n$\\lambda_{crit, NIRCam-LW}= 3.66 \\mu m$\n\n$\\lambda_{crit, MIRI}= 6.20 \\mu m$\n\n\\nImages will be diffraction limited when $\\theta_{FWHM} \\geq 2 \\times plate scale \\therefore \\lambda \\geq \\lambda_{crit}$\n\n\\nDiffraction limited wavelength range for each instrument:\n\n\\nNIRCam-SW: 1.75 − 2.3 μm (33% of range)\n\n\\nNIRCam-LW: 3.66 − 5.0 μm (51% of range)\n\n\\nMIRI: 6.20 − $2.40 \\mu m (must be in years)$",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    },
+    {
+      "id": "BAAO-2022-BAAO2022-Q06-2",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2022,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Calculate the redshift at which the Lyα line is detected in the centre of the F200W filter.\n\n\\nGiven that Lyα = 121.6 nm and the F200W filter is centred at 1.989 μm",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    },
+    {
+      "id": "BAAO-2022-BAAO2022-Q06-3",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2022,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "How long after the Big Bang does this correspond to? Give your answer in years.",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    },
+    {
+      "id": "BAAO-2022-BAAO2022-Q06-4",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2022,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Calculate the luminosity distance to the galaxy and hence its apparent magnitude. Assume all emitted flux is picked up by the telescope.",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    },
+    {
+      "id": "BAAO-2022-BAAO2022-Q06-5",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2022,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "If the minimum flux detectable decreases proportionally to $t_{exp}^{1/2}$ where texp is the length of exposure, estimate the minimum exposure time necessary for JWST to image this galaxy with S/N = 10. Give your answer in hours.",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    }
+  ]
+}

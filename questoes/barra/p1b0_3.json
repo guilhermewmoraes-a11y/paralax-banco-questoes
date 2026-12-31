@@ -1,0 +1,63 @@
+{
+  "questoes": [
+    {
+      "id": "BARRA-2020-P1B03-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2020,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_p1b03_q03_fig1.png",
+          "legenda": "Figura 1 (Página 5)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_p1b03_q03_fig2.png",
+          "legenda": "Figura 2 (Página 5)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_p1b03_q03_fig3.png",
+          "legenda": "Figura 3 (Página 5)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_p1b03_q03_fig4.png",
+          "legenda": "Figura 4 (Página 6)"
+        }
+      ],
+      "enunciado": "Considere um trânsito planetário com i = 90º em torno de uma estrela que tem uma mancha estelar no seu equador, comparável ao tamanho do planeta. O período de rotação da estrela é o dobro do período de translação do planeta (Pe = 2Pp).\n\nDesenhe os diagramas esquemáticos da curva da luz de trânsito para cinco trânsitos sucessivos do planeta (nos modelos fornecidos nas folhas de respostas).\n\nO fluxo sem trânsito, para cada trânsito, deve ser normalizado independentemente.\n\nSuponha que o planeta não encontre a mancha estelar no primeiro trânsito, mas no segundo, sim.\n\nCom esta informação, utilize o gabarito no caderno de respostas para projetar o mostrador de um Relógio de Sol, para a cidade de Rosário, na Argentina (Lat. 32° 57’ 35’’ S, Long. 60° 25’ 08’’ O), com as seguintes características:\n\n- de parede (vertical);\n\n- face voltada para o Ponto Cardeal Norte;\n\n- com correção de longitude.\n\nMarque no gabarito apenas a posição das horas do Relógio de Sol, com precisão de 1° (≈ 4 min).",
+      "dicas": [
+        "Lembre-se que o Relógio de Sol vertical precisa ser ajustado para a latitude e longitude da cidade.",
+        "A correção de longitude é necessária para compensar a diferença horária entre o fuso horário local e o tempo solar médio."
+      ],
+      "resolucao": "Para projetar o mostrador de um Relógio de Sol vertical na cidade de Rosário, Argentina (Lat. 32° 57’ 35’’ S, Long. 60° 25’ 08’’ O), seguimos os seguintes passos:\n\n1. **Calcular o horário solar médio**: O horário solar médio é dado por $\\text{HSM} = \\text{Hora local} - \\text{correção de longitude}$. A correção de longitude é $\\text{correção} = \\frac{\\text{longitude}}{15}$ horas. Para Rosário, a longitude é 60° 25’ 08’’ O, que equivale a $60 + \\frac{25}{60} + \\frac{8}{3600} \\approx 60.4244°$. Portanto, a correção é $\\frac{60.4244}{15} \\approx 4.0283$ horas.\n\n2. **Determinar a posição do Sol no horizonte**: Para um Relógio de Sol vertical, a posição das horas é dada por $\\theta = 90° - \\text{latitude}$. Como a latitude é 32° 57’ 35’’ S, $\\theta = 90° - 32° 57’ 35’’ = 57° 02’ 25’’$.\n\n3. **Calcular a posição das horas**: A posição das horas no mostrador é dada por $\\text{posição} = \\text{horário solar médio} \\times \\frac{360°}{12}$. Para cada hora, a posição é $\\text{posição} = \\text{HSM} \\times 30°$.\n\n4. **Aplicar a correção de longitude**: Como a cidade está a leste do meridiano de referência (UTC - 3), a correção de longitude é subtraída do horário solar médio. Para Rosário, a correção é de aproximadamente 4 horas.\n\n5. **Marcar as horas com precisão de 1°**: Convertendo as posições em graus, cada 1° corresponde a 4 minutos. Portanto, para cada hora, marcamos a posição no mostrador com precisão de 1°.\n\n**Resposta final**: O mostrador do Relógio de Sol para Rosário deve ter as horas marcadas a partir da posição calculada acima, com correção de longitude de 4 horas. A posição das horas é dada por $\\text{posição} = (\\text{HSM} - 4) \\times 30°$ para cada hora, com precisão de 1°.",
+      "ferramentas": [
+        "Cálculo de horário solar médio",
+        "Correção de longitude para Relógios de Sol",
+        "Relação entre latitude e posição do Sol no horizonte"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2012-IND-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2012,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Um observador no solstício de junho mede a altura de um poste e sua sombra durante o passo do centro do disco solar pelo meridiano local. Determine:\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2012_ind_q01_fig1.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O acimut do Sol (considere que o acimut é medido a partir do ponto cardinal Norte seguindo a direção \"hacia o Este\")"
+        },
+        {
+          "letra": "B",
+          "texto": "A declinação solar"
+        },
+        {
+          "letra": "C",
+          "texto": "O ângulo horário (H)"
+        },
+        {
+          "letra": "D",
+          "texto": "A altura do Sol"
+        },
+        {
+          "letra": "E",
+          "texto": "A ascensão recta do Sol"
+        },
+        {
+          "letra": "F",
+          "texto": "O tempo sideral local para este instante"
+        },
+        {
+          "letra": "G",
+          "texto": "A latitude geográfica deste observador"
+        }
+      ],
+      "gabarito": "G",
+      "dicas": [
+        "No solstício de junho, a declinação solar é máxima (23.5° N).",
+        "O tempo sideral local pode ser calculado usando o horário do meridiano e a longitude do observador."
+      ],
+      "resolucao": "Para resolver este problema, consideramos que no solstício de junho, a declinação solar é fixa em $23.5^\\circ$ N.\n\n1. **Determinação da latitude geográfica**: O observador mede a altura do poste e sua sombra durante o passo do centro do disco solar pelo meridiano local. A relação entre a altura do poste ($h$), a sombra ($s$) e a altitude do Sol ($\\alpha$) é dada por $\\tan(\\alpha) = \\frac{h}{s}$. No solstício de junho, o Sol está no meridiano local com declinação máxima. A latitude geográfica ($\\phi$) pode ser calculada usando a fórmula:\n\n$$\\phi = 90^\\circ - (\\alpha + \\delta)$$\n\nonde $\\delta$ é a declinação solar ($23.5^\\circ$ N). A altura do Sol no meridiano local em solstício de junho é $\\alpha = 90^\\circ - |\\phi - 23.5^\\circ|$, mas para um observador na latitude $\\phi$, a relação é direta.\n\n2. **Outras grandezas**:\n\n- O acimut do Sol no meridiano local é sempre $90^\\circ$ (direção este).\n\n- A ascensão recta do Sol varia com o tempo, mas em solstício de junho, ela está próxima a $12h$.\n\n- O ângulo horário ($H$) é zero no meridiano local.\n\nPortanto, apenas a latitude geográfica pode ser determinada diretamente com as medidas do poste e sombra.",
+      "ferramentas": [
+        "Relação entre altura do Sol e sombra",
+        "Declinação solar em solstício de junho"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "OLAA-2012-IND-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2012,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. Luminosidad en un sistema binario: Dadas dos estrellas de um sistema binario cuyas distancia de 35 pc de la Tierra.\n\na. Calcule a magnitud absoluta de cada estrela.\n\nb. Grafique qualitativamente a luminosidade ao longo de um periodo do sistema.\n\nc. Determine a magnitud total do sistema.",
+      "dicas": [
+        "Lembre-se que a magnitude absoluta é definida como a luminosidade de uma estrela em 10 pc da Terra (m = M - 5 log(d) + 5, onde d está em parsecs).",
+        "Para sistemas binários, a luminosidade total pode ser estimada pela soma das magnitudes absolutas ajustadas para o deslocamento orbital."
+      ],
+      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "ferramentas": [
+        "Fórmula da magnitude absoluta: $M = m - 5 \\log_{10}(d) + 5$",
+        "Relação entre luminosidade e magnitude: $L \\propto 10^{-2.5(m)}$"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "OLAA-2012-IND-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2012,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. Sistema Sol-Júpiter. Sabiendo que a massa do Sol é aproximadamente 1000 vezes a massa de Júpiter e que a distância entre o Sol e Júpiter é aproximadamente $8 \\times 10^{11}$ metros:\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2012_ind_q03_fig1.png)",
+      "dicas": [
+        "Use a fórmula do centro de massa para sistemas binários.",
+        "Para o período, utilize a lei dos períodos de Kepler aplicada ao sistema Sol-Júpiter."
+      ],
+      "resolucao": "Para resolver esta questão, consideramos o sistema Sol-Júpiter como um sistema binário.\n\n**Passo 1: Centro de massa do sistema**\n\nO centro de massa ($\\bar{r}$) para dois corpos é dado por:\n\n$$\\bar{r} = \\frac{m_{S}\\cdot r_S + m_J\\cdot r_J}{m_S + m_J}$$\n\nSabendo que $m_S = 1000 \\cdot m_J$ e a distância total entre os corpos é $d = 8 \\times 10^{11}$ metros, temos:\n\n$$d = r_S + r_J$$\n\nSubstituindo na fórmula do centro de massa:\n\n$$\\bar{r} = \\frac{(1000 m_J)\\cdot r_S + m_J\\cdot r_J}{1000 m_J + m_J} = \\frac{1000 r_S + r_J}{1001}$$\n\nComo $d = 8 \\times 10^{11}$, temos:\n\n$$r_S = \\frac{1000}{1001} d \\quad \\text{e} \\quad r_J = \\frac{1}{1001} d$$\n\nPortanto, a distância entre o centro de massa e o Sol é $r_S = \\frac{1000}{1001} \\times 8 \\times 10^{11}$ metros.\n\n**Passo 2: Período do sistema**\n\nO período orbital para um sistema binário pode ser calculado usando a lei de Kepler:\n\n$$T = 2\\pi \\sqrt{\\frac{a^3}{G(m_S + m_J)}}$$\n\nSubstituindo $m_S = 1000 m_J$ e $d = 8 \\times 10^{11}$ metros, obtemos:\n\n$$T = 2\\pi \\sqrt{\\frac{(8 \\times 10^{11})^3}{G(1001 m_J)}}$$\n\n**Passo 3: Ponto de equilíbrio gravitacional**\n\nPara encontrar a distância $x$ desde o Sol onde as forças gravitacionais se cancelam:\n\n$$\\frac{G m_S m_J}{(d - x}^2} = \\frac{G m_J m_S}{x^2$$\n\nSimplificando, temos:\n\n$$(d - x) = k x \\quad \\text{(onde $k$ é uma constante)}$$\n\nResolvendo para $x$, obtemos a distância desejada.",
+      "ferramentas": [
+        "Fórmula do centro de massa",
+        "Lei dos períodos de Kepler"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "OLAA-2012-IND-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2012,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2012_ind_q04_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        }
+      ],
+      "enunciado": "4. Propulsão do transbordador espacial.\n\nO sistema de propulsão principal de um transbordador espacial consiste de três motores idênticos de propulsão. Cada um dos quais queima combustível de Hidrógeno - Oxígeno a uma taxa de 750 lb/s e o expulsa com uma velocidade de 12500 ft/s.\n\na) Converta estas unidades para o sistema internacional MKS.\n\nb) Determine a variação total de momento linear que os três motores fornecem à nave.",
+      "dicas": [
+        "Lembre-se: O momento linear (impulso) é definido como $p = mv$ e sua variação é dada por $\\Delta p = F \\cdot \\Delta t$, mas aqui estamos lidando com a quantidade de movimento expelida pelo combustível.",
+        "Para converter unidades, utilize as relações: 1 lb = 0.4536 kg e 1 ft = 0.3048 m."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos realizar duas etapas:\n\n**Passo 1: Conversão das unidades para o sistema internacional (MKS)**\n\nPrimeiro, converta a taxa de combustível e a velocidade do jato para as unidades MKS.\n\n- Taxa de combustível: $750 \\text{ lb/s} = 750 \\times 0.4536 \\text{ kg/s} = 340.2 \\text{ kg/s}$\n\n- Velocidade do jato: $12500 \\text{ ft/s} = 12500 \\times 0.3048 \\text{ m/s} = 3810 \\text{ m/s}$\n\n**Passo 2: Cálculo da variação total de momento linear (impulso)**\n\nO momento linear expelido por um motor é dado pela fórmula $\\Delta p = \\dot{m} \\cdot v$, onde $\\dot{m}$ é a taxa de massa e $v$ é a velocidade do jato.\n\nPara três motores idênticos:\n\n- Variação total de momento linear: $3 \\times (340.2 \\text{ kg/s}) \\times (3810 \\text{ m/s}) = 3 \\times 1,297,562 \\text{ kg·m/s} = 3,892,686 \\text{ kg·m/s}$\n\nPortanto, a variação total de momento linear que os três motores fornecem à nave é $\\boxed{3.89 \\times 10^6 \\text{ kg·m/s}}$.",
+      "ferramentas": [
+        "Conversão de unidades (lb para kg e ft para m)",
+        "Cálculo do momento linear ($\\Delta p = \\dot{m} \\cdot v$)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Conversão das unidades",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo da variação total de momento linear",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Formatação e precisão final",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "OLAA-2012-IND-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2012,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "5. Análisis de fotografías astronómicas.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2012_ind_q05_fig1.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Si el polo visible del observador es el polo norte celeste ¿En qué hemisferio terrestre está ubicado el observador que tomó la fotografía?"
+        },
+        {
+          "letra": "B",
+          "texto": "¿Cuál fue el tiempo de exposición de la siguiente astrofotografía de movimiento diurno aparente?"
+        },
+        {
+          "letra": "C",
+          "texto": "Indique sobre la figura el sentido de movimiento de los astros."
+        },
+        {
+          "letra": "D",
+          "texto": "Estimar la longitud media del filamento solar (en metros) que aparece en la siguiente figura, sabiendo que el diámetro angular aparente del Sol es de 32.1 minutos de arco y que la longitud angular del filamento es de 13.2 minutos de arco."
+        }
+      ],
+      "gabarito": "D",
+      "dicas": [
+        "O uso do polo norte celeste indica a localização no hemisfério norte terrestre.",
+        "Para calcular o tempo de exposição, observe a velocidade angular dos astros e o deslocamento observado na imagem."
+      ],
+      "resolucao": "Resolução detalhada para cada alternativa:\n\n**A)** O polo norte celeste é visível no hemisfério terrestre norte. Portanto, o observador está localizado no **hemisfério norte**.\n\n**B)** A astrofotografia de movimento diurno aparente mostra a rotação da Terra. O tempo de exposição pode ser calculado usando a velocidade angular do Sol (15° por hora) e o deslocamento observado na imagem. Se o filamento solar se moveu 13,2 minutos de arco em relação ao Sol (diâmetro angular de 32,1 minutos), então:\n\n$\\theta = \\frac{13,2}{32,1} \\times 360^\\circ = 149,57^\\circ$\n\nTempo $t = \\frac{149,57^\\circ}{15^\\circ/hora} ≈ 9,97$ horas. Portanto, o tempo de exposição é aproximadamente **10 horas**.\n\n**C)** O sentido de movimento dos astros na imagem é **anti-horário**, pois a Terra gira no sentido horário (oeste para leste), e os astros se deslocam do leste para o oeste.\n\n**D)** Para estimar a longitude média do filamento solar:\n\n1. Calcule a distância angular: $\\theta = 13,2$ minutos de arco.\n\n2. Converta para radianos: $\\theta = \\frac{13,2}{60} \\times \\frac{\\pi}{180} ≈ 0,00375$ rad.\n\n3. Use a fórmula da distância linear: $d = r \\cdot \\theta$, onde $r$ é o raio do Sol (aproximadamente $696.000$ km).\n\n4. Converta para metros: $d ≈ 696.000 \\times 10^3 \\, m \\times 0,00375 = 2.610.000$ m.\n\nPortanto, a **longitud média do filamento solar** é aproximadamente $\\boxed{2,61 \\times 10^6}$ metros.",
+      "ferramentas": [
+        "Geometria esférica para cálculo de ângulos",
+        "Conversão de unidades (minutos de arco para radianos)",
+        "Fórmula da distância linear em termos de raio angular"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true
+    },
+    {
+      "id": "OLAA-2012-IND-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2012,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2012_ind_q06_fig1.png",
+          "legenda": "Figura 1 (Página 5)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2012_ind_q06_fig2.png",
+          "legenda": "Figura 2 (Página 5)"
+        }
+      ],
+      "enunciado": "6. Efecto Doppler y cálculo de velocidades de eyección de materia. Uma das maneiras mais simples de determinar a velocidade média na linha visual em que um certo tipo de material é expelido da corona solar, associada a um evento de fulguração solar, é através do análise espectral de, por exemplo, a linha Hα.\n\nSuponha que no registro de um espectro de um desses eventos se encontrou o deslocamento para o azul dessa linha de emissão (linha segmentada) em relação ao seu valor em repouso (linha contínua). Utilizando a expressão que relaciona o deslocamento na frequência com a velocidade na direção da visual.\n\nOs centros das linhas são 456.79 GHz (linha contínua) e 457.09 GHz (linha segmentada).\n\na) Transforme os valores de frequência para comprimento de onda.\n\nb) Calcule a velocidade média com que o material foi expelido.",
+      "dicas": [
+        "Lembre-se de que o deslocamento para o azul indica movimento recíproco na direção do observador (efeito Doppler negativo).",
+        "Use a aproximação linear do efeito Doppler quando $\\Delta f \\ll c$ para simplificar os cálculos."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos realizar duas etapas principais: transformar as frequências fornecidas em comprimentos de onda e calcular a velocidade média usando o efeito Doppler.\n\n**Passo 1: Transformação da frequência para comprimento de onda**\n\nA relação entre frequência ($f$) e comprimento de onda ($\\lambda$) é dada por:\n\n$$c = f \\cdot \\lambda$$\n\nOnde $c$ é a velocidade da luz em vácuo ($3.00 \\times 10^8 \\, \\text{m/s}$).\n\nPara a linha contínua (frequência $f_1 = 456.79 \\, \\text{GHz}$):\n\n$$\\lambda_1 = \\frac{c}{f_1} = \\frac{3.00 \\times 10^8}{456.79 \\times 10^9} \\approx 6.572 \\times 10^{-7} \\, \\text{m}$$\n\nPara a linha segmentada (frequência $f_2 = 457.09 \\, \\text{GHz}$):\n\n$$\\lambda_2 = \\frac{c}{f_2} = \\frac{3.00 \\times 10^8}{457.09 \\times 10^9} \\approx 6.570 \\times 10^{-7} \\, \\text{m}$$\n\n**Passo 2: Cálculo da velocidade média usando o efeito Doppler**\n\nO deslocamento para o azul indica que há um movimento recíproco na direção do observador. A fórmula do efeito Doppler para frequências é:\n\n$$f = f_0 \\left(1 + \\frac{v}{c}\\right)$$\n\nOnde $f_0$ é a frequência em repouso, $v$ é a velocidade recíproca (na direção da visual), e $c$ é a velocidade da luz.\n\nNo entanto, como o deslocamento é pequeno ($\\Delta f \\ll c$), usamos uma aproximação linear para simplificar:\n\n$$\\frac{\\Delta f}{f_0} = \\frac{v}{c}$$\n\nPrimeiro, calculamos a diferença de frequência $\\Delta f = f_2 - f_1 = 457.09 \\, \\text{GHz} - 456.79 \\, \\text{GHz} = 0.30 \\, \\text{GHz}$.\n\nA frequência em repouso é $f_0 = 456.79 \\, \\text{GHz}$ (linha contínua).\n\nEntão:\n\n$$v = c \\cdot \\frac{\\Delta f}{f_0} = 3.00 \\times 10^8 \\, \\text{m/s} \\cdot \\frac{0.30 \\times 10^9}{456.79 \\times 10^9}$$\n\nSimplificando:\n\n$$v = 3.00 \\times 10^8 \\cdot \\frac{0.30}{456.79} \\approx 1.97 \\times 10^5 \\, \\text{m/s}$$\n\nPortanto, a velocidade média com que o material foi expelido é aproximadamente $\\boxed{1.97 \\times 10^5 \\, \\text{m/s}}$.",
+      "ferramentas": [
+        "Relação entre frequência e comprimento de onda ($c = f \\cdot \\lambda$)",
+        "Fórmula do efeito Doppler linear: $v = c \\cdot \\frac{\\Delta f}{f_0}$"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia"
+    }
+  ]
+}

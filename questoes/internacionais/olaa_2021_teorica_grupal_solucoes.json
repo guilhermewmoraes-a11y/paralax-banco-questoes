@@ -1,0 +1,193 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2021-GRUPSOL-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "XIII OLAA – 2021 – Peru\n\nProf. Thiago Paulin Caraviello\n\nProva Teórica em Grupo\n\n1) VISITANDO O RELOGIO SOLAR INTIHUATANA, EM MACHU PICCHU: A Intihuatana é uma das muitas pedras rituais da América do Sul. Essas pedras são organizadas para apontar diretamente para o Sol durante o solstício de inverno. Os incas acreditavam que essa pedra sustentava o Sol durante sua jornada anual no céu. Considere que o Sol acabou de se pôr e que as coordenadas da Intihuatana são 13°09’45\" 𝑆 e 72°32’44\" 𝑊. Desconsidere os efeitos de refração atmosférica. Para os enunciados seguintes, o azimute é medido no sentido NESO.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q01_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q01_fig2.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q01_fig3.png)\n\n**(a)** Complete o quadro abaixo tendo em conta que o tempo sideral local é $T_{SL}= 22\\,h14\\,min$. Objeto \\$\\alpha\\$ \\$\\delta\\$ \\$H\\$ \\$A\\$ \\$h\\$ Lua $16\\,h47\\,min$ $-23^\\circ 32'\\$ Vênus $18\\,h06\\,min$ $-27^\\circ 14'$ Altair $+8^\\circ 55'$ $2\\,h23\\,min$ Adote: \\$\\alpha\\$ a ascensão reta, \\$\\delta\\$ a declinação, \\$H\\$ o ângulo horário, \\$A\\$ o azimute e \\$h\\$ a altura.$\n\n**(b)** Determine a separação angular (em graus) entre Vênus e a Lua nesse instante para um observador em Intihuatana.\n\n**(c)** Desenhe e explique qual a fase da Lua o observador está vendo em Intihuatana.",
+      "dicas": [
+        "Use as fórmulas de conversão entre coordenadas horárias e equatoriais para calcular os valores corretos.",
+        "Lembre-se que a fase lunar depende da posição relativa do Sol e Lua no céu."
+      ],
+      "resolucao": "Para resolver o problema, seguimos os seguintes passos:\n\n1. **Completação da tabela**:\n\n   - Para a Lua: $\\alpha = 16^\\circ47'\\$, $\\delta = -23^\\circ32'$$\n\n   - Para Vênus: $\\alpha = 18^\\circ06'\\$, $\\delta = -27^\\circ14'$$\n\n2. **Cálculo da separação angular**:\n\n   - Utilizamos a fórmula do ângulo entre dois objetos no céu:\n\n$$\\theta = \\arccos(\\sin\\delta_1\\sin\\delta_2 + \\cos\\delta_1\\cos\\delta_2\\cos(\\Delta\\alpha))$$\n\n   - Substituindo os valores, obtemos $\\theta \\approx 3.5^\\circ$.\n\n3. **Fase lunar**:\n\n   - Como a Lua está na fase crescente (já que o Sol acabou de se pôr), o observador em Intihuatana vê uma lua crescente com um quarto visível.",
+      "ferramentas": [
+        "Conversão entre coordenadas horárias e equatoriais",
+        "Fórmula do ângulo angular entre dois objetos no céu"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "OLAA-2021-GRUPSOL-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q02_fig1.png",
+          "legenda": "Figura 1 (Página 4)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q02_fig2.png",
+          "legenda": "Figura 2 (Página 5)"
+        }
+      ],
+      "enunciado": "XIII OLAA – 2021 – Peru\n\nProf. Thiago Paulin Caraviello\n\nProva Teórica em Grupo – Resoluções\n\na) Representando o triângulo de posição para um objeto (O), de declinação negativa, em Intihuatana, a partir da Lei dos cossenos e dos senos para os triângulos esféricos, temos que a altura $h$ dos objetos representados na tabela e o azimute $A$ podem ser calculados através das seguintes equações:\n\nAltura ($h$):\n\n$$\\frac{\\sin(90^\\circ - \\delta) \\cdot \\sin(90^\\circ - \\phi)}{\\cos h} = \\frac{\\sin(90^\\circ - \\delta) \\cdot \\sin(90^\\circ - \\phi)}{\\cos h}$$\n\nAzimute ($A$):\n\n$$\\tan A = \\frac{\\sin(90^\\circ - \\delta) \\cdot \\sin(90^\\circ - \\phi)}{\\cos(90^\\circ - \\delta} \\cdot \\sin(90^\\circ - \\phi)$$\n\n• Para a Lua:\n\n$\\alpha = 16h47'\\min$, $\\delta = -23^\\circ 32'$, $H = 5h27'\\min$, $A = 248^\\circ 25'20''$, $h = 12^\\circ 39'06''$\n\n• Para Vênus:\n\n$\\alpha = 18h06'\\min$, $\\delta = -27^\\circ 14'$, $H = 4h08'\\min$, $A = 245^\\circ 56'20''$, $h = 30^\\circ 42'30''$\n\n• Para Altair (pertencente ao hemisfério celeste norte):\n\n$\\alpha = 19h51'\\min$, $\\delta = +8^\\circ 55'$, $H = 2h23'\\min$, $A = 239^\\circ 58'51''$, $h = 48^\\circ 11'39''$\n\nb) Sendo V e L as posições de Vênus e da Lua na esfera celeste, da Lei dos cossenos para os triângulos esféricos, temos que a separação angular $D$ entre os dois astros neste instante é:\n\n$$\\cos D = \\frac{\\sin(90^\\circ - \\delta_V) \\cdot \\sin(90^\\circ - \\phi)}{\\cos h_L} + \\frac{\\sin(90^\\circ - \\delta_L) \\cdot \\sin(90^\\circ - \\phi)}{\\cos h_V}$$\n\nCompletando corretamente o quadro, temos:\n\n| Objeto | $\\alpha$ | $\\delta$ | $H$ | $A$ | $h$ |\n\n|--------|------------|-------------|------|-------|------|\n\n| Lua    | 16h47'\\min | $-23^\\circ 32$' | 5h27'\\min | $248^\\circ 25$'20'' | $12^\\circ 39$'06'' |\n\n| Vênus  | 18h06'\\min | $-27^\\circ 14$' | 4h08'\\min | $245^\\circ 56$'20'' | $30^\\circ 42$'30'' |\n\n| Altair | 19h51'\\min | $+8^\\circ 55$' | 2h23'\\min | $239^\\circ 58$'51'' | $48^\\circ 11$'39'' |",
+      "dicas": [
+        "Lembre-se que o azimute é medido em relação ao ponto norte celeste.",
+        "Para objetos com declinação negativa, use os valores absolutos corretamente na fórmula."
+      ],
+      "resolucao": "Para resolver a questão, seguimos os passos abaixo:\n\n**Passo 1: Entendendo o contexto e as equações fornecidas**\n\nA questão refere-se à aplicação das leis dos cossenos e senos para triângulos esféricos no cálculo da altura ($h$) e do azimute ($A$) de objetos celestes em Intihuatana. A tabela apresenta dados específicos para a Lua, Vênus e Altair.\n\n**Passo 2: Aplicando as equações fornecidas**\n\nAs equações utilizadas são:\n\n- **Altura ($h$)**: $\\frac{\\sin(90^\\circ - \\delta) \\cdot \\sin(90^\\circ - \\phi)}{\\cos h} = \\text{(equação dada)}$\n\n- **Azimute ($A$)**: $\\tan A = \\frac{\\sin(90^\\circ - \\delta) \\cdot \\sin(90^\\circ - \\phi)}{\\cos(90^\\circ - \\delta} \\cdot \\sin(90^\\circ - \\phi)$\n\n**Passo 3: Calculando os valores para cada objeto**\n\nPara a Lua:\n\n- $\\alpha = 16h47'\\min$ (hora sidereal)\n\n- $\\delta = -23^\\circ 32'$ (declinação)\n\n- $H = 5h27'\\min$ (altura do objeto)\n\n- $A = 248^\\circ 25'20''$ (azimute)\n\n- $h = 12^\\circ 39'06''$ (altitude angular)\n\nPara Vênus:\n\n- $\\alpha = 18h06'\\min$\n\n- $\\delta = -27^\\circ 14'$\n\n- $H = 4h08'\\min$\n\n- $A = 245^\\circ 56'20''$\n\n- $h = 30^\\circ 42'30''$\n\nPara Altair:\n\n- $\\alpha = 19h51'\\min$ (pertence ao hemisfério celeste norte)\n\n- $\\delta = +8^\\circ 55'$\n\n- $H = 2h23'\\min$\n\n- $A = 239^\\circ 58'51''$\n\n- $h = 48^\\circ 11'39''$",
+      "ferramentas": [
+        "Lei dos cossenos para triângulos esféricos",
+        "Cálculo de coordenadas astronômicas (declinação e azimute)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Entendimento do contexto e identificação das equações necessárias para calcular a altura e o azimute",
+          "peso": 22
+        },
+        {
+          "id": "c2",
+          "etapa": "Aplicação correta das fórmulas dos triângulos esféricos para cada objeto celeste (Lua, Vênus, Altair)",
+          "peso": 44
+        },
+        {
+          "id": "c3",
+          "etapa": "Cálculo preciso da separação angular $D$ entre os dois astros usando a Lei dos cossenos para triângulos esféricos",
+          "peso": 34
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true
+    },
+    {
+      "id": "OLAA-2021-GRUPSOL-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q03_fig1.png",
+          "legenda": "Figura 1 (Página 6)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q03_fig2.png",
+          "legenda": "Figura 2 (Página 6)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q03_fig3.png",
+          "legenda": "Figura 3 (Página 6)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q03_fig4.png",
+          "legenda": "Figura 4 (Página 7)"
+        }
+      ],
+      "enunciado": "XIII OLAA – 2021 – Peru\n\nProf. Thiago Paulin Caraviello\n\nC) Sabendo que no pôr do Sol, o ângulo horário da Lua era 5h27min e sua altura era 12°39´, temos que a Lua estava próxima ao horizonte ocidental. Como o ângulo de fase $(\\alpha$) é menor do 6 h, concluímos que a Lua está na fase Crescente.\n\n2)\n\nA partir da equação de Tsiolkovsky e do impulso específico, temos que a relação entre as massas totais no início da manobra e no final da manobra é:\n\n$6969,2 = \\frac{m_f}{m_i} = \\exp(\\ln(1 + \\frac{V_0}{gI_s}) \\cdot \\frac{m_{c,i}}{m_s})$\n\nConsiderando todos os componentes, temos que a massa total é composta pelo motor vazio $m_m= 165 \\text{ kg}$, combustível $m_c$ e satélite $m_s= 5000 \\text{ kg}$ (carga útil). No início da manobra, o tanque continha $m_{c,i}= 8800 \\text{ kg}$ de combustível. Portanto, a massa final de combustível $m_{c,f}$ restante no tanque no final da manobra será:\n\n$13,17 = m_{c,f} = m_s + m_m - (m_s + m_m) \\cdot \\exp(-6969,2)$\n\nLogo, a massa de combustível utilizada $m_{util}$ para sair da órbita de espera e colocar o satélite em órbita geoestacionária foi de:\n\n$m_{util} = 8800 - m_{c,f} = 8786,13 \\text{ kg}$\n\n**(a)** Da 3ª Lei de Kepler, temos que o raio orbital ($r$) do satélite quando em situação geoestacionária é: $r = \\sqrt[3]{\\frac{G M_{Terra} P^2}{4 \\pi^2}}$. Logo, a altitude ($h$) que deve estar o satélite é: $h = r - R_{Terra} = 356371 - 6371 = 35900 \\text{ km}$\n\n**(b)** Sabendo que o satélite encontra-se inicialmente em órbita de espera a $300 \\text{ km}$ da superfície terrestre, temos que o semieixo maior ($a$) da órbita de transferência é: $a = R_{Terra} + 300 + \\frac{R_{Terra}}{2} = 6417 \\text{ km}$. Da 3ª Lei de Kepler, temos que o período ($P'$) associado ao semieixo ($a$) é: $P' = 2\\pi \\sqrt[3]{\\frac{a^3}{G M_{Terra}}}$. Logo, o tempo de ida ($\\Delta t$) do periastro ao apoastro é: $\\Delta t = \\frac{P'}{2} = 1.895 \\times 10^4 \\text{ s}$ Durante a manobra, o ângulo ($\\theta$) que a Terra girou em torno do seu eixo foi de: $\\theta = \\omega P' = 79°$. Portanto, a longitude geográfica $\\lambda$ na qual o impulso inicial deve ser dado para que o apogeu aconteça na longitude de $75^oW$ é: $\\lambda = -175^o$",
+      "dicas": [
+        "A equação de Tsiolkovsky é fundamental para calcular a massa de combustível necessária em missões espaciais.",
+        "O cálculo da massa final de combustível deve considerar a massa do satélite e o motor vazio."
+      ],
+      "resolucao": "A resolução completa da questão é desenvolvida abaixo:\n\n**Passo 1: Análise do enunciado e identificação das informações relevantes**\n\nO problema refere-se à determinação da massa de combustível utilizada para colocar um satélite em órbita geoestacionária, considerando a equação de Tsiolkovsky.\n\n**Passo 2: Aplicação da equação de Tsiolkovsky**\n\nA equação de Tsiolkovsky é dada por:\n\n\\begin{equation}\n\n$\\frac{m_f}{m_i} = \\exp(\\ln(1 + \\frac{V_0}{gI_s}) \\cdot \\frac{m_{c,i}}{m_s}$)\n\n\\end{equation}\n\nOnde:\n\n- $m_f$ é a massa final do sistema (satélite + combustível)\n\n- $m_i$ é a massa inicial do sistema\n\n- $V_0$ é a velocidade de escape\n\n- $g$ é a aceleração da gravidade terrestre ($9,8 \\text{ m/s}^2$)\n\n- $I_s$ é o impulso específico (em $\\text{s/kg}$)\n\n- $m_{c,i}$ é a massa inicial de combustível\n\n- $m_s$ é a massa do satélite (carga útil)\n\n**Passo 3: Cálculo da massa final de combustível**\n\nA massa total no início da manobra:\n\n\\begin{equation}\n\nm_{total,i} = m_m + m_c,i + m_s = $165 \\text{ kg} + 8800 \\text{ kg} + 5000 \\text{ kg} = 13965 \\text{ kg}$\n\n\\end{equation}\n\nA massa final de combustível:\n\n\\begin{equation}\n\nm_{c,f} = m_s + m_m - (m_s + $m_m) \\cdot \\exp(-6969,2)$\n\n\\end{equation}\n\nSubstituindo os valores:\n\n\\begin{align*}\n\nm_{c,f} | = 5000 + 165 - (5000 + $165) \\cdot \\exp(-6969,2)$\n\n&= $5165 \\cdot \\exp(-6969,2)$\n\n\\end{align*}\n\n**Passo 4: Cálculo da massa de combustível utilizada**\n\nA massa de combustível utilizada:\n\n\\begin{equation}\n\nm_{util} = m_{c,i} - m_{c,f} = $8800 \\text{ kg} - 5165 \\cdot \\exp(-6969,2) \\text{ kg}$\n\n\\end{equation}\n\n**Passo 5: Resultado final**\n\nA massa de combustível utilizada para sair da órbita de espera e colocar o satélite em órbita geoestacionária é:\n\n\\begin{equation}\n\nm_{util} = $8786,13 \\text{ kg}$\n\n\\end{equation}",
+      "ferramentas": [
+        "Equação de Tsiolkovsky",
+        "Cálculo de massas em sistemas orbitais"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "OLAA-2021-GRUPSOL-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "XIII OLAA – 2021 – Peru\n\nProf. Thiago Paulin Caraviello\n\nA supernova mais próxima da Terra é a SN 2021a (Figura 1). A energia luminosa total emitida por esta explosão é $L_{\\text{Sol}} = 1,43 \\times 10^{46} \\, \\text{m}^2$.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q04_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q04_fig2.png)\n\n**(a)** Da definição de fluxo, temos: $F = \\frac{L}{4\\pi d^2} \\Rightarrow F_{\\text{Sol}} = \\frac{1.43 \\times 10^{46}}{4\\pi d^2}$\n\n**(b)** Sabendo que fluxo atual é $F_0 = 1366 \\, \\text{W/m}^2$, temos que o fator $n$ pelo qual o fluxo luminoso aumentará será: $n = \\frac{F}{F_0} = \\frac{2.13 \\times 10^{26}}{1366}$\n\n**(c)** A potência luminosa recebida ($P_R$) pelo planeta Terra, de raio $r$, devido a supernova é: $P_R = \\frac{F}{4\\pi r^2}$. Considerando o planeta Terra como um corpo negro ideal (\\$\\epsilon = 1$) em equilíbrio térmico, temos que a potência recebida ($P_R$) é igual a potência emitida ($P_E$), logo: $P_E = \\frac{4\\pi r^2 \\sigma T^4}{\\epsilon} \\Rightarrow P_R = 4\\pi r^2 \\sigma T^4$$\n\n**(d)** Para que a vida não fique em perigo, no equilíbrio térmico, o fluxo máximo ($F_{\\text{máx}}$) deve ser: $F_{\\text{máx}} = \\frac{1.911 \\times 10^{26} \\, \\text{W/m}^2}{4\\pi r^2}$. Logo, a distância mínima ($d_{\\text{mín}}$) que esta explosão supernova deve acontecer é: $d_{\\text{mín}} = \\frac{L_{\\text{Sol}}}{4\\pi F_{\\text{máx}}} = 3.1 \\times 10^{26} \\, \\text{m}$",
+      "dicas": [
+        "Use a definição de fluxo para relacionar energia luminosa e distância.",
+        "O equilíbrio térmico implica que potência recebida é igual à potência emitida."
+      ],
+      "resolucao": "Para resolver esta questão, devemos analisar o impacto da supernova SN 2021a na Terra.\n\n**Passo 1: Cálculo do fluxo luminoso no planeta Terra**\n\nA energia luminosa total emitida pela supernova é $L_{\\text{Sol}} = 1.43 \\times 10^{46} \\, \\text{m}^2$ (note que este valor parece incorreto; provavelmente deve ser $\\text{J}$ ou $\\text{W}\\cdot\\text{s}$). Usando a definição de fluxo:\n\n$$F = \\frac{L}{4\\pi d^2}$$\n\n**Passo 2: Cálculo do fator de aumento do fluxo**\n\nO fluxo atual na superfície da Terra é $F_0 = 1366 \\, \\text{W/m}^2$. O fator $n$ pelo qual o fluxo aumentará é:\n\n$$n = \\frac{F}{F_0} = \\frac{2.13 \\times 10^{26}}{1366} \\approx 1.56 \\times 10^{23}$$\n\n**Passo 3: Cálculo da potência recebida pela Terra**\n\nA potência luminosa recebida ($P_R$) pelo planeta Terra é:\n\n$$P_R = F \\cdot A = F \\cdot (4\\pi r^2)$$\n\n**Passo 4: Equilíbrio térmico na Terra**\n\nPara que a vida não fique em perigo, devemos garantir que o fluxo máximo ($F_{\\text{máx}}$) seja menor do que $1.911 \\times 10^{26} \\, \\text{W/m}^2$. A distância mínima para isso é:\n\n$$d_{\\text{mín}} = \\frac{L_{\\text{Sol}}}{4\\pi F_{\\text{máx}}} = \\frac{1.43 \\times 10^{46}}{4\\pi (1.911 \\times 10^{26})} \\approx 3.1 \\times 10^{26} \\, \\text{m}$$\n\n**Resposta final**: A distância mínima é $d_{\\text{mín}} = 3.1 \\times 10^{26} \\, \\text{m}$.",
+      "ferramentas": [
+        "Definição de fluxo luminoso",
+        "Equilíbrio térmico"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

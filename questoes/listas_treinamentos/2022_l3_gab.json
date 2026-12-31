@@ -1,0 +1,254 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2022-2022L3GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Olga está fotografando auroras boreais com sua câmera que consiste de um sensor fotoelétrico quadrado de lado $2h = 2,0 \\text{ cm}$ e uma lente convexa de distância focal $f_1 = 14,0 \\text{ cm}$. Entretanto, ela gostaria de utilizar uma câmera com comprimento menor que $L_m = 7,0 \\text{ cm}$. Para tal, ela troca a lente original por uma lente convexa de distância focal $f_2 = 3,0 \\text{ cm}$ a uma distância $L_m$ do sensor fotoelétrico. Qual deve ser a distância focal de uma lente côncava que deve ser adicionada ao sistema para que o campo de visão da câmera seja idêntico ao da câmera original? Encontre também a distância entre as lentes côncava e convexa da nova câmera, assim como o campo de visão $\\theta$ sem utilizar aproximações algébricas.",
+      "dicas": [
+        "Analise a trajetória de raios de luz interessantes, como aqueles que passam pelo centro óptico da lente ou incidem paralelamente ao eixo óptico.",
+        "Use as propriedades das lentes para encontrar a imagem final."
+      ],
+      "resolucao": "Podemos encontrar o campo de visão (que é igual antes e depois) pela seguinte equação:\n\n$$\\tan(\\theta/2) = h/f_1$$\n\n$$\\Rightarrow \\theta = 8^\\circ 10' 16''$$\n\n.\n\nAntes da lente divergente ser adicionada, temos que os raios de luz - paralelos entre si - encontram-se a uma distância $f_1$ da lente convergente. Assim, podemos colocar a nova lente entre a lente convexa e $f_1$ ou entre $f_1$ e o sensor, porém somente a primeira opção resultaria numa imagem real sendo projetada no sensor.\n\n![Figura 1 (Página 3)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l3ga_q01_fig1.png)\n\nTemos:\n\n$$x = \\frac{f_1 - L_m}{(f_1/f_2} - 1} = 1.9 \\text{ cm$$\n\n$$\\frac{1}{f_1} = -\\left(\\frac{1}{f_2 - x} + \\frac{1}{L_m - x}\\right) \\Rightarrow f_1 = -1.4 \\text{ cm}$$\n\n.",
+      "ferramentas": [
+        "Equações das lentes",
+        "Conjugação de Gauss"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2022-2022L3GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. (Aglomerado Exótico - 10 pontos) Certo aglomerado aberto jovem possui 19 estrelas formadas da mesma nuvem interestelar. Analisando os espectros de cada uma e seus movimentos próprios em relação ao baricentro do sistema, notou-se que todas, com exceção de duas, são estrelas tipo solar. Uma das estrelas não tipo solar é uma variável pulsante do tipo cefeida, com período 2,12 dias e magnitude aparente, na banda do visual, sendo 8,929. Já a outra é bem exótica, com 300 massas solares. Além disso, observa-se a magnitude bolométrica aparente do conjunto sendo -1,374.\n\nA partir disso, encontre alguns parâmetros do sistema a seguir e desconsidere o brilho da nuvem ao redor do aglomerado, bem como quaisquer extinção atmosférica e interestelar na linha de visada do objeto celeste.",
+      "dicas": [
+        "Use a relação período-luminosidade para cefeidas: $M_V = -2.81 \\log P_{\\text{dias}} - 1.43$",
+        "O módulo de distância é dado por $m - M = 5 \\log d - 5$, onde $m$ é a magnitude aparente e $M$ é a magnitude absoluta"
+      ],
+      "resolucao": "Para resolver o problema, seguimos os seguintes passos:\n\n1. **Calcular a magnitude absoluta da cefeida**\n\n   Usando a relação período-luminosidade para cefeidas na banda V: $M_V = -2.81 \\log P_{\\text{dias}} - 1.43$.\n\n   Substituindo o período de pulsação dado ($P = 2,12$ dias):\n\n   $$M_V = -2.81 \\log(2.12) - 1.43 \\approx -2.347$$\n\n2. **Calcular a distância do aglomerado**\n\n   Utilizando o módulo de distância: $m - M = 5 \\log d - 5$.\n\n   Onde:\n\n   - $m = 8,929$ (magnitude aparente da cefeida)\n\n   - $M = -2.347$ (magnitude absoluta da cefeida)\n\n   Substituindo os valores:\n\n   $$d = 10^{(m-M + 5)/5} = 10^{(8,929 - (-2.347) + 5)/5} \\approx 1.8 \\text{ kpc}$$",
+      "ferramentas": [
+        "Relação período-luminosidade para cefeidas",
+        "Módulo de distância em magnitudes"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2022-2022L3GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l3ga_q03_fig2.png",
+          "legenda": "Figura 2 (Página 8)"
+        }
+      ],
+      "enunciado": "3. (Nill no País dos Telescópios - 10 pontos) Nill das Graças Tyson quando criança era fascinado por telescópios! Ele morava no interior do Maranhão e não tinha ninguém para ensiná-lo as técnicas e macetes de manejo dos aparatos, então ele foi obrigado a aprender tudo sozinho.\n\nAcompanhe Nill em sua jornada óptica até se tornar o grande astrônomo que é atualmente.\n\nParte A: Telescópios Refratores (4 pontos)\n\nNill iniciou sua caminhada com os telescópios refratores. O garoto gostava muito de óptica geométrica, logo pensou em criar seu primeiro telescópio a partir de seus conhecimentos do funcionamento de lentes.\n\nConsidere o esquema organizado por ele:\n\n![Figura 1 (Página 6)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l3ga_q03_fig1.png)\n\nUma aproximação recorrente é que os raios dos objetos observados (estrelas, planetas entre outros) incidam na lente objetiva - a maior da figura anterior - de forma paralela, já que pelas grandes distâncias o tamanho angular dos mesmos é próximo de 0. O telescópio é ajustado ainda para que os raios que saem pela lente ocular - a menor na imagem - saiam também paralelos, para preservar as proporções da imagem inicial.\n\nNill conhece e domina a equação dos fabricantes de lentes:\n\n$\\frac{1}{p} = \\left( n - 1 \\right) \\left( \\frac{1}{R_1} + \\frac{1}{R_2} \\right)$\n\nA.1) (0,5 ponto) Sabendo que Nill usou vidro para a confecção das lentes $n = 1,5$, que o raio de curvatura das faces da lente objetiva é de 70 cm e das faces da lente ocular é de 10 cm, determine as distâncias focais de cada lente.\n\nA.2) (0,5 ponto) Encontre o comprimento do telescópio.\n\nA.3) (1 ponto) Argumente como encontrar o aumento angular ou magnificação do telescópio de um objeto próximo do eixo das lentes. Mostre esse valor.\n\nA.4) (2 pontos) Nill mediu ainda o diâmetro de cada lente: $D_{ob} = 7,6$ cm e $D_{oc} = 1$ cm. Sabendo que cada lente possui uma absorbância de $\\epsilon = 0,09$, qual a magnitude limite do telescópio improvisado de Nill? O interior do telescópio é revestido de pigmento preto que absorve a radiação incidente.\n\n• Magnitude limite de observação do ser humano = 6.\n\n• Diâmetro da pupila humana = 6 mm.\n\n• Considere que a radiação vem paralela ao eixo das lentes (representado pela reta horizontal).\n\n• Dica: faça o menor número de suposições possível!\n\nParte B: Telescópios Refletores (6 pontos)\n\nContinuando seus estudos, Nill prosseguiu para um novo tipo de telescópios: os reflexores. Nesses, no lugar de lentes, são usados espelhos moldados em formatos específicos para direcionar e focalizar corretamente a luz para os olhos do observador.\n\nPara isso Nill resolver aprender mais sobre as propriedades reflexivas das cônicas.\n\nB.1) (1 ponto) Considere um elipsóide espelhado por dentro. Prove que qualquer raio de luz que parte de um dos focos da cônica reflete e incide no outro foco dela. Dica: fazer a questão de trás pra frente, isto é, provar que o caminho que liga um foco a outro que toca uma vez na cônica pode ser realizado por um raio de luz, pode ser bem mais prático.\n\nB.2) (0.5 ponto) Considere um parabolóide espelhado por dentro (parte côncava). Prove que qualquer raio de luz que parte do foco da parábola reflete e sai paralelos ao eixo dela?\n\nB.3) (1 pontos) Considere um hiperbolóide espelhado por fora (parte convexa). Prove que qualquer raio de luz que está direcionado para o foco, reflete na curva e incide no foco da outra metade da hipérbole (que não foi considerada).\n\nNill construiu seu primeiro telescópio com foco Cassegrain que utiliza um espelho primário parabólico e um espelho secundário hiperbólico, como mostrado na figura abaixo.\n\n![Figura 2 (Página 8)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l3ga_q03_fig1.png)\n\nO jovem sabe todos os parâmetros do telescópio e deseja encontrar outras relações importantes para o funcionamento do aparelho:\n\nh = 233 mm, p = 467 mm, t = 534 mm, D = 195 mm.\n\nB.4) (0,75 ponto) Partindo desses dados encontre o foco do espelho primário.\n\nB.5) (0,5 ponto) Encontre uma relação entre o foco efetivo do sistema e o foco do espelho primário.\n\nB.6) (0,25 ponto) Encontre a razão focal do telescópio.\n\nB.7) (2 pontos) Cada espelho possui uma absorbância de $\\epsilon = 0,05$ e as dimensões dos espelhos são ajustadas para que raios paralelos com a maior distância possível entre si que entrem no tubo reflitem nas bordas dos espelhos. O furo do espelho primário é ajustado para ser alinhado e menor que o espelho secundário e grande o suficiente para deixar toda a radiação passar sem ser impedida de maneira a ser focalizada no olho do observador. Dessa forma encontre a magnitude limite do telescópio.",
+      "dicas": [
+        "Revise os conceitos de Instrumentação & Telescópios.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 3 (Página 9)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l3ga_q03_fig3.png)\n\n![Figura 4 (Página 10)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l3ga_q03_fig4.png)\n\n![Figura 5 (Página 11)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l3ga_q03_fig5.png)\n\n![Figura 6 (Página 13)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l3ga_q03_fig6.png)\n\n![Figura 7 (Página 14)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l3ga_q03_fig7.png)",
+      "ferramentas": [
+        "Instrumentação & Telescópios"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    },
+    {
+      "id": "LTREIN-2022-2022L3GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. (Temperatura de cor - 10 pontos) Juvelino, diretamente de seu observatório em Paris, França, monitora a estrela Polaris (αUMi). Ele tem como objetivo descobrir a temperatura de cor $T_c$ do astro. Alguns dos dados de que ele dispõe a respeito de seu alvo são:\n\n• Magnitude aparente na banda V: $V = 1,98$\n\n• Magnitude absoluta na banda V: $M_V = -3,60$\n\n• Magnitude absoluta na banda B: $M_B = -3,19$\n\nCom as informações fornecidas, ajude Juvelino!\n\n**(a)** (3 pontos) Realizando diversas observações, Juvelino determinou que a extinção interestelar na banda V na direção de Polaris é $A_V = 5,8 \\text{ mag/kpc}$. Determine a distância, em pc, de $\\alpha$UMi até a Terra.\n\n**(b)** (3 pontos) Usando a relação empírica $\\frac{A_V}{E_{B-V}} = 3,0$, sendo $A_V$ a extinção interestelar total na banda V e $E_{B-V}$ o excesso de cor $B - V$, determine o índice de cor $B - V$ da estrela observada.\n\n**(c)** (3 pontos) Demonstre a relação $T_c = \\frac{7009}{(B - V)} + 0,47$, na qual a temperatura de cor é dada em Kelvin. Para tanto, use o fato de que estrelas de classe espectral A0 possuem $(B - V) = 0$ e $T_c = 15000 \\text{ K}$. Use também que os comprimentos de onda das bandas B e V são, respectivamente, $\\lambda_B = 440 \\text{ nm}$ e $\\lambda_V = 548 \\text{ nm}$. Justifique quaisquer aproximações feitas.\n\n**(d)** (1 ponto) Determine a temperatura de cor de Polaris.",
+      "dicas": [
+        "Use a fórmula do módulo de distância com extinção interestelar para calcular a distância.",
+        "A relação empírica $\\frac{A_V}{E_{B-V}} = 3,0$ pode ser usada para encontrar o índice de cor $B - V$."
+      ],
+      "resolucao": "a) Do módulo de distância, considerando-se a extinção interestelar:\n\n$$V - M_V = 5 \\log d - 5 + A_V \\quad \\Rightarrow \\quad V - M_V = 5 \\log d - 5 + A_V \\cdot d\\quad (1)$$\n\nSubstituindo os valores conhecidos ($V = 1,98$, $M_V = -3,60$ e $A_V = 5,8 \\text{ mag/kpc}$):\n\n$$1,98 + 3,60 = 5 \\log d - 5 + (5,8 \\cdot 10^{-3}) \\cdot d\\quad (2)$$\n\nResolvendo a equação iterativamente, obtém-se $d = 100 \\text{ pc}$.\n\nb) Sendo $E_{B-V} = A_B - A_V$, temos:\n\n$$A_V = 3,0 \\cdot E_{B-V} \\quad \\Rightarrow \\quad A_B = A_V + 3,0 \\cdot E_{B-V} = 5,8 \\text{ mag/kpc} \\cdot d \\cdot (1 + \\frac{1}{3})$$\n\nSubstituindo $d = 100 \\text{ pc}$:\n\n$$A_B = 5,8 \\cdot 10^{-3} \\cdot 100 \\cdot (\\frac{4}{3}) = 0,77 \\text{ mag}$$\n\nPara encontrar o índice de cor $B - V$:\n\n$$B = M_B + 5 \\log d - 5 + A_B = -3,19 + 10 - 5 + 0,77 = 2,58$$\n\nPortanto, $(B - V) = B - V = 2,58 - 1,98 = 0,60$.\n\nc) A razão entre a densidade de fluxo em dois comprimentos de onda pode ser expressa pela Lei de Planck:\n\n$$\\frac{F_\\lambda^B}{F_\\lambda^V} = \\left(\\frac{\\lambda_V}{\\lambda_B}\\right)^5 e^{\\frac{hc}{\\lambda_V k T_c}} - 1 \\quad \\text{(para temperaturas não muito altas)}$$\n\nUsando a aproximação de Wien, obtemos:\n\n$$\\frac{F_\\lambda^B}{F_\\lambda^V} = \\left(\\frac{\\lambda_V}{\\lambda_B}\\right)^5 e^{\\frac{hc}{\\lambda_V k T_c}} - 1 \\quad \\text{(para temperaturas não muito altas)}$$\n\nComparando com a relação de magnitudes:\n\n$$B - V = -2,5 \\log \\left(\\frac{F_\\lambda^B}{F_\\lambda^V}\\right) + C$$\n\nSubstituindo os valores conhecidos para estrelas da classe espectral A0 ($B - V = 0$ e $T_c = 15000 \\text{ K}$), encontramos que a constante de proporcionalidade $C = 0,7243$. Portanto:\n\n$$T_c = \\frac{7009}{(B - V)} + 0,47$$\n\nd) Substituindo $(B - V) = 0,60$ na equação da temperatura de cor:\n\n$$T_c = \\frac{7009}{0,60} + 0,47 = 11682 + 0,47 = 6600 \\text{ K}$$",
+      "ferramentas": [
+        "Radiação & Fotometria"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2022-2022L3GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. (Estudando a Lei de Planck - 10 pontos) Nos estudos sobre radiação eletromagnética, a Distribuição de Planck (ou Lei de Planck) para a radiação de corpo negro é uma das mais importantes relações matemáticas que existem. Ela relaciona a temperatura de um corpo com a energia que este emite na forma de radiação em uma determinada frequência, sendo usada para quantificar sua radiância espectral.\n\nEm termos da temperatura T do corpo (em Kelvin) e da frequência f (em Hz), a distribuição de Planck assume a forma:\n\nB_f $= \\frac{2h f^3}{c^2} \\cdot \\frac{1}{e^{\\frac{hf}{kT}} - 1}$\n\nOnde k é a constante de Boltzmann, h a constante de Planck e B_f mede a densidade de energia por unidade de frequência por unidade de esterradiano.\n\nAlém dessa expressão, é possível descrever a radiância espectral de um corpo utilizando o comprimento de onda no lugar da frequência, resultando em uma forma alternativa da lei de Planck denotada por $B_\\lambda$.\n\na) (1 ponto) Expresse a lei de Planck em termos da temperatura e do comprimento de onda $\\lambda$, explicitando cada passo da mudança de variáveis.\n\nAtravés da análise da lei de Planck, é possível descobrir inúmeras características de um corpo negro. Uma delas é a relação entre o comprimento de onda \\lambda_max do pico de emissão do corpo negro e sua temperatura:\n\n\\lambda_{max} T = b\n\nOnde b é uma constante. Esta relação é conhecida como Lei de Wien.\n\nb) (3 pontos) Demonstre a Lei de Wien, a partir da Lei de Planck, e avalie o valor de b. (Dica: tome a temperatura como sendo uma constante)\n\nOutra quantidade interessante que pode ser obtida a partir da análise da distribuição de Planck é a densidade média de energia contida na radiação, que pode ser utilizada na cosmologia, por exemplo.",
+      "dicas": [
+        "A equação da Lei de Wien é uma relação entre o comprimento de onda do pico de emissão e a temperatura do corpo negro.",
+        "Para resolver a parte b), você precisa derivar a expressão da lei de Planck em função do comprimento de onda e encontrar o valor que maximiza essa expressão."
+      ],
+      "resolucao": "Solução:\n\na) Independentemente se a distribuição estiver escrita em termos de frequência ou comprimento de onda, ambas descrevem o mesmo fenômeno físico: a potência irradiada por unidade de área, por unidade de ângulo sólido, por unidade espectral. Logo, se multiplicarmos a distribuição de Planck por um incremento de unidade espectral, devemos obter a mesma quantidade de energia independentemente da unidade utilizada. A partir desse raciocínio, temos:\n\nB_{f} df = - B_{$\\lambda$} $d\\lambda$\n\nOnde o sinal de menos foi empregado porque quando um comprimento de onda aumenta, sua frequência associada diminui e vice-versa, logo um incremento de frequência positivo deve corresponder ao incremento de comprimento de onda negativo e assim por diante.\n\nRearrumando a equação:\n\nB_{$\\lambda$} = - B_{f} $\\frac{df}{d\\lambda}$\n\nComo f = $c/\\lambda$ no caso de radiação eletromagnética, temos:\n\n$\\frac{df}{d\\lambda} = - \\frac{c}{\\lambda^2} \\Rightarrow B_{\\lambda} = B_{f} \\cdot \\frac{c}{\\lambda^2}$\n\nB_{$\\lambda$} $= \\frac{2h f^3}{c^2} \\cdot \\frac{1}{e^{\\frac{hf}{kT}} - 1} \\cdot \\frac{c}{\\lambda^2}$\n\nSubstituindo f = $c/\\lambda$:\n\nB_{$\\lambda$} $= \\frac{2h (c/\\lambda)^3}{c^2} \\cdot \\frac{1}{e^{\\frac{hc}{\\lambda k T}} - 1} \\cdot \\frac{c}{\\lambda^2}$\n\nSimplificando:\n\nB_{$\\lambda$} $= \\frac{2h c^2}{\\lambda^5} \\cdot \\frac{1}{e^{\\frac{hc}{\\lambda k T}} - 1}$\n\nb) A curva de emissão de um corpo negro possui um único pico. Como a lei de Wien descreve o ponto de pico da emissão, podemos nos aproveitar do fato de que a derivada de qualquer função é igual a zero em pontos de pico para descrever matematicamente este ponto de pico. Considerando a temperatura como sendo uma constante T, temos a lei de Planck dada por:\n\nB_{$\\lambda$}$(\\lambda) = \\frac{2h c^2}{\\lambda^5} \\cdot \\frac{1}{e^{\\frac{hc}{\\lambda k T}} - 1}$\n\nDerivando-a com respeito $a \\lambda e$ igualando a zero:\n\n$\\frac{dB_{\\lambda}}{d\\lambda} = \\frac{2h c^2}{\\lambda^6} \\left( \\frac{hc}{kT}\\right) \\cdot \\frac{e^{\\frac{hc}{\\lambda k T}}}{(e^{\\frac{hc}{\\lambda k T}} - 1)^2} - \\frac{5 \\cdot \\frac{2h c^2}{\\lambda^6}}{(e^{\\frac{hc}{\\lambda k T}} - 1)} = 0$\n\nSimplificando:\n\n$\\frac{hc}{kT}\\cdot \\frac{e^{\\frac{hc}{\\lambda k T}}}{(e^{\\frac{hc}{\\lambda k T}} - 1)^2} - \\frac{5}{(e^{\\frac{hc}{\\lambda k T}} - 1)} = 0$\n\nDefinindo x $= \\frac{hc}{\\lambda kT}$, temos:\n\n$x \\cdot \\frac{e^x}{(e^x - 1}^2} - \\frac{5}{(e^x - 1)} = 0$\n\nMultiplicando por (e^x - 1):\n\n$\\frac{x e^x}{e^x - 1} - 5 = 0 \\Rightarrow x = 5 \\cdot \\frac{e^x - 1}{e^x}$\n\nEsta equação não possui solução analítica. Entretanto, chutando um valor inicial $x_0 \\geq 1 e$ iterando a equação em uma calculadora científica comum é possível observar que a equação converge para $x \\approx 4.965114$. Logo:\n\n$\\frac{hc}{\\lambda_{max} kT} = 4.965114$\n\n\\lambda_{max} T $= \\frac{h c}{4.965114 k}$\n\nPortanto, \\lambda_{max} T = $2.89777 \\times 10^{-3}$\\,mK",
+      "ferramentas": [
+        "Radiação & Fotometria"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2022-2022L3GA-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l3ga_q06_fig1.png",
+          "legenda": "Figura 1 (Página 23)"
+        }
+      ],
+      "enunciado": "6. (Nascer Helíaco - 10 pontos) Shojiro-kun está em Cambridge (Lat. \"42,375°, Long. \"71,106°) após o primeiro semestre de seus estudos no Instituto de Tecnologia de Massachussets.\n\nPor conta de suas altas curtições no começo de dezembro, Shojiro precisa de um momento de tranquilidade.\n\nEm seu descanso, nosso herói pensa (reflexivo) na festa do ano novo e decide assistir ao nascer do Sol na beira da praia, na manhã do dia 30. Ele não pode deixar de notar que Antares, α Sco, está nascendo logo antes do Sol. Esse tipo de ocorrência é chamado de nascer helíaco, evento de importância significativa para a arqueoastronomia.\n\nNesse problema, considere que, para ocorrer um nascer helíaco em Cambridge, o Sol precise estar 12 graus abaixo do horizonte. Observe o céu que Shojiro viu um pouco antes do Sol nascer e responda às indagações dele.\n\nObs.: Não serão aceitas soluções para nenhum dos itens sem cálculos.\n\nObs.: Desconsidere a excentricidade da órbita da Terra.\n\n(a) (1 ponto) Trace a linha da eclíptica, o equador celeste e os pontos cardeais na carta celeste.\n\n(b) (3 pontos) Se Shojiro tivesse observado o nascer do Sol no dia 12 de setembro de 2021, qual seria a constelação da estrela brilhante mais próxima do nascer do Sol que ele veria surgir logo antes do dia clarear? Circule essa constelação na carta celeste da forma mais clara possível e marque nela a posição do Sol no dia 12/09/2021.\n\nDados:\n\n• Regulus (α = 10h08min, δ = 12,0°)\n\n• Achernar (α = 01h38min, δ = -57,2°)\n\n• Sirius (α = 06h45min, δ = -16,7°)\n\n• Canopus (α = 06h24min, δ = -52,7°)\n\nc) (4 pontos) A estrela preferida de Shojiro é Cebalrai, β Oph. Marque-a na carta celeste com um X e estime o dia e o mês no qual poderá se ver o nascer helíaco dessa estrela.\n\nd) (2 pontos) Estime o tempo sideral do nascer helíaco de Cebalrai em Cambridge.",
+      "dicas": [
+        "Use a carta celeste para identificar as linhas e pontos cardeais",
+        "Calcule a posição do Sol no dia 12/09/2021 usando a longitude eclíptica"
+      ],
+      "resolucao": "Solução: a)\n\nA carta com as linhas traçadas e os pontos cardeais marcados, sendo a linha azul o equador celeste e a verde, a eclíptica:\n\n![Figura 2 (Página 24)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l3ga_q06_fig2.png)\n\nb) Para saber tal constelação, vamos nos basear na carta dada. Primeiramente, para encontrar a posição do Sol no céu em 12 de setembro de 2021 basta descobrirmos sua longitude eclíptica na data e marcá-lo sobre a linha já traçada na carta.\n\n12 de setembro é apenas 10 dias antes do equinócio de outono do hemisfério norte, logo, sua longitude eclíptica era: \\lambda_d = $180^\\circ - (10/365.2564) \\times 360^\\circ \\approx 170^\\circ$\n\nNo equinócio, o Sol passará pelo ponto antivernal, marcado abaixo, logo, sua posição em 10/09/2022 será 10' antes.\n\nPara estimar ângulos na carta utilizemos as coordenadas de Regulus que está próximo do ponto antivernal. A separação entre o ponto antivernal e Regulus, s, é:\n\ncos(s) = $cos(90^\\circ - \\delta$)^{\\prime} $cos(90^\\circ -$ \\delta_{Reg}) + $sin(90^\\circ - \\delta$)^{\\prime} $sin(90^\\circ -$ \\delta_{Reg}) $cos(\\alpha^{\\prime} -$ \\alpha_{Reg})\n\ncos(s) = $sin(0^\\circ) sin(12^\\circ) + cos(0^\\circ) cos(12^\\circ) cos(15 \\times (12h - 10h08m)) \\Rightarrow s = 30,27$'\n\nUtilizando o software Paint, nota-se que a distância entre o ponto antivernal e Regulus é de 128,28 pixels, então 10' vai corresponder a: $\\frac{10}{30,27} \\times 128,28$ px = 42,38 px\n\nMarcamos então o Sol a 42,38 pixels do ponto antivernal.\n\nPara observar o nascer helíaco de algum astro ou constelação em Cambridge, o Sol precisa estar 12' abaixo do horizonte, como informado no enunciado. Portanto, o horizonte em 10/09 deve tangenciar a circunferência de raio 12', ou 50,85 px. Além disso, sabemos que o horizonte local de Cambridge deve girar de oeste para leste (já que o céu gira de leste para o oeste) em torno do PNC.\n\nCom isso, podemos orientar o horizonte da seguinte maneira ilustrada abaixo em laranja e concluir que Shojiro em 12 de setembro observaria a constelação de Leão (que possui estrela brilhante) nascer antes do Sol.\n\nc) Da carta de 30 de dezembro, isto é, a carta fornecida, vemos que Celbarai já está muito próxima do seu nascer helíaco. Por isso, vamos considerar que no momento do nascer helíaco de Celbarai, o ponto antivernal estará aproximadamente sobre o meridiano local como vemos:\n\nPodemos então pensar no triângulo esférico (marcado em laranja) entre a eclíptica, o meridi-ano de Cambridge e o Sol:\n\n![Figura 6 (Página 27)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l3ga_q06_fig6.png)\n\nMedimos $\\theta$ na carta celeste como aproximadamente 105', aplicando a lei dos cossenos, temos:\n\n$cos(90^\\circ + 12$') = $cos(\\lambda) cos(\\phi) + sin(\\lambda) sin(\\phi) cos(\\theta$)\n\n- sin(12') $= \\frac{cos(\\lambda) cos(\\phi)}{sin(\\phi} cos(\\theta)$\n\nSubstituindo os valores e fazendo x = $cos(\\lambda$), temos:\n\n18,935x^2 + 10,0953x + .4206 = $0 \\Rightarrow \\lambda = 92,611$' $ou \\lambda = 119,18$'\n\nSubstituindo $\\lambda = 119,18$' na lei dos cossenos, vemos que esse ângulo não satisfaz a equação, então a solução é $\\lambda = 92,611$'.\n\nCom isso, a ascensão reta do Sol no momento, deve ser \\alpha_d = $180^\\circ + \\lambda \\approx 272,6$', o que corresponde a 2,6' após o solstício que ocorreu dia 21/12/2021, ou seja:\n\n21 + (272,6 - 270)/360 * $365,2564 \\approx 24$\n\nPortanto, aproximadamente no dia 24 de dezembro de 2021 tivemos o nascer helíaco de Celbarai em Cambridge.\n\nd) Estimando a posição de Celbarai no horizonte como sendo um pouco acima do ponto cardeal leste, liga-se esse ponto ao polo norte celeste na carta e mede-se um ângulo horário de aproximadamente H = -75'. Da carta também estima-se que a ascensão reta de Celbarai seja de um pouco menos que $180^\\circ + 90^\\circ$. Logo, o tempo sideral no nascer helíaco dessa estrela é: TS $= \\alpha + H \\approx 260$' - 75' = 12h20m\n\n![Figura 3 (Página 25)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l3ga_q06_fig3.png)\n\n![Figura 4 (Página 26)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l3ga_q06_fig4.png)\n\n![Figura 5 (Página 27)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l3ga_q06_fig5.png)",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "origemCartaNaTeorica": true
+    }
+  ]
+}

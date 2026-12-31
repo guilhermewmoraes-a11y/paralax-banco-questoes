@@ -1,0 +1,325 @@
+{
+  "questoes": [
+    {
+      "id": "BAAO-2023-BAAO2023-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2023_baao2023_q01_fig1.png",
+          "legenda": "Figura 1 (Página 2)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2023_baao2023_q01_fig2.png",
+          "legenda": "Figura 2 (Página 2)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2023_baao2023_q01_fig3.png",
+          "legenda": "Figura 3 (Página 5)"
+        }
+      ],
+      "enunciado": "Q1 – Solar Analemma\n\n[35 marks]\n\na. Although $\\alpha$ is really an angle in radians (where $2\\pi$ radians = 360°), it is normally more useful to convert it into time units (essentially the time since the Sun was due South, or the time until the Sun reaches due South). Taking the mean solar day to be exactly 24 hours:\n\ni. Convert the amplitude of $\\alpha_{tilt}$ and $\\alpha_{ecc}$ for the Earth into minutes.\n\nTo convert from radians to minutes of time need to multiply by a factor of:\n\n$\\frac{24\\times60}{2\\pi} = \\frac{720}{\\pi}$\n\nPutting the numbers into the given formula:\n\n$\\alpha_{tilt}= tan^2(\\frac{23.44^\\circ}{2}) = 0.0430$ rad = 9.86 minutes (= 9 m 51.8 s)\n\n$\\alpha_{ecc}= 2 \\times 0.0167 = 0.0334$ rad = 7.65 minutes (= 7 m 39.3 s)\n\n**(b)** Determine equations for $\\delta$ (in degrees) and tilt and ecc (both in minutes) as a function of the day of the year, n. Take n = 1 to be 1st January and n = 365 to be 31st December.\n\n**(c)** Sketch the analemma you would see if the Earth’s orbit was circular (i.e. e = 0) but with the current value of $\\varepsilon$, with $\\alpha$ on the x-axis (in minutes) and $\\delta$ on the y-axis.\n\n**(d)** Using your equations derived in the previous part, sketch on GRAPH PAPER on the same set of axes: i. $\\alpha_{ecc}$ (vertical axis) in minutes against n (horizontal axis). ii. $\\alpha_{tilt}$ in minutes against n. iii. Hence, carry out the superposition of those two waves to get $\\alpha$ against n.",
+      "dicas": [
+        "Use $\\alpha$ como tempo desde o Sol ao Sul",
+        "A amplitude do analemma é dada por $\\alpha_{tilt}$ e $\\alpha_{ecc}$."
+      ],
+      "resolucao": "Para converter a amplitude de $\\alpha_{tilt}$ e $\\alpha_{ecc}$ para minutos, basta multiplicar os valores em radianos pelo fator de conversão $\\frac{24 \\times 60}{2\\pi} = \\frac{720}{\\pi}$.\n\n$\\alpha_{tilt}= tan^2(\\frac{23.44^\\circ}{2}) = 0.0430$ rad = 9.86 minutos\n\n$\\alpha_{ecc}= 2 \\times 0.0167 = 0.0334$ rad = 7.65 minutos",
+      "ferramentas": [
+        "Conversão de unidades (radianos para minutos)",
+        "Funções trigonométricas"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BAAO-2023-BAAO2023-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "c. Using your graph to guide you to the relevant point of the year, but using your precise algebraic expressions (rather than reading off the graph):\n\ni. What are the dates and values of the maximum and minimum values of α?\n\nWe can use the differential of α to find turning points, and then we know from the graph we want the ones near n ≈ 50 and n ≈ $300 \\alpha =$ \\alpha_{tilt} + \\alpha_{ecc} = $-9.86 \\sin(4\\pi / (n+10/365)) -7.65 \\sin (2\\pi / (n-4/365)$)\n\n\\therefore $\\frac{d\\alpha}{dn} = -9.86 \\times \\frac{4\\pi}{365} \\cos(4\\pi / (n+10/365)) -7.65 \\times \\frac{2\\pi}{365} \\cos(2\\pi / (n-4/365)$)\n\n[1]\n\nLooking where dα/dn = 0 (using any suitable method e.g. binary search) we find turning points in α at\n\nn= 44, 134, 207, 304  [0.5 marks for each]\n\n[2]\n\nWe want the first and last values:\n\nn= 44 \\therefore date = 13th Feb and $\\alpha = -14.31$ mins\n\n[1]\n\nn= 304 \\therefore date = 31st Oct and $\\alpha = +16.57$ mins\n\n[1]",
+      "dicas": [
+        "Use as equações do movimento da Terra para encontrar os pontos críticos de α.",
+        "Lembre-se que n é um número inteiro correspondente ao dia do ano."
+      ],
+      "resolucao": "Para resolver a questão, utilizamos a expressão algebraica dada para $\\alpha$ (Equação do Tempo):\n\n$\\alpha =$ \\alpha_{tilt} + \\alpha_{ecc} = $-9.86 \\sin(4\\pi / (n+10/365)) -7.65 \\sin (2\\pi / (n-4/365)$)\n\nPara encontrar os valores máximos e mínimos $de \\alpha$, calculamos a derivada com relação a n e resolvemos para $d\\alpha/$dn = 0:\n\n$\\frac{d\\alpha}{dn} = -9.86 \\times \\frac{4\\pi}{365} \\cos(4\\pi / (n+10/365)) -7.65 \\times \\frac{2\\pi}{365} \\cos(2\\pi / (n-4/365)$) = 0\n\nResolvendo numericamente, encontramos os pontos críticos em n=44 e n=304.\n\nPara n=44: data = 13 de $fevereiro, \\alpha = -14.31$ minutos\n\nPara n=304: data = 31 de $outubro, \\alpha = +16.57$ minutos",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BAAO-2023-BAAO2023-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2023_baao2023_q03_fig1.png",
+          "legenda": "Figura 1 (Página 6)"
+        }
+      ],
+      "enunciado": "Q2 – Wolf-Rayet Dust Shells\n\n[40 marks]\n\na. Take the distance to the system to be 1.64 kpc.\n\ni. By taking measurements from Figure 3, show that the average radial expansion velocity between shells 2 to 17 is about 2600 km s-1.\n\nMeasuring from the graph, the average spacing between shells is 2.67\" [1]\n\n[Expect to see candidates realise that 40\" covers the 15 intervals from shell 2 to 17, and hence the average separation is 40\"/15 = 2.67\". Allow ±0.03\" and ecf on all subsequent parts of the question accordingly]\n\nUsing the small angle approximation (with the angle converted into radians), the distance between shells implied by their average angular spacing is\n\ndshell = dsystem tan θ ≈ dsystem θ = 1.64 × (2.67/3600 × 2π/360)\n\n= 2.12 × 10^-5 kpc = 6.56 × 10^11 km [1]\n\nGiven the period is 2895 days and converting it to seconds,\n\nvshell = dshell / T = 6.56×10^11 / (2895×24×60×60) = 2622.6 … = 2620 km s^-1 [1]\n\nii. Shell 1 was observed by JWST on 27th July 2022 to be 1.63\" away from the central stars. It was formed during the last periastron passage of the O star, which (as viewed from Earth) took place in December 2016. Taking light travel time into account, in what year was the periastron passage responsible for shell 17?",
+      "dicas": [
+        "Use a aproximação do ângulo pequeno para converter o espaçamento angular em distância linear",
+        "Leve em conta o tempo de viagem da luz ao calcular a idade das camadas"
+      ],
+      "resolucao": "Para resolver este problema, precisamos determinar o ano em que ocorreu a passagem perihélica responsável pela formação da camada 17.\n\n**Passo 1: Calcular a distância média entre as camadas**\n\n- O espaçamento angular médio é de 2.67\" (segundo a figura).\n\n- Convertendo para radianos: $\\theta = \\frac{2.67}{3600} \\times \\frac{2\\pi}{360}$.\n\n- Distância linear usando aproximação do ângulo pequeno: $d_{shell} = d_{system} \\cdot \\theta = 1.64 \\times (2.67/3600 \\times 2\\pi/360) = 2.12 \\times 10^{-5}$ kpc ou $6.56 \\times 10^{11}$ km.\n\n**Passo 2: Calcular a velocidade de expansão radial**\n\n- Período orbital: $T = 2895$ dias = $2895 \\times 24 \\times 3600$ segundos.\n\n- Velocidade média: $v_{shell} = \\frac{d_{shell}}{T} = \\frac{6.56 \\times 10^{11}}{2895 \\times 24 \\times 3600} = 2620$ km/s.\n\n**Passo 3: Determinar o ano da passagem perihélica para a camada 17**\n\n- O tempo entre shell 1 e shell 17 é de $16$ intervalos (devido à contagem das camadas).\n\n- Tempo orbital total: $\\Delta t = \\frac{16 \\times 2895}{365} = 126.9$ anos.\n\n- Tempo de viagem da luz: $t_{system} = \\frac{d_{system}}{c} = \\frac{1.64 \\times 3.09 \\times 10^{16}}{3 \\times 10^8} = 5356$ anos.\n\n- Data da formação: $2016 - (126.9 + 5356) - 1 = -3467$, ou seja, **3467 a.C.**",
+      "ferramentas": [
+        "Aproximação do ângulo pequeno",
+        "Cálculo de tempo orbital"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular a distância média entre as camadas",
+          "peso": 33
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular a velocidade de expansão radial",
+          "peso": 33
+        },
+        {
+          "id": "c3",
+          "etapa": "Determinar o ano da passagem perihélica responsável pela camada 17",
+          "peso": 34
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "BAAO-2023-BAAO2023-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2023_baao2023_q04_fig1.png",
+          "legenda": "Figura 1 (Página 7)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2023_baao2023_q04_fig2.png",
+          "legenda": "Figura 2 (Página 8)"
+        }
+      ],
+      "enunciado": "b. In the Han et al. (2022) model they use rinner = 50 au, router = 220 au, and assume spherical dust grains with a radius of 40 nm and density 1.6 g cm-3, as well as a dust-to-gas ratio of 0.019. Take the apparent magnitude of the system (after correcting for substantial extinction by the dust shells and the general ISM) as $m = 0.426$, and you are given the absolute magnitude of the Sun is $M_\\odot = 4.74$.\n\ni. Show that $a_{max}$ is about 940 km s$^{-1}$ yr$^{-1}$.\n\n**(a)** Para resolver, calcule primeiro a magnitude absoluta do sistema usando $M = m - 5 \\log (d_{sistema}/10)$ com $d_{sistema} = 1.64 \\times 10^3$ parsecs.\n\n**(b)** A luminosidade do sistema é dada por $L = 10^{(M - M_\\odot)/(-2.5)} L_\\odot$, resultando em $L = 1.43 \\times 10^6 L_\\odot$.\n\n**(c)** $a_{max}$ é calculada usando a relação $a_{max} = F_{rad}/m_{total}$, onde $F_{rad} = \\sigma_g L_{bin}/(4 \\pi r_{outer}^2 c)$ e $m_{total} = m_{dust} + m_{gas}$.\n\n**(d)** $a_{max}$ é aproximadamente 940 km s$^{-1}$ yr$^{-1}$, conforme calculado com os valores fornecidos.",
+      "dicas": [
+        "Use a relação $M = m - 5 \\log (d/10)$ para calcular a magnitude absoluta do sistema.",
+        "A luminosidade pode ser calculada usando $L = 10^{(M - M_\\odot)/(-2.5)} L_\\odot$."
+      ],
+      "resolucao": "Para resolver a parte i:\n\nPrimeiro, calculemos a magnitude absoluta do sistema usando $M = m - 5 \\log (d_{sistema}/10)$ com $d_{sistema} = 1.64 \\times 10^3$ parsecs.\n\n$$M = 0.426 - 5 \\log (\\frac{1.64 \\times 10^3}{10}) = -10.65$$\n\nAgora, convertamos essa magnitude absoluta para luminosidade usando a relação com o Sol:\n\n$$L = 10^{(M - M_\\odot)/(-2.5)} L_\\odot = 10^{(-10.65 - 4.74)/(-2.5)} L_\\odot = 1.43 \\times 10^6 L_\\odot$$\n\nA luminosidade em watts é $L = 5.50 \\times 10^{32} \\text{ W}$.\n\nPara encontrar $a_{max}$, usamos a relação:\n\n$$a_{max} = \\frac{F_{rad}}{m_{total}} = \\frac{\\sigma_g L_{bin}/(4 \\pi r_{outer}^2 c)}{m_{dust} + m_{gas}}$$\n\nComo a razão de massa do pó para o gás é $m_{dust}/m_{gas} = 0.019$, temos:\n\n$$m_{total} \\approx m_{dust} (1 + m_{gas}/m_{dust}) = m_{dust} / 0.01865$$\n\nSubstituindo os valores, obtemos:\n\n$$a_{max} = \\frac{3 L}{16 \\rho_{dust} r_{dust} \\pi r_{outer}^2 c (m_{dust}/m_{gas})}$$\n\nCom $r_{dust} = 40 \\times 10^{-9}$ m, $\\rho_{dust} = 1.6$ g/cm³, $r_{outer} = 220$ au e $c = 3.00 \\times 10^8$ m/s:\n\n$$a_{max} = \\frac{3 \\times 5.50 \\times 10^{32}}{16 \\times 1600 \\times 40 \\times 10^{-9} \\times \\pi \\times (220 \\times 1.50 \\times 10^{11})^2 \\times 3.00 \\times 10^8 \\times 0.019} = 2.99 \\times 10^{-2} \\text{ m/s}^2$$\n\nConvertendo para unidades de km s$^{-1}$ yr$^{-1}$:\n\n$$a_{max} = 941 \\text{ km s}^{-1} \\text{ yr}^{-1}$$",
+      "ferramentas": [
+        "Relação de magnitude e distância (escala de magnitudes)",
+        "Cálculo da luminosidade em termos de $L_\\odot$",
+        "Fórmula para a aceleração máxima usando pressão radiativa"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BAAO-2023-BAAO2023-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2023_baao2023_q05_fig1.png",
+          "legenda": "Figura 1 (Página 10)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2023_baao2023_q05_fig2.png",
+          "legenda": "Figura 2 (Página 10)"
+        }
+      ],
+      "enunciado": "The ram pressure is $p_{ram}=\\frac{F}{A}=\\frac{\\dot{p}}{A}$ where $\\dot{p}$ is the rate of change of momentum, so at the stagnation point (assuming spherically symmetric stellar winds)\n\n$$\\frac{\\dot{p}_O}{4\\pi r_O^2} = \\frac{\\dot{p}_{WR}}{4\\pi(r_{peri}-r_O)^2}$$\n\n\\nTherefore, $\\frac{\\dot{p}_O}{\\dot{p}_{WR}}=\\left(\\frac{r_O}{r_{peri}-r_O}\\right)^2$\n\n\\nBut since $\\eta=\\frac{p_O}{p_{WR}}=\\frac{\\dot{p}_O}{\\dot{p}_{WR}}$, then $\\eta=\\left(\\frac{r_O}{r_{peri}-r_O}\\right)^2$. Solving for the required formula gives\n\n$$r_O=\\frac{\\sqrt{\\eta} r_{peri}}{1+\\sqrt{\\eta}}$$",
+      "dicas": [
+        "Use $\\eta=\\frac{p_O}{p_{WR}}$ para relacionar as pressões de ram entre os dois estrelas.",
+        "A distância periapsis é calculada como $r_{peri}=a(1-e)$, onde $a$ é o semi-eixo maior e $e$ a excentricidade."
+      ],
+      "resolucao": "Para resolver esta questão, começamos com a definição de pressão ram:\n\n$$p_{ram}=\\frac{F}{A}=\\frac{\\dot{p}}{A}$$\n\n\\nde onde $\\dot{p}$ é a taxa de mudança do momento linear. No ponto de estagnação, assumindo ventos estelares esféricos simétricos, temos:\n\n$$\\frac{\\dot{p}_O}{4\\pi r_O^2} = \\frac{\\dot{p}_{WR}}{4\\pi(r_{peri}-r_O)^2}$$\n\n\\nIsolando a relação de pressões:\n\n$$\\eta=\\left(\\frac{r_O}{r_{peri}-r_O}\\right)^2$$\n\n\\nSubstituindo $\\eta$ na fórmula, obtemos:\n\n$$r_O=\\frac{\\sqrt{\\eta} r_{peri}}{1+\\sqrt{\\eta}}$$",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BAAO-2023-BAAO2023-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Dada a simetria, o ângulo $\\angle ASB = 2 \\times 45^\\circ = 90^\\circ$.\n\nPortanto, a área do triângulo $ABS = \\frac{1}{2} \\times 7.92 = 31.2 \\text{ au}^2$.",
+      "dicas": [
+        "Use a relação de simetria para determinar o ângulo $\\angle ASB$.",
+        "Calcule a área do triângulo usando a fórmula da área com base e altura."
+      ],
+      "resolucao": "Dado que o ângulo $\\angle ASB = 90^\\circ$, podemos usar a fórmula para a área de um triângulo retângulo: $\\text{Área} = \\frac{1}{2} \\times base \\times altura$. Aqui, a base e a altura são ambas iguais a $7.92$ au (dado no problema), então:\n\n$$\\text{Área do triângulo } ABS = \\frac{1}{2} \\times 7.92 \\times 7.92 = 31.2 \\text{ au}^2$$",
+      "ferramentas": [
+        "Geometria analítica",
+        "Área de triângulos"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BAAO-2023-BAAO2023-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "d. Assume the disc model from part b. with h = const. Find the time taken for the orbital radius of the planet to halve from initial radius r0. Take γ = 1.4 and give your answer in terms of the migration timescale, tm = 1/h (h3/q) M*/Mdisc τ0, where τ0 is the orbital period at radius r0.\n\nUsing our earlier expression for L and assuming only the orbital radius changes with time\n\nΓ $= \\frac{dL}{dt} = \\frac{d}{dt}(M_p \\sqrt{G M^* r_p}) = \\frac{1}{2} M_p \\sqrt{G M^* r_p}^{-1/2} \\frac{dr_p}{dt}$\n\nIn the model of part b., Σ ∝ r^{-3/2} so by comparison with part c. α= 3/2, and we are told γ = 1.4\n\nUsing the expression from part c. for Γ and inputting Γ0 with the earlier expression for Ω_p\n\nΓ = (5.76 - (5.11 + $2.33 \\gamma) \\alpha$) \\Gamma_0\n\n= (5.76 - (5.11 + $2.33 \\times 1.4) \\times 1.5) \\times (q/h)^2 \\frac{\\Sigma_p}{G M^* r_p^3}$\n\n= -6.80 $(q/h)^2 \\frac{\\Sigma_p}{G M^* r_p}$\n\nEquating these two expressions for Γ and rearranging for $drp/dt \\frac{1}{2} M_p \\sqrt{G M^* r_p}^{-1/2} \\frac{dr_p}{dt} = -6.80 (q/h)^2 \\frac{\\Sigma_p}{G M^* r_p}$\n\n\\therefore $\\frac{dr_p}{dt} = -13.60 (q/h)^2 \\frac{\\Sigma_p}{\\sqrt{G M^*}} \\frac{M_p}{r_p^{3/2}}$\n\nHowever, we recognise that Σ_p = Σ_0 (r_p/r_0)^{-3/2}\n\n\\therefore $\\frac{dr_p}{dt} = -13.60 (q/h)^2 \\frac{\\Sigma_0}{\\sqrt{G M^*}} \\frac{M_p}{r_0^{3/2}}$\n\nAll of the parameters on the right hand side are constant \\therefore $\\frac{dr_p}{dt} =$ constant, so if in time t the radius of the planet has $halved, \\frac{dr_p}{dt} = -\\frac{1}{2 r_0} t$  [negative since r_p is decreasing]\n\nSubstituting it in and rearranging for t\n\n$- \\frac{1}{2 r_0} t = -13.60 (q/h)^2 \\frac{\\Sigma_0}{\\sqrt{G M^*}} \\frac{M_p}{r_0^{3/2}}$\n\n\\therefore t $= \\frac{1}{27.19} (h/q)^2 \\frac{1}{\\Sigma_0} \\frac{M_p^2}{\\sqrt{G M^*}} \\frac{1}{\\sqrt{r_0}}$\n\nFrom Kepler's 3rd law, we can derive an expression for the initial orbital period, τ_0\n\n\\tau_0 $= \\frac{2 \\pi}{\\sqrt{G M^* r_0^{3/2}}}$\n\n\\therefore t $= \\frac{1}{27.19} (h/q)^2 \\frac{M_p^2}{\\tau_0 \\pi \\Sigma_0 r_0^2}$\n\nAs found in part b., M_disc = $12 \\pi$ \\Sigma_0 r_0^2 and remembering that q = M_p / M^*\n\n\\therefore t $= \\frac{6}{27.19} \\frac{M_p^2}{h^3 q M^* \\tau_0 \\Sigma_0} = 0.221 t_m$",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "t = 0.221 × (1/h) × (h³/q) × (M*/Mdisc) × τ₀"
+        },
+        {
+          "letra": "B",
+          "texto": "t = 0.221 × (q/h)² × (Mp/√(GM*))² / (√r₀ Σ₀)"
+        },
+        {
+          "letra": "C",
+          "texto": "t = 0.221 × τ₀ / (h³/q Mdisc)"
+        },
+        {
+          "letra": "D",
+          "texto": "t = 0.221 × (q/h)² × (Mp/√(GM*))² / (√r₀ Σ₀) × τ₀"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Use a model where the surface density follows a power law with exponent -3/2.",
+        "The migration timescale is defined as tm = 1/h (h³/q) M*/Mdisc τ₀."
+      ],
+      "resolucao": "We are given that the planet's orbital radius decreases from r0 to r0/2. The goal is to find the time taken for this halving in terms of the migration timescale, tm = 1/h (h³/q) M*/Mdisc τ₀.\n\nFirst, we use the expression for Γ (the torque rate) derived in part c:\n\nΓ = (5.76 - (5.11 + 2.33γ)α)Γ0\n\n\\nWith γ = 1.4 and α = 3/2 from part b, we get:\n\nΓ = (5.76 - (5.11 + 2.33×1.4)×1.5) × $(q/h)^2 \\frac{Σ_p}{G M^* r_p^3}$\n\n= -6.80 $(q/h)^2 \\frac{Σ_p}{G M^* r_p}$\n\nWe also have the expression for Γ from part d:\n\nΓ $= \\frac{1}{2} M_p \\sqrt{G M^* r_p}^{-1/2} \\frac{dr_p}{dt}$\n\n\\nEquating these two expressions and solving for drp/dt gives:\n\n$\\frac{dr_p}{dt} = -13.60 (q/h)^2 \\frac{Σ_p}{\\sqrt{G M^*}} \\frac{M_p}{r_p^{3/2}}$\n\nSince Σ_p ∝ r^{-3/2}, we substitute Σ_p = Σ_0 (r_p/r_0)^{-3/2} to get a constant rate of change:\n\n$\\frac{dr_p}{dt} = -13.60 (q/h)^2 \\frac{Σ_0}{\\sqrt{G M^*}} \\frac{M_p}{r_0^{3/2}}$\n\nThe time to halve the radius is found by setting drp/dt = -1/(2 r_0) t, leading to:\n\n\\nt = 0.221 × $(h/q)^2 \\frac{M_p^2}{h^3 q M^* \\tau_0 \\Sigma_0}$\n\nUsing Kepler's third law for τ₀ and the disc mass relation from part b, we simplify to:\n\n\\nt = 0.221 t_m",
+      "ferramentas": [
+        "Modelo de disco com densidade superficial proporcional a r^{-3/2}",
+        "Relação entre tempo de migração e parâmetros do sistema"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    }
+  ]
+}

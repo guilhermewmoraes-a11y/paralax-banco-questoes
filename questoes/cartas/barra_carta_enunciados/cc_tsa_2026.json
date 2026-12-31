@@ -1,0 +1,31 @@
+{
+  "arquivo_origem": "CC_TSA_2026.pdf",
+  "fonte": "Barra Carta",
+  "ano": 2026,
+  "gerado_em": "2026-12-19T15:17:58",
+  "tipo_projecao": "Mista",
+  "hemisferio": "Misto",
+  "instrumentos": [
+    "régua",
+    "transferidor",
+    "compasso",
+    "lápis"
+  ],
+  "etnoastronomia": false,
+  "cultura_etno": "",
+  "carta_limpa_disponivel": false,
+  "precisa_original_limpo": true,
+  "paginas_carta_300dpi": [
+    {
+      "pagina": 3,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/cc_tsa_2026_p03_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0007
+    }
+  ],
+  "questoes": []
+}

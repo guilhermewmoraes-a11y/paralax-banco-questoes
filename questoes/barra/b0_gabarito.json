@@ -1,0 +1,399 @@
+{
+  "questoes": [
+    {
+      "id": "BARRA-2021-B0GABARI-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q01_fig1.png",
+          "legenda": "Figura 1 (Página 4)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q01_fig2.png",
+          "legenda": "Figura 2 (Página 5)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q01_fig3.png",
+          "legenda": "Figura 3 (Página 5)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q01_fig4.png",
+          "legenda": "Figura 4 (Página 5)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q01_fig5.png",
+          "legenda": "Figura 5 (Página 6)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q01_fig6.png",
+          "legenda": "Figura 6 (Página 6)"
+        }
+      ],
+      "enunciado": "1. (15 pontos) O gráfico abaixo traz a altura do Sol em função do azimute em uma determinada cidade, ao longo de um ano inteiro. Sabendo que as horas no gráfico correspondem ao Tempo Solar Verdadeiro do local, responda:\n\n(a) (5 pontos) Qual é a latitude geográfica desta cidade?\n\n(b) (3 pontos) Qual será a distância zenital do Sol às 14 horas do dia do Solstício de Verão?\n\n(c) (3 pontos) Qual será o azimute do Sol às 11 horas do dia do Solstício de Inverno?\n\n(d) (4 pontos) A que horas o Sol estará 45\" acima do Horizonte nos dias dos Equinócios?",
+      "dicas": [
+        "Lembre-se que a latitude geográfica é determinada pela altura do Sol nos equinócios.",
+        "A distância zenital do Sol é calculada como 90° - altura do Sol."
+      ],
+      "resolucao": "Solução:\n\n(a) Nos dias dos Equinócios (representados pela curva azul claro), o Sol se encontra sobre o Equador Celeste. Pelo gráfico, vemos que ao meio-dia solar verdadeiro a altura do Sol neste dia é de h = 50\", de forma que esta é, também a altura do Equador Celeste para esta cidade. Sendo assim, sua latitude geográfica será ϕ = 90\" - h. Como a passagem meridiana do Sol neste dia se deu ao Sul do Zênite, a cidade se encontra do Hemisfério Norte. Portanto, ϕ = 40\", ou ϕ = 40° N.\n\n(b) Pelo gráfico, vemos que às 14 horas do dia do Solstício de Verão (representado pela curva vermelha) o Sol estará com altura h = 60\". Sua distância zenital será z = 90\" - h. Portanto, z = 30\".\n\n(c) Pelo gráfico, vemos que às 11 horas do dia do Solstício de Inverno (representado pela curva azul escuro) o Sol estará a 15\" a Leste. Portanto, A = -15\".\n\n(d) Pelo gráfico, vemos que nos dias dos Equinócios (representados pela curva azul claro), o Sol atinge h = 45\" de altura às 10h 30min e às 13h 30min.",
+      "ferramentas": [
+        "Gráfico de altura do Sol em função do azimute",
+        "Relação entre latitude e altura do Sol nos equinócios"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BARRA-2021-B0GABARI-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q02_fig1.png",
+          "legenda": "Figura 1 (Página 6)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q02_fig2.png",
+          "legenda": "Figura 2 (Página 6)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q02_fig3.png",
+          "legenda": "Figura 3 (Página 7)"
+        }
+      ],
+      "enunciado": "O famoso astronauta Juvenas está em uma missão espacial muito importante para o avanço da humanidade. Seu amigo, Cabrito, influente engenheiro aeroespacial, pergunta qual o seu paradeiro. Juvenas, entretanto, não dá a resposta diretamente: apenas diz estar em um asteroide e que, quando em oposição com relação à Terra, a magnitude aparente do Sol medida por ele é $m_A = 24,85$ mag. Cabrito, inteligente como sempre, decide medir o tamanho angular do asteroide em oposição a fim de determinar exatamente de onde seu amigo enviou sua resposta. O valor obtido foi de $\\theta_A = 0,5302$. Com base na tabela abaixo, em qual asteroide o astronauta realizava sua missão?\n\nTabela 1: Tabela de Asteroides\n\nNome | Diâmetro Médio (km)\n\nVesta | 525\n\nHígia | 431\n\nInteramnia | 326\n\nEuphrosyne | 268\n\nThemis | 196\n\nDado: As órbitas são coplanares e todos os efeitos de extinção podem ser desprezados.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Vesta"
+        },
+        {
+          "letra": "B",
+          "texto": "Hígia"
+        },
+        {
+          "letra": "C",
+          "texto": "Interamnia"
+        },
+        {
+          "letra": "D",
+          "texto": "Euphrosyne"
+        },
+        {
+          "letra": "E",
+          "texto": "Themis"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Use a equação de Pogson para relacionar a magnitude aparente do Sol com a distância do asteroide.",
+        "Calcule o diâmetro do asteroide usando o tamanho angular e a distância média da Terra ao Sol (1 UA)."
+      ],
+      "resolucao": "Solução:\n\n(i) Esquematizando o problema:\n\nFigura 1: Da Terra, Cabrito observa o asteroide com tamanho angular $\\theta$.\n\n(ii) Fazendo uso da equação de Pogson, podemos escrever:\n\n$$\\begin{aligned}\n\n | m_T - m_Vega = -2,5 \\log \\left( \\frac{L}{4\\pi d^2} \\right)\n\n&m_A - m_Vega = -2,5 \\log \\left( \\frac{L}{4\\pi (d_1 + d_2}^2} \\right)\n\n\\end{aligned$$\n\nAssim, subtraindo a equação de baixo pela de cima, encontramos a expressão da distância entre Terra e o asteroide:\n\n$$d_2 = \\sqrt[5]{10^{(m_A - m_T)/5}} - 1 \\quad \\text{[Note: A equação original parece ter um erro de formatação, mas a solução apresentada indica que a distância é $d_2 = 1,366 \\, \\text{UA}$]}$$\n\nDa figura, relacionamos a distância encontrada com o diâmetro médio do corpo celeste:\n\n$$D = d_2 \\theta = 1,366 \\times 1,496 \\times 10^8 \\times \\left( \\frac{0,530}{206265} \\right) = 525 \\, \\text{km}$$\n\nSegundo consta na tabela, esse asteroide corresponde a Vesta.",
+      "ferramentas": [
+        "Equação de Pogson para magnitudes aparentes",
+        "Relação entre diâmetro angular e diâmetro real (fórmula de distância angular)"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "BARRA-2021-B0GABARI-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2021,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Determine a luminosidade, em watts, de uma galáxia com inclinação $i = 0^\\circ$, magnitude aparente $m = 18,2$ e cujo espectro está representado na figura abaixo. Desconsidere os efeitos relativísticos.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q03_fig1.png)",
+      "dicas": [
+        "Use a fórmula do redshift para calcular $z$ com $\\lambda_H\\alpha = 7200 \\text{ \\AA}$ e $\\lambda_0 = 6560 \\text{ \\AA}$",
+        "Aplicar a Lei de Hubble para obter a distância $D = 431,686 \\text{ Mpc}$"
+      ],
+      "resolucao": "A partir da imagem podemos ver que o comprimento de onda da linha espectral Hα é $\\lambda_H\\alpha \\approx 7200 \\text{ \\AA}$ (qualquer valor maior que 7199 \\AA e menor do que 7300 \\AA foi considerado correto).\n\nCom essa informação em mãos e usando $\\lambda_H\\alpha^0 = 6560 \\text{ \\AA}$, podemos usar a fórmula do redshift para calcular $z$:\n\n$$z = \\frac{\\lambda - \\lambda_0}{\\lambda_0} = \\frac{7200 - 6560}{6560} = 0,097561$$\n\nSubstituindo $z$ na equação $z = \\frac{v}{c}$, obtemos:\n\n$$v = 29268 \\text{ km/s}$$\n\nSabendo disso, podemos substituir a velocidade na Lei de Hubble e obter a distância:\n\n$$D = \\frac{v}{H_0} = \\frac{29268}{70} \\approx 431,686 \\text{ Mpc}$$\n\nAgora resta calcular a magnitude absoluta pelo módulo da distância e com isso calcular a luminosidade:\n\n$$m - M = 5 \\log D - 5 \\implies 18,2 - M = 5 \\log (431,686 \\times 10^6) - 5 \\implies M = -19,9758$$\n\nUsando a relação $M - M_{\\odot} = -2,5 \\log \\left( \\frac{L}{L_{\\odot}} \\right)$, temos:\n\n$$-19,9758 - 4,80 = -2,5 \\log \\left( \\frac{L}{3,83 \\times 10^{26}} \\right) \\implies L = 3,12 \\times 10^{36} \\text{ W}$$",
+      "ferramentas": [
+        "Lei de Hubble",
+        "Redshift",
+        "Magnitude aparente e absoluta"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular o redshift $z$",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Aplicar a Lei de Hubble para obter a distância",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular a magnitude absoluta $M$",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular a luminosidade $L$",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia"
+    },
+    {
+      "id": "BARRA-2021-B0GABARI-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q04_fig1.png",
+          "legenda": "Figura 1 (Página 9)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q04_fig2.png",
+          "legenda": "Figura 2 (Página 10)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q04_fig3.png",
+          "legenda": "Figura 3 (Página 11)"
+        }
+      ],
+      "enunciado": "A figura abaixo é a primeira imagem direta de um exoplaneta, feita em 2004 pelo Very Large Telescope (VLT). Trata-se do planeta 2M1207b, cinco vezes mais massivo que Júpiter e que descreve uma órbita aproximadamente circular de raio $r = 55 \\, \\text{UA}$ ao redor da estrela 2M1207, cuja massa é $M = 0, 025 \\, M_\\text{d}$. A foto foi construída a partir de observações na banda de infravermelho próximo (comprimento de onda $\\lambda = 3, 8 \\, \\mu\\text{m}$). Considerando uma revolução do planeta em torno da estrela, calcule a duração total, em anos, do período de tempo em que o VLT não conseguiria resolver angularmente a separação entre 2M1207b e 2M1207, mantendo sempre as condições de observações descritas acima.",
+      "dicas": [
+        "Use o critério de Rayleigh para determinar a separação angular mínima que o VLT consegue resolver.",
+        "Relacione a distância projetada entre os objetos com o raio da órbita do planeta e o ângulo de visada."
+      ],
+      "resolucao": "Primeiramente, usa-se o critério de Rayleigh para determinar a separação angular mínima que o VLT consegue resolver:\n\n$$\\theta_{\\text{min}} = 1, 22 \\frac{\\lambda}{D}$$\n\n\\nA distância angular entre 2M1207 e o planeta, quando vistos pelo VLT, é dada por:\n\n$$\\theta = \\frac{\\ell}{d}$$\n\n\\nsendo o caso limite:\n\n$$\\theta_{\\text{min}} = \\frac{\\ell_{\\text{max}}}{d} = 1, 22 \\frac{\\lambda}{D} \\quad \\Rightarrow \\quad \\ell_{\\text{max}} = 1, 22 \\frac{\\lambda d}{D}$$\n\n\\nDado que a linha de visada do VLT está contida no plano orbital ($i = 90^\\circ$), esquematiza-se que quando o planeta percorre as regiões da órbita destacadas em vermelho, $\\ell < \\ell_{\\text{max}}$ e o telescópio não é capaz de resolver angularmente o par. Sendo assim, ao percorrer $4\\alpha$, o planeta não é detectado nas condições de observações dadas.\n\n\\nA distância entre quaisquer pontos $X$ e $X_1$ da imagem é $r = 55 \\, \\text{UA}$, igual à soma dos raios das órbitas individuais ($r_1 + r_2$). Logo, tomando a semirreta $AA_1$ como base, calcula-se a distância projetada entre os objetos, quando vistos pelo VLT:\n\n$$\\ell_{\\text{max}} = (r_1 + r_2) \\sin \\alpha = r \\sin \\alpha$$\n\n\\nRelacionando-se o arco $\\alpha$ com o período da órbita:\n\n$$\\frac{4\\alpha}{\\Delta t} = \\frac{2\\pi}{T} \\quad \\Rightarrow \\quad \\Delta t = \\frac{2\\alpha T}{\\pi}$$\n\n\\nSubstituindo-se as expressões encontradas anteriormente, $\\ell_{\\text{max}} = 1, 22 \\frac{\\lambda d}{D}$ e $\\ell_{\\text{max}} = r \\sin \\alpha$, obtemos:\n\n$$\\sin \\alpha = \\frac{1, 22 \\lambda d}{r D}$$\n\n\\nO período pode ser obtido da Terceira Lei de Kepler, para as massas em unidades de $M_\\text{d}$, $r$ em $\\text{UA}$ e $T$ em anos:\n\n$$T^2 = \\frac{r^3}{M_E + M_P} \\quad \\Rightarrow \\quad T = \\sqrt{\\frac{r^3}{M_E + M_P}}$$\n\n\\nSubstituindo os valores:\n\n$$T = \\sqrt{\\frac{55^3}{0, 025 + 5 \\times 9, 5 \\times 10^{-4}}} = \\sqrt{\\frac{166375}{0, 025 + 0, 00475}} = \\sqrt{\\frac{166375}{0, 02975}} \\approx 2364, 8 \\, \\text{anos}$$\n\n\\nRetomando-se a expressão de $\\Delta t$:\n\n$$\\Delta t = \\frac{2 \\times 2364, 8}{\\pi} \\cdot \\arcsin \\left( \\frac{1, 22 \\times 3, 8 \\times 10^{-6} \\times 70, 5 \\times 206265}{55 \\times 8, 2} \\right) \\approx 226 \\, \\text{anos}$$",
+      "ferramentas": [
+        "Terceira Lei de Kepler",
+        "Critério de Rayleigh",
+        "Relações trigonométricas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "BARRA-2021-B0GABARI-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q05_fig1.png",
+          "legenda": "Figura 1 (Página 11)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q05_fig2.png",
+          "legenda": "Figura 2 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q05_fig3.png",
+          "legenda": "Figura 3 (Página 14)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q05_fig4.png",
+          "legenda": "Figura 4 (Página 15)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q05_fig5.png",
+          "legenda": "Figura 5 (Página 16)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q05_fig6.png",
+          "legenda": "Figura 6 (Página 21)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q05_fig7.png",
+          "legenda": "Figura 7 (Página 22)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q05_fig8.png",
+          "legenda": "Figura 8 (Página 22)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q05_fig9.png",
+          "legenda": "Figura 9 (Página 23)"
+        }
+      ],
+      "enunciado": "Em uma certa noite, Gigirotto, ao estudar melhor o movimento do satélite Gelecaio-42, percebe que este logo passará por seu meridiano local. Ela decide então descobrir a que distância, naquele momento, Gelecaio-42 estará do Kennedy Space Center, na Flórida (ϕ = 28° 31' 12\" N), onde ela está passando suas férias. Gigirotto sabe que o satélite se move em uma órbita circular de altura h = 420 km, e, ao analisar dados de um almanaque astronômico, descobre que, em uma certa noite, ele terá, em momentos diferentes, as mesmas coordenadas geocêntricas de 2 estrelas: Arcturus (α_A = 14h 15m 38s; δ_A = 19° 10' 19\"') e Markab (α_M = 23h 04m 46s; δ_M = 15° 12' 19\"'). Por coincidência, ela percebe que Gelecaio-42 passará pelo seu meridiano local exatamente quando estiver no ponto de sua órbita com maior declinação. Qual a distância que Gigirotto deverá encontrar, em km, no momento desse fenômeno?",
+      "dicas": [
+        "Use as coordenadas geocêntricas para calcular a declinação máxima do satélite.",
+        "Aplicar a lei dos cossenos para encontrar a distância do satélite ao Kennedy Space Center."
+      ],
+      "resolucao": "Primeiramente, precisamos encontrar o ponto de maior declinação da trajetória. Como a partir desse ponto as declinações diminuem para os 2 lados, podemos inferir que o ângulo de vértice P é reto.\n\nUsamos então uma combinação de leis dos senos e cossenos para encontrar a máxima declinação do satélite:\n\n$$\\cos d = \\sin \\delta_A \\sin \\delta_M + \\cos \\delta_A \\cos \\delta_M \\cos \\Delta \\alpha$$\n\nd = 121° 48' 36\"\n\nDisso:\n\n$$\\frac{\\sin d}{\\sin \\Delta \\alpha} = \\frac{\\cos \\delta_M}{\\sin \\theta}$$\n\n$$\\theta = 57° 09' 07\"$$\n\nE:\n\n$$\\frac{\\cos \\delta_A}{\\sin 90^\\circ} = \\frac{\\cos \\delta_P}{\\sin \\theta}$$\n\n$$\\delta_P = 37° 29' 05\"$$\n\nAgora podemos encontrar a distância do objeto até Gigirotto. Temos a seguinte situação:\n\n$$d_{12} = \\sqrt{(R + h)^2 + R^2 - 2(R + h)R \\cos(\\delta_P - \\phi)}$$\n\nPortanto, $d_1 = 1100$ km.",
+      "ferramentas": [
+        "Leis dos senos e cossenos",
+        "Coordenadas geocêntricas",
+        "Cálculo de distâncias esféricas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "BARRA-2021-B0GABARI-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q07_fig1.png",
+          "legenda": "Figura 1 (Página 15)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2021_b0gabari_q07_fig2.png",
+          "legenda": "Figura 2 (Página 16)"
+        }
+      ],
+      "enunciado": "Uma estudante de astronomia observa um sistema binário e tem em mãos o gráfico das velocidades radiais medidas de cada componente em função do tempo, como mostrado abaixo. Ela fica maravilhada com a quantidade de informações que podemos obter de um único gráfico. Assuma que as órbitas das estrelas sejam circulares e que a inclinação dos planos de órbita em relação ao plano do céu sejam de 90\\'\\' (arcmin). Analisando o gráfico, responda:\n\n(a) (3 pontos) Qual a velocidade radial do centro de massa do sistema, em km/s?\n\n(b) (4 pontos) Quais as velocidades v1 e v2 das componentes em relação ao centro de massa do sistema, em km/s?\n\n(c) (8 pontos) Determine os raios das órbitas das estrelas, r1 e r2, em unidades astronômicas.\n\n(d) (15 pontos) Determine a massa de cada uma das componentes, m1 e m2, em massas solares.\n\n(e) (5 pontos) Suponha que a estudante obtenha um gráfico da magnitude pelo tempo do sistema binário. Poderíamos obter as variáveis a seguir combinando o gráfico inicial com o dos eclipses? Responda com S se sim e N se não para cada item. Não é necessário justificar.\n\nI. A magnitude aparente de cada estrela;\n\nII. O raio de cada estrela;\n\nIII. A classe espectral de cada estrela;\n\nIV. A composição química de cada estrela.\n\nV. A distância ao sistema.",
+      "dicas": [
+        "Lembre-se que o centro de massa do sistema binário não se move em relação ao sistema.",
+        "Para sistemas binários com órbitas circulares, a relação entre as velocidades radiais e os raios das órbitas é dada por v1/r1 = v2/r2."
+      ],
+      "resolucao": "Solução:\n\n(a) A velocidade radial do centro de massa do sistema é a velocidade radial das estrelas quando as velocidades radiais das duas componentes são iguais, ou seja, estão paradas uma em relação à outra nessa direção radial. Assim, medindo a velocidade radial desse eixo de simetria no gráfico, encontramos $v_r \\approx 70 \\text{ km/s}$.\n\n(b) Como as órbitas são circulares, as velocidades das estrelas são constantes. Portanto, a velocidade radial só varia pela projeção na nossa direção, em um fator seno. Assim, podemos falar que as amplitudes das curvas são as velocidades das componentes 1 e 2. Uma outra forma de pensar é subtraindo a velocidade radial máxima de cada estrela pela velocidade radial do centro de massa. De qualquer forma, obtemos $v_1 \\approx 15 \\text{ km/s}$ e $v_2 \\approx 11 \\text{ km/s}$.\n\n(c) Podemos medir o período do sistema pela figura, $P = 46 \\text{ anos}$. Como as órbitas são circulares, podemos escrever:\n\n$$v = \\frac{2\\pi r}{P}$$\n\nou seja,\n\n$$r = \\frac{vP}{2\\pi}$$\n\nSubstituindo para 1 e 2, encontramos $r_1 \\approx 23,2 \\text{ UA}$ e $r_2 \\approx 17,0 \\text{ UA}$.\n\n(d) Como o centro de massa não se move no seu próprio referencial:\n\n$$v_1 m_1 = v_2 m_2$$\n\n$$\\frac{m_1}{m_2} = \\frac{v_2}{v_1} \\approx 0,733$$\n\nSubstituindo na terceira lei de Kepler:\n\n$$P^2 = \\frac{4\\pi^2}{G(m_1 + m_2)}(r_1 + r_2)^3$$\n\nUsando as unidades $M_\\odot$, anos e UA, o valor numérico de $G$ é $4\\pi^2$. Assim, encontramos $m_1 \\approx 13,0 M_\\odot$ e $m_2 \\approx 17,7 M_\\odot$.\n\n(e) Analisando os itens:\n\nI. S - É possível obter as magnitudes diretamente da curva de luz, observando as magnitudes nos momentos de eclipse e comparando com a magnitude inicial.\n\nII. S - Com os tempos de duração dos eclipses e a velocidade de cada estrela, conseguimos os raios das estrelas.\n\nIII. S - Manipulando os fluxos durante os eclipses primário e secundário, e o fluxo inicial, obtemos as temperaturas efetivas das estrelas. Como as classes espectrais são diretamente ligadas às temperaturas, podemos então encontrar as classes espectrais.\n\nIV. S - Conseguimos a composição química diretamente da classe espectral, obtida no item anterior.\n\nV. S - Com os raios e as temperaturas efetivas que já, podemos determinar as luminosidades de cada estrela. Comparando a luminosidade total e o fluxo total, obtemos a distância até o sistema.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BARRA-2021-B0GABARI-B10-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "8. (35 pontos) Uma anã branca é um remanescente estelar composto principalmente por matéria eletronicamente degenerada que não mais produz energia por fusão nuclear. A medida que perde energia por radiação, ela esfria com o tempo e, eventualmente, espera-se que atinja o equilíbrio de temperatura com o espaço, emitindo tanta pouca energia que pode vir a ser chamada de anã negra.\n\nNesse problema, analisaremos o resfriamento da anã branca mais próxima do sistema solar: Sirius B.\n\nConsidere que Sirius B seja composta integralmente por carbono e que tenha uma massa de 1, 02 Md, raio de 0, $0080\\,R_\\odot$ e luminosidade de 0, 024 Ld. Considere, também, que Sirius B tenha raio constante em todos os itens abaixo.\n\n(a) (5 pontos) Considerando que a estrela se encontre a uma distância de 2, 64 pc do sistema solar, encontre sua magnitude aparente bolométrica. Ignore qualquer fonte de extinção.\n\n(b) (10 pontos) Suponha que Sirius B esfrie de uma temperatura efetiva T para uma temperatura efetiva T - ∆T. Encontre a razão entre a variação de magnitude bolométrica e a variação de temperatura efetiva ∆m/∆T . Considere ∆T/T << 1.\n\nSe necessário, utilize: ln(1 + x) ≈ x para x << 1. Dê sua resposta em função de T.\n\n(c) (5 pontos) Considere que Sirius B esfrie 10 K. Calcule sua variação de magnitude bolométrica ∆m.\n\n(d) (15 pontos) A temperatura interna de uma anã branca é aproximadamente constante em todo seu volume.\n\nContudo, nas proximidades da superfície, sua temperatura efetiva cai drasticamente devido a efeitos de opacidade. Assim, sua temperatura efetiva Teff se relaciona com sua temperatura interna Tint de acordo com a seguinte equação:\n\nTeff = α · (Tint)^(7/8), em que α ≈ 0, 014 K^(-1/8)\n\nCom base nisso, calcule o tempo (em anos) para que a temperatura efetiva Teff de Sirius esfrie 10 K. Para tal, considere que o calor específico molar a volume constante do carbono seja igual a cv = 3R, onde R é constante universal dos gases. A massa molar do carbono é de 12 g/mol. Para fins de simplificação, considere que a estrela só perca energia por emissão de radiação.\n\nUse que (1 + x)^n ≈ 1 + nx para x << 1, caso necessário.",
+      "dicas": [
+        "Lembre-se da relação entre magnitude aparente e luminosidade.",
+        "Utilize a aproximação logarítmica para pequenas variações de temperatura."
+      ],
+      "resolucao": "Solução:\n\n(a) Primeiramente, teremos a seguinte expressão para o fluxo da estrela:\n\nF = L / (4πd²)\n\nComparando com a magnitude absoluta do Sol:\n\nM_d - m_bol = 2,5 log(F_bol / F_d)\n\n= 2,5 log(10² / (2,64² * 0,024))\n\nAssim, sabendo que M_d = 4,83, chegamos em:\n\nm_bol ≈ 5,96\n\n(b) Podemos escrever o seguinte:\n\nΔm - m_i = -2,5 log(L_f / L_i)\n\n= -2,5 log(α(T - ΔT)^4 / αT^4)\n\nNa equação acima, α é uma constante que depende da distância, raio e outras constantes físicas. Assim, teremos:\n\nΔm = -2,5 log((T - ΔT)/T)^4\n\n= -10 log(1 - ΔT/T)\n\nAlterando o logarítmo acima para base neperiana:\n\nΔm = -(10 / ln(10)) * ln(1 - ΔT/T)\n\n≈ (10 / ln(10)) * (ΔT / T)\n\nAssim, chegamos na seguinte resposta:\n\nΔm/ΔT ≈ 4,34 * (1/T)\n\n(c) Nesse item, primeiramente precisamos calcular a temperatura efetiva de Sirius B:\n\nL = 4πR²σT_eff^4\n\nSubstituindo os valores apresentados no enunciado, encontramos:\n\nT_eff ≈ 25400 K\n\nUtilizando a fórmula anterior, teremos:\n\nΔm = (4,34 / 25400) * 10 ≈ 1,71 × 10^-3\n\n(d) Primeiramente, temos a seguinte relação entre a variação de temperatura e a energia emitida pela anã branca:\n\nM_c * v * ΔT = ΔE\n\nM_c * v * (ΔT / Δt) = ΔE / Δt\n\nPodemos escrever a seguinte equação:\n\nM_c * v * (ΔT_int / Δt) = L = 4πR²σT_eff^4\n\nPrecisamos encontrar uma relação entre ΔT_int e ΔT_eff. Usando a equação dada no enunciado, vamos analisar o que ocorre quando há um decrécimo de temperatura T_eff:\n\nT_eff - ΔT_eff = α * (T_int - ΔT_int)^(7/8)\n\n= α * T_int^(7/8) * (1 - ΔT_int / T_int)^(7/8)\n\nUtilizando que (1 + x)^n ≈ 1 + nx para x << 1:\n\nT_eff - ΔT_eff = α * T_int^(7/8) * (1 - 7ΔT_int / (8T_int))\n\nAssim, chegamos na seguinte relação:\n\nΔT_eff = α * 7ΔT_int / (8T_int^(1/8))\n\nΔT_int = (8 * T_int^(1/8) * ΔT_eff) / (7α)\n\nAgora, como sabemos a dependência de T_int com T_eff, basta que substituemos T_eff na relação acima e, depois, façamos isso na expressão que associa com a luminosidade, chegando em:\n\nΔT_int = (8 * ΔT_eff / (7α)) * (T_eff / α)^(1/7)\n\nM_c * v * (8 * ΔT_eff / (7α)) * (T_eff / α)^(1/7) = L * Δt\n\nComo a luminosidade é aproximadamente constante (já que a temperatura efetiva muda muito pouco), podemos considerá-la inalterável. Isolando Δt acima:\n\nΔt = (M_c * v * 8 * ΔT_eff) / (7α * L) * (T_eff / α)^(1/7)\n\nSabemos que a massa molar do carbono é de 12 g/mol.\n\nEntão, temos que o calor específico do carbono pode ser escrito como:\n\nc_v = 3 * R = 3 * 8,314 J/(mol·K) = 3 * 8,314 * 10^3 / 12 J/(kg·K)\n\nPodemos, então, calcular o Δt, fazendo as devidas substituições:\n\nΔt ≈ 93000 anos",
+      "ferramentas": [
+        "Relação entre magnitude aparente e luminosidade",
+        "Aproximação logarítmica para pequenas variações"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

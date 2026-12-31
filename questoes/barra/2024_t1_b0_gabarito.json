@@ -1,0 +1,372 @@
+{
+  "questoes": [
+    {
+      "id": "BARRA-2024-2024T1B0-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Declinação Lunar (15 pontos)\n\nNo dia 20 de março, Paulo decide estimar a declinação de seu objeto astronômico favorito: a Lua! Para tanto, ele utiliza seu telescópio newtoniano e alinha a montagem equatorial ao polo celeste elevado. Inicialmente, ele mede o tempo que o centro do Sol leva para percorrer o diâmetro do campo de visão da lente ocular do telescópio, obtendo $t_d \\approx 312$ s. Mais tarde, ele repete o procedimento, mas apontando para a Lua, cronometrando $t_L \\approx 346$ s. Sabendo que o dia lunar tem duração de $T_L \\approx 24h50min$, qual o módulo da declinação da Lua, em graus, estimada por Paulo?",
+      "dicas": [
+        "O experimento é realizado no dia de Equinócio, onde a declinação solar é zero.",
+        "Para ângulos pequenos, o campo de visão da lente ocular ($\\beta$) pode ser relacionado ao tempo de passagem do astro pelo diâmetro da ocular."
+      ],
+      "resolucao": "Solução:\n\nSendo o experimento conduzido no dia 20 de março, trata-se de um dia de Equinócio e, assim, a declinação do Sol é $\\delta_d = 0^\\circ$. Ademais, como a montagem do telescópio está alinhada ao polo celeste elevado, pode-se esboçar:\n\n![Figura 1 (Página 2)](/questoes/imagens/astronomia/barra/barra_2024_2024t1b0_q01_fig1.png)\n\n$$\\begin{array}{c}\n\n\\text{Polo Celeste Elevado} \\\\\n\n\\quad \\downarrow \\\\\n\n\\beta = \\text{campo de visão da lente ocular}\n\n\\end{array}$$\n\nDesse modo, para o caso de ângulos pequenos, em que $\\ell_\\theta$ tende a um segmento de reta, tem-se:\n\n$$\\ell_\\theta = r \\cdot \\theta \\quad \\text{e} \\quad \\ell_\\theta = R \\cdot \\beta$$\n\nem que $\\beta$ é o campo de visão da lente ocular. Como o enunciado pede apenas o módulo da declinação, não é necessário se preocupar com qual o Polo Celeste (PC) elevado.\n\nAinda da figura anterior,\n\n$$r = R \\cdot \\cos \\delta$$\n\nSabe-se que o ângulo $\\theta$ é percorrido pelo astro durante o tempo $\\Delta t$ que ele leva para atravessar o diâmetro da ocular. Assim,\n\n$$\\theta = \\frac{360^\\circ}{T} \\cdot \\Delta t$$\n\nLogo,\n\n$$\\beta = \\frac{360^\\circ}{T} \\cdot \\Delta t \\cdot \\cos \\delta$$\n\nComo Paulo utiliza a mesma configuração do telescópio em ambos os experimentos, o valor de $\\beta$ deve ser idêntico em ambos os casos. Assim,\n\n$$\\frac{360^\\circ}{T_d} \\cdot t_d \\cdot \\cos \\delta_d = \\frac{360^\\circ}{T_L} \\cdot t_L \\cdot \\cos \\delta_L$$\n\nSubstituindo-se os valores, lembrando-se de utilizar as durações de dia solar ($T_d = 24h$) e lunar ($T_L = 24h50min$),\n\n$$cos |\\delta_L| = \\frac{T_d}{T_L} \\cdot \\frac{t_d}{t_L}$$\n\nConvertendo $T_L$ para segundos:\n\n$$T_L = 24 \\times 60 \\times 60 + 50 \\times 60 = 87600 \\text{s}$$\n\nLogo,\n\n$$cos |\\delta_L| = \\frac{312}{346} \\cdot \\frac{86400}{87600}$$\n\nCalculando:\n\n$$\\cos |\\delta_L| \\approx 0.905 \\quad \\Rightarrow \\quad |\\delta_L| \\approx 25^\\circ$$",
+      "ferramentas": [
+        "Relação entre declinação e tempo de passagem em telescópio equatorial",
+        "Conversão de unidades para cálculo preciso"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BARRA-2024-2024T1B0-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. Encontre a estrela (10 pontos)\n\nUapyle estava acompanhando a trajetória de sua estrela favorita no céu. Duas horas depois de nascer, ela atingiu uma altura igual ao número da sorte de Uapyle.\n\nEle queria tirar uma foto da estrela a essa altura, mas se distraiu e a perdeu. Ajude-o e calcule qual o menor tempo que ele precisará esperar para que a estrela tenha novamente essa altura.\n\nDado: a estrela passa T ≈ 10 horas no céu.",
+      "dicas": [
+        "O tempo desde o nascimento até a culminação superior é T/2 para estrelas com período de passagem no céu T.",
+        "Para calcular o menor tempo até a altura recorrente, subtraia 2 horas do tempo restante até a culminação superior."
+      ],
+      "resolucao": "Solução: Façamos o esquema da trajetória da estrela na esfera celeste:\n\nFigura 1: Em pontilhado está representado a trajetória da estrela na esfera celeste e de azul estão os pontos em que a estrela tem a altura mencionada.\n\nO tempo desde o nascimento até a culminação superior é $T/2$, assim, o tempo que falta para a culminação superior é $t = T/2 - 2$ e, o tempo que Uapyle precisará esperar é $\\Delta t = 2t = 2(10/2 - 2) = 6 \\text{ h}$.\n\n![Figura 1 (Página 4)](/questoes/imagens/astronomia/barra/barra_2024_2024t1b0_q02_fig1.png)",
+      "ferramentas": [
+        "Esfera celeste",
+        "Relação entre período de passagem no céu e tempo até culminação superior"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BARRA-2024-2024T1B0-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. Os Satélites (15 pontos)\n\nShell decidiu lançar alguns satéis caseiros para gerar imagens da Terra. Ele estava particularmente interessado na região da Linha do Equador e optou por começar seu experimento com satélites geoestacionários.\n\n(a) (10 pontos) Qual é a menor quantidade de satélites que Shell precisa lançar para conseguir captar simultaneamente imagens da totalidade do Equador?\n\n(b) (5 pontos) Insatisfeito com as imagens obtidas na sua primeira tentativa, Shell decidiu trazer os satélites inicialmente geoestacionários para uma órbita ainda equatorial e circular, mas um pouco mais próxima da Terra. Qual deve ser o raio mínimo da nova órbita para que Shell ainda consiga gerar imagens de toda a Linha do Equador simultaneamente sem precisar aumentar o número de satélites?",
+      "dicas": [
+        "Use a relação entre o período orbital e o raio para satélites geoestacionários.",
+        "O ângulo coberto por cada satélite é determinado pela geometria do triângulo formado pelo centro da Terra e pelos pontos de contato com a superfície terrestre."
+      ],
+      "resolucao": "Solução:\n\n(a) O primeiro passo é determinar o raio orbital de um satélite geoestacionário:\n\n$$\\frac{mv^2}{r} = \\frac{GMm}{r^2}\\Rightarrow \\omega^2 r = \\frac{GM}{r^2}\\Rightarrow r = \\sqrt[3]{\\frac{GMT^2}{4\\pi^2}}$$\n\nSubstituindo os valores numéricos na expressão:\n\n$r = \\sqrt[3]{\\frac{(6,67 \\times 10^{-11}) \\cdot (5,98 \\times 10^{24}) \\cdot (23h56min04s)^2}{4\\pi^2}} \\approx 4,22 \\times 10^7 \\text{ m}$\n\nCom base no diagrama a seguir, é possível determinar o ângulo $\\alpha$ que cada satélite consegue cobrir:\n\n![Figura 1 (Página 5)](/questoes/imagens/astronomia/barra/barra_2024_2024t1b0_q03_fig1.png)\n\n$$\\cos^{-1}\\left(\\frac{R_\\oplus}{r}\\right) = \\frac{\\alpha}{2} \\Rightarrow \\alpha = 2 \\arccos\\left(\\frac{6,38 \\times 10^6}{4,22 \\times 10^7}\\right) \\approx 163^\\circ$$\n\nA quantidade mínima de satélites corresponde ao menor número natural que gera um resultado maior ou igual a $360^\\circ$ ao ser multiplicado pelo ângulo $\\alpha$. Dessa forma, Shell precisa de pelo menos três satélites.\n\n(b) O raio mínimo corresponde ao caso em que cada um dos três satéis cobre um ângulo de $120^\\circ$ (um terço da circunferência):\n\n$r_{\\text{mín}} = \\frac{R_\\oplus}{\\cos(60^\\circ)} = 2R_\\oplus = 2 \\cdot 6,38 \\times 10^6 = 1,28 \\times 10^7 \\text{ m}$",
+      "ferramentas": [
+        "Geometria esférica",
+        "Relações de Kepler"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BARRA-2024-2024T1B0-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "4. Estrela de Nêutrons (20 pontos)\n\nRX J1856.5-3754 é a estrela de nêutrons conhecida mais próxima à Terra. Entre todas as estrelas de nêutrons, ela é uma das únicas com espectro puramente de corpo negro, pois seu espectro não é afetado pela contaminação da atividade magnetosférica, de uma nebulosa circundante ou de um resto de supernova.\n\nEla possui um raio de R ≈ 3,05RS, em que RS é seu raio de Schwarzschild, está localizada a uma distância d ≈ 120 pc da Terra e sua magnitude bolométrica é mbol ≈ 14,1. Da Terra, observa-se que o pico de seu espectro é em λobs ≈ 6,7 nm.\n\nA velocidade radial da estrela é relativamente pequena e pode ser desprezada para o cálculo do redshift. A fórmula do redshift gravitacional é dada por\n\n$$1 + z_g = \\frac{1}{\\sqrt{1 - \\frac{R_s}{R}}}$$",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Tef ≈ 2,0 × 10^6 K"
+        },
+        {
+          "letra": "B",
+          "texto": "Tef ≈ 3,5 × 10^6 K"
+        },
+        {
+          "letra": "C",
+          "texto": "Tef ≈ 4,8 × 10^6 K"
+        },
+        {
+          "letra": "D",
+          "texto": "Tef ≈ 7,2 × 10^6 K"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Use a fórmula do redshift gravitacional para relacionar o comprimento de onda observado com o comprimento de onda no espaço local.",
+        "Aplicação da Lei de Wien para encontrar a temperatura efetiva."
+      ],
+      "resolucao": "Solução:\n\n(a) Como $1 + z_g = \\frac{\\lambda_{obs}}{\\lambda_0}$, temos pela fórmula do redshift gravitacional:\n\n$\\lambda_0 = \\lambda_{obs} \\sqrt{1 - \\frac{R_s}{R}}$\n\nPortanto, pela Lei de Wien, concluímos que:\n\n$T_{ef} = \\frac{b}{\\lambda_0}$\n\n(b) Começamos calculando a magnitude absoluta bolométrica da estrela:\n\n$M_{bol} = m_{bol} + 5 \\log d - 5$\n\nAgora, calcularemos a luminosidade da estrela comparando-a com o Sol através da equação de Pogson:\n\n$M_{bol} - M_d = -2.5 \\log \\left(\\frac{L}{L_\\odot}\\right)$\n\nPela Lei de Stefan–Boltzmann, encontramos o raio da estrela:\n\n$L = 4\\pi R^2 \\sigma T_{ef}^4$\n\nPor fim, como $R/R_s = 3.05$, obtemos a massa através da equação do raio de Schwarzschild:\n\n$R = 3.05 R_s = 3.05 \\cdot \\frac{2GM}{c^2}$",
+      "ferramentas": [
+        "Lei de Wien (relaciona comprimento de onda máximo com temperatura)",
+        "Equação do raio de Schwarzschild para estrelas de nêutrons"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "BARRA-2024-2024T1B0-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. Velut Luna (35 pontos)\n\n- Pelo luar, céus, obri...\n\nMaritana sorria para a Lua, e a Lua sorria para Maritana, mas o lenço negro da noite não eclipsou\n\na variável cruel das selenatas:\n\n- ...Afinal, quanto de ti eu vejo em teu sorriso?\n\nSeja $\\theta$ o ângulo entre a Lua e o Sol para um observador na Terra ($0 \\leq \\theta \\leq 180^\\circ$), determine a expressão que relaciona o ângulo $\\theta$ à porcentagem da área superficial da Lua visível para esse observador.\n\nObs: Por \"área superficial da Lua\", entenda a área física da superfície esférica do astro, não a \"área projetada\" do disco lunar",
+      "dicas": [
+        "Lembre-se que o fuso esférico é definido pela intersecção de dois hemisférios (iluminado e observável).",
+        "A porcentagem da área visível corresponde à fração do círculo máximo formada pelo ângulo $\\theta$."
+      ],
+      "resolucao": "Solução:\n\nPerceba que, independente da posição do Sol, a parte iluminada da Lua será sempre um hemisfério (semi-esfera). Já a parte observável da Lua, como o observador está suficientemente distante, também será sempre um hemisfério. A intersecção entre dois hemisférios é chamada fuso-esférico, e tem suas extremidades diametralmente opostas.\n\n![Figura 1 (Página 7)](/questoes/imagens/astronomia/barra/barra_2024_2024t1b0_q05_fig1.png)\n\nObserve o esquema da situação:\n\nPor simetria, a área de um fuso esférico é diretamente proporcional ao seu ângulo diedro. Sendo assim, a porcentagem referida é dada por:\n\n$$p = \\frac{\\theta}{360^\\circ}$$\n\n![Figura 2 (Página 8)](/questoes/imagens/astronomia/barra/barra_2024_2024t1b0_q05_fig2.png)",
+      "ferramentas": [
+        "Geometria esférica: fuso-esférico",
+        "Relações de proporcionalidade em superfícies esféricas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação do fuso esférico",
+          "peso": 42
+        },
+        {
+          "id": "c2",
+          "etapa": "Relação proporcionalidade",
+          "peso": 42
+        },
+        {
+          "id": "c3",
+          "etapa": "Expressão final",
+          "peso": 16
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BARRA-2024-2024T1B0-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6. Sistema Solar Eclipsante (25 pontos)\n\nUma estrela de raio $R_s$ \" $R_d$ é orbitada por dois planetas, um mais interno que o outro. O primeiro possui raio igual a $R_p$ \" $7 \\times 10^7\\text{m} e$ possui uma órbita elíptica de semi-eixo maior $a$ \" 0,5 UA e excentricidade $e$ \" 0,7. Já o planeta externo apresenta uma órbita circular de raio $r$ \" 1 UA. A órbita dos planetas é coplanar, de forma que o planeta interno eclipsa parcialmente a estrela a cada período sinódico, quando observado do planeta externo. Sendo assim, observando a partir do planeta externo, calcule a maior diferença possível entre a maior e a menor magnitude da estrela, ambas durante os auges dos eclipses (que não são necessariamente consecutivos).",
+      "dicas": [
+        "Lembre-se que a diferença de magnitude é calculada usando a equação de Pogson: $m_1 - m_2 = -2.5 \\log\\left( \\frac{F_1}{F_2} \\right)$.",
+        "O tamanho angular do planeta varia com sua distância ao observador, sendo máximo no periastro e mínimo no apoastro."
+      ],
+      "resolucao": "Solução: A diferença de magnitude da estrela entre os eclipses se dá pela variação do tamanho angular do planeta eclipsante quando visto pelo observador. Como a luminosidade do sol durante o eclipse é proporcional a sua área angular visível,\n\n$$L_1 = \\frac{A_p}{A_s} L$$\n\n$\\Rightarrow L_1 = L \\left( 1 - \\frac{A_p}{A_s}\\right)$\n\nA área angular do planeta depende da distância do planeta até o observador ($d$, que é variável), bem como de seu raio,\n\n$$A_p = \\pi R_p^2 / d^2$$\n\nigualmente ocorre para a estrela, porém a distancia até o observador é fixa ($r$),\n\n$$A_s = \\pi R_s^2 / r^2$$\n\nInserindo essas expressão na equação de Pogson,\n\n$$m_1 - m_2 = -2.5 \\log\\left( \\frac{F_1}{F_2} \\right) = -2.5 \\log\\left( \\frac{L_1}{L}\\right)$$\n\n$$m_1 - m_2 = -2.5 \\log\\left( 1 - \\frac{R_p r}{R_s d} \\right)^2$$\n\nBasta então determinar $d_1$ e $d_2$. Estes valores são, respectivamente, as diferenças do raio da órbita do planeta externo pela distância do planeta interno quando no apoastro e no periastro.\n\n$d_1 = r - (a(1 + e))$\n\nd_2 = r - (a(1 - e))$$$m_1 - m_2 = -2.5 \\log\\left( \\frac{1 - \\left( \\frac{R_p}{R_s} \\cdot \\frac{r}{d_1}\\right)^2}{1 - \\left( \\frac{R_p}{R_s} \\cdot \\frac{r}{d_2}\\right)^2}\\right)$$inserindo os valores,$m_1 - m_2 = 0,633$",
+      "ferramentas": [
+        "Equação de Pogson para magnitudes",
+        "Cálculo de distâncias em órbita elíptica (periastro e apoastro)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação do problema e definição das variáveis",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo do tamanho angular e variação da luminosidade",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Determinação das distâncias $d_1$ e $d_2$",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Substituição dos valores numéricos e cálculo final",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BARRA-2024-2024T1B0-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "7. JWST (40 pontos)\n\nEm 24 de Janeiro de 2022, o telescópio espacial James Webb (JWST) atingiu seu destino final.\n\nEle está localizado nas redondezas do ponto de Lagrange L2 do sistema Terra-Sol, que encontra-se \"atrás\" da Terra. A escolha desse ponto é justificada: para um corpo em L2, as forças gravitacionais do Sol e da Terra balanceiam seu movimento orbital, de forma que o corpo permanece parado em relação ao nosso planeta, tornando esse ponto um verdadeiro estacionamento espacial. Nos itens que seguem, considere a órbita da Terra circular.\n\n**(a)** Calcule a distância entre o ponto de Lagrange L2 e a Terra, em km.\n\n**(b)** Calcule a velocidade de lançamento v0 do JWST, em relação à Terra, em km{s.\n\n**(c)** Calcule u0, em km{s. Aqui, leve em conta nos cálculos somente a atração gravitacional da Terra, e ignore a sua rotação do em torno do próprio eixo.",
+      "dicas": [
+        "Visto da Terra, o satélite segue essencialmente em uma linha reta até L2. O que isso nos diz sobre a direção da velocidade de lançamento nesse referencial?",
+        "Para refinar nossa resposta levando em conta a influência da Terra, considere agora a seguinte situação no referencial da Terra: o JWST é lançado da superfície terrestre com uma velocidade u0, e chega a uma distância muito maior que o raio da Terra com a velocidade v0 encontrada no item passado."
+      ],
+      "resolucao": "Solução:\n\n(a) Chame de x a distância entre L2 e a Terra. Para uma massa de prova m em L2, a soma das forças gravitacionais - no referencial do Sol - deve atuar como resultante centrípeta de forma a manter um movimento circular com velocidade angular ω igual àquela do movimento da Terra em torno do Sol. Sendo assim, pela 2a lei de Newton:\n\n$F_\\text{d} = F_{cp}$\n\n$\\frac{GM_S m}{(r + x}^2} = \\frac{m \\omega^2 (r + x)}{1 - \\frac{x}{r}$\n\nEfetuando a aproximação binomial dada no enunciado e lembrando que $\\omega = \\sqrt{\\frac{GM_S}{r^3}}$:\n\n$\\frac{M_T}{x^2} + \\frac{M_S}{(r + x}^2} \\left(1 - \\frac{x}{r}\\right) = M_S \\frac{r^3}{x$\n\nDesenvolvendo as contas, obtemos:\n\n$x = r_\\text{T} \\sqrt[3]{\\frac{M_T}{3 M_S}}$",
+      "ferramentas": [
+        "Lei da gravitação universal de Newton",
+        "Força centrípeta"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BARRA-2024-2024T1B0-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "8. Função de Massa (45 pontos)\n\nDurante sua estadia no Hotel Fazenda Ribeirão, Hugo observava a estrela Plo I com seu telescópio.\n\nComparando o seu espectro com o de outras estrelas, ele descobre que Plo I é uma estrela de nêutrons e estima sua massa como sendo M1 ≈ 2Md. Ele também observa que Plo I possui variações senoidais em sua velocidade radial ao longo do tempo e conclui que Plo I deve fazer parte de um sistema binário com outro corpo celeste, Plo II. Observando a curva de velocidade de Plo I, Hugo também determina que Plo I possui uma órbita circular de período P e velocidade radial máxima K. Porém, ele não sabe qual é a massa M2 de Plo II e nem qual é a inclinação i do plano orbital do binário em relação ao plano do céu, representada na figura a seguir.\n\n![Figura 1 (Página 12)](/questoes/imagens/astronomia/barra/barra_2024_2024t1b0_q08_fig1.png)\n\n**(a)** (30 pontos) A partir da 3ª lei de Kepler e da 2ª lei de Newton, encontre uma expressão para a função de massa do sistema binário formado por Plo I e Plo II em termos de P, K e constantes universais. Você pode utilizar que a função de massa é dada por: f ≈ M³ / (2 sin³ i) * (M1 + M2)²\n\n**(b)** (10 pontos) Utilizando suas medidas, Hugo calcula que a função de massa do binário é f ≈ 46,2Md. Desejamos encontrar o valor mínimo M2,min para a massa de Plo II, sabendo que ele corresponde ao caso em que i = 90°. Suponha M2,min = M1. A partir disso, determine M2,min. Seu resultado é condizente com a hipótese? Responda SIM ou NÃO, justificando com cálculos.\n\n**(c)** (5 pontos) Com base em sua resposta do item anterior, conclua: é mais provável que Plo II seja um exoplaneta, uma anã branca, uma estrela de nêutrons ou um buraco negro?",
+      "dicas": [
+        "Use a 3ª lei de Kepler para relacionar o período orbital com a massa total do sistema.",
+        "A função de massa é dada por f = M₂³ sin³ i / (M₁ + M₂)², onde i é a inclinação orbital."
+      ],
+      "resolucao": "Solução:\n\n(a) Seguindo a dica do enunciado, pela 3ª lei de Kepler, temos que\n\nP² = 4π² / [G(M₁ + M₂)] * a³\n\nUtilizaremos a 2ª lei de Newton para nos livrarmos do semi-eixo maior a do binário na equação acima. Seja v₁ a velocidade de Plo I em sua órbita circular e a₁ o raio dessa órbita. Pela 2ª lei de Newton:\n\nGM₁M₂ / a² = M₁v₁² / a₁\n\nAinda, pela definição do centro de massa:\n\nM₂/a₁ = (M₁ + M₂) * a₂\n\nSubstituindo na equação da 2ª lei de Newton e manipulando os termos, encontramos que o raio orbital a é dado por:\n\na = GM₂² sin² i / [(M₁ + M₂)K²]\n\nSubstituindo na 3ª lei de Kepler, obtemos a expressão para a função de massa do sistema binário:\n\nf = M₂³ sin³ i / (M₁ + M₂)² = PK³ / (2πG)\n\n(b) Como o caso em que i = 90° corresponde a M₂ = M₂,min, temos que\n\nf = M₂,min³ / (M₁ + M₂,min)²\n\nSupondo M₂,min = M₁, obtemos:\n\nf ≈ M₁² * [1 + M₁/M₂,min]⁻²\n\nPelo resultado encontrado, observamos que nossa hipótese de que M₂,min = M₁ é válida.\n\n(c) Pelo resultado do item anterior, podemos afirmar que Plo II provavelmente é um buraco negro.",
+      "ferramentas": [
+        "3ª Lei de Kepler (relação entre período orbital e massa total)",
+        "2ª Lei de Newton para sistemas binários",
+        "Função de Massa em Binários"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BARRA-2024-2024T1B0-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "9. Um distante sistema planetário... (45 pontos)\n\nEm um distante sistema planetário, um planeta rochoso orbita sua estrela, idêntica ao Sol, em uma órbita elíptica de semi-eixo maior de 1 UA. Um jovem habitante desse planeta constatou que a estrela possuía, em um certo dia, as seguintes coordenadas equatoriais: pα₁ = 18,5\", δ₁ = 16\"q\n\n**(a)** (25 pontos) Adotando que os sistemas de coordenadas equatoriais e elípticos são dispostos da mesma maneira que na Terra, calcule, em graus, a obliquidade da órbita do planeta.\n\n**(b)** (8 pontos) Qual o diâmetro angular da estrela, em minutos de arco, nos momentos de afélio e periélio da órbita, observado pelo jovem habitante? Considere que a órbita possua excentricidade e = 0,1 e que a longitude eclíptica do periélio seja igual a 90\".\n\n**(c)** (12 pontos) Qual a diferença entre a duração do pôr da estrela no momento de afélio e periélio, em segundos, identificado pelo jovem em suas observações no equador? Considere que a duração de um ano tropical e de um dia sideral no planeta sejam idênticos ao da Terra e que o tempo de Ocaso é dado pelo momento em que o disco estelar toca o horizonte até o instante de seu total desaparecimento.",
+      "dicas": [
+        "Use a lei dos quatro elementos esféricos para calcular a obliquidade da órbita.",
+        "Calcule as distâncias afélicas e periélicas usando o semi-eixo maior e excentricidade."
+      ],
+      "resolucao": "Solução:\n\n(a) (10 pontos) Primeiramente, desenhamos o seguinte triângulo esférico com vértices no ponto vernal γ, na estrela E - sob a eclíptica - e sua projeção no equador E’\n\n![Figura 1 (Página 14)](/questoes/imagens/astronomia/barra/barra_2024_2024t1b0_q09_fig1.png)\n\nAssim, podemos escrever, a partir da lei dos 4 elementos, a seguinte expressão:\n\ncot δ sin α = cos α cos 90\" + sin 90\" cot ϵ\n\ncot δ sin α = cot ϵ\n\n\ttan ϵ = tan δ / sin α\n\nUtilizando as coordenadas dada no enunciado, encontramos, a partir da equação acima,\n\nem ϵ = 42,1\" (obliquidade)\n\n(b) Para esse item, basta expressarmos as distâncias afélicas e periélicas como função do semi-eixo maior a e da excentricidade e. Temos dafelio = a(1 + e) e dperielio = a(1 - e).\n\nSendo assim, teremos os seguintes diâmetros angulares:\n\n• Afélio: θa = ($2\\,R_\\odot$)/(a(1 + e))\n\n• Periélio: θp = ($2\\,R_\\odot$)/(a(1 - e))\n\nSubstituindo os dados do raio da estrela (igual ao do Sol), do semi-eixo maior e da excentricidade, encontramos: θa = 29,11\" e θp = 35,61\"\n\n(c) Primeiramente, é importante notar que a estrela terá declinação máxima e mínima, respectivamente, devido ao fato da longitude eclíptica ser de 90\". Ainda, é importante notar que a mudança de velocidade angular do Sol não alterará significativamente o período de um dia solar, dado que o maior responsável pelo movimento aparente do Sol é o movimento de rotação do planeta, que possui uma velocidade angular muito mais significativa que a devida ao movimento de translação. Sendo assim, é uma boa aproximação considerar, para ambos os casos, um dia solar de 24 h.\n\nSendo assim, a única mudança que causará uma diferença significativa na duração do ocaso da estrela será a diferença de seu diâmetro para ambas as situações\n\nComo a declinação é máxima, ela corresponde ao valor de ϵ, e portanto a velocidade angular do sol nesse paralelo será\n\nω₁ = ω cos ϵ\n\nAssim o tempo para percorrer um diâmetro solar será:\n\n∆t = θ / (ω cos ϵ)\n\nAssim a diferença do tempo de ocaso para o periastro e apoastro será:\n\n∆t = θp - θa / (ω cos ϵ) = 34,9 s",
+      "ferramentas": [
+        "Triângulo esférico",
+        "Lei dos quatro elementos"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

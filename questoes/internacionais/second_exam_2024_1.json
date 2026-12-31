@@ -1,0 +1,290 @@
+{
+  "questoes": [
+    {
+      "id": "USAAAO-2024-SECONDEX-B01-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. (15 pontos) O Boomerang Nebula é o local mais frio conhecido no universo (fora de laboratórios na Terra), com uma temperatura de apenas 1 K. A nebulosa é uma nuvem de gás rapidamente expandindo-se que foi ejetada por uma estrela gigante vermelha, com um raio de 1 ano-luz e uma velocidade de expansão excepcionalmente alta de 165 km/s. Vamos criar um modelo altamente simplificado para entender por quê é tão frio.\n\nA nebulosa está em contato térmico com o meio interestelar no limite, mas não tem tempo suficiente para atingir equilíbrio térmico com seu ambiente ao trocar calor. Isso ocorre devido à expansão rápida (a maioria das nebulosas desse tipo levaria muito mais tempo para expandir até esse tamanho). No entanto, ela realizou trabalho no meio interestelar, empurrando o meio interestelar para fora enquanto se expande. Vamos aproximar que não houve troca de calor em absoluto.\n\nEm termos da termodinâmica, qual é o nome desse tipo de processo?\n\n**(a)** Um processo em que um sistema realiza trabalho no ambiente mas não troca calor com seu ambiente é conhecido como processo adiabático.\n\n**(b)** Assumindo que a nebulosa é um gás ideal, expandindo-se como uma casca esférica que mantém espessura constante. Nesse tipo de processo, um gás ideal segue a relação $PV \\gamma = \\text{constante}$, onde $\\gamma = 5/3$. Com base nessa relação, como escala a temperatura $T$ do gás com o raio $r$ da nuvem enquanto se expande?\n\n**(c)** Em temperaturas muito altas (imediato após ejeção da estrela), o hidrogênio é um plasma, portanto não pode ser modelado como gás ideal. Para simplificar, considere a temperatura inicial e raio da nuvem (uma vez que ela esfria suficiente para não mais ser um plasma) como 10 000 K e 50 AU. Qual deve ser a temperatura atual após essa expansão rápida?",
+      "dicas": [
+        "Lembre-se de que um processo adiabático é aquele em que não há troca de calor com o ambiente.",
+        "Para uma casca esférica, a relação entre volume e raio difere da de uma esfera sólida."
+      ],
+      "resolucao": "Resposta:\n\n(a) Um processo em que um sistema realiza trabalho no ambiente mas não troca calor com seu ambiente é conhecido como processo adiabático.\n\n(b) Podemos escrever a lei dos gases ideais como $PV = Nk_BT$. Como $N$ e $k_B$ são constantes, a relação relevante é $PV \\propto T$. Se fatorarmos $PV^\\gamma = C$, obtemos $V^{1-\\gamma} \\propto T$. Para uma casca esférica, o volume escala como $r^2$ (em vez de $r^3$ para uma esfera sólida), então:\n\n$$r^2(1-\\gamma) \\propto T \\quad \\Rightarrow \\quad T \\propto r^{-(4/3)}$$\n\n(c) Substituindo os valores dados na relação de proporcionalidade, obtemos:\n\n$$T = T_0 \\left( \\frac{r}{r_0} \\right)^{-4/3} = (10 000\\ \\text{K}) \\left( \\frac{1\\ \\text{ano-luz}}{50\\ \\text{AU}} \\right)^{-4/3} \\approx 0.7\\ \\text{K}$$",
+      "ferramentas": [
+        "Leis dos Gases Ideais",
+        "Relações Adiabáticas"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2024-SECONDEX-B02-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. (10 pontos) David, entusiasta de astronomia, adora observar estrelas! Especificamente, ele particularmente gosta de olhar para estrelas na eclíptica. Um dia, ele está fora observando estrelas às meias-noites (tempo solar local) e olha para o ponto antissolar (ponto da esfera celeste exatamente oposto ao Sol). Ele nota um brilho fraco de magnitude 12 mag{arcsec2, e após pesquisas conclui que isso é causado por um fenômeno conhecido como gegenschien, onde poeira do Sistema Solar é iluminada pelo Sol e reflete alguma luz de volta para a Terra. Esses partículas estão em órbita de 2,06 UA ao redor do Sol. Supondo que os raios dessas partículas sejam cerca de 1 cm e seu albedo seja 0,14, estime a densidade dessas partículas. Expresso sua resposta em partículas por quadrado arcosegundo.\n\nNota: Um fato razoável é dividir esse número por dois porque a luz emitida por essas partículas não é isotrópica; ela é principalmente dispersa na direção da Terra. Outras suposições razoáveis devem ser aceitas para crédito completo.",
+      "dicas": [
+        "Use a relação entre magnitude e luminosidade para calcular a potência total emitida por um quadrado arcosegundo.",
+        "Calcule o fluxo solar refletido por uma partícula usando albedo, área transversal e distância ao Sol."
+      ],
+      "resolucao": "Solução: Podemos encontrar a luminosidade total de uma única quadrado arcosegundo dessa fonte usando\n\n$M \\, \\text{m} = -2.5 \\log_{10}\\left( \\frac{L}{L_d} \\right)$\n\ne\n\n$m - M = 5 \\log_{10}\\left( \\frac{r}{10 \\, \\text{pc}} \\right)$.\n\nA partir disso obtemos:\n\n$$2.5 \\log_{10}\\left( \\frac{L}{L_d} \\right) = M_d + 5 \\log_{10}\\left( \\frac{r}{10 \\, \\text{pc}} \\right) - m$$\n\n$$\\left( \\frac{r}{10 \\, \\text{pc}} \\right)^2 \\cdot 10^{(M_d - m)/2.5} = 1.37 \\times 10^{11} \\, \\text{W}$$\n\nOnde usamos $r = 1.06 \\, \\text{AU}$ já que as partículas estão diretamente opostas ao Sol.\n\nAgora, calculemos quantos watts uma única partícula reflete. Para isso, basta calcular a fluxo do Sol e multiplicar pela área da seção transversal da partícula e pelo seu albedo. Isso dá:\n\n$$L_p = \\frac{L_d}{4\\pi R^2} \\cdot \\pi r^2 \\cdot a = 0.0141 \\, \\text{W}$$\n\nPor fim, basta dividir esses dois números para obter uma resposta de:\n\n$$\\frac{1.37 \\times 10^{11} \\, \\text{W}}{0.0141 \\, \\text{W}} = 9.71 \\times 10^{12} \\, \\text{partículas}/\\text{arcsec}^2$$\n\nNota: Um fato razoável é dividir esse número por dois porque a luz emitida por essas partículas não é isotrópica; ela é principalmente dispersa na direção da Terra. Outras suposições razoáveis devem ser aceitas para crédito completo.",
+      "ferramentas": [
+        "Relação de magnitude (m) e luminosidade (L)",
+        "Cálculo da potência refletida por um objeto"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2024-SECONDEX-B03-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/usaaao_2024_secondex_b03_q03_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        }
+      ],
+      "enunciado": "3. (15 pontos) O astrônomo Evan notou que há um grupo de estrelas tX₁, X₂, . . . , X₁₂u que forma um dodecaedro perfeito em torno da Terra.\n\nEvan saiu para observar algumas dessas estrelas. Em um momento particular do tempo, ele calculou o ângulo\n\n$\\delta Z =$ \\max(\\angle ZX_{a_1}, \\angle ZX_{a_2}, \\angle ZX_{a_3}, \\angle ZX_{a_4}, \\angle ZX_{a_5})\n\nonde Z é seu zênite e t a₁, a₂, . . . , a₅ u ⊂ {1, ..., 12} são os índices das cinco estrelas mais próximas em distância angular a Z. Calcule o valor mínimo possível $de \\delta Z$ que ele poderia ter observado.\n\nObservação: $\\delta Z$ não é uma declinação.",
+      "dicas": [
+        "O dodecaedro tem faces pentagonais.",
+        "Para minimizar $\\delta Z$, Z deve estar no centro de uma face do dodecaedro."
+      ],
+      "resolucao": "Solução: A resposta é 37,38\" $. \\delta Z$ é minimizado quando Z aponta no centro de qualquer face poligonal, chamada ABCDE. Neste $caso, \\delta Z =$ ZA = ZB = ZC = ZD = ZE :=\" X. Se Z não estiver localizado no centro de uma face, então a distância da 5ª estrela mais distante de Z é necessariamente maior que X.\n\nPara calcular X, considere o triângulo esférico \\triangle ZAE. Ao observar a configuração de um ponto de vista acima centrado em Z, vemos que \\angle ZAE = 72\" e ZA = ZE = X. Além disso, \\angle ZEA $= \\frac{1}{2}$ \\angle DEA. Ao observar a configuração de um ponto de vista acima centrado em E, vemos que \\angle DEA = 120\", o que implica \\angle ZEA = 60\" = \\angle ZAE.\n\nSeja Y = AE. Usando a lei dos cosenos esféricos e a lei dos senos esféricos no triângulo \\triangle ZAE, temos:\n\n$\\cos Y = \\sin^2 X \\cos 72$\" $+ \\cos^2 X$\n\n$e \\frac{\\sin X}{\\sin 60\"} = \\frac{\\sin Y}{\\sin 72\"}$, respectivamente.\n\nUma forma de resolver para X é substituir $\\cos Y = \\sqrt{1 - \\sin^2 Y}$ na primeira equação. Ao inserir a expressão para $\\sin Y$ dada pela segunda equação na primeira, obtemos uma quadrática $em \\sin^2 X$ que pode ser resolvida usando a fórmula quadrática.\n\nSe resolvermos primeiro por Y, um método mais limpo é possível. Temos:\n\n$\\cos Y = \\left( \\frac{\\sin 60\"}{\\sin 72\"} \\right)^2 \\cos 72$\" + 1 $- \\left( \\frac{\\sin 60\"}{\\sin 72\"} \\right$)^2\n\nque implica\n\n1 $- \\cos Y = 2 \\sin^2 Y \\left( \\frac{\\sin 60\"}{\\sin 72\"} \\right$)^2 - 1\n\n![Figura 2 (Página 4)](/questoes/imagens/astronomia/internacionais/usaaao_2024_secondex_b03_q03_fig2.png)",
+      "ferramentas": [
+        "Lei dos cosenos esféricos",
+        "Lei dos senos esféricos"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "USAAAO-2024-SECONDEX-B04-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. (30 pontos) Eclipse solar\n\nThroughout this question, you can use that the eccentricity of the Moon’s orbit is $e_K \\approx 0.055$. We will use the simplifying assumptions that the Earth’s orbit is circular with a radius of 1 AU, the Earth has no axial tilt (i.e., the equator and ecliptic coincide), and the Moon’s orbit lies exactly on the ecliptic.\n\n**(a)** (7 pontos) Calcule a distância máxima da Lua do centro da Terra para que um eclipse solar total ocorra. Também calcule a distância da Lua no perigeu e apogeo, e compare esses três números.\n\n**(b)** (3 pontos) A Lua está se afastando lentamente do planeta Terra devido aos efeitos tidais, com seu semieixo maior aumentando a uma taxa de 38 mm por ano. Supondo que sua excentricidade permaneça a mesma, quantos anos no futuro os eclipses solares totais serão impossíveis?\n\n**(c)** (5 pontos) Suponha que haja uma lua nova no perigeu. Qual é a velocidade da Lua em relação à Terra e aos astros fixos? Você pode ignorar a massa da Lua comparada com a Terra. Para o resto deste problema, considere um observador na equator para quem o Sol está eclipsado às 12h do dia, e a Lua está no perigeu.\n\n**(d)** (3 pontos) A resposta da parte (a)\n\n**(e)** (6 pontos) Qual é o diâmetro do sombra da Lua sobre o observador?\n\n**(f)** (6 pontos) Qual é a duração total para o observador?",
+      "dicas": [
+        "{'titulo': 'Eclipse solar', 'texto': 'O eclipse solar é um fenômeno astronômico em que a Lua passa entre o Sol e a Terra, bloqueando temporariamente a luz do Sol para o observador na Terra. Este tipo de evento ocorre quando a Lua está na fase crescente ou minguante, mas apenas se estiver próxima ao plano da órbita terrestre (plano eclíptico).'}"
+      ],
+      "resolucao": "Solução:\n\n(a) Podemos usar a semelhança dos triângulos ‘KA e ‘d B. (2 pontos)\n\nO sombra da Lua termina em 1 UA quando a distância da Lua do centro da Terra é\n\n$x = 1 \\, \\text{AU} \\cdot \\frac{R_K}{R_d}$\n\n$= 1.496 \\times 10^{11} \\, \\text{m} \\cdot \\frac{1.737 \\times 10^6}{6.96 \\times 10^8} = 3.7336 \\times 10^8 \\, \\text{m} \\approx 3.73 \\times 10^8 \\, \\text{m}$.\n\n(2 pontos)\n\nA Lua pode estar ligeiramente mais longe para que um eclipse ocorra às 12h do dia, porque a sombra converge na superfície da Terra em vez de no centro. Subtraindo $R_\\prime$ de 1 UA na expressão acima e adicionando novamente ao final (para dar a distância da Lua até o centro da Terra) dá $3.80 \\times 10^8 \\, \\text{m}$, que deve ser aceito.\n\nPerigeu: $r_p = (1 - e_K)a_K = (1 - 0.055) \\cdot 3.84399 \\times 10^8 \\, \\text{m} = 3.6326 \\times 10^8 \\, \\text{m} \\approx 3.63 \\times 10^8 \\, \\text{m}$.\n\n(1 ponto)\n\nApogeo: $r_a = (1 + e_K)a_K = 1.055 \\cdot 3.84399 \\times 10^8 \\, \\text{m} = 4.0554 \\times 10^8 \\, \\text{m} \\approx 4.06 \\times 10^8 \\, \\text{m}$.\n\n(1 ponto)\n\nPortanto, a distância marginal para um eclipse solar total ocorrer está entre as distâncias do perigeu e apogeo, corroborando o fato de haver eclipses solares totais e anulares. (1 ponto)\n\n(b) Os eclipses solares totais serão impossíveis quando o perigeu da Lua estiver mais longe que a distância máxima encontrada na parte (a). Usando o valor $3.7336 \\times 10^8 \\, \\text{m}$, obtemos um semieixo maior de\n\n$a_K = \\frac{1}{1 - e_K} \\cdot 3.7336 \\times 10^8 \\, \\text{m} = 3.9509 \\times 10^8 \\, \\text{m}$.\n\n(1 ponto)\n\nSubtraindo o valor atual do semieixo maior da Lua ($3.84399 \\times 10^8 \\, \\text{m}$), significa que a Lua precisa se afastar mais $1.0691 \\times 10^7 \\, \\text{m}$. A uma taxa de 38 mm por ano isso levará $2.8 \\times 10^8$ anos.\n\n(2 pontos)\n\nEm vez de usar o valor para o perigeu máximo ($3.80 \\times 10^8 \\, \\text{m}$), obtemos uma resposta de $4.6 - 4.7 \\times 10^8$ anos, que também deve ser aceita.\n\n(c) Por conservação da energia para a órbita da Lua,\n\n$-\\frac{GM_\\prime m}{2a_K} = \\frac{1}{2}mv^2 - \\frac{GM_\\prime m}{r}$,\n\nportanto, no perigeu:\n\n$v_p = \\sqrt{\\frac{GM_\\prime}{2}} \\cdot \\sqrt{\\frac{2}{r_p} - \\frac{1}{a_K}}$ (3 pontos)\n\n$= \\sqrt{6.674 \\times 10^{-11} \\, \\text{m}^3 \\, \\text{kg}^{-1} \\, \\text{s}^{-2} \\cdot 5.976 \\times 10^{24} \\, \\text{kg}} \\cdot \\sqrt{\\frac{2}{3.6326 \\times 10^8} - \\frac{1}{3.84399 \\times 10^8}}$\n\n$= 1.0763 \\times 10^3 \\, \\text{m/s} \\approx 1.08 \\times 10^3 \\, \\text{m/s}$.\n\n(2 pontos)\n\n(d) A velocidade angular aparente do Sol é $\\frac{2\\pi \\, \\text{rad}}{1 \\, \\text{ano}}$. (1 ponto)\n\nEm lua nova, essa velocidade está na mesma direção que o movimento da Lua, portanto precisamos subtrair a velocidade angular vezes a distância até a Lua ($3.6326 \\times 10^8 \\, \\text{m}$) (1 ponto):\n\n$1.0763 \\times 10^3 \\, \\text{m/s} - \\frac{2\\pi}{365.2564 \\cdot 24 \\cdot 3600} \\cdot 3.6326 \\times 10^8 = 1004 \\, \\text{m/s} \\approx 1.00 \\times 10^3 \\, \\text{m/s}$.\n\n(1 ponto)\n\n(e) Podemos usar a semelhança dos triângulos XKA e XOE. (2 pontos)\n\nO diâmetro da sombra (ou seja, duas vezes o comprimento de OE) é:\n\n$D = \\left(x - r_p + R_\\prime\\right) \\cdot \\frac{2R_K}{x}$\n\n(2 pontos)\n\n$= \\left(3.7336 \\times 10^8 - 3.6326 \\times 10^8 + 6.371 \\times 10^6\\right) \\, \\text{m} \\cdot \\frac{2 \\cdot 1.737 \\times 10^6}{3.7336 \\times 10^8}$\n\n$= 153.24 \\, \\text{km} \\approx 150 \\, \\text{km}$.\n\n(2 pontos)\n\nPodemos ignorar a curvatura da Terra nessa calculação porque essa distância é muito menor que o raio da Terra. Note também que o segmento OE está em um ângulo, portanto poderíamos multiplicar esse valor pelo cosseno do ângulo $\\angle EXO$ (ou seja, aproximadamente o tamanho angular da Lua e Sol), mas o ângulo é pequeno o suficiente para que o cosseno seja essencialmente 1.\n\n(f) Podemos simplesmente dividir o diâmetro da sombra pela velocidade relativa da Lua e do observador na superfície. (2 pontos)\n\nO observador na superfície se move a uma velocidade $v_s = \\frac{2\\pi R_\\prime}{24 \\, \\text{horas}}$. (1 ponto)\n\nAproximando o movimento tanto da Lua quanto do observador como linhas retas, conforme mostrado no desenho anterior (que podemos fazer porque os temposcales envolvidos são muito menores que um dia) (1 ponto), obtemos:\n\n$\\frac{D}{v_p - v_s} = \\frac{153.24 \\times 10^3 \\, \\text{m}}{1004 \\, \\text{m/s} - \\frac{2\\pi \\cdot 6.371 \\times 10^6}{24 \\cdot 3600}} = 283 \\, \\text{s} \\approx 4.7 \\, \\text{minutos}$.\n\nIsso é similar ao comprimento do eclipse solar total recente de 8 de abril de 2024 através da América do Norte! É possível que os eclipses sejam mais longos porque a Terra pode estar além de 1 UA do Sol, o que aumentaria o tamanho da sombra.\n\n![Figura 1 (Página 5)](/questoes/imagens/astronomia/internacionais/usaaao_2024_secondex_b04_q01_fig1.png)\n\n![Figura 2 (Página 7)](/questoes/imagens/astronomia/internacionais/usaaao_2024_secondex_b04_q01_fig2.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2024-SECONDEX-B05-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. (25 points) Neutrino decoupling\n\nAt the beginning of the Universe, immediately following inflation, neutrinos were in thermal equilibrium with other radiation and matter, maintained through weak interactions. As the Universe expanded and the temperature of the Universe dropped, the rate of these weak interactions decreased until thermal equilibrium was no longer maintained, and neutrinos began to propagate freely through the Universe.\n\nThis event is called neutrino decoupling, and occurred at about $t_n \\approx 1$ sec after the Big Bang. Initially, the energy density of radiation was greater than that of matter, but as energy of radiation decreased with cosmological expansion, eventually the energy density of radiation fell below that of matter.\n\nThis earlier period is called the radiation-dominated era, while the later period is called the matter-dominated era, with a transition time of about $t_r \\approx 50000$ yr.\n\n**(a)** (4 points) Escreva proporções para a densidade de energia do matéria $\\rho_m(a)$ e da radiação $\\rho_r(a)$ como função do fator de escala. Sua resposta deve ter a forma $\\rho_m(a) \\propto f(a)$ e $\\rho_r(a) \\propto g(a)$ para alguma função única $f$, $g$. Dica: a radiação é vermelhizada com expansão cosmológica, enquanto a matéria não.\n\n**(b)** (6 points) Usando a equação de Friedmann: $H^2 = \\frac{8\\pi G}{3} \\rho - \\frac{k c^2}{a^2}$, onde $a$ é o fator de escala e $k$ é a curvatura. Derive proporções para a evolução do fator de escala em um Universo dominado por matéria ($a_m(t)$) e radiação ($a_r(t)$). Suponha que o Universo tenha sido sempre feito apenas de matéria ou apenas de radiação, assumindo $t$ como tempo desde o início do Universo. Despreze curvatura ou constante cosmológica. Derivação requerida para crédito. Dica: chute uma forma $a(t) = b t^c$, com $b$, $c$ constantes, cuja derivada é $\\dot{a}(t) = c \\cdot b t^{c-1}$ e iguale os expoentes. A partir deste ponto em diante, assuma que no período dominado por radiação, nosso Universo foi inteiramente feito de radiação desde o início até algum tempo $t_r$, depois passou a ser inteiramente matéria no período dominado por matéria.\n\n**(c)** (10 points) Usando as condições que o fator de escala $a(t)$ e taxa de expansão $H(t) = \\dot{a}(t)/a(t)$ do nosso Universo devem ser contínuas, escreva expressões para o fator de escala $a(t)$ do nosso Universo para $t < t_r$ e $t > t_r$, até uma única constante de escala. Não substitua ainda o valor de $t_r$. Dica: tentar equacionar as expressões da parte anterior não permitirá que tanto $a(t)$ quanto $H(t)$ sejam contínuas. Qual suposição mantém-se válida nas expressões da parte anterior, mas não aqui, dando-nos um grau extra de liberdade?\n\n**(d)** (2 points) Resolva para a constante de escala na parte anterior em termos de $t_r$ e $t_0$, a idade atual do nosso Universo. Dica: qual é o valor atual de $a_0 = a(t_0)$?\n\n**(e)** (3 points) Para uma transição entre períodos dominados por matéria e radiação em $t_r = 50000$ yr, estime a temperatura $T_n$ do Universo no momento da desacoplamento dos neutrinos. A idade atual do Universo é $t_0 = 13.8$ bilhões de anos e a temperatura atual do Universo é $T_0 = 2.73 \\text{K}$.",
+      "dicas": [
+        "Radiação é vermelhizada com expansão cosmológica, enquanto matéria não.",
+        "Chute uma forma $a(t) = b t^c$ para derivar proporções de evolução."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Proporções de densidade de energia em função do fator de escala",
+        "Equação de Friedmann sem curvatura ou constante cosmológica"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    },
+    {
+      "id": "USAAAO-2024-SECONDEX-B06-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. (30 points) Spiff’s adventures\n\nYou may attempt subsections without attempting the previous parts by making appropriate assumptions.\n\nSpaceman Spiff is exploring the distant reaches of the Milky Way. He ends up crashing on a very cold planet. He calls the corresponding star Burner and the planet Ash. Though there aren’t signs of life nearby, Spiff wants to determine if Ash is habitable. In addition to constants from the TOC, you can assume the apparent magnitude of the Sun is -26.74.\n\n**(a)** (5 points) The first thing Spiff observes is that Burner (seen through safe equipment!) is not uniformly bright over its disc in the sky. Indeed, the edges seem to be less bright than the center. Spiff opens up an astrophysics book (his computer is not working) and find the following equation: $I_\\tau, \\mu$ = $\\frac{3}{4\\pi} \\left( \\tau + \\mu + \\frac{2}{3} \\right) F(0)$ Here, $I_\\tau, \\mu$ gives the intensity of light at optical depth $\\tau$ and $\\mu = \\cos \\theta$ where the angle $\\theta$ is the angle between the direction of the ray and the radial direction. $F(0)$ is the net flux at the surface. Help Spiff find the ratio of intensity of the center of Burner to the edge (as it appears to Spiff). What is this phenomenon called?\n\n**(b)** (15 points) Spiff walks for a few days but doesn’t find any life nearby. Over the many nights and days, Spiff makes several observations about Burner and Ash: • The peak wavelength of Burner appears to be 500 nm. • Before the ship crashed, Spiff had found the planet has a radius twice that of Earth and that it has a circular orbit around Burner. • Precise calculation yields that each solar (Burnar?) day is 192 hours long and that Burner moved 1 degree against the background stars over a day. • The mass and radius of Burner are similar to that of the Sun. • Comparing the rotation of Burner (found by tracking a Burnerspot) to the sky, Spiff finds out that Ash has an axial tilt of 60 degrees! Spiff hypothesises that, because of a thin atmosphere and other effects, the heat received from the star never redistributes to the part of Ash that is not exposed to the star, and is only emitted by the exposed part. Also somewhat peculiarly, the unexposed part always remains unexposed (Ash is always titled towards Burner). Assume that Ash is at thermal equilibrium. What is the equilibrium temperature of Ash? Is it theoretically possible to have life on this planet?\n\n**(c)** (4 points) Spiff, being the genius he is, manages to fix the spaceship on his own, weaves through a dangerous meteor field and escape Burner’s system. When he is around 10 parsecs away, he stops and looks back at Burner. He realises that he is still on Ash’s plane of revolution when it starts transiting across Burner’s disc. How long will the transit of Ash across Burner take in seconds?\n\n**(d)** (6 points) Now Spiff has moved away further to 100 parsecs and has finally reached home. He looks back at Burner one last time. What is the apparent magnitude of the star (Assume that the transit of Ash is not happening) for Spiff? Can he see it with his naked eye (Spiff is indeed human)? Assume that extinction is significant, and is equal to 2 mag/kpc.",
+      "dicas": [
+        "Lembre-se de que a equação do transferimento radiativo é aplicada para calcular a intensidade em diferentes pontos da superfície estelar.",
+        "O fenômeno de limb darkening ocorre quando a luz emitida por uma estrela não é uniformemente distribuída, sendo mais intensa no centro e menos na borda."
+      ],
+      "resolucao": "A) Para um ponto no limite da estrela (edge), a profundidade óptica $\\tau$ é 0 e o ângulo $\\theta = 90^\\circ$, logo $\\mu = \\cos(90^\\circ) = 0$. A intensidade é dada por $I_0,0 = F(0)/2\\pi$. Para um ponto no centro ($\\theta = 0$), $\\tau = 0$ e $\\mu = \\cos(0) = 1$, logo a intensidade é $I_{0,1} = (5/4)F(0)$.\n\nPortanto, o ratio da intensidade do centro para a borda é $I_{0,1}/I_{0,0} = (5/4 F(0)) / (F(0)/2\\pi) = 5/2$.\n\nEste fenômeno é conhecido como limb darkening.\n\nB) A temperatura da estrela Burner é calculada usando a lei de Wien: $T_B = b/\\lambda_{max} \\approx 5795.54 K$. O brilho luminoso total (luminosidade) da estrela, com raio similar ao do Sol, é $L_B = 3.891 \\times 10^{26}$ W.\n\nO período orbital de Ash é determinado pelo fato que a estrela se move 1 grau por dia, então um ano terrestre corresponde a 7.885 anos solares (já que 360 dias * 192 horas/dia = 7.885 anos). Usando a lei de Kepler: $a^3 / T^2 = 1$ (em unidades do Sol), encontramos $a \\approx 3.961 AU$, ou seja, o raio orbital é aproximadamente $5.92557 \\times 10^{11}$ m.\n\nA potência absorvida por Ash é $\\pi R_A^2 L_B / (4\\pi d^2) = 4.508 \\times 10^{16}$ W, onde $R_A$ é o raio de Ash e $d$ é a distância orbital.\n\nComo Ash só emite radiação na região exposta ao Sol (solid angle $= \\pi/\\pi = 1/4$ da esfera), a potência emitida é $3/4 \\times 4\\pi R_A^2 \\sigma T^4$. Equilibrando com a absorção, obtemos $T = 150.892 K$, que é muito frio para vida (água congela em 273K). Portanto, não há vida teoricamente possível.\n\nC) O tempo de transito é calculado usando o ângulo subtendido pela estrela e pelo planeta: $\\theta = 2 \\arcsin((R_A + R_B)/d)$, onde $d$ é a distância orbital. Com $d \\approx 5.92557 \\times 10^{11}$ m, o ângulo é aproximadamente 0.137 graus. O tempo de transito é $t = (\\theta / 360) \\times 7.885$ anos solares ou $9.46 \\times 10^4$ segundos.\n\nD) A magnitude aparente de Burner a 100 pc é calculada usando a relação: $m = M + 2.5 \\log (d/1\\text{pc}) - 2.5 \\log (L_B / L_\\odot)$, onde $M$ é a magnitude absoluta do Sol (-26.74). Com extinção de 0.2 magnitudes, obtemos $m = 10.01$, que está acima da limitação humana (6), logo Spiff não consegue vê-la com os olhos nus.",
+      "ferramentas": [
+        "Lei de Wien para temperatura estelar",
+        "Ley de Kepler para órbita circular",
+        "Cálculo de extinção interestelar",
+        "Equilíbrio térmico em planetas com atmosfera fina"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2024-SECONDEX-B07-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2024,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. (50 pontos) TESS\n\nDavid the observation master just launched his new telescope into a geostationary orbit, which he calls the Terrestrial Earth Stalking Satellite (TESS)! To test his telescope, he aims it straight down at his friend Matthew.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/usaaao_2024_secondex_b07_q01_fig1.png)\n\n**(a)** (9 pontos) Assume Matthew is a perfect gray body radiator with an albedo of $a = 0.60$. Matthew has a surface area of $1.95 \\, m^2$ and a temperature of $37 ^\\circ C$. Estimate his apparent bolometric magnitude as seen by TESS. You may make the slightly unrealistic assumption that Matthew is in full sunlight (i.e., his full surface area is reflecting light coming solely from the Sun). Also assume that the Earth’s albedo is $0.30$, that Matthew is directly below the telescope, and that he radiates isotropically. Hint: The Stefan-Boltzmann Law can be modified for gray bodies with albedo $a$ by multiplying the power by a factor of $p1 - aq$. The absolute bolometric magnitude of the Sun is $4.74$.\n\n**(b)** (6 pontos) What is the maximum signal to noise ratio (SNR) David can get from a single exposure before his pixels saturate? What exposure time would this correspond to? Hint: The value of $m_0$ corresponds to the magnitude at which the detector registers one count/second. The signal to noise ratio for a single CCD pixel with photon flux $P$ can be calculated using the following formula (where $t$ is the exposure time, $D$ is the dark current and $N_r$ is the read noise): SNR $= \\frac{Pt}{\\sqrt{Pt + Dt + N^2_r}}$\n\n**(c)** (10 pontos) Looking closer at the data, David realizes that there are photon sources other than Matthew. Specifically, the ground produces a lot of background noise. David realizes he cannot include these counts as signal, but they still contribute to the $\\sqrt{n}$ photon (shot) noise. You can use the albedo of the Earth given in part A.\n\n**(d)** (3 pontos) What would the minimum angular velocity of the satellite have to be in order to explain this movement? Express your answer in arcseconds per minute.\n\n**(e)** (4 pontos) What would the minimum velocity Matthew would have to run to produce this movement?\n\n**(f)** David hypothesizes that these dips are due to trees being planted at regular intervals along the route, blocking some fraction of the sunlight incident on Matthew (you may assume that the trees are not directly over Matthew and so they do not block any of the light reflected off him).",
+      "dicas": [
+        "Use a albedo de $0.60$ para Matthew e $0.30$ para a Terra.",
+        "O cálculo do raio orbital geostacionário é essencial para determinar a distância entre TESS e Matthew."
+      ],
+      "resolucao": "Solução:\n\n(a) Há duas fontes de luminosidade emitidas por Matthew: radiação de corpo cinzento e luz refletida pelo Sol.\n\nA radiação do corpo cinzento é dada simplesmente pela lei de Stefan-Boltzmann modificada, que resulta em $p1 - aqA\\sigma T^4 = 409.2 \\, W$.\n\nA contribuição da luz refletida pelo Sol pode ser calculada multiplicando o fluxo solar por $1 - a_\\text{Earth}$ para considerar a parte da luz refletida pela atmosfera terrestre e depois multiplicando por albedo de Matthew e área de Matthew. Isso resulta em $p1 - a_\\text{Earth}q a \\frac{L_d}{4\\pi(1 \\, AU}^2} A = 1114.5 \\, W$.\n\nA luminosidade total de Matthew é portanto $L = 1524 \\, W$.\n\nPara obter seu magnitude aparente, precisamos calcular a distância entre Matthew e TESS. Como o telescópio está em órbita geostacionária, calculamos seu raio orbital:\n\n$$r = \\sqrt[3]{\\frac{GM}{4\\pi^2}T^2} = 4.22 \\times 10^7 \\, m$$\n\nNote: aqui usamos $\\omega = 2\\pi / T_{sidereal}$.\n\nA distância entre Matthew e TESS é obtida subtraindo o raio da Terra do raio orbital.\n\nFinalmente, se $M$ e $m$ forem as magnitudes absolutas e aparentes de Matthew respectivamente, então podemos usar:\n\n$$M - m = -2.5 \\log_{10} \\left(\\frac{L}{L_d}\\right)$$\n\ne\n\n$$m - M = 5 \\log_{10} \\left(\\frac{r - R_\\text{Earth}}{10 \\, pc}\\right)$$\n\nObtemos que:\n\n$$m = m_d - 2.5 \\log_{10} \\left(\\frac{L}{L_d}\\right) + 5 \\log_{10} \\left(\\frac{r - R_\\text{Earth}}{10 \\, pc}\\right) = 13.56$$\n\n(b) Podemos obter o fluxo de fótons a partir de Matthew usando:\n\n$$m - m_0 = -2.5 \\log_{10} \\left(\\frac{P}{1 \\, e^{-s}}\\right)$$\n\nObtemos:\n\n$$P = 10^{(m_0 - m)/2.5} \\times 10^s = 563.7 \\, e^{-s}$$\n\nO máximo SNR é obtido pelo tempo de exposição mais longo possível antes que os pixels saturarem.\n\n$\\text{Exposure time } t = \\frac{200000}{P} = 354.8 \\, s$\n\nSubstituindo este tempo na fórmula para SNR:\n\n$$SNR = \\frac{Pt}{\\sqrt{Pt + Dt + N^2_r}} = 446.7$$\n\n(c) Podemos calcular a luminosidade do solo. Primeiro, queremos a área do solo captada por um pixel.\n\nPara isso, usamos a fórmula de escala da placa para calcular o tamanho angular de cada pixel:\n\n$$\\theta = \\frac{y}{f} = \\frac{15 \\, \\mu m}{3.14 \\, m} = 4.78 \\times 10^{-6} \\, rad$$\n\nMultiplicando por distância ao solo, obtemos que o pixel é um quadrado com lado:\n\n$$\\text{Lado} = \\theta \\times (r - R_\\text{Earth}) = 3.33 \\times 10^{-7} \\, m$$\n\nAgora podemos dividir a luminosidade do solo em componente refletida e cinzenta.\n\nSimilarmente à parte (a), nossa componente cinzenta é $p1 - a_\\text{Earth}q \\sigma A T^4 = 8.57 \\times 10^6 \\, W$.\n\nPara a componente refletida, podemos simplesmente tomar o fluxo solar e multiplicá-lo pela área do solo e pelo albedo da Terra:\n\n$$a_\\text{Earth} \\frac{L_d}{4\\pi(1 \\, AU}^2} A = 1.19 \\times 10^7 \\, W$$\n\nSomando essas duas contribuições, obtemos uma luminosidade total de $2.05 \\times 10^7 \\, W$. Usando a mesma fórmula da parte (a), obtemos:\n\n$$m = m_d - 2.5 \\log_{10} \\left(\\frac{L}{L_d}\\right) + 5 \\log_{10} \\left(\\frac{r - R_\\text{Earth}}{10 \\, pc}\\right) = 3.24$$\n\nAgora, por meio da mesma lógica da parte (b), obtemos $P_b = 7.56 \\times 10^6 \\, e^{-s}$.\n\nO tempo é recalculado como:\n\n$$t = \\frac{200000}{P + P_b} = 0.0263 \\, s$$\n\nE substituindo na fórmula modificada de SNR:\n\n$$SNR = \\frac{Pt}{\\sqrt{(P + P_b)t + Dt + N^2_r}} = 0.0332$$\n\n(d) Calculamos o tamanho angular de cada pixel na parte (c). Agora, tudo que precisamos fazer é dividir por $45$ segundos e converter para arcseconds por minuto:\n\n$$\\omega = \\frac{\\theta}{t} = 3.33 \\times 10^{-7} \\, rad/s = 1.31 \\, arcsec/min$$",
+      "ferramentas": [
+        "Radiação & Fotometria"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

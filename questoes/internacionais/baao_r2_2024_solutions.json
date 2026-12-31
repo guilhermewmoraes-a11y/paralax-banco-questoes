@@ -1,0 +1,131 @@
+{
+  "questoes": [
+    {
+      "id": "BAAO-2024-BAAOR220-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2024_baaor220_q06_fig1.png",
+          "legenda": "Figura 1 (Página 13)"
+        }
+      ],
+      "enunciado": "ii. Use your equation to calculate the value of the maximum and minimum tidal acceleration experienced by the sunlet at sunrise. [Hint: Consider the value of φ needed in each case.]\n\n\\nFirst we calculate M given the density of the disc is the same as the Earth’s average density\n\n\\u00ceρ_\\u2265 $= \\frac{M_\\oplus}{4/3\\pi R_\\oplus^3} = \\frac{5.97\\times 10^{24}}{4/3\\pi (6.37\\times 10^6)^3} = 5514$ kg m^{-3}\n\n\\u221e M $= \\frac{1}{2} M_{tot} = \\frac{1}{2}$ \\u03c1_\\oplus V_{disc} $= \\frac{1}{2}$ \\u03c1_\\oplus $\\pi R^2 (R/4) = \\frac{1}{8}$ \\u03c1_\\oplus $\\pi R^3 = \\frac{1}{8} \\times 5514 \\times \\pi \\times (8000 \\times 10^3)^3 = 1.11 \\times 10^{24}$ kg\n\n\\nFor the maximum tidal acceleration\n\n\\u03c6= 0   $(or \\pi$)\n\n(so \\theta_1 = \\theta_2 = 0)\n\n\\u221e a_{tot, max} $= \\frac{2GM r_\\star}{R^3}$ [ (5/4 - 1)^{-3/2} + (5/4 + 1)^{-3/2}] $= \\frac{448 GM r_\\star}{27 R^3}$\n\n$= \\frac{448 \\times 6.67 \\times 10^{-11} \\times 1.11 \\times 10^{24} \\times 3.96 \\times 10^4}{27 \\times (8000 \\times 10^3)^3}$\n\n= 0.0950 m s^{-2}\n\n\\nFor the minimum tidal acceleration\n\n\\u03c6 $= \\pi/2$\n\n(so \\theta_1 = \\theta_2 $= \\tan^{-1}(R/2 R) = \\tan^{-1}(1/2)$)\n\n\\u221e a_{tot, min} $= \\frac{2GM r_\\star}{R^3}$ [ (5/4 - 0)^{-3/2} $cos(\\tan^{-1}(1/2)$) + (5/4 + 0)^{-3/2} $cos(\\tan^{-1}(1/2)$)]\n\n$= \\frac{64 GM r_\\star}{25 R^3}$\n\n$= \\frac{64 \\times 6.67 \\times 10^{-11} \\times 1.11 \\times 10^{24} \\times 3.96 \\times 10^4}{25 \\times (8000 \\times 10^3)^3}$\n\n= 0.0147 m s^{-2}",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "ii. Use your equation to calculate the value of the maximum and minimum tidal acceleration experienced by the sunlet at sunrise. [Hint: Consider the value of φ needed in each case.]\n\n\\nFirst we calculate M given the density of the disc is the same as the Earth’s average density\n\n\\u03c1_\\oplus $= \\frac{M_\\oplus}{4/3\\pi R_\\oplus^3} = \\frac{5.97\\times 10^{24}}{4/3\\pi (6.37\\times 10^6)^3} = 5514$ kg m^{-3}\n\n\\nM $= \\frac{1}{2} M_{tot} = \\frac{1}{2}$ \\u03c1_\\oplus V_{disc} $= \\frac{1}{2}$ \\u03c1_\\oplus $\\pi R^2 (R/4) = \\frac{1}{8}$ \\u03c1_\\oplus $\\pi R^3 = \\frac{1}{8} \\times 5514 \\times \\pi \\times (8000 \\times 10^3)^3 = 1.11 \\times 10^{24}$ kg\n\n\\nFor the maximum tidal acceleration\n\n\\u03c6= 0   $(or \\pi$)\n\n(so \\theta_1 = \\theta_2 = 0)\n\n\\u221e a_{tot, max} $= \\frac{2GM r_\\star}{R^3}$ [ (5/4 - 1)^{-3/2} + (5/4 + 1)^{-3/2}] $= \\frac{448 GM r_\\star}{27 R^3}$\n\n$= \\frac{448 \\times 6.67 \\times 10^{-11} \\times 1.11 \\times 10^{24} \\times 3.96 \\times 10^4}{27 \\times (8000 \\times 10^3)^3}$\n\n= 0.0950 m s^{-2}\n\n\\nFor the minimum tidal acceleration\n\n\\u03c6 $= \\pi/2$\n\n(so \\theta_1 = \\theta_2 $= \\tan^{-1}(R/2 R) = \\tan^{-1}(1/2)$)\n\n\\u221e a_{tot, min} $= \\frac{2GM r_\\star}{R^3}$ [ (5/4 - 0)^{-3/2} $cos(\\tan^{-1}(1/2)$) + (5/4 + 0)^{-3/2} $cos(\\tan^{-1}(1/2)$)]\n\n$= \\frac{64 GM r_\\star}{25 R^3}$\n\n$= \\frac{64 \\times 6.67 \\times 10^{-11} \\times 1.11 \\times 10^{24} \\times 3.96 \\times 10^4}{25 \\times (8000 \\times 10^3)^3}$\n\n= 0.0147 m s^{-2}",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BAAO-2024-BAAOR220-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "A parcela de gás começa em equilíbrio com seu ambiente, então $p^*= p_0$ e $\\rho^* = \\rho_0$. Use a lei dos gases ideais para relacionar os gradientes de pressão $p^*$, densidade $\\rho^*$ e temperatura $T^*$ (em função de $r$) no interior da estrela, e mostre que a condição para convecção pode ser expressa como\n\n$$\\frac{p_{gas}'}{p_{gas}} < \\gamma \\frac{\\rho^*}{\\rho_{gas}} \\left( \\frac{{p^{*}}' }{p^*} - \\frac{{T^{*}}' }{T^*} \\right)$$\n\nA partir da lei dos gases ideais:\n\n$$\\frac{pV}{T}= constante \\quad \\Rightarrow \\quad \\frac{\\rho^* T^*}{p^*}= constante$$\n\n(rearranged with one eye on what we want)\n\n$$\\frac{d}{dr} \\left( \\frac{\\rho^* T^*}{p^*} \\right) = \\frac{{\\rho^{*}}' T^*}{p^*} + \\frac{\\rho^* {T^{*}}' }{p^*} - \\frac{\\rho^* T^* {p^{*}}' }{p^* ^2}= 0$$\n\n$$\\Rightarrow \\quad \\frac{{\\rho^{*}}' }{\\rho^*} = \\frac{{p^{*}}' }{p^*} - \\frac{{T^{*}}' }{T^*}$$\n\nComo a parcela de gás começa em equilíbrio, nossa condição para convecção da parte b.(ii) se torna:\n\n$$\\rho_{gas}' < {\\rho^{*}}'$$\n\n[Este ponto pode ser atribuído se o aluno já escreveu isso na parte b.(ii)]\n\nUsando nosso resultado da parte b.(i):\n\n$$\\frac{\\rho_{gas}}{\\gamma p_{gas}'} < {\\rho^{*}}'$$\n\n$$\\Rightarrow \\quad \\frac{\\rho_{gas}}{\\gamma p_{gas}} \\frac{p_{gas}'}{p_{gas}} < \\rho^* \\left( \\frac{{p^{*}}' }{p^*} - \\frac{{T^{*}}' }{T^*} \\right)$$\n\n(esta expressão pode ser rearranjada para obter a expressão que queremos)\n\nPodemos assumir que, à medida que a parcela sobe, ela se expande rapidamente o suficiente para permanecer em equilíbrio de pressão, então $p_{gas} \\approx p^*$. Além disso, $\\rho^* \\approx \\rho_{gas}$ é uma aproximação razoável. Portanto, a desigualdade desta pergunta pode ser reescrita na forma mais útil:\n\n$$\\frac{{p^{*}}' }{p^*} (1 - \\gamma^{-1}) < -\\frac{{T^{*}}' }{T^*}$$",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$\\frac{p_{gas}}{p^*} ' < \\gamma \\frac{\\rho^*}{\\rho_{gas}} \\left( \\frac{{p^{*}}' }{p^*} - \\frac{{T^{*}}' }{T^*} \\right)$"
+        },
+        {
+          "letra": "B",
+          "texto": "$\\frac{p_{gas}' }{p_{gas}} < \\gamma \\frac{\\rho^*}{\\rho_{gas}} \\left( \\frac{{p^{*}}' }{p^*} - \\frac{{T^{*}}' }{T^*} \\right)$"
+        },
+        {
+          "letra": "C",
+          "texto": "$\\frac{p_{gas}' }{p_{gas}} < \\gamma \\frac{\\rho^*}{\\rho_{gas}} \\left( \\frac{{p^{*}}' }{p^*} - \\frac{{T^{*}}' }{T^*} \\right)$"
+        },
+        {
+          "letra": "D",
+          "texto": "$\\frac{p_{gas}' }{p_{gas}} < \\gamma \\frac{\\rho^*}{\\rho_{gas}} \\left( \\frac{{p^{*}}' }{p^*} - \\frac{{T^{*}}' }{T^*} \\right)$"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "A condição de convecção é derivada a partir da lei dos gases ideais e equilíbrio térmico.",
+        "O uso do gradiente de pressão e densidade para expressar a estabilidade térmica."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos relacionar os gradientes de pressão, densidade e temperatura no interior da estrela usando a lei dos gases ideais. A partir da equação $\\frac{pV}{T}= constante$, rearranjando para obter $\\frac{\\rho^* T^*}{p^*}= constante$.\n\nCalculamos o gradiente de pressão, densidade e temperatura em função do raio $r$:\n\n$$\\frac{d}{dr} \\left( \\frac{\\rho^* T^*}{p^*} \\right) = 0$$\n\nIsso nos dá a relação:\n\n$$\\frac{{\\rho^{*}}' }{\\rho^*} = \\frac{{p^{*}}' }{p^*} - \\frac{{T^{*}}' }{T^*}$$\n\nComo a parcela de gás começa em equilíbrio, a condição para convecção é $\\rho_{gas}' < {\\rho^{*}}'$. Usando o resultado da parte b.(i), substituímos na desigualdade:\n\n$$\\frac{\\rho_{gas}}{\\gamma p_{gas}'} < \\rho^*$$\n\nReorganizando para obter a expressão desejada, temos:\n\n$$\\frac{p_{gas}' }{p_{gas}} < \\gamma \\frac{\\rho^*}{\\rho_{gas}} \\left( \\frac{{p^{*}}' }{p^*} - \\frac{{T^{*}}' }{T^*} \\right)$$\n\nA aproximação $p_{gas} \\approx p^*$ e $\\rho^* \\approx \\rho_{gas}$ simplifica a desigualdade para:\n\n$$\\frac{{p^{*}}' }{p^*} (1 - \\gamma^{-1}) < -\\frac{{T^{*}}' }{T^*}$$\n\nPortanto, a resposta correta é **B**.",
+      "ferramentas": [
+        "Lei dos gases ideais",
+        "Análise de gradientes em estrelas"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BAAO-2024-BAAOR220-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "e. Derive an expression for the rate at which energy is dissipated due to shear stresses in the tachocline, in terms of ℎ, 𝜇, 𝑅 and Δ where 𝑅 is the outer radius of the radiative zone and Δ is the difference between the angular velocity of the convective zone at the equator and at the poles. Hence evaluate this energy loss (to 1 s.f. in W) given ℎ= 0.03 𝑅⊙, 𝜇= 3 cm2 s−1, 𝑅= 0.7 𝑅⊙ and Δ = 1 × 10−6 rad s−1.\n\nSince the fictitious forces are entirely radial, they can be ignored for the purposes of this question.\n\nTo further simplify matters, we can parametrise the problem in terms of 𝜃= 𝜑−𝜋⁄4 where 𝜑 is latitude, so that the relative velocity 𝑢 is zero when 𝜃 is zero. Let Ω(𝜃) be the angular velocity of the convective zone and 𝑢(𝑟, 𝜃) be the speed of rotation of the tachocline where 𝑟 is the distance from the centre of the sun.\n\n(We will use partial differentiation here rather than implicit differentiation for simplicity, but this does not change the final answer compared to if done more rigorously)\n\nFrom the first two bullet points given\n\nΩ(𝜃) $= \\frac{\\theta}{\\pi/2}$ Δ $= \\frac{2\\theta}{\\pi}\\Delta$\n\nFrom the third and fourth bullet points given\n\nu(r, θ) = Ω(θ)r - $R \\frac{h r}{r}= \\frac{2\\theta r (r-R)}{\\pi h} \\Delta$\n\nHence, using the relation given in the fifth bullet point\n\n$\\tau$(r, θ) $= \\mu \\frac{\\partial u}{\\partial r} = \\frac{2\\theta}{\\pi h \\mu \\Delta}(2r - R)$\n\nThe power dissipated across a volume element of area dA and height dr is given by P= force × (relative) speed ∴$dP= \\tau dA \\times \\frac{\\partial u}{\\partial r}$ dr\n\nThe area element is\n\ndA = $2\\pi(r cos \\phi) \\times r d\\theta = 2\\pi r cos(\\theta + \\pi/4) r d\\theta$\n\nHence our expression becomes\n\n$dP= \\frac{2\\theta}{\\pi h \\mu \\Delta}(2r - R) \\times 2\\pi r cos(\\theta + \\pi/4) r d\\theta \\times \\frac{2\\theta}{\\pi h \\Delta}(2r - R)$ dr\n\n$= \\frac{8}{\\pi h^2 \\mu \\Delta^2} \\theta^2$ cos $(\\theta + \\pi/4) d\\theta r^2(2r-R)$^2 dr\n\nFor the total power we need to integrate over both θ and r\n\nP = \\iint dP = 2 \\int_{$-\\pi/4$}^{$\\pi/4$} dP $d\\theta \\times$ \\int_{R}^{R+h} dP dr\n\n$= \\frac{8}{\\pi h^2 \\mu \\Delta^2}$ [2 \\int_{$-\\pi/4$}^{$\\pi/4$} $\\theta^2$ cos $(\\theta + \\pi/4) d\\theta \\times$ \\int_{R}^{R+h} r^2(2r-R)^2 dr]\n\nEvaluating the first integral using the provided integration result (note: these limits mean it is just for one hemisphere, corresponding to latitudes from φ= 0 to φ$= \\pi/2$, hence the factor of 2 above)\n\n\\int_{$-\\pi/4$}^{$\\pi/4$} $\\theta^2$ cos $(\\theta + \\pi/4) d\\theta = (\\pi/4)^2 sin(\\pi/2) + 2 (\\pi/4$) cos 0 - 2 $sin(\\pi/2) = \\frac{\\pi^2}{16} + \\frac{\\pi}{2} - 2$\n\nEvaluating the second integral\n\n\\int_{R}^{R+h} r^2(2r-R)^2 dr = \\int_{R}^{R+h} (4r^4 - 4R r^3 + R^2 r^2) dr\n\n= $[\\frac{4}{5} r^5 - R r^4 + \\frac{1}{3} R^2 r^3$]_R^{R+h}\n\n$= \\frac{4}{5}(R+h)^5 - R(R+h)^4 + \\frac{1}{3} R^2 (R+h)^3 - \\frac{4}{5} R^5 + R^5 - \\frac{1}{3} R^5$\n\nTaking out a common factor of R^5 and then expanding the brackets to get the first order terms only (since we know we only want the final result to 1 s.f. and h\\ll R)\n\n= R^5 $[\\frac{4}{5}(1 + \\frac{h}{R})^5 - (1 + \\frac{h}{R})^4 + \\frac{1}{3} (1 + \\frac{h}{R})^3 - \\frac{4}{5} + 1 - \\frac{1}{3}$]\n\n≈ R^5 $[\\frac{4}{5}(1 + 5 \\frac{h}{R}) - (1 + 4 \\frac{h}{R}) + \\frac{1}{3}(1 + 3 \\frac{h}{R}) - \\frac{4}{5} + 1 - \\frac{1}{3}$] = h R^4\n\nPutting this all together for the final expression (and given there are two hemispheres)\n\n$P= \\frac{8}{\\pi h^2 \\mu \\Delta^2} [2 \\times (\\frac{\\pi^2}{16} + \\frac{\\pi}{2} - 2) \\times h R^4$] $= \\frac{\\mu \\Delta^2 R^4}{\\pi h} (\\pi^2 + 8\\pi - 32)$\n\nSubstituting the given values\n\n$P= \\frac{3 \\times 10^{-4} \\times (1 \\times 10^{-6})^2 \\times (0.7 \\times 6.96 \\times 10^8)^4}{\\pi \\times 0.03 \\times (\\pi^2 + 8\\pi - 32)} = 7.736 \\times 10^{11} W \\sim 8 \\times 10^{11} W$\n\n(must be 1 s.f. for this mark)",
+      "dicas": [
+        "A tachocline é a zona intermediária entre a zona radiativa e convectiva do Sol, onde há diferenças de velocidade angular.",
+        "O cálculo envolve integração em duas dimensões (latitude e raio) para obter a potência total dissipada."
+      ],
+      "resolucao": "A questão é discursiva, mas o enunciado indica que deve ser resolvida como uma questão objetiva (com valores numéricos para substituição). No entanto, a descrição do PDF sugere que não há solução explícita no trecho. Portanto, desenvolvemos a resolução completa com base nas equações fornecidas.\n\n**Passo 1: Entendimento da questão**\n\nA questão pede derivar uma expressão para a taxa de dissipação de energia devido a tensões cortantes na tachocline (zona intermediária entre zona radiativa e convectiva do Sol) em termos das variáveis ℎ, 𝜇, R e Δ. Além disso, deve-se calcular numericamente essa energia com precisão de 1 casa decimal.\n\n**Passo 2: Definição das variáveis**\n\n- $R$: raio externo da zona radiativa (em unidades do Sol)\n\n- $\\Delta$: diferença entre a velocidade angular da zona convectiva no equador e nos polos\n\n- $h$: espessura da tachocline\n\n- $\\mu$: viscosidade dinâmica\n\n**Passo 3: Derivada da expressão analítica**\n\nA partir das relações fornecidas:\n\n1. $\\Omega(\\theta) = \\frac{2\\theta}{\\pi} \\Delta$ (velocidade angular da zona convectiva)\n\n2. $u(r, \\theta) = \\frac{2\\theta r (r - R)}{\\pi h} \\Delta$ (velocidade de rotação na tachocline)\n\n3. $\\tau(r, \\theta) = \\mu \\frac{\\partial u}{\\partial r}$ (tensão cortante)\n\n**Passo 4: Cálculo da potência dissipada por volume**\n\nA potência dissipada em um elemento de volume é dada por:\n\n$$dP = \\tau \\cdot dA \\cdot \\frac{\\partial u}{\\partial r} \\cdot dr$$\n\nSubstituindo os valores e integrando sobre $r$ (raio) e $\\theta$ (latitude), obtemos a expressão final para a potência total:\n\n$$P = \\frac{\\mu \\Delta^2 R^4}{\\pi h} (\\pi^2 + 8\\pi - 32)$$\n\n**Passo 5: Substituição numérica**\n\nCom os valores fornecidos ($h=0.03R_\\odot$, $\\mu=3 \\times 10^{-4}$, $R=0.7R_\\odot$ e $\\Delta=1 \\times 10^{-6}$ rad/s):\n\n$$P = \\frac{3 \\times 10^{-4} \\times (1 \\times 10^{-6})^2 \\times (0.7 \\times 6.96 \\times 10^8)^4}{\\pi \\times 0.03 \\times (\\pi^2 + 8\\pi - 32)} = 7.736 \\times 10^{11} W$$\n\n**Passo 6: Arredondamento para 1 casa decimal**\n\nA resposta final é $P \\approx 8 \\times 10^{11}$ W (com uma casa significativa, conforme solicitado).",
+      "ferramentas": [
+        "Integração numérica",
+        "Análise dimensional"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

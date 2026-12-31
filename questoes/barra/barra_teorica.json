@@ -1,0 +1,283 @@
+{
+  "questoes": [
+    {
+      "id": "BARRA-2020-BARRATEO-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2020,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_barrateo_q01_fig1.png",
+          "legenda": "Figura 1 (Página 15)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_barrateo_q01_fig2.png",
+          "legenda": "Figura 2 (Página 16)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_barrateo_q01_fig3.png",
+          "legenda": "Figura 3 (Página 16)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_barrateo_q01_fig4.png",
+          "legenda": "Figura 4 (Página 16)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_barrateo_q01_fig5.png",
+          "legenda": "Figura 5 (Página 17)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_barrateo_q01_fig6.png",
+          "legenda": "Figura 6 (Página 17)"
+        }
+      ],
+      "enunciado": "O gráfico abaixo traz a altura do Sol em função do azimute em uma determinada cidade, ao longo de um ano inteiro. Sabendo que as horas no gráfico correspondem ao Tempo Solar Verdadeiro do local, responda:\n\n(a) (5 pontos) Qual é a latitude geográfica desta cidade?\n\n(b) (3 pontos) Qual será a distância zenital do Sol às 14 horas do dia do Solstício de Verão?\n\n(c) (3 pontos) Qual será o azimute do Sol às 11 horas do dia do Solstício de Inverno?\n\n(d) (4 pontos) A que horas o Sol estará 45′ acima do Horizonte nos dias dos Equinócios?",
+      "dicas": [
+        "Lembre-se que a latitude geográfica pode ser determinada pela altura do Sol nos equinócios.",
+        "A distância zenital do Sol é calculada como 90° menos a altura do Sol."
+      ],
+      "resolucao": "Solução:\n\n(a) Nos dias dos Equinócios (representados pela curva azul claro), o Sol se encontra sobre o Equador Celeste. Pelo gráfico, vemos que ao meio-dia solar verdadeiro a altura do Sol neste dia é de h = 50°, de forma que esta é, também a altura do Equador Celeste para esta cidade. Sendo assim, sua latitude geográfica será ϕ = 90° - h. Como a passagem meridiana do Sol neste dia se deu ao Sul do Zênite, a cidade se encontra do Hemisfério Norte. Portanto, ϕ = 40° N.\n\n(b) Pelo gráfico, vemos que às 14 horas do dia do Solstício de Verão (representado pela curva vermelha) o Sol estará com altura h = 60°. Sua distância zenital será z = 90° - h. Portanto, z = 30°.\n\n(c) Pelo gráfico, vemos que às 11 horas do dia do Solstício de Inverno (representado pela curva azul escuro) o Sol estará a 15° a Leste. Portanto, A = -15°.\n\n(d) Pelo gráfico, vemos que nos dias dos Equinócios (representados pela curva azul claro), o Sol atinge h = 45° de altura às 10h 30min e às 13h 30min.",
+      "ferramentas": [
+        "Gráfico de altura do Sol em função do azimute",
+        "Relação entre latitude e altura do Sol nos equinócios",
+        "Cálculo da distância zenital do Sol"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BARRA-2020-BARRATEO-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2020,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_barrateo_q02_fig1.png",
+          "legenda": "Figura 1 (Página 17)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_barrateo_q02_fig2.png",
+          "legenda": "Figura 2 (Página 17)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_barrateo_q02_fig3.png",
+          "legenda": "Figura 3 (Página 18)"
+        }
+      ],
+      "enunciado": "O famoso astronauta Juvenas está em uma missão espacial muito importante para o avanço da humanidade. Seu amigo, Cabrito, influente engenheiro aeroespacial, pergunta qual o seu paradeiro. Juvenas, entretanto, não dá a resposta diretamente: apenas diz estar em um asteroide e que, quando em oposição com relação à Terra, a magnitude aparente do Sol medida por ele é $m_A = 24,85$ mag. Cabrito, inteligente como sempre, decide medir o tamanho angular do asteroide em oposição a fim de determinar exatamente de onde seu amigo enviou sua resposta. O valor obtido foi de $\\theta_A = 0,5302$. Com base na tabela abaixo, em qual asteroide o astronauta realizava sua missão?\n\nTabela 1: Tabela de Asteroides\n\nNome | Diâmetro Médio (km)\n\nVesta | 525\n\nHígia | 431\n\nInteramnia | 326\n\nEuphrosyne | 268\n\nThemis | 196\n\nDado: As órbitas são coplanares e todos os efeitos de extinção podem ser desprezados.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Vesta"
+        },
+        {
+          "letra": "B",
+          "texto": "Hígia"
+        },
+        {
+          "letra": "C",
+          "texto": "Interamnia"
+        },
+        {
+          "letra": "D",
+          "texto": "Euphrosyne"
+        },
+        {
+          "letra": "E",
+          "texto": "Themis"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Use a equação de Pogson para relacionar a magnitude aparente do Sol com a distância do asteroide.",
+        "Calcule o diâmetro do asteroide usando o tamanho angular e a distância média da Terra ao Sol (1 UA)."
+      ],
+      "resolucao": "Solução:\n\n(i) Esquematizando o problema:\n\n(ii) Fazendo uso da equação de Pogson, podemos escrever:\n\n$$m_T - m_Vega = -2,5\\log\\left(\\frac{L_T}{L_Vega}\\right)$$\n\n$$m_A - m_Vega = -2,5\\log\\left(\\frac{L_A}{L_Vega}\\right)$$\n\nSubtraindo a equação de baixo pela de cima, encontramos a expressão da distância entre Terra e o asteroide:\n\n$$d = \\sqrt[10]{10^{(m_A - m_T)/5}} - 1 \\quad \\text{(em UA)}$$\n\nSubstituindo os valores:\n\n$$d = \\sqrt[10]{10^{(24,85 - 26,72)/5}} - 1 = \\sqrt[10]{10^{-0,366}} - 1 = 1,366 \\, \\text{UA}$$\n\nDa figura, relacionamos a distância encontrada com o diâmetro médio do corpo celeste:\n\n$$D = d \\cdot \\theta = 1,366 \\cdot 1,496 \\cdot 10^8 \\cdot \\frac{0,5302}{206265} \\approx 525 \\, \\text{km}$$\n\nSegundo consta na tabela, esse asteroide corresponde a Vesta.",
+      "ferramentas": [
+        "Equação de Pogson",
+        "Relação entre diâmetro angular e diâmetro linear",
+        "Conversão de unidades (UA para km)"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "BARRA-2020-BARRATEO-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2020,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Determine a luminosidade, em watts, de uma galáxia com inclinação $i = 0^\\circ$, magnitude aparente $m = 18,2$ e cujo espectro está representado na figura abaixo. Desconsidere os efeitos relativísticos.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2020_barrateo_q03_fig1.png)",
+      "dicas": [
+        "Use a fórmula do redshift para calcular $z$ com $\\lambda_H\\alpha = 7200 \\text{ \\AA}$ e $\\lambda_0 = 6560 \\text{ \\AA}$",
+        "Aplicar a Lei de Hubble para obter a distância e calcular a magnitude absoluta"
+      ],
+      "resolucao": "A partir da imagem podemos ver que o comprimento de onda da linha espectral Hα é $\\lambda_H\\alpha \\approx 7200 \\text{ \\AA}$ (qualquer valor maior que 7199 \\AA e menor do que 7300 \\AA foi considerado correto).\n\nCom essa informação em mãos e usando $\\lambda_H\\alpha^0 = 6560 \\text{ \\AA}$, podemos usar a fórmula do redshift para calcular $z$:\n\n$$z = \\frac{\\lambda - \\lambda_0}{\\lambda_0} = \\frac{7200 - 6560}{6560} \\approx 0,097561$$\n\nSubstituindo $z$ na equação $z = \\frac{v}{c}$, obtemos:\n\n$$v = z \\cdot c = 0,097561 \\cdot 3 \\times 10^8 \\text{ m/s} \\approx 29268 \\text{ km/s}$$\n\nSabendo disso, podemos substituir a velocidade na Lei de Hubble e obter a distância:\n\n$$D = \\frac{v}{H_0} = \\frac{29268 \\text{ km/s}}{70 \\text{ km/s/Mpc}} \\approx 418 \\text{ Mpc}$$\n\nAgora resta apenas calcular a magnitude absoluta pelo módulo da distância e com isso calcular a luminosidade:\n\n$$m - M = 5 \\log D - 5 \\implies M = m - 5 \\log D + 5 = 18,2 - 5 \\log (418 \\times 10^6) + 5 \\approx -19,9758$$\n\nUtilizando a relação $M - M_{\\odot} = -2,5 \\log \\left( \\frac{L}{L_{\\odot}} \\right)$, temos:\n\n$$-19,9758 - 4,83 = -2,5 \\log \\left( \\frac{L}{3,83 \\times 10^{26}} \\right) \\implies L \\approx 3,12 \\times 10^{36} \\text{ W}$$",
+      "ferramentas": [
+        "Redshift e Lei de Hubble",
+        "Magnitude aparente e absoluta",
+        "Relação entre luminosidade e magnitude"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular o redshift $z$",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Aplicar a Lei de Hubble para obter a distância",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular a magnitude absoluta",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular a luminosidade",
+          "peso": 40
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia"
+    },
+    {
+      "id": "BARRA-2020-BARRATEO-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_barrateo_q04_fig1.png",
+          "legenda": "Figura 1 (Página 20)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_barrateo_q04_fig2.png",
+          "legenda": "Figura 2 (Página 21)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_barrateo_q04_fig3.png",
+          "legenda": "Figura 3 (Página 22)"
+        }
+      ],
+      "enunciado": "A figura abaixo é a primeira imagem direta de um exoplaneta, feita em 2004 pelo Very Large Telescope (VLT). Trata-se do planeta 2M1207b, cinco vezes mais massivo que Júpiter e que descreve uma órbita aproximadamente circular de raio $r = 55 \\, \\text{UA}$ ao redor da estrela 2M1207, cuja massa é $M = 0, 025 \\, M_\\text{d}$. A foto foi construída a partir de observações na banda de infravermelho próximo (comprimento de onda $\\lambda = 3, 8 \\, \\mu\\text{m}$). Considerando uma revolução do planeta em torno da estrela, calcule a duração total, em anos, do período de tempo em que o VLT não conseguiria resolver angularmente a separação entre 2M1207b e 2M1207, mantendo sempre as condições de observações descritas acima.",
+      "dicas": [
+        "Use o critério de Rayleigh para determinar a separação angular mínima que o VLT consegue resolver.",
+        "Relacione a distância projetada entre os objetos com o raio orbital do planeta e o ângulo de visada."
+      ],
+      "resolucao": "Primeiramente, usa-se o critério de Rayleigh para determinar a separação angular mínima que o VLT consegue resolver:\n\n$$\\theta_{\\text{min}} = 1, 22 \\frac{\\lambda}{D}$$\n\n\\nA distância angular entre 2M1207 e o planeta, quando vistos pelo VLT, é dada por:\n\n$$\\theta = \\frac{\\ell}{d}$$\n\n\\nsendo o caso limite:\n\n$$\\theta_{\\text{min}} = \\frac{\\ell_{\\text{max}}}{d} = 1, 22 \\frac{\\lambda}{D} \\quad \\Rightarrow \\quad \\ell_{\\text{max}} = 1, 22 \\frac{\\lambda d}{D}$$\n\n\\nDado que a linha de visada do VLT está contida no plano orbital ($i = 90^\\circ$), esquematiza-se que quando o planeta percorre as regiões da órbita destacadas em vermelho, $\\ell < \\ell_{\\text{max}}$ e o telescópio não é capaz de resolver angularmente o par. Sendo assim, ao percorrer $4\\alpha$, o planeta não é detectado nas condições de observações dadas.\n\n\\nA distância entre quaisquer pontos $X$ e $X_1$ da imagem é $r = 55 \\, \\text{UA}$, igual à soma dos raios das órbitas individuais ($r_1 + r_2$). Logo, tomando a semirreta $AA_1$ como base, calcula-se a distância projetada entre os objetos, quando vistos pelo VLT:\n\n$$\\ell_{\\text{max}} = (r_1 + r_2) \\sin \\alpha = r \\sin \\alpha$$\n\n\\nRelacionando-se o arco $\\alpha$ com o período da órbita:\n\n$$\\frac{4\\alpha}{\\Delta t} = \\frac{2\\pi}{T} \\quad \\Rightarrow \\quad \\Delta t = \\frac{2\\alpha T}{\\pi}$$\n\n\\nSubstituindo-se as expressões encontradas anteriormente, $\\ell_{\\text{max}} = 1, 22 \\frac{\\lambda d}{D}$ e $\\ell_{\\text{max}} = r \\sin \\alpha$, obtemos:\n\n$$\\sin \\alpha = \\frac{1, 22 \\lambda d}{r D}$$\n\n\\nO período pode ser obtido da Terceira Lei de Kepler, para as massas em unidades de $M_\\text{d}$, $r$ em $\\text{UA}$ e $T$ em anos:\n\n$$T^2 = \\frac{r^3}{M_\\text{E} + M_\\text{P}} \\quad \\Rightarrow \\quad T = \\sqrt{\\frac{r^3}{M_\\text{E} + M_\\text{P}}}$$\n\n\\nSubstituindo os valores:\n\n$$T = \\sqrt{\\frac{55^3}{0, 025 + 5 \\times 9, 5 \\times 10^{-4}}} = \\sqrt{\\frac{166375}{0, 025 + 0, 00475}} = \\sqrt{\\frac{166375}{0, 02975}} \\approx 2364, 8 \\, \\text{anos}$$\n\n\\nRetomando-se a expressão de $\\Delta t$:\n\n$$\\Delta t = \\frac{2 \\times 2364, 8}{\\pi} \\arcsin \\left( \\frac{1, 22 \\times 3, 8 \\times 10^{-6} \\times 70, 5 \\times 206265}{55 \\times 8, 2} \\right) \\approx 226 \\, \\text{anos}$$",
+      "ferramentas": [
+        "Terceira Lei de Kepler",
+        "Critério de Rayleigh",
+        "Relações trigonométricas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "BARRA-2020-BARRATEO-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2020,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_barrateo_q05_fig1.png",
+          "legenda": "Figura 1 (Página 22)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_barrateo_q05_fig2.png",
+          "legenda": "Figura 2 (Página 23)"
+        }
+      ],
+      "enunciado": "Em uma certa noite, Gigirotto, ao estudar melhor o movimento do satélite Gelecaio-42, percebe que este logo passará por seu meridiano local. Ela decide então descobrir a que distância, naquele momento, Gelecaio-42 estará do Kennedy Space Center, na Flórida (ϕ = 28° 31' 12\" N), onde ela está passando suas férias. Gigirotto sabe que o satélite se move em uma órbita circular de altura h = 420 km, e, ao analisar dados de um almanaque astronômico, descobre que, em uma certa noite, ele terá, em momentos diferentes, as mesmas coordenadas geocêntricas de 2 estrelas: Arcturus (α_A = 14h 15m 38s; δ_A = 19° 10' 19\"') e Markab (α_M = 23h 04m 46s; δ_M = 15° 12' 19\"'). Por coincidência, ela percebe que Gelecaio-42 passará pelo seu meridiano local exatamente quando estiver no ponto de sua órbita com maior declinação. Qual a distância que Gigirotto deverá encontrar, em km, no momento desse fenômeno?",
+      "dicas": [
+        "Calcule a declinação máxima do satélite usando as coordenadas geocêntricas das estrelas.",
+        "Use a fórmula da distância entre dois pontos na superfície terrestre com a altura do satélite."
+      ],
+      "resolucao": "Primeiramente, precisamos encontrar o ponto de maior declinação da trajetória. Como a partir desse ponto as declinações diminuem para os 2 lados, podemos inferir que o ângulo de vértice P é reto.\n\nUsamos então uma combinação de leis dos senos e cossenos para encontrar a máxima declinação do satélite:\n\n$$\\cos d = \\sin \\delta_A \\sin \\delta_M + \\cos \\delta_A \\cos \\delta_M \\cos \\Delta \\alpha$$\n\nd = 121° 48' 36\"\n\nDisso:\n\n$$\\frac{\\sin d}{\\sin \\Delta \\alpha} = \\frac{\\cos \\delta_M}{\\sin \\theta}$$\n\n$$\\theta = 57° 09' 07\"$$\n\nE:\n\n$$\\frac{\\cos \\delta_A}{\\sin 90^\\circ} = \\frac{\\cos \\delta_P}{\\sin \\theta}$$\n\n$$\\delta_P = 37° 29' 05\"$$\n\nAgora podemos encontrar a distância do objeto até Gigirotto. Temos a seguinte situação:\n\n$$d_{12} = \\sqrt{(R + h)^2 + R^2 - 2(R + h)R \\cos(\\delta_P - \\phi)}$$\n\nPortanto, $d_1 = 1100$ km.",
+      "ferramentas": [
+        "Leis dos senos e cossenos",
+        "Cálculo de distâncias na esfera celeste"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    }
+  ]
+}

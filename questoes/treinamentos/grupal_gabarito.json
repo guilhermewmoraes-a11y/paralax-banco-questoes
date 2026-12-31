@@ -1,0 +1,164 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2025-GRUPALGA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Brilha Brilha Estrelinha (50 pontos)\n\nSe a fusão nuclear do Sol parasse agora, quanto tempo demoraria para que percebêssemos? Para estimar\n\na resposta para essa instigante pergunta, precisamos assumir algumas hipóteses. Vamos considerar que\n\nmaior parte da energia gerada pelo Sol provém de reações que ocorrem próximo ao seu centro. Além\n\ndisso, acredita-se que na camada externa do Sol o transporte de energia seja dominado por convecção,\n\nenergético pode ser modelado a partir da caminhada aleatória de fótons de raios X. Ou seja, vamos\n\nconsiderar que os fótons sempre percorrem uma distância discreta d - seu livre caminho médio - entre\n\nduas interações, sendo que em cada uma delas eles são reemitidos em uma direção aleatória, repetindo\n\nesse processo enquanto está dentro da região limitada por Rlim.\n\n**(a)** Considerando o modelo descrito, em média, qual a ordem de grandeza da quantidade de passos que um fóton precisa dar para atingir a zona onde transporte convectivo é dominante (r ě Rlim)? Para esse calculo, considere que d = 1 mm.\n\n**(b)** Quanto anos, em média, um fóton leva para chegar na região limítrofe entre a zona de radiação e de convecção considerando o modelo em questão?\n\n**(c)** A zona de radiação solar está logo após o seu núcleo, onde reações em cadeia desen- cadeadas por colisões p-p, representando mais de 90% das interações primárias, são as principais responsáveis por manter o equilíbrio hidrostático da estrela. p ` p ÝÑ D ` e` ` νe ` γ Em média, qual a razão f = tνe / tγ entre o tempo que o neutrino tνe e o fóton tγ levam para atingir a zona limítrofe Rlim?\n\n**(d)** Considerando essa modelagem e que a estrela está estável, ou seja, sem mudanças em seu comportamento médio no núcleo, zona radiativa e convectiva, encontre a flutuação Γ = σn / xny em um sub-volume V na zona radiativa.\n\n**(e)** Faça um gráfico esboçando o comportamento das flutuações. Identifique o que ocorre no(s) caso(s) limite(s) e explique qualitativamente as consequência(s) desse(s) resultado(s).",
+      "dicas": [
+        "O modelo de caminhada aleatória é aplicado para estimar o tempo médio de transporte de energia na zona radiativa do Sol",
+        "A relação entre a quantidade de passos e o deslocamento médio é d = l√N, onde l é o livre caminho médio"
+      ],
+      "resolucao": "Solução:\n\n(a) Tome um passo aleatório $\\vec{l}_i$, cujo módulo é $l = 1$ mm. Então, após $N$ passos aleatórios, $\\vec{r}_N = \\sum_{i=1}^N \\vec{l}_i$\n\nPor simetria, é fácil ver que a média da distribuição dos deslocamentos é zero.\n\nMas se não foi fácil, podemos esboçar uma demonstração geométrica. Perceba que para cada\n\nvetor deslocamento $\\vec{l}_i$ há um correspondente na direção oposta com a mesma probabilidade,\n\ndevido a simetria da esfera em poder trocar esses pontos. Então, nessa direção a média é nula,\n\nraciocínio que pode ser geometricamente expandido para todas as direções.\n\nAgora, se ainda não ficou satisfeito, vamos provar diretamente esse fato. Um deslocamento aleatório\n\npode ser escrito em termos das variáveis aleatórias azimutal $\\phi \\in [0,2\\pi)$ e polar $\\theta \\in [0, \\pi]$. $\\vec{l} = l \\begin{pmatrix} -\\sin \\theta \\cos \\phi \\\\ -\\sin \\theta \\sin \\phi \\\\ \\cos \\theta \\end{pmatrix}$\n\nTomando a média.\n\n$\\langle \\vec{l} \\rangle = l \\begin{pmatrix} -\\langle \\sin \\theta \\cos \\phi \\rangle \\\\ -\\langle \\sin \\theta \\sin \\phi \\rangle \\\\ \\langle \\cos \\theta \\rangle \\end{pmatrix}$\n\nEm uma esfera Então, verificando a média do módulo da distância após $N$ passos.\n\n$\\langle r^2 \\rangle = \\langle \\vec{r}_N \\cdot \\vec{r}_N \\rangle = \\sum_{i,j} \\langle \\vec{r}_i \\cdot \\vec{r}_j \\rangle$\n\nNote que a independência dos passos nos leva à:\n\n$\\langle \\vec{r}_j \\cdot \\vec{r}_i \\rangle = \\langle \\vec{r}_j \\rangle \\langle \\vec{r}_i \\rangle = 0$, $i \\neq j$\n\n$\\langle \\vec{r}_j \\cdot \\vec{r}_i \\rangle = l^2$, $i = j$\n\nLogo, obtemos o deslocamento médio quadrático e podemos finalizar a questão.\n\n$\\langle r^2 \\rangle = N l^2$\n\nSeja $d$ o deslocamento médio após $N$ passos, temos:\n\nd = $l \\sqrt{N}$\n\nCom os valores fornecidos para sair da zona de radiação, d = Rlim e l = 1 mm obtemos\n\nN = $2.5 \\times 10^{23}$ passos. Ou seja, a quantidade de passos é da ordem de $10^{23}$.\n\n(b) Com o modelo descrito, basta considerarmos o tempo para o fóton percorrer os passos do item\n\nanterior.\n\nt_γ = $N l / c$ = 26400 anos\n\n(c) Considerando a natureza praticamente não interagente do neutrino, podemos supor que ele\n\natravessa a região na velocidade da luz. Então,\n\nf = $R_{lim} / (c t_γ)$\n\n(d) Para resolver esse item, vamos escrever a distribuição do número de fótons em um sub-volume\n\ncom n partículas de um total de N em V0. Considerando todas as formas possíveis de juntar\n\nas n partículas em V, temos:\n\nP(n) = $\\binom{N}{n} p^n (1 - p)^{N-n}$\n\nOnde $p(1-p)^{N-m}$ representa a probabilidade de termos n fótons em V enquanto os N-n\n\nestão fora. Por sua vez, o fator binomial faz com que consideremos todas as formas possíveis\n\nde obter essa configuração.\n\nAgora resta calcularmos a média e o desvio padrão dessa distribuição.\n\n$\\langle n \\rangle =$$\\frac{V}{V_0} N$$$\\langle n^2 \\rangle = $N \\frac{V}{V_0} (1 - \\frac{V}{V_0}) + N^2 (\\frac{V}{V_0})$^2$Calculando a variância e por fim obtendo o resultado pretendido.$\\sigma_n^2 = \\langle n^2 \\rangle - \\langle n \\rangle^2 = $N \\frac{V}{V_0} (1 - \\frac{V}{V_0}) + N^2 (\\frac{V}{V_0})^2 - (\\frac{V}{V_0} N$)^2$$\\sigma_n = $\\sqrt{N \\frac{V}{V_0} (1 - \\frac{V}{V_0})}$\n\nEntão.\n\n$\\Gamma =$$\\frac{\\sigma_n}{\\langle n \\rangle} =$ $\\frac{\\sqrt{N \\frac{V}{V_0} (1 - \\frac{V}{V_0})}}{\\frac{V}{V_0} N}$\n\n= $\\frac{1}{\\sqrt{N}} \\frac{d}{(V_0 / V} - 1$\n\n(e) Segue abaixo o plote do comportamento das flutuações.\n\nFigura 1: Comportamento das flutuações em função do número de fótons no sub-espaço.\n\nPerceba, então, que quando temos virtualmente infinitas partículas, as flutuações cessam. Isso\n\ncaracteriza o Limite Termodinâmico, situação em que um sistema pode ser descrito unicamente\n\npor quantidades macroscópicas, sem necessidade de invocar sua natureza microscópica.\n\n![Figura 1 (Página 6)](/questoes/imagens/astronomia/treinamentos/trein_2025_grupalga_q01_fig1.png)$$",
+      "ferramentas": [
+        "Cálculo estatístico para distribuição binomial",
+        "Análise da simetria em vetores aleatórios"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2025-GRUPALGA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. Beríliomarzio e suas aventuras interestelares (50 pontos)\n\nApós acordar de sua hibernação, Beríliomarzio começa a se lembrar de ter sonhado com uma longa viagem até Betelgeuse (642.5 anos-luz).\n\nInspirado, ele decide verificar se seria possível chegar lá em tempo suficiente para que ele ainda esteja vivo e possa aguardar pacientemente para fotografar seu colapso de perto. Para isso, ele pretende comparar quanto tempo de viagem gastaria com um foguete de ejeção de íons e com sua engenhoca movida por luminosidade. Para checar esses valores e os gastos de combustível, ele precisa realizar alguns cálculos, onde não serão considerados efeitos dissipativos e nem interações externas de qualquer natureza.\n\n(I) Foguete com propulsão iônica\n\nO foguete de propulsão iônica de Beríliomarzio possui massa total inicial m0 = 10^9 kg e ejeta matéria em uma taxa temporal constante $\\dot{m}$ = 5 × 10^-5 kg/s e com velocidade u = 200 m/s em relação ao centro de massa do sistema.\n\n(II) Engenhoca do Beríliomarzio\n\nA engenhoca do Beríliomarzio consiste em um foguete de massa inicial m0 acoplado na parte convexa de um espelho parabólico suficientemente grande. No foco espelho, acoplado ao sistema, está uma fonte de luminosidade constante L emitindo apenas em direção ao espelho.\n\n**(a)** (15 pontos) Com essas informações, determine a velocidade do foguete em função do tempo.\n\n**(b)** (10 pontos) Determine quanto tempo será necessário para que Beríliomarzio chegue em Betelgeuse usando esse foguete.\n\n**(c)** (20 pontos) Com essas informações, determine a velocidade da engenhoca do Beríliomarzio em relação a um referencial inercial em função do tempo próprio τ.\n\n**(d)** (5 pontos) Beríliomarzio não quer ter que usar cálculos muito difíceis em suas análises... então ele supõe que seu foguete se desloca com velocidade constante v = 0.97c rumo a Betelgeuse. Qual é o tempo de viagem registrado por Beríliomarzio em seu relógio?",
+      "dicas": [
+        "Use a equação do foguete para determinar a velocidade em função do tempo.",
+        "Para calcular o tempo de viagem, integre a velocidade e resolva para $t$ usando a distância até Betelgeuse."
+      ],
+      "resolucao": "Solução:\n\n(a) Para determinar a velocidade do foguete, vamos partir da segunda lei de Newton. Então,\n\n escrevendo a variação de momento do gás ejetado e do foguete após um pequeno intervalo de tempo δt.\n\n$\\delta p_{fog} = m(t) v(t + \\delta t) - m(t)v(t)$\n\n$\\delta p_{gas} = - u (m(t + \\delta t) - m(t))$\n\nA variação global de momento $\\delta p$ será:\n\n$\\delta p = \\delta p_{fog} + \\delta p_{gas}$\n\nCalculando a taxa média de variação de $\\delta p$ no pequeno intervalo $\\delta t$ e o fazendo tender a zero.\n\n$\\lim_{\\delta t \\to 0} \\frac{\\delta p}{\\delta t} = m(t) \\lim_{\\delta t \\to 0} \\left( \\frac{v(t + \\delta t) - v(t)}{\\delta t} \\right) - u \\lim_{\\delta t \\to 0} \\left( \\frac{m(t + \\delta t) - m(t)}{\\delta t} \\right)$\n\n$\\frac{dp}{dt} = m(t) \\frac{dv}{dt} - u \\frac{dm}{dt}$\n\nPor conservação, a massa perdida pelo foguete é integralmente composta pelo gás ejetado, i.e., $\\frac{dm}{dt} = - \\dot{m}$.\n\nSubstituindo na lei de Newton no referencial do centro de massa do sistema e considerando $x(t)$ a posição do foguete em relação a posição inicial $x(0) = 0$.\n\n$m(t)\\frac{dv}{dt} + u \\frac{dm}{dt} = m(t)\\frac{d^2 x}{dt^2}$\n\nCom as informações enunciadas, temos que $u = u_0$ e $m = m_0 - \\dot{m} t$, onde $\\dot{m} = \\frac{dm}{dt}$ é constante.\n\n$\\frac{dv}{dt} + \\frac{u \\dot{m}}{m_0 - \\dot{m} t} = 0$\n\n$\\frac{dv}{dt} = - \\frac{u \\dot{m}}{m_0 - \\dot{m} t}$\n\n$\\int_{0}^{t} \\frac{dv}{dt'} dt' = - \\int_{0}^{t} \\frac{u \\dot{m}}{m_0 - \\dot{m} t'} dt'$\n\n$v(t) - v(0) = u \\dot{m} \\ln\\left(1 - \\frac{\\dot{m} t}{m_0}\\right)$\n\nComo o foguete parte do repouso, $v(0) = 0$ e obtemos o resultado desejado.\n\n$v(t) = u \\dot{m} \\ln\\left(1 - \\frac{\\dot{m} t}{m_0}\\right)$\n\nEsse resultado é conhecido como Equação do Foguete ou Equação de Tsiolkovski.\n\n(b) Para obter o tempo de viagem, basta integrar a velocidade e resolver para o tempo necessário para percorrer a distância de Betelgeuse.\n\n$\\int_{0}^{t} \\frac{dv}{dt'} dt' = u \\dot{m} \\int_{0}^{t} \\ln\\left(1 - \\frac{\\dot{m} t'}{m_0}\\right) dt'$\n\n$x(t) - x(0) = - \\frac{u m_0}{\\dot{m}} \\left[ \\frac{\\dot{m} t}{m_0} \\ln\\left(1 - \\frac{\\dot{m} t}{m_0}\\right) - \\left( \\frac{\\dot{m} t}{m_0} \\ln\\left(1 - \\frac{\\dot{m} t}{m_0}\\right) - 1 \\right) + 1 \\right]$",
+      "ferramentas": [
+        "Equações diferenciais",
+        "Integração por partes"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2025-GRUPALGA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Dudu Engenharias (50 pontos)\n\nSugado de defender o espaço aéreo brasileiro, Dudu decide relaxar usando todas suas artimanhas para tentar descobrir a forma mais rápida de se deslocar entre dois pontos na superfície terrestre. Dentre as possibilidade, ele cogita um lançamento sobre a superfície e um túnel em linha reta ligando dois locais distintos.\n\nPara uma análise mais geral, Dudu escolhe dois pontos genéricos não semelhantes na superfície, com coordenadas geográficas $p\\phi_1,\\lambda_1q$ e $p\\phi_2,\\lambda_2q$. Não obstante, Dudu também está sugado de soluções numéricas computacionais e decide ir além considerando que a Terra é uma esfera homogênea sem atmosfera.\n\n**(a)** (5 pontos) Calcule o menor tempo de viagem possível entre $p\\phi_1,\\lambda_1q$ e $p\\phi_2,\\lambda_2q$ considerando o lançamento de um foguete na trajetória que melhor se adequa ao nosso problema.\n\n**(b)** (15 pontos) Determine o tempo de viagem entre $p\\phi_1,\\lambda_1q$ e $p\\phi_2,\\lambda_2q$ por um túnel subterrâneo que os ligue diretamente.\n\n**(c)** (30 pontos) Insatisfeito, Dudu tenta determinar a trajetória de menor caminho da forma mais simples possível. Para isso, ele decide não assumir nada sobre a forma da trajetória, apenas que ela minimiza o tempo de viagem. Determine a equação dessa trajetória em função das coordenadas geográficas $p\\phi_1,\\lambda_1q$ e $p\\phi_2,\\lambda_2q$.",
+      "dicas": [
+        "Use a lei das áreas para determinar o menor tempo de viagem.",
+        "Considere a trajetória circular na superfície terrestre como solução ótima."
+      ],
+      "resolucao": "Solução:\n\n(a) Pela lei das áreas, temos $\\Delta A = \\frac{1}{2} r^2 d\\theta$ e portanto $dA/dt = \\frac{1}{2} r^2 d\\theta/dt$. Logo, o menor tempo está associado à menor área. De imediato observamos que o mínimo ocorre em uma órbita rasante a superfície terrestre, i.e., circular de raio $R_d$.\n\n(b) Seja $O$ o centro da Terra, $P_1$ o ponto $p\\phi_1,\\lambda_1q$ e $P_2$ o ponto $p\\phi_2,\\lambda_2q$. A semi-reta $P_1-P_2$ determina a trajetória de uma massa $m$ viajando entre os dois pontos. Para determinar o tempo de viagem, vamos analisar um ponto $M$ qualquer na semi-reta $P_1-P_2$. Definimos o ângulo $\\theta$ como o ângulo entre a reta perpendicular a $P_1-P_2$ que passa pelo ponto $O$ e a semi-reta $O-M$, que possui comprimento $r$. Agora, vamos estudar o movimento causado pela força gravitacional das camadas internas com aceleração $\\ddot{x}$ na semi-reta $P_1-P_2$.\n\n$$-mgprq \\sin \\theta = m:\\ddot{x}$$\n\n$$-\\frac{4\\pi}{3} G r^3 \\sin \\theta = :\\ddot{x}$$\n\nEssa é a conhecida equação do oscilador.",
+      "ferramentas": [
+        "Lei das áreas para sistemas em rotação",
+        "Análise de movimento sob gravidade uniforme"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2025-GRUPALGA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. Interceptação Balística (50 pontos)\n\nUm satélite de defesa orbita a Terra no mesmo sentido de sua rotação, possuindo inclinação iS com periastro no zênite da capital de Eurasia pϕL,λLq. Por razões adversas, Oceania dispara um míssil intercontinental em direção à capital de Eurasia. Assim que o míssil foi detectado nos radares de Eurasia, uma resposta rápida foi necessária para evitar que uma catástrofe ocorresse.\n\nOs motivos dessas divergências são tão complexos quanto as tentativas de Oceania em avançar na direção nordeste, tentando invadir Eurasia.\n\n**(a)** (5 pontos) Faça um desenho esquemático indicando as órbitas do míssil e do satélite.\n\n**(b)** (10 pontos) Escreva as velocidades em ascensão reta ωα e declinação ωδ do míssil intercontinental em relação ao satélite. Deixe seu resultado em função dos parâmetros fornecidos, da velocidade de rotação terrestre Ωe das coordenadas equatoriais do satélite pδ,αqS e do míssil pδ,αqM.\n\n**(c)** (5 pontos) Determine a separação angular geocêntrica entre o satélite e o míssil em função do tempo e das variáveis do problema.\n\n**(d)** (20 pontos) Com intuito de evitar uma catástrofe, o satélite de defesa precisa interceptar o míssil antes de atingir seu alvo. Para isso, ele irá disparar um míssil de interceptação, capaz de desenvolver uma velocidade constante, contra o míssil intercontinental no momento de máxima aproximação com sua trajetória. Sendo assim, qual o ângulo do disparo em relação ao arco de circunferência da menor distância? Suponha que o míssil intercontinental já passou pela máxima aproximação das trajetórias.\n\n**(e)** (10 pontos) Após o impacto, suponha que os pedaços remanescentes comecem a se desfragmentar na atmosfera. Assumindo que eles são de formatos arbitrários, filtrados pelo diâmetro da circunferência que o circunscreve, podemos dizer que a fragmentação da partícula di´1 resulta em outra com diâmetro di “ fidi´1, onde fi assume uniformemente qualquer valor no intervalo r0,1s. Determine a distribuição do diâmetro dos fragmentos que irão atingir o solo após muitas fragmentações. Dica: lembre do Teorema Central do Limite, onde a soma de muitas variáveis aleatórias uniformes converge para uma distribuição gaussiana.",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    }
+  ]
+}

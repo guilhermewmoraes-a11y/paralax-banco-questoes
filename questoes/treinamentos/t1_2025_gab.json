@@ -1,0 +1,471 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2025-T12025GA-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "8. (Classe C2) Considere uma fonte de ondas gravitacionais com uma frequência bem definida $\\nu \\approx$ 200 Hz, localizada em $\\delta = -22^\\circ 28' 11.22\"$ e $\\alpha = 17h 03m 15s$. Seja P o ponto da Terra no qual a onda fez seu primeiro contato. Se o tempo sideral de Greenwich no momento da detecção é $T_{SG} = 14h 7m 57s$, determine as distâncias angulares $\\theta_L$ e $\\theta_W$ entre o ponto P e os observatórios de Louisiana e Washington, respectivamente.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$\\theta_L = 69^\\circ 35' 10.22\"$; $\\theta_W = 96^\\circ 48' 12.52\"$"
+        },
+        {
+          "letra": "B",
+          "texto": "$\\theta_L = 138^\\circ 51' 15.22\"$; $\\theta_W = 152^\\circ 26' 49.22\"$"
+        },
+        {
+          "letra": "C",
+          "texto": "$\\theta_L = 161^\\circ 32' 15.62\"$; $\\theta_W = 135^\\circ 11' 43.22\"$"
+        },
+        {
+          "letra": "D",
+          "texto": "$\\theta_L = 55^\\circ 29' 14.12\"$; $\\theta_W = 69^\\circ 43' 12.22\"$"
+        },
+        {
+          "letra": "E",
+          "texto": "$\\theta_L = 67^\\circ 41' 10.12\"$; $\\theta_W = 79^\\circ 29' 55.22\"$"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "Use a equação do tempo sideral local: $T_{SG} + \\lambda = T_{SL}$",
+        "O ângulo horário é zero no meridiano da fonte, então $\\lambda = \\alpha - T_{SG}$"
+      ],
+      "resolucao": "Lembrando da equação para o tempo sideral local e ângulo horário: $T_{SG} + \\lambda = T_{SL} = H + \\alpha$. Se estamos no meridiano que contem a direção da onda temos que seu ângulo horário $H = 0$, de modo que:\n\n$\\lambda = \\alpha - T_{SG} = (17h 03m 15s) - (14h 7m 57s) = 2h 55m 18s = 43^\\circ 49' 12\"$ L.\n\n\\nTambém temos que na direção do evento, a declinação corresponde à latitude: $\\delta = \\phi = -22^\\circ 28' 11.22\"$ S.\n\n\\nAssim, nosso ponto é $p-22^\\circ 28$' 11.22\" , $43^\\circ 49$' 12\" q.\n\n\\nAplicando a Lei dos Cossenos no triângulo formado por P, o observatório (L ou W) e o Pólo Norte:\n\n\\ncos$\\theta$ = cos$(90^\\circ - \\phi_P)$ cos$(90^\\circ - \\phi)$ + sen$(90^\\circ - \\phi_P)$ sen$(90^\\circ - \\phi)$ cos$(\\Delta\\lambda)$,\n\n\\nobtemos:\n\n$\\theta_L = 138^\\circ 51' 15.22\"$, $\\theta_W = 152^\\circ 26' 49.22\"$.",
+      "ferramentas": [
+        "Lei dos Cossenos na esfera celeste",
+        "Conversão de tempo sidereal para coordenadas astronômicas"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "TREIN-2025-T12025GA-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "9. (Classe C2) Considere agora uma nova fonte de sinal, com a mesma frequência, e cujo sinal atinge a Terra em P 1, formando ângulos θ₁_L = 23°12'56\"2 e θ₁_W = 82°47'13\"2. Encontre a diferença de fase ∆ϕ (em radianos) com a qual os observatórios detectam este sinal.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "∆ϕ = 1,71 rad"
+        },
+        {
+          "letra": "B",
+          "texto": "∆ϕ = 0,11 rad"
+        },
+        {
+          "letra": "C",
+          "texto": "∆ϕ = 2,36 rad"
+        },
+        {
+          "letra": "D",
+          "texto": "∆ϕ = 4,05 rad"
+        },
+        {
+          "letra": "E",
+          "texto": "∆ϕ = 3,41 rad"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "Use a fórmula para diferença de distância entre dois pontos na superfície terrestre: $\\Delta d = R(1 - \\cos\\theta_1) - R(1 - \\cos\\theta_2)$",
+        "A diferença de fase é calculada por $\\Delta \\phi = 2\\pi \\nu \\frac{\\Delta d}{c}$"
+      ],
+      "resolucao": "Para encontrar a diferença de fase, primeiro calculemos a diferença das distâncias percorridas pelas ondas até os observatórios. A distância entre dois pontos na superfície terrestre é dada por $d = R(1 - \\cos\\theta)$, onde $R$ é o raio da Terra e $\\theta$ é o ângulo em radianos.\n\nDado que $\\theta_L = 23^\\circ12'56\"2$ e $\\theta_W = 82^\\circ47'13\"2$, convertamos os ângulos para radianos:\n\n$$\\theta_L \\approx 0.4059 \\text{ rad}, \\quad \\theta_W \\approx 1.4436 \\text{ rad}$$\n\nA diferença de distância é então:\n\n$$d_W - d_L = R(1 - \\cos\\theta_W) - R(1 - \\cos\\theta_L) = R(\\cos\\theta_L - \\cos\\theta_W)$$\n\nSubstituindo os valores, obtemos $d_W - d_L \\approx 5.06 \\times 10^3$ km.\n\nA diferença de fase é calculada por:\n\n$$\\Delta \\phi = \\frac{2\\pi \\nu (d_W - d_L)}{c}$$\n\nComo $\\nu$ e $c$ são constantes, a diferença de fase resulta em $\\Delta \\phi = 2.36$ rad.\n\n![Figura 1 (Página 12)](/questoes/imagens/astronomia/treinamentos/trein_2025_t12025ga_q09_fig1.png)",
+      "ferramentas": [
+        "Conversão de ângulos para radianos",
+        "Fórmula da distância na superfície terrestre"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2025-T12025GA-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "10. (Classe C2) Determine a massa $M_N$ da estrela de nêutrons resultante.\n\n(a) $8,54 \\times 10^{29} \\text{ kg}$\n\n(b) $3,67 \\times 10^{30} \\text{ kg}$\n\n(c) $6,89 \\times 10^{30} \\text{ kg}$\n\n(d) $9,47 \\times 10^{30} \\text{ kg}$\n\n(e) $2,15 \\times 10^{31} \\text{ kg}$\n\n(f) $5,36 \\times 10^{31} \\text{ kg}$\n\n(g) $7,44 \\times 10^{31} \\text{ kg}$\n\n(h) n.d.a.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$8,54 \\times 10^{29} \\text{ kg}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$3,67 \\times 10^{30} \\text{ kg}$"
+        },
+        {
+          "letra": "C",
+          "texto": "$6,89 \\times 10^{30} \\text{ kg}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$9,47 \\times 10^{30} \\text{ kg}$"
+        },
+        {
+          "letra": "E",
+          "texto": "$2,15 \\times 10^{31} \\text{ kg}$"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "A estrela de nêutrons é formada por um núcleo de ferro-56 que se encontra em estado de equilíbrio sob pressão nuclear.",
+        "Use a relação entre massa, densidade e raio para expressar o raio do núcleo em termos da massa e densidade."
+      ],
+      "resolucao": "Sendo o núcleo um gás ideal, temos que a pressão em seu interior será dada por:\n\n$P = \\frac{\\rho c^2}{M_F} \\cdot \\frac{R T_c}{c}$\n\nEm que $M_F$ é a massa molar do Ferro-56, que vale 56 g/mol. Igualando à expressão fornecida no enunciado para a pressão nuclear:\n\n$\\frac{3 G M^2}{8 \\pi c^4} = \\frac{\\rho c^2}{M_F} \\cdot \\frac{R T_c}{c}$\n\nPor fim, podemos escrever $R_c$ em termos de $M_c$ e $\\rho_c$ lembrando da definição de densidade média $\\rho_c = \\frac{M_c}{\\frac{4}{3} \\pi R^3_c}$, considerando o núcleo esférico. Assim, após um pouco de álgebra:\n\n$M_c = \\left( \\frac{3}{4 \\pi} \\right)^2 \\cdot \\frac{8 \\pi}{3} \\cdot \\frac{(R T_c)}{G M_F} \\cdot \\rho_c^{-1/2}$\n\nNumericamente, temos:\n\n$M_N = \\left( \\frac{3}{4 \\pi} \\right)^2 \\cdot \\frac{8 \\pi}{3} \\cdot \\frac{(8.314 \\times 4 \\times 10^{11})}{6.67 \\times 10^{-11} \\times 56 \\times 10^{-3}} \\cdot (1 \\times 10^{11})^{-1/2} \\approx 3,67 \\times 10^{30} \\text{ kg}$",
+      "ferramentas": [
+        "Relação de pressão nuclear para estrela de nêutrons",
+        "Cálculo da densidade média do núcleo"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "TREIN-2025-T12025GA-Q11",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "11. (Classe C2) A energia luminosa emitida corresponde à qual fração da energia total liberada pela supernova, em porcentagem?\n\n(a) 0,01%\n\n(b) 0,02%\n\n(c) 0,04%\n\n(d) 0,06%\n\n(e) 0,08%\n\n(f) 0,1%\n\n(g) 0,2%\n\n(h) n.d.a.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,01%"
+        },
+        {
+          "letra": "B",
+          "texto": "0,02%"
+        },
+        {
+          "letra": "C",
+          "texto": "0,04%"
+        },
+        {
+          "letra": "D",
+          "texto": "0,06%"
+        },
+        {
+          "letra": "E",
+          "texto": "0,08%"
+        }
+      ],
+      "gabarito": "D",
+      "dicas": [
+        "Use a equação de Pogson para calcular a luminosidade da supernova.",
+        "Calcule a energia luminosa total emitida durante a explosão."
+      ],
+      "resolucao": "Primeiramente, encontremos a energia luminosa emitida pela explosão. Por meio da equação de Pogson, a mudança de magnitude de Betelgeuse durante a supernova é de\n\n$$\\Delta m = -2.5 \\log_{10} \\left( \\frac{F_{SN}}{F_\\star} \\right) = -2.5 \\log_{10} \\left( \\frac{L_{SN}}{L_\\star} \\right)$$\n\nIsolando $L_{SN}$, a luminosidade da supernova:\n\n$$L_{SN} = 10^{-\\Delta m / 2.5} \\cdot L_\\star$$\n\nMultiplicando pelo tempo de observação, obtemos a energia luminosa total ($E_L$) emitida durante a supernova:\n\n$$E_L = 10^{-\\Delta m / 2.5} \\cdot L_\\star \\cdot \\Delta t$$\n\nSendo Betelgeuse um corpo negro, sua luminosidade é facilmente obtida pela equação de Stefan-Boltzmann $L_\\star = 4\\pi R^2 \\sigma T_e^4$. Assim, substituindo os valores numéricos:\n\n$$E_L = 10^{-\\Delta m / 2.5} \\cdot 4\\pi (760 \\times 6.96 \\times 10^8)^2 \\cdot 5.67 \\times 10^{-8} \\cdot (3600)^4 \\cdot 100 \\cdot 86400 \\, J \\approx 3.172 \\times 10^{43} \\, J$$\n\nAgora, resta-nos encontrar a energia total liberada, que depende do raio da estrela de nêutrons $R_N$ dado e de sua massa $M_N$, que consideramos igual à massa do núcleo $M_c$, calculada na questão anterior. De acordo com a fórmula dada, a energia total liberada em J é de:\n\n$$E = \\frac{3}{5} \\cdot \\frac{G M_N^2}{R_N}$$\n\nSubstituindo os valores numéricos:\n\n$$E = \\frac{3}{5} \\cdot \\frac{(6.67 \\times 10^{-11}) \\cdot (3.638 \\times 10^{30})^2}{10^{10}} \\approx 5.297 \\times 10^{46} \\, J$$\n\nPor fim, a razão pedida é de:\n\n$$f = \\frac{E_L}{E} \\approx \\frac{3.172 \\times 10^{43}}{5.297 \\times 10^{46}} \\approx 6 \\times 10^{-4} = 0.06\\%$$",
+      "ferramentas": [
+        "Equação de Pogson",
+        "Lei de Stefan-Boltzmann"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "TREIN-2025-T12025GA-Q12",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "12. (Classe C2) Qual deve ser a altura $h_1$ para que, ao se pendurar no elástico, a gravidade efetiva sentida por Lucas seja igual à gravidade na Terra?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$\\frac{G M n \\cdot m}{2n G M' \\cdot m - k R^3}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$\\frac{G M p n \\cdot m}{R^2} - k \\cdot h_1$"
+        },
+        {
+          "letra": "C",
+          "texto": "$\\frac{G M (n-1) R^3}{2 n G M' \\cdot m}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$\\frac{G M (n-1) m R^3}{2 n G M' \\cdot m - k R^3}$"
+        },
+        {
+          "letra": "E",
+          "texto": "$\\frac{G M (n-1) m R^3}{n G M' \\cdot m - 2k R^3}$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "A gravidade efetiva é a força resultante após considerar o elástico.",
+        "Use a equação da gravidade na superfície terrestre como referência."
+      ],
+      "resolucao": "Solução: A força que Lucas sente é dada por:\n\n$F = \\frac{G (n M') m}{R^2} - k h_1$\n\n\\nA condição de contorno é que seja igual à força sentida na superfície da Terra, ou seja:\n\n$\\frac{G (n M') m}{R^2} - k h_1 = \\frac{GM' m}{R^2}$\n\n\\nResolvendo para $h_1$:\n\n$\\frac{G M' (n-1) m}{R^2} = k h_1$\n\n$h_1 = \\frac{G M' (n-1) m}{k R^2}$",
+      "ferramentas": [
+        "Gravidade na superfície terrestre",
+        "Força elástica"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2025-T12025GA-Q13",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "13. (Classe C2) Considere a altura mínima $h_2$ para que, ao ser impulsionado pelo elástico, ele alcance a velocidade de escape do planeta e nunca mais retorne. Determine a equação de segundo grau que fornece $h_2$ como raiz.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$k \\frac{h_2^2}{2} + \\frac{nGM}{R^2} h - \\frac{nGM}{R} = 0$"
+        },
+        {
+          "letra": "B",
+          "texto": "$k \\frac{h_2^2}{2} + \\frac{GM}{R^2} h - \\frac{nGM}{R} = 0$"
+        },
+        {
+          "letra": "C",
+          "texto": "$k \\frac{h_2^2}{2} + \\frac{nGm}{R^2} h - \\frac{nGM}{R} = 0$"
+        },
+        {
+          "letra": "D",
+          "texto": "$k \\frac{h_2^2}{2} + \\left(\\frac{nGM}{R^2} - \\frac{nGM}{R}\\right) h = 0$"
+        },
+        {
+          "letra": "E",
+          "texto": "$k \\frac{h_2^2}{2} + \\frac{nGMm}{R^2} h - \\frac{nGM}{R} = 0$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "A velocidade de escape é a velocidade mínima necessária para que um objeto deixe o campo gravitacional de um planeta sem retornar.",
+        "Use a equação da energia mecânica total (cinética + potencial) igualando à energia de escape."
+      ],
+      "resolucao": "Para que haja escape do planeta, a energia deve ser zero: $\\frac{k h_2^2}{2} - \\frac{G n M m}{R} = 0$. Rearranjando para a forma quadrática, obtemos $k \\frac{h_2^2}{2} + \\left(\\frac{nGMm}{R^2}\\right) h - \\frac{nGMm}{R} = 0$.",
+      "ferramentas": [
+        "Energia mecânica",
+        "Velocidade de escape"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2025-T12025GA-Q14",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "14. (Classe C2) O primeiro sistema planetário que nosso amiguinho encontrou foi um igual ao do nosso universo, ou seja, em que tanto o planeta quanto a estrela eram esferas. Ele resolveu nomear a estrela como M0m0, enquanto o planeta ele chamou-o de M0n0. Então, encontre a temperatura $T_n$ de M0n0 que possui emissividade $\\epsilon$, albedo $\\alpha$ e dista $r$ de M0m0, a qual possui raio $R_m$ e temperatura $T_m$. Considere que o planeta possui rotação rápida.\n\n(a) $T_n = \\frac{T_m^4 c R_m \\alpha}{4 r \\epsilon}$\n\n(b) $T_n = \\frac{T_m^4 c R_{m}^{3}(1 - \\alpha)}{4 r^3 \\epsilon}$\n\n(c) $T_n = \\frac{T_m^4 c R_{m}^{3} \\alpha}{4 r^3 \\epsilon}$\n\n(d) $T_n = \\frac{T_m^4 d R_m (1 - \\alpha)}{4 r (1 - \\epsilon)}$\n\n(e) $T_n = \\frac{T_m^4 d R_m^2 \\alpha}{4 r^2 (1 - \\epsilon)}$\n\n(f) $T_n = \\frac{T_m^4 c R_{m}^{3} \\alpha}{4 r^3 \\epsilon}$\n\n(g) $T_n = \\frac{T_m^4 c R_m^2 (1 - \\alpha)}{4 r^2 \\epsilon}$\n\n(h) $T_n = \\frac{T_m^4 d R_m^2 (1 - \\alpha)}{4 r^2 (1 - \\epsilon)}$",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$T_n = \\frac{T_m^4 c R_m \\alpha}{4 r \\epsilon}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$T_n = \\frac{T_m^4 c R_{m}^{3}(1 - \\alpha)}{4 r^3 \\epsilon}$"
+        },
+        {
+          "letra": "C",
+          "texto": "$T_n = \\frac{T_m^4 c R_{m}^{3} \\alpha}{4 r^3 \\epsilon}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$T_n = \\frac{T_m^4 d R_m (1 - \\alpha)}{4 r (1 - \\epsilon)}$"
+        },
+        {
+          "letra": "E",
+          "texto": "$T_n = \\frac{T_m^4 d R_m^2 \\alpha}{4 r^2 (1 - \\epsilon)}$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "O problema envolve a relação entre temperatura de um planeta e sua estrela, considerando emissividade e albedo.",
+        "Use o equilíbrio térmico: energia absorvida = energia emitida."
+      ],
+      "resolucao": "Solução: Para o primeiro caso, a propagação do fluxo estelar seria de forma esférica. Então, o fluxo que atinge M0n0 é representado pela expressão:\n\n$F = \\frac{4\\pi R_m^2 \\sigma T_m^4}{4\\pi r^2}$\n\nPortanto, a potência que realmente será absorvida é:\n\n$P_{abs} = \\frac{R_m^2 \\sigma T_m^4}{r^2} \\cdot \\pi R_n^2 (1 - \\alpha)$\n\nNo equilíbrio termodinâmico, a energia absorvida é igual a emitida. Por fim, a temperatura de M0n0 pode ser expressa por:\n\n$\\frac{R_m^2 \\sigma T_m^4}{r^2} \\cdot \\pi R_n^2 (1 - \\alpha) = 4\\pi R_n^2 \\sigma T_n^4 \\epsilon$\n\nResolvendo para $T_n$, obtemos:\n\n$T_n = \\frac{T_m^4 c R_m^2 (1 - \\alpha)}{4 r^2 \\epsilon}$",
+      "ferramentas": [
+        "Equação de equilíbrio térmico para planetas",
+        "Cálculo do fluxo estelar esférico"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "TREIN-2025-T12025GA-Q15",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Então, vagando por esse novo universo, Ualypinho encontrou um sistema interessante. Esse novo sistema planetário era formado por cilindros, ou seja, tanto a estrela quanto o planeta eram cilíndricos! Então, ele decidiu dar nome ao planeta e a estrela também, sendo a estrela chamada de J3ss3 Llum1 e o planeta, Sh0gun. Assim, encontre a temperatura $T_s$ de Sh0gun, sabendo que possui mesma emissividade $\\epsilon$ e albedo $\\alpha$ de M0n0, e dista $r$ de J3ss3 Llum1, que possui raio $R_j$ e temperatura $T_j$. Considere que Sh0gun possui rápida rotação (para evitar a formação de um disco de acreção) e que o fluxo se propaga radialmente da estrela para o planeta.\n\n**Dica:** A área superficial da estrela cilíndrica é $A = 2 \\pi R_j h_j$.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "(a) $T_s = T_j \\left( \\frac{R_j (1 - \\alpha)}{\\pi r \\epsilon} \\right)^{1/4}$"
+        },
+        {
+          "letra": "B",
+          "texto": "(b) $T_s = T_j \\left( \\frac{R_j (1 - \\alpha)}{2 \\pi r \\epsilon} \\right)^{1/4}$"
+        },
+        {
+          "letra": "C",
+          "texto": "(c) $T_s = T_j \\left( \\frac{R_j (1 - \\alpha)}{\\pi r \\epsilon} \\right)^{1/4}$"
+        },
+        {
+          "letra": "D",
+          "texto": "(d) $T_s = T_j \\left( \\frac{2 R_j (1 - \\alpha)}{\\pi r \\epsilon} \\right)^{1/4}$"
+        },
+        {
+          "letra": "E",
+          "texto": "(e) $T_s = T_j \\left( \\frac{R_j (1 - \\alpha)}{\\pi r \\epsilon} \\right)^{1/4}$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 1 (Página 18)](/questoes/imagens/astronomia/treinamentos/trein_2025_t12025ga_q15_fig1.png)\n\n![Figura 2 (Página 20)](/questoes/imagens/astronomia/treinamentos/trein_2025_t12025ga_q15_fig2.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "semGabarito": true
+    },
+    {
+      "id": "TREIN-2025-T12025GA-Q18",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2025_t12025ga_q18_fig1.png",
+          "legenda": "Figura 1 (Página 20)"
+        }
+      ],
+      "enunciado": "Determine qual é o menor parâmetro de impacto $b$ para o qual o asteroide passará raspão sem atingir o planeta.\n\nDica: Utilize as condições iniciais para determinar o valor das grandezas conservadas do problema.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$b = \\frac{2GM R}{v^2 + R^2}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$b = \\frac{v^2 R^2}{G M + R^2}$"
+        },
+        {
+          "letra": "C",
+          "texto": "$b = \\frac{b' G M}{v^2} + \\sqrt{R^2}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$b = \\frac{2G M}{v^2 + R}$"
+        },
+        {
+          "letra": "E",
+          "texto": "$b = \\frac{2 G M R}{v^2 + R^2}$"
+        }
+      ],
+      "gabarito": "E",
+      "dicas": [
+        "Utilize as condições iniciais para determinar o valor das grandezas conservadas do problema.",
+        "A maior aproximação do asteroide ocorre em seu perigeu quando sua velocidade $v_p$ é totalmente tangencial à Terra."
+      ],
+      "resolucao": "Assumindo o objeto suficientemente distante da Terra, sua energia e momento angular (em módulo) são:\n\n$$E = \\frac{mv^2}{2} + U_{\\text{pr8}} = \\frac{mv^2}{2}, \\quad L = \\vec{p} \\times \\vec{b} = mv b.$$\n\nA maior aproximação do asteroide ocorre em seu perigeu quando sua velocidade $v_p$ é totalmente tangencial à Terra. Para que não aconteça a colisão, precisamos impor que a distância deste ponto é $r_p = R$. Nesse caso, aplicando as leis de conservação:\n\n$$L = m v b = m v_p r_p \\Rightarrow v_p = \\frac{b}{R},\\quad E = \\frac{m v^2}{2} = \\frac{m v_p^2}{2} - \\frac{G M m}{r_p}\\Rightarrow \\frac{v^2}{2} = \\frac{b^2}{2 R^2} - \\frac{G M}{R}\\Rightarrow b = \\sqrt{\\frac{2 G M R}{v^2 + R^2}}.$$\n\nResposta: (E)",
+      "ferramentas": [
+        "Conservação de energia gravitacional",
+        "Conservação do momento angular"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "TREIN-2025-T12025GA-Q19",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Assuma que a excentricidade da órbita do asteroide seja $\\epsilon \\approx 1.4$, se movendo sobre o plano equatorial. Encontre as coordenadas de sua maior aproximação à Terra.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0° N, 135° 50' 15\" 2 O"
+        },
+        {
+          "letra": "B",
+          "texto": "0° N, 88° 53' 12\" 2 O"
+        },
+        {
+          "letra": "C",
+          "texto": "0° N, 179° 44' 14\" 2 O"
+        },
+        {
+          "letra": "D",
+          "texto": "0° N, 133° 17' 57\" 2 O"
+        },
+        {
+          "letra": "E",
+          "texto": "0° N, 135° 50' 15\" 2 L"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Considere que o asteroide venha do infinito, de modo que seu ângulo inicial em relação ao perigeu seja àquele em que $r \\to \\infty$.",
+        "Use a equação polar da hipérbole para encontrar a variação angular."
+      ],
+      "resolucao": "A equação polar da hipérbole é dada por: $r(\\theta) = \\frac{l}{1 + e \\cos{\\theta}}$. Como o asteroide começa muito distante, podemos tomar o ângulo inicial: $\\theta_i = -\\cos^{-1}(-1/\\epsilon) = -135^\\circ 50' 15\"$ (aproximadamente). O ângulo onde ocorre a máxima aproximação, aquele do perigeu, é justamente $\\theta_f = 0$. Nesse caso, a variação angular do asteroide é $\\Delta \\theta = 135^\\circ 50' 15\"$.\n\nEste movimento deve ser composto com a rotação da Terra. A rotação terrestre no período pode ser calculada em termos do dia sideral: $\\omega_S \\Delta t = 2653^\\circ 17' 57\"$, retirando múltiplos inteiros de $360^\\circ$: $\\Delta \\phi' = 133^\\circ 17' 57\"$. Assim, a variação angular total é: $\\Delta \\phi = \\Delta \\theta + \\Delta \\phi' = 268^\\circ 51' 08\"$.\n\nA coordenada de maior aproximação sobre o equador com longitude é: $\\lambda = \\lambda_{Abrãao de Moraes} + \\Delta \\phi = 315^\\circ 48' 15\"$ (O) ou $\\lambda = 44^\\circ 11' 03\"$ (L).",
+      "ferramentas": [
+        "Equação polar da hipérbole",
+        "Cálculo de variação angular"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true
+    }
+  ]
+}

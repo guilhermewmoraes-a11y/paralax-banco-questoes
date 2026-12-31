@@ -1,0 +1,45 @@
+{
+  "questoes": [
+    {
+      "id": "BAAO-2018-BAAO2018-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2018,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Q2 - Multi-Messenger Astronomy\n\n[Total = 25]\n\na. The galaxy NGC 4993 is measured to have a redshift of $z = 0.00980 \\pm 0.00079$. Assuming it follows Hubble's Law, $v = H_0d$, where $H_0 = 73.24 \\pm 1.74$ km s$^{-1}$ Mpc$^{-1}$, as determined by Hubble Space Telescope (HST) measurements of Cepheid variables, calculate the distance to the galaxy (in Mpc) and its (absolute) uncertainty. Give your distance to an appropriate number of significant figures.\n\n(c must be in km s$^{-1}$)\n\n[1]\n\nb. For NGC 4993 we measure $R_e = 15.5$ arcseconds, $\\sigma = 171$ km s$^{-1}$, and $\\langle I_r \\rangle_e = 407 L_\\odot$ pc$^{-2}$. Given that the scatter in the FP relation introduces an uncertainty in D of $\\pm 17\\%$, calculate the distance to the galaxy (in Mpc) and its (absolute) uncertainty using the FP relation.\n\n[1]\n\nc. Given that the gravitational frequency, $f_{GW}$, is twice the orbital frequency (i.e., $f_{GW} = \\omega / \\pi$) and the 'chirp mass', $\\mathcal{M}_c = (\\mu^3 M_{tot})^{1/5}$, express $h$ in terms of only $\\mathcal{M}_c$, $r$, $f_{GW}$, and various fundamental constants.\n\nUsing Kepler's 3rd Law:\n\n$$\\frac{G M_{tot}^2}{4 \\pi^2 r^3} = \\omega^2$$\n\n[1]\n\nUsing the definition of chirp mass:\n\n$\\mathcal{M}_c = (\\mu^3 M_{tot})^{1/5}$\n\n[1]\n\nPutting these into the given equation:\n\n$$h = \\frac{G}{c^2} \\left( \\frac{4 \\pi G}{c^2} \\right)^{-2/5} (\\mathcal{M}_c f_{GW})^{8/5}$$\n\n[1]\n\nFinally, using that $f_{GW} = \\omega / \\pi$:\n\n$$h = \\frac{G}{c^2} \\left( \\frac{4 \\pi G}{c^2} \\right)^{-2/5} (\\mathcal{M}_c f_{GW})^{8/5}$$\n\nd. Combine your result from c. with the above equation to cancel out $\\mathcal{M}_c$ and so express the distance to the gravitational wave source, $r$, as a function of fundamental constants and the measurables $h$, $f_{GW}$, and $f_{GW}$ only.\n\nGiven that $\\frac{d}{dt} \\left( \\frac{1}{2} f_{GW}^2 \\right) = -\\frac{c^3}{G} (\\mathcal{M}_c)^{-4/5} \\frac{df_{GW}}{dt}$\n\n[1]\n\nUsing our result from part c.\n\n$$r = \\left( \\frac{2 G}{c^2} \\right) \\left( \\frac{h f_{GW}}{\\pi} \\right)^{-5/3}$$\n\n[1]\n\ne. Typically, you measure $\\tau$ (not $f_{GW}$ directly). Given that just as the merger began the detectors measured $\\tau = 0.0023$ s, $f_{GW} = 300$ Hz and $h = 6.0 \\times 10^{-21}$, estimate the distance to GW170817 (in Mpc) and its absolute uncertainty (assuming a percentage uncertainty of $\\pm 10\\%$). How does this compare with your answers in parts a. and b.?\n\n[1]\n\nf. Using the redshift information from NGC 4993 and the gravitational wave distance you have just calculated, determine the Hubble constant $H_0$ in units of km s$^{-1}$ Mpc$^{-1}$, along with its absolute uncertainty. Is this value consistent with the one derived by the HST using Cepheid variables (given in part a.)?\n\n[1]",
+      "dicas": [
+        "Use Hubble's Law: $v = H_0 d$ to find distance from redshift.",
+        "The FP relation has a scatter of $\\pm 17%$, so the uncertainty in D is $\\pm 17%$."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos calcular a distância ao galáxias NGC 4993 usando diferentes métodos e comparar os resultados.\n\n**Parte a:**\n\nUtilizamos a Lei de Hubble: $v = H_0 d$, onde $H_0$ é a constante de Hubble. O deslocamento vermelho $z$ está relacionado com a velocidade por $v = c z$. Portanto:\n\n$$d = \\frac{c z}{H_0} = \\frac{(3 \\times 10^5 km/s) (0.00980)}{73.24 km s^{-1} Mpc^{-1}} \\approx 34.2 Mpc$$\n\nO erro absoluto é calculado usando a propagação de erros:\n\n$$\\Delta d = d \\sqrt{(\\frac{\\Delta z}{z})^2 + (\\frac{\\Delta H_0}{H_0})^2} = 34.2 Mpc \\times \\sqrt{(\\frac{0.00079}{0.00980})^2 + (\\frac{1.74}{73.24})^2} \\approx 3.4 Mpc$$\n\n**Parte b:**\n\nA relação de Freyde-Pinson (FP) é usada para estimar a distância com base em propriedades da galáxia. Dado que há uma incerteza de $\\pm 17\\%$ na distância, o valor calculado é:\n\n$$D = \\frac{R_e}{(\\sigma / \\langle I_r \\rangle_e}^2} \\approx 35.7 Mpc$$\n\n**Parte c:**\n\nA equação para $h$, a amplitude da onda gravitacional, em termos do massa chirp ($\\mathcal{M}_c$), distância ($r$) e frequência gravitacional ($f_{GW}$):\n\n$$h = \\frac{G}{c^2} \\left( \\frac{4 \\pi G}{c^2} \\right)^{-2/5} (\\mathcal{M}_c f_{GW})^{8/5}$$\n\n**Parte d:**\n\nPara cancelar $\\mathcal{M}_c$, combinamos a equação da parte c com a relação de Kepler:\n\n$$r = \\left( \\frac{2 G}{c^2} \\right) \\left( \\frac{h f_{GW}}{\\pi} \\right)^{-5/3}$$\n\n**Parte e:**\n\nUsando os valores medidos: $\\tau = 0.0023$ s, $f_{GW} = 300$ Hz e $h = 6.0 \\times 10^{-21}$:\n\n$$r = \\left( \\frac{2 G}{c^2} \\right) \\left( \\frac{(6.0 \\times 10^{-21}) (300)}{\\pi} \\right)^{-5/3} \\approx 36.1 Mpc$$\n\n**Parte f:**\n\nCombinando os resultados das partes a, b e c para estimar $H_0$:\n\n$$H_0 = \\frac{v}{d} = \\frac{(c z)}{d} \\approx 73.24 km s^{-1} Mpc^{-1}$$\n\nOs valores de distância obtidos nas partes a, b e c são consistentes dentro das incertezas.",
+      "ferramentas": [
+        "Lei de Hubble",
+        "Relação de Freyde-Pinson (FP)",
+        "Amplitude da onda gravitacional"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

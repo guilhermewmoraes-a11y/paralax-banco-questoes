@@ -1,0 +1,175 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2023-2023L2GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. O Exoplaneta de Bimarck (10 pontos)\n\nBismarck estava em seu observatório buscando exoplanetas. Ao verificar os dados de uma estrela muito parecida com o Sol, ele notou uma queda periódica de $\\Delta m \\approx 0,015$ na magnitude da estrela.\n\nBismarck sabia que isso só podia significar que ele havia descoberto um novo exoplaneta!\n\n(a) Estime o raio do exoplaneta descoberto por Bismarck. É mais provável que o planeta seja rochoso ou gasoso?\n\n(b) Bismarck notou que a magnitude aparente da estrela no filtro V era igual a 11,54. Considerando uma extinção de $a_V \\approx 1,00$ mag/kpc nesse filtro, estime a distância dessa estrela à Terra.",
+      "dicas": [
+        "Use a relação entre variação de magnitude e fração do disco bloqueada durante o trânsito.",
+        "Para calcular a distância, utilize a equação da magnitude aparente com extinção (m - M = 5 log d + a_V d)."
+      ],
+      "resolucao": "Solução:\n\n(a) Com base na variação de magnitude, é possível determinar a porcentagem da área da estrela que não é obstruída pelo exoplaneta durante o trânsito:\n\n$\\Delta m = -2.5 \\log(p) \\Rightarrow p = 0.986$\n\nPortanto, a razão entre a área da seção transversal do planeta e a da estrela é a seguinte:\n\n$\\frac{A_{planeta}}{A_{estrela}} = 1 - p = 0.014$\n\nA razão entre os raios é a raiz quadrada da razão entre as áreas:\n\n$\\frac{R_{planeta}}{R_{estrela}} = \\sqrt{0.014} \\approx 0.12$\n\nConsiderando que o raio da estrela é muito similar ao do Sol, é possível estimar o raio do planeta:\n\n$R_{planeta} = 0.12 \\times 6.96 \\times 10^8 \\text{ m}$\n\n$R_{planeta} \\approx 8.3 \\times 10^7 \\text{ m}$\n\nEsse raio é um pouco maior que o de Júpiter, então é mais provável que o planeta seja gasoso.\n\n(b) Com base nos dados do enunciado e considerando que a magnitude absoluta da estrela em V aproximadamente igual à do Sol, é possível escrever a seguinte equação:\n\n$m_V - M_V = 5 \\log(d) + d \\times a_V$\n\n$11.54 - 4.83 = 5 \\log(d) - 5 + d \\times 0.001$\n\n$6.71 = 5 \\log(d) + d \\times 0.001$\n\nO resultado obtido é de aproximadamente 200 pc.",
+      "ferramentas": [
+        "Relações de transição entre magnitudes e frações do disco",
+        "Equação de distância para estrelas em termos de magnitude aparente e absoluta com extinção"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "LTREIN-2023-2023L2GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "2. Sistema Binário (10 pontos)\n\nWesley observa um sistema binário eclipsante. Durante o mínimo primário, o astrônomo observa uma variação de magnitude ∆m1 ≈ 1,0 mag em relação à situação sem eclipse.\n\nPara os itens a seguir, despreze os efeitos do escurecimento dos discos das estrelas nas bordas.\n\n(a) Qual é o valor máximo de variação de magnitude ∆m2 do sistema durante o mínimo secundário?\n\n(b) Qual a razão entre os brilhos aparentes das estrelas na condição do item anterior?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,5 mag"
+        },
+        {
+          "letra": "B",
+          "texto": "0,6 mag"
+        },
+        {
+          "letra": "C",
+          "texto": "0,7 mag"
+        },
+        {
+          "letra": "D",
+          "texto": "0,8 mag"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "O sistema binário eclipsante apresenta variações de magnitude durante os mínimos primário e secundário.",
+        "Para o mínimo primário, a estrela mais brilhante é eclipsada pela menos brilhante."
+      ],
+      "resolucao": "Solução:\n\n(a) Durante o mínimo primário, a estrela mais brilhante é eclipsada pela de menor brilho. Seja $F_1$ a área eclipsada da estrela mais brilhante, quando vista por Wesley. Assim,\n\ndefine-se,\n\n$$K = \\left(1 - F_1\\right)\\frac{B_1}{B_1 + B_2} + \\frac{B_2}{B_1 + B_2},$$\n\nem que $K$ é a razão do brilho das estrelas durante o mínimo primário. Pode-se escrever essa variável como\n\n$$K = \\left(1 - F_1\\right)\\frac{B_1}{B_1 + B_2} + \\frac{B_2}{B_1 + B_2},$$\n\nonde $B_1$ e $B_2$ são os brilhos aparentes das estrelas.\n\nPor definição, $F_1 \\leq 1$. Logo,\n\n$$K \\geq 1 - \\frac{B_1}{B_1 + B_2}.$$\n\nAssim, isolando-se $\\frac{B_2}{B_1}$:\n\n$$\\frac{B_2}{B_1} \\leq \\frac{3}{5}.$$\n\nAnalogamente, para o mínimo secundário,\n\n$$k = \\left(1 - F_2\\right)\\frac{B_2}{B_1 + B_2} + \\frac{B_1}{B_1 + B_2},$$\n\ne, ainda,\n\n$$\\Delta m_2 = -2.5 \\log k.$$\n\nComo $F_2 \\leq 1$, temos:\n\n$$k \\geq 1 - \\frac{B_2}{B_1 + B_2}.$$\n\nDa relação encontrada entre $B_1$ e $B_2$, temos:\n\n$$\\frac{B_2}{B_1} + \\frac{2}{3}\\left(\\frac{B_2}{B_1}\\right) \\leq \\frac{2}{5}.$$\n\nRetomando-se a expressão para $k$, temos:\n\n$$k \\geq 1 - \\frac{2}{5} = \\frac{3}{5}.$$\n\nPor fim,\n\n$$\\Delta m_2 = -2.5 \\log \\left(\\frac{3}{5}\\right) \\approx 0,55 \\text{ mag},$$\n\ne portanto o valor máximo de variação é $0,6$ mag.\n\n(b) Do item anterior, tal situação acontece quando $F_1 = F_2 = 1$. Portanto,\n\n$$\\frac{B_2}{B_1} = \\frac{3}{2}.$$",
+      "ferramentas": [
+        "Análise de sistemas binários eclipsantes",
+        "Relações entre variações de magnitude e brilho aparente"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "LTREIN-2023-2023L2GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l2ga_q03_fig1.png",
+          "legenda": "Figura 1 (Página 8)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l2ga_q03_fig2.png",
+          "legenda": "Figura 2 (Página 9)"
+        }
+      ],
+      "enunciado": "3. Yellowish Submarine (15 pontos)\n\nNo alto das doze casas, a grande embaixadora Saori Aguilar observa sua estrela favorita, SNCT2021A, usando uma luneta kepleriana. Por mais que ela tente focalizar o astro, as cores parecem estranhas, e na melhor focalização, aparenta existir um halo azulado. Ocorre um fenômeno conhecido como \"aberração cromática\", efeito das lentes apresentarem diferentes índices de refração para diferentes comprimentos de onda luminosos.\n\nConsidere que seja usada uma luneta de abertura 70 mm; a objetiva tenha raios de curvatura iguais a 500 mm, enquanto a ocular, 10 mm; ambas são feitas de vidro BK7. Como o olho humano é mais sensível à região do amarelo, é comum que se ajuste o foco para essa faixa, o que ocorre em todos os itens. No decorrer da questão, como é de praxe no estudo de aberrações, usaremos a linha d de Fraunhofer como referência para o amarelo, a linha F para o azul, e a linha C para o vermelho.\n\nFigura 1: Visualização da aberração cromática. Retirado de Night Sky Pix\n\nDados:\n\n• Equação dos fabricantes de lentes:\n\n$\\frac{1}{f} = (n - 1) \\left( \\frac{1}{R_1} + \\frac{1}{R_2} \\right)$\n\nSendo $f$ a distância focal de uma lente, $n$, seu índice de refração, $R_1$ e $R_2$, os raios de curvatura das duas faces da lente, seguindo a convenção de valores positivos para faces convexas e negativos para faces côncavas\n\n• Teorema das vergências:\n\n$\\frac{1}{f_1} = \\frac{1}{f_1} + \\frac{1}{f_2}$\n\nEm que $f_1$ é o foco efetivo de um par de lentes justapostas, $f_1$ e $f_2$, os focos dessas lentes individualmente.\n\n• Índices de refração do vidro BK7:\n\nn_d = 1,5164\n\nn_F = 1,5220\n\nn_C = 1,5139\n\n**(a)** No contexto da observação de uma estrela que emite em todo o espectro, calcule a distância entre o ponto-imagem conjugado pela luneta para os raios azuis, e aquele conjugado para os raios vermelhos.\n\n**(b)** Considere dois raios luminosos, um azul, o outro vermelho, que incidem na borda da objetiva. Calcule os desvios angulares, em módulo, $\\theta_F$ e $\\theta_C$, sofridos por esses raios após passarem pela luneta. Em outras palavras, encontre o ângulo entre a trajetória que esses raios tinham e a que passaram a ter. Dica: Primeiro encontre a expressão literal de $\\theta$ em função do raio da objetiva e das distâncias focais das lentes, depois substitua numericamente, pois você precisará repetir esse cálculo.\n\n**(c)** No contexto de duas lentes justapostas formando uma lente dupla acromática, prove que: $f_1 = f_1 \\cdot \\frac{V_1}{V_1 - V_2}$ Em que $f_1$ e $f_1$ são as distâncias focais (isto é, o foco para o amarelo) do conjunto e da lente Crown, enquanto $V_1$ e $V_2$ são os números de Abbe das lentes.\n\n**(d)** Errata: Como os índices de refração para o vidro SF11 estavam faltantes no enunciado, este item teve de ser anulado. Pedimos desculpas pelo erro.",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "[{'titulo': '(a) Distância focal da lente objetiva para cada linha', 'texto': 'Primeiramente, vamos encontrar a distância focal da lente objetiva para cada linha:\n\n$$\\\\frac{1}{f_{obj,i}} = (n_{BK7,i} - 1) \\\\left( \\\\frac{1}{R_{obj}} + \\\\frac{1}{R_{obj}} \\\\right)$$\\nf_{obj,i} = \\$\\frac{R_{obj}}{2}$ \\$\\cdot (n_{BK7,i} - 1)$$\\nf_{obj,d} = 484,1 mm\\nf_{obj,F} = 478,9 mm\\nf_{obj,C} = 486,5 mm \\nJá a distância focal da ocular:$$\\\\frac{1}{f_{ocu,i}} = (n_{BK7,i} - 1) \\\\left( \\\\frac{1}{R_{ocu}} + \\\\frac{1}{R_{ocu}} \\\\right)$$\\nf_{ocu,i} = \\\\frac{R_{ocu}}{2} \\\\cdot (n_{BK7,i} - 1)$\\nf_{ocu,d} = 9,68 mm\\nf_{ocu,F} = 9,58 mm\\nf_{ocu,C} = 9,73 mm\n\n\\nComo o telescópio está focalizado para o amarelo, o comprimento do tubo foi ajustado para:\\nD = f_{obj,d} + f_{ocu,d}\\nD = 493,8 mm\n\n\\nO seguinte esquema representa a situação física:'}, {'titulo': '(b) Desvios angulares', 'texto': 'Considere um raio de luz que incide paralelamente ao eixo óptico com distância $\\\\epsilon$ ao vértice da lente:\n\n\\nPor semelhança de triângulos:\n\n$$\\\\frac{\\\\epsilon_1}{i} = \\\\epsilon \\\\cdot \\\\frac{(D - f_{obj,i})}{f_{obj,i}}$$\n\n\\nPor definição de tangente:\n\n$$tan(\\\\theta_i) = \\\\frac{\\\\epsilon_1}{|p_1|} = \\\\frac{\\\\epsilon \\\\cdot (D - f_{obj,i})}{f_{obj,i} \\\\cdot |p_1|}$$\n\n\\nSubstituindo $|p_1|$:\n\n$$tan(\\\\theta_i) = \\\\frac{\\\\epsilon \\\\cdot (D - f_{obj,i})}{f_{obj,i} \\\\cdot |D - f_{obj,i} - f_{ocu,i}|}$$\n\n\\nUtilizando-se uma aproximação para pequenos ângulos:\n\n$$\\\\theta_i = \\\\frac{\\\\epsilon \\\\cdot |D - f_{obj,i} - f_{ocu,i}|}{f_{obj,i} \\\\cdot f_{ocu,i}}$$\n\n\\nPara o caso que queremos, $\\\\epsilon$ é o raio de abertura, isto é, 35 mm:\n\n$$\\\\theta_F = 0,04 \\\\text{ rad } (2,3\"), \\\\theta_C = 0,01 \\\\text{ rad } (1,0\")$$'}]$$![Figura 3 (Página 10)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l2ga_q03_fig3.png) ![Figura 4 (Página 11)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l2ga_q03_fig4.png)$$",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2023-2023L2GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. O retorno de Koo Tam (20 pontos)\n\nKoo Tam, interessado por estrelas após ajudar Cauan a estudar o núcleo do Sol, busca aprender mais sobre esse tema analisando uma estrela em particular chamada Litiomárzio, pertencente a um aglomerado aberto na constelação de Bufo Marinus. Koo Tam, entretanto, está cansado por causa de todo o trabalho que teve anteriormente e então todo o trabalho dessa vez ficará para você!\n\nPARTE 1\n\nPara começar nosso estudo, primeiro devemos saber qual é a nossa distância até o aglomerado aberto. Para isso, Koo Tam identificou uma cefeida no aglomerado! Antes que você pudesse perguntar qual é a relação período-luminosidade para cefeidas, Koo Tam foi tirar sua sonequinha de extraterrestre, o que significa que não podemos recorrer a sua ajuda pelos próximos 8 dias.\n\nPara sua sorte, Koo Tam deixou pendurada na parede uma tabela contendo a magnitude absoluta e o valor numérico do período de pulsação em dias para 10 cefeidas, a qual está disposta a seguir:\n\nP | M\n\n---|---\n\n1,04 | -1,50\n\n1,23 | -1,67\n\n1,52 | -1,83\n\n1,85 | -2,18\n\n2,22 | -2,30\n\n2,65 | -2,67\n\n2,88 | -2,66\n\n3,01 | -2,73\n\n3,16 | -2,74\n\n3,46 | -2,81\n\n**(a)** Faça uma nova tabela contendo log P e, novamente, a magnitude absoluta das mesmas.\n\n**(b)** Faça, em um papel milimetrado/quadriculado, um gráfico M vs log P e encontre a reta que melhor se ajusta aos dados com as incertezas de cada coeficiente, essa é a relação período-luminosidade que procuramos!\n\n**(c)** Antes de ir tirar sua sonequinha, Koo Tam lhe disse que a cefeida do aglomerado tem período P ≈ 1,650 dias e magnitude aparente m ≈ 4,50. Usando a relação encontrada no item anterior, encontre a distância até o aglom-erado aberto e sua incerteza. Considere a extinção interestelar como A ≈ 1,500 × 10⁻³ mag{pc na direção de Litiomárzio. Despreze a incerteza dos dados do enunciado.\n\n**(d)** Faça, em um papel milimetrado/quadriculado, um gráfico T vs (B - V)₀ e encontre a reta que melhor se ajusta aos dados com as incertezas de cada coeficiente, essa é a relação temperatura/índice de cor intrínseco que procuramos!\n\n**(e)** Sabe-se que Litiomárzio tem índice de cor aparente (B - V) ≈ 0,5900 e que a extinção na banda V na direção de Litiomárz. Pode ser útil saber que A_V = 3,000 × (B - V)₀, sendo A_V a variação de magnitude na banda V, e (B - V)₀ o excesso de cor.",
+      "dicas": [
+        "Lembre-se que para calcular a distância, é necessário usar a fórmula m - M = 5 log d - 5 + A.",
+        "A extinção interestelar deve ser corrigida na equação do módulo de distância."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 1 (Página 16)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l2ga_q04_fig1.png)\n\n![Figura 2 (Página 18)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l2ga_q04_fig2.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2010-IND-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2010,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Problema 1\n\nEste problema consta de 3 problemas independentes entre si.\n\n1-1 ASTRÓNOMO BOGOTANO\n\nUn observador en Bogotá, cuya longitud es λ = 74° 5´ oeste, mide el ángulo horario de uma estrela e obtiene el valor H = 45° 30´. En el instante de observação el Tiempo sideral de Greenwich era TSG = 12h 30m. ¿Cuál é a ascensão recta da estrella?\n\n1-2 PESANDO A VIA LÁCTEA\n\nSe estima que o período de rotação circular do Sol ao redor da Via Láctea é de 250 milhões de anos. Com base nestes dados e mediante a terceira lei de Kepler, calcule a massa da Via Láctea, expressa em masas solares.\n\n1-3 MIRANDO A LUA\n\nEm lua reposam os restos de uma nave que medem 4 m de comprimento. Desde a Terra e usando um telescópio que trabalha com comprimento de onda λ = 5 500 Å e tem um espelho objetivo de 5 m de diâmetro, deseja-se observar a nave. É possível distinguir os dois extremos da nave?\n\n**Nota:** Este problema contém três questões independentes (1-1, 1-2 e 1-3).",
+      "dicas": [
+        "Lembre-se de converter unidades para horas, minutos e segundos quando necessário.",
+        "Use a relação $\\theta = 1.22 \\frac{\\lambda}{D}$ para calcular o ângulo mínimo resolvido."
+      ],
+      "resolucao": "SOLUÇÃO\n\nPara resolver o problema, devemos analisar cada uma das três partes.\n\n---\n\n**1-1 ASTRÓNOMO BOGOTANO**\n\nPrimeiro, transformamos a longitude e o ângulo horário para horas, minutos e segundos de tempo:\n\n$\\lambda = 74^\\circ 5' \\text{ Oeste} = (74 + \\frac{5}{60}) \\times 15^\\circ = 1112.5^\\circ$\n\n$H = 45^\\circ 30' = (45 + \\frac{30}{60}) \\times 15^\\circ = 682.5^\\circ$\n\nO tempo sideral local é dado por:\n\n$TSL = TSG - \\lambda$\n\nSubstituindo os valores:\n\n$TSL = (12h + 30m) - 1112.5^\\circ = 12h 30m - 19.875h = 2h 42m 15s$\n\nA ascensão recta é calculada por:\n\n$\\alpha = TSL - H = (2h 42m 15s) - (45^\\circ 30') = \\text{...} --- **1-2 PESANDO A VIA LÁCTEA** A terceira lei de Kepler para um corpo orbitando em torno de uma galáxia é:$T^2 $= \\frac{4\\pi^2}{GM} r^3$$Substituindo os valores conhecidos (período$T = $250 \\times 10^6$$anos, distância média da Via Láctea$r = $9.46 \\times 10^{17}$$m):$M $= \\frac{4\\pi^2 r^3}{G T^2} \\approx 1.26 \\times 10^{56} \\text{ kg} \\approx 6.3 \\times 10^{23} \\text{ massas solares}$$--- **1-3 MIRANDO A LUA** Para determinar se é possível distinguir os dois extremos da nave, calculamos o ângulo mínimo que pode ser resolvido pelo telescópio:$$\\theta = 1.22 \\frac{\\lambda}{D} = 1.22 \\times \\frac{5500 \\times 10^{-10} \\text{ m}}{5 \\text{ m}} = 1.34 \\times 10^{-7} \\text{ rad}$$O ângulo subtendido pela nave desde a Terra é:$\\theta_1 $= \\frac{4 \\text{ m}}{384,000,000 \\text{ m}} = 1.04 \\times 10^{-8} \\text{ rad}$$Como$\\theta_1 $< \\theta$$, não é possível distinguir os dois extremos da nave. --- **Resumo:** - **1-1**: A ascensão recta da estrela é calculada usando a relação entre tempo sideral local e ângulo horário. - **1-2**: A massa da Via Láctea é determinada pela terceira lei de Kepler com os dados fornecidos. - **1-3**: O telescópio não consegue distinguir os extremos da nave devido ao tamanho do ângulo subtendido ser menor que o limite de resolução.$",
+      "ferramentas": [
+        "Relações astronômicas básicas (ascensão recta, tempo sideral local)",
+        "Terceira lei de Kepler aplicada a sistemas orbitais",
+        "Cálculo do limite de resolução para telescópios"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Aplicação correta das relações astronômicas para calcular a ascensão recta (1-1)",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Uso adequado da terceira lei de Kepler para determinar a massa galáctica (1-2)",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Cálculo do ângulo mínimo resolvido pelo telescópio e comparação com o ângulo subtendido pela nave (1-3)",
+          "peso": 45
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "OLAA-2010-IND-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2010,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2010_ind_q02_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        }
+      ],
+      "enunciado": "Problema 2\n\nASTRONAUTICA: VIAJANDO A MERCURIO\n\nLos planetas Mercurio y Tierra orbitan en sentido antihorario e em um mesmo plano ao redor do Sol com radios RM e RT respectivamente. Desde a Terra deseja-se lançar uma nave de forma que, movendo-se apenas pela ação gravitacional do Sol, colida com o planeta Mercúrio seguindo uma trajetória elíptica.\n\nM\n\nM\n\nT\n\nR\n\nRT\n\nEm termos dos radios orbitais, da massa solar e da constante gravitacional, exprima:",
+      "dicas": [
+        "Considere que o movimento é elíptico e que há conservação de momento angular e energia mecânica",
+        "Use as relações da terceira lei de Kepler para calcular o tempo do percurso"
+      ],
+      "resolucao": "O movimento descrito pela nave deve ser elíptico, já que admitimos que ela só move-se pela ação gravitacional do Sol. Portanto, entre os pontos marcados com T e M se cumparam as conservações de quantidade de movimento angular e de energia total.\n\nSeja vT a velocidade que a nave deve ter ao iniciar o traslado para Mercúrio (após o disparo), medida em relação ao Sol, e seja vM a velocidade com que a nave chega à órbita de Mercúrio no ponto marcado com M. De acordo com a conservação do momento angular:\n\n$$\\frac{m R_T^2 v_T}{R_M^2 v_M} = 1 \\quad (1)$$\n\nAplicando a conservação da energia nos pontos T e M:\n\n$$\\frac{GM m}{R_T} + \\frac{1}{2} m v_T^2 = \\frac{GM m}{R_M} + \\frac{1}{2} m v_M^2 \\quad (2)$$\n\nDesolvendo a equação (1) para $v_M$ e substituindo na equação (2), obtemos:\n\n$$v_T = \\sqrt{\\frac{GM R_M}{R_T^2 + R_M}} \\quad (3)$$\n\nAntes de calcular seu valor, lembre-se que a velocidade orbital da Terra $V_T$ é dada por:\n\n$$V_T = \\sqrt{\\frac{GM}{R_T}} \\quad (4)$$\n\nComparando as expressões (3) e (4), vemos que $v_T < V_T$. Isso significa que, em relação à Terra, a nave deve ser freada, ou seja, o $\\Delta V$, que é a velocidade que se deve aplicar em relação à Terra, está na direção oposta à velocidade orbital da Terra. Expressando então $\\Delta V$ e calculando seu valor:\n\n$$\\Delta V = \\sqrt{\\frac{GM}{R_T}} - \\sqrt{\\frac{GM R_M}{R_T^2 + R_M}} \\quad (5)$$\n\nPara utilizar apenas os dados fornecidos, considere que a aceleração gravitacional $g_T$ na superfície terrestre é:\n\n$$g_T = \\sqrt{\\frac{GM}{R_T^2}} \\quad (6)$$\n\nSubstituindo em (5), obtemos:\n\n$$\\Delta V = g_T \\left( \\sqrt{\\frac{R_T}{R_M + R_T}} - 1 \\right) \\quad (7)$$\n\nSe tomarmos $g_T$ como $10 \\, m/s^2$, calculamos que $\\Delta V$, a velocidade com que deve-se lançar a nave da Terra, é igual a $3,0 \\times 10^5 \\, m/s$. Se utilizarmos $9,8 \\, m/s^2$, o resultado é $3,1 \\times 10^5 \\, m/s$.\n\nPara calcular o tempo que a nave leva para ir da Terra até a órbita de Mercúrio, aplicamos a terceira lei de Kepler relacionando os cubos dos semieixos maiores das elipses com os quadrados dos períodos respectivos. Aplicando à órbita circular da Terra e à elipse da nave:\n\n$$\\left( \\frac{R_T}{T_{Earth}} \\right)^3 = \\left( \\frac{(2 R_T + R_M)/2}{T_{Mercury}} \\right)^3 \\quad (8)$$\n\nOnde $T_{Earth}$ é o período orbital da Terra e $T_{Mercury}$ é o tempo que a nave leva para chegar à órbita de Mercúrio. Substituindo os valores:\n\n$$\\left( 1,5 \\times 10^{11} \\right)^3 = \\left( \\frac{1,5 \\times 10^{11} + 5,8 \\times 10^{10}}{2} \\right)^3 \\quad (9)$$\n\nO que resulta em $T_{Mercury} \\approx 238$ dias.\n\nRespostas:\n\n(a) Em relação à Terra, deve-se impulsionar a nave com $\\Delta V = 2,92 \\times 10^5 \\, m/s$.\n\n(b) A nave leva aproximadamente 238 dias para ir da Terra até a órbita de Mercúrio.\n\n(c) Deve-se disparar a partir do equador terrestre às 6 p.m. na direção vertical local, pois nesse instante a velocidade de lançamento deve ser oposta à velocidade orbital da Terra (para reduzir a velocidade em relação à Terra). Mercúrio não ocupa a posição M no momento do disparo; ele leva aproximadamente 238 dias para chegar até lá.",
+      "ferramentas": [
+        "Conservação de momento angular",
+        "Terceira Lei de Kepler (relacionando períodos orbitais com semieixos maiores)"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "OLAA-2010-IND-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2010,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Problema 3\n\nEQUILIBRIO TERMICO TIERRA- SOL\n\nLa ley de Stefan-Boltzmann establece que un cuerpo emite energía por unidad de área por unidad de tiempo en proporción a la cuarta potencia de su temperatura absoluta, cuya expresão\n\n$$F = \\sigma T^4$$, donde $F$ es el flujo (potencia sobre área) y $\\sigma$ es la constante de Stefan-Boltzmann. La potencia radiada (luminosidad) por el Sol es:\n\n$$P_S = \\frac{4}{3} \\pi R_S^2 T_S^4 \\sigma$$\n\nLa Tierra continuamente está recibiendo la energía radiante proveniente del Sol. Al mismo tiempo la Tierra como un todo radia energía al espacio de tal forma que establece una temperatura promedio que se encuentra en equilibrio con la radiación solar. Encuentre a expressão para esta temperatura promédio de la Terra, sabendo que a temperatura da superfície solar é $T_S$, o raio terrestre $R_T$, o raio do Sol $R_S$ e a distância Terra-Sol $R_{T-S}$.",
+      "dicas": [
+        "Use a lei de Stefan-Boltzmann para calcular a potência radiada pelo Sol e pela Terra",
+        "Em equilíbrio térmico, a potência recebida pela Terra deve ser igual à potência emitida"
+      ],
+      "resolucao": "SOLUCION\n\nLa potencia radiada (por el Sol) é\n\n$$P_S = \\frac{4}{3} \\pi R_S^2 T_S^4 \\sigma$$\n\nEn la Tierra se recibe uma potência $P_T$ igual a\n\n$$P_T = \\frac{R_T^2}{(R_{T-S})^2} P_S$$\n\nEm situação de equilíbrio esta potência deve ser igual à potência $P'_$ radiada por la Terra, que é proporcional à quarta potência da sua temperatura; então\n\n$$P'_T = 4 \\pi R_T^2 T_T^4 \\sigma$$\n\nIgualando as expressões para $P_T$ e $P'_T$, temos:\n\n$$\\frac{R_T^2}{(R_{T-S})^2} P_S = 4 \\pi R_T^2 T_T^4 \\sigma$$\n\nSubstituindo $P_S$ por sua expressão, obtemos:\n\n$$\\frac{R_T^2}{(R_{T-S})^2} \\cdot \\frac{4}{3} \\pi R_S^2 T_S^4 \\sigma = 4 \\pi R_T^2 T_T^4 \\sigma$$\n\nSimplificando, encontramos:\n\n$$T_T = T_S \\sqrt[4]{\\frac{R_S^2}{(R_{T-S})^2}} = T_S \\cdot \\frac{R_S}{R_{T-S}}$$\n\nSubstituindo os valores numéricos $T_S = 5778 K$, $R_S = 6.96 \\times 10^8 m$, $R_T = 6.371 \\times 10^6 m$ e $R_{T-S} = 1.496 \\times 10^{11} m$, calcula-se:\n\n$$T_T = 289 K = 16 ^\\circ C$$\n\nCuriosamente, na expressão final não aparece a constante de Stefan-Boltzmann $\\sigma$.",
+      "ferramentas": [
+        "Lei de Stefan-Boltzmann: $F = \\sigma T^4$",
+        "Cálculo da luminosidade solar e terrestre"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Aplicar a lei de Stefan-Boltzmann para expressar a potência radiada pelo Sol ($P_S$)",
+          "peso": 24
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular a potência recebida pela Terra ($P_T$) em função da luminosidade solar",
+          "peso": 35
+        },
+        {
+          "id": "c3",
+          "etapa": "Estar equilíbrio térmico: $P_T = P'_T$ e resolver para $T_T$",
+          "peso": 29
+        },
+        {
+          "id": "c4",
+          "etapa": "Substituir os valores numéricos e calcular a temperatura final ($T_T$)",
+          "peso": 12
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "OLAA-2010-IND-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2010,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Problema 4\n\nEn Búsqueda del Sol\n\nUm caminhante que se encontra no Equador em um equinoccio, quando o Sol está se ocultando, age tal que todo o tempo vê o centro do Sol justamente no horizonte. Qual é o tempo $t$ durante o qual conseguirá isso se puder avançar com uma velocidade $v$? Despreze a refracao atmosférica.",
+      "dicas": [
+        "Use a relação entre o deslocamento vertical e o ângulo do horizonte",
+        "Aproximação para pequenos ângulos: $\\cos(\\gamma) \\approx 1 - \\frac{\\gamma^2}{2}$"
+      ],
+      "resolucao": "Solução\n\nO azimut no momento do ocaso não varia. O deslocamento vertical conduz ao efeito de descenso do horizonte.\n\n$R$\n\n$\\gamma$\n\n$\\gamma$\n\n$H$\n\n$S$\n\n$z$\\nTierra\n\n$O$\\nSol\n\nDe figura, temos:\n\n$$\\gamma = \\cos^{-1}\\left( \\frac{R - z}{R} \\right)$$\n\nPara estar na altura necessária, o deslocamento do observador deve ser perpendicular ao horizonte. Então:\n\n$$\\alpha = 2\\gamma$$\n\nE a distância percorrida é:\n\n$$L = \\frac{v t}{\\omega}$$\n\nO tempo $t$ é dado por:\n\n$$t = \\frac{R \\sin^2(\\alpha)}{v}$$\n\nSubstituindo $\\alpha = 2\\gamma$, temos:\n\n$$t = \\frac{4 R \\sin^2(\\gamma)}{v}$$\n\nComo $\\cos(\\gamma) = \\sqrt{1 - \\left( \\frac{z}{R} \\right)^2}$, então:\n\n$$\\sin^2(\\gamma) = 1 - \\cos^2(\\gamma) = \\frac{z^2}{R^2}$$\n\nPortanto:\n\n$$t = \\frac{4 R \\cdot \\frac{z^2}{R^2}}{v} = \\frac{4 z^2}{R v}$$\n\nPara $\\gamma$ pequeno, temos aproximadamente:\n\n$$\\cos(\\gamma) \\approx 1 - \\frac{\\gamma^2}{2}$$\n\nAssim:\n\n$$\\gamma \\approx \\sqrt{2 (1 - \\cos(\\gamma))} = \\sqrt{2 \\cdot \\frac{z}{R}}$$\n\nSubstituindo em $t$:\n\n$$t = \\frac{4 R \\left( \\frac{z^2}{R^2} \\right)}{v} = \\frac{4 z^2}{R v}$$\n\nO tempo final é de 25,7 segundos.\n\n![Figura 1 (Página 8)](/questoes/imagens/astronomia/internacionais/olaa_2010_ind_q04_fig1.png)",
+      "ferramentas": [
+        "Relações trigonométricas esféricas",
+        "Aproximações para pequenos ângulos"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "OLAA-2010-IND-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2010,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Problema 5\n\nDE LA TIERRA A LA LUNA\n\nEn su novela \"De la Tierra a la Luna\" Julio Verne sugiere disparar una nave desde la Tierra hacia la Luna de tal forma que sólo avance debido a fuerzas gravitacionales, es decir sin auxilio de motores. Bajo estos supuestos ¿cuál debería ser la mínima velocidad inicial de disparo para asegurar que la nave llegue a la Luna y con qué velocidad debe llegar a sus proximidades? La distancia Tierra-Luna es igual a 60 radios terrestres (RT-L = 60 RT) y la masa de la Terra é igual a 81 veces la massa lunar (MT = 81 × ML).",
+      "dicas": [
+        "O ponto de equilíbrio entre as forças gravitacionais da Terra e da Lua está a 54 radios terrestres do centro da Terra.",
+        "Use conservação de energia mecânica para calcular a velocidade mínima inicial e a velocidade de chegada à Lua."
+      ],
+      "resolucao": "Para resolver o problema, primeiro determinamos o ponto em que as forças gravitacionais da Terra e da Lua se equilibram. Como a distância Terra-Lua é 60 radios terrestres (RT) e a massa da Terra é 81 vezes a massa lunar (MT = 81 × ML), temos:\n\n$\\frac{GMTm}{r_x^2} = \\frac{GMLm}{(60RT - r_x}^2$\n\nResolvendo, encontramos $r_x = 54 RT$.\n\nEm seguida, aplicamos conservação de energia mecânica entre o ponto de lançamento na superfície terrestre e o ponto de equilíbrio ($r_x = 54 RT$):\n\n$-\\frac{GMTm}{RT} - \\frac{GMLm}{59RT} + \\frac{1}{2} m V_{min}^2 = -\\frac{GMTm}{54RT} - \\frac{GMLm}{6RT}$\n\nSubstituindo $MT = 81 ML$, obtemos:\n\n$-\\frac{G(81ML)m}{RT} - \\frac{GMLm}{59RT} + \\frac{1}{2} m V_{min}^2 = -\\frac{G(81ML)m}{54RT} - \\frac{GMLm}{6RT}$\n\nSimplificando, encontramos $V_{min} = 10.98 \\times 10^3 \\text{ m/s} \\approx 11 \\text{ km/s}$.\n\nPara calcular a velocidade de chegada à Lua, aplicamos conservação de energia entre o ponto de equilíbrio ($r_x = 54 RT$) e a superfície lunar:\n\n$-\\frac{GMTm}{54RT} - \\frac{GMLm}{6RT} = -\\frac{GMTm}{R_T + R_L} - \\frac{GMLm}{R_L} + \\frac{1}{2} m V_{alunizaje}^2$\n\nSubstituindo $MT = 81 ML$ e resolvendo, obtemos $V_{alunizaje} = 2.3 \\text{ km/s}$.",
+      "ferramentas": [
+        "Conservação de energia mecânica",
+        "Forças gravitacionais"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Determinar o ponto de equilíbrio entre as forças gravitacionais da Terra e da Lua",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Aplicar conservação de energia mecânica para calcular a velocidade mínima inicial",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular a velocidade de chegada à Lua",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    }
+  ]
+}

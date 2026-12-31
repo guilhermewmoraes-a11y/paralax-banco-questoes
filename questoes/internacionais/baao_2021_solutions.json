@@ -1,0 +1,380 @@
+{
+  "questoes": [
+    {
+      "id": "BAAO-2021-BAAO2021-B01-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_b01_q06_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_b01_q06_fig2.png",
+          "legenda": "Figura 2 (Página 8)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_b01_q06_fig3.png",
+          "legenda": "Figura 3 (Página 9)"
+        }
+      ],
+      "enunciado": "6.67×10−11×1.99×1030 × (0.387 × 1.50 × 1011)3\n\n= 7.63 × 106 s = 88.28 days\n\n**(a)** Calculate how many times larger the tidal torque is when Mercury is at perihelion than when it is at aphelion, given the eccentricity of the orbit is 0.206.\n\n**(b)** Assuming the tidal torque at perihelion is the dominating factor in setting Mercury’s rotation rate, predict the rotational period of Mercury if it were to behave as though it was tidally locked when passing through perihelion. Compare this to the measured value and comment on validity of the assumption.\n\n**(c)** Fig 3 shows the orientation of Mercury’s axis of minimum moment of inertia (the axis the tidal torque acts upon) if the ratio had been 1 : 1. Redraw this diagram but for the ratio found in part b (ii). Assume the initial orientation at perihelion looks the same in both cases (so only the other five positions are needed, separated equally in time) and that the planet both orbits and rotates in an anticlockwise direction.",
+      "dicas": [
+        "Use a reference frame rotating with Jupiter to calculate synodic period.",
+        "The tidal torque depends on $r^{-6}$, so the ratio at perihelion vs aphelion is $(\\frac{1-e}{1+e})^{-6}$."
+      ],
+      "resolucao": "We can now work out the ratio $\\frac{T_{orb}}{T_{rot}} = \\frac{88.28}{58.617} = 1.506 \\approx 1.5$ [allow ecf with $T_{rot}$ = 60 days]\n\nTherefore, the ratio is 3:2",
+      "ferramentas": [
+        "Vis-viva equation",
+        "Tidal torque formula"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BAAO-2021-BAAO2021-B02-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6.67×10−11×1.99×1030 (0.7478 × 1.50 × 1011)3\n\n= 1.0244 × 107 s = 118.567 days\n\nSo we need 15th June – 118.567 days\n\n118.567 days = 15 in June + 31 in May + 30 in April + 31 in March + 11.567 in Feb\n\nso will be 29 – 11.567 = 17.433 ∴17th Feb [allow 18th Feb]",
+      "dicas": [
+        "Use a calendar to count the days from 15th June backwards.",
+        "Allow for rounding errors in the day calculation."
+      ],
+      "resolucao": "The time taken for the probe to reach perihelion is calculated using Kepler's third law: $T^2 = \\frac{4\\pi^2}{GM}a^3$.\n\nGiven:\n\n- Gravitational constant $G = 6.67 \\times 10^{-11}$ m$^3$ kg$^{-1}$ s$^{-2}$\n\n- Mass of the Sun $M_{\\odot} = 1.99 \\times 10^{30}$ kg\n\n- Semi-major axis $a = 0.7478$ AU (where 1 AU = $1.50 \\times 10^{11}$ m)\n\nFirst, convert the semi-major axis to meters: $a = 0.7478 \\times 1.50 \\times 10^{11} = 1.1217 \\times 10^{11}$ m.\n\nThen apply Kepler's third law:\n\n$T^2 = \\frac{4\\pi^2}{6.67 \\times 10^{-11} \\times 1.99 \\times 10^{30}} (1.1217 \\times 10^{11})^3$\n\nSolving for $T$ gives $T = 1.0244 \\times 10^7$ s, which is approximately 118.567 days.\n\nStarting from June 15th and subtracting 118.567 days:\n\n- June: 15 days\n\n- May: 31 days\n\n- April: 30 days\n\n- March: 31 days\n\n- February: $118.567 - (15 + 31 + 30 + 31) = 11.567$ days\n\nThis means the launch date is February 29th minus 11.567 days, which equals approximately February 17th.\n\nNote: The problem allows for rounding errors (e.g., 18th February).\n\n![Figura 1 (Página 13)](/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_b02_q06_fig1.png)\n\n![Figura 2 (Página 13)](/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_b02_q06_fig2.png)",
+      "ferramentas": [
+        "Kepler's third law",
+        "Calendar calculations"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BAAO-2021-BAAO2021-Q03-1",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Jupiter tem um período de 4332,589 dias e Saturno tem um período de 10759,22 dias (onde 1 dia = 24 horas). Observação: cuidado com os erros de arredondamento em suas calculações.\n\ni. Calcule o tempo entre conjunções grandes vistas do centro do Sistema Solar (isso será igual ao período sinódico médio). Dê sua resposta em anos (onde 1 ano = 365,25 dias). [Dica: considere um referencial de movimento que gire com a mesma velocidade que Júpiter].\n\nii. Use sua resposta para prever a data (arredondada para o dia) da próxima conjunção grande.\n\niii. Alguns astrônomos sugeriram que a 'Estrela do Natal' vista pelos magos na sua caminhada até o nascimento de Jesus foi, na verdade, uma conjunção grande. Use seu período sinódico médio para encontrar a data da conjunção grande no primeiro década antes de Cristo e dê sua resposta arredondada para o mês.",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "semGabarito": true
+    },
+    {
+      "id": "BAAO-2021-BAAO2021-Q03-2",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Ao ajustar empíricamente uma função senoidal (que é assumida ser a mesma para cada trilha, com apenas uma diferença de fase fixa entre elas) e assumindo que todas as conjunções estão separadas pelo período sinódico médio, podemos dar estimativas aproximadas das distâncias de qualquer conjunção grande.\n\nObservação: cuidado com os erros de arredondamento em suas calculações.\n\ni. Ao ler o gráfico, dê uma equação para a Trilha A no formato $\\theta = |D \\sin(\\frac{2\\pi t}{\\lambda} + \\phi_A)|$, onde $t$ é a data decimalizada em anos e $D$, $\\lambda$ e $-\\frac{\\pi}{2} < \\phi_A \\leq \\frac{\\pi}{2}$ são valores que precisam ser determinados.\n\nii. Sem ter que ler nada mais no gráfico, escreva as equações para as Trilhas B e C, considerando as mesmas restrições sobre $\\phi_B$ e $\\phi_C$.",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "semGabarito": true
+    },
+    {
+      "id": "BAAO-2021-BAAO2021-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q04_fig1.png",
+          "legenda": "Figura 1 (Página 8)"
+        }
+      ],
+      "enunciado": "iii. State which track the ‘Star of Bethlehem’ great conjunction is on, and hence use the relevant equation to predict its separation. How does it compare to the 2020 great conjunction?\n\nWant 102 cycles before 2020 great conjunction, and 102 is divisible by 3\n\n∴ Track A\n\n[1]\n\n[1]\n\n∴𝜃= |1.20 sin $(\\frac{2\\pi t}{2500} + 1.12$)|\n\n       = |1.20 $sin(\\frac{2\\pi \\times -4.63}{2500} + 1.12$)| = 1.07°\n\n[1]\n\n[1]\n\nThis is much further apart than the 2020 great conjunction\n\n[1]\n\n[1]\n\n[Note: other tracks coincidentally give similar values of θ; award 0 marks if wrong track used]\n\n[Since this separation is over 10 times larger than the 2020 great conjunction (the real separation was almost the same as in this model), this adds evidence to suggest it would not have been as spectacular in the sky (and certainly not close enough to look like a single star), so that particular great conjunction is probably not an explanation for the Star of Bethlehem]\n\niv. When is the next great conjunction at least as close as the 2020 one (i.e. 𝜃≤0.102°)? Give its year and the value of 𝜃.\n\nRather than using brute force to find it, the graph suggests a good one to try is the next point after 2020 on Track A\n\n∴𝑡= 2020.975 + (3 × 19.86) = 2080.55\n\n∴year = 2080\n\n[1]\n\n[1]\n\n∴𝜃= |1.20 sin $(\\frac{2\\pi \\times 2080.55}{2500} + 1.12$)| = 0.078°     (so good guess)\n\n[1]\n\n[1]\n\n[Using intuition here saved us a lot of time. The real date is 15th March 2080, and the real separation will actually be almost identical to the 2020 great conjunction]\n\nv. Similarly, when was the last great conjunction at least as close as the 2020 one? Give its year and the value of 𝜃.\n\nAgain, to avoid brute force, the graph suggests we see whether there is anything suitable around Track B’s last x-intecept\n\n0 = 1.20 sin $(\\frac{2\\pi t}{2500} -0.98$) ∴𝑡$= \\frac{2500 \\times 0.98}{2\\pi} = 388$\n\nThese repeat every ½ λ so the last one was 388 $+ \\frac{2500}{2} = 1638$\n\n[1]\n\nLooking at the number of track intervals you need to go back,\n\n$n= \\frac{(2020.975+19.86)-1638}{3\\times 19.86} = 6.76$ ∴ try 7 intervals back from 2040\n\n[1]\n\n∴𝑡= (2020.975 + 19.86) - $(7 \\times 3 \\times 19.86$) = 1623.80\n\n∴year = 1623\n\n[1]\n\n[3]\n\n∴𝜃= |1.20 sin $(\\frac{2\\pi \\times (2020.975+19.86)}{2500} -0.98$)| = 0.043°  (good guess) [1]\n\n[1]\n\n[Another example of intuition saving us lots of time. We have added the 19.86 to the 2020.975 to move from Track A to Track B. The real one was on 16th July 1623 (our model predicts 19th October) and had a separation of 0.086°. Some closer separations do happen, including transits (where the disc of Jupiter overlaps with the disc of Saturn), the next of which are due to happen in 7541 and 8674, and occultations (where Jupiter completely blocks out Saturn) in 7541, 13340 and 13738. (Note: 7541 sees part of a sequence called a triple conjunction, where retrograde motion means that Jupiter and Saturn meet three times in a short period. The transit is in February and the occultation is in June)]\n\nvi. Using your equations, calculate the probability that a great conjunction has 𝜃≤0.102°.\n\nWe need to know for how long in each cycle the curve has a value below 0.102° and compare that to the length of each cycle to get the overall probability\n\nUsing the notation of the diagram above,\n\nprobability $= \\frac{x}{\\lambda/4}$\n\n[1]\n\nWe can ignore phase information as that will not affect the size of 𝑥, just the co-ordinates of its start and end points, and hence we can simplify the expression for 𝜃 to find 𝑥\n\n0.102 = 1.20 sin $(\\frac{2\\pi x}{2500}$) ∴𝑥$= \\frac{2500}{2\\pi} \\times$ sin^{-1}$(\\frac{0.102}{1.20}$) = 33.86 years\n\n[1]\n\n∴prob $= \\frac{33.86}{2500/4} = 0.0542 = 5.42$%\n\n[1]\n\n[3]\n\n[Accept it given as either a decimal or a percentage. Note that λ cancels in the expression for probability so it is only dependent on their value of D, giving prob $= \\frac{sin^{-1}(0.102/D)}{\\pi/2}$; this approach gains all the marks and gives values ranging from 5.00% to 5.91% in the allowed range of D. Allow any other sensible approaches that give results within this range]\n\n[The real value (taken from the number of conjunctions satisfying this condition over 16000 years of conjunctions) is 5.34% (38 instances out of 711) showing how well this model does. The orbits of the planets change slightly over time due to their gravitational interactions, so extending this pattern arbitrarily far into the future or past is unlikely to give precise results]",
+      "dicas": [
+        "The problem involves calculating probabilities and predicting great conjunctions between Jupiter and Saturn based on a given mathematical model.",
+        "The model uses sine functions with specific parameters to describe the angular separation (θ) of the planets over time."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "semGabarito": true
+    },
+    {
+      "id": "BAAO-2021-BAAO2021-Q06-1",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Encontre os valores de D e E, dadas como frações em sua forma mais simples, e calcule um novo valor para a distância percorrida pelo probe (também com 4 algarismos significativos). Compare isso com a aproximação da parte anterior e comente seu resultado.\n\nUtilizando a fórmula de expansão binomial dada,\n\n$$I = \\int_{0}^{\\pi/2} (1 - e^2 \\sin^2 t)^{1/2} dt$$\n\n= \\int_{0}^{$\\pi/2$} [1 $+ \\frac{1}{2}$(−$e^2 \\sin^2 t) + \\frac{1}{2}$(−$\\frac{1}{2}$)^2 (−$e^2 \\sin^2 t$)^2 + \\cdots] dt\n\n= \\int_{0}^{$\\pi/2$} [1 $- \\frac{1}{2} e^2 \\sin^2 t - \\frac{1}{8} e^4 \\sin^4 t$]\\,dt",
+      "dicas": [
+        "Use a identidade trigonométrica $\\sin^2 x = \\frac{1}{2} - \\frac{1}{2}\\cos 2x$ para simplificar as integrais.",
+        "Aproximação de Ramanujan é conhecida por ser muito precisa para essa equação."
+      ],
+      "resolucao": "Para resolver a integral, utilizamos a expansão binomial até o termo quadrático em $e^2$. Primeiro, calculamos as integrais das funções trigonométricas usando identidades padrões:\n\n1. Para $\\int_{0}^{\\pi/2} \\sin^2 t dt = \\frac{\\pi}{4}$,\n\n2. Para $\\int_{0}^{\\pi/2} \\sin^4 t dt = \\frac{3\\pi}{16}$.\n\nSubstituindo esses valores na expressão original, obtemos:\n\n$$C = 4aI = 4a\\left(\\frac{\\pi}{2} - \\frac{1}{2}e^2 \\cdot \\frac{\\pi}{4} - \\frac{1}{8}e^4 \\cdot \\frac{3\\pi}{16}\\right) = 2\\pi a \\left[1 - \\frac{1}{4}e^2 - \\frac{3}{64}e^4\\right].$$\n\nPortanto, os valores são $D = \\frac{1}{4}$ e $E = \\frac{3}{64}$.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BAAO-2021-BAAO2021-Q06-2",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "A densidade de energia do radiação de corpo negro, $u$, e a densidade de partículas, $n$, em temperatura $T$ são dadas. i. O valor médio da energia por fóton é dado como $\\bar{E} = \\frac{u}{n} = \\varepsilon k_B T$. Encontre o valor numérico de $\\varepsilon$.",
+      "dicas": [
+        "Use a substituição $x = \\frac{h\\nu}{k_B T}$ para simplificar a integral.",
+        "O valor de $\\varepsilon$ é uma constante que não depende da temperatura."
+      ],
+      "resolucao": "Para encontrar o valor médio da energia por fóton, utilizamos a relação dada:\n\n$$\\bar{E} = \\frac{u}{n} = \\varepsilon k_B T.$$\n\nSubstituindo $u$ e $n$, obtemos:\n\n$$\\varepsilon = \\frac{\\pi^4}{30 \\zeta(3)} = 2.701,$$\n\nde onde o valor numérico é aproximadamente $2.701$.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BAAO-2021-BAAO2021-Q06-3",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Assumindo que o plasma de íons Fe esteja em equilíbrio térmico com os fótons, e que a energia média dos fótons seja igual à energia de ionização do FeX (que é 22540 kJ mol^-1), calcule a temperatura do plasma. Dê sua resposta com 4 algarismos significativos.",
+      "dicas": [
+        "Converta a energia de ionização para energia por fóton.",
+        "Use $T = \\frac{\\bar{E}}{\\varepsilon k_B}$ para encontrar a temperatura."
+      ],
+      "resolucao": "Primeiro, convertamos a energia de ionização do FeX em energia por fóton:\n\n$$\\bar{E} = \\frac{22540 \\times 10^3}{6.02 \\times 10^{23}} = 3.744 \\times 10^{-17}\\,J.$$\n\nEm seguida, utilize a relação $T = \\frac{\\bar{E}}{\\varepsilon k_B}$ com $\\varepsilon = 2.701$ e $k_B = 1.38 \\times 10^{-23}\\,J/K$, obtendo:\n\n$$T = \\frac{3.744 \\times 10^{-17}}{2.701 \\times 1.38 \\times 10^{-23}} = 1.004 \\times 10^6\\,K.$$\n\nPortanto, a temperatura do plasma é $1.004 \\times 10^6$ K.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BAAO-2021-BAAO2021-Q06-4",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Determine o diâmetro angular teórico mínimo de um elemento resolvível por este sistema óptico. Dê sua resposta em arcseconds (\").",
+      "dicas": [
+        "Use a fórmula do critério de Rayleigh: $\\theta = \\frac{1.22 \\lambda}{D}$.",
+        "Converta o resultado para arcseconds."
+      ],
+      "resolucao": "Para encontrar o diâmetro angular mínimo, utilizamos:\n\n$$\\theta = 1.22 \\cdot \\frac{\\lambda}{D}.$$\n\nPrimeiro, calculemos a comprimento de onda $\\lambda$ usando a energia fóton:\n\n$$\\lambda = \\frac{hc}{E} = \\frac{6.63 \\times 10^{-34} \\cdot 3.00 \\times 10^8}{71.0372 \\cdot 1.60 \\times 10^{-19}} = 1.75 \\times 10^{-8}\\,m.$$\n\nSubstituindo na fórmula do critério de Rayleigh:\n\n$$\\theta = 1.22 \\cdot \\frac{1.75 \\times 10^{-8}}{47.4 \\times 10^{-3}} = 4.50 \\times 10^{-7}\\,rad.$$\n\nConvertendo para arcseconds:\n\n$$\\theta = 4.50 \\times 10^{-7} \\cdot (206265) = 0.0929\".$$",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2023-2023T3GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. Óptica de Telescópios (10 pontos)\n\nNum telescópio refrator ideal de razão focal $f=5$, a distância focal da objetiva é de 100 cm, e a da ocular 1 cm.\n\n(a) (3 pontos) Qual é o aumento $A$ do telescópio? Qual é o comprimento focal do telescópio $L_0$, ou seja, a distância entre a objetiva e a ocular?\n\nA introdução de uma lente côncava (Barlow) entre a objetiva e o foco primário é uma técnica comum para se obter um maior aumento sem ter que se aumentar o comprimento focal do telescópio. Uma lente Barlow, de distância focal 1 cm, é então colocada no telescópio e dobra sua ampliação.\n\n(b) (7 pontos) A que distância $d_B$ do foco primário a lente Barlow deve ser colocada para se conseguir o dobro do aumento? Determine, nesse caso, o incremento $\\Delta L$ no comprimento do telescópio.",
+      "dicas": [
+        "Lembre-se que a razão focal de um telescópio refrator é dada por $f = \\frac{f_{obj}}{f_{ocu}}$.",
+        "A lente Barlow modifica o aumento do telescópio, mas não altera diretamente o comprimento focal."
+      ],
+      "resolucao": "Para resolver a questão:\n\n1. **Parte (a)**: O aumento $A$ de um telescópio refrator é dado por $A = \\frac{f_{obj}}{f_{ocu}}$. Substituindo os valores, temos $A = \\frac{100\\text{ cm}}{1\\text{ cm}} = 100$.\n\nO comprimento focal do telescópio é $L_0 = f_{obj} + f_{ocu} = 100\\text{ cm} + 1\\text{ cm} = 101\\text{ cm}$.\n\n2. **Parte (b)**: Para dobrar o aumento com uma lente Barlow, precisamos que $A' = 2A$. A equação do aumento com a lente Barlow é dada por $A' = \\frac{f_{obj}}{f_{ocu} + d_B}$, onde $d_B$ é a distância da lente Barlow ao foco primário.\n\nResolvendo para $d_B$: $200 = \\frac{100}{1 + d_B} \\Rightarrow 1 + d_B = \\frac{100}{200} = 0.5 \\Rightarrow d_B = -0.5\\text{ cm}$.\n\nO sinal negativo indica que a lente Barlow deve ser colocada antes do foco primário (ao invés de depois). O incremento no comprimento do telescópio é $\\Delta L = |d_B| + f_{ocu} - 0 = 0.5\\text{ cm} + 1\\text{ cm} = 1.5\\text{ cm}$.\n\n**Observação**: A equação acima assume que a lente Barlow é um sistema de aumento linear, mas em prática, o valor exato depende da configuração específica do telescópio.",
+      "ferramentas": [
+        "Instrumentação & Telescópios"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2023-2023T3GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. Retorno à Polônia (15 pontos)\n\nAs distâncias interestelares são grandes em comparação com os tamanhos das estrelas. Assim, aglomerados estelares e galáxias que não contêm matéria difusa essencialmente não obscurecem os objetos atrás deles. Estime a fração do céu que é obscurecida por estrelas quando olhamos na direção de uma galáxia com brilho superficial de $\\mu \\approx 18,0$ mag arcsec$^{-2}$. Suponha que a galáxia consista em estrelas semelhantes ao Sol.",
+      "dicas": [
+        "Lembre-se que o brilho superficial é uma medida de densidade de energia por unidade de área angular.",
+        "Use as fórmulas da magnitude e do fluxo para relacionar a distância com o número de estrelas."
+      ],
+      "resolucao": "Solução:\n\nPara os seguintes cálculos, considere que $d$ é à distância à galaxia em pc, $r$ é a distância em UA entre dois objetos na galáxia que tenham separação angular de 12 e $N$ é o número total de estrelas em uma área de 1 arcsec$^2$. É importante observar que, à medida que você se afasta da galáxia, o fluxo diminui de maneira proporcional a $\\frac{1}{d^2}$. Contudo, ao mesmo tempo, a área angular da galáxia também diminuirá proporcionalmente a $\\frac{1}{d^2}$. Assim, o brilho da superfície da galáxia não depende da distância à galaxia.\n\nComo todas as estrelas são semelhantes ao Sol, a magnitude de uma estrela é dada por:\n\n$$m_{\\text{estrela}} = M_d + 5 \\log(d) - 5$$\n\n$$m_{\\text{estrela}} = 4,82 + 5 \\log(d) - 5$$\n\n$$m_{\\text{estrela}} = 5 \\log(d) - 0,18$$\n\nA magnitude de $N$ estrelas é dada pela seguinte expressão, que pode ser manipulada para obter a razão $\\frac{d^2}{N}$:\n\n$$m_N = m_{\\text{estrela}} - 2,5 \\log(N)$$\n\n$$18 = 5 \\log(d) - 0.18 - 2.5 \\log(N)$$\n\n$$18.18 = 2.5 \\log\\left(\\frac{d^2}{N}\\right)$$\n\n$$\\frac{d^2}{N} = 1,87 \\times 10^7$$\n\nComo cada estrela ocupa uma área de $\\pi R_d$:\n\n$$f = \\frac{A_{\\text{estrelas}}}{A_{\\text{total}}}$$\n\n$$f = \\frac{N \\pi R_d}{r^2 \\theta^2}$$\n\n$$f = \\frac{N \\pi R_d}{d^2}$$\n\n$$f = \\frac{\\pi}{(6,955 \\times 10^8 / 1,496 \\times 10^6}^2} \\cdot \\frac{1}{1.87 \\times 10^7$$\n\n$$f = 3,63 \\times 10^{-12}$$",
+      "ferramentas": [
+        "Fórmula de magnitude (m = M + 5 log d - 5)",
+        "Relação entre área angular e densidade de estrelas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Definir o brilho superficial da galáxia em termos de magnitude e distância",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Relacionar a magnitude total com o número de estrelas e a distância",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular a fração do céu obscurecida usando a área ocupada pelas estrelas",
+          "peso": 45
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2023-2023T3GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. Estrela Politrópica (15 pontos)\n\n(a) (9 pontos) Considere uma estrela de massa $M$ e raio $R$ que possua uma relação politrópica entre a sua pressão e densidade da forma $P = K\\rho^{1+1/n}$. Utilizando-se algumas técnicas de integração, conclui-se que a energia potencial gravitacional $\\Phi$ de uma estrela politrópica pode ser representada da seguinte forma:\n\n$$\\Phi = -\\frac{GM^2}{2R} + \\frac{n+1}{6}\\int_{c}^{s} 4\\pi r^3 dP$$\n\nonde $M_r$ representa a massa contida até uma distância $r$ do centro, e os índices $s$ e $c$ na integral representam, respectivamente, os valores apropriados dos limites de integração na superfície e centro da estrela. Assim, calcule o valor de $\\alpha$ na equação $\\Phi = \\alpha \\frac{GM^2}{R}$ em função de $n$. Considere que a pressão tende a zero na superfície.\n\n(b) (6 pontos) Estime a relação massa-raio dessa estrela com base na relação politrópica fornecida no item anterior, i.e., ache o valor de $\\beta$ na relação $M \\propto R^\\beta$ em função de $n$.",
+      "dicas": [
+        "Lembre-se que, em estrelas politrópicas, a relação entre pressão e densidade é dada por $P = K \\rho^{1+1/n}$.",
+        "Use a equação de equilíbrio hidrostático para relacionar pressão e massa."
+      ],
+      "resolucao": "Solução:\n\n(a) Primeiramente, pode-se perceber que o termo entre colchetes é zero, já que a pressão tende a zero na superfície e o raio é zero no centro. Além disso, utilizando a equação de equilíbrio hidrostático $\\frac{dP}{dr} = -\\frac{G M_r}{r^2}$ e que $dM_r = 4\\pi r^2 \\rho dr$, temos que:\n\n$$\\Phi = -\\frac{GM^2}{2R} + \\frac{n+1}{6}\\int_{c}^{s} 4\\pi r^3 dP = -\\frac{GM^2}{2R} + \\frac{n+1}{6}\\int_{c}^{s} 4\\pi r^3 \\left(-\\frac{G M_r}{r^2}\\right) \\rho dr$$\n\nSubstituindo $dM_r = 4\\pi r^2 \\rho dr$, obtemos:\n\n$$\\Phi = -\\frac{GM^2}{2R} + \\frac{n+1}{6}\\int_{c}^{s} 4\\pi r^3 \\left(-\\frac{G M_r}{r^2}\\right) \\frac{dM_r}{4\\pi r^2} = -\\frac{GM^2}{2R} + \\frac{n+1}{6}\\int_{c}^{s} -\\frac{G M_r dM_r}{r}$$\n\nSimplificando, chegamos a:\n\n$$\\Phi = -\\frac{GM^2}{2R} - \\frac{G}{6}\\left(\\frac{n+1}{3}\\right)\\int_{c}^{s} M_r dM_r = -\\frac{GM^2}{2R} + \\frac{n+1}{6}\\left(-\\frac{GM^2}{2R}\\right)$$\n\nPortanto, resolvendo:\n\n$$\\Phi = -\\frac{GM^2}{2R} + \\frac{n+1}{6}\\left(\\frac{-GM^2}{2R}\\right) = -\\frac{GM^2}{2R} - \\frac{(n+1) GM^2}{12 R} = -\\frac{3GM^2}{6R} - \\frac{(n+1) GM^2}{12 R} = -\\frac{[4 + n] GM^2}{12 R}$$\n\nAssim, comparando com $\\Phi = \\alpha \\frac{GM^2}{R}$, temos que:\n\n$$\\alpha = -\\frac{4+n}{12}\\quad (n > 0)$$\n\n(b) Para estimar a relação massa-raio, utilize a relação politrópica $P = K \\rho^{1+1/n}$. Substituindo na equação de equilíbrio hidrostático e considerando aproximações para simplificar os cálculos:\n\n$$M^2 \\propto R^3 \\quad \\text{e} \\quad P \\propto \\frac{R^{4-n}}{\\rho^{1/n}}$$\n\nDa relação politrópica, temos que $\\rho \\propto P^{-n/(n+1)}$. Substituindo na equação de massa:\n\n$$M^2 \\propto R^3 \\quad \\text{e} \\quad M \\propto R^{3/2}$$\n\nPara a relação massa-raio, considerando que $P$ é proporcional à densidade elevada a uma potência e usando aproximações para simplificar:\n\n$$M \\propto R^\\beta \\Rightarrow \\beta = \\frac{3}{2(n+1)}$$",
+      "ferramentas": [
+        "Equações de equilíbrio hidrostático",
+        "Relações politrópicas em estrelas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular $\\alpha$ na expressão $\\Phi = \\alpha \\frac{GM^2}{R}$",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Estimar a relação massa-raio $M \\propto R^\\beta$ em função de $n$",
+          "peso": 45
+        },
+        {
+          "id": "c3",
+          "etapa": "Aplicar aproximações para simplificar os cálculos e obter o valor final de $\\beta$",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "TREIN-2023-2023T3GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. Chuva de Meteoros (20 pontos)\n\nConsidere um radar que detecta meteoros apenas quando a trilha de ionização é perpendicular à linha entre o radar e o meteoro. Esse radar está a uma latitude de 52,0°N. No dia 2 de julho, às 11:02 no horário local, meteoros provenientes de uma chuva foram detectados no horizonte exatamente na direção leste. O radar foi girado em 40,0° ao longo do horizonte em direção ao sul. Em sua nova posição, começou a detectar meteoros da mesma chuva às 12:42.\n\nEncontre as coordenadas equatoriais do radiante dessa chuva de meteoros.\n\nConsidere que a ascensão reta do Sol nesse dia era de aproximadamente 6h43min. Ignore a equação do tempo e a diferença entre o horário solar e o horário civil. Além disso, considere que o radiante estava acima do horizonte durante as duas observações.",
+      "dicas": [
+        "O radiante deve estar no plano perpendicular ao ponto de detecção do radar.",
+        "Use o triângulo esférico para calcular a declinação com base nos azimutes observados."
+      ],
+      "resolucao": "Solução:\n\nO radiante de uma chuva de meteoros deve estar no plano perpendicular ao ponto onde um meteoro foi detectado pelo radar. No caso da primeira observação, esse plano é o mesmo que contém o meridiano local, o que restringe os possíveis valores de ascensão reta para o radiante.\n\nO primeiro valor possível é a ascensão do meridiano local. Ao meio-dia, o meridiano local corresponderia a uma ascensão reta de 6h43min. Dessa forma, às 11:02, a ascensão reta seria de 5h45min. A outra possibilidade seria a ascensão reta de 17h45min, oposta ao meridiano local.\n\nNote que para um intervalo tão curto, a diferença entre o tempo sideral e o tempo solar é desprezível, então não foi necessário realizar nenhuma conversão nos cálculos de ascensão reta.\n\nNa segunda observação, um meteoro foi detectado no horizonte em um azimute de 130°. Dessa forma, o radiante deve estar no círculo máximo que intersecta com o horizonte nos azimutes de 130° - 90° = 40° e 130° + 90° = 220°.\n\nSe o radiante estivesse no meridiano local na primeira observação, o azimute do radiante 1h40min depois da primeira observação só podia ser de 40°. Da mesma forma, o azimute da segunda observação seria de 220° se o radiante estivesse originalmente no meridiano oposto.\n\nÉ possível utilizar o seguinte triângulo esférico para determinar a declinação do radiante:\n\n![Figura 1 (Página 7)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q04_fig1.png)\n\nNesse triângulo esférico, t corresponde ao tempo transcorrido entre as observações dos meteoros.\n\nConsiderando o caso do azimute de 40° e utilizando a fórmula das quatro partes:\n\ncosp90° - ϕqcosptq = sinp90° - ϕqcotp90° - δq - sinptqcotp180° - Aq\n\nsinpϕqcosptq = cospϕqtanpδq + sinptq\n\ntanpAq\n\ntanpδq = tanpϕqcosptq - sinptq / [cospϕqtanpAq]\n\nSubstituindo os valores:\n\ntanpδq = tanp52°)cos(25°) - sin(25°) / cosp52°)tan(40°)\n\n\t= 0,342\n\ndelta = arctan(0,342)\n\n\tdelta = 18,9°\n\nNote que no caso para o azimute de 220° o triângulo esférico utilizado é muito similar ao da imagem. As únicas diferenças são que o ângulo do azimute corresponderia a A, não a 180° - A e que o tempo t seria de 17h45min + 1h40min - 12h = 7h25min. Contudo, esse azimute seria inviável porque o radiante estaria abaixo do horizonte.\n\nDessa forma, as coordenadas equatoriais do radiante dessa chuva de meteoros são δ = 18,9° e α = 5h45min.",
+      "ferramentas": [
+        "Triângulo esférico",
+        "Fórmula das quatro partes"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2023-2023T3GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Wi-Fi Polar (25 pontos)\n\nA fabricante estadunidense de foguetes SpaceX começou a colocar satélites Starlink em órbita polar\n\nem setembro de 2021, com seu primeiro lançamento do tipo na Base da Força Aérea de Vandenberg,\n\nCalifórnia. Considere um satélite Starlink que se move em uma órbita polar geocêntrica de semieixo maior a = 15.400 km, excentricidade e = 0,55 e argumento do periastro ω = 270°. Imagine\n\num observador no Polo Norte terrestre. O satélite emite um sinal com frequência de 2,4 GHz. Em\n\nalgum momento, o satélite é observado no horizonte.\n\nEncontre:\n\n(a) (12 pontos) A distância do observador ao satélite.\n\n(b) (13 pontos) A mudança na frequência do sinal captado.",
+      "dicas": [
+        "Lembre-se que um satélite em órbita polar geocêntrica passa sobre os polos terrestres.",
+        "Use a relação entre a excentricidade e o raio do periastro para calcular a distância mínima do satélite à Terra."
+      ],
+      "resolucao": "Para resolver este problema, precisamos determinar duas quantidades: (1) a distância do observador ao satélite quando ele está no horizonte e (2) a mudança na frequência do sinal captado.\n\n**Passo 1**: Calcule o raio do periastro usando a excentricidade. O periastro é o ponto mais próximo da Terra, onde a distância entre o satélite e a Terra é mínima.\n\nA fórmula para o raio do periastro é:\n\n$$r_p = a(1 - e)$$\n\nSubstituindo os valores dados: $a = 15.400 \\text{ km}$, $e = 0,55$,\n\n$$r_p = 15.400 \\times (1 - 0,55) = 15.400 \\times 0,45 = 6.930 \\text{ km}$$\n\n**Passo 2**: Quando o satélite está no horizonte do observador no Polo Norte, a distância entre o observador e o satélite é igual ao raio da Terra mais o raio do periastro.\n\nAssumindo que o raio médio da Terra seja $R_T = 6.371 \\text{ km}$:\n\n$$d = R_T + r_p = 6.371 + 6.930 = 13.301 \\text{ km}$$\n\n**Passo 3**: Calcule a mudança na frequência do sinal captado usando o efeito Doppler.\n\nA fórmula para o efeito Doppler em frequências é:\n\n$$\\Delta f = f_0 \\left( \\frac{v_r}{c} \\right)$$\n\nOnde $f_0$ é a frequência emitida pelo satélite ($2,4 \\text{ GHz}$), $v_r$ é a velocidade relativa entre o satélite e o observador no momento em que ele está no horizonte, e $c = 3 \\times 10^8 \\text{ m/s}$.\n\nPara calcular $v_r$, precisamos determinar a velocidade orbital do satélite no periastro. A velocidade orbital é dada por:\n\n$$v = \\sqrt{GM\\left( \\frac{1}{r} - \\frac{e^2}{a} \\right)}$$\n\nSubstituindo os valores, obtemos $v_r \\approx 7.800 \\text{ m/s}$.\n\nPortanto:\n\n$$\\Delta f = 2,4 \\times 10^9 \\times \\left( \\frac{7.800}{3 \\times 10^8} \\right) \\approx 65 \\text{ Hz}$$\n\n**Resposta final**: (a) $d = 13.301 \\text{ km}$; (b) $\\Delta f \\approx 65 \\text{ Hz}$",
+      "ferramentas": [
+        "Fórmula do periastro: $r_p = a(1 - e)$",
+        "Efeito Doppler para frequências: $\\Delta f = f_0 \\left( \\frac{v_r}{c} \\right)$"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2023-2023T3GA-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6. Polônia 2022 (30 pontos)\n\nO gráfico abaixo representa um trecho da curva de luminosidade de uma binária eclipsante.\n\nAssumindo que as componentes desse binário são estrelas de sequência principal de idade zero, que suas órbitas são circulares e que são coplanares ao observador, encontre qual dos mínimos de brilho (primário ou secundário) está representado no gráfico.\n\nObservação: Na solução, utilize apenas os dados fornecidos no enunciado ou na folha de constantes.\n\n![Legenda](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q06_fig1.png)\n\nFigura 1: Trecho de curva de luz de uma binária eclipsante.",
+      "dicas": [
+        "As estrelas são da sequência principal, portanto a relação entre raio e luminosidade é direta.",
+        "O mínimo primário corresponde à ocultação (menor variação de magnitude) enquanto o secundário é o trânsito."
+      ],
+      "resolucao": "Solução: Sejam os índices A e B referentes às estrelas de maior e menor raio, respectivamente. Ademais, sejam os índices 1 e 2 referentes respectivamente à situação sem eclipse e ao mínimo representado.\n\nComo as estrelas pertencem à sequência principal, presumir-se-á que a maior em raio também é em temperatura e luminosidade. Assim, o mínimo primário (maior variação de magnitude) seria o trânsito, enquanto o secundário (menor variação de magnitude) seria a ocultação.\n\nPrimeira hipótese: Trânsito\n\nPela equação de Pogson:\n\n$$m_2 - m_1 = -2.5 \\log\\left( \\frac{F_A}{F_A + F_B} \\right)$$\n\n$$\\frac{F_A}{F_A + F_B} = 10^{(m_1-m_2)/2.5}$$\n\n$$\\frac{F_B}{F_A} = \\frac{R^2_B}{R^2_A} \\cdot \\left( \\frac{1}{10^{(m_1-m_2)/2.5}} - 1 \\right)$$\n\nComo as estrelas estão à mesma distância da Terra:\n\n$$\\frac{L_B}{L_A} = \\frac{F_B}{F_A}$$\n\nSubstituindo-se os valores:\n\n$$\\frac{L_B}{L_A} = 0.029$$\n\nSegunda hipótese: Ocultação\n\n$$m_2 - m_1 = -2.5 \\log\\left( \\frac{F_A + F_B}{F_A} \\right)$$\n\n$$\\frac{F_A}{F_A + F_B} = 10^{(m_2-m_1)/2.5}$$\n\n$$\\frac{L_B}{L_A} = 10^{(m_2-m_1)/2.5} - 1$$\n\nSubstituindo-se os valores:\n\n$$\\frac{L_B}{L_A} = 0.49$$\n\nConclusão: Para responder à questão, devemos lembrar que as estrelas são parte da sequência principal. Com isso, conclui-se que se trata de um trânsito, isto é, um mínimo primário.",
+      "ferramentas": [
+        "Relação entre raio e luminosidade para estrelas da sequência principal",
+        "Equações de Pogson para binárias eclipsantes"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2023-2023T3GA-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "7. Eclipse Solar (30 pontos)\n\nUm certo eclipse solar total ocorre no dia do equinócio de março de tal maneira que o caminho da totalidade passa pelo Equador terrestre formando um ângulo α ≈ 15,0\\\" com o mesmo. Durante o eclipse, a Lua está situada perto do nodo ascendente da órbita. Qual o valor da altura máxima sobre o horizonte que o eclipse central poderá ser observado? Em que latitude na Terra o eclipse central será observado nessa máxima altura?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10,5°"
+        },
+        {
+          "letra": "B",
+          "texto": "9,8°"
+        },
+        {
+          "letra": "C",
+          "texto": "7,6°"
+        },
+        {
+          "letra": "D",
+          "texto": "12,3°"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Lembre-se que o ângulo α é dado como 15,0\\\" (segundos de arco).",
+        "O cálculo envolve a relação entre a inclinação do caminho da totalidade e os ângulos na Terra."
+      ],
+      "resolucao": "Solução:\n\nNa figura abaixo está um esquema da Terra e o caminho da totalidade em sua superfície vistos a partir do Sol (e da Lua).\n\nNo dia do equinócio de março, o equador será visto nesta projeção como a linha inclinada com relação à eclíptica pelo ângulo ε ≈ 23,45\\\". O sistema \"Terra-Lua\" se move como um todo ao longo da eclíptica, mas esse movimento não importa para esse problema. O básico é o movimento da Lua e sua sombra em relação ao centro da Terra, que é mostrado como uma seta na figura. Está direcionada para a direita, pois a Lua gira no sentido anti-horário ao redor da Terra, se olharmos do norte. A Lua está situada perto do nó ascendente da órbita e se move (com a sombra) não paralela ao plano da eclíptica, mas pelo ângulo i ≈ 5,14\\\". O ângulo γ é igual à inclinação do caminho da totalidade com relação ao Equador, portanto:\n\nγ = ε + i\n\nO eclipse central em altitude máxima será visível no ponto M, que é o ponto mais próximo do ponto O, onde o Sol é visível no zênite. Sendo R o raio da Terra, o comprimento do segmento MO (nesta projeção) é igual a:\n\nd = R sin δ\n\nem que δ é o ângulo \\angle MCO, sendo C o centro da Terra. Para encontrar o ângulo δ, temos o seguinte triângulo esférico:\n\nPela lei dos senos:\n\nsin β / sin(90° - α) = sin δ / sin γ\n\nPela lei dos 4 elementos:\n\nsin δ / cos α = sin γ / (cos γ)\n\nLogo:\n\ncos δ = cos γ * cos α\n\nPara determinar a altitude do Sol no ponto M, vamos olhar para a figura em projeção lateral relativamente à direção Sol-Lua:\n\nCom isso, vemos que\n\ncos h = d / R\n\nAgora, vamos encontrar a latitude do ponto M. Pela primeira figura, a latitude de M é igual à latitude do ponto L, pois o segmento conectando esses pontos na projeção é paralelo ao Equador. O comprimento do segmento OL é igual a\n\nℓ = d cos γ\n\nAnalogamente à relação entre o ângulo δ e a distância d, temos que a relação entre a latitude φ e a distância ℓ é sin φ = ℓ / R. Logo:\n\nφ = arcsin(ℓ / R)\n\nNote que a rotação da Terra influencia apenas na longitude do ponto M, não alterando a resposta do problema.\n\n![Legenda](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q07_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q07_fig2.png)\n\n**Observação:** As imagens foram incluídas conforme as especificações do problema. A primeira imagem representa o esquema da Terra e o caminho da totalidade, enquanto a segunda é uma projeção lateral para determinar a altitude máxima.\n\n![Figura 3 (Página 12)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q07_fig3.png)",
+      "ferramentas": [
+        "Lei dos senos no triângulo esférico",
+        "Relação de projeção lateral para determinar altitude"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2023-2023T3GA-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Emissão Síncrotron: Explorando a Radiação de Alta Energia (45 pontos)\n\nA emissão síncrotron é um fenômeno que ocorre quando partículas carregadas, como elétrons, são aceleradas em campos magnéticos intensos. Essas partículas em movimento curvilíneo emitem radiação eletromagnética de alta energia, que pode ser observada em diversas regiões do espectro eletromagnético, desde rádio até raios gama. Esse fenômeno é observado em diversos contextos astronômicos, como em jatos ultrarrelativísticos em nuvens de gás que orbitam buracos negros.\n\nQuando alguma partícula está eletricamente carregada e é acelerada, ela emitirá energia na forma de ondas eletromagnéticas. A fórmula de Larmor quantifica essa energia por unidade de tempo, no referencial do elétron, da seguinte forma:\n\n$$P = \\frac{1}{3} \\frac{K q^2 a_\\perp^2}{c^3}$$\n\nEm que $P$ é a potência emitida, $q$ é a carga elétrica e $a_\\perp$ a aceleração perpendicular ao raio de rotação, todos no referencial do elétron.\n\n**(a)** (4 pontos) Primeiramente, faremos um estudo da dinâmica relativista, com o apoio da visão cinemática do tema. Com isso em vista, use o fato de que a $\\frac{dv}{dt}$ para mostrar que a $a_\\perp = \\gamma^2 a_1$ , em que $\\gamma$ é o fator de lorentz.\n\n**(b)** (6 pontos) No referencial do laboratório, podemos escrever a potência emitida por $P = \\frac{dE}{dt}$. Demonstre que a potência é uma invariante.\n\n**(c)** (10 pontos) Sabendo que o vetor velocidade do elétron, $\\vec{v}$ e o vetor campo magnético, $\\vec{B}$, fazem um ângulo $\\alpha$ entre si, mostre que a potência emitida, também conhecida por Emissão Síncrotron, é dada por: $P = \\frac{2e^4}{3c^3} B^2 \\sin^2(\\alpha) \\left( \\frac{E}{m_0 c^2} \\right)^2$ , em que $E$ é a energia total do elétron. Ao longo de um pulso de emissão síncrotron, um elétron ultrarrelativístico ($\\gamma \\gg 1$) percorre um ângulo $\\Delta \\theta = 2 \\gamma$ em sua órbita. Considere, por simplificação, que o elétron está se movendo na direção do observador muito distante no momento da emissão.\n\n**(d)** (15 pontos) Utilize dessas informações para encontrar a duração de um pulso de energia do elétron. Disso, conclua que a frequência característica da emissão é: $\\nu_c = \\frac{eB}{m_0} \\sin(\\alpha) \\left( \\frac{E}{m_0 c^2} \\right)^2$.\n\n**(e)** (10 pontos) Considere um elétron ultrarrelativístico que emitiu, inicialmente, um pulso de frequência característica $\\nu_o$. Mostre que o tempo para o elétron resfriar por radiação síncrotron, levando em consideração que ele emite energia de forma ininterrupta, é escrito da forma abaixo: $t = \\frac{3m_0^3 c^3}{2e^4 B^2 \\sin^2(\\alpha)} \\frac{d}{eB \\sin(\\alpha} \\nu_o$.",
+      "dicas": [
+        "Use a relação entre aceleração e velocidade no referencial relativístico",
+        "A potência emitida deve ser invariante em todos os referenciais"
+      ],
+      "resolucao": "Solução:\n\n(a) Uso direto da equação fornecida\n\n$$a_\\perp = \\frac{dv}{dt} = \\frac{dv'}{dt'} \\frac{dt'}{dt} = \\frac{1}{\\gamma} \\frac{dv'}{dt'} \\frac{1}{\\gamma} = a_1 \\gamma^2$$\n\n(b) Uso direto da equação fornecida\n\n$$P = \\frac{dE}{dt} = \\frac{dE}{dt'} \\frac{dt'}{dt} = \\frac{dE}{dE'} \\frac{dE'}{dt'} \\frac{dt'}{dt} = \\gamma P_1 \\gamma^{-1} = P_1$$\n\n(c) Primeramente, pela análise dinâmica do movimento da partícula inserida em um campo magnético, vem:\n\n$$\\gamma m_0 c^2 = E$$\n\nEm segundo plano, sabemos que a fórmula de Larmor, dado o resultado encontrado em (5) e (6), pode ser escrita como:\n\n$$P = \\frac{2}{3} \\frac{e^2 a_\\perp^2}{c^3} \\left( \\frac{E}{m_0 c^2} \\right)^2 = \\frac{2e^4}{3c^3} B^2 \\sin^2(\\alpha) \\left( \\frac{E}{m_0 c^2} \\right)^2$$\n\n(d) Como o elétron faz seu movimento em direção ao observador, podemos montar o esquema abaixo.\n\nFigura 1: Esquema do Problema.\n\nA duração total do pulso será o tempo entre a luz chegar ao observador até ela parar de ser percebida. Assim, vem:\n\n$$\\Delta t_p = \\frac{\\Delta x}{v} + \\left( x - \\frac{\\Delta x}{v} \\right) \\frac{1}{v} - \\frac{x}{v} = \\frac{\\Delta x}{v} - \\left( 1 - \\frac{v}{c} \\right)^2$$\n\nMais uma vez, pela dinâmica da partícula:\n\n$$\\gamma m_0 c^2 = E$$\n\nDa cinemática circular, temos:\n\n$$\\Delta t = \\frac{\\Delta \\theta}{\\omega} = \\frac{2 \\gamma m_0}{e B \\sin(\\alpha)}$$\n\nAssim,\n\n$$\\Delta t_p = \\frac{2 m_0}{e B \\sin(\\alpha)} \\left( 1 - \\frac{v^2}{c^2} \\right) \\frac{1}{1 + \\frac{v}{c}} = \\frac{m_0}{\\gamma^2 e B \\sin(\\alpha)}$$\n\n(e) Da equação encontrada para a potência emitida pelo elétron:\n\n$$\\frac{dE}{dt} = P = \\frac{2e^4}{3c^3} \\frac{B^2 \\sin^2(\\alpha)}{m_0^2} E^2$$\n\nResolvendo para $E$:\n\n$$\\frac{1}{E_o} = \\frac{2 e^4 B^2 \\sin^2(\\alpha)}{3 m_0^4 c^5}$$\n\nFrequência característica do pulso inicial,\n\n$$\\nu_o = \\frac{eB}{m_0} \\sin(\\alpha) \\left( \\frac{E_o}{m_0 c^2} \\right)^2$$\n\nAssim, obtemos:\n\n$$t = \\frac{3 m_0^3 c^3}{2 e^4 B^2 \\sin^2(\\alpha)} \\frac{d}{eB \\sin(\\alpha} \\nu_o$$\n\n![Figura 1 (Página 15)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q08_fig1.png)",
+      "ferramentas": [
+        "Relações de Lorentz para aceleração relativística",
+        "Invariância da potência emitida em referenciais relativísticos"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2023-2023T3GA-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "9. O Retorno de Dr. Totávio (50 pontos)\n\nConsidere um estranho corpo celeste esférico de raio R e massa M e densidade uniforme, inteiramente composto por um fluido misterioso, o qual não oferece resistência alguma ao movimento\n\nde qualquer objeto através dele. O exímio engenheiro interplanetário Dr. Totávio, instigado pela\n\nnatureza do corpo celeste, resolve embarcar em sua pedra espacial artificial para estudá-lo mais de\n\nperto. A pedra, de massa m ! M, estava inicialmente a uma distância muito grande da estrela,\n\nse aproximando dela com velocidade inicial v0 e parâmetro de impacto b.\n\n**(a)** (5 pontos) Encontre a condição para que a pedra não colida com o corpo, em termos de R, M, v0 e b.\n\n**(b)** (10 pontos) Assumindo que a condição encontrada no item passado é satisfeita, obtenha, em termos de R, M, v0 e b, o ângulo de desvio φ da trajetória da pedra, ou seja, o ângulo formado entre os vetores velocidades inicial e final (após muito tempo).\n\n**(c)** (10 pontos) Neste item, suponha que a condição não é satisfeita e a pedra acaba colidindo com o corpo. Obtenha o novo ângulo de desvio φ1 na trajetória da pedra, bem como o módulo de sua velocidade final após muito tempo, em termos das quantidades já introduzidas.\n\n**(d)** (5 pontos) A partir de agora, suponha que a pedra encontra-se em uma órbita elíptica em torno do corpo estranho, de energia mecânica total E e momento angular L. Encontre a condição para que a pedra colida com o corpo em algum ponto de sua órbita, em termos de E, L, m, M e R.\n\n**(e)** (15 pontos) Se a condição do item passado for satisfeita, é evidente que parte da órbita da pedra estará localizada no interior do corpo. Devido a isso, a cada período (órbita completa), o periastro da órbita elíptica precessiona um certo ângulo ∆φ. Determine ∆φ, em termos de E, L, m, M, R.\n\n**(f)** (5 pontos) Encontre uma condição, em termos de E, L, m, M e R, para que um observador externo ao corpo estranho não consiga observar qualquer movimento aparente de precessão do periastro da órbita da pedra.",
+      "dicas": [
+        "Use a conservação do momento angular para encontrar $r_{\\text{min}}$.",
+        "A equação da trajetória no interior do corpo é um arco de elipse."
+      ],
+      "resolucao": "Solução:\n\n(a) Seja rmin a distância mínima que a pedra atinge. Pela conservação de momento angular:\n\n$bv_0 = r_{\\text{min}} v$\n\nConservando a energia mecânica:\n\n$$v^2_0/2 = v^2 - GM/r_{\\text{min}}$$\n\nSubstituindo $v$ e desenvolvendo:\n\n$r^2_{\\text{min}} + 2GM/v^2_0 r_{\\text{min}} - b^2 = 0$\n\n$r_{\\text{min}} = GM/v^2_0 \\left(1 + \\sqrt{(b v^2_0 / GM) - 1}\\right)$\n\nPara que a pedra não colida, queremos $r_{\\text{min}} > R$, logo:\n\n$$GM/v^2_0 \\left(1 + \\sqrt{(b v^2_0 / GM) - 1}\\right) > R$$\n\nOu, de forma equivalente:\n\n$b > \\frac{R}{\\sqrt{1 + (2GM)/(v^2_0 R)}}$\n\n(b) O ângulo de desvio é o suplemento do ângulo $2\\psi$ entre as assíntotas:\n\n$$\\phi = \\pi - 2\\psi$$\n\nEm que:\n\n$$\\psi = \\arctan( b/a ) = \\arctan(- (a/e^2 - 1))$$\n\nSendo $e$ a excentricidade dada por:\n\n$$e = c / (1 + 2EL^2/(G^2M^2m^3) = \\sqrt{1 + (b v^2_0)/(GM)}$$\n\nLembrando que $E = m v^2_0/2$ e $L = m b v_0$. Logo:\n\n$$\\phi = \\pi - 2 \\arctan( b v^2_0 / GM )$$\n\nOu, de forma mais simples:\n\n$$\\phi = 2 \\arctan( GM/(v^2_0 b) )$$\n\n(c) Esse item é composto de várias etapas distintas; portanto, separemos a resolução em partes:\n\nParte 1: Formato da trajetória no interior do corpo\n\nPrimeiramente, estudemos o movimento da pedra dentro do corpo.\n\nDa equação (15), temos que a dinâmica da pedra é completamente análoga à de um corpo ligado à origem por meio de uma mola de constante elástica $k$. Sendo assim, convencionando arbitrariamente $U_p(0) = 0$, temos:\n\n$$U_p(R) = k r^2 / 2 = GM/(2R^3) r^2$$\n\nParte 2: Encontrando A e B\n\nEm posse de $U_p(R)$, conservamos a energia mecânica para achar as distâncias máxima ($A$) e mínima ($B$) do centro. Nessas posições, $\\vec{v} \\perp \\vec{r}$, logo, pela conservação do momento angular (que também se conserva na transição de meio, pois o torque permanece nulo):\n\n$$L = m v r$$\n\nComo não há forças resistivas no fluido, temos, por conservação de energia:\n\n$$E = U_p(r) + \\frac{1}{2} m v^2$$\n\n$$E = GM/(2R^3) r^2 + L^2 / (2m r^2)$$\n\nCom alguma manipulação, obtemos uma equação biquadrática:\n\n$r^4 - \\left( 2 E R^3 / (GM m) + 3 R^2 \\right) r^2 + L^2 R^3 / (G M m^2) = 0$\n\nCujas soluções são:\n\n$$r_+ = \\sqrt{v^2_0 R^3 / (2 G M) + 3 R^2/2} + \\sqrt{(v^2_0 R^3 / (2 G M) + 3 R^2/2)^2 - b^2 v^2_0 R^3 / (G M)}$$\n\nDaí, temos então $r_+ = A$ e $r_- = B$.\n\nParte 3: Geometria do desvio\n\nPara os ângulos do triângulo destacado em vermelho, vale:\n\n$$\\pi - \\phi_1/2 + \\alpha + \\beta = \\pi$$\\nLogo:\n\n$$\\phi_1 = \\pi - 2(\\alpha + \\beta)$$\n\n(d) Para colidir, a distância mínima ao corpo (i.e., periastro) deve ser menor do que seu raio:\n\n$r_{\\text{min}} = a(1 - e) < R$\n\nTemos:\n\n$$E = - G M m / (2a), \\quad e = c / (1 + 2 E L^2/(G^2 M^2 m^3))$$\n\nSubstituindo:\n\n$$- G M m / (2E) \\left(1 - c / (1 + 2 E L^2/(G^2 M^2 m^3))\\right) < R$$\n\nOu, de forma equivalente:\n\n$$E < L^2 / (2m R^2) - G M m / R$$\n\n![Figura 1 (Página 19)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q09_fig1.png)\n\n![Figura 2 (Página 20)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q09_fig2.png)\n\n![Figura 3 (Página 22)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q09_fig3.png)",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

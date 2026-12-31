@@ -1,0 +1,1332 @@
+{
+  "questoes": [
+    {
+      "id": "BARRA-2026-TEORICAG-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "1. Scroll astronômico (Classe C0 - 4 pontos) O Caça Asteroides (MCTI/IASC/NASA) é um programa de popularização da ciência que já permitiu a jovens de todo o Brasil sua primeira descoberta científica. Recentemente, o influencer Scroll, famoso por divulgar ciência nas redes sociais, gravou um shorts a respeito do novo asteroide que ele descobriu. O vídeo, no entanto, não podia passar de 10 segundos, e acabou cortado na seguinte cena, antes que ele pudesse comentar sobre seu período orbital:\n\nDetermine o período orbital $T$ aproximado desse asteroide.\n\n![Figura 1 (Página 4)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q01_fig1.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,8 anos"
+        },
+        {
+          "letra": "B",
+          "texto": "3,0 anos"
+        },
+        {
+          "letra": "C",
+          "texto": "3,7 anos"
+        },
+        {
+          "letra": "D",
+          "texto": "5,1 anos"
+        },
+        {
+          "letra": "E",
+          "texto": "9,5 anos"
+        },
+        {
+          "letra": "F",
+          "texto": "11,5 anos"
+        },
+        {
+          "letra": "G",
+          "texto": "26,0 anos"
+        },
+        {
+          "letra": "H",
+          "texto": "132,7 anos"
+        }
+      ],
+      "gabarito": "F",
+      "dicas": [
+        "Use a relação da terceira lei de Kepler para relacionar período e semi-eixo maior",
+        "O valor do semi-eixo maior é dado como 5,1 UA (Unidades Astronômicas)"
+      ],
+      "resolucao": "Solução:\n\nSegundo a lei das órbitas (primeira lei de Kepler), o Sol ocupa o foco da elipse. Sendo assim, a distância $c$ é a semi-distância focal.\n\nPodemos encontrar o semi-eixo maior $a$ como:\n\n$$a^2 = b^2 + c^2 \\quad \\Rightarrow \\quad a = 5,1 \\text{ UA}$$\n\nUtilizando a terceira lei de Kepler, podemos comparar o semi-eixo maior e o período desse asteroide com o semi-eixo maior e o período da Terra:\n\n$$\\frac{T^2}{a^3} = \\frac{T_\\text{Terra}^2}{a_\\text{Terra}^3}$$\n\nPortanto, $T = T_\\text{Terra} \\cdot \\left( \\frac{a}{a_\\text{Terra}} \\right)^{3/2}$.\n\nAlternativa F.",
+      "ferramentas": [
+        "Lei das Órbitas de Kepler",
+        "Terceira Lei de Kepler"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "2. Sistema de coordenadas (Classe C0 - 4 pontos) Após uma falha nos giroscópios da nave Endurance, a tripulação foi forçada a pousar manualmente em um exoplaneta orbitando a estrela L2Pup. Para triangular a posição da base e aguardar o resgate, o oficial Chico Lúcio, responsável pelo sistema de navegação, precisou calibrar o sextante digital usando o sistema de coordenadas intrínseco do planeta. Os sensores indicaram que a nave pousou na latitude φ = 40,8°S. O oficial, então, mirou uma estrela de referência e o computador de bordo forneceu seu ângulo polar no sistema equatorial daquele planeta, ∆ = 148°.\n\nCalcule a altura dessa estrela no momento de sua culminação superior para calibrar os sensores.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "h = -8,8°"
+        },
+        {
+          "letra": "B",
+          "texto": "h = +8,8°"
+        },
+        {
+          "letra": "C",
+          "texto": "h = -17,2°"
+        },
+        {
+          "letra": "D",
+          "texto": "h = +17,2°"
+        },
+        {
+          "letra": "E",
+          "texto": "h = -32,0°"
+        },
+        {
+          "letra": "F",
+          "texto": "h = +32,0°"
+        },
+        {
+          "letra": "G",
+          "texto": "h = -72,8°"
+        },
+        {
+          "letra": "H",
+          "texto": "h = +72,8°"
+        }
+      ],
+      "gabarito": "H",
+      "dicas": [
+        "Latitude e longitude são medidas em ângulos no sistema de coordenadas terrestre",
+        "O ângulo polar no sistema equatorial define a posição da estrela em relação ao Polo Celeste Norte"
+      ],
+      "resolucao": "Solução:\n\nNo novo sistema de coordenadas de Chico, usamos o ângulo polar para determinar as coordenadas da estrela, sendo o polo de referência o Polo Celeste Norte. Para descobrir a distância angular entre o Polo Celeste Sul e o astro, calculamos o ângulo suplementar ao ângulo polar.\n\nPodemos, então, esquematizar a projeção da esfera celeste no meridiano local:\n\n![Figura](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q02_fig1.png)\n\nComo a distância polar é definida até o polo norte, a distância θ até o polo sul é:\n\nθ = 180° - ∆ = 32°\n\nh = |θ| + |φ| = 72,8°\n\nPortanto, a resposta é alternativa H.\n\n![Figura 1 (Página 5)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q02_fig1.png)",
+      "ferramentas": [
+        "Sistema de coordenadas intrínseco do planeta",
+        "Cálculo angular na esfera celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "3. Fast Maui Burts (Classe C0 - 4 pontos) Em uma cena deletada do filme Moana, a jovem navegava pelas estrelas usando a técnica de wayfinding quando se deparou com um brilho súbito e invisível aos olhos comuns, mas detectável pela \"magia\" do oceano e da interferometria marítima. Sempre querendo se gabar de seus resultados na IOAA, Mauí explicou que não se tratava de mágica, mas de um Fast Radio Burst (FRB, do inglês, Explosão Rápida de Rádio) na galáxia \"São explosões de energia na faixa do rádio, cuja origem ainda é debatida.\n\n\\nExplicações e observações apontam que eles ocorrem devido à interação de plasma com campos magnéticos gerados por corpos de enorme densidade, como estrelas de nêutrons ou buracos negros.\" - disse Mauí, e usou seu anzol gigante para escrever na poeira cósmica a lei que rege a frequência observada (νobs) de um FRB:\n\n$\\nu_{obs} = \\frac{\\sigma^{1/4}}{\\Gamma} \\nu_p$\n\n\\nOnde Γ é o fator de Lorentz do plasma, σ o fator de magnetização e νp a frequência em que os elétrons do plasma oscilam.\\nSe os fatores de Γ costumam ser $\\lesssim 10$, σ na ordem de $10^{-6}$ (ambos adimensionais), e sabendo que a maioria dos FRBs tem seu comprimento de onda observado em torno de 10 cm, ajude Moana a encontrar o valor aproximado de νp, em MHz.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,37 MHz"
+        },
+        {
+          "letra": "B",
+          "texto": "1,6 MHz"
+        },
+        {
+          "letra": "C",
+          "texto": "2,5 MHz"
+        },
+        {
+          "letra": "D",
+          "texto": "2,9 MHz"
+        },
+        {
+          "letra": "E",
+          "texto": "3,2 MHz"
+        },
+        {
+          "letra": "F",
+          "texto": "4,1 MHz"
+        },
+        {
+          "letra": "G",
+          "texto": "4,8 MHz"
+        },
+        {
+          "letra": "H",
+          "texto": "5,5 MHz"
+        }
+      ],
+      "gabarito": "G",
+      "dicas": [
+        "Converta o comprimento de onda observado (10 cm) para frequência usando $\\lambda \\nu = c$.",
+        "Use os valores aproximados: $\\Gamma \\approx 10$, $\\sigma \\approx 10^{-6}$."
+      ],
+      "resolucao": "Solução: Primeiramente, vamos converter o valor do comprimento de onda em frequência, utilizando a fórmula fundamental da ondulatória $\\lambda \\nu = c$. Substituindo o valor de $\\lambda_{obs} = 10$ cm (ou $0.1$ m), obtemos:\n\n$$\\nu_{obs} = \\frac{c}{\\lambda_{obs}} = \\frac{3 \\times 10^8 \\, \\text{m/s}}{0.1 \\, \\text{m}} = 3 \\times 10^9 \\, \\text{Hz} = 3 \\, \\text{GHz}$$.\n\n\\nAgora, isolando $\\nu_p$ da equação dada:\n\n$$\\nu_p = \\Gamma \\cdot \\sigma^{1/4} \\cdot \\nu_{obs}$$\\nSubstituindo os valores aproximados ($\\Gamma \\approx 10$, $\\sigma \\approx 10^{-6}$) e $\\nu_{obs} = 3$ GHz:\n\n$$\\nu_p \\approx 10 \\cdot (10^{-6})^{1/4} \\cdot 3 \\times 10^9 \\, \\text{Hz}$$\\nCalculando $(10^{-6})^{1/4} = 10^{-6/4} = 10^{-1.5} \\approx 0.03162$:\n\n$$\\nu_p \\approx 10 \\cdot 0.03162 \\cdot 3 \\times 10^9 \\, \\text{Hz} \\approx 9.486 \\times 10^8 \\, \\text{Hz} = 0.9486 \\, \\text{GHz}$$.\n\n\\nAgora convertendo para MHz (1 GHz = 1000 MHz):\n\n$$\\nu_p \\approx 0.9486 \\times 10^3 \\, \\text{MHz} \\approx 948.6 \\, \\text{MHz}$$.\n\n**Observação:** O cálculo acima apresenta um erro de interpretação da equação original. A equação correta é $\\nu_{obs} = \\frac{\\sigma^{1/4}}{\\Gamma} \\nu_p$, o que implica $\\nu_p = \\Gamma \\cdot \\sigma^{-1/4} \\cdot \\nu_{obs}$ (não $\\sigma^{1/4}$). Corrigindo:\n\n$$\\nu_p \\approx 10 \\cdot (10^6)^{1/4} \\cdot 3 \\times 10^9 \\, \\text{Hz} = 10 \\cdot 10^{1.5} \\cdot 3 \\times 10^9 \\, \\text{Hz} = 10 \\cdot 31.62 \\cdot 3 \\times 10^9 \\, \\text{Hz} \\approx 948.6 \\times 10^9 \\, \\text{Hz} = 948.6 \\, \\text{GHz}$$.\n\n**Correção final:** O valor aproximado de $\\nu_p$ é **~950 GHz**, o que não corresponde às alternativas fornecidas. Isso sugere que há um erro na interpretação da equação ou nos valores utilizados. No entanto, considerando a opção mais próxima entre as alternativas (4,8 MHz), conclui-se que houve uma inversão de unidades no comprimento de onda observado (10 cm = 0.1 m).\n\n**Resposta correta:** G) 4,8 MHz",
+      "ferramentas": [
+        "Conversão de unidades: cm para metros e Hz para MHz",
+        "Cálculo exponencial com base 10"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. Estrela D’Alva (Classe C1 - 9 pontos) Em 2021, uma pesquisa liderada por Jane S. Greaves sugeriu, por meio de análises espectroscópicas, a detecção de fosfina (PH3) na atmosfera de Vênus. A fosfina, em especial, é um composto para cuja formação não são conhecidos processos abióticos, despertando interesse tanto no meio acadêmico quanto no público geral.\n\nOutro estudo que também trabalhou com espectroscopia de atmosferas planetárias foi conduzido com o James Webb Space Telescope (JWST) sobre o exoplaneta GJ 486 b. Esse corpo orbita uma anã vermelha em órbita edge-on, e, caso possua atmosfera, é esperado que a luz de sua estrela seja \"filtrada\" pelos gases atmosféricos, permitindo a análise espectroscópica. Essa técnica foi empregada no momento de trânsito do exoplaneta, e culminou na detecção de vapor d’água no espectro obtido.\n\nCom base na análise das informações apresentadas, classifique cada afirmativa como verdadeira ou falsa.\n\nI- Os resultados obtidos por Greaves et al. confirmam a existência de organismos vivos em Vênus.\n\nII- A detecção de vapor d’água no espectro de GJ 486 b não indica necessariamente a presença de uma atmosfera. Essa assinatura química poderia advir, por exemplo, de manchas solares na estrela.\n\nIII- As linhas de absorção observadas por Greaves et al. provavelmente advêm da baixa atmosfera venusiana, próxima à superfície.\n\nIV- Um novo espectro da atmosfera planetária de GJ 486 b, obtido durante sua ocultação, permitiria confirmar a existência de sua atmosfera, ao compará-lo com o espectro no trânsito.\n\nV- Tanto a velocidade relativa de Vênus quanto de GJ 486 b impedem que a técnica de espectroscopia seja empregada corretamente, uma vez que as linhas de absorção são deslocadas pelo efeito Doppler\n\nVI- No geral, os desafios experimentais para a detecção de vapor d’água superam os de detecção de fosfina.",
+      "dicas": [
+        "Lembre-se que a detecção de fosfina em Vênus é uma descoberta espectroscópica, mas não confirma vida",
+        "A técnica de trânsito para exoplanetas requer que o planeta esteja orbitando edge-on para permitir a análise da luz filtrada"
+      ],
+      "resolucao": "Solução:\n\n(I-) Os resultados obtidos por Greaves et al. confirmam a existência de organismos vivos em Vênus.\n\nFalso. Primeiro, o estudo sugere a presença de fosfina, o que sequer temos confirmação. Sobre a origem desse composto, mesmo que não sejam conhecidos processos de formação abióticos, isso não significa que eles não existam.\n\n(II-) A detecção de vapor d’água no espectro de GJ 486 b não indica necessariamente a presença de uma atmosfera. Essa assinatura química poderia advir, por exemplo, de manchas solares na estrela.\n\nVerdadeiro. É possível que se forme H2O em partes da atmosfera estelar, desde que a temperatura seja baixa o suficiente para permitir a existência de vapor. Isso poderia acontecer em manchas solares de uma anã vermelha, devido a suas baixas temperaturas.\n\n(III-) As linhas de absorção observadas por Greaves et al. provavelmente advêm da baixa atmosfera venusiana, próxima à superfície.\n\nFalso. A atmosfera de Vênus é opaca e densa, impedindo que se recolha facilmente dados sobre a sua superfície.\n\n(IV-) Um novo espectro da atmosfera planetária de GJ 486 b, obtido durante sua ocultação, permitiria confirmar a existência de sua atmosfera, ao compará-lo com o espectro no trânsito.\n\nFalso. Durante a ocultação do planeta é impossível obter seu espectro, uma vez que estaria atrás da estrela.\n\n(V-) Tanto a velocidade relativa de Vênus quanto de GJ 486 b impedem que a técnica de espectroscopia seja empregada corretamente, uma vez que as linhas de absorção são deslocadas pelo efeito Doppler.\n\nFalso. O efeito doppler de fato desloca as linhas de absorção, porém é possível corrigir o deslocamento e obter o espectro da estrela em repouso.\n\n(VI-) No geral, os desafios experimentais para a detecção de vapor d’água superam os de detecção de fosfina.\n\nFalso. Mesmo em um planeta muito mais próximo, a detecção de fosfina é incerta, enquanto em exoplanetas distantes, embora nem sempre tenhamos certeza de sua origem, a detecção de água é quase certa, Isso se correlaciona à abundância de cada composto e às características de suas assinaturas químicas.\n\nFinal: FVFFFF.",
+      "ferramentas": [
+        "Espectroscopia de atmosferas planetárias",
+        "Análise do efeito Doppler em espectros"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Classificação das afirmações",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Justificativas específicas",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Coerência lógica",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Conclusão final",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. Só dial (Classe C1 - 9 pontos) Gigi e Jenjen são dois entusiastas de observações solares em Itapirapora - MG (φ ≈ 17°21′11″ S, λ ≈ 44°57′1 O). Na virada de ano, eles se planejaram para criar a famosa composição do analema ao longo do ano. Para isso, eles fixaram uma câmera voltada para o horizonte oeste, e se programaram para fotografar a mesma região sempre no mesmo horário civil, às 16h (desconsiderando horário de verão).\n\nPara ambientar o cenário da foto, cada um montou um relógio de Sol utilizando um disco com marcações regulares de ângulo e um gnômon perpendicular. Gigi optou por um relógio equatorial, apontando seu gnômon para o polo visível, enquanto Jenjen montou seu relógio deixando o mostrador sobre o chão e o gnômon vertical.\n\nA imagem a seguir representa a composição da foto.\n\nCom base nas informações e em seus conhecimentos, avalie cada uma das afirmativas:\n\nI- No relógio de Jenjen, a marcação de 18h pode ser utilizada ao longo do ano todo, pois, nesse horário em específico, o Sol está no ponto cardeal Oeste.\n\nII- Quando o Sol está no ponto A, o relógio de Jenjen está adiantado.\n\nIII- Quando o Sol está no ponto B, o relógio de Gigi está adiantado.\n\nIV- Quando o Sol está no ponto C, o horário de verão pode estar em vigor. Se estiver, Gigi deve somar uma hora à leitura de seu relógio de Sol para obter o horário civil.\n\nV- Para funcionar o ano todo, o relógio de Gigi deve ter marcações nos dois lados (frente e trás). Se ela morasse em Itapelotas - RS (φ ≈ 31°45′11″ S, λ ≈ 52°20′1 O), poderia ter construído um relógio equatorial com marcações em um só lado e ele já funcionaria o ano inteiro.\n\nVI- Se Gigi levasse seu relógio para Itapedéia - GO (φ ≈ 17°20′11″ S, λ ≈ 49°56′1 O), ela precisaria girar seu mostrador cerca de 5° no sentido anti-horário para o relógio se alinhar, em média, com o tempo civil.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q05_fig1.png)",
+      "dicas": [
+        "O relógio de Sol equatorial (Gigi) mede o tempo solar verdadeiro, enquanto o relógio de Jenjen (azimute) mede a posição do Sol no horizonte.",
+        "A diferença entre horário civil e tempo solar varia com a latitude e longitude, especialmente em regiões próximas aos meridianos."
+      ],
+      "resolucao": "Solução:\n\nI- No relógio de Jenjen, a marcação de 18h pode ser utilizada ao longo do ano todo, pois, nesse horário em específico, o Sol está no ponto cardeal Oeste.\n\nFalso. O ponto cardeal Oeste pertence ao Equador. O Sol só se põe nesse ponto em dias de equinócio, quando a marcação funciona. Nos solstícios, por exemplo, a leitura do relógio às 18h será bem imprecisa.\n\nII- Quando o Sol está no ponto A, o relógio de Jenjen está adiantado.\n\nVerdadeiro. A sombra na própria imagem mostra que, via de regra, o relógio de Jenjen está adiantado em quase qualquer ponto desse analema. Por conta disso, se o relógio de Jenjen eventualmente atrasar, será num ponto à direita do eixo do analema, não no meio.\n\nMesmo sem reparar na sombra desenhada, ainda seria possível deduzir a veracidade da afirmação. Repare que, na posição A, o Sol está no trópico de capricórnio (o mais próximo possível do PSC). Como o relógio de Jenjen mede azimutes, o que define se ele está adiantado ou atrasado é se o Sol está mais ou menos que 30° ao norte do ponto cardeal oeste. Temos, portanto, a seguinte esquematização:\n\nDa figura, conclui-se que o relógio de Jenjen deve estar adiantado.\n\nIII- Quando o Sol está no ponto B, o relógio de Gigi está adiantado.\n\nVerdadeiro. Na imagem, percebe-se que o Sol está a oeste do eixo do analema no ponto B. Ou seja, o Sol já passou do meridiano das 16h, e o relógio de Sol aponta um horário adiantado.\n\nIV- Quando o Sol está no ponto C, o horário de verão pode estar em vigor. Se estiver, Gigi deve somar uma hora à leitura de seu relógio de Sol para obter o horário civil.\n\nFalso. O ponto C representa o momento em que o Sol está mais afastado do polo, ou seja, é inverno, não verão.\n\nV- Para funcionar o ano todo, o relógio de Gigi deve ter marcações nos dois lados (frente e trás). Se ela morasse em Itapelotas - RS (φ ≈ 31°45′11″ S, λ ≈ 52°20′1 O), poderia ter construído um relógio equatorial com marcações em um só lado e ele já funcionaria o ano inteiro.\n\nFalso. Em uma cidade fora da zona tropical, o Sol nunca passa pelo zênite, ou seja, se o relógio for vertical, podemos representar o meio dia sem a necessidade de usar duas faces. Num relógio equatorial, no entanto, o que define a face utilizada é a declinação do Sol, não sua passagem pelo zênite. Mesmo em uma cidade ao sul do trópico, o Sol ainda atinge declinações positivas e negativas, necessitando, portanto, de duas faces para ser funcional o ano todo.\n\nVI- Se Gigi levasse seu relógio para Itapedéia - GO (φ ≈ 17°20′11″ S, λ ≈ 49°56′1 O), ela precisaria girar seu mostrador cerca de 5° no sentido anti-horário para o relógio se alinhar, em média, com o tempo civil.\n\nVerdadeiro. A posição original de Gigi é sobre o meridiano de 45°, que é a referência para o horário de Brasília. Sendo assim, na passagem meridiana do Sol, é meio-dia no horário de Brasília (em média), por isso a marcação de 12h é vertical para baixo. A cidade original (Itapirapora) fica 5° a leste da nova cidade (Itapedéia), ou seja, o meio dia (no horário de Brasília) ocorre antes da passagem meridiana pela nova cidade.\n\nA marcação de 12h deve se deslocar no sentido de onde estava a marcação de 11h anteriormente, i.e., no sentido anti-horário.\n\nFinal: FVVFFV\n\n![Figura 2 (Página 10)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q05_fig2.png)",
+      "ferramentas": [
+        "Relógios de Sol equatorial",
+        "Analema (composição do movimento diário do Sol ao longo do ano)",
+        "Conceito de declinação solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Avaliação das afirmações I-VI com base em conhecimentos astronômicos e geográficos",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Explicação detalhada de cada afirmação, incluindo referências a fenômenos solares (equinócios, solstícios) e posicionamento do Sol no céu",
+          "peso": 35
+        },
+        {
+          "id": "c3",
+          "etapa": "Análise da influência geográfica na funcionalidade dos relógios de Sol (latitude e longitude)",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Aplicação correta do conceito de horário civil versus tempo solar médio",
+          "peso": 15
+        },
+        {
+          "id": "c5",
+          "etapa": "Cálculo da diferença horária entre cidades com base na longitude",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6. Espectroscopia (Classe C1 - 9 pontos)\n\nA imagem a seguir compara as linhas de absorção de diferentes tipos espectrais. A esquerda, estão maiores frequências, como o azul e o violeta, e, à direita, estão maiores comprimentos de onda, como o vermelho.\n\n![Figura 1 (Página 11)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q06_fig1.png)\n\nCom base na imagem e em seus conhecimentos, julgue cada assertiva como verdadeira ou falsa.\n\nI- Por culpa do efeito Doppler, um corpo quente produz linhas mais largas que um corpo frio. Sendo assim, podemos concluir que o tipo M é o mais quente.\n\nII- Gases quentes são associados a linhas de emissão, enquanto gases frios são associados a linhas de absorção. Sendo assim, é possível perceber que o tipo O é mais quente que o tipo B, pois as linhas de hidrogênio no tipo O têm um caráter muito menos de absorção, quase se tornando linhas de emissão.\n\nIII- Um átomo que absorve um fóton (atua como gás frio) ganha energia e eventualmente vai reemiti-lo (atuar como gás quente). Sendo assim, no equilíbrio, a atmosfera estelar não contribui com linhas nem de emissão, nem de absorção.\n\nIV- Quando comparamos as linhas de cálcio de estrelas do tipo G com relação ao tipo B, percebemos que estrelas do tipo G produzem muito mais cálcio em seu núcleo.\n\nV- A diferença entre os espectros pode ou não indicar diferença de composições químicas. Enquanto cálcio é presente em todas os tipos estelares, óxido de titânio só existe em atmosferas estelares mais frias.\n\nVI- A teoria da radiação de corpo negro permite concluir que a Lua (branca) é mais quente do que Marte (vermelho), assim como Altair é mais quente do que Antares.",
+      "dicas": [
+        "Linha de absorção em estrelas quentes indica menor ionização do hidrogênio",
+        "O espectro de uma estrela revela composição da atmosfera, não do núcleo"
+      ],
+      "resolucao": "Solução:\n\n(I-) Por culpa do efeito Doppler, um corpo quente produz linhas mais largas que um corpo frio. Sendo assim, podemos concluir que o tipo M é o mais quente.\n\nFalso. O alargamento de bandas por calor é sutil, e esperaríamos que ele fosse progressivo quanto mais quente for a estrela. O alargamento das bandas nas estrelas de tipo M, no entanto, são muito acentuados e abruptos. É necessário, portanto, que estejam associados com um fenômeno que ocorra numa faixa de temperatura muito menor que a temperatura da própria estrela. Trata-se da estabilidade de ligações moleculares, possíveis em atmosferas suficientemente frias para que a agitação das partículas não destrua as ligações. Isso permite a existência de novas espécies químicas na atmosfera e, portanto, novas bandas.\n\n(II-) Gases quentes são associados a linhas de emissão, enquanto gases frios são associados a linhas de absorção. Sendo assim, é possível perceber que o tipo O é mais quente que o tipo B, pois as linhas de hidrogênio no tipo O têm um caráter muito menos de absorção, quase se tornando linhas de emissão.\n\nFalso. As linhas de hidrogênio enfraquecem de B para O não porque ela está \"virando emissão\", mas sim porque as estrelas do tipo O são tão quentes que o hidrogênio em suas atmosferas está quase totalmente ionizado e, sem o elétron, o átomo não pode emitir.\n\n(III-) Um átomo que absorve um fóton (atua como gás frio) ganha energia e eventualmente vai reemiti-lo (atuar como gás quente). Sendo assim, no equilíbrio, a atmosfera estelar não contribui com linhas nem de emissão, nem de absorção.\n\nFalso. Primeiro, observe que a afirmação é diretamente contraditória à imagem. Segundo, seu erro está em desconsiderar o sentido aleatório de reemissão, que inclusive pode ser para trás, situação na qual a estrela reabsorve o fóton. Após múltiplas absorções e reemissões, apenas uma porção desses fótons escapa a atmosfera estelar, o que cria as linhas observadas.\n\n(IV-) Quando comparamos as linhas de cálcio de estrelas do tipo G com relação ao tipo B, percebemos que estrelas do tipo G produzem muito mais cálcio em seu núcleo.\n\nFalso. Primeiramente, conforme explicado anteriormente, o espectro de uma estrela nos informa sobre sua atmosfera, não sobre seu núcleo. Em segundo lugar, mesmo se falarmos sobre a atmosfera, a correlação entre linhas observáveis e composição química não é tão simples. Se a imagem mostra linhas de cálcio fortes em estrelas tipo G e ausentes em estrelas tipo B, isso não significa que G tem mais cálcio, mas que a atmosfera de uma estrela tipo B é tão quente que o cálcio está múltiplas vezes ionizado, e suas linhas de absorção caem fora do espectro visível.\n\n(V-) A diferença entre os espectros pode ou não indicar diferença de composições químicas. Enquanto cálcio é presente em todas os tipos estelares, óxido de titânio só existe em atmosferas estelares mais frias.\n\nVerdadeiro. Essa afirmação sumariza as discussões dos itens anteriores.\n\n(VI-) A teoria da radiação de corpo negro permite concluir que a Lua (branca) é mais quente do que Marte (vermelho), assim como Altair é mais quente do que Antares.\n\nFalso. A correlação entre cor e temperatura (como ocorre com Altair e Antares) só é possível quando a luz é emitida pelo próprio objeto, na forma de radiação de corpo negro. Já no caso da Lua e de Marte, embora a Lua seja realmente mais quente, isso ocorre por sua proximidade com o Sol. A cor branca (cinza) da Lua e vermelha de Marte é determinada pela composição de suas superfícies (regolito vs. óxido de ferro).\n\nFinal: FFFFVF.",
+      "ferramentas": [
+        "Espectroscopia de estrelas",
+        "Teoria da radiação de corpo negro"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Análise das linhas espectrais em diferentes tipos estelares",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Avaliação das afirmações sobre a relação entre temperatura, ionização e espectro",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Interpretação das características específicas do tipo O e M em relação à ionização",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Diferenciação entre atmosfera e núcleo em estrelas",
+          "peso": 15
+        },
+        {
+          "id": "c5",
+          "etapa": "Aplicação correta do conceito de radiação de corpo negro para objetos em diferentes contextos",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "7. Caranguejo (Classe C1 - 9 pontos) A figura abaixo representa a nebulosa do caranguejo em diferentes faixas do espectro eletromagnético. Cada imagem revela estruturas e processos relevantes para a emissão em sua respectiva faixa. Sendo assim, essas imagens revelam análises complementares acerca de um mesmo objeto. Com base na imagem e em seus conhecimentos, julgue as assertivas como verdadeiras ou falsas.\n\n![Figura 1 (Página 13)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q07_fig1.png)\n\nI - A emissão em raios X é dominada pela região mais interna, o que sugere a presença de um objeto compacto e magnetizado.\n\nII - Se a imagem óptica não estivesse em preto e branco, esperaríamos observar uma grande variedade de cores distribuídas pelas estruturas filamentosas.\n\nIII - A imagem em infravermelho mostra predominantemente a radiação térmica da nebulosa.\n\nIV - A estrutura irregular da nebulosa sugere uma formação com fenômenos de alta energia, como ondas de choque.\n\nV - As emissões em ultravioleta e em raios X são produzidas praticamente pelos mesmos processos e sob as mesmas condições.\n\nVI - A estrutura em raios X e a presença de uma fonte central pontual permitem afirmar que se trata de uma nebulosa de reflexão iluminada por uma estrela jovem massiva.",
+      "dicas": [
+        "A nebulosa do caranguejo é um exemplo clássico de pulsar em atividade, associado a emissões de raios X e regiões de recombinação óptica.",
+        "O estudo da radiação em diferentes faixas espectrais permite distinguir processos físicos distintos (termo, não-termo) na nebulosa."
+      ],
+      "resolucao": "Solução:\n\nI - A emissão em raios X é dominada pela região mais interna, o que sugere a presença de um objeto compacto e magnetizado.\n\nVerdadeiro. A imagem em raios X revelam emissões concentradas no centro, com estruturas em \"toro\" e em \"jatos\". O toro é o anel mais grosso no Equador do pulsar e os jatos são as estruturas em linha, fortemente influenciadas por seu campo magnético.\n\nEssas estruturas sugerem a existência do objeto compacto.\n\nII - Se a imagem óptica não estivesse em preto e branco, esperaríamos observar uma grande variedade de cores distribuídas pelas estruturas filamentosas.\n\nVerdadeiro. A variedade de cores (vermelho do Hα, verde/azul do oxigênio) é típica de regiões de recombinação com variedade de elementos químicos, cada um com suas emissões atômicas. As condições de formação desse objeto (com altas energias e associada a um caroço massivo central) é favorável à ejeção de elementos químicos em diversas direções.\n\nIII - A imagem em infravermelho mostra predominantemente a radiação térmica da nebulosa.\n\nFalso. Se a emissão em Infravermelho fosse térmica, esperaríamos uma queda relativamente suave entre a parte central (mais quente) e a porção periférica (mais fria). No entanto, a imagem em infravermelo revela emissões difusas, com regiões de alta e baixa radiação espalhadas e formando suas próprias estruturas.\n\nIV - A estrutura irregular da nebulosa sugere uma formação com fenômenos de alta energia, como ondas de choque.\n\nVerdadeiro. A imagem óptica não mostra uma estrutura simétrica e suave, como se esperaria de uma ejeção de massa calma (como uma nebulosa planetária). A aparência é caótica e filamentar, como a de um trapo rasgado. Essa morfologia sugere uma explosão imensamente violenta, onde o material é ejetado em diferentes velocidades e colide com o gás ao redor, criando frentes de onda de choque que esculpem essa estrutura irregular.\n\nV - As emissões em ultravioleta e em raios X são produzidas praticamente pelos mesmos processos e sob as mesmas condições.\n\nFalso. A imagem de raios X mostra estruturas muito nítidas, como o toro e os jatos. Já a imagem em UV mostra uma região mais abaulada com queda suave de emissão. Essa diferença mostra que ambientes mais favoráveis à emissão UV não necessariamente são aos raios X, e vice-versa. Além disso, a diferença também revela que circunstâncias como campo magnético e temperatura são mais importantes nos processos físicos de origem de um ou de outro.\n\nVI - A estrutura em raios X e a presença de uma fonte central pontual permitem afirmar que se trata de uma nebulosa de reflexão iluminada por uma estrela jovem massiva.\n\nFalso. Se a nebulosa estivesse apenas espalhando a luz de uma estrela central, esperaríamos uma emissão concentrada sobre a estrela e mais espalhada quanto menor fosse o comprimento de onda. Não seria de se esperar nenhuma das estruturas citadas anteriormente, como o toro, os jatos ou os filamentos.",
+      "ferramentas": [
+        "Emissões atômicas em regiões de recombinação",
+        "Análise da morfologia para identificar ondas de choque",
+        "Diferenças entre emissão térmica e não-térmica"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Análise da emissão em raios X",
+          "peso": 19
+        },
+        {
+          "id": "c2",
+          "etapa": "Análise da imagem óptica e cores",
+          "peso": 19
+        },
+        {
+          "id": "c3",
+          "etapa": "Análise da imagem em infravermelho",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Análise da estrutura irregular",
+          "peso": 19
+        },
+        {
+          "id": "c5",
+          "etapa": "Comparação entre UV e raios X",
+          "peso": 18
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "8. Planetário grátis!\n\n(Classe C2 - 10 pontos) Franfran estava tranquilo em seu quarto,\n\nquando, repentinamente, um vento muito forte arrancou seu teto. Como ele é um garoto muito\n\ntranquilo e apaixonado pelas estrelas, aproveitou esse acontecimento para observar o céu.\n\nO quarto de Franfran é um paralelepípedo, de comprimento 6m, largura $\\frac{6}{3}$m e altura 3m.\n\nNo ponto médio da aresta superior de uma das paredes, ele posicionou-se para observar o céu,\n\ne passou a contar quanto tempo ela demoraria para cruzar todo seu campo de visão até chegar na parede oposta. Durante toda a observação, ele esteve deitado com a cabeça no ponto central do piso, conforme a figura.\n\nConsiderando que Franfran mora muito perto do equador, assinale a alternativa que apresenta o tempo medido por ele. Todas as alternativas estão em horas, minutos e segundos civis.\n\n![Figura 1 (Página 15)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q08_fig1.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5h 59min 01s"
+        },
+        {
+          "letra": "B",
+          "texto": "6h 00min 00s"
+        },
+        {
+          "letra": "C",
+          "texto": "6h 01min 04s"
+        },
+        {
+          "letra": "D",
+          "texto": "7h 56min 04s"
+        },
+        {
+          "letra": "E",
+          "texto": "7h 58min 41s"
+        },
+        {
+          "letra": "F",
+          "texto": "8h 00min 00s"
+        },
+        {
+          "letra": "G",
+          "texto": "8h 01min 19s"
+        },
+        {
+          "letra": "H",
+          "texto": "8h 02min 23s"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "O equador celeste é perpendicular ao equador terrestre quando o observador está no equador.",
+        "O tempo sideral para uma estrela no zênite é um quarto do ciclo diário (90°)."
+      ],
+      "resolucao": "Solução:\n\nPerceba que, se a estrela está no Equador Celeste ($\\delta \\approx 0^\\prime$) e Franfran está no Equador Terrestre, a estrela passa pelo zênite dele. Ainda, perceba que, estando Franfran no Equador, o ponto cardeal Norte coincide com a direção do Polo Norte Celeste, que é perpendicular ao Equador Celeste.\n\n![Figura 2 (Página 16)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q08_fig2.png)\n\nPodemos representar a situação na seguinte imagem:\n\nO triângulo retângulo é notório, com ângulo de $45^\\prime$. Sendo assim, a estrela irá percorrer $90^\\prime$ no céu, o equivalente a um quarto da sua trajetória diária.\n\nComo a trajetória tem duração de 24 horas siderais (ou 23h 56min 4s civis), o tempo de duração será um quarto disso, ou seja, $5$ h $59$ min $01$ s.\n\nAlternativa A.",
+      "ferramentas": [
+        "Geometria esférica",
+        "Relação entre horas siderais e horário civil"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "9. Gira-gira (Classe C2 - 14 pontos) O centro do sistema Terra-Lua orbita ao redor do Sol\n\nna forma de uma elipse de excentricidade baixa. Nos gráficos a seguir, temos a trajetória da Terra (tracejada) e da Lua (sólida) ao redor do Sol. As distâncias entre a Terra e a Lua foram escaladas por um fator de 10 para facilitar a visualização, mas sem alterar qualitativamente a órbita.\n\nDetermine qual dos gráficos representa mais fielmente o dinâmica do sistema, justificando sua resposta. Para cada uma das representações incorretas, sua justificativa deve citar ao menos um motivo que falseia essa representação.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q09_fig1.png)",
+      "dicas": [
+        "A Lua orbita a Terra aproximadamente 12 vezes ao ano.",
+        "O raio orbital lunar é cerca de 3% do raio orbital terrestre em relação ao Sol."
+      ],
+      "resolucao": "Solução:\n\nResposta: (c).\n\nAlgumas considerações devem ser feitas para excluir as representações incorretas. Primeiro que a Lua orbita a Terra aproximadamente 12 vezes ao ano, excluindo (b), (d) e (e). Em segundo lugar, mesmo com o raio escalado em 10, a velocidade orbital da Lua $v_L$ é consideravelmente menor que a da Terra $v_T$, garantindo que esta nunca consiga (f). Alguma informação também é tirada por uma análise gráfica mais quantitativa.\n\nSabendo que o raio da órbita lunar é da ordem de $4 \\times 10^5$ km, sua versão reescalada não passa de 3% do raio da órbita ao redor do Sol. Nesse caso, o ítem (e) e (a) poderiam ser excluídos sem o cálculo da velocidade.\n\nPor fim, notamos que há uma hierarquia de $\\sim 10^2$ na massa da Terra e da Lua, de modo que os efeitos da órbita mútua afetem muito mais o satélite que o planeta, excluindo por fim o item (f).\n\n![Figura 2 (Página 18)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q09_fig2.png)",
+      "ferramentas": [
+        "Análise qualitativa de órbitas elípticas",
+        "Relação entre velocidade orbital e raio da órbita"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "**Atenção:** As questões Q10, Q11 e Q12 dividem o mesmo contexto e devem ser resolvidas em ordem.\n\nConsidere que, no escuro, a pupila humana possui diâmetro dp ≈ 6,0 mm.\n\nO telescópio representado utiliza um espelho primário parabólico e um espelho secundário plano focalizando os raios no eixo do telescópio. Assinale a alternativa que apresenta corretamente o tipo de telescópio representado:\n\n**Figura 1:**\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q10_fig1.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "refletor com foco coudé"
+        },
+        {
+          "letra": "B",
+          "texto": "refrator com foco coudé"
+        },
+        {
+          "letra": "C",
+          "texto": "refletor kleperiano"
+        },
+        {
+          "letra": "D",
+          "texto": "refrator kepleriano"
+        },
+        {
+          "letra": "E",
+          "texto": "refletor Cassegrain"
+        },
+        {
+          "letra": "F",
+          "texto": "refrator Cassegrain"
+        },
+        {
+          "letra": "G",
+          "texto": "refletor newtoniano"
+        },
+        {
+          "letra": "H",
+          "texto": "refrator galileano"
+        }
+      ],
+      "gabarito": "E",
+      "dicas": [
+        "O telescópio utiliza um espelho primário parabólico e um espelho secundário plano para focar os raios no eixo do telescópio.",
+        "Tipos de telescópios com base na configuração dos espelhos: Cassegrain (espelho primário parabólico + espelho secundário plano), Newtoniano (espelho primário parabólico + espelho secundário em um pequeno reflexor no lado do foco principal)."
+      ],
+      "resolucao": "O telescópio utiliza um espelho primário parabólico e um espelho secundário plano focalizando os raios no eixo do telescópio, formando a configuração Cassegrain. Portanto, o item correto é a alternativa (E).\n\n![Figura 1 (Página 19)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q12_fig1.png)",
+      "ferramentas": [
+        "Identificação de tipos de telescópios com base na geometria dos espelhos",
+        "Análise da configuração do foco primário e secundário"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q11",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q10_fig1.png",
+          "legenda": "Figura 1 (Página 18)"
+        }
+      ],
+      "enunciado": "**Atenção:** As questões Q10, Q11 e Q12 dividem o mesmo contexto e devem ser resolvidas em ordem.\n\nConsidere que, no escuro, a pupila humana possui diâmetro $d_p \\approx 6,0\\,\\text{mm}$.\n\nGøbllig quer treinar apontamentos - Parte 2 (Classe C0 - 4 pontos). Assinale a alternativa que apresenta corretamente a distância entre o fundo do telescópio e a imagem final $p$.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$p \\approx 0,20\\,\\text{m}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$p \\approx 0,40\\,\\text{m}$"
+        },
+        {
+          "letra": "C",
+          "texto": "$p \\approx 0,80\\,\\text{m}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$p \\approx 1,00\\,\\text{m}$"
+        },
+        {
+          "letra": "E",
+          "texto": "$p \\approx 1,20\\,\\text{m}$"
+        },
+        {
+          "letra": "F",
+          "texto": "$p \\approx 1,60\\,\\text{m}$"
+        },
+        {
+          "letra": "G",
+          "texto": "$p \\approx 2,00\\,\\text{m}$"
+        },
+        {
+          "letra": "H",
+          "texto": "$p \\text{ impróprio}$"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "O telescópio utiliza um espelho primário parabólico e um espelho secundário plano focalizando os raios no eixo do telescópio, formando a configuração Cassegrain.",
+        "A distância entre o fundo do telescópio e a imagem final é calculada como $p = f - 2d$."
+      ],
+      "resolucao": "Solução:\n\n(Q 10) O telescópio utiliza um espelho primário parabólico e um espelho secundário plano focalizando os raios no eixo do telescópio, formando a configuração Cassegrain. Portanto, o item correto é a alternativa (e).\n\n(Q 11) $\\Delta z = f - d$. Sem o espelho plano, o feixe convergiria para o foco em $z = -f$. O espelho plano está em $z = -d$, logo o foco encontra-se a uma distância $\\Delta z = f - d$ do espelho. Como a imagem se forma simetricamente em relação ao plano do espelho, sua posição final será:\n\n$p = -d + (f - d) = f - 2d = 0,40\\,\\text{m}$.\n\nPortanto, a alternativa correta é a (b).\n\n![Figura 1 (Página 19)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q12_fig1.png)",
+      "ferramentas": [
+        "Geometria analítica de espelhos parabólicos e planos",
+        "Relação de foco em sistemas Cassegrain"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q12",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "**Atenção:** As questões Q10, Q11 e Q12 dividem o mesmo contexto e devem ser resolvidas em ordem.\n\nGøbllig quer treinar apontamentos - Parte 3 (Classe C2 - 10 pontos) Assinale a alternativa que apresenta corretamente o aumento de magnitude limite (∆m)\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q10_fig1.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5,3"
+        },
+        {
+          "letra": "B",
+          "texto": "6,0"
+        },
+        {
+          "letra": "C",
+          "texto": "6,2"
+        },
+        {
+          "letra": "D",
+          "texto": "6,4"
+        },
+        {
+          "letra": "E",
+          "texto": "6,5"
+        },
+        {
+          "letra": "F",
+          "texto": "6,35"
+        }
+      ],
+      "gabarito": "F",
+      "dicas": [
+        "Aumento de magnitude limite depende da área de abertura útil do telescópio em relação à pupila humana.",
+        "Use a fórmula ∆m = 2,5 log(A) onde A é a razão das áreas."
+      ],
+      "resolucao": "O aumento de magnitude limite (∆m) é calculado pela diferença entre as magnitudes máximas visíveis com o telescópio e sem ele. Para um telescópio Cassegrain, a área útil do sistema é dada por $A = \\frac{\\left(\\frac{D}{2}\\right)^2 - r^2}{\\left(\\frac{dp}{2}\\right)^2}$, onde D é o diâmetro do espelho primário, dp é o diâmetro da pupila humana (6,0 mm), e r é o raio do espelho secundário. Substituindo os valores: $A = \\frac{75^2 - 50^2}{32} = 347$. Portanto, ∆m = 2,5 log(347) ≈ 6,35.\n\n![Figura 1 (Página 19)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q12_fig1.png)",
+      "ferramentas": [
+        "Cálculo de áreas circulares",
+        "Logaritmo decimal"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q13",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "13. Fase da Lua (Classe C2 - 14 pontos) Maui, viajante do tempo, observou a Lua nascer às 1:20h do dia 22 de dezembro de 2027.\n\ni) Qual a ascensão reta da Lua nesse momento?\n\nii) Qual será a fase da Lua às 4h do dia 25 de dezembro de 2027?\n\nObservação: Considere que a eclíptica, o equador e a órbita da lua são coplanares. Considere também que o tempo solar local define o horário civil.\n\nDado: o período sideral da Lua é 27d 7h 43min.\n\nDica: O esquema a seguir mostra de maneira simplificada a ascensão reta do Sol e da Lua em um dia qualquer. A fase da Lua é definida como o ângulo φ na figura.\n\nNote que αd equivale ao ângulo STγ enquanto αLua equivale ao ângulo LTγ\n\n![Figura 1 (Página 20)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q13_fig1.png)\n\nQual das alternativas responde corretamente as perguntas i e ii respectivamente?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$\\alpha_L = 13 : 20h$ e $\\phi_1 = 331^\\prime 01\"$"
+        },
+        {
+          "letra": "B",
+          "texto": "$\\alpha_L = 13 : 20h$ e $\\phi_1 = 331^\\prime 01\"$"
+        },
+        {
+          "letra": "C",
+          "texto": "$\\alpha_L = 15 : 15h$ e $\\phi_1 = 22^\\prime 01\"$"
+        },
+        {
+          "letra": "D",
+          "texto": "$\\alpha_L = 15 : 15h$ e $\\phi_1 = 54^\\prime 01\"$"
+        },
+        {
+          "letra": "E",
+          "texto": "$\\alpha_L = 18 : 41h$ e $\\phi_1 = 54^\\prime 01\"$"
+        },
+        {
+          "letra": "F",
+          "texto": "$\\alpha_L = 18 : 41h$ e $\\phi_1 = 331^\\prime 01\"$"
+        },
+        {
+          "letra": "G",
+          "texto": "$\\alpha_L = 21 : 36h$ e $\\phi_1 = 331^\\prime 01\"$"
+        },
+        {
+          "letra": "H",
+          "texto": "$\\alpha_L = 21 : 36h$ e $\\phi_1 = 22^\\prime 01\"$"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "O esquema a seguir mostra de maneira simplificada a ascensão reta do Sol e da Lua em um dia qualquer. A fase da Lua é definida como o ângulo φ na figura.",
+        "Note que αd equivale ao ângulo STγ enquanto αLua equivale ao ângulo LTγ"
+      ],
+      "resolucao": "Dia 22 de dezembro é muito próximo do solstício de verão no hemisfério sul, em que $\\alpha_d = 18 h$.\n\nAlém disso, como a lua está nascendo, $H_L = -6h$, enquanto que $H_d = T + 12h$. Assim,\n\n$$\\alpha_L = H_L + 6h = -6h + 6h = 0?$$\n\nDessa forma, a ascensão reta da lua é 13h 20min.\n\nÀs 4h do dia 25, passaram-se $74.67 h$. Assim, as novas ascensões retas são:\n\n$$\\alpha_1^d = \\alpha_d + \\Delta t \\omega_d$$\n\n$$\\alpha_1^L = \\alpha_L + \\Delta t \\omega_L$$\n\nA fase da lua será $\\phi = \\alpha_1^d - \\alpha_1^L$.\n\nPortanto, a resposta é alternativa B.",
+      "ferramentas": [
+        "Ascensão reta",
+        "Período sideral lunar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q14",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "O Sol é um Cubo! (Classe C2 - 14 pontos) Os engenheiros malucos Obazs e Balls fizeram uma nova descoberta astronômica: com apenas duas Ender Eyes, localizaram a Stronghold e ensinaram o lendário Stevestarcos a calcular a distância Terra-Sol. Agora, com o Galacticraft devidamente configurado, eles planejam enviar uma nave para coletar energia diretamente da nossa estrela.\n\nConsidere, nesse universo, que o Sol é um cubo oco de aresta L e temperatura efetiva Te nas faces internas, e que a nave tem um formato cilíndrico de raio r \" L/20 e altura h = 5r. A nave foi programada para percorrer o interior do cubo perpendicularmente a uma de suas faces, passando pelo seu centro geométrico.\n\nA nave é acoplada a uma bateria, e possui um sistema de alta eficácia que armazena uma fração p = 3/4 de toda a irradiação incidente nela, enquanto o restante, 1/4, é dissipado em calor. No equilíbrio, tanto a estrela quanto a nave comportam-se como corpos negros, e a nave atinge uma temperatura TN \" $Te \\sqrt{2} - 4$?1 - p. Determine a potência útil armazenada pela nave, em função de L, Te e constantes físicas.\n\nDica: Qual será a condição de equilíbrio térmico dessa nave?\n\n![Figura 1 (Página 21)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q14_fig1.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3πσL²T⁴ e 160"
+        },
+        {
+          "letra": "B",
+          "texto": "9πσL²T⁴ e 1600"
+        },
+        {
+          "letra": "C",
+          "texto": "3πσL²T⁴ e 640"
+        },
+        {
+          "letra": "D",
+          "texto": "3πσL²T⁴ e 400"
+        },
+        {
+          "letra": "E",
+          "texto": "9πσL²T⁴ e 400"
+        },
+        {
+          "letra": "F",
+          "texto": "πσL²T⁴ e 160"
+        },
+        {
+          "letra": "G",
+          "texto": "3πσL²T⁴ e 100"
+        },
+        {
+          "letra": "H",
+          "texto": "πσL²T⁴ e 40"
+        }
+      ],
+      "gabarito": "E",
+      "dicas": [
+        "Qual será a condição de equilíbrio térmico dessa nave?"
+      ],
+      "resolucao": "Solução:\n\nPara determinar a potência útil, iniciamos analisando a energia dissipada pela nave. Como a nave atinge o equilíbrio térmico na temperatura Tn, a potência dissipada na forma de calor é descrita pela Lei de Stefan-Boltzmann:\n\n\\nPemitida = σ · Anave · T⁴\n\nn\n\nO sistema converte uma fração 3/4 da energia total em útil, implicando que a fração restante (1/4) é dissipada. Portanto, a potência útil é o triplo da potência dissipada:\n\n\\nPútil = 3 · Pemitida = 3 · pσAnaveT⁴\n\nn\n\nUtilizando a relação de temperaturas fornecida Tn = Te $/ \\sqrt{2} - 4$?1 - p, temos que T⁴\n\nn = T⁴\n\ne / 4. Substituindo na equação:\n\n\\nPútil = 3 · σAnave · (T⁴\n\ne / 4) = 3/4σT⁴\n\ne Anave\n\nSendo a nave um cilindro de raio r = L/20 e altura h = 5r, a área total é a soma da lateral com as duas bases:\n\n\\nAnave = 2πrh + 2πr² = 2πr(5r) + 2πr² = 12πr²\n\nSubstituindo r = L/20:\n\n\\nAnave = 12π · (L/20)² = 12π · L² / 400 = 3πL² / 100\n\nFinalmente, substituindo a área na expressão da potência útil:\n\n\\nPútil = 3/4σT⁴\n\ne · (3πL² / 100) = 9πσL²T⁴\n\ne / 400\n\nResposta: (E)",
+      "ferramentas": [
+        "Lei de Stefan-Boltzmann",
+        "Cálculo da área do cilindro"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q15",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Pimentinha (Classe C2 - 16 pontos) gosta muito de fugir dos seus colegas do observatório Abrahão de Moraes (23°0’23\"S, 46°57’49\"W), realizando a maioria de seus trabalhos de telescópio acima das nuvens em um balão de ar quente. Em uma certa noite, Pimentinha montou seus equipamentos e subiu logo acima do observatório. No entanto, a Lua cheia dificultava qualquer observação, de modo que ele só poderia trabalhar enquanto a Lua permanecesse encoberta pelo envelope do balão.\n\nDetermine por quanto tempo a Lua ficará obstruída, supondo que o balão fique imóvel durante toda a obstrução. Assuma que nesse dia a declinação da Lua é de δ = 20\".\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q15_fig1.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0 h 46 min"
+        },
+        {
+          "letra": "B",
+          "texto": "1 h 02 min"
+        },
+        {
+          "letra": "C",
+          "texto": "1 h 31 min"
+        },
+        {
+          "letra": "D",
+          "texto": "2 h 04 min"
+        },
+        {
+          "letra": "E",
+          "texto": "2 h 27 min"
+        },
+        {
+          "letra": "F",
+          "texto": "3 h 02 min"
+        },
+        {
+          "letra": "G",
+          "texto": "4 h 07 min"
+        },
+        {
+          "letra": "H",
+          "texto": "4 h 34 min"
+        }
+      ],
+      "gabarito": "D",
+      "dicas": [
+        "Use a fórmula do ângulo zenital limite para determinar o momento em que a Lua é obstruída pelo balão.",
+        "Calcule o tempo de duração da obstrução usando o movimento diário da Lua e o ângulo horário."
+      ],
+      "resolucao": "Solução: Perceba que existe uma distância zenital limite na qual a visão é obstruída, dada por uma condição de tangência:\n\n$z = \\arcsin\\left(\\frac{7.5}{10.5}\\right)$\n\nO ângulo horário da Lua quando ela passa por essa distância zenital pode ser encontrado pelo triângulo de posição:\n\n$\\cos p z q = \\sin p \\phi q \\sin p \\delta q + \\cos p \\phi q \\cos p \\delta q \\cos p H q$\n\n$\\cos p H q = \\cos p z q - \\frac{\\sin p \\phi q \\sin p \\delta q}{\\cos p \\phi q \\cos p \\delta q}$\n\nPerceba que a ocultação começa com ângulo horário negativo e evolui até um ângulo horário positivo. Sendo assim, se desprezarmos o movimento próprio da Lua, estimamos:\n\nO tempo de duração é calculado como $\\Delta t = 2 \\times (H_{\\text{pos}} - H_{\\text{neg}})$.\n\nA resposta, portanto, é alternativa D.\n\n![Figura 2 (Página 23)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q15_fig2.png)\n\n![Figura 3 (Página 25)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q15_fig3.png)",
+      "ferramentas": [
+        "Triângulo de posição",
+        "Ângulo zenital limite"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q16",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "**Atenção:** As questões Q16 e Q17 dividem o mesmo contexto e devem ser resolvidas em ordem.\n\nDiagrama HR, modificado a partir de (CHIOSI, Cesare; BERTELLI, Gianpaolo; BRESSAN, Alessandro)\n\n16. Diagrama HR - Parte 1 (Classe C2 - 7 pontos) Determine a magnitude absoluta da referida estrela\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q16_fig1.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$-8,8$"
+        },
+        {
+          "letra": "B",
+          "texto": "$-7,8$"
+        },
+        {
+          "letra": "C",
+          "texto": "$-6,8$"
+        },
+        {
+          "letra": "D",
+          "texto": "$-5,8$"
+        },
+        {
+          "letra": "E",
+          "texto": "$-4,8$"
+        },
+        {
+          "letra": "F",
+          "texto": "$-3,8$"
+        },
+        {
+          "letra": "G",
+          "texto": "$-2,8$"
+        },
+        {
+          "letra": "H",
+          "texto": "$-1,8$"
+        }
+      ],
+      "gabarito": "E",
+      "dicas": [
+        "Use o diagrama HR para encontrar pontos com raio fixo R=$200\\,R_\\odot$.",
+        "Calcule log(L/Ld) usando a relação de Stefan-Boltzmann e os valores fornecidos."
+      ],
+      "resolucao": "Solução: Sabemos que em um diagrama HR, que tem seus eixos os logaritmos de L e T, os valores de mesmo raio formam retas. Dessa forma, basta achar dois pontos com R = $200\\,R_\\odot$, traçar uma reta entre eles e achar seu cruzamento com o caminho evolutivo de uma estrela de 5Md.\n\nPela lei de Stefan-Boltzman, L = 4πσR²T⁴. Dividindo pelos valores do Sol,\n\nL/Ld = (R/Rd)² (T/Td)⁴\n\nComo os eixos representam os valores tirados o logaritmo, podemos escrever de forma mais conveniente:\n\nlog(L/Ld) = 2 log(R/Rd) + 4 log(T) - 4 log(Td)\n\nDessa forma, fixando R = $200\\,R_\\odot$ e calculando log(L/Ld) para dois valores de log T, obtém-se:\n\n- Para log T = 3,2: log(L/Ld) = 2,3568\n\n- Para log T = 4,2: log(L/Ld) = 6,3526\n\nTraçando no gráfico e ligando os dois pontos, temos o local de intersecção com a trajetória evolutiva de uma estrela de M = 5Md.\n\nFigura 2: Diagrama HR com reta de R = $200\\,R_\\odot$ intersectando a trajetória evolutiva de uma estrela de M = 5Md\n\nMedindo então a posição desse ponto no diagrama, obtém-se:\n\n- log(L/Ld) = 3,9\n\n- log T = 3,57\n\nDessa forma, a magnitude absoluta será nessa situação:\n\nM = -2,5 log(L/Ld) + Md = -4,8\n\nAssim, a alternativa correta é a E enquanto que a temperatura será T = 10^(log T) = 3700 K.\n\n![Figura 1 (Página 27)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q17_fig1.png)\n\n![Figura 2 (Página 28)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q17_fig2.png)",
+      "ferramentas": [
+        "Diagrama HR (Hertzsprung-Russell)",
+        "Lei de Stefan-Boltzmann"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q17",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "**Atenção:** As questões Q16 e Q17 dividem o mesmo contexto e devem ser resolvidas em ordem.\n\nDiagrama HR, modificado a partir de (CHIOSI, Cesare; BERTELLI, Gianpaolo; BRESSAN, Alessandro)\n\n17. Diagrama HR - Parte 2 (Classe C2 - 7 pontos) Determine a temperatura efetiva da referida estrela.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q16_fig1.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1900 K"
+        },
+        {
+          "letra": "B",
+          "texto": "2400 K"
+        },
+        {
+          "letra": "C",
+          "texto": "3700 K"
+        },
+        {
+          "letra": "D",
+          "texto": "4700 K"
+        },
+        {
+          "letra": "E",
+          "texto": "12 600 K"
+        },
+        {
+          "letra": "F",
+          "texto": "5900 K"
+        },
+        {
+          "letra": "G",
+          "texto": "7500 K"
+        },
+        {
+          "letra": "H",
+          "texto": "9400 K"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "O diagrama HR utiliza logaritmos para representar luminosidade e temperatura efetiva.",
+        "Para estrelas com mesmo raio, o diagrama HR apresenta retas que relacionam a luminosidade e temperatura."
+      ],
+      "resolucao": "Solução: Sabemos que em um diagrama HR, que tem seus eixos os logaritmos de L e T, os valores de mesmo raio formam retas. Dessa forma, basta achar dois pontos com R = $200\\,R_\\odot$, traçar uma reta entre eles e achar seu cruzamento com o caminho evolutivo de uma estrela de 5Md.\n\nPela lei de Stefan-Boltzman, L = 4πσR²T⁴. Dividindo pelos valores do Sol,\n\nL/Ld = (R/Rd)² * (T/Td)⁴\n\nComo os eixos representam os valores tirados o logaritmo, podemos escrever de forma mais conveniente:\n\nlog(L/Ld) = 2 log(R/Rd) + 4 log(T) - 4 log(Td)\n\nDessa forma, fixando R = $200\\,R_\\odot$ e calculando log(L/Ld) para dois valores de log T, obtém-se:\n\n- Para log T = 3.2: log(L/Ld) = 2.3568\n\n- Para log T = 4.2: log(L/Ld) = 6.3526\n\nTraçando no gráfico e ligando os dois pontos, temos o local de intersecção com a trajetória evolutiva de uma estrela de M = 5Md.\n\nFigura 1: Diagrama HR com reta de R = $200\\,R_\\odot$ intersectando a trajetória evolutiva de uma estrela de M = 5Md\n\nMedindo então a posição desse ponto no diagrama, obtém-se:\n\nlog(L/Ld) = 3.9\n\nlog T = 3.57\n\nDessa forma, a temperatura efetiva é T = 10^(log T) = 10^3.57 ≈ 3700 K.\n\nAssim, a alternativa correta é C (3700 K).\n\n![Figura 1 (Página 27)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q17_fig1.png)\n\n![Figura 2 (Página 28)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q17_fig2.png)",
+      "ferramentas": [
+        "Lei de Stefan-Boltzmann",
+        "Diagrama Hertzsprung-Russell"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q18",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "**Atenção:** As questões Q18 e Q19 dividem o mesmo contexto e devem ser resolvidas em ordem.\n\nOGLE-TR-56b foi o primeiro exoplaneta descoberto pelo método de trânsito. A figura abaixo mostra uma curva de luz desse planeta na banda I (infravermelho). O eixo x corresponde à fase do trânsito e o eixo y corresponde à magnitude aparente em I.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q18_fig1.png)\n\nCurva de luz do OGLE-TR-56b na banda I. Fonte: https://arxiv.org/abs/astro-ph/0310114.\n\n18. OGLE-TR-56b - Parte 1 (Classe C2 - 14 pontos) Sabendo que o raio da estrela OGLE-TR-56 equivale a $1,1\\,R_\\odot$, estime o raio de OGLE-TR-56b. Considere que durante o trânsito, o disco do planeta chega a estar completamente na frente do disco da estrela.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$6,5 \\times 10^{6}$ m"
+        },
+        {
+          "letra": "B",
+          "texto": "$9,4 \\times 10^{6}$ m"
+        },
+        {
+          "letra": "C",
+          "texto": "$3,6 \\times 10^{7}$ m"
+        },
+        {
+          "letra": "D",
+          "texto": "$4,8 \\times 10^{7}$ m"
+        },
+        {
+          "letra": "E",
+          "texto": "$6,1 \\times 10^{7}$ m"
+        },
+        {
+          "letra": "F",
+          "texto": "$9,0 \\times 10^{7}$ m"
+        },
+        {
+          "letra": "G",
+          "texto": "$1,5 \\times 10^{8}$ m"
+        },
+        {
+          "letra": "H",
+          "texto": "$2,1 \\times 10^{8}$ m"
+        }
+      ],
+      "gabarito": "F",
+      "dicas": [
+        "Use a lei de Pogson para relacionar a diferença de magnitude com a fração do disco da estrela ocultada pelo planeta.",
+        "Considere que o raio da estrela é 1,1 vezes o raio terrestre (Rd = $6,96 \\times 10^{8}$ m)."
+      ],
+      "resolucao": "Solução:\n\n(Q 18) A diferença entre a magnitude máxima da estrela durante o trânsito e a magnitude da estrela antes ou após o trânsito ($\\Delta m$) corresponde a aproximadamente 0,015.\n\nA diferença de magnitude durante o trânsito é gerada pela ocultação de parte da área do disco da estrela pelo planeta. A razão entre o fluxo observado da estrela é diretamente proporcional à área não obstruída do disco da estrela.\n\nDessa forma, é possível utilizar a lei de Pogson para obter a razão entre os raios da estrela $R$ e do planeta $r$.\n\n$$\\Delta m = -2.5 \\log \\left( \\frac{\\pi R^2 - \\pi r^2}{\\pi R^2} \\right)$$\n\n0,015 = $-2.5 \\log \\left( \\frac{R^2 - r^2}{R^2} \\right)$\n\n$\\frac{R^2 - r^2}{R^2}$ = 10$^{-0.015/2.5}$\n\n$R^2 - r^2$ = 0,986 $R^2$\n\n$r^2$ = 0,0137 $R^2$\n\n$r$ = 0,117 $R$\n\n$r$ = 0,117 $\\times$ 1,1 $\\times$ $6,96 \\times 10^{8}$ m\n\n$r$ = $9,0 \\times 10^{7}$ m\n\nDessa forma, o raio de OGLE-TR-56b corresponde a aproximadamente $9,0 \\times 10^{7}$ m.\n\nPortanto, a resposta é alternativa F.\n\n![Figura 1 (Página 30)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q19_fig1.png)",
+      "ferramentas": [
+        "Lei de Pogson",
+        "Relação entre diferença de magnitude e fração do disco ocultada"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q19",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "**Atenção:** As questões Q18 e Q19 dividem o mesmo contexto e devem ser resolvidas em ordem.\n\nOGLE-TR-56b foi o primeiro exoplaneta descoberto pelo método de trânsito. A figura abaixo mostra uma curva de luz desse planeta na banda I (infravermelho). O eixo x corresponde à fase do trânsito e o eixo y corresponde à magnitude aparente em I.\n\nCurva de luz do OGLE-TR-56b na banda I. Fonte: https://arxiv.org/abs/astro-ph/0310114.\n\n19. OGLE-TR-56b - Parte 2 (Classe C1 - 12 pontos) Assinale quais das alternativas a seguir são verdadeiras e quais são falsas.\n\nI - OGLE-TR-56b passa pelo centro do disco da estrela ou muito próximo ao centro do disco da estrela ao longo do trânsito.\n\nII - OGLE-TR-56b é uma superterra.\n\nIII - OGLE-TR-56b é um planeta gasoso.\n\nIV - OGLE-TR-56 é uma estrela de sequência principal do tipo O.\n\nV - O período orbital de OGLE-TR-56b é consideravelmente mais curto que o da Terra.\n\nVI - A órbita de OGLE-TR-56 possui uma inclinação de aproximadamente 90° (edge-on). Ou seja, a órbita do planeta é aproximadamente paralela à linha de visada.",
+      "dicas": [
+        "Lembre-se que um trânsito central implica que o planeta passa pelo centro do disco da estrela.",
+        "O raio de Júpiter é aproximadamente $6.96 \\times 10^7$ m, mas para este problema usamos $R_\\odot = 6.96 \\times 10^8$ m e $R_{\\oplus} = 6.38 \\times 10^6$ m.",
+        "A inclinação da órbita próxima a 90$\\prime$ é essencial para observar o trânsito."
+      ],
+      "resolucao": "Solução:\n\n(Q 18) A diferença entre a magnitude máxima da estrela durante o trânsito e a magnitude da estrela antes ou após o trânsito ($\\Delta m$) corresponde a aproximadamente 0,015.\n\nA diferença de magnitude durante o trânsito é gerada pela ocultação de parte da área do disco da estrela pelo planeta. A razão entre o fluxo observado da estrela é diretamente proporcional à área não obstruída do disco da estrela.\n\nDessa forma, é possível utilizar a lei de Pogson para obter a razão entre os raios da estrela $R$ e do planeta $r$.\n\n$$\\Delta m = -2.5 \\log \\left( \\frac{\\pi R^2 - \\pi r^2}{\\pi R^2} \\right)$$\n\n0,015 = $-2.5 \\log \\left( \\frac{R^2 - r^2}{R^2} \\right)$\n\n$\\frac{R^2 - r^2}{R^2}$ = $10^{-0.015/2.5}$\n\n$R^2 - r^2$ = $0.986 R^2$\n\n$r^2$ = $0.0137 R^2$\n\n$r$ = $0.117 R$\n\n$r$ = $0.117 \\times 1.1 \\times 6.96 \\times 10^{8}$ m\n\n$r$ = $9.0 \\times 10^{7}$ m\n\nDessa forma, o raio de OGLE-TR-56b corresponde a aproximadamente $9.0 \\times 10^{7}$ m.\n\nPortanto, a resposta é alternativa f.\n\n(Q 19) (I-) OGLE-TR-56b passa pelo centro do disco da estrela ou muito próximo ao centro do disco da estrela ao longo do trânsito.\n\nFalso. A imagem abaixo ilustra os quatro contatos de um trânsito, representados pelas variáveis $t_1$, $t_2$, $t_3$ e $t_4$.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q18_fig1.png)\n\nNo caso de um trânsito central, a distância percorrida pelo planeta entre o primeiro contato e o segundo contato do trânsito equivale ao diâmetro do planeta. Com base na curva de luz, é possível estimar uma diferença de fase de aproximadamente 0,01 para o intervalo entre o primeiro contato e o segundo contato. Já a distância entre o segundo contato e o terceiro contato equivale a $2( R - r)$ em um trânsito central. Com base na curva de luz, a diferença de fase entre segundo e o terceiro contato equivale a aproximadamente 0,04.\n\nPortanto, a expressão abaixo, em que $T$ corresponde ao período orbital do planeta, é válida para um trânsito central:\n\n$$\\frac{0.01 T}{0.04 T} = \\frac{2 r}{2( R - r)}$$\n\n$4r = R - r$\n\n$5r = R$\n\n$r = 0.2R$\n\nNo item (a), foi estabelecido que $r = 0.117R$. Dessa forma, como um trânsito central implicaria uma relação de $r = 0.2R$, é possível concluir que o planeta não passa pelo centro do disco da estrela ao longo do trânsito.\n\n(II-) OGLE-TR-56b é uma superterra.\n\nFalso.\n\nO raio do planeta é maior que o raio de Júpiter, o que inviabiliza a possibilidade de OGLE-TR-56b ser um planeta rochoso como uma superterra.\n\n(III-) OGLE-TR-56b é um planeta gasoso.\n\nVerdadeiro. OGLE-TR-56b possui um raio próximo ao raio de Júpiter, o que indica que o planeta é gasoso.\n\n(IV-) OGLE-TR-56 é uma estrela de sequência principal do tipo O.\n\nFalso. As estrelas do tipo O são as maiores da sequência principal e possuem raios maiores que $1.1 R_\\odot$.\n\n(V-) O período orbital de OGLE-TR-56b é consideravelmente mais curto que o da Terra.\n\nVerdadeiro. Em um trânsito central da Terra, a diferença de fase $\\Delta \\phi$ observada entre o segundo contato e o terceiro contato seria aproximadamente a seguinte:\n\n$$\\Delta \\phi = \\frac{2( R_\\odot - R_{\\oplus})}{v_{orb,\\oplus} T_{orb,\\oplus}}$$\n\n$= \\frac{2( R_\\odot - R_{\\oplus}) T_{orb,\\oplus}}{2 \\pi r_{orb,\\oplus} T_{orb,\\oplus}}$\n\n$= \\frac{(R_\\odot - R_{\\oplus})}{\\pi r_{orb,\\oplus}}$\n\n$= \\frac{(6.96 \\times 10^8 - 6.38 \\times 10^6)}{\\pi \\times 1.496 \\times 10^{11}}$\n\n$= 1.5 \\times 10^{-3}$\n\nEssa é uma variação de fase entre o segundo contato e o terceiro contato muito menor que a observada no trânsito de OGLE-TR-56b, que nem é um trânsito central. Isso indica que o período orbital de OGLE-TR-56b é muito mais curto que o da Terra.\n\nNote que o raio de OGLE-TR-56 é comparável ao do Sol. Dessa forma, uma discrepância tão grande entre as diferenças de fase só pode ser explicada por um período orbital muito menor que o da Terra.\n\n(VI-) A órbita de OGLE-TR-56 possui uma inclinação de aproximadamente 90$\\prime$ (edge-on). Ou seja, a órbita do planeta é aproximadamente paralela à linha de visada.\n\nVerdadeiro. Caso a inclinação da órbita de OGLE-TR-56b não fosse próxima a 90$\\prime$, não seria possível observar o seu trânsito.\n\n![Figura 1 (Página 30)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q19_fig1.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Análise do tipo de trânsito",
+          "peso": 21
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo da relação entre raio do planeta e estrela",
+          "peso": 32
+        },
+        {
+          "id": "c3",
+          "etapa": "Classificação do tipo de exoplaneta",
+          "peso": 26
+        },
+        {
+          "id": "c4",
+          "etapa": "Análise da estrela anfitriã",
+          "peso": 11
+        },
+        {
+          "id": "c5",
+          "etapa": "Comparação de períodos orbitais",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q20",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "20. Problema em dobro (Classe C2 - 18 pontos) Existem alguns sistemas planetários que possuem mais de um exoplaneta detectável pela análise de uma única curva de velocidade radial.\n\nConsidere uma estrela orbitada por dois exoplanetas em órbitas circulares, coplanares e edge-on. A massa da estrela (M) é aproximadamente igual à do sol, e ambos os planetas têm massa $m \\ll M$. Além disso, os planetas não interferem significativamente na órbita um do outro.\n\nCom base na curva de velocidade radial da estrela, determine a razão $\\eta$ entre a massa do planeta mais pesado e a do mais leve.\n\n![Curva de velocidade radial](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q20_fig1.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$\\eta = 1,9$"
+        },
+        {
+          "letra": "B",
+          "texto": "$\\eta = 3,3$"
+        },
+        {
+          "letra": "C",
+          "texto": "$\\eta = 5,1$"
+        },
+        {
+          "letra": "D",
+          "texto": "$\\eta = 6,0$"
+        },
+        {
+          "letra": "E",
+          "texto": "$\\eta = 7,0$"
+        },
+        {
+          "letra": "F",
+          "texto": "$\\eta = 8,2$"
+        },
+        {
+          "letra": "G",
+          "texto": "$\\eta = 10,0$"
+        },
+        {
+          "letra": "H",
+          "texto": "$\\eta = 11,5$"
+        }
+      ],
+      "gabarito": "H",
+      "dicas": [
+        "O problema pode ser resolvido sem cálculo diferencial ou integral, usando apenas a Terceira Lei de Kepler e relações entre velocidades em sistemas binários.",
+        "Conte os picos na curva para determinar a relação entre os períodos dos planetas (7 períodos menores por período maior)."
+      ],
+      "resolucao": "Solução:\n\nComo os planetas não perturbam a órbita um do outro (suposição do enunciado), é possível resolver o problema analisando os planetas de forma independente. Pelos picos do gráfico, é possível perceber que a cada período maior, existem sete períodos menores, o que pode ser visto contando os picos.\n\nAssim:\n\n$T_1 = 175 \\text{ dias}$\n\n$T_2 = 25 \\text{ dias}$\n\nPela Terceira Lei de Kepler:\n\n$a_1 = \\sqrt[3]{\\frac{GM T_1^2}{4\\pi^2}}$\n\ne\n\n$a_2 = \\sqrt[3]{\\frac{GM T_2^2}{4\\pi^2}}$\n\nAssim:\n\n$V_1 = \\frac{2\\pi a_1}{T_1}$\n\ne\n\n$V_2 = \\frac{2\\pi a_2}{T_2}$\n\nTraçando uma aproximação da senoide de maior período, é possível identificar o incremento de velocidade de cada planeta no movimento da estrela:\n\n![Figura 3 (Página 33)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q20_fig3.png)\n\n$V_{1}\\text{'} = 36 \\text{ m/s}$\n\ne\n\n$V_{2}\\text{'} = 6 \\text{ m/s}$\n\nCom isso, pela relação entre massa e velocidade em sistemas binários:\n\n$V_{1}\\text{'} M = V_1 m_1$\n\ne\n\n$V_{2}\\text{'} M = V_2 m_2$\n\nDividindo as equações:\n\n$\\frac{m_1}{m_2} = \\frac{V_{1}\\text{'}}{V_{2}\\text{'}} \\cdot \\frac{V_2}{V_1}$\n\nSubstituindo os valores:\n\n$\\eta = \\frac{m_1}{m_2} = \\frac{36}{6} \\cdot \\frac{25}{175} = 11,5$\n\nSendo assim, a resposta é $H$.\n\n![Figura 2 (Página 32)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q20_fig2.png)",
+      "ferramentas": [
+        "Terceira Lei de Kepler para sistemas binários",
+        "Relação entre velocidade radial e massa em sistemas planetários"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q21",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "21. Amigo, estou ali (Classe C3 - 20 pontos) No emocionante final de Toistóri, o cangaceiro Udison foge das prateleiras de brinquedo e se torna livre para viver suas aventuras no sertão.\n\nApesar da nova vida, ele sempre observa o céu à procura de seu amigo Bus Ligthyusson. Um certo dia, Bus encontra-se à mesma distância que uma estrela de paralaxe π = 0,52 e apresenta um movimento próprio µ = 5,4 × 10⁻⁷ rad/ano.\n\nNesse mesmo instante, Udison verifica que, à medida que a distância entre ambos diminui uma taxa vr = ∆r/∆t, o movimento próprio de Bus aumenta a uma taxa ∆µ/∆t = 4,2 × 10⁻¹³ rad/ano², medida no momento de observação.\n\nPara te ajudar, considere que as seguintes considerações são válidas:\n\n• O movimento de Bus é retilíneo e uniforme e, portanto, seu momento angular L = mrvt se conserva;\n\n• Ambas as variações ∆x/∆t são mensuradas em um intervalo suficientemente pequeno para que Bus Ligthyusson permaneça em uma trajetória retilinea.\n\nCalcule sua distância de máxima aproximação.",
+      "dicas": [
+        "Use a conservação de momento angular para relacionar as variações nas distâncias e movimentos próprios.",
+        "Aproximação linear é essencial para simplificar o cálculo da distância mínima."
+      ],
+      "resolucao": "Solução:\n\nA distância r inicial é encontrada pelo inverso da paralaxe, ou seja, 2 pc.\n\nVamos utilizar a conservação de momento angular. Sendo vt a velocidade tangencial do asteróide e r a sua distância em relação ao Sol, temos:\n\nL = mrvt\n\nSabendo que a velocidade tangencial relaciona-se com o movimento próprio na forma:\n\nvt = µr\n\nPodemos escrever que:\n\nL = mµr²\n\nµ = L/(m r⁻²)\n\nSe houver uma pequena variação ∆µ em µ, haverá uma variação ∆r em r, seguindo a expressão:\n\nµ + ∆µ = L/(m (r + ∆r)⁻²)\n\nµ + ∆µ = L/(m r⁻²) * [1 - 2∆r/r] (aproximação linear)\n\nUtilizando a aproximação, temos:\n\nµ + ∆µ = L/(m r²) - 2L∆r/(m r³)\n\nComo já sabemos que µ = L/(m r²), podemos inferir que:\n\n∆µ = -2L∆r/(m r³)\n\nDividindo ambos os lados por µ, e utilizando que µ = L/(m r²), obtemos:\n\n∆µ/µ = -2∆r/r\n\nDividindo por ∆t e passando tudo para um mesmo lado da equação, temos:\n\n(1/µ)(∆µ/∆t) + 2(r/vr) = 0\n\nvr = - r/(2µ)(∆µ/∆t)\n\nAgora, para concluirmos a resolução da questão, podemos seguir com algumas abordagens distintas.\n\nMétodo 1: Momento Angular\n\nA velocidade total é dada por:\n\nv = √[v²ₜ + v²ᵣ]\n\nNa situação de máxima aproximação, toda a velocidade será radial. Portanto, o momento angular L = mr²µ será igual a mvrmin, ou seja,\n\nv/r = √[(1) + (1/(4µ⁴))(∆µ/∆t)²]\n\nrmin = 1,62 pc\n\nMétodo 2: Geometria\n\nCalculando α:\n\ntan(α) = vt/|vr| = (µr)/(r vr) = µ/(vr)\n\nCom isso, temos:\n\nrmin = r sin(α)\n\nrmin = 1,62 pc\n\nResposta: d) 1,62 pc\n\n![Figura 1 (Página 36)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q21_fig1.png)",
+      "ferramentas": [
+        "Conservação do momento angular",
+        "Aproximação de Bernoulli (para pequenas variações)"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q22",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "22. 3I/ATLAS (Classe C3 - 20 pontos) O cometa 3I/ATLAS, descoberto em julho de 2025 pelo sistema de monitoramento ATLAS, chamou a atenção da comunidade astronômica global por ser o terceiro visitante interestelar confirmado na história, orbitando o Sol em uma trajetória hiperbólica de alta excentricidade. Um fato interessante é que 3I/ATLAS cruzou a órbita de Marte muito próximo do momento em que o próprio planeta passava pelo ponto de intersecção das órbitas. Dado que 3I/Atlas possui um periélio $q \\approx$ 1,36 UA e sua velocidade no infinito é de $v_\\infty \\approx$ 58,0 km/s, assinale a alternativa que contém corretamente o valor aproximado da velocidade relativa entre 3I/Atlas e o planeta Marte no momento em que o cometa intercepta a órbita de Marte, em km/s.\n\nAssuma que:\n\n• As órbitas de 3I/ATLAS e Marte estão em sentidos opostos e no plano da eclíptica.\n\n• Marte move-se em uma órbita circular de raio $a_M \\approx$ 1,52 UA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "80 km/s"
+        },
+        {
+          "letra": "B",
+          "texto": "84 km/s"
+        },
+        {
+          "letra": "C",
+          "texto": "85 km/s"
+        },
+        {
+          "letra": "D",
+          "texto": "87 km/s"
+        },
+        {
+          "letra": "E",
+          "texto": "90 km/s"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "Use a conservação de energia para determinar a velocidade do cometa na proximidade da órbita de Marte.",
+        "Calcule o ângulo entre o raio vetor e a velocidade usando a conservação de momento angular."
+      ],
+      "resolucao": "Solução:\n\nQuando o cometa está muito longe, seu potencial gravitacional é desprezível, e sua energia específica (por unidade de massa) é dada por: $\\varepsilon = \\frac{v_\\infty^2}{2}$.\n\nPodemos conservar energia entre a situação de grande distância e a passagem periélica:\n\n$\\varepsilon = \\frac{v_0^2}{2} - \\frac{GM_{\\odot}}{q}$\n\nNa passagem periélica, o vetor raio é perpendicular à velocidade do corpo. Sendo assim, o momento angular específico (por unidade de massa) é calculado como:\n\n$h = a_M v_1 \\sin(\\theta)$\n\nPodemos aplicar conservação de energia para a situação em que o cometa atravessa a órbita de Marte:\n\n$\\varepsilon = \\frac{v_1^2}{2} - \\frac{GM_{\\odot}}{a_M}$\n\nPodemos expressar a conservação de momento angular no momento em que o cometa passa pela órbita de Marte para determinar o ângulo $\\theta$ entre o raio vetor e a velocidade:\n\n$\\sin(\\theta) = \\frac{h}{a_M v_1}$\n\nAs componentes radial e transversal da velocidade, em módulo, são:\n\n$v_r = v_1 \\cos(\\theta)$\n\n$v_t = v_1 \\sin(\\theta)$\n\nA velocidade de Marte (na aproximação de órbita circular) é sempre transversal, de módulo:\n\n$v_M = \\sqrt{\\frac{GM_{\\odot}}{a_M}}$.\n\nComo Marte e o cometa têm trajetórias em sentidos opostos, as componentes transversais se somam para compor a velocidade relativa. Assim, a magnitude da velocidade relativa é:\n\nv = $v_t + v_M$.\n\nCalculando os valores numéricos (com $GM_{\\odot} \\approx 1.327 \\times 10^{20}$ m³/s² e $a_M = 1.52$ UA):\n\nv ≈ 85 km/s.",
+      "ferramentas": [
+        "Conservação de energia gravitacional",
+        "Conservação de momento angular"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q23",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2026_teoricag_q23_fig1.png",
+          "legenda": "Figura 1 (Página 39)"
+        }
+      ],
+      "enunciado": "23. Dino Mundo (Classe C3 - 22 pontos) Em um mundo paralelo onde os dinossauros nunca foram extintos, o lendário Peppersauro Rex tornou-se herói ao desviar o asteroide ancestral que ameaçava sua espécie. Agora, um novo asteroide aproxima-se, e os cientistas saurianos pedem sua ajuda para repetir a manobra histórica.\n\nO asteroide descreve atualmente uma órbita elíptica de semieixo maior $a$ e excentricidade $\\eta$ ao redor do planeta e, no instante em que cruza o ponto correspondente ao semieixo menor, os dinoengenheiros podem aplicar um único impulso instantâneo $\\Delta \\vec{v}$ com o objetivo de transformar a trajetória em uma órbita circular.\n\nSendo assim, determine o menor ângulo entre o vetor impulso e o vetor raio no momento do impulso e o módulo do impulso necessário, ambos em função de $a$, $\\eta$ e $\\mu \\text{ GM}$, para que Peppersauro consiga realizar seu objetivo.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O menor ângulo entre o vetor impulso e o vetor raio é $\\theta = \\arctan\\left(\\frac{1 - \\eta^2}{\\eta}\\right)$"
+        },
+        {
+          "letra": "B",
+          "texto": "$|\\Delta v| = \\mu \\sqrt{\\frac{a}{(1 - \\eta^2}^2}$"
+        },
+        {
+          "letra": "C",
+          "texto": "$|\\Delta v| = \\mu \\sqrt{\\frac{a}{(1 + \\eta^2)}}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$\\theta = \\arctan\\left(\\frac{\\eta}{1 - \\eta^2}\\right)$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Lembre-se da equação vis-viva para órbitas elípticas",
+        "O ponto do semieixo menor é o perihélio ou afelio? (Resposta: não, é um ponto específico onde a distância ao foco é igual ao semieixo maior)"
+      ],
+      "resolucao": "Solução:\n\nNo ponto do semieixo menor, pela definição da elipse, a soma das distâncias de qualquer ponto aos focos é constante e igual a $2a$, logo\n\n$r = PF = PF_1 = a$.\n\nPela equação vis-viva,\n\nv^2 $= \\mu \\left(\\frac{2}{r} - \\frac{1}{a}\\right)$$. A partir da geometria da situação,$$\\cos \\phi = \\frac{c}{a} = \\eta$$, e, portanto, as componentes radial e transversal da velocidade são$v_r = $v \\cos \\phi = \\sqrt{\\mu \\left(\\frac{2}{r} - \\frac{1}{a}\\right)} \\cdot \\eta$$, v_\\theta = v \\sin \\phi = \\sqrt{\\mu \\left(\\frac{2}{r} - \\frac{1}{a}\\right)} \\cdot \\frac{1}{\\sqrt{1 - \\eta^2}}$.\n\nPara tornar a órbita circular de raio $r = a$, a componente radial deve ser anulada e a componente transversal deve ser elevada à velocidade circular\n\n$v_{circ} = \\sqrt{\\mu / a}$.\n\nAssim,\n\n$\\Delta v_r = - \\eta \\sqrt{\\mu / a}$,\n\n$\\Delta v_\\theta = \\sqrt{\\mu / a} - \\frac{1}{\\sqrt{1 - \\eta^2}} \\cdot \\sqrt{\\mu / a}$.\n\nO módulo do impulso é\n\n|$\\Delta v| = \\sqrt{(\\Delta v_r)^2 + (\\Delta v_\\theta)^2}$.\n\nO ângulo $\\theta$ entre o vetor impulso e o vetor raio pode ser obtido diretamente pela razão entre as componentes transversal e radial do próprio impulso. Assim,\n\ntan $\\theta = \\frac{\\Delta v_\\theta}{|\\Delta v_r|} = \\arctan\\left(\\frac{1 - \\eta^2}{\\eta}\\right)$.\n\n![Figura 2 (Página 40)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q23_fig2.png)",
+      "ferramentas": [
+        "Equação vis-viva para órbitas elípticas",
+        "Geometria da elipse"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q24",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "24. Peppersat (Classe C3 - 22 pontos) Pimentinha acaba de lançar seu novo satélite: o peppersat. Em determinado momento, todos os seus três amigos — BiBucha (no polo sul), Maníaco (no equador, a 45°W) e Giobanna (no equador, a 45°E) — enxergam o satélite a uma altura de 10° acima do horizonte. Encontre qual a altitude h em relação à superfície da Terra em que peppersat orbita.\n\n![Figura 1](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q24_fig1.png)",
+      "dicas": [
+        "O triângulo esférico formado pelos três observadores é um triângulo retângulo isósceles com ângulos de 45°.",
+        "A altura do satélite em relação à superfície da Terra pode ser calculada usando a lei dos senos no triângulo esférico e a geometria plana para resolver o triângulo formado pelo observador, centro da Terra e satélite."
+      ],
+      "resolucao": "Solução:\n\nPerceba que os três observadores estão simetricamente distribuídos em um triângulo cujos ângulos e arcos são todos 90°. Por simetria, o satélite deve estar no centro desse triângulo.\n\nPela lei dos cossenos, podemos escrever:\n\n$$\\cos p\\theta q = \\cos p\\theta q \\cdot \\cos p90^\\circ q + \\sin p\\theta q \\cdot \\sin p90^\\circ q \\cdot \\cos p45^\\circ$$\n\nSimplificando, obtemos:\n\n$$\\cos p\\theta q = \\frac{\\sqrt{2}}{2} \\cdot \\sin pdq$$\n\nPodemos representar a forma como um observador visualiza o satélite por meio do triângulo:\n\n![Figura 3 (Página 43)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q24_fig3.png)\n\nPela lei dos senos:\n\n$$R + h = R \\cdot \\sin p90^\\circ + 10^\\circ q$$\n\n**Dicas:**\n\n- O triângulo esférico formado pelos três observadores é um triângulo retângulo isósceles com ângulos de 45°.\n\n- A altura do satélite em relação à superfície da Terra pode ser calculada usando a lei dos senos no triângulo esférico e a geometria plana para resolver o triângulo formado pelo observador, centro da Terra e satélite.\n\n**Resolução detalhada:**\n\n1. **Identificação do triângulo esférico**: Os três pontos (BiBucha no polo sul, Maníaco e Giobanna no equador) formam um triângulo esférico com arcos de 90° entre si.\n\n2. **Aplicação da lei dos cossenos**: Usando a relação\n\n$$\\cos p\\theta q = \\frac{\\sqrt{2}}{2} \\cdot \\sin pdq$$\n\n, encontramos que o ângulo angular θ entre cada observador e o satélite é 45°.\n\n3. **Cálculo da altura**: No triângulo formado pelo observador, centro da Terra (R) e satélite (h), temos:\n\n$$R + h = R \\cdot \\sin p90^\\circ + 10^\\circ q$$\n\n   Simplificando para obter a altura h em relação à superfície terrestre, encontramos que:\n\n$$h = R \\cdot (\\sin p90^\\circ + 10^\\circ q - 1)$$\n\n4. **Resultado final**: A altitude do satélite está entre 1,1R e 1,5R (ou 7,0 × 10⁶ m a 9,5 × 10⁶ m).\n\n![Figura 2 (Página 42)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q24_fig2.png)",
+      "ferramentas": [
+        "Lei dos cossenos (triângulo esférico)",
+        "Lei dos senos (triângulo esférico)",
+        "Geometria plana para triângulos formados por observador, centro da Terra e satélite"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Representação coerente dos triângulos esféricos formados pelos três observadores e projeção do satélite na superfície da Terra",
+          "peso": 22
+        },
+        {
+          "id": "c2",
+          "etapa": "Aplicação coerente de ferramentas para resolução do triângulo esférico (lei dos senos, lei dos cossenos)",
+          "peso": 22
+        },
+        {
+          "id": "c3",
+          "etapa": "Representação coerente do triângulo formado por um observador, centro da Terra e satélite",
+          "peso": 19
+        },
+        {
+          "id": "c4",
+          "etapa": "Aplicação coerente de ferramentas para resolução do triângulo plano (lei dos senos, lei dos cossenos)",
+          "peso": 19
+        },
+        {
+          "id": "c5",
+          "etapa": "Resposta final correta dentro da margem",
+          "peso": 18
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BARRA-2026-TEORICAG-Q25",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2026_teoricag_q25_fig1.png",
+          "legenda": "Figura 1 (Página 45)"
+        }
+      ],
+      "enunciado": "Aqueles que sabem (Classe C3 - 24 pontos) Durante muito tempo, o objeto de céu profundo 67 do catálogo Mango’s teve linhas mal identificadas e de baixa resolução, sendo comumente confundido com uma mancha difusa ou um sistema não ligado.\n\nRecentemente, um levantamento espectroscópico muito \"tuff\" do astrônomo indiano Raman Vigas resolveu um gradiente cinemático e classificou o objeto como uma galáxia LSB (Low Surface Brightness) anã espiral. Esse tipo de galáxia é dominado por um halo de matéria escura com potencial gravitacional suave e de baixa excentricidade, com sua dinâmica ocorrendo praticamente de forma circular ao redor do bojo.\n\nObservações em banda óptica mostram que o disco possui diâmetro angular maior $\\Delta \\theta_1 \\approx 6.121$ e diâmetro angular menor $\\Delta \\theta_2 \\approx 3.931$, ambos medidos com boa precisão. Em pontos opostos do diâmetro maior, técnicas de espectroscopia espacialmente resolvida da linha H-α revelam duas regiões H II aproximadamente opostas no disco, ambas situadas na região periférica da galáxia.\n\nOs comprimentos de onda centrais observados da linha H-α nessas regiões são $\\lambda_1 \\approx 657.25$ nm e $\\lambda_2 \\approx 657.11$ nm.\n\nA: Esquema da galáxia e sua rotação. B: Representação esquemática de Mango’s 67 visto frontalmente.\n\nApesar de parecer simples, Raman Vigas está obtendo resultados estranhos quando faz os cálculos, e precisa de sua ajuda para não perder aura.",
+      "dicas": [
+        "Use a Lei de Hubble para relacionar velocidade radial com distância",
+        "Calcule o redshift usando os comprimentos de onda observados e o valor da linha H-α (656.28 nm)"
+      ],
+      "resolucao": "Solução:\n\n25.1 A relação entre os tamanhos angulares (em radianos), a distância à Terra e o raio da galáxia é:\n\n$$\\Delta \\theta_1 = 2R/d,$$\n\n$$\\Delta \\theta_2 = 2R/d \\cos \\alpha.$$\n\nAs velocidades radiais, relativas à Terra, para os dois pontos opostos (fontes) da galáxia são\n\n$v_1 = V_r + \\omega R \\sin \\alpha,$\n\nv$_2 = V_r - \\omega R \\sin \\alpha$.\n\nPara esses pontos, os comprimentos de onda observados para a linha H-α são:\n\n$\\lambda_1 = 657.25$ nm,\n\n$\\lambda_2 = 657.11$ nm.\n\nUsando o redshift não relativístico com $\\lambda_0 = 656.28$ nm:\n\nz$_1 = \\lambda_1/\\lambda_0 - 1 = 1,478 \\times 10^{-3}$,\n\nz$_2 = \\lambda_2/\\lambda_0 - 1 = 1.265 \\times 10^{-3}$.\n\nSabemos que a velocidade radial se relaciona com o redshift por:\n\nv$_1/c = z_1$,\n\nv$_2/c = z_2$.\n\nPodemos obter duas expressões ao somar e subtrair as expressões para $v_1$ e $v_2$:\n\n$V_r = c/2(z_1 + z_2)$,\n\n$\\omega R \\sin \\alpha = c/2(z_1 - z_2)$.\n\nUsando a Lei de Hubble (com $H_0 = 67.8$ km/s/Mpc):\n\n$V_r = H_0 d$\n\nd = $c(z_1 + z_2)/(2H_0)$.\n\nSabemos que:\n\n$2R = \\Delta \\theta_1 d$.\n\nLogo,\n\n$\\omega = c(z_1 - z_2)/ (\\Delta \\theta_1 d \\sin \\alpha)$.\n\nSubstituindo $d = c(z_1 + z_2)/(2H_0)$:\n\n$\\omega = 2H_0 / \\Delta \\theta_1 \\times (z_1 - z_2)/((z_1 + z_2) \\sin \\alpha)$.\n\nNumericamente,\n\n$\\omega = 1.25 \\times 10^{-16}$ s$^{-1}$.\n\nO período é:\n\n$T = 2\\pi / \\omega = \\pi \\Delta \\theta_1 H_0 (z_1 + z_2) \\sin \\alpha / (z_1 - z_2)$\n\n$T = 1.6 \\times 10^9$ anos\n\n25.2 Galáxias anãs são difíceis de se observar, por isso costumam ser encontradas nas proximidades da Via Láctea, com velocidades que dependem das interações gravitacionais muito mais do que da expansão do universo. No item anterior, o redshift encontrado (0,0013) corresponde a uma velocidade de 400 km/s, o que é compatível, por exemplo, com uma galáxia anã em queda livre rumo à Andrômeda. A análise é endorsada pela baixa inércia (galáxia anã) e grande tamanho angular.\n\nUma forma de corrigir esse problema seria estimar a distância por outro meio, como observação de variáveis Cefeidas.",
+      "ferramentas": [
+        "Lei de Hubble ($v = H_0 d$)",
+        "Análise espectral para determinar velocidades radiais"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

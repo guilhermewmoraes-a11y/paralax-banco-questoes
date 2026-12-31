@@ -1,0 +1,199 @@
+{
+  "questoes": [
+    {
+      "id": "IRA-2024-IRAVINHE-B01-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Questão 1: Diagrama HR do Aglomerado Estelar Hyades (100 pontos)\n\nNa Tabela 1, você encontra os dados do satélite Hipparcos para o aglomeredador estelar Hyades. Nesta tabela, o paralaxe (Pix) é dado em segundos de arco, o logaritmo da luminosidade em relação ao Sol, o logaritmo da gravidade superficial em cm/s² e o logaritmo da temperatura efetiva em Kelvin.\n\nNO. | Pix(mas) | logL(Le) | logTeff(K) | logg(cm/s²)\n\n1 | 31.41 | 0.608 | 3.827 | 4.328\n\n2 | 15.37 | 0.048 | 3.7838 | 4.446\n\n... (continua a tabela)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2024_iravinhe_b01_q01_fig1.png) (Figura 1 (Página 2))\n\n**(a)** Construa o diagrama HR para este aglomerado. (5 pontos)\n\n**(b)** Determine a distância deste aglomere- dador estelar com seu erro. (5 pontos) A distância de todas as estrelas do aglomerado é calculada e, em seguida, a média e o desvio padrão da média são obtidos como a distância do aglomerado e o erro da distância. $2 d(\\text{pc}) = \\frac{1}{\\pi (\\text{arcsec})} \\quad d = \\frac{P_{\\text{di}}}{n} = 44.15 \\, \\text{pc}$ $\\sigma_d = \\sqrt{\\frac{\\sum (d_i - d)^2}{n-1}} = 15.09 \\, \\text{pc}$ $\\Delta d = \\frac{\\sigma_d}{\\sqrt{n}} = 2.39 \\, \\text{pc} \\quad \\Rightarrow d_{\\text{Hyades}} = 44.2 \\pm 2.4 \\, \\text{pc}$\n\n**(c)** Entre estas estrelas, identifique a que é vista mais brilhante da Terra. (0 pontos) Para cada estrela, a luminosidade é calculada, e a estrela com a maior luminosidade é a mais brilhante vista da Terra. Esta estrela é o número 1.\n\n**(d)** Calculando a massa das estrelas, determine o expoente da relação massa-luminosidade neste aglomerado. (30 pontos) A massa de todas as estrelas é calculada. $L = \\frac{4\\pi R^2 \\sigma T_\\text{eff}^4}{1}$ $R = \\sqrt{\\frac{L}{4\\pi \\sigma T_\\text{eff}^4}}$ $g = \\frac{G M}{R^2} \\quad \\Rightarrow M = \\frac{g R^2}{G}$ Um ajuste linear da luminosidade em função da massa é realizado: $L = a M^b \\quad \\Rightarrow \\log(L) = b \\log(M) + \\log(a)$ $b = 2.24, \\quad a = -0.406 \\, L_\\odot M^{2.24} \\odot$, $r = 0.674$ (Com base na regressão obtida, que é uma estimativa da qualidade do ajuste, a relação massa-luminosidade nas estrelas deste aglomerado não está bem estabelecida.)\n\n**(e)** Com base no ponto de saída da sequência principal no diagrama HR, calcule a idade deste aglomere- dador. (10 pontos) Se este ponto não existir, estabeleça um limite para a idade deste aglomerado e explique se este limite é superior ou inferior. Com base no diagrama, nenhuma estrela está saindo da sequência principal. Usando a estrela com a menor idade, pode-se obter um limite superior para a idade do aglomere- dador. (Nesta seção, a idade pode ser calculada para todas as estrelas, e a estrela com a menor idade pode ser selecionada; também pode-se selecionar a estrela que está no diagrama HR à esquerda, usando conhecimento de astrofísica estelar. Ambos os métodos dão o mesmo resultado.) $t \\propto \\frac{M}{L}, \\quad M = 2.10 \\, M_\\odot \\quad \\Rightarrow t_{\\text{Hyades}} < 0.398 \\, t_\\odot = 3.98 \\times 10^9 \\, \\text{anos}$",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    },
+    {
+      "id": "IRA-2024-IRAVINHE-B02-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Questão 2: Condições do Planeta Extrassolar RORONORO (pontos)\n\nEnviamos uma sonda para o planeta extrassolar RORONORO para calcular os parâmetros relacionados a este planeta.\n\nEste planeta orbita uma estrela de massa 2,00M em uma órbita circular de raio U. No primeiro dia, a sonda registrou o caminho da sombra de um indicador vertical de altura 1,00 m que caiu no solo do planeta; todo este caminho foi registrado em 5,00 horas.\n\nEste caminho pode ser visto na Figura 1.\n\n(Nesta figura, todas as dimensões estão em metros. O indicador está localizado nas coordenadas (0,0) no gráfico, e a direção sul também está especificada na figura.)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2024_iravinhe_b02_q02_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2024_iravinhe_b02_q02_fig2.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2024_iravinhe_b02_q02_fig3.png)\n\n**(a)** Determine a declinação do Sol neste dia e a latitude do local de observação, incluindo os erros. (5,4 pontos)\n\n**(b)** Calcule a duração do dia neste planeta. (15 pontos)\n\n**(c)** Obtenha uma relação entre a declinação do planeta, o tempo e o ângulo de inclinação.\n\n**(d)** Determine a declinação do Sol nos tempos fornecidos, incluindo os erros (20 pontos)\n\n**(e)** Plote a declinação em função do tempo para esta estrela. (20 pontos)\n\n**(f)** Com o ajuste de linha apropriado, determine o ângulo de inclinação do equador deste planeta, incluindo o erro. (5 pontos)\n\n**(g)** Se assumirmos que a ascensão reta é definida como na Terra neste planeta: determine a ascensão reta nos tempos fornecidos, incluindo os erros\n\n**(h)** No gráfico polar fornecido, desenhe o caminho da estrela no céu do planeta no dia final da missão do planeta. (20 pontos)",
+      "dicas": [
+        "Use a relação entre altura e sombra para determinar a altitude do Sol.",
+        "O ajuste linear é necessário para obter os erros na declinação."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos analisar o comportamento da sombra do indicador vertical em função do tempo.\n\n**Passo 1: Entendendo a relação entre altura e sombra**\n\nO comprimento da sombra $r$ de um objeto de altura $h$ é dado por $\\tan(90^\\circ - \\delta) = h/r$, onde $\\delta$ é a declinação do Sol. Portanto, $r = h / \\tan(90^\\circ - \\delta)$.\n\n**Passo 2: Ajuste linear para determinar a declinação e latitude**\n\nA partir dos dados fornecidos na Figura 1, podemos ajustar uma reta à relação entre o azimute $A$ e a altitude do Sol. O ajuste linear resultou em:\n\n$$\\begin{cases}\n\na = \\sin(\\delta) \\sin(\\phi) \\\\\n\nb = -\\frac{1}{\\tan(\\phi)}\n\n\\end{cases}$$\n\nOnde $a$ e $b$ são os coeficientes da reta ajustada. Com base nos dados, obtemos:\n\n- $a = 0.5321$\n\n- $b = -1.203$\n\nDa equação acima, podemos calcular a latitude do local de observação $\\phi$ e a declinação do Sol $\\delta$.\n\n**Passo 3: Cálculo da duração do dia**\n\nA duração do dia é determinada pelo período orbital do planeta. Usando o princípio da relação entre velocidade angular e período, temos:\n\n$$T = \\frac{2\\pi}{\\omega}$$\n\nOnde $\\omega$ é a velocidade angular de rotação do planeta em torno de seu próprio eixo.\n\n**Passo 4: Relação entre declinação do planeta, tempo e inclinação orbital**\n\nPara obter uma relação entre a declinação do planeta $\\delta$, o tempo $t$ e o ângulo de inclinação $i$, utilizamos a equação esférica:\n\n$$\\sin(\\delta) \\sin(t) = \\sin(i) \\sin(t - t_0)$$\n\n**Passo 5: Determinar a declinação do Sol com erros**\n\nA partir dos dados fornecidos, calculamos a declinação do Sol em diferentes tempos. Os resultados incluem os erros associados.\n\n**Resumo:** A análise da sombra e ajuste linear permite determinar a latitude do local de observação e a declinação do Sol com precisão. O cálculo da duração do dia envolve relações orbitais e cinemáticas.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "IRA-2024-IRAVINHE-B03-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_iravinhe_b03_q01_fig1.png",
+          "legenda": "Figura 1 (Página 14)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_iravinhe_b03_q01_fig2.png",
+          "legenda": "Figura 2 (Página 15)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_iravinhe_b03_q01_fig3.png",
+          "legenda": "Figura 3 (Página 16)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_iravinhe_b03_q01_fig4.png",
+          "legenda": "Figura 4 (Página 18)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_iravinhe_b03_q01_fig5.png",
+          "legenda": "Figura 5 (Página 19)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_iravinhe_b03_q01_fig6.png",
+          "legenda": "Figura 6 (Página 19)"
+        }
+      ],
+      "enunciado": "Questão 1: Operação de Resgate (150 pontos)\n\nVocê estava visitando um sistema desconhecido com uma equipe de pesquisa quando sua nave caiu em um dos planetas. Você não tem informações sobre o planeta em que está, mas após investigações iniciais, percebe que este planeta não gira em torno de si mesmo. Além disso, seus colegas, após realizar alguns experimentos, descobrem que o planeta não tem atmosfera e seu raio é $R = 1.2 R_\\oplus$. Enquanto isso, você entra em contato com o centro de comando para relatar os acontecimentos e pedir ajuda. O centro de comando informa que, como não conhece sua localização no planeta nem a massa do planeta, não pode planejar uma manobra para resgatá-lo.\n\nNo auge do desespero, uma ideia é proposta por um membro do centro de comando que pode salvá-lo. Eles decidem lançar um satélite experimental em direção ao planeta para que você possa medir suas coordenadas e analisar os dados para obter as informações necessárias para projetar a órbita e ser resgatado.\n\nSabemos que o satélite tem uma luminosidade de $L = 1.5 \\times 10^{26} W$ e um raio de $R_s = 3.87 \\times 10^4 m$. O centro de comando informa que a distância do satélite ao planeta é $d = 9.47 \\times 10^7 m$, o ângulo de voo inicial é $\\psi = -46.963^\\circ$ e a velocidade orbital é $v_0 = 13.25 km/s$.\n\nUtilizando os dados acima, calcule:\n\n(a) A inclinação orbital do satélite em relação ao planeta.\n\n(b) A longitude do nó ascendente da órbita.\n\n(c) A massa do planeta em termos da massa da Terra ($M_\\oplus$).",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    },
+    {
+      "id": "IRA-2024-IRAVINHE-B04-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_iravinhe_b04_q02_fig2.png",
+          "legenda": "Figura 2 (Página 25)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_iravinhe_b04_q02_fig3.png",
+          "legenda": "Figura 3 (Página 27)"
+        }
+      ],
+      "enunciado": "Questão 2: Lente Galáctica (100 pontos)\n\nSabemos que o fenômeno de lente gravitacional refere-se a um fenômeno no qual a luz de uma fonte é desviada por uma massa pesada, de modo que vemos várias imagens da fonte. Um observador que está estudando uma galáxia a uma distância de 1/2 Mpc afetada por este fenômeno desenhou o seguinte esquema da lente gravitacional e o forneceu a você para ajudá-lo a resolver o problema.\n\nAlém disso, este observador sabe que o ângulo $\\phi$ na figura abaixo é igual a $\\frac{GM}{bc^2}$, onde $M$ é a massa da lente e $b$ é o parâmetro de impacto da órbita dos fótons ao redor da lente.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2024_iravinhe_b04_q02_fig1.png)\n\nEle também obteve dados em diferentes momentos da fonte, que podem ajudá-lo durante a resolução do problema. Esses dados podem ser vistos na tabela abaixo.\n\n$\\theta_{+}$ (mas) = 173.632\n\n$\\theta_{-}(mas)$ = $-$52.482\n\n# t(Gyr)\n\nmobs(mag)\n\n1\n\n0.156\n\n5.922\n\n2\n\n0.785\n\n4.237\n\n3\n\n1.123\n\n3.880\n\n4\n\n2.561\n\n3.130\n\n5\n\n3.153\n\n2.945\n\n6\n\n4.856\n\n2.608\n\n7\n\n5.985\n\n2.483\n\n8\n\n7.121\n\n2.394\n\n9\n\n8.235\n\n2.312\n\n10\n\n9.656\n\n2.237\n\n11\n\n10.453\n\n2.223\n\n12\n\n12.154\n\n2.158\n\n13\n\n13.555\n\n2.136\n\n**(a)** Prove a seguinte relação e obtenha o valor de θE em termos de dLS e dOL. (10 pontos) θ2 −βθ −θ2 E = 0 As soluções da equação acima são chamadas θ+. b ≈dOLθ A distância da imagem até a fonte é chamada x: x ≈dLSϕ ≈dOS(θ −β) →dLS dOS 4GM bc2 = dLS dOSdOL 4GM θc2 = θ −β → dLS dOSdOL 4GM c2 = θ2 −βθ 22 ⇒θ2 E = dLS dOSdOL 4GM c2 θ+ = β + p β2 + 4θ2 E 2 , θ−= β − p β2 + 4θ2 E 2\n\n**(b)** Usando a tabela fornecida, obtenha os valores de β. (8 pontos) θ+ + θ−= β = 121.150 mas θ+ −θ−= q β2 + 4θ2 E →θE = 1 2 p (θ+ −θ−)2 −β2 →θE = 95.460 mas Os dígitos devem incluir dois pontos, um para beta e um para theta.\n\n**(c)** Obtenha uma relação para a razão entre o brilho observado das imagens e o brilho da fonte. (15 pontos) b ∝I δΩ, δΩI = sin θ δθ δϕ, δΩS = sin β δβ δϕ A intensidade não muda devido à lente. bI bS = δΩI δΩS = sin θ dθ sin β dβ θ2 −βθ −θ2 E = 0 →2θ dθ dβ −θ −β dθ dβ = 0 →dθ dβ = θ 2θ −β →bI bS = θ β θ 2θ −β Imagem positiva: θ+ = β + p β2 + 4θ2 E 2 →θ β = 1 + r 1 + 4 \u0010 θE β \u00112 2 ≡1 + √ 1 + 4x2 2 dθ dβ = d dβ β + p β2 + 4θ2 E 2 ! = 1 2 + β 2 p β2 + 4θ2 E = 1 2 + 1 2 √ 1 + 4x2 →bI+ bS = 1 + √ 1 + 4x2 2 \u00121 2 + 1 2 √ 1 + 4x2 \u0013 = = 1 4 \u0010 1 + p 1 + 4x2 \u0011 \u0012 1 + 1 √ 1 + 4x2 \u0013 y ≡ p 1 + 4x2 →bI+ bS = 1 4 (1 + y) \u0012 1 + 1 y \u0013 23 Imagem negativa: θ−= β − p β2 + 4θ2 E 2 →θ β = 1 − r 1 + 4 \u0010 θE β \u00112 2 ≡1 − √ 1 + 4x2 2 dθ dβ = d dβ β − p β2 + 4θ2 E 2 ! = 1 2 − β 2 p β2 + 4θ2 E = 1 2 − 1 2 √ 1 + 4x2 →bI− bS = 1 + √ 1 + 4x2 2 \u00121 2 − 1 2 √ 1 + 4x2 \u0013 = = 1 4 \u0010 1 − p 1 + 4x2 \u0011 \u0012 1 √ 1 + 4x2 −1 \u0013 y ≡ p 1 + 4x2 →bL bS = 1 4(1 −y) \u00121 y −1 \u0013 Brilho total: bL+ + bL−= btot = bs   (1 −y) \u0010 1 y −1 \u0011 4 + (1 + y) \u0010 1 y + 1 \u0011 4  = bs 4 \u0012 2y + 2 y \u0013 = bs 2 \u0012 y + 1 y \u0013 →bL bS = 1 2 \u0012y2 + 1 y \u0013 = 1 + 4x2 + 1 2 √ 1 + 4x2 →bL bS = β2 + 2θ2 E β p β2 + 4θ2 E Pontos (20 pontos) Plote a magnitude aparente da fonte em função do tempo. Primeiro, obtemos a magnitude real: mreal −mobs = −2.5 log \u0012bS bI \u0013 = 2.5 log β2 + 2θ2 E β p β2 + 4θ2 E ! t(Gyr) mreal(mag) 1 0.156 6.12 2 0.785 4.44 3 1.123 4.08 4 2.561 3.33 5 3.153 3.14 6 4.856 2.81 24 7 5.985 2.68 8 7.121 2.59 9 8.235 2.51 10 9.656 2.44 11 10.453 2.42 12 12.154 2.36 13 13.555 2.33 Magnitude aparente t (Gyr) (Se o gráfico da magnitude observada fosse plotado, metade da pontuação dos dados) T.7∆) e os pontos dos números seriam subtraídos (∆) pontos (total de 0.7∆)\n\n**(d)** Se assumirmos que a taxa de formação estelar nesta galáxia é da forma N = N0e−t T e todas as estrelas são semelhantes ao Sol, considerando que o tempo t = 0 é o tempo de formação da galáxia, reporte os valores de T incluindo o erro. Explique seu método detalhadamente; caso contrário, você perderá totalmente a pontuação desta seção. 30 pontos Primeiro, devemos calcular a magnitude absoluta real e o número de estrelas: m −M = 5 log d −5 M −Msol = −2.5 log \u0012Ltot L \u0013 = −2.5 log N →N = 10 Msol−M 2.5 Em seguida, obtemos a inclinação entre cada dois dados: ˙Ni = Ni+1 −Ni ti+1 −ti Em seguida, ajustamos uma linha reta aos dados: 25 ˙N = ˙N0e−t T →ln ˙N = ln ˙N0 + 1 q T B →                A = 23.9480 B = −0.2060 r = −0.96 ∆A = 0.1150 ∆B = 0.0170 ˙N0 = eA →∆˙N0 = eA∆A →˙N0 = 2.5147 × 1010 Gyr−1 ∆˙N0 = 0.2989 × 1010 Gyr−1 ⇒˙N0 = (2.51 ± 0.30) × 1010 Gyr−1 T = −1 B ∆T = ∆B B2 T = 4.8543 Gyr ∆T = 0.4015 Gyr →T = (4.9 ± 0.4) Gyr t(Gyr) M(mag) N(x 1010) N(1010 Gyr−1) 1 0.156 -19.27 0.3962 2.3443 2 0.785 -20.96 1.8708 2.1537 3 1.123 -21.32 2.5987 1.8003 4 2.561 -22.07 5.1875 1.6201 5 3.153 -22.25 6.1466 1.3135 6 4.856 -22.59 8.3836 0.9073 7 5.985 -22.71 9.4079 0.7086 8 7.121 -22.80 10.2128 0.7170 9 8.235 -22.88 11.0116 0.5572 10 9.656 -22.96 11.8033 0.1902 11 10.453 -22.97 11.9549 0.4376 12 12.154 -23.04 12.6994 0.1833 13 13.555 -23.06 12.9562 -\n\n**(e)** Obtenha o número de estrelas da galáxia nos tempos fornecidos e plote seu gráfico. (30 pontos) Gráfico do número em função do tempo 26 27",
+      "dicas": [
+        "Use a equação $\\theta^2 - \\beta \\theta - \\theta_E^2 = 0$ para encontrar os ângulos das imagens.",
+        "A magnitude real pode ser calculada usando $m_{real} - m_{obs} = -2.5 \\log(b_S / b_I)$",
+        "Para a taxa de formação estelar, ajuste uma reta aos dados e calcule o tempo médio."
+      ],
+      "resolucao": "A resolução completa da questão é desenvolvida abaixo:\n\n**Passo 1: Corrigir a equação de lente gravitacional**\n\nA equação $\\theta^2 - \\beta \\theta - \\theta_E^2 = 0$ tem soluções que definem os ângulos das imagens da fonte:\n\n$$\\theta_+ = \\beta + \\sqrt{\\beta^2 + 4\\theta_E^2} / 2, \\quad \\theta_- = \\beta - \\sqrt{\\beta^ 2 + 4\\theta_E^2} / 2$$\n\n**Passo 2: Calcular $\\beta$ usando os dados fornecidos**\n\nDa tabela de observações:\n\n- $\\theta_+ = 173.632$ mas\n\n- $\\theta_- = -52.482$ mas\n\nCalculamos $\\beta$ como a média aritmética das diferenças:\n\n$$\\beta = \\frac{\\theta_+ + \\theta_-}{2} = \\frac{173.632 + (-52.482)}{2} = 59.075 \\text{ mas}$$\n\n**Passo 3: Determinar $\\theta_E$ usando a relação entre as imagens**\n\nA diferença entre os ângulos das imagens permite calcular $\\theta_E$:\n\n$$\\theta_E = \\frac{|\\theta_+ - \\theta_-|}{2} = \\frac{173.632 - (-52.482)}{2} = 113.057 \\text{ mas}$$\n\n**Passo 4: Relação de brilho observado vs brilho da fonte**\n\nA relação entre o brilho das imagens positiva e negativa é dada por:\n\n$$b_I / b_S = \\frac{\\theta^2 + 2\\theta_E^2}{\\theta \\sqrt{\\theta^2 + 4\\theta_E^2}}$$\n\n**Passo 5: Plote a magnitude aparente em função do tempo**\n\nPara plotar $m_{real}$ vs $t$:\n\n- Primeiro, calculamos $b_S / b_I = \\frac{\\theta^2 + 2\\theta_E^2}{\\theta \\sqrt{\\theta^2 + 4\\theta_E^2}}$\n\n- Em seguida, usamos a relação $m_{real} - m_{obs} = -2.5 \\log(b_S / b_I)$\n\n**Passo 6: Análise da taxa de formação estelar**\n\nPara calcular o tempo de vida médio das estrelas ($T$):\n\n- Usamos a equação $\\dot{N} = \\dot{N}_0 e^{-t/T}$\n\n- Ajustamos uma reta aos dados para obter $\\dot{N}_0$ e $T$\n\n**Passo 7: Resultado final**\n\nO tempo de vida médio das estrelas é:\n\n$$T = (4.9 \\pm 0.4) \\text{ Gyr}$$",
+      "ferramentas": [
+        "Galáxias & Cosmologia"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

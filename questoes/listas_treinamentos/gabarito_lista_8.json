@@ -1,0 +1,164 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2021-GABARITO-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. A primeira equação de Friedmann é uma das equações mais fundamentais da cosmologia, relacionando a expansão do universo com as densidades de energia das componentes dele. Nessa questão iremos deduzir de forma simplificada essa equação e revisar alguns outros conceitos.\n\nConsidere uma partícula em um universo homogêneo, isotrópico e Newtoniano. Ela possui uma distância $R(t)$ medida em um tempo $t$ com algum outro ponto qualquer desse universo. Medindo a mesma distância no tempo atual ($t = t_0$), como existe expansão do universo, obtemos um valor $R_0$. Definimos o fator de escala como $a(t) = R(t)/R_0$. Assim, $a(t_0) = 1$ e o fator de escala aumenta com o tempo num universo em expansão.\n\n**(a)** (2 pontos) Encontre uma relação entre $\\dot{a}(t)$ e sua segunda derivada, $\\ddot{a}(t)$, em função da densidade desse universo $\\rho$ e constantes fundamentais. Dica: Considere a lei de Gauss para a gravitação.\n\n**(b)** (3 pontos) Partindo da expressão encontrada no item a, demonstre a primeira equação de Friedmann na forma: $H^2(t) = \\frac{8\\pi G}{3} \\rho + \\frac{\\kappa c^2}{a^2(t)} R_0^2$ onde $\\kappa$ é uma constante adimensional, $H(t)$ é o parâmetro de Hubble e $R_0$ é o raio comovível do universo, que aqui pode ser assumido como uma distância arbitrária. Na equação do item anterior, é possível perceber que a expansão do universo depende do valor de $\\rho$. Em universos em que $\\rho > \\rho_c$, sendo $\\rho_c$ uma densidade crítica, existe muita gravidade e o universo passa a contrair em algum momento (universo fechado). Quando $\\rho < \\rho_c$, existe pouca gravidade e o universo expande de forma acelerada (universo aberto). No limite em que $\\rho = \\rho_c$, a expansão para em um tempo infinito. Esse universo é chamado de plano e a geometria dele é euclidiana.\n\n**(c)** (3 pontos) Calcule o valor da densidade crítica atual $\\rho_c$. Dica: Use uma analogia com a velocidade de escape. Quando incluimos os efeitos relativísticos, podemos pensar na densidade $\\rho$ como não só uma densidade de massa, mas um análogo a uma densidade de energia do universo ($\\varepsilon = \\rho c^2$). Assim, podemos definir uma \"densidade\" para componentes que não são massa, como radiação e energia escura. Empiricamente, percebemos que o nosso universo é extremamente próximo de plano. Porém, a densidade crítica $\\rho_c$ (em $kg/m^3$) é menor que a densidade crític do item c. A justificativa mais aceita para esse problema é a existência de uma energia escura, que contribui para a densidade de energia ao mesmo tempo que acelera a expansão do universo.\n\n**(d)** (2 pontos) Calcule o parâmetro de densidade da energia escura, $\\Omega_\\Lambda = \\rho_\\Lambda / \\rho_c$. Extra: Para a dedução da segunda equação de Friedmann e aplicações da primeira, veja a questão 9 da prova T2 de 2020.",
+      "dicas": [
+        "Considere a lei de Gauss para a gravitação.",
+        "Use uma analogia com a velocidade de escape."
+      ],
+      "resolucao": "Solução:\n\n(a) Uma das consequências da lei de Gauss para a gravitação é que em uma distribuição homogênea e isotrópica de massa, cascas esféricas externas a um ponto não importam no cálculo do campo gravitacional desse ponto causado pela massa nos arredores. Logo,\n\npodemos calcular o campo gravitacional causada por essa distribuição de massa somente considerando uma esfera de raio $R$ arbitrário, como na figura abaixo.\n\n![Figura 1 (Página 4)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2021_gabarito_q01_fig1.png)\n\nA única força relevante na escala cosmológica é a gravitacional. Aplicando a segunda lei de Newton para a situação:\n\n$m \\ddot{R} = F_g = -\\frac{GMm}{R^2} = -\\frac{Gm}{R^2} \\rho \\frac{4\\pi R^3}{3}$\n\nonde substituímos a massa da esfera $M = \\rho V = \\rho \\frac{4\\pi R^3}{3}$. Como $R = R_0 a(t)$, derivando duas vezes, $\\ddot{R} = R_0 \\ddot{a}(t)$ por $R_0$ ser constante. Aplicando essas equações:\n\n$\\ddot{a}(t) = -\\frac{4\\pi G \\rho a(t)}{3}$\n\n(b) Considerando a partícula e a esfera de massa da situação descrita anteriormente, a energia é uma constante, que chamaremos de $K$:\n\n$\\frac{m v^2}{2} - \\frac{G M m}{R} = K$\n\n$m \\left( \\frac{v^2}{2} - \\frac{G}{R} \\rho \\frac{4\\pi R^3}{3} \\right) = K$\n\nPodemos definir uma outra constante adimensional $\\kappa$ tal que $K = \\kappa m c^2$:\n\n$\\frac{v^2}{2} - 4\\pi G \\rho R^2 = \\kappa c^2$\n\nRearranjando:\n\n$\\left( \\frac{\\dot{a}}{a} \\right)^2 = \\frac{8\\pi G}{3} \\rho + \\frac{\\kappa c^2}{a^2(t} R_0^2$\n\nComo $H(t) = \\frac{\\dot{a}}{a}$, conseguimos:\n\n$H^2(t) = \\frac{8\\pi G}{3} \\rho + \\frac{\\kappa c^2}{a^2(t)} R_0^2$\n\n(c) Caso o universo pare de expandir num tempo infinito, a partícula na situação anterior para num tempo infinito, de forma similar a uma órbita parabólica. Logo, nesse universo com densidade crítica, a velocidade da partícula será análoga à uma de escape em relação ao centro da esfera.\n\nPara calcularmos a velocidade de escape numa órbita comum, igualamos a energia do corpo para zero. Fazendo o mesmo para o nosso universo, $K = \\kappa = 0$ nas equações do item b. Encontrando a expressão para a densidade crítica $\\rho_c$:\n\n$H^2(t) = \\frac{8\\pi G}{3} \\rho_c + \\frac{\\kappa c^2}{a^2(t)} R_0^2$\n\nSubstituindo o valor atual de $H_0$ da tabela de constantes, encontramos:\n\n$\\rho_c = 8.64 \\times 10^{-27} kg/m^3$\n\n(d) A densidade de energia do universo é uma soma das densidades de matéria (escura e bariônica/normal), energia escura e radiação. A densidade dessa última componente é muito pequena na nossa era (da ordem de $10^{-4}$ comparada com as outras), portanto podemos desconsiderá-la nesse exercício, mas ela se torna importante quando voltamos no passado.\n\nCom isso, a densidade do universo pode ser escrita como $\\rho = \\rho_\\Lambda + \\rho_m$, onde novamente $\\rho_\\Lambda$ é a densidade de energia escura e $\\rho_m$ a densidade total de matéria. Como o nosso universo é extremamente próximo de plano, temos:\n\n$\\Omega_\\Lambda = \\frac{\\rho_\\Lambda}{\\rho_c} = 1 - \\frac{\\rho_m}{\\rho_c} = 0.67$",
+      "ferramentas": [
+        "Lei de Gauss para gravitação",
+        "Analogia com velocidade de escape"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2021-GABARITO-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. A equação de Friedmann é $H^2 = \\frac{8\\pi G \\varepsilon}{3c^2} - \\frac{k c^2}{a^2}$, em que $a$ é o fator de escala no tempo $t$, $\\varepsilon$ é a densidade de energia no tempo $t$ e $k$ é o parâmetro que informa a geometria do universo, pode assumir qualquer valor real. Considerando um universo composto apenas de matéria bariônica não relativística e resolvendo essa equação diferencial não linear para $k > 0$, obtém-se as seguintes soluções em termos do parâmetro $\\theta \\in [0, 2\\pi)$:\n\n$$a(\\theta) = \\frac{4\\pi G \\varepsilon_0}{3 k c^4} (1 - \\cos(\\theta))$$\n\n$$t(\\theta) = \\frac{4\\pi G \\varepsilon_0}{3 k^{3/2} c^5} (\\theta - \\sin(\\theta))$$\n\nSeja um universo de $\\Phi_0 = 4$ e $H_0 = 67,4 \\text{ km/s/Mpc}$.\n\n**(a)** (3,5 pontos) A partir da equação de Friedmann, mostre que $k c^2 = H^2 (\\Phi - 1)a^2$. Por fim, reescreva as equações paramétricas de $a$ e $t$ em termos do parâmetro de densidade atual $\\Phi_0$ e da constante de Hubble atual $H_0$, além do parâmetro $\\theta$. Não substitua os seus respectivos valores numéricos.\n\n**(b)** (3 pontos) Encontre a idade $t_0$ do universo em questão em termos de $H_0$ e em bilhões de anos.\n\n**(c)** (1 ponto) O chamado Lookback time, $\\Delta t_L$, representa quanto tempo no passado o universo estava com certo fator de escala $a$. Qual é $\\Delta t_L$ em bilhões de anos para quando o tamanho do universo era 1/3 do que é atualmente?\n\n**(d)** (2,5 pontos) Determine $\\theta_n$ e em seguida $t_n$ para os quais $H = 0$.",
+      "dicas": [
+        "Use a equação de Friedmann para encontrar o parâmetro de densidade $\\Phi$.",
+        "Para um universo fechado ($k > 0$), a idade do universo é dada pela solução paramétrica da equação."
+      ],
+      "resolucao": "Solução:\n\n(a) Vamos encontrar o parâmetro de densidade $\\Phi$ na equação de Friedmann. O parâmetro é dado pela densidade crítica $\\varepsilon_c$ definida para o universo plano, isto é, quando $k = 0$, então anulamos a segunda parcela do segundo membro:\n\n$$H^2 = \\frac{8\\pi G \\varepsilon}{3c^2} - 0$$\n\n$$H^2 = \\frac{8\\pi G \\varepsilon_c}{3c^2}$$\n\nSubstituindo $\\frac{8\\pi G}{3c^2}$ na equação de Friedmann:\n\n$$H^2 = H^2 \\frac{\\varepsilon}{\\varepsilon_c} - \\frac{k c^2}{a^2}$$\n\n$$H^2 = H^2 (\\Phi - 1) - \\frac{k c^2}{a^2}$$\n\nPara o universo atual, $a_0 = 1$, $H = H_0$ e $\\Phi = \\Phi_0$, então $k$ e a densidade atual $\\varepsilon_0$ serão:\n\n$$k = \\frac{H^2_0 (\\Phi_0 - 1)}{c^2} \\cdot \\frac{8\\pi G}{3}$$\n\nSubstituindo isso na solução paramétrica da equação de Friedmann para o nosso universo fechado, obtemos:\n\n$$a(\\theta) = \\frac{4\\pi G \\varepsilon_0}{3 k c^4} (1 - \\cos(\\theta)) = \\frac{(\\Phi_0 - 1)}{2 (\\Phi_0 - 1}^{3/2}} (1 - \\cos(\\theta))$$\n\n$$t(\\theta) = \\frac{4\\pi G \\varepsilon_0}{3 k^{3/2} c^5} (\\theta - \\sin(\\theta)) = \\frac{(\\Phi_0 - 1)^{3/2}}{2 H_0 (\\Phi_0 - 1)} (\\theta - \\sin(\\theta))$$\n\n(b) Em $t = 0$ o universo começou, então $t = t_0$, o instante de tempo atual, fornece a sua idade. Temos $a_0 = 1$, então:\n\n$$1 = \\frac{4}{3} (\\Phi_0 - 1)^{3/2}$$\n\nNa expressão de $t(\\theta)$ será:\n\n$t(2\\pi/3) = \\frac{2}{3^{3/2}} (2\\pi/3 - \\sin(2\\pi/3)) / H_0$",
+      "ferramentas": [
+        "Equação de Friedmann para universos fechados ($k > 0$)",
+        "Solução paramétrica da equação de Friedmann"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2021-GABARITO-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. Um dos principais problemas do modelo do Big Bang est´a relacionado ao formato do universo.\n\nEmbora todas as evidˆencias emp´ıricas apontem para um universo plano ou quase plano, isso seria extremamente improv´avel de acordo com o modelo do Big Bang. Para demonstrar isso, considere a seguinte express˜ao, em que Ω´e o parˆametro de densidade:\n\n$\\Phi = 1 - \\frac{1}{n}$\n\nPara essa quest˜ao, tome como base um universo em que o valor de Ωseja muito pr´oximo de 1, mas n˜ao exatamente igual a 1.\n\n**(a)** (7 pontos) Para um universo dominado por mat´eria, determine como n varia com o tempo. Em outras palavras, calcule o valor do expoente m na express˜ao n α tm.\n\n**(b)** (2 pontos) Determine o valor do mesmo expoente m para um universo dominado por ra- dia¸c˜ao.\n\n**(c)** (1 ponto) Explique brevemente como as respostas dos itens anteriores indicam que de acordo com o modelo do Big Bang, ´e extremamente improv´avel que o nosso universo seja plano. Importante: Para os itens A e B, assuma que o universo sempre foi dominado pelo com- ponente especiﬁcado no enunciado. Importante: Para os itens A e B, vocˆes s´o precisam encontrar rela¸c˜oes de proporcionalidade que funcionem para valores de Ωpr´oximos de 1. Essas express˜oes n˜ao necessariamente precisam se manter v´alidas caso o valor de Ωseja muito diferente de 1. Importante: Eu realmente n˜ao estou a ﬁm de ler uma disserta¸c˜ao sobre cosmologia quando eu for corrigir as listas. A resposta para o item C ´e bem objetiva e eu garanto que vocˆes n˜ao precisam escrever mais do que duas ou trˆes frases.",
+      "dicas": [
+        "Use a Primeira Equação de Friedmann para um universo dominado por matéria.",
+        "Para um universo plano, $k=0$ e $\\Phi = 1 - \\frac{3 k c^2}{8 \\pi G a^2 ρ}$."
+      ],
+      "resolucao": "Solu¸c˜ao:\n\n(a) Primeiramente, ´e preciso considerar a Primeira Equa¸c˜ao de Friedmann:\n\n$H^2 = \\frac{8\\pi G \\rho}{3} - \\frac{k c^2}{a^2}$\n\nComo o universo em quest˜ao ´e dominado por mat´eria, ´e poss´ıvel ignorar a constante cosmol´ogica:\n\n$H^2 = \\frac{8\\pi G \\rho}{3} - \\frac{k c^2}{a^2}$\n\nTamb´em ´e poss´ıvel deﬁnir o parˆametro de Hubble em fun¸c˜ao da densidade cr´ıtica:\n\n$H^2 = \\frac{8\\pi G \\rho_c}{3}$\n\nCombinando as duas express˜oes para o parˆametro de Hubble:\n\n$\\frac{8\\pi G \\rho_c}{3} = \\frac{8\\pi G \\rho}{3} - \\frac{k c^2}{a^2}$\n\nDividindo ambos os lados da equa¸c˜ao por $\\rho$:\n\n$\\frac{8\\pi G}{3}\\left(\\frac{ρ_c - ρ}{ρ}\\right) = - \\frac{k c^2}{a^2} \\cdot \\frac{1}{\\rho}$\n\nDividindo o numerador e o denominador do lado esquerdo por $\\rho_c$:\n\n$\\left(\\frac{ρ}{ρ_c} - 1\\right) = \\frac{3 k c^2}{8 \\pi G a^2 ρ}$\n\nConsiderando que $\\Phi$ equivale `a raz˜ao entre a densidade do universo e a densidade cr´ıtica:\n\n$\\Phi = 1 - \\frac{3 k c^2}{8 \\pi G a^2 ρ}$",
+      "ferramentas": [
+        "Relações de proporcionalidade para expansão do universo",
+        "Equação de Friedmann para universos dominados por matéria e radiação"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2021-GABARITO-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. Nesse problema, n´os assumiremos que o universo ´e descrito pelo modelo de Einstein - de Sitter: plano (k = 0) e composto apenas por mat´eria n˜ao relativ´ıstica.\n\nA partir disso, mostre que a idade do universo em um dado redshift z pode ser escrita como $t_pzq = t_0(1 + z)^{-3/2}$ onde $t_0$ representa a idade atual do universo.\n\n**(a)** (1 ponto) Sabemos que para esse modelo a $a \\cdot t^2 = 3$, onde $a$ é o fator de escala e $t$ é a idade do universo. A partir disso, mostre que a idade do universo em um dado redshift $z$ pode ser escrita como $t_pzq = t_0(1 + z)^{-3/2}$ onde $t_0$ representa a idade atual do universo.\n\n**(b)** (2 pontos) Assuma que na presente ´epoca ($t = t_0$), n´os observamos dois objetos com aproximadamente as mesmas coordenadas galácticas fixas: um com redshift $z_1 = 3$ e o outro com $z_2 = 8$. Quando, em unidades de $t_0$, a luz que observamos desses objetos foi emitida?\n\n**(c)** (3 pontos) Calcule a distância radial comóvel de cada um desses objetos em função de $c$ (velocidade da luz) e $t_0$.\n\n**(d)** (4 pontos) Imagine que existe um observador situado no objeto com $z_1 = 3$. Que redshift ele observou para a luz emitida que observamos hoje do objeto de redshift $z_2 = 8$?",
+      "dicas": [
+        "Use o modelo de Einstein-de Sitter plano (k=0) com matéria não relativística.",
+        "A relação entre fator de escala e tempo é dada por $a(t) = t^{2/3}$ para um universo de Einstein-de Sitter."
+      ],
+      "resolucao": "Solução:\n\n(a) Nós sabemos que, para uma idade $t_0$ teremos $a(\\cdot t^2 = 3$. Assim, para um universo de Einstein-de Sitter:\n\n$$a(t) = \\left( \\frac{t}{t_0} \\right)^{2/3}$$\n\nAinda,\n\n$$a(t) = \\frac{1}{1 + z}$$\n\nSubstituindo na primeira equação e isolando o termo $t$, chegamos no que é pedido:\n\n$$t_p(z) = t_0(1 + z)^{-3/2}$$\n\n(b) Para tal item, basta utilizar a equação anterior:\n\n$t_p(z_1) = t_0(1 + 3)^{-3/2} = \\frac{t_0}{8}$\n\n$t_p(z_2) = t_0(1 + 8)^{-3/2} = \\frac{t_0}{27}$\n\n(c) A coordenada radial comóvel de um objeto observado hoje é dada por:\n\n$$r = c \\int_{t_e}^{t_0} \\frac{dt}{a(t)}$$\n\nOnde $t_e$ é o momento em que a luz recebida em $t_0$ foi emitida. Logo:\n\n$r = 3ct_0 \\left(1 - (\\frac{t_e}{t_0})^{2/3} \\right)$\n\nDa equação do item, podemos escrever:\n\n$r_1 = r(z_1) = 3ct_0 \\left(1 - \\frac{1}{\\sqrt{4}} \\right) = \\frac{3ct_0}{2}$\n\nr_2 = r(z_2) = $3ct_0 \\left(1 - \\frac{1}{\\sqrt{9}} \\right) = 2$ct_0$(d) Primeiro, vamos escrever a equação da trajetória de um raio de luz que vemos hoje como função do tempo, de modo que$r_p(t) = 2ct_0$(distância do raio no momento da emissão) e$r_p(t_0) = 0$(distância do raio no momento em que esse chega até nós). A trajetória de um raio de luz para um universo plano é dada por:$$r_p(t) = 2ct_0 - \\frac{3ct_0}{(t/t_0}^{1/3}$$No momento$T$em que o raio atinge a coordenada$r_1$, teremos:$$\\frac{3ct_0}{2} = 2ct_0 - \\frac{3ct_0}{(t/T}^{1/3}$$Resolvendo, encontramos que$z_{12} $= \\frac{5}{4}$$$$$",
+      "ferramentas": [
+        "Modelo de Einstein-de Sitter plano (k=0)",
+        "Relação entre fator de escala e tempo ($a(t) = t^{2/3}$)"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

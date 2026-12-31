@@ -1,0 +1,167 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2025-LISTA2GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. Aglomerado (10 pontos) Considere um aglomerado aberto formado por $N \\approx 7 \\times 10^{10}$ estrelas de massa entre $0,5M_d$ e $5M_d$. Sabe-se que a densidade de probabilidade de formação de estrela nesse aglomerado é proporcional à $M^{-2}$. Sabendo que para estrelas da Sequência Principal a relação massa-luminosidade é do tipo $L \\propto M^3$, encontre a magnitude absoluta $m_T$ do aglomerado e calcule o desvio $\\Delta m_T$ que ocorreria caso se considerasse que o aglomerado fosse formado apenas por estrelas do tipo solar.\n\nDADO: A idade do aglomerado é menor do que o tempo de vida de qualquer estrela nele presente.",
+      "dicas": [
+        "Use a relação de probabilidade para estimar a luminosidade total do aglomerado.",
+        "Calcule o desvio usando a fórmula da magnitude absoluta."
+      ],
+      "resolucao": "Solução:\n\nSabemos que:\n\n\\begin{align*}\n\ndN/dM | = k M^{-2}\n\n\\int_{0}^{$7 \\times 10^{10}$} dN &= k \\int_{0.5}^{5} M^{-2} dM\n\n\\end{align*}\n\nRealizando as manipulações algébricas necessárias, obtemos que:\\nk = $3,89 \\times 10^{10}$\n\nDesse modo:\n\n\\begin{align*}\n\ndL_T | = L_d i dN\n\nL_T &= \\int_{0.5}^{5} k L_d M^3 dM\n\n\\end{align*}\n\nlogo:\n\n$L_T = 4,81 \\times 10^{11} L_d$\n\nPor fim:\n\n$m_T - m_d = -2,5 \\log_{10}\\left( \\frac{L_T}{L_d} \\right)$\n\nSubstituindo os valores, obtemos:\\nm_T = -24,38\\ne o desvio:\n\n$\\Delta m = -2,5 \\log_{10}\\left( \\frac{L_T}{N L_d} \\right)$\\no seja:\n\n$\\Delta m = -2,09$",
+      "ferramentas": [
+        "Integração de funções de densidade",
+        "Relação massa-luminosidade para estrelas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "LTREIN-2025-LISTA2GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2025_lista2ga_q03_fig1.png",
+          "legenda": "Figura 1 (Página 9)"
+        }
+      ],
+      "enunciado": "3. Extração de Trabalho de uma Atmosfera Estelar (10 pontos)\n\nParte I\n\nPara a parte principal dessa questão, precisaremos do resultado obtido no item a seguir:\n\n**(a)** A) (1,5 pontos) Encontre a energia potencial $\\Phi$ armazenada em uma casca esférica homogênea de massa total $M$, raio interno $R_i$ e raio externo $R_e$.\n\n**(b)** B) (1,5 pontos) Qual é a variação de entropia total do sistema (sistema=compartimento 1+compartimento 2) se $R$ varia de $R_i$ a $R_f$, a temperatura do gás no compartimento 1 varia de $T_{1i}$ a $T_{1f}$ e do gás no compartimento 2 varia de $T_{2i}$ a $T_{2f}$?\n\n**(c)** C) (4 pontos) Suponha que as temperaturas iniciais de cada compartimento é $T_{1i}$ e $T_{2i}$ e o raio inicial é $R_i$. Qual é a temperatura $T_{2f}$ final do compartimento 2 que resultará no maior valor possível de trabalho útil extraído a partir da queda da energia interna do compartimento 1 quando este sai do estado inicial para um com temperatura $T_{1f}$ e raio $R_f$? Dica: Use a primeira e segunda lei da termodinâmica.\n\n**(d)** D) (3 pontos) Explique sucintamente como obtemos a expressão do trabalho máximo que pode ser extraído neste processo. Não é necessário escrevê-la explicitamente, visto que ela será um pouco grande.",
+      "dicas": [
+        "Use a primeira e segunda lei da termodinâmica."
+      ],
+      "resolucao": "Solução:\n\n(a) (Usarei $\\Phi$ para a energia potencial para não confundir com a energia térmica $U$ utilizada nos itens a seguir). A contribuição infinitesimal pro potencial de uma casca esférica infinitesimal de massa $dm$ englobando uma massa $m(r)$ é\n\nd$\\Phi$ = $-G m(r) dm / r$\n\nem que $m(r) = \\frac{4}{3}\\pi (r^3 - R_i^3) \\rho$ e então $dm = 4\\pi r^2 \\rho dr$. Integrando,\n\n$\\Phi$ = $-\\frac{4\\pi \\rho^2 G}{3} \\int_{R_i}^{R_e} (r^4 - r R_i^3) dr$ = $-\\frac{8\\pi^2 \\rho^2 G}{15}$ $\\left(\\frac{2R_e^5}{5} + 3\\frac{R_i^5}{5} - 5\\frac{R_i^3 R_e^2}{5}\\right)$\n\nUsando $M = \\frac{4}{3}\\pi (R_e^3 - R_i^3) \\rho$ para deixar a resposta em função de $M$:\n\n$\\Phi$ = $-\\frac{3GM^2}{10}$ $\\left(\\frac{2R_e^5 + 3R_i^5 - 5R_i^3 R_e^2}{(R_e^3 - R_i^3}^2}\\right)$\n\n(b) A variação da entropia total é a soma das variações das entropias de cada compartimento:\n\n$\\Delta S_{total} = \\Delta S_1 + \\Delta S_2$\n\nA variação da entropia do gás ideal monoatômico que está no enunciado juntamente com $U = \\frac{3}{2}Nk_B T$,\n\n$\\Delta S_1 = S_{1f} - S_{1i}$ = $N k_B \\ln \\left(\\frac{T_{1i}}{T_{1f}}\\right)^{\\frac{3}{2}} \\cdot \\left(\\frac{R_f^3 - a^3}{R_i^3 - a^3}\\right)$\n\nEnquanto que para o compartimento 2, usando a fórmula para gás de fótons que está no enunciado,\n\n$\\Delta S_2 = S_{2f} - S_{2i}$ = $\\frac{16 \\sigma V}{3c} (T_{2f}^3 - T_{2i}^3)$\n\nPortanto, obtemos\n\n$\\Delta S_{total}$ = $N k_B \\ln \\left(\\frac{T_{1i}}{T_{1f}}\\right)^{\\frac{3}{2}} \\cdot \\left(\\frac{R_f^3 - a^3}{R_i^3 - a^3}\\right)$ + $\\frac{16 \\sigma V}{3c} (T_{2f}^3 - T_{2i}^3)$\n\n(c) Sendo $E_1$ a energia do gás no compartimento 1, $Q_2$ o calor inserido no compartimento 2 e $W_{ext}$ o trabalho extraído do sistema, temos pela primeira lei da termodinâmica,\n\nd$E_1 + \\bar{d} Q_2 + \\bar{d} W_{ext}$ = 0.\n\nComo d$E_1$ é fixado, temos que $\\bar{d} W_{ext}$ é máximo quando $\\bar{d} Q_2$ é mínimo. Pela segunda lei da termodinâmica, a variação da entropia total de um sistema isolado é não-negativa:\n\n$d S_{tot}$ = d$S_1 + d S_2$ = d$S_1 + \\bar{d} Q_2 / T_2$ $\\geq 0$.\n\nIsto implica que\n\n$\\bar{d} Q_2$ $\\geq$ $-T_2 d S_1$,\n\nimpondo um valor mínimo para $\\bar{d} Q_2$. Este valor mínimo ocorre quando temos a igualdade acima, que equivale à igualdade na equação (11), isto é, equivale a $d S_{tot}$ = 0.\n\nOu seja, concluímos que o trabalho máximo ocorrerá quando o processo for reversível. Essencialmente o que fizemos aqui foi provar o Princípio do Trabalho Máximo (veja https://en.wikipedia.org/wiki/Principle_of_maximum_work). O valor de $T_{2f}$ é determinado impondo a condição de reversibilidade:\n\n$\\Delta S_{tot}$ = 0.\n\nPelo resultado do item anterior, isto implica que\n\n$T_{2f}$ = $\\left( T_{2i}^3 - \\frac{3 c N k_B}{16 \\sigma V} \\ln \\left(\\frac{T_{1i}}{T_{1f}}\\right)^{\\frac{3}{2}} \\cdot \\left(\\frac{R_f^3 - a^3}{R_i^3 - a^3}\\right) \\right)^{\\frac{1}{3}}$",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2025-LISTA2GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Treinando para se tornar um astrofotógrafo, Heitor tem registrado imagens de diversos temas, com destaque para paisagens e fenômenos astronômicos. A seguir, são apresentadas duas fotografias capturadas por ele: uma do eclipse lunar ocorrido em 14 de março de 2025, e outra de uma paisagem com flores e árvores. (No arquivo enviado juntamente com esta lista, essas mesmas imagens estão disponíveis em maior resolução e com tamanhos iguais).\n\nA imagem à esquerda foi registrada com um telescópio kepleriano de distância focal 127 mm, utilizando uma ocular de 25 mm de distância focal. Considere que o objeto captado pela lente do celular é o mesmo que formaria a imagem vista em um CCD acoplado ao telescópio. Já a imagem à direita foi feita com o mesmo celular, porém sem o uso de lentes adicionais. Admita que todos os dispositivos ópticos envolvidos funcionam como lentes finas ideais.\n\n![Legenda](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2025_lista2ga_q04_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2025_lista2ga_q04_fig2.png)\n\n**(a)** Determine o diâmetro real do Mar da Fecundidade e o diâmetro da lente da câmera do celular.\n\n**(b)** Calcule a distância focal da lente da câmera do celular e a distância entre essa lente e o sensor da câmera. Sabendo que sua razão focal é f/20.\n\n**(c)** Agora, trocou-se a ocular por uma de 15 mm, a câmera do celular foi afastada da ocular, de modo que a nova distância entre elas corresponde ao comprimento do tubo do telescópio e o tubo do telescópio não foi alterado. Determine a distância focal de uma lente equivalente ao sistema óptico resultante, bem como a posição dessa lente equivalente em relação à objetiva do telescópio.",
+      "dicas": [
+        "Use a equação dos pontos conjugados para lentes finas ideais.",
+        "O diâmetro do Mar da Fecundidade pode ser calculado usando as alturas medidas na Lua."
+      ],
+      "resolucao": "Solução:\n\n(a) Como a câmera do celular está focalizada para a lua e, consequentemente, o Mar da Fecundidade, isso quer dizer que a imagem dela formada pela lente da câmera está localizada sobre o sensor da câmera. Portanto, pode-se relacionar o tamanho na foto com o tamanho real, que seria a separação física da Lua no telescópio, a partir da expressão para o aumento de uma lente:\n\n$$\\frac{δL}{s_L} = \\frac{f_{obj}}{θ_0}$$\n\nOnde $δL$ é o tamanho da Lua na imagem. Que igualando com a expressão para o mar fica:\n\n$$\\frac{δL}{f_{obj}θ_{0,L}} = \\frac{δM}{f_{obj}θ_{0,M}}$$\n\n$$\\frac{δL}{D_L} = \\frac{δM}{l}$$\n\nEm que $l$ seria a diferença de altura entre o ponto mais afastado e o ponto mais próximo ao equador da lua que pertencem ao Mar da Fecundidade. Como representado na imagem a seguir:\n\n![Legenda](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2025_lista2ga_q04_fig3.png)\n\nPara encontrar o diâmetro desse mar, também é necessário medir a distância de cada um desses pontos ao centro da lua, o diâmetro que é perpendicular a linha que liga o ponto mais baixo e mais alto medidos anteriormente. Desse modo, encontra-se as alturas:\n\n$H = 1,05 \\times 10^6 \\text{ m}$\n\n$h = 1,48 \\times 10^6 \\text{ m}$\n\nPela geometria dessa situação temos que o diâmetro do mar é:\n\n$$D_M = \\sqrt{l^2 - (R_L - h)^2} - \\sqrt{(R_L - H)^2}$$\n\nAgora, para encontrar o diâmetro da lente da câmera do celular, primeiro deve-se notar a existência de vários círculos luminosos mais presentes na parte direita da imagem com tamanhos regulares e bem definido. Esse padrão deriva de fontes luminosas no infinito, que se relacionam com o diâmetro da lente a partir do seguinte esquema:\n\n![Legenda](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2025_lista2ga_q04_fig4.png)\n\nOnde $d$ é o diâmetro dos pontos luminosos e $D$ é o diâmetro da lente. A partir desse esquema, pode-se tirar a semelhança de triângulos:\n\n$$\\frac{D}{f_c} = \\frac{d}{l - f_c}$$\n\nPara encontrar a expressão $l - f$, pode-se utilizar a equação dos pontos conjugados com a imagem da Lua e a expressão para o aumento da câmera:\n\n$$\\frac{1}{f_{c}} + \\frac{1}{l} = \\frac{1}{f_c}$$\n\n$$\\frac{1}{f_{c}} = \\frac{1}{f_c} - \\frac{1}{l}$$\n\n$$δL = \\frac{s_L}{f_c}$$\n\nSubstituindo esse resultado na expressão anterior:\n\n$$D = d \\cdot \\frac{δL}{s_L} \\cdot D_l$$\n\n(b) Para encontrar a distância focal da lente, deve-se utilizar a razão focal com o diâmetro encontrado anteriormente:\n\n$$R = \\frac{f_C}{D}$$\n\nEntão, para achar a distância entre a lente e o sensor da câmera, pode-se utilizar a equação dos pontos conjugados para a lua:\n\n$$\\frac{1}{f_{c}} + \\frac{1}{l} = \\frac{1}{f_c}$$\n\n(c) Então, o novo sistema ótico pode ser representado pelo seguinte esquema:\n\n![Legenda](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2025_lista2ga_q04_fig5.png)\n\nPara encontrar a posição da lente equivalente e sua distância focal, podemos utilizar dois raios luminosos, um que vem do infinito e passa por nosso sistema e outro que sai para o infinito, pois o ponto de contato desses raios com o eixo principal é a posição de cada foco do nosso sistema equivalente. Portanto, aplicando a equação dos pontos conjugados para o raio que vem do infinito na segunda lente, sabendo que o comprimento do tubo é $d = f_{obj} + f_{c1} = 152 \\text{ mm}$:\n\n$$\\frac{1}{d - f_{obj}} + \\frac{1}{d_1} = \\frac{1}{f_{c}}$$\n\n$$d_1 = \\frac{(d - f_{obj})f_c}{d - f_{obj} - f_c}$$\n\nAgora, utilizando essa imagem como objeto para a terceira lente:\n\n$$\\frac{1}{d - d_1} = \\frac{1}{f_{c}}$$\n\n$$f_{c2} = \\frac{(d - d_1)f_c}{d - d_1 - f_c}$$\n\nEntão, realizando o mesmo processo para o raio que sai paralelo ao sistema:\n\n$$\\frac{1}{d_2} = \\frac{f_{obj}}{d_2 - f_{obj}}$$\n\n$$d_2 = \\frac{f_{obj}d_2}{d_2 - f_{obj}}$$\n\nComo essa imagem será utilizada como objeto para a segunda lente:\n\n$$\\frac{1}{d_2} = \\frac{f_c}{d_2 - f_c}$$\n\n$$d_2 = \\frac{f_cd_2}{d_2 - f_c}$$\n\nPor fim, essa imagem será o objeto para a última lente, que terá a imagem formada no infinito:\n\n$$\\frac{1}{d - d_2} = \\frac{1}{f_{c}}$$\n\n$$f_c = d - \\frac{f_cfobjd_2}{(f_obj - f_c)d_2 + f_objf_c}$$\n\nO sinal negativo indica que o foco está após a primeira lente, em vez de ser antes dela. Com a posição de ambos os focos, podemos encontrar sua distância focal e posição, pois a distância focal será metade da distância entre os focos, e a posição será no ponto médio entre os focos.\n\n$\\text{feq} = \\frac{d_2 + 2d + d_1}{2}$\n\n$x_l = \\frac{2d + d_1 - d_2}{2}$",
+      "ferramentas": [
+        "Instrumentação & Telescópios"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2025-LISTA2GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. As Estrelas do Maui (20 pontos) Maui se cansou de se transformar em vários animais usando seu anzol depois de milênios protegendo os povos da Oceania. Repentinamente, ele decidiu se tornar um astrônomo em Harvard University enquanto a humanidade não precisa da sua ajuda para não se destruir. No momento, está fazendo seu pós-pós-pós-doutorado, onde tem explorado sua paixão por sistemas binários.\n\nNas últimas décadas, Maui ficou fascinado pelo sistema edge-on HLu-Ug-CoAS-1232, fazendo diversas medições para entender a dinâmica e o futuro de suas estrelas: a anã branca pLO-28 e a jovem LRSA-29, que está na sequência principal, mas é estranhamente quente. HLu-Ug-CoAS-1232 tem período orbital $P \\approx$ 25,08 anos e as estrelas têm órbitas de excentricidade $e \\approx$ 0,83.\n\nNesta questão, considere:\n\n• O modelo atômico de Dalton é verdadeiro;\n\n• LRSA-29 é praticamente feita apenas de hidrogênio;\n\n• A velocidade angular de LRSA-29 em torno de seu eixo é muito pequena para ser considerada de qualquer forma.\n\nParte A - Entendendo o Presente\n\n**(a)** (3 pontos) Maui fez uma tabela com a velocidade radial de pLO-28 e LRSA-29 em alguns momentos, além do tempo medido a partir do momento em que pLO-28 estava em seu apoastro em anos terrestres. Veja um segmento da tabela: $\\begin{array}{c|c|c} v_{r,p} \\text{(m/s)} & v_{r,L} \\text{(m/s)} & t \\text{(anos)} \\\\ \\hline -8.921 & 4.110 & 12,40 \\\\ -10.893 & 4.556 & 12,44 \\\\ -13.167 & 5.391 & 12,49 \\\\ -17.200 & 6.103 & 12,52 \\\\ -13.037 & 5.112 & 12,60 \\end{array}$ Encontre a razão entre as massas $k = \\frac{M_p}{M_L}$.\n\n**(b)** (3 pontos) Determine os semieixos das órbitas das estrelas em unidades astronômicas, bem como suas massas individuais em massas solares. Em outras palavras, determine $a_p$, $a_L$, $M_p$, e $M_L$.\n\n**(c)** (2 pontos) Maui está considerando, como boas aproximações para LSAR-29: $\\frac{dP}{dT} \\approx 0$. Prove que, então, a densidade da estrela é aproximadamente uniforme.\n\n**(d)** (2 pontos) Encontre o raio $R$ de LSAR-29 em raios solares.\n\n**(e)** (2 pontos) Determine a mínima luminosidade que LSAR-29 deve ter para que as camadas mais externas sejam ejetadas.\n\n**(f)** (3 pontos) Determine o fluxo $F$ na superfície de LSAR-29 e também a perda de massa por ano $\\dot{M}$ neste momento. Maui está considerando algumas pequenas coisas: • A mudança de raio de LRSA-29 é desprezível em um ano. • A massa é dita ejetada apenas quando recebe energia suficiente para se locomover ao infinito, caso não houvesse influência gravitacional de outros corpos. • Apenas a camada mais externa, por estar em contato com o quase-vácuo, recebe trabalho não nulo • A camada mais externa tem refletividade nula e transmissividade $\\tau = 0.9999999999$ igual para todos os comprimentos de onda.\n\n**(g)** (5 pontos) Considerando que $T_{pr}$ não varia com o tempo, diga em quanto tempo LSAR-29 será completamente desintegrada. Em seguida, justifique o porquê do modelo de Maui ser (ou não ser) aceitável.",
+      "dicas": [
+        "Use a relação de Kepler para sistemas binários com excentricidade alta (e ≈ 0,83)",
+        "A velocidade radial pode ser convertida em massa usando o centro de massa"
+      ],
+      "resolucao": "Solução:\n\n(a) Perceba que a máxima velocidade radial (em módulo) tanto de pLO-28 e LRSA-29\n\n$\\frac{dP}{dT} \\approx 0$\n\nPara continuarmos o raciocínio neste item, seria necessário termos a velocidade do centro de massa, que não foi fornecida. O jeito mais sagaz de estimar uma velocidade para o centro de massa é perceber que o intervalo de tempo da tabela é bem pequeno. Daí,\n\npode-se aproximar a velocidade radial como sendo total neste intervalo apenas para fins de estimativa da velocidade do centro de massa.\n\n$\\frac{dP}{dT} = \\frac{-v_{r,L} - v_{CM}}{v_{r,p} - v_{CM}}$\n\n(b) Vamos por partes:\n\ni) Primeiramente, utilizemos o período para encontrar algo útil.\n\nLembre-se que\n\n$M_p a_p = M_L a_L$,\n\n$P^2 = \\frac{4\\pi^2}{G(M_p + M_L)}(a_p + a_L)^3$\n\nii) Agora, lidemos com a órbita relativa do sistema HLu-Ug-CoAS-1232. Para começar, calculemos o módulo da velocidade da massa reduzida em seu periastro:\n\nv = |v_L - v_p| = 23.303 m/s\n\nSabendo disso, este item está perto do fim. Usando a expressão para a energia mecânica da órbita relativa, podemos demonstrar a famosa equação vis-visa.\n\niii) Perceba, então:\n\na_p = 4,796 UA,\n\na_L = 1,180 UA,\n\nM_p = 0,067 M_{$\\text{Sol}$},\n\nM_L = 0,273 M_{$\\text{Sol}$}",
+      "ferramentas": [
+        "Relação de Kepler para sistemas binários",
+        "Cálculo da velocidade do centro de massa"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

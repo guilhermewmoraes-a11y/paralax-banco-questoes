@@ -1,0 +1,1152 @@
+{
+  "atualizadoEm": "2026-12-30 22:54:40",
+  "totalQuestoes": 833,
+  "totalProvas": 143,
+  "totalSemGabarito": 104,
+  "provas": [
+    {
+      "arquivo": "questoes/internacionais/baao_r2_2024.json",
+      "pdf": "internacionais/baao/BAAO_R2_2024.pdf",
+      "fonte": "BAAO",
+      "ano": 2024,
+      "totalQuestoes": 5,
+      "semGabarito": 3
+    },
+    {
+      "arquivo": "questoes/internacionais/baao_r2_2024_solutions.json",
+      "pdf": "internacionais/baao/BAAO_R2_2024_solutions.pdf",
+      "fonte": "BAAO",
+      "ano": 2024,
+      "totalQuestoes": 3,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/baao_2023_solutions.json",
+      "pdf": "internacionais/baao/BAAO_2023_solutions.pdf",
+      "fonte": "BAAO",
+      "ano": 2023,
+      "totalQuestoes": 7,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/baao_2022.json",
+      "pdf": "internacionais/baao/BAAO_2022.pdf",
+      "fonte": "BAAO",
+      "ano": 2022,
+      "totalQuestoes": 5,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/internacionais/baao_2022_solutions.json",
+      "pdf": "internacionais/baao/BAAO_2022_solutions.pdf",
+      "fonte": "BAAO",
+      "ano": 2022,
+      "totalQuestoes": 7,
+      "semGabarito": 5
+    },
+    {
+      "arquivo": "questoes/internacionais/baao_2021.json",
+      "pdf": "internacionais/baao/BAAO_2021.pdf",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "totalQuestoes": 6,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/internacionais/baao_2021_solutions.json",
+      "pdf": "internacionais/baao/BAAO_2021_solutions.pdf",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "totalQuestoes": 9,
+      "semGabarito": 3
+    },
+    {
+      "arquivo": "questoes/internacionais/baao_2020.json",
+      "pdf": "internacionais/baao/BAAO_2020.pdf",
+      "fonte": "BAAO",
+      "ano": 2020,
+      "totalQuestoes": 5,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/internacionais/baao_2020_solutions.json",
+      "pdf": "internacionais/baao/BAAO_2020_solutions.pdf",
+      "fonte": "BAAO",
+      "ano": 2020,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/baao_2019.json",
+      "pdf": "internacionais/baao/BAAO_2019.pdf",
+      "fonte": "BAAO",
+      "ano": 2019,
+      "totalQuestoes": 6,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/baao_2019_solutions.json",
+      "pdf": "internacionais/baao/BAAO_2019_solutions.pdf",
+      "fonte": "BAAO",
+      "ano": 2019,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/baao_2018.json",
+      "pdf": "internacionais/baao/BAAO_2018.pdf",
+      "fonte": "BAAO",
+      "ano": 2018,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/baao_2018_solutions.json",
+      "pdf": "internacionais/baao/BAAO_2018_solutions.pdf",
+      "fonte": "BAAO",
+      "ano": 2018,
+      "totalQuestoes": 1,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/teorica_gab.json",
+      "pdf": "nacionais/barra_teorica/Teorica-GAB.pdf",
+      "fonte": "Barra Teórica",
+      "ano": 2026,
+      "totalQuestoes": 25,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/p1_gab_rubrica_1.json",
+      "pdf": "nacionais/barra_teorica/P1-GAB-Rubrica-1.pdf",
+      "fonte": "Barra Teórica",
+      "ano": 2025,
+      "totalQuestoes": 10,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/p2_gab_rubrica.json",
+      "pdf": "nacionais/barra_teorica/P2-GAB-Rubrica.pdf",
+      "fonte": "Barra Teórica",
+      "ano": 2025,
+      "totalQuestoes": 9,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/2024_t1_b0_gabarito.json",
+      "pdf": "nacionais/barra_teorica/2024_T1_B0_Gabarito.pdf",
+      "fonte": "Barra Teórica",
+      "ano": 2024,
+      "totalQuestoes": 9,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/2024_t2_b0_gabarito.json",
+      "pdf": "nacionais/barra_teorica/2024_T2_B0_Gabarito.pdf",
+      "fonte": "Barra Teórica",
+      "ano": 2024,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/2023_t1_b0_gabarito.json",
+      "pdf": "nacionais/barra_teorica/2023_T1_B0_Gabarito.pdf",
+      "fonte": "Barra Teórica",
+      "ano": 2023,
+      "totalQuestoes": 10,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/2023_t2_b0_gabarito.json",
+      "pdf": "nacionais/barra_teorica/2023_T2_B0_Gabarito.pdf",
+      "fonte": "Barra Teórica",
+      "ano": 2023,
+      "totalQuestoes": 3,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/barra/2022_th_gabarito.json",
+      "pdf": "nacionais/barra_teorica/2022_TH_Gabarito.pdf",
+      "fonte": "Barra Teórica",
+      "ano": 2022,
+      "totalQuestoes": 10,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/b0_gabarito.json",
+      "pdf": "nacionais/barra_teorica/B0-Gabarito.pdf",
+      "fonte": "Barra Teórica",
+      "ano": 2021,
+      "totalQuestoes": 7,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/barra_teorica.json",
+      "pdf": "nacionais/barra_teorica/Barra teórica.pdf",
+      "fonte": "Barra Teórica",
+      "ano": 2020,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/p1b0_3.json",
+      "pdf": "nacionais/barra_teorica/P1B0-3.pdf",
+      "fonte": "Barra Teórica",
+      "ano": 2020,
+      "totalQuestoes": 1,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/p2b0_3.json",
+      "pdf": "nacionais/barra_teorica/P2B0-3.pdf",
+      "fonte": "Barra Teórica",
+      "ano": 2020,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/owao_2025_theoretical_solutions.json",
+      "pdf": "internacionais/owao/OWAO_2025_Theoretical_Solutions.pdf",
+      "fonte": "IOAA",
+      "ano": 2025,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/barra_2024_teo_qs.json",
+      "pdf": "internacionais/ira/Barra 2024 Teo QS.pdf",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "totalQuestoes": 10,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/internacionais/irat3p1.json",
+      "pdf": "internacionais/ira/IrãT3P1.pdf",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "totalQuestoes": 3,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/irat3p2.json",
+      "pdf": "internacionais/ira/IrãT3P2.pdf",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "totalQuestoes": 3,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/iravinhedoda.json",
+      "pdf": "internacionais/ira/IrãVinhedoDA.pdf",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "totalQuestoes": 4,
+      "semGabarito": 2
+    },
+    {
+      "arquivo": "questoes/internacionais/iravinnhedoteo.json",
+      "pdf": "internacionais/ira/IrãVinnhedoTeo.pdf",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "totalQuestoes": 11,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/internacionais/t3_2024_p1_teo_q.json",
+      "pdf": "internacionais/ira/T3 2024 P1 Teo Q.pdf",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/t3_2024_p2_teo_q.json",
+      "pdf": "internacionais/ira/T3 2024 P2 Teo Q.pdf",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "totalQuestoes": 3,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/vinhedo_2024_teoda_qs.json",
+      "pdf": "internacionais/ira/Vinhedo 2024 TeoDA QS.pdf",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "totalQuestoes": 32,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/internacionais/owao24.json",
+      "pdf": "internacionais/owao/OWAO24.pdf",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/barra_2023_teo_q.json",
+      "pdf": "internacionais/ira/Barra 2023 Teo Q.pdf",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "totalQuestoes": 4,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/internacionais/barra_2023_teo_s.json",
+      "pdf": "internacionais/ira/Barra 2023 Teo S.pdf",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "totalQuestoes": 14,
+      "semGabarito": 2
+    },
+    {
+      "arquivo": "questoes/internacionais/owao_2023_practical_round_problems.json",
+      "pdf": "internacionais/owao/OWAO 2023 Practical Round Problems.pdf",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/owao_2023_practical_round_solutions.json",
+      "pdf": "internacionais/owao/OWAO 2023 Practical Round Solutions.pdf",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "totalQuestoes": 8,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/owao_2023_theoretical_round_problems.json",
+      "pdf": "internacionais/owao/OWAO 2023 Theoretical Round Problems.pdf",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "totalQuestoes": 2,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/internacionais/owao_2023_theoretical_round_solutions.json",
+      "pdf": "internacionais/owao/OWAO 2023 Theoretical Round Solutions.pdf",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "totalQuestoes": 9,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/owao_2022_practical_round_problems.json",
+      "pdf": "internacionais/owao/OWAO 2022 Practical Round Problems.pdf",
+      "fonte": "IOAA",
+      "ano": 2022,
+      "totalQuestoes": 1,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/owao_2022_practical_round_solutions.json",
+      "pdf": "internacionais/owao/OWAO 2022 Practical Round Solutions.pdf",
+      "fonte": "IOAA",
+      "ano": 2022,
+      "totalQuestoes": 1,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/owao_2022_theoretical_round_problems.json",
+      "pdf": "internacionais/owao/OWAO 2022 Theoretical Round Problems.pdf",
+      "fonte": "IOAA",
+      "ano": 2022,
+      "totalQuestoes": 1,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/owao_2022_theoretical_round_solutions.json",
+      "pdf": "internacionais/owao/OWAO 2022 Theoretical Round Solutions.pdf",
+      "fonte": "IOAA",
+      "ano": 2022,
+      "totalQuestoes": 6,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/t3_2021_e_2022_q.json",
+      "pdf": "internacionais/ira/T3 2021 e 2022 Q.pdf",
+      "fonte": "IOAA",
+      "ano": 2021,
+      "totalQuestoes": 69,
+      "semGabarito": 4
+    },
+    {
+      "arquivo": "questoes/internacionais/vinhedo_2014_da_s1.json",
+      "pdf": "internacionais/ira/Vinhedo 2014 DA S1.pdf",
+      "fonte": "IOAA",
+      "ano": 2014,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/vinhedo_2014_da_s2.json",
+      "pdf": "internacionais/ira/Vinhedo 2014 DA S2.pdf",
+      "fonte": "IOAA",
+      "ano": 2014,
+      "totalQuestoes": 3,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/vinhedo_2014_teoda.json",
+      "pdf": "internacionais/ira/Vinhedo 2014 TeoDA.pdf",
+      "fonte": "IOAA",
+      "ano": 2014,
+      "totalQuestoes": 13,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2026_teorica_grupal_pt.json",
+      "pdf": "internacionais/olaa/OLAA_2026_Teorica_Grupal_PT.pdf",
+      "fonte": "OLAA",
+      "ano": 2026,
+      "totalQuestoes": 3,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2026_teorica_individual_pt.json",
+      "pdf": "internacionais/olaa/OLAA_2026_Teorica_Individual_PT.pdf",
+      "fonte": "OLAA",
+      "ano": 2026,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2025_teorica_grupal_pt.json",
+      "pdf": "internacionais/olaa/OLAA_2025_Teorica_Grupal_PT.pdf",
+      "fonte": "OLAA",
+      "ano": 2025,
+      "totalQuestoes": 3,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2025_teorica_individual_pt.json",
+      "pdf": "internacionais/olaa/OLAA_2025_Teorica_Individual_PT.pdf",
+      "fonte": "OLAA",
+      "ano": 2025,
+      "totalQuestoes": 7,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2024_teorica_grupal_pt.json",
+      "pdf": "internacionais/olaa/OLAA_2024_Teorica_Grupal_PT.pdf",
+      "fonte": "OLAA",
+      "ano": 2024,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2024_teorica_grupal_solucoes.json",
+      "pdf": "internacionais/olaa/OLAA_2024_Teorica_Grupal_Solucoes.pdf",
+      "fonte": "OLAA",
+      "ano": 2024,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2024_teorica_individual_pt.json",
+      "pdf": "internacionais/olaa/OLAA_2024_Teorica_Individual_PT.pdf",
+      "fonte": "OLAA",
+      "ano": 2024,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2024_teorica_individual_solucoes.json",
+      "pdf": "internacionais/olaa/OLAA_2024_Teorica_Individual_Solucoes.pdf",
+      "fonte": "OLAA",
+      "ano": 2024,
+      "totalQuestoes": 7,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2023_teorica_grupal_pt.json",
+      "pdf": "internacionais/olaa/OLAA_2023_Teorica_Grupal_PT.pdf",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2023_teorica_grupal_solucoes.json",
+      "pdf": "internacionais/olaa/OLAA_2023_Teorica_Grupal_Solucoes.pdf",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "totalQuestoes": 3,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2023_teorica_individual_pt.json",
+      "pdf": "internacionais/olaa/OLAA_2023_Teorica_Individual_PT.pdf",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2023_teorica_individual_solucoes.json",
+      "pdf": "internacionais/olaa/OLAA_2023_Teorica_Individual_Solucoes.pdf",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2022_resolucoes_pt_individual_e_grupal.json",
+      "pdf": "internacionais/olaa/OLAA_2022_Resolucoes_PT_Individual_e_Grupal.pdf",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "totalQuestoes": 6,
+      "semGabarito": 2
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2022_teorica_grupal.json",
+      "pdf": "internacionais/olaa/OLAA_2022_Teorica_Grupal.pdf",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2022_teorica_grupal_solucoes.json",
+      "pdf": "internacionais/olaa/OLAA_2022_Teorica_Grupal_Solucoes.pdf",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2022_teorica_individual.json",
+      "pdf": "internacionais/olaa/OLAA_2022_Teorica_Individual.pdf",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "totalQuestoes": 6,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2022_teorica_individual_solucoes.json",
+      "pdf": "internacionais/olaa/OLAA_2022_Teorica_Individual_Solucoes.pdf",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "totalQuestoes": 6,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2021_teorica_grupal_pt.json",
+      "pdf": "internacionais/olaa/OLAA_2021_Teorica_Grupal_PT.pdf",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2021_teorica_grupal_solucoes.json",
+      "pdf": "internacionais/olaa/OLAA_2021_Teorica_Grupal_Solucoes.pdf",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2021_teorica_individual_pt.json",
+      "pdf": "internacionais/olaa/OLAA_2021_Teorica_Individual_PT.pdf",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2021_teorica_individual_solucoes.json",
+      "pdf": "internacionais/olaa/OLAA_2021_Teorica_Individual_Solucoes.pdf",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2020_teorica_grupal_es_pt.json",
+      "pdf": "internacionais/olaa/OLAA_2020_Teorica_Grupal_ES-PT.pdf",
+      "fonte": "OLAA",
+      "ano": 2020,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2020_teorica_grupal_solucoes.json",
+      "pdf": "internacionais/olaa/OLAA_2020_Teorica_Grupal_Solucoes.pdf",
+      "fonte": "OLAA",
+      "ano": 2020,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2020_teorica_individual_es_pt.json",
+      "pdf": "internacionais/olaa/OLAA_2020_Teorica_Individual_ES-PT.pdf",
+      "fonte": "OLAA",
+      "ano": 2020,
+      "totalQuestoes": 6,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2020_teorica_individual_solucoes.json",
+      "pdf": "internacionais/olaa/OLAA_2020_Teorica_Individual_Solucoes.pdf",
+      "fonte": "OLAA",
+      "ano": 2020,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2013_teoricas_individual_e_grupal.json",
+      "pdf": "internacionais/olaa/OLAA_2013_Teoricas_Individual_e_Grupal.pdf",
+      "fonte": "OLAA",
+      "ano": 2013,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2012_teorica_grupal.json",
+      "pdf": "internacionais/olaa/OLAA_2012_Teorica_Grupal.pdf",
+      "fonte": "OLAA",
+      "ano": 2012,
+      "totalQuestoes": 2,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2012_teorica_grupal_solucoes.json",
+      "pdf": "internacionais/olaa/OLAA_2012_Teorica_Grupal_Solucoes.pdf",
+      "fonte": "OLAA",
+      "ano": 2012,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2012_teorica_individual.json",
+      "pdf": "internacionais/olaa/OLAA_2012_Teorica_Individual.pdf",
+      "fonte": "OLAA",
+      "ano": 2012,
+      "totalQuestoes": 6,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2012_teorica_individual_solucoes.json",
+      "pdf": "internacionais/olaa/OLAA_2012_Teorica_Individual_Solucoes.pdf",
+      "fonte": "OLAA",
+      "ano": 2012,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2010_teorica_grupal.json",
+      "pdf": "internacionais/olaa/OLAA_2010_Teorica_Grupal.pdf",
+      "fonte": "OLAA",
+      "ano": 2010,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2010_teorica_individual.json",
+      "pdf": "internacionais/olaa/OLAA_2010_Teorica_Individual.pdf",
+      "fonte": "OLAA",
+      "ano": 2010,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/olaa_2009_teorica_grupal.json",
+      "pdf": "internacionais/olaa/OLAA_2009_Teorica_Grupal.pdf",
+      "fonte": "OLAA",
+      "ano": 2009,
+      "totalQuestoes": 1,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/lista_1_tsa_gab.json",
+      "pdf": "listas/tsa_2026/Lista 1 - TSA (GAB).pdf",
+      "fonte": "TSA",
+      "ano": 2026,
+      "totalQuestoes": 11,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/lista_2_tsa_gab.json",
+      "pdf": "listas/tsa_2026/Lista 2 - TSA (GAB).pdf",
+      "fonte": "TSA",
+      "ano": 2026,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/lista_3_tsa_gab.json",
+      "pdf": "listas/tsa_2026/Lista 3 - TSA (GAB).pdf",
+      "fonte": "TSA",
+      "ano": 2026,
+      "totalQuestoes": 6,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/barra/lista_4_tsa_gab.json",
+      "pdf": "listas/tsa_2026/Lista 4 - TSA (GAB).pdf",
+      "fonte": "TSA",
+      "ano": 2026,
+      "totalQuestoes": 7,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/lista_5_tsa_gab.json",
+      "pdf": "listas/tsa_2026/Lista 5 - TSA (GAB).pdf",
+      "fonte": "TSA",
+      "ano": 2026,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/lista_6_tsa_gab.json",
+      "pdf": "listas/tsa_2026/Lista 6 - TSA (GAB).pdf",
+      "fonte": "TSA",
+      "ano": 2026,
+      "totalQuestoes": 7,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/internacionais/usaao_2025.json",
+      "pdf": "internacionais/usaaao/Usaao 2025.pdf",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "totalQuestoes": 6,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/second_exam_2024_1.json",
+      "pdf": "internacionais/usaaao/second_exam_2024-1.pdf",
+      "fonte": "USAAAO",
+      "ano": 2024,
+      "totalQuestoes": 7,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/internacionais/second_exam_2023_sols_1.json",
+      "pdf": "internacionais/usaaao/second_exam_2023_sols-1.pdf",
+      "fonte": "USAAAO",
+      "ano": 2023,
+      "totalQuestoes": 9,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/usaaao_second_exam_2021_solutions.json",
+      "pdf": "internacionais/usaaao/usaaao_second_exam_2021_solutions.pdf",
+      "fonte": "USAAAO",
+      "ano": 2021,
+      "totalQuestoes": 10,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/gabarito_lista_1_t1_2026.json",
+      "pdf": "listas/treinamentos/Gabarito-Lista-1-T1-2026.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "totalQuestoes": 2,
+      "semGabarito": 2
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/l2_2_2026_gab.json",
+      "pdf": "listas/treinamentos/L2_2_2026_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/l3_gab_2026.json",
+      "pdf": "listas/treinamentos/L3_GAB_2026.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "totalQuestoes": 12,
+      "semGabarito": 2
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/lista_4_gab_t1_2026.json",
+      "pdf": "listas/treinamentos/Lista-4-GAB-T1-2026.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "totalQuestoes": 4,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/treinamentos/grupal_t3_gab_2026.json",
+      "pdf": "nacionais/treinamentos_teorica/Grupal-T3-Gab-2026.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "totalQuestoes": 0,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/p3_t3_gab_2026.json",
+      "pdf": "nacionais/treinamentos_teorica/P3-T3-Gab-2026.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "totalQuestoes": 11,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/treinamentos/teorica_gab_t1_2026.json",
+      "pdf": "nacionais/treinamentos_teorica/Teorica-GAB-T1-2026.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "totalQuestoes": 1,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/teorica_gab1_1.json",
+      "pdf": "nacionais/treinamentos_teorica/Teorica-GAB1.1.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "totalQuestoes": 8,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/lista_1_gabarito.json",
+      "pdf": "listas/treinamentos/Lista-1-Gabarito_.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/lista_2_gabarito.json",
+      "pdf": "listas/treinamentos/Lista-2-Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/lista_3_gabarito.json",
+      "pdf": "listas/treinamentos/Lista-3-Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/grupal_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/Grupal-Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "totalQuestoes": 4,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/treinamentos/p2_gabarito_1.json",
+      "pdf": "nacionais/treinamentos_teorica/P2-Gabarito-1.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "totalQuestoes": 9,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/treinamentos/p3_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/P3-Gabarito_.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "totalQuestoes": 9,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/t1_2025_gab.json",
+      "pdf": "nacionais/treinamentos_teorica/T1-2025-GAB.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "totalQuestoes": 10,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2024_l1_gab.json",
+      "pdf": "listas/treinamentos/2024_L1_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "totalQuestoes": 4,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2024_l2_gab.json",
+      "pdf": "listas/treinamentos/2024_L2_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "totalQuestoes": 3,
+      "semGabarito": 2
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2024_l3_gab.json",
+      "pdf": "listas/treinamentos/2024_L3_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "totalQuestoes": 3,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2024_l4_gab.json",
+      "pdf": "listas/treinamentos/2024_L4_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "totalQuestoes": 3,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/2024_t1_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2024_T1_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "totalQuestoes": 9,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/2024_t2_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2024_T2_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/2024_t3_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2024_T3_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "totalQuestoes": 10,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2023_l1_gab.json",
+      "pdf": "listas/treinamentos/2023_L1_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2023_l2_gab.json",
+      "pdf": "listas/treinamentos/2023_L2_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "totalQuestoes": 4,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2023_l3_gab.json",
+      "pdf": "listas/treinamentos/2023_L3_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2023_l4_gab.json",
+      "pdf": "listas/treinamentos/2023_L4_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "totalQuestoes": 3,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/2023_t1_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2023_T1_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "totalQuestoes": 10,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/treinamentos/2023_t2_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2023_T2_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "totalQuestoes": 9,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/treinamentos/2023_t3_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2023_T3_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "totalQuestoes": 9,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2022_l1_gab.json",
+      "pdf": "listas/treinamentos/2022_L1_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "totalQuestoes": 6,
+      "semGabarito": 2
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2022_l2_gab.json",
+      "pdf": "listas/treinamentos/2022_L2_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "totalQuestoes": 5,
+      "semGabarito": 2
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2022_l3_gab.json",
+      "pdf": "listas/treinamentos/2022_L3_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "totalQuestoes": 6,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2022_l4_gab.json",
+      "pdf": "listas/treinamentos/2022_L4_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "totalQuestoes": 6,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2022_l5_gab.json",
+      "pdf": "listas/treinamentos/2022_L5_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "totalQuestoes": 5,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2022_l6_gab.json",
+      "pdf": "listas/treinamentos/2022_L6_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "totalQuestoes": 4,
+      "semGabarito": 2
+    },
+    {
+      "arquivo": "questoes/treinamentos/2022_t1_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2022_T1_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "totalQuestoes": 0,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/2022_t2_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2022_T2_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "totalQuestoes": 0,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/2022_t3_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2022_T3_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "totalQuestoes": 1,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/gabarito_lista_1.json",
+      "pdf": "listas/treinamentos/Gabarito-Lista-1.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/gabarito_lista_2_1.json",
+      "pdf": "listas/treinamentos/Gabarito-Lista-2.1.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "totalQuestoes": 2,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/gabarito_lista_2_2.json",
+      "pdf": "listas/treinamentos/Gabarito-Lista-2.2.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/gabarito_lista_3.json",
+      "pdf": "listas/treinamentos/Gabarito-Lista-3.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/gabarito_lista_4.json",
+      "pdf": "listas/treinamentos/Gabarito-Lista-4.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/gabarito_lista_5.json",
+      "pdf": "listas/treinamentos/Gabarito-Lista-5.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/gabarito_lista_6.json",
+      "pdf": "listas/treinamentos/Gabarito-Lista-6.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/gabarito_lista_7.json",
+      "pdf": "listas/treinamentos/Gabarito-Lista-7.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/gabarito_lista_8.json",
+      "pdf": "listas/treinamentos/Gabarito-Lista-8.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/listas_treinamentos.json",
+      "pdf": "listas/treinamentos/LIstas Treinamentos.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "totalQuestoes": 24,
+      "semGabarito": 24
+    },
+    {
+      "arquivo": "questoes/treinamentos/p1_2021.json",
+      "pdf": "nacionais/treinamentos_teorica/P1-2021.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "totalQuestoes": 10,
+      "semGabarito": 4
+    },
+    {
+      "arquivo": "questoes/treinamentos/p2_2021.json",
+      "pdf": "nacionais/treinamentos_teorica/P2-2021.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "totalQuestoes": 9,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/treinamentos_teoricas.json",
+      "pdf": "nacionais/treinamentos_teorica/Treinamentos Teóricas.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "totalQuestoes": 26,
+      "semGabarito": 13
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2022-GRUP-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2022_grup_q01_fig1.png",
+          "legenda": "Figura 1 (Página 10)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2022_grup_q01_fig2.png",
+          "legenda": "Figura 2 (Página 11)"
+        }
+      ],
+      "enunciado": "4.- SgA* massa e distância. [30 pontos] Em este exercício se deve calcular a massa de um objeto no centro da nossa galaxia, a Vía Láctea, assim como sua distância utilizando observações de alta precisão obtidas graças à óptica adaptativa.\n\nMuito perto do centro galáctico há um número de estrelas cujas órbitas foram seguidas. Os dados dessas órbitas estão na Tabela 1.\n\n1. Utilize a 3ª Lei de Kepler para estimar a massa do centro da Vía Láctea, baseado nas órbitas das estrelas. Siga os seguintes passos:\n\na) Escreva a 3ª Lei de Kepler expressando a massa do objeto central no centro galáctico $M_c$ em termos do raio da órbita da estrela observada (em UA). (1 ponto)\n\nb) Calcule o valor numérico de $\\theta_a$, que é o ângulo orbital médio da estrela observada, expressando-o em milisegundos de arco e a distância do Sol $d_o$ em kpc. Sugerência: utilize a definição de pc. (1 ponto)\n\nc) Reescreva a 3ª Lei de Kepler expressa no inciso a) utilizando $\\theta_a$ e $d_o$ em lugar de $a$. (3 pontos)\n\nd) Tome o logaritmo da relação do inciso c) e exprima-a na forma que permita obter o valor numérico do ângulo orbital médio. A relação entre os logaritmos do período e do semieixo maior é linear: por exemplo $y=\\lambda x + c$. (2 pontos)\n\ne) Utilize os dados da tabela e plote-os em um gráfico com $\\log(P)$ vs $\\log(\\theta_a)$. Você encontrará útil para obter valores intermediários dos logaritmos das respectivas quantidades. (6 pontos)\n\nf) Desenhe o melhor ajuste que descreva os dados e obtenha a equação da pendente. (2 pontos)\n\ng) Compare com a equação do inciso d) e obtenha a equação que relaciona a massa do centro da galaxia $M_c$ com a distância ao Sol $d_o$. (2 pontos)",
+      "dicas": [
+        "Use o fato que as estrelas estão muito próximas do centro galáctico, então assuma distância constante $d_o$",
+        "A relação entre período orbital e raio orbital é linear quando expressa em logaritmos"
+      ],
+      "resolucao": "Para resolver este problema, seguimos os passos sugeridos:\n\n**Passo 1: Escrever a 3ª Lei de Kepler em termos da massa do objeto central e do raio orbital**\n\nA 3ª Lei de Kepler para um sistema binário pode ser escrita como $\\frac{P^2}{a^3} = \\frac{4\\pi^2}{G(M_1 + M_2)}$, onde $P$ é o período orbital, $a$ é o raio da órbita (semieixo maior), e $M_1$ e $M_2$ são as massas dos dois corpos. Como a massa do objeto central ($M_c$) é muito maior que a das estrelas orbitantes, assumimos $M_1 + M_2 \\approx M_c$. Portanto:\n\n$$\\frac{P^2}{a^3} = \\frac{4\\pi^2}{G M_c}$$\n\nRearranjando para expressar $M_c$ em termos de $a$, obtemos:\n\n$$M_c = \\frac{4\\pi^2 a^3}{G P^2}$$\n\n**Passo 2: Expressar o raio orbital ($a$) em unidades astronômicas (UA)**\n\nPara estrelas próximas ao centro galáctico, assumimos que todas estão muito perto do Sol. Portanto, a distância $d_o$ é constante para todas as estrelas orbitantes.\n\n**Passo 3: Relacionar o raio orbital com ângulo orbital médio ($\\theta_a$)**\n\nO ângulo orbital médio $\\theta_a$ está relacionado ao raio orbital por:\n\n$$a = \\frac{d_o \\cdot \\theta_a}{206.265}$$\n\nonde $\\theta_a$ é expresso em arcos de grau e 206.265 é o número de segundos de arco por radiano (para conversão). Para simplificar, usamos milisegundos de arco ($\"$) como unidade:\n\n$$a = \\frac{d_o \\cdot \\theta_a}{206.265 \\times 10^3}$$\n\n**Passo 4: Substituir $a$ na Lei de Kepler para obter a expressão em termos de $\\theta_a$ e $d_o$**\n\nSubstituindo $a = \\frac{d_o \\cdot \\theta_a}{206.265 \\times 10^3}$ na equação da Lei de Kepler:\n\n$$M_c = \\frac{4\\pi^2 (d_o \\cdot \\theta_a / 206.265 \\times 10^3)^3}{G P^2}$$\n\n**Passo 5: Tomar logaritmos para linearizar a relação**\n\nTomando o logaritmo natural de ambas as partes:\n\n$$\\ln(M_c) = \\ln(4\\pi^2 / G) + 3\\ln(d_o) + 3\\ln(\\theta_a) - 2\\ln(P)$$\n\nPara simplificar, usamos o logaritmo decimal (log10):\n\n$$\\log_{10}(M_c) = \\log_{10}(4\\pi^2 / G) + 3\\log_{10}(d_o) + 3\\log_{10}(\\theta_a) - 2\\log_{10}(P)$$\n\n**Passo 6: Plotar $\\log(\\theta_a)$ vs $\\log(P)$ e obter a relação linear**\n\nA partir dos dados da tabela, plotamos $\\log(\\theta_a)$ contra $\\log(P)$ para encontrar uma relação linear. A equação obtida é:\n\n$$y = -0.52x + 1.87$$\n\n**Passo 7: Relacionar a massa do centro galáctico com a distância ao Sol**\n\nComparando com a equação do inciso d), obtemos que $\\log(M_c) \\propto \\log(d_o)$, o que indica uma relação linear entre $M_c$ e $d_o$. A equação final é:\n\n$$M_c = k \\cdot d_o^n$$\n\nonde $k$ é uma constante e $n$ é a exponencial obtida da inclinação do gráfico. Neste caso, $n = -0.52$, logo:\n\n$$M_c = k \\cdot d_o^{-0.52}$$",
+      "ferramentas": [
+        "3ª Lei de Kepler para sistemas binários",
+        "Conversão de unidades astronômicas (UA, milisegundos de arco)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "4",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "5",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "OLAA-2022-GRUP-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. La estrella S2 se ha observado en su movimiento orbital desde 1992. Su periodo es similar al tiempo desde que los datos se han compilado y entonces permite los cálculos con gran precisión.\n\nLa velocidad orbital $v$ a cualquier posición $r$, en una órbita elíptica es:\n\n$$v = \\sqrt{\\frac{G M}{r^2} - \\frac{G M e^2}{(1-e^2}^2}$$ (Ecuación 1)\n\ndonde la posición de la estrella a uno de los focos de la elipse está dada por:\n\n$$r = \\frac{a(1-e^2)}{(1 + e\\cos\\theta)}$$ (Ecuación 2)\n\nde donde $e$ es la excentricidad y el ángulo $\\theta$ se mide desde el pericentro.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2022_grup_q02_fig1.png)\n\nALTERNATIVAS:\n\nA) La velocidad máxima fue medida como 7650 km/s. Utilice las ecuaciones 1 y 2 para el valor máximo de la velocidad y obtenga una relación que conecte la masa del objeto central con la distancia al centro galáctico.\n\nB) Combine las ecuaciones que obtuvo en los incisos 1g) y 2a) para calcular la masa $M_c$ del objeto central y la distancia $d_o$ al centro galáctico (será más sencillo si Usted utiliza ambas ecuaciones en las formas en que las cantidades aparezcan como logaritmos).\n\nC) El objeto en el centro de la galaxia debería quedar en la órbita de la estrella más cercana a él. agujero? (2 puntos)\n\ni) Si tuviera que observar este agujero negro con un radiotelescopio que opera a una longitud de onda de 1.5 mm, ¿cuál sería el diámetro del telescopio que podría resolverlo? ¿con qué se compara?\n\n**Nota:** As alternativas foram detectadas no PDF com as letras A..J (ex: A até J).",
+      "dicas": [
+        "Use as equações do movimento orbital para encontrar a velocidade máxima.",
+        "Relacione a massa central com a distância ao centro galáctico usando os resultados da velocidade."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos analisar o movimento orbital da estrela S2 em torno do buraco negro supermassivo no centro da galaxia.\n\n**Passo 1: Encontrando a velocidade máxima**\n\nA velocidade orbital $v$ é dada por:\n\n$$v = \\sqrt{\\frac{G M}{r^2} - \\frac{G M e^2}{(1-e^2}^2}$$ (Ecuación 1)\n\nPara encontrar a velocidade máxima, devemos determinar o valor máximo de $v$ em função da posição orbital. A velocidade é máxima quando a estrela está no pericentro ($\\theta = 0$), onde $r$ é mínimo.\n\nSubstituindo $\\theta = 0$ na equação (2):\n\n$$r_{min} = \\frac{a(1-e^2)}{(1 + e\\cdot 0)} = a(1 - e^2)$$\n\nOnde $a$ é o semieje mayor da órbita elíptica.\n\n**Passo 2: Expressão para velocidade máxima**\n\nSubstituindo $r_{min}$ na equação (1):\n\n$$v_{max} = \\sqrt{\\frac{G M}{[a(1 - e^2)]^2} - \\frac{G M e^2}{(1-e^2}^2}$$\n\nSimplificando:\n\n$$v_{max} = \\sqrt{\\frac{G M [1 - e^2]}{[a(1 - e^2)]^2}} = \\sqrt{\\frac{G M}{a(1 - e^2)}}$$\n\n**Passo 3: Relação entre massa central e distância ao centro galáctico**\n\nA partir da expressão acima, temos:\n\n$$M_c = \\frac{v_{max}^2 a (1 - e^2)}{G}$$\n\nOnde $a$ é o semieje mayor da órbita elíptica. A distância ao centro galáctico ($d_o$) pode ser relacionada com $a$ usando as propriedades do sistema orbital.\n\n**Passo 4: Análise das alternativas**\n\nA alternativa A pede para usar as equações 1 e 2 para encontrar a relação entre massa central e distância ao centro galáctico. Isso é feito através da expressão acima, onde $M_c$ está relacionado com $a$, $v_{max}$ e $e$.",
+      "ferramentas": [
+        "Análise de órbitas elípticas",
+        "Relações entre velocidade orbital e massa central"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

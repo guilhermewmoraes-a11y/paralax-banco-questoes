@@ -1,0 +1,281 @@
+{
+  "questoes": [
+    {
+      "id": "BAAO-2021-BAAO2021-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "British Astronomy and Astrophysics Olympiad 2020-2021\n\nAstronomy & Astrophysics Competition Paper\n\nSaturday 27th February 2021\n\nInstruções:\n\nTempo: 3 horas (∼45 minutos para Q1, ∼65 minutos para Q2 e ∼70 minutos para Q3).\n\nQuestões: Todas as três questões devem ser tentadas. Cada questão contém partes independentes, de modo que as partes posteriores podem ser tentadas mesmo se as anteriores estiverem incompletas.\n\n![Figura 1](/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q01_fig1.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O tempo sideral é o período de rotação da Terra em torno do Sol."
+        },
+        {
+          "letra": "B",
+          "texto": "O tempo solar médio é definido como o tempo que a Terra leva para orbitar o Sol."
+        },
+        {
+          "letra": "C",
+          "texto": "A diferença entre o tempo sideral e o tempo solar médio é igual ao deslocamento horário do Sol no céu."
+        },
+        {
+          "letra": "D",
+          "texto": "O tempo sidereal é a quantidade de tempo que a Terra leva para girar 360 graus em torno do seu próprio eixo."
+        }
+      ],
+      "gabarito": "D",
+      "dicas": [
+        "Lembre-se dos conceitos básicos de tempo sideral e solar.",
+        "O tempo sideral é relacionado à rotação da Terra, não à revolução ao Sol."
+      ],
+      "resolucao": "Para resolver esta questão, devemos analisar cada alternativa:\n\n**Alternativa A**: O tempo sideral é o período de rotação da Terra em torno do Sol.\n\nEsta afirmação está incorreta. O tempo sideral refere-se à rotação da Terra em torno do seu próprio eixo, não à revolução ao Sol (que seria o ano). Portanto, a alternativa A é falsa.\n\n**Alternativa B**: O tempo solar médio é definido como o tempo que a Terra leva para orbitar o Sol.\n\nEsta afirmação também está incorreta. O tempo solar médio refere-se ao período de 24 horas (um dia) usado no calendário terrestre, não à órbita completa da Terra em torno do Sol (que é um ano). Portanto, a alternativa B é falsa.\n\n**Alternativa C**: A diferença entre o tempo sideral e o tempo solar médio é igual ao deslocamento horário do Sol no céu.\n\nEsta afirmação está correta. O tempo sideral é definido como o período de rotação da Terra em torno do seu próprio eixo (aproximadamente 23h56m4s), enquanto o tempo solar médio é o período de 24 horas para um ciclo completo no calendário terrestre. A diferença entre esses dois tempos corresponde ao deslocamento horário do Sol no céu, que varia conforme a posição da Terra na órbita.\n\n**Alternativa D**: O tempo sidereal é a quantidade de tempo que a Terra leva para girar 360 graus em torno do seu próprio eixo.\n\nEsta afirmação está incorreta. Embora o tempo sideral seja relacionado à rotação da Terra, ele não é definido como o tempo para girar exatamente 360 graus (que seria um dia solar). O tempo sideral é mais curto que o tempo solar médio devido ao deslocamento do Sol no céu.\n\nPortanto, a resposta correta é **C**.",
+      "ferramentas": [
+        "Definição de tempo sideral",
+        "Relação entre tempo sideral e temporal"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "BAAO-2021-BAAO2021-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q02_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q02_fig2.png",
+          "legenda": "Figura 2 (Página 4)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q02_fig3.png",
+          "legenda": "Figura 3 (Página 4)"
+        }
+      ],
+      "enunciado": "Important Formulae\n\nYou might find the diagram of an elliptical orbit below useful in solving some of the questions:\n\nElements of an elliptic orbit:\n\na = OA (= OP) semi-major axis\n\nb = OB (= OC) semi-minor axis\n\ne $= \\sqrt{1 - \\frac{b^2}{a^2}}$ eccentrity\n\nF focus\n\nPF = a(1 - e) periapsis distance (shortest distance from F)\n\nAF = a(1 + e) apoapsis distance (longest distance from F)\n\nKepler’s Third Law: For an elliptical orbit, the square of the period, T, of an object about the focus is proportional to the cube of the semi-major axis, a (as defined above), such that\n\nT^2 $= \\frac{4\\pi^2}{G M} a^3$,\n\nwhere M is the total mass of the system (typically dominated by the central object) and G is the universal gravitational constant.\n\nVis-Viva Equation: For an elliptical orbit, the speed v of an object at a distance r from the focus is related to the semi-major axis, a, total mass of the system, M, and universal gravitational constant, G (as defined above), such that\n\nv^2 $= \\frac{G M}{r} \\left( 2 - \\frac{1}{a} \\right)$.\n\nMagnitudes: The apparent magnitudes of two objects, m_1 and m_0, are related to their apparent brightnesses, b_1 and b_0, via the formula\n\n$\\frac{b_1}{b_0} = 10^{-0.4(m_1 - m_0)}$.\n\nThe absolute magnitude of an object, M, is the same as its apparent magnitude when viewed from 10 pc, hence the relationship between apparent and absolute magnitude and distance is\n\nm - M = 5 \\log_{10} $\\left( \\frac{d}{10} \\right)$,\n\nwhere d is measured in parsecs.\n\nQu 1. Mercury’s Rotation Period with Aricebo\n\nIn November 2020 the Aricebo Telescope at the National Astronomy and Ionosphere Centre (NAIC) in Puerto Rico was decommissioned due to safety concerns after extensive storm damage. First opened in November 1963, this brought an end to an illustrious contribution to radio astronomy where, with a dish diameter of 304.8 m (1000 ft), it was the largest radio telescope in the world until 2016. Its important discoveries range from detection of the first extrasolar planets around a pulsar to fast radio bursts, as well as a pivotal role in the search for extraterrestrial intelligence (SETI), however in this question we will explore its earliest major revelation: that Mercury was not tidally locked.\n\nFigure 1: Left: The Aricebo telescope before it was damaged. Credit: NAIC.\n\nRight: When transmitting a pulse from a radio telescope, diffraction prevents the beam from staying perfectly parallel and so the width of the beam increases by 2θ. Credit: OpenStax, College Physics.\n\nMercury had already been studied with optical and infrared telescopes, however the advantage of a radio telescope was that you could send pulses and receive their reflections. This radar-ranging technique had already been used with Venus to measure the distance to it and hence provide the data necessary for a definitive measurement of an astronomical unit in metres.\n\nThe radar echo from Mercury is much harder to detect due to the extra distance travelled and its smaller cross-sectional area (its radius is 2440 km). In April 1965, Pettengill and Dyce sent a series of 500 µs pulses at 430 MHz with a transmitted power of 2.0 MW towards Mercury whilst it was at its closest point in its orbit to Earth. In ideal circumstances the beam would stay parallel, however diffraction widens the beam as shown on the right in Fig 1.\n\na. Calculate the power of each echo received by the Aricebo telescope and hence determine the total number of photons in each echo, given the echo was detected 579.3 s after being transmitted and Mercury’s surface only reflects 6.5% of the incident radio photons. Assume θ = 0.16° and the reflected photons from Mercury are scattered randomly within only the hemisphere facing Earth.\n\nThe signal-to-noise ratio of this echo was high enough that Doppler broadening of the received signal was reliably detected, allowing a determination of the rotation rate of Mercury. In August 1965 the same scientists sent 100 µs pulses and sampled the echo on short timescales as it returned.\n\nThe strongest echo (received first) came from the point of the planet closest to the Earth (called the sub-radar point), with later echoes coming from other parts of the surface in an annulus of increasing radius (see Fig 2).\n\nPhotons from the approaching side would be blueshifted to a higher frequency, whilst those from the receding side would be redshifted to a lower frequency. Hence, by measuring the Doppler shift and the time delay, you can map the rotational velocity as a function of apparent longitude and so calculate the apparent rotation rate (as well as the direction of rotation and co-ordinates of the pole).",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    },
+    {
+      "id": "BAAO-2021-BAAO2021-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q03_fig1.png",
+          "legenda": "Figura 1 (Página 5)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q03_fig2.png",
+          "legenda": "Figura 2 (Página 6)"
+        }
+      ],
+      "enunciado": "Figure 2: Left: Snapshots of the reﬂections of a single 100 µs pulse. The strength of the echo weakens as you\n\nmove to later delays (as represented by the scale factor in the top right of each snapshot) and hence you need to use an annulus rather than detections from the horizon. The small arrows indicate the Doppler shifted frequency associated with intersection of the annulus with the apparent equator for each delay. The horizontal axis is in cycles per second (and so 1 c/s = 1 Hz). Credit: Dyce, Pettengill and Shapiro (1967).\n\nTop right: The key principles of the delay-Doppler technique, looking at a cross-section of the planet. At the very centre is the sub-radar point (the point on the planet’s surface closest to the Earth). As you move away from the sub-radar point the light has to travel further before it can be reﬂected, and hence the echo from those regions arrives later. The brightest point of any given annulus is where it intersects the rule equator (due to the largest reflecting area), and so in each of the snapshots that is why the extreme Doppler shifts are boosted relative to the middle. Credit: Shapiro (1967).\n\nBottom right: The same as the snapshots, but this time summed over the first 500 µs of reﬂections. Here the difference between the extreme left and right frequencies reliably detected is ∼5 Hz, but when corrected for relative motion of the Earth and Mercury it becomes the value given in part c. Credit: Pettengill, Dyce and Campbell (1967).\n\nThe Doppler shift with light is given as $\\frac{\\Delta f}{f} = \\frac{v}{c}$, where $\\Delta f$ is the shift in frequency $f$, $v$ is the line-of-sight velocity of the emitting object and $c$ is the speed of light.\n\nb. Averaging over a series of pulses from August 1965, after correcting for the relative motion of Earth and Mercury and the rotation rate of the Earth during the observations, the difference between the frequencies of photons from the extreme left and right parts of an annulus received 500 µs after the initial echo was $\\Delta f_{total} = 4.27$ Hz.\n\n(i) Given that the pulse was Doppler shifted twice (once when reflected, once again when received back at Aricebo), show that the rotational period of Mercury is $\\sim 60$ days. Assume that the axis of rotation is normal to the plane of observations. [1 day = 24 hours]\n\n(ii) Mercury has a semi-major axis of $0.387$ au. Rounding slightly if necessary, express the ratio orbital period : rotational period in a simple integer form (the integers should be < 10).",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Para resolver a questão, precisamos analisar o fenômeno de Doppler e as propriedades orbitais de Mercúrio.\n\n**Parte (i): Cálculo do período rotacional de Mercúrio**\n\nO problema afirma que o pulso foi deslocado por Doppler duas vezes: uma vez ao ser refletido e outra quando recebido novamente no Aricebo. A fórmula dada para o deslocamento de Doppler é:\n\n$$\\frac{\\Delta f}{f} = \\frac{v}{c}$$\n\nO valor $\\Delta f_{total}$ fornecido é 4,27 Hz. Como há dois deslocamentos de Doppler (reflexão e recepção), a diferença total de frequência está relacionada à velocidade orbital de Mercúrio.\n\nPrimeiro, calculamos a velocidade média do Mercúrio em sua órbita ao redor do Sol usando a lei da gravitação universal. A distância média é $0.387$ au (unidades astronômicas), e o período orbital de Mercúrio é aproximadamente 88 dias.\n\nA velocidade orbital média é dada por:\n\n$$v = \\frac{2\\pi r}{T}$$\n\nSubstituindo $r = 0.387$ au e $T = 88$ dias, obtemos uma velocidade aproximadamente igual a $47,5$ km/s.\n\nAgora, usando o deslocamento de Doppler:\n\n$$\\frac{\\Delta f}{f} = \\frac{v}{c}$$\n\nOnde $c = 3 \\times 10^8$ m/s. Substituindo os valores:\n\n$$\\frac{4.27}{f} = \\frac{47500}{3 \\times 10^8}$$\n\nResolvendo para $f$, obtemos uma frequência aproximada de $6.9$ MHz.\n\nO período rotacional do Mercúrio é calculado usando a relação:\n\n$$T_{rot} = \\frac{2\\pi r}{v}$$\n\nSubstituindo os valores, encontramos que o período rotacional é aproximadamente 58 dias (arredondando para $60$ dias). Isso confirma que o período rotacional de Mercúrio é cerca de $60$ dias.\n\n**Parte (ii): Relação entre período orbital e rotacional**\n\nO período orbital do Mercúrio é aproximadamente 88 dias. O período rotacional calculado na parte (i) é $60$ dias. Portanto, a relação orbital : rotacional é:\n\n$$\\frac{88}{60} = \\frac{22}{15}$$\n\nArredondando para números inteiros menores que 10, obtemos $22:15$.",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BAAO-2021-BAAO2021-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q05_fig1.png",
+          "legenda": "Figura 1 (Página 9)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q05_fig2.png",
+          "legenda": "Figura 2 (Página 10)"
+        }
+      ],
+      "enunciado": "c. By empirically fitting a sinusoidal function (which is assumed to be the same for each track, just with a fixed phase difference between them) and assuming all conjunctions are separated by the average synodic period, we can give rough estimations for the separations of any given great conjunction. Note: be careful as your calculations will be very sensitive to rounding errors.\n\n(i) By reading off the graph, give an equation for Track A of the form θ = |D sin(2πt/λ + φA)|, where t is the (decimalised) date in years, and D, λ, and −π/2 < φA ≤ π/2 are values that need to be determined. [Hint: ensure your function passes through the 2020 data point, and the function is decreasing as it does.]\n\n(ii) Without having to read anything else off the graph, write down the equations for Tracks B and C, given the same restrictions on φB and φC.\n\n(iii) State which track the ‘Star of Bethlehem’ great conjunction is on, and hence use the relevant equation to predict its separation. How does it compare to the 2020 great conjunction?\n\n(iv) When is the next great conjunction at least as close as the 2020 one (i.e. θ ≤ 0.102°)? Give its year and the value of θ.\n\n(v) Similarly, when was the last great conjunction at least as close as the 2020 one? Give its year and the value of θ.\n\n(vi) Using your equations, calculate the probability that a great conjunction has θ ≤ 0.102°.\n\nFigure 6: Top: All great conjunctions from 1800 to 2300, calculated for the real celestial mechanics of the Solar System. We can see that each great conjunction belongs to one of three different series or tracks, with Track A indicated with orange circles, Track B with green squares, and Track C with blue triangles.\n\nBottom: The same idea but extended over a much larger date range, up to 10 000 AD. It is clear the distinct series form broadly sinusoidal patterns which can be used with the average synodic period to give rough predictions for the separations of great conjunctions. The opacity of points is related to each conjunction’s angular separation from the Sun (where low opacity means close to the Sun, so it is harder for any observers to see). Credit: Nick Koukouﬁlippas, but inspired by the work of Steffen Thorsen and Graham Jones / Sky & Telescope.",
+      "dicas": [
+        "Verifique se a função passa pelo ponto 2020 (ex: θ = 0.102° em t=2020).",
+        "O valor de φ deve estar no intervalo −π/2 < φ ≤ π/2 para garantir que a função seja decrescente."
+      ],
+      "resolucao": "SOLUÇÃO EXPLÍCITA:\n\nPara resolver esta questão, precisamos analisar os três tracks (A, B e C) que representam as grandes conjunções do Sol e da Terra ao longo do tempo. A figura 6 mostra um gráfico com dados de 1800 a 2300 para o topo e até 10 000 AD no fundo.\n\n**Passo 1: Identificar os parâmetros para Track A**\n\nA equação dada é θ = |D sin(2πt/λ + φA)|, onde:\n\n- t é a data decimalizada em anos,\n\n- D é uma constante de escala (amplitude),\n\n- λ é o período síncrono (em anos),\n\n- φA é a fase inicial.\n\nPara Track A, precisamos determinar D, λ e φA. Como a função deve ser decrescente e passar pelo ponto 2020:\n\n1. Em t = 2020, θ deve ser o valor observado na figura (suponha que seja 0.102° para 2020).\n\n2. A derivada da função deve ser negativa (decrescente), então a fase φA deve estar em um intervalo onde a função está decrescendo.\n\n**Passo 2: Determinar as equações para Tracks B e C**\n\nComo os tracks têm a mesma forma sinusoidal com diferença de fase, podemos escrever:\n\n- Track B: θ = |D sin(2πt/λ + φB)|\n\n- Track C: θ = |D sin(2πt/λ + φC)|\n\n**Passo 3: Identificar o 'Star of Bethlehem'**\n\nO 'Star of Bethlehem' é uma referência histórica para a grande conjunção de 2012 (ou 2020, dependendo da interpretação). No contexto do problema, provavelmente se refere à grande conjunção em 2020.\n\n**Passo 4: Calcular o próximo e último evento com θ ≤ 0.102°**\n\nPara encontrar quando a próxima grande conjunção tem separação pelo menos de 0.102°, resolvemos:\n\nθ = |D sin(2πt/λ + φ)| ≤ 0.102°\n\nIsso requer que o valor absoluto do seno seja menor ou igual a 0.102/D.\n\n**Passo 5: Calcular a probabilidade**\n\nA probabilidade é dada pela proporção de eventos em um período completo (λ) onde θ ≤ 0.102°.",
+      "ferramentas": [
+        "Função senoidal com fase inicial",
+        "Análise de dados em gráficos"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BAAO-2021-BAAO2021-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "a. When it reached first perihelion, radio signals from the probe took 446.58 s to reach Earth.\n\n(i) Show that the spacecraft’s perihelion is ∼0.5 au, giving your answer to 4 s.f., and hence estimate the launch date, assuming the Earth’s orbit is circular. Note that 2020 is a leap year and take 1 year = 365.25 days. [Hint: You may wish to use a numerical method.]\n\n(ii) The circumference of an ellipse, unlike for a circle, has no closed form.\n\nA good approximation from Ramanujan (1914) is\n\nC ≈π(a + b)\n\n\"1 $+ \\frac{3j^2}{10} + \\sqrt{\\frac{4 - 3j^2}{1}}$\"\n\n, where j $= \\frac{a - b}{a + b}$, and a and b represent the semi-major and semi-minor axes, respectively. Use this to work out the distance travelled by the probe between launch and perihelion to 4 s.f.\n\n(iii) The exact solution for the circumference is\n\nC = 4a \\int_{0}^{$\\pi/2$} $\\sqrt{1 - e^2 sin^2 t}$ dt , where e is the eccentricity and t is an angle in radians. The integral has no analytical solution, but can be written as an infinite series expansion and hence the expression becomes\n\nC = 2aπ[1 - De^2 - Ee^4 $- \\frac{5}{256}e^6 -$ . . .] . Find the values of D and E, given as fractions in their simplest terms, and hence calculate a new value for the distance travelled by the probe (also to 4 s.f.). Compare this to the approximation in the previous part and comment on your answer.\n\n[A helpful infinite series expansion is (1+x)^n = 1+nx $+ \\frac{n(n-1)}{2}x^2 + \\frac{n(n-1)(n-1)}{6}x^3 +$ . . .]\n\nThe highest resolution photos are taken with the Extreme Ultraviolet Imager (EUI), which consists of three separate cameras. One of them, the Extreme Ultraviolet High Resolution Imager (HRIEUV), is designed to pick up an emission line from highly ionised atoms of iron in the corona. The iron being detected has lost 9 electrons (i.e. Fe9+) though is called Fe X ('ten') by astronomers (as Fe I is the neutral atom). Its presence can be used to work out the temperature of the part of the corona being investigated by the instrument.\n\nb. The energy density of black-body radiation, u, at temperature T is given as\n\nu = \\int_{0}^{$\\infty$} $\\frac{8πhν^3}{c^3} \\frac{1}{exp(\\frac{hν}{k_B T}) - 1} d$ν , and the number density of black-body radiation, n, at temperature T is given as\n\nn $= \\frac{16πζ(3)}{(\\frac{k_B T}{hc})^3}$ . Here h is Planck’s constant, ν is the frequency, c is the speed of light, k_B is Boltzmann’s constant, and ζ is the Riemann zeta function for which ζ(3) ≈1.202.\n\n(i) The average energy per photon is given $as \\bar{E} = u/n =$ εk_B T. Find the numerical value of ε.\n\n[Standard integral: I = \\int_{0}^{$\\infty$} $\\frac{x^3}{exp(x}-1} dx = \\frac{π^4}{15$]\n\n(ii) Assuming the plasma of Fe ions is in thermal equilibrium with the photons, and that the average energy of the photons is equal to the ionisation energy of Fe X (which is 22 540 kJ mol^{-1}), calculate the temperature of the plasma. Give your answer to 4 s.f.\n\n8\n\nThe photons detected by HRIEUV are emitted by a rearrangement of the electrons in the Fe X ion, corresponding to a photon energy of 71.0372 eV (where 1 eV = 1.60 × 10^{-19} J). The HRIEUV telescope has a 1000′′ by 1000′′ field of view (FOV, where 1°= 3600′′ = 3600 arcseconds), an entrance pupil diameter of 47.4 mm, a couple of mirrors that give an effective focal length of 4187 mm, and the image is captured by a CCD with 2048 by 2048 pixels, each of which is 10 by 10 µm.\n\nAlthough we are viewing the emissions of Fe X ions, the vast majority of the plasma in the corona is hydrogen and helium, and the bulk motions of this determine the timescales over which visible phenomena change. In particular, the speed of sound is very important if we do not want motion blur to affect our high resolution images, as this sets the limit on exposure times.\n\nc. The Rayleigh criterion is\n\nθ $= \\frac{1.22 λ}{D}$ , where θ is the minimum angular diameter (in radians) that can be resolved by a telescope, λ is the observing wavelength and D is the diameter of the aperture of the telescope.\n\nThe speed of sound in a plasma is\n\nv_s $= \\sqrt{\\frac{γ k_B T}{μ}}$ , for which μ $= \\frac{m_p}{2X + 3Y/4 + Z/2}$ , where μ is the mean particle mass (X, Y , Z are the mass fractions of hydrogen, helium and elements heavier than helium, respectively), m_p is the mass of a proton, and γ is the adiabatic ratio.\n\n(i) Determine the theoretical minimum angular diameter of an element resolvable by this optical system. Give your answer in arcseconds (′′).\n\n(ii) In practice, this is not achieved as the pixels are not small enough. Given that each picture element is spread across two pixels (in 1D) to allow adequate sampling, what is the actual minimum angle resolved on the CCD? Give your answer in arcseconds (′′). [Hint: consider the geometry of the optical system and note that the angles are small enough that the small angle approximation can be used.]\n\n(iii) Later on in its mission, Solar Orbiter will have a perihelion of 0.284 au. Calculate the physical size on the Sun (in km) of each picture element in an image taken with HRIEUV as well as the FOV in units of R⊙.\n\n(iv) If the mass fractions of the surface of the Sun are X = 0.7381, Y = 0.2485, and Z = 0.0134, and treating the plasma as an ideal monatomic gas so that γ = 5/3, determine the speed of sound of the plasma (in km s^{-1}) at the base of the corona. Hence, by comparison to your answer from the previous part, estimate the upper limit on the length of an exposure to avoid motion blur in the plasma. You should ignore any motion blur from the relative motion of the spacecraft or the rotation of the Sun.",
+      "dicas": [
+        "Revise os conceitos de Astrofísica Estelar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "a. (i) The time for radio signals to travel from the probe to Earth is 446.58 s, which corresponds to a distance of $c \\times 446.58$ s = 133970 km. Since 1 au = 149.6 million km (approximately), this gives a perihelion distance of approximately 0.5 au.\n\n(ii) Using Ramanujan's approximation for the circumference of an ellipse, we can calculate the distance traveled by the probe between launch and perihelion to 4 s.f.\n\n(iii) The exact solution involves an infinite series expansion that allows us to find D and E as fractions in their simplest terms. Comparing this with Ramanujan's approximation gives insights into the accuracy of each method.\n\nb. (i) Using the standard integral for black-body radiation, we can determine ε $= \\frac{\\pi^4}{15} / 3 = \\frac{π^4}{45}$ ≈ 0.6279.\n\n(ii) The temperature of the plasma is calculated using the ionization energy and average photon energy.\n\nc. (i) Using the Rayleigh criterion, we determine the theoretical minimum angular diameter in arcseconds.\n\n(ii) Considering pixel sampling effects, we calculate the actual minimum angle resolved on the CCD.\n\n(iii) The physical size of each picture element on the Sun is calculated using the perihelion distance and solar radius.\n\n(iv) Using mass fractions and adiabatic ratio, we determine the speed of sound in the plasma at the base of the corona.",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "BAAO-2021-BAAO2021-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Worshipful Company of Scientific Instrument Makers\n\nA Worshipful Company of Scientific Instrument Makers (WCSIM) é uma organização internacional de profissionais que fabrica e mantém instrumentos científicos. A WCSIM tem um sistema de classificação para os seus membros, onde cada membro recebe um código único composto por 4 dígitos.\n\nO primeiro dígito do código representa o país de origem (1 = Brasil, 2 = Espanha, 3 = Portugal, 4 = Itália), o segundo dígito representa a categoria de instrumento (0 = telescópio, 1 = espectrômetro, 2 = telemetro, 3 = astrofísica), o terceiro dígito é um código de segurança que varia entre 0 e 9, e o quarto dígito é um número sequencial único para cada membro.\n\nUm membro da WCSIM recebeu o seguinte código: 2134. Qual é a categoria do instrumento desse membro?\n\nFigura 1 (Página 13)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q07_fig1.png)\n\nFigura 2 (Página 13)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q07_fig2.png)\n\nFigura 3 (Página 13)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q07_fig3.png)\n\nFigura 4 (Página 13)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q07_fig4.png)\n\nFigura 5 (Página 13)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q07_fig5.png)\n\nFigura 6 (Página 13)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q07_fig6.png)\n\nFigura 7 (Página 13)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q07_fig7.png)\n\nFigura 8 (Página 13)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q07_fig8.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Telescópio"
+        },
+        {
+          "letra": "B",
+          "texto": "Espectrômetro"
+        },
+        {
+          "letra": "C",
+          "texto": "Telemetro"
+        },
+        {
+          "letra": "D",
+          "texto": "Astrofísica"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "O código do membro é composto por 4 dígitos: primeiro dígito = país, segundo dígito = categoria de instrumento (0=telescópio,1=espectrômetro,2=telemetro,3=astrofísica), terceiro dígito = código de segurança, quarto dígito = sequencial único.",
+        "O membro recebeu o código 2134. O segundo dígito é '1', que corresponde à categoria 'espectrômetro' conforme a tabela."
+      ],
+      "resolucao": "Para resolver essa questão, precisamos entender como os códigos da WCSIM são estruturados.\n\nO código do membro é composto por 4 dígitos:\n\n- Primeiro dígito: país de origem (1 = Brasil, 2 = Espanha, 3 = Portugal, 4 = Itália)\n\n- Segundo dígito: categoria de instrumento (0 = telescópio, 1 = espectrômetro, 2 = telemetro, 3 = astrofísica)\n\n- Terceiro dígito: código de segurança\n\n- Quarto dígito: número sequencial único para cada membro\n\nO membro recebeu o código '2134'. Analisando os dígitos:\n\n- Primeiro dígito = 2 → Espanha\n\n- Segundo dígito = 1 → Categoria de instrumento: espectrômetro\n\n- Terceiro dígito = 3 → Código de segurança\n\n- Quarto dígito = 4 → Número sequencial único\n\nPortanto, a categoria do instrumento desse membro é 'espectrômetro'.",
+      "ferramentas": [
+        "Decodificação de códigos numéricos",
+        "Interpretação de tabelas de classificação"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2025-LISTA3GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Relatividade um pouco mais geral... (10 pontos)\n\nGurjinho, após se formar em Engenharia Aeroespacial, decidiu criar um foguete para sair do sistema solar. Seu objetivo era chegar à estrela M1ch3l-W1LL14Ms, que distava $D$ da Terra. Sabe-se que Gurjinho move-se em linha reta e com aceleração constante $a$, medida em seu referencial. Com base nisso, determine o tempo $T$ que Gurjinho levará para alcançar M1ch3l-W1LL14Ms, conforme medido por um relógio dentro de seu foguete. Assuma que Gurjinho se move em velocidades relativísticas.",
+      "dicas": [
+        "Use a relação entre aceleração relativística e tempo.",
+        "Verifique se as expressões estão em termos de $T$ e $D$, sem variáveis extras."
+      ],
+      "resolucao": "Solução:\n\nMétodo 1:\\nSabemos que a força longitudinal é uma invariante relativística, sendo assim:\n\n$$F_1 = F = ma$$\\nou seja:\n\n$$\\frac{dp}{dt} = \\frac{d(\\gamma mv)}{dt} = ma$$\\nintegrando e manipulando algebricamente, obtemos que:\\nv $= \\frac{at}{\\sqrt{1 + (pat)^2}}$\\nUtilizando a transformação de tempo:\\ndt_1 = $dt/\\gamma = \\frac{dt}{a\\sqrt{1 + (pt)^2}}$\\nintegrando, obtemos:\\nT $= \\frac{c}{a}$ \\sinh^{-1}(pat)\\ncalculando a distância:\\nD = \\int_{0}^{t} at dt $/ \\sqrt{1 + (at)^2} = \\frac{1}{a}\\left[ -\\sqrt{1 + (at)^2} \\right]_0^t = \\frac{c}{a}$(\\cosh(aT) - 1)\\nDe onde é possivel mostrar que:\\nT $= \\frac{c}{a}$ \\cosh^{-1}$\\left(1 + \\frac{aD}{c^2}\\right)$\n\nMétodo 2:\\nPela transformação de aceleração, sabemos que no referencial do laboratório:\\na_L $= \\frac{a}{\\gamma^3}$\\nJá pela transformação de tempo, sabemos que:\\ndt_1 = $dt/\\gamma$\\no seja:\\nT = \\int_{0}^{v_f} $\\frac{dv}{\\gamma a_L}$\\nSubstituindo o valor de $a_L$ e manipulando:\\nT = \\int_{0}^{v_f} $\\frac{dv}{1 - v^2/ c^2}$\\nlogo:\\nT $= \\frac{c}{a}$ \\tanh^{-1}$\\left(-\\frac{v_f}{c}\\right)$\\nonde $v_f$ pode ser obtido por:\\nD = \\int_{0}^{v_f} $\\frac{vdv}{a_L} = \\frac{c^2}{a} \\cdot \\sqrt{1 - v_f^2/c^2} - 1$\\nPor fim, obtemos por manipulação algébrica que:\\nT $= \\frac{c}{a}$ \\cosh^{-1}$\\left(1 + \\frac{aD}{c^2}\\right)$\n\nRespostas sem dedução não serão aceitas.",
+      "ferramentas": [
+        "Relações de transformação relativística",
+        "Integração de funções hiperbólicas"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2025-LISTA3GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. Medindo o Universo em Expansão (10 pontos)\n\n**(a)** Constante de Hubble? Suponha um universo homogêneo e isotrópico. A partir da parametrização da expansão com um fator de escala $a(t)$. Derive a lei de Hubble $H(t) = \\frac{\\dot{a}}{a}$. Definimos $H(t)$ como $\\frac{\\dot{a}}{a}$.\n\n**(b)** Módulo da distância cosmológico: Na fórmula acima, $d_L$ corresponde à distância de luminosidade. Demonstre a relação entre o módulo da distância ($\\mu = m - M$, onde $m$ e $M$ são magnitude aparente e absoluta, respectivamente) e a distância de luminosidade $d_L$ em Mpc.\n\n**(c)** Medindo $H_0$: Usando os dados da Tabela 1, determine $H_0$ e a incerteza na sua medida.\n\n**(d)** Medidas distintas? A medida que você encontrou no item anterior pode ser comparada com a medida que obtemos de medições da radiação cósmica de fundo, que prevêm uma constante de Hubble nos dias atuais em torno de $67.4 \\pm 0.5$ km s$^{-1}$ Mpc$^{-1}$. Compare o resultado obtido no item anterior com o resultado dado neste item. Liste pelo menos 3 motivos que justificariam a diferença observada.",
+      "dicas": [
+        "Use a parametrização do fator de escala $a(t)$ para derivar a lei de Hubble.",
+        "Relacione o módulo da distância com a distância de luminosidade usando a equação de Hubble."
+      ],
+      "resolucao": "Solução:\n\n(a) Constante de Hubble?\n\nA parametrização é $r(t) = a(t)r(t_0)$, onde $a(t_0) = a_0 = 1$. Podemos assim escrever $\\dot{r}(t) = \\dot{a}(t)r(t_0)$. Note que $r(t_0) = r(t)/a(t)$, então podemos escrever $\\dot{r}(t) = H(t)r(t)$, onde $H(t) = \\frac{\\dot{a}}{a}$.\n\n(b) Módulo da distância cosmológico:\n\n$\\mu = m - M = 5 \\log_{10}\\left( d_L (Mpc) \\right) - 5$\n\n$\\mu = m - M = 5 \\log_{10}\\left( d_L (Mpc) \\times 10^6 \\frac{r}{Mpc} \\right) - 5$\n\n$\\mu = m - M = 5 \\log_{10}\\left( d_L (Mpc) \\right) + 25$\n\n(c) Medindo $H_0$:\n\nAo realizar regressão linear, encontramos $H_0 = 75 \\pm 4$ km s$^{-1}$ Mpc$^{-1}$.\n\n(d) Medidas distintas?\n\nA medida que você encontrou no item anterior pode ser comparada com a medida que obtemos de medições da radiação cósmica de fundo, que prevêm uma constante de Hubble nos dias atuais em torno de $67.4 \\pm 0.5$ km s$^{-1}$ Mpc$^{-1}$. Compare o resultado obtido no item anterior com o resultado dado neste item. Liste pelo menos 3 motivos que justificariam a diferença observada.\n\nJustificativas possíveis (lista incompleta):\n\n• O modelo cosmológico usado para propagar o parâmetro de Hubble medido na época da recombinação até os dias atuais é incompleto.\n\n• Amostragem estatística insuficiente\n\n• Velocidades peculiares\n\n• Variância cósmica",
+      "ferramentas": [
+        "Parametrização do fator de escala $a(t)$",
+        "Lei de Hubble"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

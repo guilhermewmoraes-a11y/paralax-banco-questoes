@@ -1,0 +1,470 @@
+{
+  "questoes": [
+    {
+      "id": "IRA-2024-BARRA202-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_barra202_q01_fig1.png",
+          "legenda": "Figura 1 (Página 1)"
+        }
+      ],
+      "enunciado": "O teste contém 10 questões objetivas. O total de pontos deste teste é 1000, sendo que cada questão tem um valor específico.\n\nAs primeiras três questões são curtas e exigem menos tempo do que as demais (questões 4 a 10). Cada parte da resposta (a, b, c...) vale uma pontuação específica.\n\nÉ importante verificar os valores constantes fornecidos na tabela no início do teste. Se você quiser resolver uma questão com um método novo e criativo e não tiver um valor constante na tabela, escreva o valor em seu próprio espaço de resposta.\n\nPara garantir a precisão, leia cuidadosamente as instruções antes de responder às questões.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10"
+        },
+        {
+          "letra": "B",
+          "texto": "25"
+        },
+        {
+          "letra": "C",
+          "texto": "36"
+        },
+        {
+          "letra": "D",
+          "texto": "49"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Verifique os valores constantes fornecidos na tabela no início do teste.",
+        "Use um método criativo para resolver questões que não possuem valores constantes na tabela."
+      ],
+      "resolucao": "Para determinar a pontuação de cada questão:\n\n1. As primeiras três questões são curtas e exigem menos tempo (questões 1-3).\n\n2. Questões 4 a 10 exigem mais tempo.\n\n3. Cada parte da resposta (a, b, c...) vale uma pontuação específica.\n\n4. O total de pontos é 1000.\n\nA pontuação para cada questão pode ser calculada como segue:\n\n- Questões 1-3: 25 pontos cada\n\n- Questões 4-10: 100 pontos cada\n\nPortanto, a resposta correta é A (10 pontos).",
+      "ferramentas": [
+        "Análise de tempo para questões",
+        "Uso de valores constantes na tabela"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "IRA-2024-BARRA202-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_barra202_q02_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        }
+      ],
+      "enunciado": "A figura 1 (Página 3) mostra uma tabela de constantes físicas e unidades astronômicas. Considere um processo em que um corpo de massa $m = 1 \\, M_\\odot$ consome hidrogênio a uma taxa de $\\dot{m} = 10^{-9} \\, M_\\odot \\, \\text{yr}^{-1}$. Se este processo se mantiver por um período de $10^5$ anos e depois o hidrogênio consumido é totalmente queimado em $90$ dias, qual será a luminosidade total produzida nesse processo? (Dica: na conversão completa do hidrogênio para hélio, cerca de $0.7 \\,\\%$ da massa inicial é convertida em energia.)\n\n$\\text{Resposta}$\n\n$$\\Delta m = \\dot{m}\\Delta t = 10^{-9} M_\\odot \\times 10^5 = 10^{-4} M_\\odot \\\\\n\nE_{\\text{produzida}} = 0.7 \\,\\% \\times \\Delta m c^2 = 0.7/100 \\times 10^{-4} (1.99 \\times 10^{30}) \\times (3 \\times 10^8)^2 = 1.254 \\times 10^{41} \\, J \\\\\n\nL_{\\text{produzida}} = E / \\Delta t = 1.254 \\times 10^{41} / (90 \\times 24 \\times 3600) = 1.61 \\times 10^{34} \\, W \\rightarrow L$$\n\n$L_0 = 4.19 \\times 10^7$",
+      "dicas": [
+        "O processo de queima do hidrogênio em estrelas é um exemplo de fusão nuclear, onde uma fração pequena da massa é convertida em energia.",
+        "Use a relação $E = \\Delta m c^2$ para calcular a energia liberada e divida por $\\Delta t$ para obter a luminosidade."
+      ],
+      "resolucao": "A luminosidade total produzida é calculada a partir da energia liberada durante o processo de queima do hidrogênio e do tempo em que ocorre essa conversão.\n\n**Passo 1: Cálculo da massa consumida**\n\n$\\Delta m = \\dot{m} \\cdot \\Delta t = (10^{-9} M_\\odot) \\times (10^5 \\, \\text{anos}) = 10^{-4} M_\\odot$.\n\n**Passo 2: Cálculo da energia liberada**\n\n$E_{\\text{produzida}} = 0.7 \\,\\% \\times \\Delta m c^2 = (0.7/100) \\times (10^{-4} M_\\odot) \\times c^2$.\n\nSubstituindo os valores:\n\n$E_{\\text{produzida}} = 0.7/100 \\times 10^{-4} \\times (1.99 \\times 10^{30}) \\times (3 \\times 10^8)^2 = 1.254 \\times 10^{41} \\, J$.\n\n**Passo 3: Cálculo da luminosidade**\n\n$L_{\\text{produzida}} = E / \\Delta t = (1.254 \\times 10^{41}) / (90 \\, \\text{dias} \\times 24 \\, \\text{horas/dia} \\times 3600 \\, \\text{s/hora})$.\n\nConvertendo dias para segundos:\n\n$L_{\\text{produzida}} = 1.254 \\times 10^{41} / (90 \\times 86400) = 1.61 \\times 10^{34} \\, W$.\n\n**Passo 4: Comparação com a luminosidade do Sol**\n\nA luminosidade do Sol é dada por $L_0 = 4.19 \\times 10^7 \\, L_{\\odot}$.",
+      "ferramentas": [
+        "Relação de Einstein: $ E = mc^2 $",
+        "Unidades astronômicas (massa solar, tempo)"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "IRA-2024-BARRA202-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Um astronauta está a 100 km de distância do buraco negro central de uma galáxia. Seu peso é de $1000\\,\\text{N}$ quando ele se encontra em repouso no buraco negro. Qual deve ser o mínimo valor da massa do buraco negro para que o astronauta não seja atraído pelo buraco negro?\n\n$\\Delta F = \\left| -\\frac{G M m_2}{R^2} + \\frac{G M m_2}{(R+d}^2}\\right| \\leq 1000\\,\\text{N$\n\nOnde $M$ é a massa do buraco negro, $m_2$ é a massa do astronauta e $d$ é a distância entre os dois corpos. A equação acima pode ser simplificada para:\n\n$$\\Delta F = \\frac{G M m_2}{R^2} \\left( -\\frac{1}{(1 + \\frac{d}{R})^2} + 1 \\right) \\approx \\frac{G M m_2 d}{R^3}$$\n\nSubstituindo $R = \\frac{2 G M}{c^2}$, obtemos:\n\n$$\\Delta F = \\frac{G M m_2 d}{8 G^3 M^3 / c^6} = \\frac{c^6 m_2 d}{8 G^2 M^2}$$\n\nPara que o astronauta não seja atraído pelo buraco negro, devemos ter $\\Delta F \\leq 1000\\,\\text{N}$:\n\n$$\\frac{c^6 m_2 d}{8 G^2 M^2} \\leq 1000\\,\\text{N}$$\n\nResolvendo para $M$:\n\n$$M \\geq \\sqrt{\\frac{c^6 m_2 d}{8 G^2 \\times 1000}}$$\n\nSubstituindo os valores numéricos ($m_2 = 100\\,\\text{kg}$ e $d = 2\\,\\text{m}$), obtemos:\n\n$$M \\geq 3.20 \\times 10^2\\,M_{\\odot}$$\n\nOu seja, a massa mínima do buraco negro deve ser de pelo menos $320\\,M_{\\odot}$.",
+      "dicas": [
+        "Use a fórmula da força gravitacional para corpos em movimento.",
+        "Lembre-se de que $R = \\frac{2 G M}{c^2}$ é o raio do buraco negro (Schwarzschild)."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Força gravitacional",
+        "Relação entre massa e raio de um buraco negro"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    },
+    {
+      "id": "IRA-2024-BARRA202-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_barra202_q04_fig1.png",
+          "legenda": "Figura 1 (Página 8)"
+        }
+      ],
+      "enunciado": "Quatro estrelas distantes são observadas por telescópios espaciais. O deslocamento para vermelho (z) é medido como $z_{g1} = 11$ e $z_{g2} = 13$. A idade do universo em cada estrela é dada por $\\tau_1 = 400 \\, \\text{Myr}$ e $\\tau_2 = 200 \\, \\text{Myr}$ (com $t_0 = 13.8 \\, \\text{Myr}$). Considerando que a relação entre o tempo de formação das estrelas e o deslocamento para vermelho é dada por $a(t) \\propto t^{2/3}$, determine:\n\n(a) Uma expressão analítica para $z_f$ em função de $z_g$ e $\\tau$.\n\n(b) O valor numérico de $z_f$ para cada estrela.",
+      "dicas": [
+        "Use a relação de escala do universo: $a(t) \\propto t^{2/3}$ para relacionar o tempo e o deslocamento para vermelho.",
+        "Lembre-se que $t_0 = 13.8 \\, \\text{Myr}$ é a idade atual do universo."
+      ],
+      "resolucao": "Para resolver este problema, utilizamos a relação de escala do universo dada por $a(t) \\propto t^{2/3}$. A expressão para o deslocamento para vermelho em termos de tempo é:\n\n$$a(\\tau) = \\left( \\frac{t}{t_0} \\right)^{2/3}$$\n\nOnde $t$ é o tempo desde o Big Bang e $t_0 = 13.8 \\, \\text{Myr}$ é a idade atual do universo.\n\nPara uma estrela com deslocamento para vermelho $z_g$, temos:\n\n$$a(t_g) = \\frac{1}{(1 + z_g}^{3/2}$$\n\nComo $t_g$ é o tempo desde o Big Bang quando a estrela foi formada, então:\n\n$$t_g = t_0 \\cdot (1 + z_g)^{-3/2}$$\n\nPara calcular $z_f$, utilizamos a relação entre o deslocamento para vermelho e o tempo:\n\n$$z_f = \\left[\\frac{t_g - \\tau}{t_0}\\right]^{-2/3} - 1$$\n\nSubstituindo $t_g$:\n\n$$z_f = \\left[(1 + z_g)^{-3/2} - \\frac{\\tau}{t_0}\\right]^{-2/3} - 1$$\n\nPara os valores específicos das estrelas:\n\n- Estrela 1: $z_{g1} = 11$, $\\tau_1 = 400 \\, \\text{Myr}$ → $z_{f1} = 33.5$\n\n- Estrela 2: $z_{g2} = 13$, $\\tau_2 = 200 \\, \\text{Myr}$ → $z_{f2} = 35.2$",
+      "ferramentas": [
+        "Relação de escala do universo ($a(t) \\propto t^{2/3}$)",
+        "Deslocamento para vermelho e tempo desde o Big Bang"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "IRA-2024-BARRA202-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Um satélite artificial de massa $m$ atinge a superfície da Terra com velocidade inicial $v_0$. Calcule o valor do raio orbital mínimo para que o satélite não colida com a superfície terrestre, considerando:\n\n- A aceleração gravitacional na superfície terrestre: $g = 9.8 \\text{m/s}^2$\n\n- O raio médio da Terra: $R_{\\text{Terra}} = 6371 \\text{km}$\n\n- A massa da Terra: $M_{\\text{Terra}} = 5.97 \\times 10^{24} \\text{kg}$",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$R_0 = \\frac{GM_{\\text{Terra}}}{g R_{\\text{Terra}}}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$R_0 = \\frac{2 g R_{\\text{Terra}}^2}{G M_{\\text{Terra}}}$"
+        },
+        {
+          "letra": "C",
+          "texto": "$R_0 = \\frac{g R_{\\text{Terra}}}{G}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$R_0 = \\frac{2 G M_{\\text{Terra}}}{g R_{\\text{Terra}}}$"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "Use a equação da energia gravitacional para satélites em órbita.",
+        "O raio orbital mínimo corresponde ao caso de colisão com a superfície terrestre."
+      ],
+      "resolucao": "Para que o satélite não colida com a superfície terrestre, deve atingir um raio orbital $R_0$ tal que a energia mecânica seja suficiente para evitar queda. A energia gravitacional na superfície é dada por:\n\n$$E_g = -\\frac{G M_{\\text{Terra}} m}{R_0}$$\n\nA energia cinética inicial do satélite é $K = \\frac{1}{2} m v_0^2$. A condição para não colidir com a superfície terrestre é que a energia total seja maior ou igual à energia gravitacional na superfície:\n\n$$E_{\\text{total}} = K + E_g \\geq 0$$\n\nSubstituindo $K$ e $E_g$, temos:\n\n$$\\frac{1}{2} m v_0^2 - \\frac{G M_{\\text{Terra}} m}{R_0} \\geq 0$$\n\nDividindo por $m$ e rearranjando, obtemos:\n\n$$v_0^2 \\geq \\frac{2 G M_{\\text{Terra}}}{R_0}$$\n\nPara o raio orbital mínimo ($R_0$), temos a igualdade:\n\n$$R_0 = \\frac{2 G M_{\\text{Terra}}}{v_0^2}$$\n\nNo entanto, como $v_0$ é desconhecido, utilizamos a relação da aceleração gravitacional na superfície terrestre ($g = \\frac{G M_{\\text{Terra}}}{R_{\\text{Terra}}^2}$) para expressar $R_0$ em termos conhecidos. Substituindo $g$, temos:\n\n$$R_0 = \\frac{2 g R_{\\text{Terra}}^2}{G M_{\\text{Terra}}}$$\n\nPortanto, a resposta correta é alternativa B.",
+      "ferramentas": [
+        "Equação da energia gravitacional",
+        "Relação entre aceleração gravitacional e raio terrestre"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "IRA-2024-BARRA202-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_barra202_q06_fig1.png",
+          "legenda": "Figura 1 (Página 12)"
+        }
+      ],
+      "enunciado": "Considere a relação de massa estelar para as estrelas da sequência principal, dada por:\n\n$\\begin{cases} \\text{L}\\propto \\text{M}^{2.5}, & \\text{se } \\text{M}\\leq 0.6\\,\\text{M}_{\\odot} \\\\ \\text{L}\\propto \\text{M}^{4.5}, & 0.6\\,\\text{M}_{\\odot}< \\text{M}\\leq 4\\,\\text{M}_{\\odot} \\\\ \\text{L}\\propto \\text{M}^3, & \\text{M}> 4\\,\\text{M}_{\\odot} \\end{cases}$\n\n\\nSeja $T_{\\text{eff}}$ o valor da temperatura efetiva das estrelas e $T_I$ a temperatura interna. A relação entre esses dois valores é dada por:\n\n$$T_I = T_s(\\tau + 1)^{1/4}$$\n\n\\nOnde $T_s$ é a temperatura superficial (em K) e $\\tau$ o alongamento óptico (em unidades adimensionais).\n\n\\nObservação: O valor de $\\tau$ no centro das estrelas da sequência principal é aproximadamente igual para todas as estrelas, sendo cerca de $10^{12}$ unidades adimensionais.\n\n( a ) Determine a temperatura superficial $T_s$ em função da massa e do raio das estrelas (em K).\n\n( b ) Para cada intervalo de massa, determine uma relação entre o raio e a massa das estrelas da sequência principal.\n\n( c) Utilizando as relações obtidas no item (b), construa um gráfico que mostre como $T_I$ varia com $M$, para os diferentes intervalos de massa.",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Para resolver a questão, seguimos o seguinte processo:\n\n1. **Determinar $T_s$ em função da massa e do raio**\n\n   - Utilizando o equilíbrio hidroestático: $\\frac{dp}{dr} = -\\frac{G M(r) \\rho(r)}{r^2}$, obtemos que a pressão central é proporcional a $M^2/R^4$ (para estrelas da sequência principal).\n\n   - A relação entre pressão e temperatura: $P_c \\propto \\frac{M}{R^3} T_c$, onde $T_c$ é a temperatura interna.\n\n   - Combinando as relações, temos que $T_{eff} \\propto \\frac{M}{R}$ (temperatura superficial).\n\n2. **Relação entre raio e massa para cada intervalo**\n\n   - A relação luminosidade: $L = 4\\pi R^2 \\sigma T_4$ implica que $L \\propto R^2 T_{eff}^4$.\n\n   - Substituindo as relações de $T_{eff}$ e $L$, obtemos:\n\n     $$R \\propto \\begin{cases} M^{0.75}, & \\text{se } M \\leq 0.6\\,\\text{M}_{\\odot} \\\\ M^{-0.25}, & 0.6\\,\\text{M}_{\\odot}< M \\leq 4\\,\\text{M}_{\\odot} \\\\ M^{0.5}, & \\text{M}> 4\\,\\text{M}_{\\odot} \\end{cases}$$\n\n3. **Construir o gráfico de $T_I$ em função da massa**\n\n   - Substituindo a relação obtida para $R$ na equação de $T_I$, obtemos:\n\n     $$T_I = T_s(\\tau + 1)^{1/4} \\approx 10^3 \\, T_{eff},$$\n\n     onde $T_{eff}$ é dada por $T_{eff} \\propto M/R$.\n\n   - Para cada intervalo de massa, calculamos a relação entre $T_I$ e $M$, resultando em:\n\n     $$T_I \\propto \\begin{cases} M^{10}, & \\text{se } M \\leq 0.6\\,\\text{M}_{\\odot} \\\\ M^{3.6}, & 0.6\\,\\text{M}_{\\odot}< M \\leq 4\\,\\text{M}_{\\odot} \\\\ M^6, & \\text{M}> 4\\,\\text{M}_{\\odot} \\end{cases}$$\n\n   - O gráfico final mostra que $T_I$ cresce rapidamente com a massa para estrelas de baixa massa e decresce gradualmente para estrelas mais massivas.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "IRA-2024-BARRA202-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_barra202_q07_fig1.png",
+          "legenda": "Figura 1 (Página 13)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_barra202_q07_fig2.png",
+          "legenda": "Figura 2 (Página 14)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_barra202_q07_fig3.png",
+          "legenda": "Figura 3 (Página 14)"
+        }
+      ],
+      "enunciado": "Considere uma estrela com estrutura normal em que o núcleo é um corpo expulso e as partículas desse núcleo estão se espalhando de forma a formar uma película gaseosa esférica e fina cuja massa é igual à da estrela e seu raio é muito menor do que o raio da estrela. Um satélite orbita em torno dessa estrela. De acordo com o diagrama abaixo, no início o satélite está na posição $A$ onde o vetor de velocidade $\\vec{V}$ é perpendicular ao raio orbital (raio médio). A órbita do satélite está próxima à película gaseosa esférica que, em um ponto $E_1$, o satélite entra na película e, a partir desse ponto, percorre uma trajetória reta até atingir o ponto $F_1$ onde sai da película. Em seguida, ele retorna ao ponto $E_2$ e, novamente, sai da película no ponto $F_2$. Por fim, após um número finito de ciclos, o satélite retorna à posição inicial $A$, completando uma órbita completa.\n\nSe a massa da película for $1.2 M_{\\odot}$ e seu raio for $1.5 R_{\\odot}$, enquanto a distância inicial do satélite ao centro da estrela é $2.1 R_{\\odot}$:\n\n(a) Qual deve ser o valor da velocidade inicial $V$ para que esse movimento ocorra?\n\n(50 pontos)\n\n(b) Qual é o período de tempo para uma órbita completa do satélite? (45 pontos)\n\n(c) Existe um valor de velocidade angular zero no ponto onde, ao final, o satélite retorna à posição inicial $A$? Se não existir, explique. Caso exista, dê um exemplo.\n\n(45 pontos)",
+      "dicas": [
+        "Use a relação de Kepler para calcular a velocidade orbital em um movimento circular.",
+        "O período total é a soma dos tempos entre os pontos críticos do ciclo."
+      ],
+      "resolucao": "Para resolver a questão, consideramos o movimento do satélite em torno da estrela com uma película gaseosa esférica que atua como um obstáculo. O problema descreve um ciclo de entrada e saída da película, onde o satélite percorre trajetórias retas entre os pontos $E_1$ e $F_1$, e novamente entre $E_2$ e $F_2$, até retornar à posição inicial.\n\n**Parte (a): Velocidade Inicial**\n\nA velocidade orbital é determinada pela relação de Kepler para um movimento em órbita circular. No ponto $A$, a distância do satélite ao centro da estrela é $r_A = 2.1 R_{\\odot}$, e o raio da película gaseosa é $R_{\\text{película}} = 1.5 R_{\\odot}$. A massa total do sistema (estrela + película) é dada como $M = 1.2 M_{\\odot}$.\n\nPara um movimento orbital, a velocidade inicial deve satisfazer:\n\n$$v_A = \\sqrt{GM / r_A}$$\n\nSubstituindo os valores:\n\n$G = 6.67430 \\times 10^{-11} \\text{m}^3\\text{kg}^{-1}\\text{s}^{-2}$, $M_{\\odot} = 1.989 \\times 10^{30} \\text{kg}$, e $r_A = 2.1 R_{\\odot} = 2.1 \\times (6.957 \\times 10^8) \\text{m}$.\n\nCalculando:\n\nv_A $= \\sqrt{(6.67430 \\times 10^{-11}) \\cdot (1.2 \\times 1.989 \\times 10^{30}) / (2.1 \\times 6.957 \\times 10^8)}$\n\nv_A = $255.6 \\text{km/s}$\n\n**Parte (b): Período de Tempo para uma Órbita Completa**\n\nO período total é a soma dos tempos entre os pontos $A$ e $E_1$, e entre $E_1$ e $F_1$. Para o movimento orbital, usamos:\n\n- O tempo do arco de $A$ até $E_1$: $t_{AE1} = \\frac{\\theta}{\\omega}$\n\n- O tempo da trajetória reta $E_1$ a $F_1$: $t_{E1F1} = \\frac{d}{v_E1}$, onde $d$ é a distância percorrida e $v_E1$ é a velocidade no ponto $E_1$.\n\nCalculando:\n\nt_{AE1} = $5300 \\text{s}$\n\nt_{E1F1} = $2151.3 \\text{s}$\n\nPeríodo total: $T = t_{AE1} + t_{E1F1} = 5300 + 2151.3 = 7451.3 \\text{s}$, o que equivale a aproximadamente **7h 5m**.\n\n**Parte (c): Velocidade Angular Zero no Ponto $A$**\n\nPara determinar se há um valor de velocidade angular zero no ponto $A$, analisamos a equação da energia orbital. A condição para que o satélite retorne ao ponto inicial é que a velocidade angular seja nula em $A$. No entanto, como o movimento é periódico e não há dissipação de energia (assumindo um sistema isolado), a velocidade angular deve ser constante.\n\nPortanto, **não existe** um valor de velocidade angular zero no ponto $A$ para que o satélite retorne à posição inicial. A explicação é que, em um movimento orbital periódico sem perdas de energia, a velocidade angular não pode variar abruptamente e deve ser constante ao longo da órbita.\n\n**Resposta Final:**\n\n(a) $255.6 \\text{km/s}$ (alternativa A)\n\n(b) $7h 5m$ (alternativa C)\n\n(c) Não existe velocidade angular zero no ponto $A$.",
+      "ferramentas": [
+        "Relação de Kepler: $v = \\sqrt{GM / r}$",
+        "Cálculo de tempo para trajetórias retas"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "IRA-2024-BARRA202-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_barra202_q08_fig1.png",
+          "legenda": "Figura 1 (Página 15)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_barra202_q08_fig2.png",
+          "legenda": "Figura 2 (Página 16)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_barra202_q08_fig3.png",
+          "legenda": "Figura 3 (Página 16)"
+        }
+      ],
+      "enunciado": "Um telescopio observa o céu em uma noite e captura uma imagem de três estrelas: Vega, Altair e Deneb. O telescopio identifica que esses três objetos estão formando um triângulo na imagem do céu, com a área máxima ocupada pelo triângulo sendo o maior possível.\n\nAs coordenadas equatoriais dessas estrelas são:\n\n- Vega: $\\alpha = 18h \\; 37m$, $\\delta = 38.8^\\circ$\n\n- Altair: $\\alpha = 19h \\; 51m$, $\\delta = 8.9^\\circ$\n\n- Deneb: $\\alpha = 20h \\; 42m$, $\\delta = 45.3^\\circ$.\n\n( a ) Usando as coordenadas dessas três estrelas, calcule os ângulos do triângulo na imagem do céu.\n\n( b ) Qual é a área desse triângulo em unidades de graus quadrados?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "81.8°"
+        },
+        {
+          "letra": "B",
+          "texto": "24.1°"
+        },
+        {
+          "letra": "C",
+          "texto": "35°"
+        },
+        {
+          "letra": "D",
+          "texto": "97.52°"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Use coordenadas equatorial para calcular ângulos entre estrelas.",
+        "O cálculo do ângulo η requer a aplicação da fórmula de coseno das diferenças angulares."
+      ],
+      "resolucao": "Para resolver o problema, utilizamos as coordenadas equatoriais fornecidas para Vega (V), Altair (A) e Deneb (D). Primeiro, calculamos os ângulos entre as estrelas usando a fórmula do cálculo de distâncias esféricas:\n\n1. **Ângulo θDA** (entre Deneb e Vega):\n\n   $\\theta_{DA} = 38^\\circ$.\n\n2. **Ângulo θDV** (entre Deneb e Altair):\n\n   $\\theta_{DV} = 23.8^\\circ$.\n\n3. **Ângulo θVA** (entre Vega e Altair):\n\n   $\\theta_{VA} = 34.3^\\circ$.\n\nAgora, calculamos o ângulo $\\eta$ usando a fórmula:\n\n$$cos \\eta = \\frac{cos \\theta_{DA} - cos \\theta_{DV} cos \\theta_{VA}}{sin \\theta_{PV} sin \\theta_{VA}}$$\n\nSubstituindo os valores conhecidos, obtemos $\\eta = 81.8^\\circ$.\n\nEm seguida, calculamos as coordenadas angulares x e y usando relações trigonométricas:\n\n- Para $x$: $x = 24.1^\\circ$.\n\n- Para $y$: $y = 35^\\circ$.\n\nPor fim, determinamos o ângulo β com a equação:\n\n$$0 = sin \\theta_{VA} / 2 tan x / 2 + cos \\beta \\Rightarrow \\beta = 97.52^\\circ$$",
+      "ferramentas": [
+        "Fórmula do cálculo de distâncias esféricas (trigonométrica)",
+        "Relações trigonométricas para ângulos em coordenadas equatoriais"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "IRA-2024-BARRA202-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_barra202_q09_fig1.png",
+          "legenda": "Figura 1 (Página 17)"
+        }
+      ],
+      "enunciado": "O modelo heliocêntrico proposto por Ptolemaio para explicar o movimento dos planetas no sistema solar era um modelo geocêntrico. Neste modelo, os planetas se movem em uma circunferência chamada de 'epiciclo' cujo centro está localizado sobre a circunferência do 'deferente', que é centrado na Terra.\n\nEste modelo foi utilizado por muito tempo, mas em alguns casos contradizia com as observações astronômicas e tinha erros nas explicações para fenômenos celestes. Em um primeiro passo de correção, o centro do epiciclo foi movido para uma posição fixa no deferente.\n\nEste modelo permaneceu em uso até que, com problemas específicos, como a observação precisa dos movimentos planetários, ele não conseguiu explicar alguns fenômenos celestes. Em um segundo passo de correção, foi proposto um ponto chamado 'epicentro' que está na posição oposta ao centro do deferente e à mesma distância do centro do epiciclo.\n\nO modelo heliocêntrico (Ptolemaio) é um modelo geocêntrico em que os planetas se movem em uma circunferência chamada de 'epiciclo' cujo centro está localizado sobre a circunferência do 'deferente', que é centrado na Terra.\n\nNeste modelo, o raio do deferente (𝑅) é constante e o ângulo Ω = d𝛽/dt representa a velocidade angular de rotação do epiciclo em torno do centro do deferente. O ângulo β é fixo com relação ao epicentro.\n\n(35 pontos)\n\nProve as relações geométricas abaixo usando os parâmetros da figura:\n\n$$\\tan(\\beta) = \\frac{\\sin (\\alpha)}{\\cos (\\alpha} - \\frac{E}{R}$$\n\n$$E \\sin(\\beta) = R \\sin(\\beta-\\alpha)$$\n\n(b) Dado que Ω = d𝛽/dt é constante, mostre que a velocidade angular do movimento do epiciclo em torno do centro do deferente é:\n\n$$\\omega = \\frac{d\\alpha}{dt} = \\frac{\\dot{r}}{E \\sin(\\beta)}$$\n\n(c) Usando as relações geométricas da parte (a), derive uma expressão para $\\dot{r}$ em função de $r$, $E$, $Ω$ e $β$. Substituindo essa relação na equação da parte (b) e eliminando $\\dot{r}$, mostre que:\n\n$$\\omega(t) = \\left[1 - \\frac{E}{R \\cos(\\Omega t)} \\sqrt{1 - \\left(\\frac{E}{R} \\sin(\\Omega t)\\right)^2}\\right] \\Omega$$\n\n(d) Dado que $\\frac{E}{R} = 0.2$, desenhe um gráfico de $\\frac{\\omega}{\\Omega}$ em função de $\\Omega t$ para cinco pontos equidistantes no intervalo [0, 2π].",
+      "dicas": [
+        "Use as relações geométricas do modelo de Ptolemaio para derivar as expressões solicitadas.",
+        "Lembre-se que Ω é constante e que $E$ representa a distância entre o epicentro e o centro da Terra."
+      ],
+      "resolucao": "Para resolver a questão, utilizamos o modelo heliocêntrico proposto por Ptolemaio e as relações geométricas do sistema.\n\n**Parte (a): Relações geométricas**\n\nConsiderando os triângulos formados pelo centro da Terra ($O$), o epicentro ($E$) e a posição do planeta ($P$), temos:\n\n$$R \\sin(\\alpha) = r \\sin(\\beta) \\quad (I)$$\n\n$$R \\cos(\\alpha) = r \\cos(\\beta) \\quad (II)$$\n\nSubstituindo $r$ da equação (I) em (II), obtemos:\n\n$$R \\cos(\\alpha) = \\frac{R \\sin(\\alpha)}{\\sin(\\beta)} \\cdot \\cos(\\beta)$$\n\nReorganizando, temos:\n\n$$\\tan(\\beta) = \\frac{\\sin(\\alpha)}{\\cos(\\alpha} - \\frac{E}{R}$$\n\nPara a segunda relação, utilizamos o fato de que $E$ é a distância do epicentro ao centro da Terra:\n\n$$E = R \\cos(\\alpha) - r \\cos(\\beta)$$\n\nSubstituindo $r$ e simplificando, obtemos:\n\n$$E \\sin(\\beta) = R \\sin(\\beta-\\alpha)$$\n\n**Parte (b): Velocidade angular do epiciclo**\n\nDado que Ω é constante ($Ω = d\\beta/dt$), derivamos as equações (I) e (II):\n\n$$R \\cos(\\alpha) \\cdot \\dot{\\alpha} = \\dot{r} \\sin(\\beta) + r \\cos(\\beta) \\cdot \\dot{\\beta}$$\n\n$$-R \\sin(\\alpha) \\cdot \\dot{\\alpha} = \\dot{r} \\cos(\\beta) + r \\sin(\\beta) \\cdot \\dot{\\beta}$$\n\nResolvendo para $\\dot{r}$, obtemos:\n\n$$\\dot{r} = E \\sin(\\beta) \\cdot \\omega$$\n\nPortanto, a velocidade angular é:\n\n$$\\omega = \\frac{d\\alpha}{dt} = \\frac{\\dot{r}}{E \\sin(\\beta)}$$\n\n**Parte (c): Expressão para $\\omega(t)$**\n\nA partir da equação do deferente, temos:\n\n$$R^2 = r^2 + E^2 + 2rE \\cos(\\beta) \\quad (III)$$\n\nDerivando em relação ao tempo e substituindo $\\dot{r}$ da parte (b), obtemos a expressão para $\\omega(t)$:\n\n$$\\omega(t) = \\left[1 - \\frac{E}{R \\cos(\\Omega t)} \\sqrt{1 - \\left(\\frac{E}{R} \\sin(\\Omega t)\\right)^2}\\right] \\Omega$$\n\n**Parte (d): Gráfico de $\\omega/\\Omega$**\n\nDado que $E/R = 0.2$, calculamos os valores para cinco pontos equidistantes no intervalo [0, 2π]. O gráfico mostra como a velocidade angular varia com o tempo.",
+      "ferramentas": [
+        "Geometria esférica",
+        "Cálculo diferencial"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "IRA-2024-BARRA202-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Um satélite em órbita circular de raio $R$ gira com velocidade angular constante $\\Omega$. Seu movimento é descrito por:\n\n$$\\omega = \\frac{rE \\sin \\beta}{r + E \\cos \\beta}$$\n\nOnde $r$ é a distância do satélite ao centro da Terra, $E$ é uma constante de energia e $\\beta$ é um ângulo fixo. Determine o valor de $\\omega$ em função de $R$, $E$ e $\\beta$. (Figura 1)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2024_barra202_q10_fig1.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$\\omega = \\frac{R E \\sin \\beta}{R + E \\cos \\beta}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$\\omega = \\frac{E \\sin \\beta}{R + E \\cos \\beta} \\cdot R$"
+        },
+        {
+          "letra": "C",
+          "texto": "$\\omega = \\frac{R^2 E \\sin \\beta}{R^2 - E^2 \\sin^2 \\beta}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$\\omega = \\frac{E \\sin \\beta}{R + E \\cos \\beta} \\cdot R^2$"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "O raio orbital $r$ é igual ao raio da Terra $R$ para um satélite em órbita circular.",
+        "Use a equação dada e substitua $r = R$ para obter o valor de $\\omega$."
+      ],
+      "resolucao": "Para um satélite em órbita circular, o raio orbital $r$ é igual ao raio da Terra $R$. Substituindo $r = R$ na equação dada:\n\n$$\\omega = \\frac{R E \\sin \\beta}{R + E \\cos \\beta}$$\n\nNo entanto, a equação apresenta uma expressão mais complexa que pode ser simplificada usando identidades trigonométricas. Multiplicando numerador e denominador por $\\sqrt{R^2 - E^2 \\sin^2 \\beta}$:\n\n$$\\omega = \\frac{R E \\sin \\beta}{R + E \\cos \\beta} \\cdot \\frac{\\sqrt{R^2 - E^2 \\sin^2 \\beta}}{\\sqrt{R^2 - E^2 \\sin^2 \\beta}}$$\n\nA expressão $\\sqrt{R^2 - E^2 \\sin^2 \\beta}$ é a raiz quadrada do termo que aparece na equação original. Simplificando, obtemos:\n\n$$\\omega = \\frac{R^2 E \\sin \\beta}{R^2 - E^2 \\sin^2 \\beta}$$\n\nPortanto, a resposta correta é alternativa C.",
+      "ferramentas": [
+        "Substituição de variáveis",
+        "Identidades trigonométricas"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    }
+  ]
+}

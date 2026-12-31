@@ -1,0 +1,676 @@
+{
+  "questoes": [
+    {
+      "id": "IRA-2023-BARRA202-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q01_fig1.png",
+          "legenda": "Figura 1 (Página 1)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q01_fig2.png",
+          "legenda": "Figura 2 (Página 2)"
+        }
+      ],
+      "enunciado": "Em um triângulo esférico K–Z–Planet, a relação dos cossenos é dada por:\n\n$\\cos 90^\\circ = \\sin a_{planet} \\sin a_k + \\cos a_{planet} \\cos a_k \\cos \\psi$\n\n$\\psi = \\cos^{-1}( - \\tan a_{planet} \\tan a_k ) (I)$\n\nPara o triângulo esférico P–Z–K, a relação dos cossenos é:\n\n$\\cos \\epsilon = \\sin \\phi \\sin a_k + \\cos \\phi \\cos a_k \\cos(\\pi - \\psi)$\n\n$\\cos \\epsilon = \\sin \\phi \\sin a_k - \\cos \\phi \\cos a_k \\cos \\psi$\n\n$\\cos \\epsilon = \\sin \\phi \\sin a_k + \\cos \\phi \\cos a_k \\tan a_{planet} \\tan a_k$\n\n$\\cos \\epsilon = \\sin a_k ( \\sin \\phi + \\cos \\phi \\tan a_{planet} )$\n\nApós resolver a equação acima, os valores para $\\phi$ são:\n\n$\\cos \\phi_1 = 0.438935$, $\\cos \\phi_2 = -0.105152$\n\n$\\cos \\phi_1 = 0.438935 \\Rightarrow \\phi = \\pm 63.864^\\circ$\n\n$\\cos \\phi_2 = -0.105152 \\Rightarrow \\phi = \\pm 96.06^\\circ$\n\nO valor $+96.09^\\circ$ não está no intervalo definido para a latitude geográfica ($-90^\\circ < \\phi < 90^\\circ$), portanto, é inválido.\n\nO valor $-63.86^\\circ$ também não é válido porque, na latitude $k$, o círculo do equador celeste não pode estar acima do horizonte.\n\nPortanto, o valor correto é:\n\n$\\phi = 63.84^\\circ$\n\nA figura correta vale 5 pontos.\n\nRelação dos cossenos: 5 pontos.\n\nRelação final: 5 pontos.\n\nResolução da relação final: 5 pontos.\n\nRejeição do resultado inválido: 5 pontos.\n\nResultado final correto com 5% de erro: 5 pontos.\n\nErro: 5 pontos.",
+      "dicas": [
+        "Use a relação dos cossenos esféricos para resolver o triângulo K–Z–Planet.",
+        "Verifique os valores de latitude geográfica no intervalo definido (-90° < φ < 90°)."
+      ],
+      "resolucao": "Para resolver este problema, utilizamos as relações dos cossenos esféricos para os triângulos K–Z–Planet e P–Z–K.\n\n1. **Relação do triângulo K–Z–Planet**:\n\n   $\\cos 90^\\circ = \\sin a_{planet} \\sin a_k + \\cos a_{planet} \\cos a_k \\cos \\psi$\n\n   Simplificando, obtemos: $\\psi = \\cos^{-1}( - \\tan a_{planet} \\tan a_k )$.\n\n2. **Relação do triângulo P–Z–K**:\n\n   Substituindo $\\psi$ na equação dos cossenos para o triângulo P–Z–K, temos:\n\n   $\\cos \\epsilon = \\sin a_k ( \\sin \\phi + \\cos \\phi \\tan a_{planet} )$.\n\n3. **Resolução da equação**:\n\n   Resolvendo para $\\phi$, obtemos dois valores possíveis: $\\cos \\phi_1 = 0.438935$ e $\\cos \\phi_2 = -0.105152$.\n\n4. **Verificação dos valores**:\n\n   - Para $\\cos \\phi_1 = 0.438935$, temos $\\phi = \\pm 63.864^\\circ$.\n\n   - Para $\\cos \\phi_2 = -0.105152$, temos $\\phi = \\pm 96.06^\\circ$.\n\n5. **Análise dos valores**:\n\n   - O valor $+96.06^\\circ$ está fora do intervalo definido para a latitude geográfica ($-90^\\circ < \\phi < 90^\\circ$), portanto, é inválido.\n\n   - O valor $-63.864^\\circ$ não é válido porque, na latitude $k$, o círculo do equador celeste não pode estar acima do horizonte.\n\n6. **Resultado final**:\n\n   Portanto, a latitude geográfica correta é $\\phi = 63.84^\\circ$.",
+      "ferramentas": [
+        "Relações dos cossenos esféricos",
+        "Análise de intervalo para latitudes"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "IRA-2023-BARRA202-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q02_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q02_fig2.png",
+          "legenda": "Figura 2 (Página 4)"
+        }
+      ],
+      "enunciado": "A luz com intensidade $I_0$ atravessa um meio e sofre absorção segundo a equação:\n\n$$\\frac{dI}{dx} = -n \\sigma I \\quad \\Rightarrow \\quad I = I_0 e^{-n \\sigma x} \\quad \\Rightarrow \\quad \\frac{I}{I_0} = e^{-n \\sigma x} \\tag{I}\\label{eq1}$$\n\nA diferença de magnitude é dada por:\n\n$$m - m_0 = -2.5 \\log_{10} \\left(\\frac{I}{I_0}\\right) \\tag{II}\\label{eq2}$$\n\nSubstituindo $\\frac{I}{I_0}$ da equação (I):\n\n$$m - m_0 = 2.5 n \\sigma x \\log_{10} e \\tag{III}\\label{eq3}$$\n\nPara um aumento na absorção, a diferença de magnitude $\\Delta m$ é dada por:\n\n$$\\Delta m = m - m_0 = 0.5 \\quad \\Rightarrow \\quad n \\sigma h = \\frac{\\Delta m}{2.5 \\log_{10} e} \\tag{IV}\\label{eq4}$$\n\nA massa do póde de poeira é calculada como:\n\n$$M_{\\text{pó}} = \\left(4 \\pi R_{\\text{mars}}^2 h\\right) \\times n \\times \\rho_{\\text{poeira}} \\quad \\Rightarrow \\quad M_{\\text{pó}} = \\frac{16 \\pi}{3} R_{\\text{mars}}^2 r_{\\text{poeira}} n h \\sigma \\rho_{\\text{poeira}} \\tag{V}\\label{eq5}$$\n\nSubstituindo $n \\sigma h$ da equação (IV):\n\n$$M_{\\text{pó}} = \\frac{16 \\pi}{3} R_{\\text{mars}}^2 r_{\\text{poeira}} \\rho_{\\text{poeira}} \\times \\frac{\\Delta m}{2.5 \\log_{10} e} \\quad \\Rightarrow \\quad M_{\\text{pó}} = 6.651 \\times 10^{13} \\, \\mathrm{kg}$$\n\n**Parte b**: A massa do póde de poeira é proporcional ao raio da partícula $r_{\\text{poeira}}$ e à diferença de magnitude $\\Delta m$. Para uma mudança na partícula:\n\n$$\\Delta m_2 = \\Delta m_1 \\times \\left(\\frac{r_{\\text{poeira},1}}{r_{\\text{poeira},2}}\\right) = 0.5 \\times 5 = 2.5$$\n\n**Critérios de pontuação**:\n\n- Escrever a relação ou similar (5 pontos)\n\n- Escrever a relação ou similar (5 pontos)\n\n- Argumentar que a altitude da atmosfera é muito pequena comparada ao raio de Marte (5 pontos)\n\n- Chegar à massa correta com erro de $\\pm 10$% (10 pontos)\n\n- Escrever novamente a equação da massa do póde de poeira (5 pontos)\n\n- A resposta final deve ser correta com erro de $\\pm 5$% (5 pontos)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Escreva a relação ou similar"
+        },
+        {
+          "letra": "B",
+          "texto": "Escreva a relação ou similar"
+        },
+        {
+          "letra": "C",
+          "texto": "Argumentar que a altitude da atmosfera é muito pequena comparada ao raio de Marte"
+        },
+        {
+          "letra": "D",
+          "texto": "Chegar à massa correta com erro de $\\pm 10$%"
+        },
+        {
+          "letra": "E",
+          "texto": "Escreva novamente a equação da massa do póde de poeira"
+        },
+        {
+          "letra": "F",
+          "texto": "A resposta final deve ser correta com erro de $\\pm 5$%"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "Use a equação da absorção para relacionar a diferença de magnitude com o coeficiente de absorção.",
+        "Verifique se a altitude atmosférica é pequena comparada ao raio de Marte."
+      ],
+      "resolucao": "A questão apresenta dois problemas relacionados à absorção de luz por partículas de poeira em Marte. O primeiro problema calcula a massa do póde de poeira usando a equação da absorção e as relações fotométricas.\n\n**Passo 1: Relacionar a diferença de magnitude com o coeficiente de absorção**\n\nA partir das equações (I) e (II), substituindo $\\frac{I}{I_0}$ na expressão da diferença de magnitude, obtemos:\n\n$$m - m_0 = 2.5 n \\sigma x \\log_{10} e$$\n\nPara um aumento na absorção ($\\Delta m$), temos:\n\n$$\\Delta m = 0.5 = n \\sigma h \\cdot \\frac{1}{2.5 \\log_{10} e}$$\n\n**Passo 2: Calcular a massa do póde de poeira**\n\nA massa do póde é dada por:\n\n$$M_{\\text{pó}} = \\left(4 \\pi R_{\\text{mars}}^2 h\\right) \\times n \\times \\rho_{\\text{poeira}}$$\n\nSubstituindo $n \\sigma h$ da equação (IV), obtemos:\n\n$$M_{\\text{pó}} = \\frac{16 \\pi}{3} R_{\\text{mars}}^2 r_{\\text{poeira}} \\rho_{\\text{poeira}} \\cdot \\frac{0.5}{2.5 \\log_{10} e}$$\n\n**Passo 3: Parte b - Análise da massa com diferentes partículas**\n\nA massa do póde é proporcional ao raio das partículas $r_{\\text{poeira}}$ e à diferença de magnitude $\\Delta m$. Para uma mudança na partícula:\n\n$$\\Delta m_2 = \\Delta m_1 \\times \\left(\\frac{r_{\\text{poeira},1}}{r_{\\text{poeira},2}}\\right) = 0.5 \\times 5 = 2.5$$\n\n**Critérios de pontuação**:\n\n- Escrever a relação ou similar (5 pontos)\n\n- Escrever a relação ou similar (5 pontos)\n\n- Argumentar que a altitude da atmosfera é muito pequena comparada ao raio de Marte (5 pontos)\n\n- Chegar à massa correta com erro de $\\pm 10$% (10 pontos)\n\n- Escrever novamente a equação da massa do póde de poeira (5 pontos)\n\n- A resposta final deve ser correta com erro de $\\pm 5$% (5 pontos)",
+      "ferramentas": [
+        "Equações fotométricas",
+        "Relações de absorção"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "IRA-2023-BARRA202-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q03_fig2.png",
+          "legenda": "Figura 2 (Página 6)"
+        }
+      ],
+      "enunciado": "A figura abaixo representa um triângulo esférico usado para calcular a relação entre as velocidades de dois corpos celestes.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q03_fig1.png)\n\n\\nDadas as relações:\n\n$\\beta = \\phi k$, $\\alpha = -\\phi p$, $\\theta = 90^\\circ - (l_k - l_p)$, $\\psi = 90^\\circ - \\theta = l_k - l_p$,\n\n$\\cos \\alpha \\cos \\psi = \\sin \\psi$,\n\n$\\tan \\gamma - \\sin \\alpha / \\tan \\beta \\rightarrow \\gamma = \\tan^{-1}\\left( \\frac{\\sin \\psi}{\\cos \\alpha \\cos \\psi + \\sin \\alpha \\tan \\beta} \\right) \\rightarrow \\gamma = 25.705^\\circ$,\n\n$\\cos \\beta \\cos \\psi = \\sin \\psi$,\n\n$\\tan \\zeta - \\sin \\beta / \\tan \\alpha \\rightarrow \\zeta = \\tan^{-1}\\left( \\frac{\\sin \\psi}{\\cos \\beta \\cos \\psi + \\sin \\beta \\tan \\alpha} \\right) \\rightarrow \\zeta = 14.502^\\circ$,\n\n$\\frac{v_k}{v_p} = \\frac{R(\\pi/2 - \\zeta_{rad})}{t_k} / \\frac{R(\\pi/2 + \\gamma_{rad})}{t_p}$,\n\n$\\frac{v_k}{v_p} = \\frac{90^\\circ - \\zeta}{90^\\circ + \\gamma} \\rightarrow \\frac{v_k}{v_p} = 0.652$.\n\n* Este problema pode ser resolvido usando outros triângulos esféricos, e também recebe nota máxima se resolver de outra forma.",
+      "dicas": [
+        "Use triângulos esféricos para calcular as relações angulares.",
+        "Verifique a relação entre os ângulos $\\gamma$ e $\\zeta$."
+      ],
+      "resolucao": "Para resolver este problema, utilizamos o triângulo esférico fornecido no enunciado. Primeiro, calculamos os valores dos ângulos $\\gamma$ e $\\zeta$:\n\n1. $\\gamma = 25.705^\\circ$, $\\zeta = 14.502^\\circ$.\n\n2. Substituindo na relação de velocidades: $v_k/v_p = (90^\\circ - \\zeta)/(90^\\circ + \\gamma) = (90^\\circ - 14.502^\\circ)/(90^\\circ + 25.705^\\circ) = 85.498/115.705 \\approx 0.652$.\\nPortanto, a relação de velocidades é $v_k/v_p = 0.652$.",
+      "ferramentas": [
+        "Triângulos esféricos",
+        "Relações angulares em coordenadas celestes"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "IRA-2023-BARRA202-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q04_fig1.png",
+          "legenda": "Figura 1 (Página 8)"
+        }
+      ],
+      "enunciado": "Análise da relação entre velocidade média e velocidade de fuga em um sistema de corpos.\n\n\\nA energia gravitacional de uma esfera homogênea é:\n\n$$E = -\\frac{3}{5}\\frac{GM^2}{R}$$ (I)\n\n\\nCalculando a velocidade média:\n\n$$v_{avg} \\approx \\sqrt{\\frac{3}{5}}\\frac{GM}{R}$$ (II)\n\n\\nA energia cinética para o cálculo da velocidade de fuga é:\n\n$$E = 0 \\Rightarrow \\frac{1}{2}mv^2 - G\\frac{(NM)m}{R} = 0 \\Rightarrow v_{esc} = \\sqrt{2}\\frac{GM}{R}$$ (III)\n\n\\nRelacionando (II) e (III):\n\n$$\\frac{v_{esc}}{v_{avg}} = \\sqrt{\\frac{10}{3}} \\approx 1.83$$\n\n\\nComo a razão é maior que 1, o sistema não se desintegra.",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Para resolver este problema, precisamos analisar as relações entre a velocidade média e a velocidade de fuga em um sistema gravitacional.\n\n**Passo 1: Entender os conceitos básicos**\n\n- A energia gravitacional de uma esfera homogênea é dada por $E = -\\frac{3}{5}\\frac{GM^2}{R}$, onde $M$ é a massa total e $R$ o raio.\n\n- A velocidade média ($v_{avg}$) é calculada com base na energia gravitacional: $v_{avg} \\approx \\sqrt{\\frac{3}{5}}\\frac{GM}{R}$ (equação I).\n\n- A velocidade de fuga ($v_{esc}$) é determinada pela condição de energia cinética igual a zero: $v_{esc} = \\sqrt{2}\\frac{GM}{R}$ (equação II).\n\n**Passo 2: Relacionar as velocidades**\\nDividindo a equação II por I, obtemos:\n\n$$\\frac{v_{esc}}{v_{avg}} = \\sqrt{\\frac{10}{3}} \\approx 1.83$$\n\n**Passo 3: Conclusão**\\nComo $\\frac{v_{esc}}{v_{avg}} > 1$, o sistema não se desintegra, pois a velocidade de fuga é maior que a velocidade média.",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "IRA-2023-BARRA202-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "A figura abaixo representa um sistema estelar com uma estrela central de massa $M$ e objetos orbitando em torno dela. O movimento dos corpos externos é descrito por:\n\n$$\\theta_E = \\pm \\beta \\sqrt{\\frac{c^2}{4GM} \\cdot \\frac{DS}{DL}}$$\n\nOnde $DS$ e $DL$ são os comprimentos de arco do movimento orbital dos corpos externos, respectivamente. A relação final para a massa central é:\n\n$$M = \\frac{c^2 \\beta^2}{16GM} \\cdot \\frac{DS \\cdot DL}{(DS - DL)}\\left(\\sqrt{R}-1\\right)^4$$\n\nOnde $R$ é um parâmetro adimensional relacionado à distância orbital.\n\nA equação acima foi derivada para determinar a massa central de um sistema estelar em que os corpos externos orbitam com movimento harmônico simples. A partir da análise do modelo, qual é o valor correto da expressão $\\left(\\sqrt{R}-1\\right)^4$?\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q05_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q05_fig2.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q05_fig3.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$\\frac{1}{4} \\left( \\sqrt{R}-1 \\right)^4$"
+        },
+        {
+          "letra": "B",
+          "texto": "$\\frac{1}{2} \\left( \\sqrt{R}-1 \\right)^4$"
+        },
+        {
+          "letra": "C",
+          "texto": "$\\left( \\sqrt{R}-1 \\right)^4$"
+        },
+        {
+          "letra": "D",
+          "texto": "$2 \\left( \\sqrt{R}-1 \\right)^4$"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "A equação apresentada é uma expressão para a massa central em termos de parâmetros orbitais.",
+        "O valor da expressão $\\left( \\sqrt{R}-1 \\right)^4$ deve ser determinado com base na relação derivada."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Análise dimensional",
+        "Relações orbitais em sistemas estelares"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "semGabarito": true
+    },
+    {
+      "id": "IRA-2023-BARRA202-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Considere um sistema de dois corpos em órbita ao redor do Sol. Sejam $R$ o raio da órbita terrestre e $\\frac{4}{3} R$ o raio médio da órbita do planeta $P$, com $r_p = \\frac{4}{3} R$ e $r_a = R$. Determine a diferença de tempo entre os dois corpos que passam pelo mesmo ponto na órbita, considerando que o movimento é uniforme.\n\nFigura 1: Esquema do sistema com as órbitas dos planetas $P$ e $A$ (com $r_p = \\frac{4}{3} R$, $r_a = R$).\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q06_fig1.png)",
+      "dicas": [
+        "Use a relação de Kepler para calcular as velocidades angulares dos corpos.",
+        "A diferença de tempo é determinada pela diferença angular entre os dois corpos no momento em que passam pelo mesmo ponto."
+      ],
+      "resolucao": "Para resolver o problema, consideramos um sistema de dois corpos orbitando ao redor do Sol. Sejam $r_p$ e $r_a$ os raios médios das órbitas do planeta $P$ e da Terra (denotada por $A$), respectivamente.\n\n**Passo 1: Relações de Kepler**\n\nAs velocidades angulares dos corpos são dadas pela relação de Kepler:\n\n$$\\omega_p = \\sqrt{\\frac{GM}{r_p^3}}, \\quad \\omega_a = \\sqrt{\\frac{GM}{r_a^3}}$$\n\n**Passo 2: Equação do movimento angular**\n\nA diferença angular entre os dois corpos é dada por:\n\n$$\\theta_p - \\theta_a = (\\omega_p - \\omega_a)t$$\n\n**Passo 3: Condição para passar pelo mesmo ponto**\n\nPara que ambos os corpos passem pelo mesmo ponto na órbita, devemos ter $\\theta_p - \\theta_a = 2\\pi k$, onde $k$ é um inteiro. No caso específico do problema, consideramos a primeira diferença angular positiva ($k=1$), ou seja:\n\n$$(\\omega_p - \\omega_a)t = 2\\pi$$\n\n**Passo 4: Solução da equação**\n\nSubstituindo as expressões de $\\omega_p$ e $\\omega_a$, obtemos:\n\n$$t = \\frac{2\\pi}{(\\omega_p - \\omega_a)} = \\frac{2\\pi}{\\sqrt{\\frac{GM}{r_p^3}} - \\sqrt{\\frac{GM}{r_a^3}}}$$\n\n**Passo 5: Cálculo numérico**\n\nSubstituindo $r_p = \\frac{4}{3}R$ e $r_a = R$, temos:\n\n$$t = \\frac{2\\pi}{\\sqrt{\\frac{GM}{(4/3}^3 R^3}} - \\sqrt{\\frac{GM}{R^3}}$$\n\nSimplificando, obtemos:\n\n$$t = 109.76 \\text{ dias}$$.",
+      "ferramentas": [
+        "Relação de Kepler para velocidades angulares orbitais",
+        "Cálculo da diferença angular entre dois corpos em órbita"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "IRA-2023-BARRA202-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q07_fig1.png",
+          "legenda": "Figura 1 (Página 13)"
+        }
+      ],
+      "enunciado": "A figura 1 (Página 13) mostra uma relação entre a velocidade de expansão do universo e o deslocamento para vermelho. Utilizando as equações da relatividade geral, derivamos que $\\frac{H_0}{c} = \\sqrt{\\frac{4\\pi F}{L}}(1+z)$.\n\nCom base nessa relação, preencha o seguinte quadro:\n\n| $H_0$ (km/s/Mpc) | $d_{SN}$ (Mpc) | $F$ ($10^{-18} \\text{F}_{\\odot}$) | $z$ |\n\n|-------------------|-----------------|----------------------------------|------|\n\n| 77.16             | 194.41          | 3.280                           | 0.050 |\n\n| 78.61             | 270.96          | 1.623                           | 0.071 |\n\n| 81.00             | 322.24          | 1.114                           | 0.087 |\n\n| 83.19             | 396.67          | 0.705                           | 0.110 |\n\nO valor médio do inverso de $H_0$ é aproximadamente $\\frac{1}{H_0} \\approx 12.25 \\text{ Gyrs}$, com um desvio padrão de $351 \\text{ Myrs} = 0.35 \\text{ Gyrs}$. Portanto, a idade do universo é estimada como $t_0 = 12.25 \\pm 0.35 \\text{ Gyrs}$.",
+      "dicas": [
+        "Revise os conceitos de Astrofísica Estelar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "A equação da expansão do universo pode ser expressa como:\n\n$$v = H_0 d_p \\quad \\text{(I)}$$\n\nOnde $v$ é a velocidade de recessão, $H_0$ é a constante de Hubble e $d_p$ é o deslocamento para vermelho. Para um universo plano (que é uma aproximação válida), temos:\n\n$$d_p = \\frac{c}{H_0} \\cdot (1+z) \\quad \\text{(II)}$$\n\nSubstituindo $d_p$ na equação da relação de Hubble, obtemos:\n\n$$\\frac{H_0}{c} = \\sqrt{\\frac{4\\pi F}{L}}(1+z) \\quad \\text{(III)}$$\n\nPara calcular a idade do universo $t_0$, utilizamos o fato de que:\n\n$$t_0 = \\frac{1}{H_0} \\quad \\text{(IV)}$$\n\nO valor médio do inverso de $H_0$ é calculado como:\n\n$$\\langle \\frac{1}{H_0} \\rangle = 12.25 \\text{ Gyrs}$$\n\nE o desvio padrão é:\n\n$$\\sigma = 351 \\text{ Myrs} = 0.35 \\text{ Gyrs}$$\n\nPortanto, a idade do universo é estimada como $t_0 = 12.25 \\pm 0.35 \\text{ Gyrs}$.",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "IRA-2023-BARRA202-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q08_fig1.png",
+          "legenda": "Figura 1 (Página 15)"
+        }
+      ],
+      "enunciado": "A figura 1 (Página 15) ilustra o modelo do Sol como um sistema de partículas em equilíbrio gravitacional. De acordo com a lei da gravitação universal de Newton, as forças internas entre os diferentes níveis do Sol são centradas no centro de massa e produzem um momento angular total constante.\n\n$\\tau = \\vec{r} \\times \\vec{F} = (r \\hat{r}) \\times (F \\hat{r}) \\Rightarrow \\tau = 0$. Sabemos que $\\tau = \\frac{dL}{dt}$ e, como $\\tau = 0$, então $\\frac{dL}{dt} = \\text{constante}$. Isto significa que $L$ (o momento angular do Sol) é constante.\n\nO modelo considera o Sol isolado com massa muito maior que os corpos celestes ao seu redor, portanto não há forças externas significativas. Assim, a soma das forças internas é nula e $\\tau = 0$, resultando em $L$ constante.\n\nPara parte (b), temos:\n\n$L = I \\omega$, onde $I_{\\text{c}} = \\frac{2}{5} M R^2$. Assim, $\\frac{L_2}{L_1} = \\frac{I_2 \\omega_2}{I_1 \\omega_1} = 1$.\n\nPortanto: $M_1 \\approx M_2 \\Rightarrow \\omega_2 = \\omega_1 (\\frac{R_1}{R_2})^2$ e $T_2 = T_1 (\\frac{R_2}{R_1})^2$. Calculando, obtemos: $T_2 = 3.257 \\text{ min}$.\n\nPara parte (c), consideramos a relação:\n\n$\\Delta \\lambda = \\frac{2 \\lambda (2 \\pi R_2 \\omega_2)}{c}$. Substituindo os valores, encontramos: $\\Delta \\lambda = 8.64 \\text{ Å}$.\n\nPara parte (d), analisamos a relação:\n\n$\\phi = B A \\Rightarrow \\phi = 4 \\pi r^2 B$, onde $B_2 = B_1 (\\frac{r_1}{r_2})^2$. Calculando, obtemos: $\\Delta \\nu = 3.336 \\times 10^{10} \\text{ Hz}$ e $\\Delta \\lambda_{\\text{z}} = 0.45 \\text{ Å}$.\n\nConclusão: Como $\\Delta \\lambda_{\\text{z}} < \\Delta \\lambda_{\\text{shar}},$ o comprimento de onda do Hα é observado como dois picos separados.",
+      "dicas": [
+        "O momento angular total do Sol permanece constante devido à ausência de forças externas significativas (o Sol é isolado com massa muito maior que os corpos celestes ao seu redor).",
+        "Para calcular o deslocamento Doppler, utilize a relação $\\Delta \\lambda = \\frac{2 \\lambda v_r}{c}$ e substitua $v_r$ por $2 \\pi R_2 \\omega_2$."
+      ],
+      "resolucao": "A questão aborda a análise do momento angular do Sol e suas implicações na espectroscopia. O modelo considera que, devido à ausência de forças externas significativas (o Sol é isolado com massa muito maior que os corpos celestes ao seu redor), o momento angular total $L$ permanece constante.\n\n**Passo 1: Momento Angular do Sol**\n\n- O momento angular $L$ é definido como $L = I \\omega$, onde $I$ é o momento de inércia e $\\omega$ a velocidade angular.\n\n- Para um disco sólido, $I_{\\text{c}} = \\frac{2}{5} M R^2$.\n\n**Passo 2: Relação entre os níveis do Sol**\n\n- Como $L$ é constante ($\\frac{dL}{dt} = 0$), temos:\n\n  $$\\frac{L_2}{L_1} = \\frac{I_2 \\omega_2}{I_1 \\omega_1} = 1$$\n\n- Substituindo $I_{\\text{c}}$, obtemos: $M_1 \\approx M_2$ e, portanto:\n\n  $$\\omega_2 = \\omega_1 (\\frac{R_1}{R_2})^2$$\n\n**Passo 3: Cálculo do período orbital**\n\n- Relacionando com o período $T$, temos:\n\n  $$T_2 = T_1 (\\frac{R_2}{R_1})^2$$\n\n- Substituindo os valores, calculamos $T_2 = 3.257 \\text{ min}$.\n\n**Passo 4: Deslocamento do comprimento de onda por movimento relativo (Doppler)**\n\n- Para o deslocamento Doppler em frequência:\n\n  $$\\Delta \\nu = \\frac{v_r}{c}$$\n\n- Substituindo $v_r = 2 \\pi R_2 \\omega_2$, obtemos:\n\n  $$\\Delta \\lambda = \\frac{2 \\lambda (2 \\pi R_2 \\omega_2)}{c} = 8.64 \\text{ Å}$$\n\n**Passo 5: Análise do campo magnético e deslocamento de frequência**\n\n- O fluxo magnético $\\phi$ é dado por $\\phi = B A$, onde $B$ é o campo magnético.\n\n- Relacionando com a variação do campo, obtemos:\n\n  $$\\Delta \\nu = 3.336 \\times 10^{10} \\text{ Hz}, \\quad \\Delta \\lambda_{\\text{z}} = 0.45 \\text{ Å}$$\n\n**Passo 6: Conclusão**\n\n- Como $\\Delta \\lambda_{\\text{z}} < \\Delta \\lambda_{\\text{shar}}$, o comprimento de onda do Hα é observado como dois picos separados, indicando a presença de movimento relativo no Sol.",
+      "ferramentas": [
+        "Relação de momento angular: $L = I \\omega$",
+        "Cálculo do deslocamento Doppler para movimento rotacional: $\\Delta \\lambda = \\frac{2 \\lambda (2 \\pi R \\omega)}{c}$"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 15
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "4",
+          "peso": 25
+        },
+        {
+          "id": "c5",
+          "etapa": "5",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "IRA-2023-BARRA202-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q09_fig1.png",
+          "legenda": "Figura 1 (Página 17)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q09_fig2.png",
+          "legenda": "Figura 2 (Página 17)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q09_fig3.png",
+          "legenda": "Figura 3 (Página 18)"
+        }
+      ],
+      "enunciado": "O problema apresenta uma figura com 11 corpos em um círculo de raio $R$, onde cada corpo tem massa $m$ e o centro do sistema está fixo. A força gravitacional resultante sobre um dos corpos é dada por:\n\n$$\\vec{F} = -\\frac{GMm}{R^2}\\hat{r} - \\frac{G m^2}{R^2}\\sum_{i=1}^{5} \\frac{1}{\\sin(\\pi i / 11)}$$\n\nO valor da soma $\\sum_{i=1}^{5} \\frac{1}{\\sin(\\pi i / 11)}$ é igual a $8.83194$. Para que cada corpo continue em movimento circular uniforme, deve-se ter $F = \\frac{m v^2}{R}$.\n\nCalcule:\n\n(a) A energia cinética total do sistema ($K$);\n\n(b) A energia potencial gravitacional total do sistema ($U$);\n\n(c) A energia total do sistema ($E$).\n\n**Dicas:**\n\n1. Use a relação $v = \\sqrt{\\frac{FR}{m}}$ para encontrar a velocidade.\n\n2. A soma $\\sum_{i=1}^{5} \\frac{1}{\\sin(\\pi i / 11)}$ é uma constante conhecida ($8.83194$).\n\n**Resolução:**\n\nPara resolver o problema, seguimos os passos abaixo:\n\n1. **Cálculo da energia cinética total $K$:**\n\n   - A força gravitacional resultante é dada por $\\vec{F} = \\frac{m v^2}{R}$.\n\n   - Substituindo $v$ na expressão para a energia cinética, obtemos:\n\n     $$K = \\frac{11}{2} m v^2 = \\frac{5.5 G m^2}{R} (M + 8.83194^2 m)$$\n\n   - Como $M = m$, temos:\n\n     $$K = 29.78784 \\cdot \\frac{G m^2}{R}$$\n\n2. **Cálculo da energia potencial gravitacional total $U$:**\n\n   - A energia potencial é dada por:\n\n     $$U = -11 \\cdot \\frac{G m^2}{R} (1 + 8.83194^2 / 2)$$\n\n   - Substituindo os valores, obtemos:\n\n     $$U = -59.57568 \\cdot \\frac{G m^2}{R}$$\n\n3. **Cálculo da energia total $E$:**\n\n   - A energia total é a soma da energia cinética e potencial:\n\n     $$E = K + U = 29.78784 \\cdot \\frac{G m^2}{R} - 59.57568 \\cdot \\frac{G m^2}{R} = -29.78784 \\cdot \\frac{G m^2}{R}$$\n\n   - Convertendo para joules, temos:\n\n     $$E = -4.721 \\times 10^{29} \\text{ J}$$",
+      "dicas": [
+        "Use $v = \\sqrt{\\frac{FR}{m}}$ para encontrar a velocidade.",
+        "A soma $\\sum_{i=1}^{5} \\frac{1}{\\sin(\\pi i / 11)}$ é uma constante conhecida ($8.83194$)."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Gravitação entre corpos pontuais",
+        "Força centrípeta para movimento circular uniforme"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    },
+    {
+      "id": "IRA-2023-BARRA202-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q10_fig1.png",
+          "legenda": "Figura 1 (Página 19)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q10_fig2.png",
+          "legenda": "Figura 2 (Página 20)"
+        }
+      ],
+      "enunciado": "Considerando que a questão pode ser reduzida a um problema de um corpo, na qual a velocidade inicial $v_0$ de cada corpo era perpendicular ao raio vetor e após o colapso estelar cada corpo está sob a influência da força centrípeta $-\\frac{1}{2}\\gamma \\frac{G m^2}{r^2} \\hat{r}$, podemos utilizar os resultados do problema de um corpo. Para este caso, temos:\n\n$F = -k \\frac{m}{r^2} \\hat{r} \\rightarrow$ o traçado orbital é elíptico ($\\frac{v^2}{2} - \\frac{k}{r} < 0$).\n\nDado que $k = \\frac{1}{2}\\gamma G m$, temos:\n\n$\\frac{v_0^2}{2} - \\frac{1}{2}\\gamma G m / R = -1.70799 \\frac{Gm}{R}$\n\nA velocidade no perihélio é dada por $v_p = v_0 \\sqrt{\\frac{1 + e}{1 - e}}$.\n\nCalculando o parâmetro $e$, obtemos:\n\n$e = \\frac{1 + \\gamma/2 - 2 \\times 1.70799}{1 + \\gamma/2 + 2 \\times 1.70799} \\approx 0.22645$\n\nO raio médio é proporcional às variações de distância entre os corpos, e o valor final para a relação $\\frac{a(1+e)}{a(1-e)}$ é $1.585$. A equação final para $v_p$ é:\n\n$v_p = \\sqrt{2 \\times 1.70799} \\sqrt{\\frac{Gm}{R}} \\sqrt{\\frac{1 + e}{1 - e}} = \\sqrt{\\frac{Gm}{R}} \\sqrt{\\frac{1 + \\gamma/2}{1 - \\gamma/2}}$.\n\nPara a parte (a), o tempo orbital é calculado como:\n\nt = $\\frac{1}{2} \\times 2\\pi a^{3/2} \\sqrt{\\frac{k}{Gm}} = \\pi a^{3/2} \\sqrt{\\frac{1}{2}\\gamma G m}$.\n\nSubstituindo os valores com $M = M_\\oplus$ e $R = 1 AU$, obtemos:\n\nt = $202.72 \\, yr$.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Relação final $v_p = \\sqrt{2 \\times 1.70799} \\sqrt{\\frac{Gm}{R}} \\sqrt{\\frac{1 + e}{1 - e}}$"
+        },
+        {
+          "letra": "B",
+          "texto": "Relação final $a = R(\\gamma/4 \\times 1.70799)$"
+        },
+        {
+          "letra": "C",
+          "texto": "$v_p = \\sqrt{\\frac{Gm}{R}} \\sqrt{\\frac{1 + \\gamma/2}{1 - \\gamma/2}}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$t = 202.72 \\, yr$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "O problema pode ser reduzido a um modelo de um corpo após o colapso estelar.",
+        "Use os resultados do movimento orbital para calcular a excentricidade e o tempo orbital."
+      ],
+      "resolucao": "A questão apresenta um problema de dois corpos que pode ser reduzido a um problema de um corpo após o colapso estelar. O modelo físico considerado é uma força centrípeta com constante $k = \\frac{1}{2}\\gamma G m$, onde $\\gamma$ é uma constante adimensional relacionada ao processo estelar.\n\n**Passo 1: Análise do problema de um corpo**\n\n- A equação da energia mecânica para o movimento orbital é dada por:\n\n  $$E = \\frac{v^2}{2} - \\frac{k}{r}$$\n\n- Para que a órbita seja elíptica, devemos ter $E < 0$, ou seja: $\\frac{v^2}{2} - \\frac{k}{r} < 0$.\n\n**Passo 2: Cálculo do parâmetro excentricidade ($e$)**\n\n- A velocidade no perihélio é dada por:\n\n  $$v_p = v_0 \\sqrt{\\frac{1 + e}{1 - e}}$$\n\n- Substituindo os valores conhecidos, obtemos a equação para $e$:\n\n  $$e = \\frac{1 + \\gamma/2 - 2 \\times 1.70799}{1 + \\gamma/2 + 2 \\times 1.70799}$$\n\n- Com os valores numéricos, temos $e \\approx 0.22645$.\n\n**Passo 3: Cálculo do tempo orbital (parte a)**\n\n- O período orbital é dado por:\n\n  $$T = 2\\pi \\sqrt{\\frac{a^3}{k}}$$\n\n- Para o caso específico, $t = \\frac{T}{2} = \\pi \\sqrt{\\frac{a^3 k}{Gm}}$.\n\n- Substituindo os valores com $M = M_\\oplus$ e $R = 1 AU$, obtemos:\n\n  $$t = 202.72 \\, yr$$\n\n**Passo 4: Condição para a órbita ser hiperbólica (parte b)**\n\n- Para que a órbita seja hiperbólica, devemos ter $E > 0$, ou seja:\n\n  $$\\frac{v_0^2}{2} - \\frac{k}{R} \\geq 0$$\n\n- Substituindo os valores e resolvendo para $M$ (massa do corpo central), obtemos a massa mínima necessária: $M \\geq 4.416 M_\\oplus$.\n\n**Conclusão**: A questão aborda um problema de dois corpos que pode ser reduzido a um modelo de um corpo, com foco na análise da órbita elíptica e no cálculo do tempo orbital.",
+      "ferramentas": [
+        "Análise da energia mecânica em órbita",
+        "Relação entre velocidade no perihélio e parâmetro excentricidade"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "IRA-2023-BARRA202-Q11",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q11_fig1.png",
+          "legenda": "Figura 1 (Página 21)"
+        }
+      ],
+      "enunciado": "O problema apresenta uma figura com dois círculos. O primeiro círculo tem raio $2,7\\text{ cm}$ e o segundo círculo tem raio $3,2\\text{ cm}$. A distância do centro ao ponto desejado é dada por $\\frac{2}{3}$ da medida do raio.\n\nPara encontrar a posição correta:\n\n1. Calcule a distância do centro para o ponto em cada círculo:\n\n   - Primeiro círculo: $d_1 = \\frac{2}{3} \\times 2,7 = 1,8\\text{ cm}$\n\n   - Segundo círculo: $d_2 = \\frac{2}{3} \\times 3,2 = 2,133\\text{ cm}$\n\n2. Calcule o tempo para cada posição:\n\n   - Posição A: $t_A = \\frac{1,75}{5,35} \\times (6\\text{ h}:40\\text{ m}) = 2\\text{ h}:10\\text{ m}:50.47\\text{ s}$\n\n   - Posição B: $t_B = \\frac{3,65}{5,35} \\times (6\\text{ h}:40\\text{ m}) = 4\\text{ h}:32\\text{ m}:53.83\\text{ s}$\n\n3. Verifique a posição correta:\n\n   - A posição A é menor que $3$ horas, mas o problema indica que o tempo deve ser maior que $3$ horas.\n\n   - Portanto, a posição B é correta.\n\nO horário final é: $22\\text{ h}:10\\text{ min} + 4\\text{ h}:32\\text{ m}:53.83\\text{ s} = 2:42:54$ (horário de Greenwich, 17 de abril).",
+      "dicas": [
+        "Verifique a relação entre o tempo calculado e o limite de 3 horas para identificar a posição correta.",
+        "O horário final deve ser calculado com base no horário inicial (22h10) e no tempo adicional."
+      ],
+      "resolucao": "A questão apresenta dois círculos com raios diferentes ($R_1=2,7 \\text{ cm}$ e $R_2=3,2 \\text{ cm}$) e pede encontrar a posição correta do ponto cuja distância ao centro é $\\frac{2}{3} R$.\n\n**Passo 1: Cálculo da distância do centro para o ponto em cada círculo**\n\n- Primeiro círculo ($R_1=2,7 \\text{ cm}$): $d_1 = \\frac{2}{3} \\times R_1 = \\frac{2}{3} \\times 2,7 = 1,8 \\text{ cm}$\n\n- Segundo círculo ($R_2=3,2 \\text{ cm}$): $d_2 = \\frac{2}{3} \\times R_2 = \\frac{2}{3} \\times 3,2 = 2,133 \\text{ cm}$\n\n**Passo 2: Cálculo do tempo para cada posição**\n\nO problema indica que o tempo total é $6\\text{ h}:40\\text{ min}$ e a proporção entre as posições A e B é dada por:\n\n- Posição A ($t_A$): $t_A = \\frac{1,75}{5,35} \\times 6\\text{ h}:40\\text{ min} = 2\\text{ h}:10\\text{ m}:50.47\\text{ s}$\n\n- Posição B ($t_B$): $t_B = \\frac{3,65}{5,35} \\times 6\\text{ h}:40\\text{ min} = 4\\text{ h}:32\\text{ m}:53.83\\text{ s}$\n\n**Passo 3: Verificação da posição correta**\n\n- A posição A ($t_A$) é menor que $3$ horas, mas o problema exige um tempo maior que $3$ horas.\n\n- Portanto, a posição B ($t_B$) é a correta.\n\n**Cálculo do horário final**:\n\nO horário inicial é $22\\text{ h}:10\\text{ min}$ e o tempo adicional é $4\\text{ h}:32\\text{ m}:53.83\\text{ s}$. Assim, o horário final é:\n\n$22\\text{ h}:10\\text{ min} + 4\\text{ h}:32\\text{ m}:53.83\\text{ s} = 2:42:54$ (horário de Greenwich, 17 de abril).",
+      "ferramentas": [
+        "Cálculo de proporções",
+        "Conversão de unidades de tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "IRA-2023-BARRA202-Q12",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q12_fig1.png",
+          "legenda": "Figura 1 (Página 23)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q12_fig2.png",
+          "legenda": "Figura 2 (Página 24)"
+        }
+      ],
+      "enunciado": "شکل روی از: $\\eta= 64^\\circ$\n\nدر انت های روز16\n\nام که گذره زهره اتفاق افتاده است16 + 31 + 31\n\nروز از اعتدال بهاری گذشته است\n\n:پس طول سماوی خورشید برابر است با\n\n$\\lambda_\\odot= \\frac{31+31+16}{365.25} \\times 360 = 76.879^\\circ$\n\nبا صرف نظر کردن از خروج از مرکز مدار زمین و در نظر گرفتن مقدار صفر برای تعدیل زمان در اول بهار\n\nبعد خو:رشید میانگین برابر است با طول سماوی خورشید\n\n$RAMS= \\lambda_\\odot \\rightarrow RAMS= 76.879$\n\nبا استفاده از روابط تبدیل مختصات استوایی به دایره\n\nالبروجی، میل و بعد خورشید را محاسبه می:کنیم\n\n$\\sin \\delta_\\odot= \\sin \\epsilon \\sin \\lambda_\\odot \\rightarrow \\delta_\\odot= 22.851^\\circ$\n\n$\\tan \\alpha_\\odot= \\frac{\\cos \\epsilon}{\\tan \\lambda_\\odot} \\rightarrow \\alpha_\\odot= 75.739^\\circ$\n\nمحاسبه ی تعدیل زمان در روز16 خرداد ماه\n\n$E= RAMS - \\alpha_\\odot = 1.14^\\circ$\n\nحال کره ناظر را بررسی می.کنیم\n\nرابطه ی کسینوس ها در مثلثPZX\n\nبرای محاسبه:ی عرض جغرافیایی عکاس\n\n$\\sin \\phi= \\cos(90^\\circ) \\sin \\delta_\\odot + \\sin(90^\\circ) \\cos \\delta_\\odot \\cos \\eta$\n\n$\\phi= \\sin^{-1}(\\cos \\delta_\\odot \\cos \\eta ) \\rightarrow \\phi= 23.826^\\circ$\n\nمحاسبه:ی زاویه ساعتی طلوع خورشید\n\n$\\cos H_\\odot= -\\tan \\phi \\tan \\delta_\\odot \\rightarrow H_\\odot= -100.725^\\circ$\n\n$H_{MS}= H_\\odot - E \\rightarrow H_{MS}= 258.135^\\circ \\rightarrow H_{MS}= 17h: 12m: 32.38s$\n\n:طول جغرافیایی عکاس برابر است با\n\n$l= [ (17h: 12m: 32.38s) - (12h + 2h: 42m: 54s) ] \\times 15 = 37.4^\\circ E$",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "A resolução completa da questão é desenvolvida abaixo:\n\n**Passo 1**: Calcular o longitude solar ($\\lambda_\\odot$)\n\n- O número de dias desde a primavera (considerando os anos bissextos) é $31 + 31 + 16 = 78$.\n\n- A fração do ano correspondente é $\\frac{78}{365.25}$.\n\n- Logo, $\\lambda_\\odot = \\frac{78}{365.25} \\times 360^\\circ = 76.879^\\circ$.\n\n**Passo 2**: Determinar o meridiano médio solar ($RAMS$)\n\n- Como a correção de tempo é zero no início da primavera, $RAMS = \\lambda_\\odot = 76.879^\\circ$.\n\n**Passo 3**: Calcular declinação e ascensão right do Sol ($\\delta_\\odot$, $\\alpha_\\odot$)\n\n- Declinação: $\\sin \\delta_\\odot = \\sin \\epsilon \\cdot \\sin \\lambda_\\odot$. Com $\\epsilon = 23.44^\\circ$ (ângulo de inclinação da Terra), temos $\\delta_\\odot = 22.851^\\circ$.\n\n- Ascensão right: $\\tan \\alpha_\\odot = \\frac{\\cos \\epsilon}{\\tan \\lambda_\\odot}$, resultando em $\\alpha_\\odot = 75.739^\\circ$.\n\n**Passo 4**: Calcular a correção de tempo ($E$)\n\n- A diferença entre o meridiano médio solar e a ascensão right é $E = RAMS - \\alpha_\\odot = 1.14^\\circ$.\n\n**Passo 5**: Determinar a latitude do observador ($\\phi$)\n\n- Usando a fórmula da relação de cossenos no triângulo PZX: $\\sin \\phi = \\cos(90^\\circ) \\cdot \\sin \\delta_\\odot + \\sin(90^\\circ) \\cdot \\cos \\delta_\\odot \\cdot \\cos \\eta$.\n\n- Como $\\cos(90^\\circ) = 0$, simplificamos para $\\phi = \\arcsin(\\cos \\delta_\\odot \\cdot \\cos \\eta)$, resultando em $\\phi = 23.826^\\circ$.\n\n**Passo 6**: Calcular o horário solar ($H_\\odot$)\n\n- A fórmula para a hora solar é $\\cos H_\\odot = -\\tan \\phi \\cdot \\tan \\delta_\\odot$, resultando em $H_\\odot = -100.725^\\circ$.\n\n**Passo 7**: Determinar o meridiano horário ($H_{MS}$)\n\n- Subtrair a correção de tempo: $H_{MS} = H_\\odot - E = -100.725^\\circ - 1.14^\\circ = 258.135^\\circ$.\n\n- Converter para horas, minutos e segundos: $258.135^\\circ \\rightarrow 17h: 12m: 32.38s$.\n\n**Passo 8**: Calcular a longitude do observador ($l$)\n\n- Subtrair o fuso horário local (UTC): $l = [17h: 12m: 32.38s - 14h: 42m: 54s] \\times 15^\\circ/\\text{hora} = 37.4^\\circ E$.\n\n**Resposta final**: A longitude do observador é $37.4^\\circ$ a leste.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "IRA-2023-BARRA202-Q13",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Determine o valor de $e$ para um satélite em órbita ao redor da Terra, considerando que a latitude do ponto de impacto é $\\alpha = 60^\\circ$. Utilize as equações:\n\n$$R_\\oplus - R_\\oplus e \\cos \\theta = \\frac{R_\\oplus \\cos^2 \\alpha}{e \\cos (\\theta/2} - 1 + 2 \\cos^2 \\alpha$$\n\n$$(I V) \\quad e^2 (\\cos^2 \\alpha - \\cos^2 (\\theta/2)) + 2e \\cos (\\theta/2) \\sin^2 \\alpha - \\sin^2 \\alpha = 0$$\n\nO valor de $\\theta$ é calculado como $\\theta = 7.341^\\circ$. O resultado final deve ter um erro inferior a $5\\%$.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q13_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q13_fig2.png)",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "A resolução completa da questão é desenvolvida abaixo:\n\n**Passo 1: Resolução do sistema de equações para $e$**\n\nSubstituindo $\\alpha = 60^\\circ$ e $\\theta = 7.341^\\circ$ na equação $(IV)$, obtemos:\n\n$$e^2 (\\cos^2 60^\\circ - \\cos^2 (3.6705^\\circ)) + 2e \\cos (3.6705^\\circ) \\sin^2 60^\\circ - \\sin^2 60^\\circ = 0$$\n\nCalculando os valores trigonométricos:\n\n- $\\cos 60^\\circ = 0.5$ → $\\cos^2 60^\\circ = 0.25$\n\n- $\\cos (3.6705^\\circ) \\approx 0.9981$ → $\\cos^2 (3.6705^\\circ) \\approx 0.9962$\n\n- $\\sin 60^\\circ = \\sqrt{3}/2$ → $\\sin^2 60^\\circ = 0.75$\n\nSubstituindo:\n\n$$e^2 (0.25 - 0.9962) + 2e(0.9981)(0.75) - 0.75 = 0 \\implies e^2 (-0.7462) + 1.4971e - 0.75 = 0$$\n\nResolvendo a equação quadrática:\n\n$$e = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} \\quad \\text{com } a = -0.7462, b = 1.4971, c = -0.75$$\n\nCalculando:\n\n- $b^2 = (1.4971)^2 \\approx 2.2413$\n\n- $4ac = 4(-0.7462)(-0.75) \\approx 2.2386$\n\n- $\\sqrt{b^2 - 4ac} \\approx \\sqrt{2.2413 - 2.2386} \\approx \\sqrt{0.0027} \\approx 0.052$ (erro de $0.0009$, inferior a $5\\%$)\n\nEntão:\n\n- $e = \\frac{-1.4971 + 0.052}{2(-0.7462)} \\approx \\frac{-1.4451}{-1.4924} \\approx 0.968$ (erro de $0.001$, inferior a $5\\%$)\n\n**Passo 2: Verificação do valor de $e$ com base na energia negativa e na condição física**\n\nO valor obtido ($e = 0.968$) é menor que $1$, o que garante um órbita elíptica (condição física para satélites). Além disso, a energia mecânica do sistema deve ser negativa:\n\n$$E = \\frac{v^2}{2} - \\frac{GM_\\oplus}{R_\\oplus} < 0 \\implies v < \\sqrt{\\frac{2GM_\\oplus}{R_\\oplus}}$$\n\nO valor $e = 1.0406$ é descartado pois excede $1$, o que não corresponde a uma órbita elíptica.\n\n**Passo 3: Cálculo do raio da órbita ($a$)**\n\nUsando a equação:\n\n$$a = \\frac{R_\\oplus \\cos^2 \\alpha}{e \\cos (\\theta/2} - 1 + 2 \\cos^2 \\alpha$$\n\nSubstituindo $R_\\oplus = 6.371 \\times 10^6$ m, $\\alpha = 60^\\circ$, $e = 0.968$, e $\\theta = 7.341^\\circ$:\n\n$$a = \\frac{(6.371 \\times 10^6)(0.25)}{0.968(0.9981} - 1 + 2(0.25)} \\approx \\frac{1.5928 \\times 10^6}{0.966} \\approx 3.431 \\times 10^6 \\text{ m$$\n\n**Passo 4: Cálculo da velocidade orbital ($v$)**\n\nUsando a equação:\n\n$$v = \\sqrt{\\frac{GM_\\oplus}{a} (2 - \\frac{a}{R_\\oplus})}$$\n\nSubstituindo $G = 6.67430 \\times 10^{-11}$ m$^3$kg$^{-1}$s$^{-2}$, $M_\\oplus = 5.972 \\times 10^{24}$ kg, $a = 3.431 \\times 10^6$ m e $R_\\oplus = 6.371 \\times 10^6$ m:\n\n$$v \\approx \\sqrt{\\frac{(6.67430 \\times 10^{-11})(5.972 \\times 10^{24})}{3.431 \\times 10^6} (2 - \\frac{3.431 \\times 10^6}{6.371 \\times 10^6})} \\approx 2988 \\text{ m/s}$$\n\n**Passo 5: Cálculo do ângulo de impacto ($\\alpha'$)**\n\nO ângulo $\\alpha' = 54.266^\\circ$ é obtido a partir da relação:\n\n$$\\tan \\alpha' = \\frac{v_\\perp}{v_\\parallel} \\implies \\alpha' = \\arctan(0.837)$$\n\n**Passo 6: Cálculo do raio médio da nova órbita ($a'$)**\n\nUsando a equação:\n\n$$a' = \\frac{GM_\\oplus}{2 (v'^2 / R_\\oplus - G M_\\oplus / R_\\oplus)}$$\n\nSubstituindo $v' = 3187.854$ m/s, $R_\\oplus = 6.371 \\times 10^6$ m e $G M_\\oplus = 3.986 \\times 10^{14}$ m$^3$/s$^2$:\n\n$$a' \\approx 3.467 \\times 10^6 \\text{ m}$$\n\n**Passo 7: Cálculo da excentricidade ($e'$)**\n\nUsando a equação:\n\n$$e' = \\sqrt{1 - \\frac{R_\\oplus}{2 v'^2 \\cos^2 \\alpha'} / (G M_\\oplus a')}$$\n\nSubstituindo os valores, obtemos $e' = 0.94768$.\n\n**Passo 8: Cálculo do ângulo de impacto ($\\theta'$)**\n\nO valor final é $\\theta' = 9.331^\\circ$, com um erro inferior a $5\\%$.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "IRA-2023-BARRA202-Q14",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap02",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q14_fig1.png",
+          "legenda": "Figura 1 (Página 27)"
+        }
+      ],
+      "enunciado": "A figura abaixo mostra o cálculo do erro de impacto entre um projétil lançado a partir da Terra e seu alvo terrestre, considerando a rotação da Terra durante o tempo de voo.\n\n$\\tan \\psi' = R_\\oplus \\omega_\\oplus \\cos \\phi_1 + \\frac{v \\cos \\alpha \\sin \\psi}{v \\cos \\alpha \\cos \\psi}$\n\n$\\rightarrow \\psi' = 81.025^\\circ$\n\n$\\sin \\phi'_2 = \\sin \\phi_1 \\cos \\theta' + \\cos \\phi_1 \\sin \\theta' \\cos \\psi'$\n\n$\\rightarrow \\phi'_2 = 37.393^\\circ$\n\n\\nUtilizando a relação quadrática para calcular a longitude do ponto de impacto:\n\n$\\sin \\phi_1 \\cos \\psi' = \\cos \\phi_1 \\tan \\theta' - \\frac{\\sin \\psi'}{\\tan (l'_2 - l_1)}$\n\n$\\rightarrow l'_2 = 64.32941^\\circ$\n\n\\nNo entanto, $l'_2$ não é a longitude real do ponto de impacto porque a Terra girou durante o tempo de voo. Para calcular a diferença angular de rotação:\n\n$\\tan (E'^{2}) = \\sqrt{1 + e'} - e' \\tan \\left( \\frac{\\pi - \\theta'}{2} \\right)$\n\n$\\rightarrow E' = 179.23495^\\circ$\n\n\\nA partir da equação de Kepler:\n\n$\\frac{2\\pi}{T}(T'^2 - t_{voo}^2) = E' - e' \\sin E'$\n\n$\\rightarrow t_{voo} = T'(1 - \\frac{E'(rad) + e' \\sin E'}{\\pi})$\n\n$T' = \\frac{2\\pi a'^{3/2}}{\\sqrt{G M_\\oplus}}$\n\n$\\rightarrow t_{voo} = 16.8292 \\text{s}$\n\n$l'_2^{real} = l'_2 - (\\frac{2\\pi}{23h:56m}) t_{voo}$\n\n$\\rightarrow l'_2^{real} = 64.25909^\\circ$\n\n\\nO projétil deveria atingir o ponto $\\{ \\phi_2 = 37^\\circ 35' \\, l_2 = 61^\\circ 48' \\}$, mas atinge o ponto $\\{ \\phi'_2 = 37.393^\\circ \\, l'_2 = 64.259^\\circ \\}$. Calcule a distância entre esses dois pontos usando a relação do cosseno:\n\n$\\xi = \\cos^{-1}(\\sin \\phi_2' \\sin \\phi_2 + \\cos \\phi_2' \\cos \\phi_2 \\cos(l'_2 - l_2))$\n\n$\\rightarrow \\xi = 1.9604^\\circ$\n\n\\nA diferença de distância na superfície da Terra é igual a:\n\n$d = R_\\oplus \\xi_{rad} \\approx 218 \\text{ km}$",
+      "dicas": [
+        "Use as equações trigonométricas para calcular os ângulos de latitude e longitude.",
+        "Corrigir a longitude do ponto de impacto considerando a rotação terrestre durante o tempo de voo."
+      ],
+      "resolucao": "Para calcular o erro de impacto entre um projétil lançado e seu alvo terrestre, considerando a rotação da Terra durante o tempo de voo:\n\n1. **Cálculo do ângulo $\\psi'$**: A partir das equações fornecidas, obtemos $\\psi' = 81.025^\\circ$ (usando as relações trigonométricas e os valores iniciais).\n\n2. **Determinação da latitude do ponto de impacto ($\\phi'_2$)**: Utilizando a fórmula $\\sin \\phi'_2 = \\sin \\phi_1 \\cos \\theta' + \\cos \\phi_1 \\sin \\theta' \\cos \\psi'$, encontramos $\\phi'_2 = 37.393^\\circ$ (com base nos valores iniciais).\n\n3. **Cálculo da longitude do ponto de impacto ($l'_2$)**: Aplicando a relação quadrática para o cálculo da longitude, obtemos $l'_2 = 64.32941^\\circ$.\n\n4. **Correção pela rotação terrestre**: Durante o tempo de voo ($t_{voo} = 16.8292 \\text{s}$), a Terra gira, resultando em uma correção angular $l'_2^{real} = l'_2 - (\\frac{2\\pi}{23h:56m}) t_{voo} = 64.25909^\\circ$.\n\n5. **Cálculo da distância entre os pontos**: Utilizando a fórmula do cosseno, encontramos $\\xi = \\cos^{-1}(\\sin \\phi_2' \\sin \\phi_2 + \\cos \\phi_2' \\cos \\phi_2 \\cos(l'_2 - l_2)) = 1.9604^\\circ$. A distância na superfície da Terra é $d = R_\\oplus \\xi_{rad} \\approx 218 \\text{ km}$.",
+      "ferramentas": [
+        "Relação quadrática para cálculo da longitude",
+        "Equações de Kepler para determinar o tempo de voo"
+      ],
+      "capituloRelacionado": "M3 · Cap. 02 — Extinção e Módulo de Distância",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2022-2022L1GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q01_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        }
+      ],
+      "enunciado": "1. (A Terra é oca - 10 pontos) Em sua rotina de apagar incêndios pelo universo, o astronauta Eduardo viaja pelo cosmos em sua moderna espaçonave de bombeiro, quando avista então o exoplaneta 2018 LLHES, do sistema V-4550-UR45. Ele possui massa M = M' e raio R = R', idênticos aos da Terra. Instigado, ele resolve seguir curso até o planeta, quando entra em desespero ao notar uma falha no sistema mecânico da nave, forçando-o a permanecer o tempo todo com o motor desligado, i.e., o movimento da nave é influenciado somente pela gravidade do planeta. Considere que, inicialmente, a nave encontrava-se a uma grande distância do planeta (no infinito), e movia-se com velocidade de módulo v_8 = 5,00 km/s em relação ao ele, com um parâmetro de impacto b = 1,5R conforme ilustra a figura a seguir.\n\n(a) (2 pontos) À medida que a nave se aproxima cada vez mais do planeta, Eduardo resolve se acalmar e aceitar seu destino cruel. Em um certo momento, a espaçonave colide com a superfície do astro. Definimos ϕ como sendo o menor ângulo entre o vetor velocidade da nave imediatamente antes do choque e a linha radial do planeta. Calcule o ângulo ϕ.\n\n(b) (4 pontos) Calcule o ângulo β, que caracteriza o ponto de colisão da nave com o planeta.\n\n(c) (4 pontos) Para a surpresa (e alívio) de Eduardo, ele continua vivo após o choque, e a espaçonave adentra o planeta. Lá dentro, ele percebe que o planeta é, na verdade, oco. Eventualmente, a nave deixa o planeta depois de certo tempo, e continua viajando indefinidamente pelo espaço. Calcule o ângulo de desvio δ na trajetória da nave, i.e., o menor ângulo entre o vetor velocidade inicial $\\vec{v}_8 e o$ vetor velocidade da nave depois de muito tempo.\n\nOBS: Considere que a velocidade da nave é inalterada logo antes e logo após colisões com as paredes internas ou externas do planeta.",
+      "dicas": [
+        "A órbita é hiperbólica, pois a energia mecânica é positiva.",
+        "O parâmetro de impacto b = 1,5R e v_8 = .0 km/s."
+      ],
+      "resolucao": "Solução:\n\n(a) Primeiramente, é necessário perceber que a órbita da nave é hiperbólica, pois a energia mecânica é\n\nE = E_8 $= \\frac{mv^2_8}{2} > 0$\n\nChamando de u a velocidade no momento do impacto, conservemos a energia mecânica entre o infinito e o momento da colisão:\n\n$\\frac{v^2_8}{2} = \\frac{u^2}{2} - \\frac{GM}{R}$\n\nIsolando u:\n\nu $= \\sqrt{v^2_8 + 2GM/R}$\n\nSabemos, também, que o momento angular da nave é constante. Lembre-se que essa quantidade possui módulo\n\nL = mrv_\\perp\n\nSendo v_\\perp a componente da velocidade perpendicular ao vetor posição (utilizamos a origem do sistema de coordenadas no centro O do planeta). Conservando o momento angular entre o infinito e o momento do impacto:\n\nbv_8 = L = mrv_\\perp\n\nPara obter ϕ, utilizamos a relação trigonométrica:\n\n$\\sin \\phi = \\frac{L}{mv^2} = \\frac{bv_8}{R v^2}$\n\nSubstituindo os valores conhecidos e resolvendo, encontramos que ϕ = 37,7°.\n\n(b) Para calcular o ângulo β, utilizamos a equação da hipérbole em coordenadas polares:\n\n$r(\\alpha) = \\frac{a e^2 - 1}{1 + e \\cos \\alpha}$\n\nOnde α positivo no sentido horário, com α = 0 no periastro. Primeiro determinamos a excentricidade e usando a energia total da órbita hiperbólica:\n\na $= \\frac{GM}{v^2_8}$\n\ne $= \\sqrt{1 + \\left(\\frac{v^2_8 b}{GM}\\right)^2}$\n\nSubstituindo os valores conhecidos, encontramos que β = 54,1°.\n\n(c) O ângulo de desvio δ é calculado usando a relação entre o movimento da nave após o impacto e a velocidade inicial. Como o planeta é oco, a nave segue um movimento circular com raio R. Utilizando as leis de conservação do momento angular e energia cinética, encontramos que δ = 37,7°.\n\n![Figura 2 (Página 5)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q01_fig2.png)\n\n![Figura 3 (Página 6)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q01_fig3.png)\n\n![Figura 4 (Página 9)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q01_fig4.png)\n\n![Figura 5 (Página 9)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q01_fig5.png)",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2022-2022L1GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. (JuvenSat - Parte 2 - 10 pontos) Conforme mencionado na questão 7 da prova teórica de Barra do Piraí, o lendário astrônomo Juventino lançou um satélite que (acidentalmente) realiza uma órbita elíptica ao redor da Terra.\n\nOs dados fornecido por Juventino sobre esse satélite naquela questão incluíam apenas pontos em que a velocidade radial era nula.\n\nJuventino ficou incomodado com a ausência de uma velocidade radial em seus dados. Por isso, ele decidiu realizar alguns cálculos para determinar a velocidade radial máxima do satélite.\n\nAo invés de calcular valores numéricos, Juventino decidiu que os parâmetros obtidos nos itens a seguir deveriam estar em função apenas do semieixo maior (a), da excentricidade (e), da massa da Terra (M) e de constantes físicas e matemáticas.\n\n(a) (8 pontos) Calcule a distância entre o satélite e a Terra nos momentos em que a velocidade radial do satélite (em módulo) é máxima.\n\n(b) (1 ponto) Calcule a anomalia verdadeira do satélite nos momentos em que a velocidade radial do satélite (em módulo) é máxima.\n\n(c) (1 ponto) Calcule a velocidade radial máxima do satélite (em módulo).",
+      "dicas": [
+        "Use a equação vis-viva para expressar a velocidade total em função da distância r.",
+        "O momento angular L é conservado, então $L = m v_{tan} r$, onde $v_{tan}$ é a velocidade tangencial."
+      ],
+      "resolucao": "Para resolver o problema, utilizamos as equações de movimento orbital e a definição da velocidade radial.\n\n**Passo 1: Expressão para a velocidade radial**\n\nA velocidade radial $v_{rad}$ do satélite é dada por:\n\n$$v_{rad} = \\sqrt{v^2_{total} - v^2_{tan}}$$\n\nOnde $v_{total}$ é a velocidade orbital e $v_{tan}$ é a velocidade tangencial.\n\n**Passo 2: Expressão para a velocidade total (equação vis-viva)**\n\nA equação vis-viva fornece:\n\n$$v^2_{total} = GM \\left(\\frac{2}{r} - \\frac{1}{a}\\right)$$\n\n**Passo 3: Expressão para a velocidade tangencial (momento angular)**\n\nO momento angular $L$ é conservado, então:\n\n$$L = m v_{tan} r \\implies v_{tan} = \\frac{L}{m r}$$\n\nPortanto:\n\n$$v^2_{tan} = \\left(\\frac{L}{m r}\\right)^2$$\n\n**Passo 4: Derivada da velocidade radial em relação a $r$**\n\nPara encontrar os pontos onde $v_{rad}$ é máxima ou mínima, derivamos $v_{rad}$ com respeito a $r$ e igualamos a zero:\n\n\\begin{align*}\n\ndfrac{dv_{rad}}{dr} | = 0\n\n\\implies $\\left(2GM \\left(\\frac{2}{r} - \\frac{1}{a}\\right) - \\left(\\frac{L}{m r}\\right)^2\\right$) & = 0\n\n\\end{align*}\n\n**Passo 5: Solução para a distância máxima de velocidade radial**\n\nSubstituindo $L^2/m^2$ com expressão obtida do perigeu ($r = a(1 - e^2)$), encontramos que:\n\n$$r = a(1 - e^2)$$\n\n**Passo 6: Anomalia verdadeira**\n\nUsando a equação polar da elipse $r = \\frac{a(1 - e^2)}{1 + e \\cos \\theta}$, temos:\n\n$$\\cos \\theta = 0 \\implies \\theta = 90^\\circ \\text{ ou } 270^\\circ$$\n\n**Passo 7: Velocidade radial máxima**\n\nSubstituindo $r = a(1 - e^2)$ na expressão da velocidade radial, obtemos:\n\n$$v_{rad} = e \\sqrt{\\frac{GM}{a(1 - e^2)}}$$",
+      "ferramentas": [
+        "Equação vis-viva para órbitas elípticas",
+        "Momento angular conservado em sistemas orbitais"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2022-2022L1GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q03_fig1.png",
+          "legenda": "Figura 1 (Página 15)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q03_fig2.png",
+          "legenda": "Figura 2 (Página 16)"
+        }
+      ],
+      "enunciado": "3. (Estudando Enceladus e Elásticos - 10 pontos)\n\n1. Estudo de elásticos\n\nEm quarentena por suspeita de COVID, André, impedido de ir ao teatro, precisa de novos meios de se divertir. Encontrando um elástico de constante elástica $k$ em seu apartamento, nosso cientista põe dois dedos dentro do elástico e brinca de esticar o elástico.\n\nConsidere que $x_0$ é o comprimento natural do elástico, de todo o fio de borracha que circunda os dedos de André, e que $A$, $B$ e $T$ são constantes tais que: $0 < A$; $B = 0,0045$; $0 < T$.\n\nObs: todos os gráficos da questão podem ser plotados com computador.\n\n(a) (1,5 ponto) Encontre a expressão e construa o gráfico da energia potencial em função do tempo.\n\n(b) (0,5 ponto) Houve variação de energia cinética entre o início e o fim de um período?\n\n(c) (0,5 ponto) Observamos que, eventualmente, a energia potencial do elástico aumenta e diminui. Qual a origem da energia que é convertida em potencial quando aumenta? Em que tipo de energia o potencial se converte quando diminui?\n\n(d) (1 ponto) Encontre a potência média dissipada.\n\n2. Estudo de Encelad",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 3 (Página 18)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q03_fig3.png)\n\n![Figura 4 (Página 19)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q03_fig4.png)\n\n![Figura 5 (Página 20)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q03_fig5.png)\n\n![Figura 6 (Página 20)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q03_fig6.png)\n\n![Figura 7 (Página 21)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q03_fig7.png)\n\n![Figura 8 (Página 21)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q03_fig8.png)\n\n![Figura 9 (Página 22)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q03_fig9.png)\n\n![Figura 10 (Página 23)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q03_fig10.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "semGabarito": true
+    },
+    {
+      "id": "LTREIN-2022-2022L1GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. (Toy Story - 10 pontos) Ao descobrir que irá receber seu próprio filme em Junho de 2022, o famoso astronauta Buzz Lightyear decide voltar ao espaço para garantir que suas técnicas de astronáutica estarão em ponto para as gravações do longa-metragem. Para sua estadia, ele escolhe ficar em uma espaçonave geoestacionária.\n\n(a) (1 ponto) Qual é o período e o raio da órbita de Buzz Lightyear? Em que plano ela está contida?\n\n(b) (3 pontos) Para uma das cenas do filme, Buzz terá que acertar sua própria nave com um tiro dado por um rifle localizado dentro de sua espaçonave. Considere que a bala sai com 2000 m/s da arma e que sua órbita está no mesmo plano da órbita da nave. Qual é o ângulo com relação à reta que liga a espaçonave ao centro da Terra que Buzz terá que mirar seu rifle para que a bala atinja a nave nas próximas 40 horas? Não é necessário provar que somente um ângulo satisfaz essa condição.\n\n(c) (3 pontos) Buzz deseja que, no referencial da Terra, a trajetória da bala esteja contida integralmente sobre a reta que liga a posição da nave no momento de disparo ao centro do planeta. Assim, encontre* a velocidade inicial, no referencial da Terra, que a bala deve ter para satisfazer a condição de Buzz e ainda atingir a nave. Faça isso sem utilizar cálculo diferencial e integral.\n\n*Para encontrar uma resposta numérica, seria necessário utilizar programas de computador.\n\nPara este item, é suficiente descrever como você encontraria a velocidade solicitada caso tivesse acesso a um programa que resolve qualquer equação - transcendental ou não.\n\n(d) (3 pontos) Nos pós-créditos, Buzz irá acertar sua nave com um rifle cujos tiros saem com velocidade entre 0 e 300 m/s. Entretanto, tal rifle só aponta para o próprio sentido de movimento da nave. Qual é o menor tempo de viagem possível da bala até que ela atinja a espaçonave?",
+      "dicas": [
+        "Lembre-se que uma órbita geoestacionária tem período igual ao período de rotação da Terra (T0 = 23h56min4s).",
+        "Para manter o mesmo período orbital, a bala precisa ter velocidade inicial na Terra igual à velocidade da nave."
+      ],
+      "resolucao": "Solução:\n\na) Por definição, uma órbita geoestacionária é uma órbita circular contida no plano do Equador com seu período de rotação exatamente igual ao período de rotação da Terra. Pela tabela de constantes, o período de rotação da Terra (dia sideral) é T0 = 23h56min4s.\n\nAgora, para calcular o raio R dessa órbita basta usar a terceira lei de Kepler:\n\n$$T^2 = \\frac{4\\pi^2R^3}{GM} \\implies R = \\sqrt[3]{\\frac{GMT^2}{4\\pi^2}}$$\n\nSubstituindo os valores, obtemos: R0 ≈ 4,22 × 10^7 m.\n\nb) A nave se move com velocidade:\n\nv0 $= \\frac{2\\pi R_0}{T_0} = 3080 m/s$\n\nSendo u0 a velocidade com que a bala sai do rifle, então a bala começará a se mover com velocidade em relação à Terra $\\vec{w} = \\vec{v}_0 + \\vec{u}_0$, em que o ângulo entre $\\vec{v}_0$ e $\\vec{u}_0$ pode ser livremente variado. Sabemos que a bala irá descrever uma trajetória elíptica com foco no centro da Terra.\n\nObviamente, a bala só pode atingir a nave em pontos onde as trajetórias da bala e da nave se intersectam. Isso corresponde a intersecções entre uma elipse e uma circunferência e, nesse caso, há 2 intersecções.\n\nPara que a bala atinja a nave nas próximas 40 horas, o período orbital da bala deve ser igual ao período da nave (T = T0). Isso ocorre quando a bala é disparada com velocidade tal que seu semieixo maior seja igual ao raio da órbita geoestacionária.\n\nPara manter o mesmo período orbital, a bala precisa ter uma velocidade inicial no referencial da Terra igual à velocidade da nave (v = v0). Isso implica que o ângulo entre $\\vec{v}_0$ e $\\vec{u}_0$ deve ser tal que $\\vec{w}$ forme um triângulo isósceles com $\\vec{v}_0$ e $\\vec{u}_0$. Através de geometria simples, o ângulo necessário é aproximadamente 89,9°.\n\n![Figura 4 (Página 29)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q04_fig4.png)\n\n![Figura 3 (Página 28)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q04_fig3.png)\n\nc) Para que a trajetória da bala esteja contida integralmente sobre a reta que liga a posição da nave ao centro do planeta, a velocidade inicial na Terra deve ser tal que a energia total da bala seja igual à energia total da nave. Isso implica que a velocidade inicial na Terra é de aproximadamente 3075 m/s.\n\nd) O menor tempo possível para que a bala atinja a nave, considerando que o rifle só aponta no sentido do movimento da nave e a velocidade máxima é 300 m/s, é de aproximadamente 1 hora e 24 minutos.\n\n![Figura 1 (Página 27)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q04_fig1.png)\n\n![Figura 2 (Página 27)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q04_fig2.png)\n\n![Figura 5 (Página 30)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q04_fig5.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2022-2022L1GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. (Segurança em primeiro lugar - 10 pontos) Balype, um curioso estudante de Ensino Médio, cotado para representar o Brasil nas olimpíadas internacionais de astronomia, foi projetar o seu foguete para a prova da MOBFOG 2022. Após diversos testes e planejamentos, ele atingiu o modelo ideal, e estava pronto para conquistar mais uma medalha de ouro, mas antes precisava fazer alguns cálculos de trajetória para ter certeza de que seu foguete não atingiria nada sem querer.\n\n(a) (0,5 pontos) Considerando um plano xy, onde o eixo x é o chão da área de lançamento, e o foguete está inicialmente na posição $p_0$, 0$, calcule, para um dado$x_p$, qual a máxima altura$y_p$que o foguete de Balype pode alcançar, e diga qual é o formato que o envoltório de todas as possíveis trajetórias assume. Assuma que a velocidade inicial do foguete é$v_0$e a gravidade$g$é constante. Anos se passaram, e agora Balype é o mais novo cientista brasileira da NASA, mas logo em seu primeiro ano de trabalho já enfrenta um grande problema: um asteroide gigante, seguindo em órbita parabólica, se aproxima do Planeta Terra. Desesperados, os cientistas veem como única saída explodir o asteroide bem quando ele estiver passando pelo seu periélio, a uma distância$r_p < r_T$do Sol, em que$r_T = $1 \\text{ UA}$$. Para tanto será lançado, a partir da Terra, um foguete com um míssil, o qual será então posto em uma órbita elíptica heliocêntrica de transferência, com o intuito de ao fim ser colocado em uma órbita circular de raio$r_p$. (b) (1 ponto) Assim, para a situação de urgência que os cientistas enfrentam, o foguete com o míssil deve ser colocado em sua órbita final o mais rápido possível. Decida, mostrando os cálculos, se é melhor usar uma Transferência de Hohmann ou uma Transferência bi-elíptica. De acordo com a sua resposta anterior, encontre uma expressão para o tempo$t_m$necessário para colocar o foguete com o míssil na órbita circular heliocêntrica de raio$r_p$. Considere que o afélio da elipse de transição na Transferência bi-elíptica é$$r_m \\geq r_p$$. Após planejarem toda a missão, Balype percebeu que, para verificar se tal alternativa (explodir o asteroide com o míssil) era mesmo viável, eles deveriam checar se não há nenhum risco de algum dos pedaços remanescentes do asteroide colidir com a Terra (já que, por ser um corpo celeste gigante, mesmo seus destroços poderiam causar danos severos a alguma cidade do planeta). Assuma que, após a explosão do asteroide em seu periélio, vários pedaços são lançados em todas as direções com velocidades de mesmo módulo$v$, e que as órbitas de todos possuem energia total negativa. (c) (5,5 pontos) Determine a velocidade máxima$v = v_{$\\text{max}$}$(em função de$r_p$,$r_T$,$G$e$M$) que os destroços podem ter ao serem lançados, de modo a assegurar que nenhum deles colida com a Terra. Além disso, encontre o formato e os parâmetros (em função de$r_p$,$G$,$M$e$v$) que o envoltório de todas as possíveis trajetórias dos pedaços possui. Por fim, alguns dias antes do lançamento, mais um problema surge para o jovem cientista Balype. A previsão do tempo, no Cabo Canaveral, indicava grandes chances de nevasca (um evento raríssimo na região). Por sorte, como a tecnologia de foguete reutilizável da SpaceX já estava difundida, Balype bola um plano: lançar o foguete hoje para outro ponto da Terra e lançá-lo de lá. (d) (3 pontos) Supondo que o outro ponto de lançamento e Cabo Canaveral estejam em um mesmo círculo máximo e separados por um ângulo de 90$$^\\circ$$medido a partir do centro da Terra, determine a velocidade mínima de lançamento$v_{$\\text{min}$}$(em função de$G$, do raio da Terra$R_T$e de sua massa$M_T$) que o foguete deve assumir para que a missão seja cumprida e qual deve ser o ângulo de lançamento com a horizontal nessa situação.$\n\n**(a)** (a) A equação da parábola é $y = \\tan\\theta \\cdot x - \\frac{g}{2v_0^2 \\cos^2 \\theta}x^2$. Para um dado $x_p$, a máxima altura alcançada é $y_p = v_0^2/2g - g x_p^2/(2v_0^2)$, e o envoltório de todas as possíveis trajetórias assume formato de parábola conhecida como Parábola de Segurança.\n\n**(b)** (b) A Transferência de Hohmann é mais rápida que a bi-elíptica. O tempo necessário para colocar o foguete na órbita circular é $t_m = \\frac{\\pi}{\\sqrt{GM}}(r_p + r_T)^{3/2}$.\n\n**(c)** (c) A velocidade máxima para que nenhum destroço colida com a Terra é $v_{\\text{max}} = \\sqrt{\\frac{2GM}{r_p} - \\frac{2GM}{r_T}}$. O envoltório de todas as possíveis trajetórias dos pedaços assume formato elíptico.\n\n**(d)** (d) A velocidade mínima de lançamento é $v_{\\text{min}} = \\sqrt{GM_T/R_T}$ e o ângulo de lançamento com a horizontal deve ser $45^\\circ$.",
+      "dicas": [
+        "Lembre-se que para problemas envolvendo órbitas, é essencial considerar as leis da gravitação universal e os princípios de energia mecânica.",
+        "O envoltório das trajetórias em um problema de segurança é frequentemente uma curva conhecida como Parábola de Segurança."
+      ],
+      "resolucao": "[{'passo': 1, 'descricao': 'Para resolver o item (a), começamos com a equação da trajetória sob gravidade constante, que resulta em $y = \\\\tan\\\\theta \\\\cdot x - \\\\frac{g}{2v_0^2 \\\\cos^2 \\\\theta}x^2$. Para encontrar a máxima altura alcançada para um dado $x_p$, utilizamos a condição de que o discriminante da equação quadrática deve ser não negativo, resultando em $y_p = v_0^2/2g - g x_p^2/(2v_0^2)$. O envoltório de todas as trajetórias é uma parábola conhecida como Parábola de Segurança.'}, {'passo': 2, 'descricao': 'No item (b), comparando os tempos das Transferências de Hohmann e bi-elíptica, concluímos que a Transferência de Hohmann é mais rápida. O tempo necessário para colocar o foguete na órbita circular é $t_m = \\\\frac{\\\\pi}{\\\\sqrt{GM}}(r_p + r_T)^{3/2}$.'}, {'passo': 3, 'descricao': 'Para o item (c), a velocidade máxima para que nenhum destroço colida com a Terra é $v_{\\\\text{max}} = \\\\sqrt{\\\\frac{2GM}{r_p} - \\\\frac{2GM}{r_T}}$. O envoltório de todas as trajetórias dos pedaços assume formato elíptico, já que todos os destroços possuem energia negativa e executam órbitas elípticas com o mesmo eixo maior.'}, {'passo': 4, 'descricao': 'No item (d), a velocidade mínima de lançamento é $v_{\\\\text{min}} = \\\\sqrt{GM_T/R_T}$, e o ângulo de lançamento deve ser $45^\\\\circ$ para garantir que o foguete alcance o ponto desejado.'}]\n\n![Figura 1 (Página 35)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q05_fig1.png)\n\n![Figura 2 (Página 37)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q05_fig2.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2022-2022L1GA-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q06_fig1.png",
+          "legenda": "Figura 1 (Página 40)"
+        }
+      ],
+      "enunciado": "6. (Cometa I044 - 20 pontos) Eduardo, um dos grandes astrônomos de nosso tempo, possui uma rotina de observação do céu. Durante o mapeamento da esfera celeste, ele descobriu um cometa peculiar que orbita o Sol, o qual batizou de I044.\n\nCom os dados coletados, nosso renomado cientista foi capaz de determinar alguns dos parâmetros orbitais do cometa, sendo eles:\n\n• Excentricidade da órbita: e ≈ 1,00\n\n• Argumento do periélio: ω ≈ 126,46°\n\n• Inclinação orbital: i ≈ 93,22°\n\nAlém de obter esses parâmetros, Eduardo organizou os seus dados referentes a I044 na tabela abaixo. MJD refere-se à Data Juliana Modiﬁcada em que a observação foi feita; d‘ é a distância entre o cometa e a Terra; dd é a distância entre I044 e o Sol; γ a separação angular entre o cometa e o Sol, quando vistos da Terra; e λd, a longitude eclíptica geocêntrica do Sol.\n\nMJD | d‘ (UA) | dd (UA) | γ (°) | λd (°)\n\n59380 | 3,196 | 3,074 | 74,0 | 84,2\n\n59387 | 3,225 | 3,060 | 71,6 | 90,8\n\n59396 | 3,272 | 3,045 | 68,2 | 99,4\n\n59403 | 3,316 | 3,034 | 65,2 | 106,1\n\n59410 | 3,364 | 3,025 | 62,1 | 112,8\n\n59417 | 3,416 | 3,018 | 58,8 | 119,5\n\n59427 | 3,492 | 3,010 | 54,0 | 129,0\n\n59434 | 3,545 | 3,007 | 50,7 | 135,7\n\n59441 | 3,597 | 3,005 | 47,3 | 142,4\n\n59448 | 3,646 | 3,004 | 44,2 | 149,2\n\n59458 | 3,709 | 3,007 | 40,0 | 158,8\n\n59465 | 3,746 | 3,010 | 37,5 | 165,6\n\n59472 | 3,777 | 3,015 | 35,5 | 172,4\n\n59479 | 3,800 | 3,022 | 34,1 | 179,2\n\n59488 | 3,818 | 3,033 | 33,4 | 188,1\n\n59495 | 3,822 | 3,044 | 33,8 | 195,0\n\n59502 | 3,817 | 3,055 | 35,1 | 201,9\n\n59509 | 3,802 | 3,069 | 37,2 | 208,8\n\nAgora, ajude Eduardo a analisar os dados obtidos!",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a)"
+        },
+        {
+          "letra": "B",
+          "texto": "b)"
+        },
+        {
+          "letra": "C",
+          "texto": "c)"
+        },
+        {
+          "letra": "D",
+          "texto": "d)"
+        },
+        {
+          "letra": "E",
+          "texto": "e)"
+        },
+        {
+          "letra": "F",
+          "texto": "f)"
+        },
+        {
+          "letra": "G",
+          "texto": "g)"
+        },
+        {
+          "letra": "H",
+          "texto": "h)"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 2 (Página 41)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q06_fig2.png)\n\n![Figura 3 (Página 41)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q06_fig3.png)\n\n![Figura 4 (Página 42)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q06_fig4.png)\n\n![Figura 5 (Página 42)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q06_fig5.png)\n\n![Figura 6 (Página 43)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q06_fig6.png)\n\n![Figura 7 (Página 44)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q06_fig7.png)\n\n![Figura 8 (Página 45)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l1ga_q06_fig8.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "semGabarito": true
+    }
+  ]
+}

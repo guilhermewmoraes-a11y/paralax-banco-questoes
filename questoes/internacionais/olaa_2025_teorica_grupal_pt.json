@@ -1,0 +1,134 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2025-GRUP-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2025_grup_q01_fig1.png",
+          "legenda": "Figura 1 (Página 2)"
+        }
+      ],
+      "enunciado": "Q1. Disco de gás em Estrelas Be (20 pontos)\n\nEstrelas do tipo Be s\\~ao estrelas de classe espectral B caracterizadas pela presen\\ncia de linhas de emiss\\~ao no seu espectro devido `a presen\\ncia de um um disco fino de g\\'as ao redor da estrela, originado pela sua intensa rota\\~c\\~ao. Na situa\\~c\\~ao em que o sistema est\\'a inclinado em rela\\~c\\~ao `a linha de visada do observador, a rota\\~c\\~ao do disco introduz um pico de emiss\\~ao duplo no espectro devido ao efeito Doppler: a parte do disco que se aproxima do observador desloca o comprimento de onda da linha para o azul (blueshift), enquanto a parte que se afasta desloca para o vermelho (redshift), conforme mostra o esquema abaixo.\n\nEsquema did\\'atico do fen\\~omeno de duplo pico no espectro. Na esquerda, temos uma vista superior do sistema para um disco edge-on (inclina\\~c\\~ao i = 90\\'",
+      "dicas": [
+        "Use a fórmula do efeito Doppler não relativístico para calcular a diferença de comprimento de onda observado.",
+        "A velocidade radial projetada é dada pela projeção da velocidade tangencial no plano do disco."
+      ],
+      "resolucao": "Solu\\~c\\~ao:\n\n(a) Para velocidades ! c, o Doppler n\\'ao relativ\\'istico nos d\\'$a \\frac{\\Delta \\lambda}{\\lambda_0} = \\frac{v_{rot}}{c}$.\n\nNo anel emissor, os pontos de maior m\\'odulo de velocidade radial t\\'em v_r $= \\pm v_{rot} \\sin i$ (proje\\~c\\~ao da velocidade tangencial na linha de visada). Assim,\n\n\\lambda_{azul} = \\$lambda_0 \\left(1 - \\frac{v_{rot} \\sin i}{c}\\right)$,$\n\n\\lambda_{vermelho} = \\$lambda_0 \\left(1 + \\frac{v_{rot} \\sin i}{c}\\right)$.$\n\nLogo, a separa\\~c\\~ao entre os picos \\'$e \\Delta \\lambda =$ \\lambda_{vermelho} - \\lambda_{azul} = 2 \\$lambda_0 \\frac{v_{rot} \\sin i}{c}$,$\n\n$portanto, \\frac{\\Delta \\lambda}{\\lambda_0} = \\frac{2 v_{rot} \\sin i}{c}$.\n\n![Figura 2 (Página 4)](/questoes/imagens/astronomia/internacionais/olaa_2025_grup_q01_fig2.png)$$",
+      "ferramentas": [
+        "Efeito Doppler não relativístico",
+        "Relações trigonométricas para inclinações"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular a diferença de comprimento de onda observado (∆λ)",
+          "peso": 10
+        },
+        {
+          "id": "c2",
+          "etapa": "Representar os dados espectrais em um gráfico",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Estimar a velocidade de rotação do disco (vrot)",
+          "peso": 30
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular o raio característico da região emissora (rem)",
+          "peso": 35
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "OLAA-2025-GRUP-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Q3. Satélite do VLS (20 pontos)\n\nO VLS (Veículo Lançador de Satélites) é um programa de foguetes brasileiro desenvolvido com o objetivo de lançar satélites na órbita da Terra. O VLS pretende por um satélite de massa m = 2000 kg em uma órbita terrestre baixa (LEO, do inglês Low Earth Orbit), circular, com altitude h = 400 km. Satélites nesse tipo de órbita estão sujeitos a um arrasto devido à atmosfera residual, que se torna mais intenso em períodos de atividade solar intensa, devido ao aumento da densidade atmosférica nessa faixa de altitudes.\n\nA força de arrasto sentida pelo satélite devido à atmosfera sempre possui sentido oposto ao seu vetor velocidade. Saiba que o módulo dessa força de arrasto D pode ser calculado por:\n\nD $= \\frac{1}{2} \\cdot \\rho \\cdot v^2 \\cdot C_D \\cdot A$\n\nOnde:\n\n$\\rho$ – Densidade da atmosfera.\n\nv – Módulo da velocidade orbital do satélite.\n\nC_D – Coeficiente de arrasto da atmosfera (adimensional).\n\nA – Área de referência do satélite.\n\n(a) (3 pontos) Considerando que o satélite seja colocado em órbita em um período de atividade solar intensa, tal que a densidade da atmosfera na altitude da órbita seja $\\rho = 5,00 \\times 10^{-11}$ kg/m^3, calcule a intensidade da força de arrasto D sofrida pelo satélite, em newtons (N).\n\nDados: C_D = 2,07 e A = 1,00 m^2.\n\n(b) (8 pontos) Esse arrasto faz com que o satélite perca energia durante sua órbita, resultando em uma perda de altitude.\n\nÉ dado que, para uma pequena variação $\\Delta r$ no seu raio orbital r, a variação correspondente na energia total do satélite é\n\n$\\frac{\\Delta E}{\\Delta t} = -\\frac{G M_\\text{Terra}}{2r^2} \\cdot \\frac{\\Delta r}{\\Delta t}$\n\nSendo M_Terra a massa da Terra. Com isso calcule, em m/s, a velocidade com que o satélite se aproxima da Terra (isto é, a taxa de variação instantânea do seu raio $orbital, \\frac{\\Delta r}{\\Delta t}$) quando ele está a uma altitude de h = 400 km.\n\n(c) (2 pontos) Assumindo que a taxa de descida do satélite obtida no item anterior seja constante, qual a nova altitude h_{90} do satélite após 90 dias em órbita? Caso você não tenha resolvido o item anterior, considere que $\\frac{\\Delta r}{\\Delta t} = -1 \\times 10^{-3} m/s$.\n\n(d) (7 pontos) Para recolocar o satélite na órbita circular original de altitude h = 400 km, emprega-se uma órbita elíptica de transferência (conhecida como órbita de transferência de Hohmann). Essa órbita elíptica tem perigeu no raio da órbita inicial (r_{90} = $R_\\text{Terra} + h_{90}$) e apogeu no raio da órbita final (r = $R_\\text{Terra} + h$). A manobra requer que o satélite receba um impulso $\\Delta v_1$ no perigeu, para inserção na órbita de transferência, e um impulso $\\Delta v_2$ no apogeu, para inserção na órbita circular final. Qual o impulso $\\Delta v_{total} =$ |$\\Delta v_1$| + |$\\Delta v_2$| em m/s necessário para essa manobra?",
+      "dicas": [
+        "Use os valores padrão para a massa da Terra e o raio terrestre.",
+        "Para cálculos numéricos, utilize G = 6.674e-11 m^3 kg^-1 s^-2 e M_Terra = 5.972e24 kg.",
+        "A órbita de transferência de Hohmann é um caso especial onde os dois impulsos são calculados com base no semi-eixo maior da órbita elíptica."
+      ],
+      "resolucao": "Solução:\n\n(a) Uma vez que o satélite orbita a Terra a uma altura h = 400 km, sua velocidade orbital é dada por\n\nv $= \\sqrt{\\frac{G M_\\text{Terra}}{R_\\text{Terra} + h}}$\n\nUsando a equação fornecida para a força de arrasto D:\n\nD $= \\frac{1}{2} \\cdot \\rho \\cdot v^2 \\cdot C_D \\cdot A$\n\nSubstituindo os valores dados:\n\n\\begin{align*}\n\nD | $= \\frac{1}{2} \\cdot 5,00 \\times 10^{-11} \\cdot \\left( \\sqrt{\\frac{G M_\\text{Terra}}{R_\\text{Terra} + h}} \\right)^2 \\cdot 2,07 \\cdot 1,00$\n\n | $= \\frac{1}{2} \\cdot 5,00 \\times 10^{-11} \\cdot \\frac{G M_\\text{Terra}}{R_\\text{Terra} + h} \\cdot 2,07 \\cdot 1,00$\n\n&= $(5,00 \\times 10^{-11}) \\cdot \\frac{G M_\\text{Terra}}{R_\\text{Terra} + h} \\cdot 1,035$\n\n\\end{align*}\n\nPara calcular numericamente, use os valores padrão: G = $6,674 \\times 10^{-11} m^3$ kg^{-1} s^{-2}, $M_\\text{Terra} = 5,972 \\times 10^{24} kg, R_\\text{Terra} = 6,371 \\times 10^6 m$.\n\nRearranging for numerical value:\n\nD = $(5,00 \\times 10^{-11}) \\cdot \\frac{(6,674 \\times 10^{-11})(5,972 \\times 10^{24})}{(6,371 \\times 10^6 + 400 \\times 10^3)} \\cdot 1,035$\n\nD = $(5,00 \\times 10^{-11}) \\cdot \\frac{3.986 \\times 10^{14}}{6,771 \\times 10^6} \\cdot 1,035$\n\nD = $(5,00 \\times 10^{-11}) \\cdot 5.882 \\times 10^7 \\cdot 1,035$\n\nD = $3,04 \\times 10^{-3} N$\n\n(b) A variação da energia do satélite é igual ao trabalho feito pela força de arrasto. Após o satélite percorrer uma distância $\\Delta x$ ao longo de sua órbita, a variação de energia e portanto sua taxa de variação temporal será:\n\n$\\frac{dE}{dt} = -D \\cdot v$\n\nAdicionalmente, pela expressão fornecida, temos:\n\n$\\frac{dE}{dt} = -\\frac{G M_\\text{Terra}}{2r^2} \\cdot \\frac{dr}{dt}$\n\nIgualando as duas expressões para dE/dt:\n\n- $D \\cdot v = -\\frac{G M_\\text{Terra}}{2r^2} \\cdot \\frac{dr}{dt}$\\$nLogo, \\frac{dr}{dt} = \\frac{2D r^2}{G M_\\text{Terra}} \\cdot v$$\n\nSubstituindo v $= \\sqrt{\\frac{G M_\\text{Terra}}{r}}, \\frac{dr}{dt} = \\frac{2D r^2}{G M_\\text{Terra}} \\cdot \\sqrt{\\frac{G M_\\text{Terra}}{r}} = 2D r^{3/2} / \\sqrt{G M_\\text{Terra}}$\n\nPara h = 400 km, r = $R_\\text{Terra} + h = 6.771 \\times 10^6 m$.\n\n(c) Após 90 dias com uma taxa de descida constante $de \\frac{dr}{dt}$, a nova altitude será:\\nh_{90} = h - |$\\frac{dr}{dt}$| $\\cdot t$\n\nCom isso, a nova altitude após 90 dias será: h_{90} = 400 km - $(1 \\times 10^{-3} m/s) \\cdot (90 \\times 86400 s) = 392.2$ km\n\n(d) As órbitas circulares inicial e final terão velocidades v_{90} e v, respectivamente, dadas por:\\nv_{90} $= \\sqrt{\\frac{G M_\\text{Terra}}{r_{90}}}$\\nv $= \\sqrt{\\frac{G M_\\text{Terra}}{r}}$\n\nOnde r_{90} = $R_\\text{Terra} + h_{90} e r = R_\\text{Terra} + h$.\n\nA órbita elíptica de transferência terá semi-eixo maior a e velocidades v_{perigeu} e v_{apogeu}:\\na $= \\frac{r_{90} + r}{2}$\\nv_{perigeu} $= \\sqrt{\\frac{G M_\\text{Terra}}{a}} \\cdot \\sqrt{1 - \\frac{e^2}{a}}$ (simplificado para o caso de transferência de Hohmann)\\nv_{apogeu} $= \\sqrt{\\frac{G M_\\text{Terra}}{a}} \\cdot \\sqrt{1 + \\frac{e^2}{a}}$\n\nPara simplificar, no caso de transferência de Hohmann:\n\n$\\Delta v_1 = v_{perigeu} - v_{90}$\n\n$\\Delta v_2 = v - v_{apogeu}$\n\nSubstituindo os valores numéricos para h = 400 km e h_{90} = 379.1 km, obtemos:\n\n$\\Delta v_{total} =$ |$\\Delta v_1$| + |$\\Delta v_2$| = 586 m/s$$",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "OLAA-2025-GRUP-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Q4. Marés (20 pontos)\n\nA força de maré para um ponto na superfície de um corpo pode ser definida como a diferença entre a força gravitacional aplicada ao centro do corpo e a força gravitacional aplicada ao ponto em questão. Matematicamente, a expressão abaixo define a força de maré: $\\vec{F}_M = \\vec{F}_S - \\vec{F}_C$.\n\n$\\vec{F}_M$ corresponde à força de maré, $\\vec{F}_S$ é a força aplicada no ponto na superfície e $\\vec{F}_C$ é a força aplicada no centro do corpo.\n\nNo caso da Terra, a Lua é o principal corpo responsável pelas forças de maré. Um fato amplamente conhecido é que as forças de maré têm uma influência significativa nas ondas do mar. Essa questão explora a física e a geometria por trás desse efeito.\n\nAs respostas de todos os itens devem ser escritas em função da massa da Lua ($M$), da distância entre os centros da Terra e da Lua ($d$), do raio da Terra ($R$), da constante gravitacional universal ($G$) e de possíveis parâmetros adicionais mencionados em cada item.\n\nPara todos os itens dessa questão, utilize um sistema de coordenadas com a origem no centro da Terra, o eixo $x$ apontando para a Lua e o eixo $z$ apontando para o Polo Norte.\n\n(a) (3 pontos) Prove que a aceleração de maré para um observador no Equador com a Lua no seu zênite pode ser aproximada pelo seguinte vetor: $\\frac{2GM R}{d^3}, 0, 0$.\n\n(b) (3 pontos) Considere um observador em uma cidade litorânea com latitude $\\phi$. Determine as coordenadas cartesianas do observador em um horário civil $t$. Considere que para esse observador a Lua cruzou o meridiano local às meia-noite nesse dia e que a declinação da Lua é nula. A imagem abaixo ilustra a geometria da situação.\n\nPara simplificar as contas, considere que as coordenadas equatoriais da Lua são aproximadamente constantes ao longo do dia e ignore a diferença entre o dia solar médio, o dia sideral e o dia lunar. Com essas aproximações, o horário civil $t$ pode ser simplesmente convertido para uma escala de 0° a 360° e tratado como um ângulo.\n\n(c) (1 ponto) Determine uma expressão para a distância entre o centro da Lua e o observador ($d_{LO}$) no horário civil $t$.\n\nAs respostas de todos os itens a seguir podem ser escritas em função de $d_{LO}$, além das variáveis já citadas.\n\n(d) (3 pontos) Determine o vetor unitário que aponta para o centro da Lua partindo da posição do observador no horário civil $t$.\n\n(e) (5 pontos) Determine o vetor da aceleração de maré que age sobre o observador no horário civil $t$.\n\n(f) (5 pontos) Considere os seguintes horários civis: $t_1 = 0 \\, h$, $t_2 = 6 \\, h$, $t_3 = 12 \\, h$ e $t_4 = 18 \\, h$. Para um observador no Equador, quais desses horários correspondem a marés altas e quais correspondem a marés baixas? Justifique sua resposta com base na equação obtida no item anterior.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2025_grup_q04_fig1.png)",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n(a) A aceleração em um ponto na superfície da Terra é $a_S = \\frac{GM}{(d-R}^2$. A aceleração no centro da Terra é $a_C = \\frac{GM}{d^2}$, logo, a aceleração de maré é: $a_M = a_S - a_C$.\n\n$a_M = \\frac{GM}{(d-R}^2} - \\frac{GM}{d^2} = \\frac{GM}{d^2} \\left[ \\frac{1}{(1-\\frac{R}{d})^2} - 1 \\right]$.\n\nComo $\\frac{R}{d} \\ll 1$, podemos usar a aproximação $\\frac{1}{(1-x}^2} \\approx 1 + 2x$ para $x = \\frac{R}{d}$:\n\n$a_M \\approx \\frac{GM}{d^2} (1 + 2\\frac{R}{d}) - \\frac{GM}{d^2} = \\frac{2GM R}{d^3}$\n\nNote que nesse caso, o observador, o centro da Terra e o centro da Lua estão no eixo $x$, então o único componente da aceleração de maré está nesse eixo. O observador está mais perto da Lua, então a aceleração de maré é maior na posição do observador do que no centro da Terra. Isso resulta em um valor positivo para a aceleração de maré no eixo $x$. Portanto: $\\vec{a}_M = \\left( \\frac{2GM R}{d^3}, 0, 0 \\right)$\n\n(b) Utilizando uma aproximação do sistema de coordenadas:\n\n$O = (R \\cos(\\phi) \\cos(t), R \\cos(\\phi) \\sin(t), R \\sin(\\phi))$\n\n(c) A distância entre $L$ e $O$ é a seguinte:\n\n$d_{LO} = \\sqrt{d^2 + R^2 - 2R d \\cos(\\phi) \\cos(t)}$\n\n(d) O vetor unitário na direção da aceleração gravitacional sobre o observador é o seguinte:\n\n$\\hat{u} = \\left( \\frac{d - R \\cos(\\phi) \\cos(t)}{d_{LO}}, \\frac{-R \\cos(\\phi) \\sin(t)}{d_{LO}}, \\frac{-R \\sin(\\phi)}{d_{LO}} \\right)$\n\n(e) O módulo da aceleração gravitacional no observador é $a_O = \\frac{GM}{d^2_{LO}}$. Dessa forma, o vetor da aceleração gravitacional é:\n\n$\\vec{a}_O = \\frac{GM}{d^2_{LO}} \\left( d - R \\cos(\\phi) \\cos(t), -R \\cos(\\phi) \\sin(t), -R \\sin(\\phi) \\right)$\n\nA aceleração de maré corresponde à diferença entre a aceleração gravitacional na superfície e a aceleração gravitacional no centro da Terra. Portanto:\n\n$\\vec{a}_M = \\vec{a}_O - \\vec{a}_C$\n\nNo sistema em questão, como a Lua está no eixo $x$, a aceleração gravitacional causada pela Lua no centro da Terra é $\\vec{a}_C = \\left( \\frac{GM}{d^2}, 0, 0 \\right)$.\n\n$\\vec{a}_M = \\left( \\frac{GM}{d^3_{LO}} (d - R \\cos(\\phi) \\cos(t)) - \\frac{GM}{d^2}, \\frac{-GM R \\cos(\\phi) \\sin(t)}{d^3_{LO}}, \\frac{-GM R \\sin(\\phi)}{d^3_{LO}} \\right)$\n\n(f) Para um observador no Equador, $\\phi = 0$. Portanto:\n\n$\\vec{a}_M = \\left( \\frac{GM}{d^3_{LO}} (d - R \\cos(t)), \\frac{-GM R \\sin(t)}{d^3_{LO}}, 0 \\right)$\n\nCaso a aceleração de maré aponte para o zênite, as ondas serão puxadas para cima, causando uma maré alta. Para $t_1 = 0 \\, h$, o zênite se encontra na direção $x$ e a aceleração de maré é:\n\n$\\vec{a}_M = \\left( \\frac{GM}{d^3_{LO}} (d - R), 0, 0 \\right)$\n\nNesse caso, $d_{LO} = d - R$. Portanto: $\\vec{a}_M = \\left( \\frac{GM}{(d-R}^2} - \\frac{GM}{d^2}, 0, 0 \\right)$. Como $d_{LO} < d$, a aceleração aponta para $x$, assim como o zênite, então $t_1 = 0 \\, h$ corresponde a uma maré alta.\n\nPara $t_3 = 12 \\, h$, o zênite aponta para $-x$. A aceleração de maré é:\n\n$\\vec{a}_M = \\left( \\frac{GM}{d^3_{LO}} (d + R), 0, 0 \\right)$\n\nComo $d_{LO} = d + R$, a aceleração aponta para $-x$, assim como o zênite, então $t_3 = 12 \\, h$ corresponde a uma maré alta.\n\nPara $t_2 = 6 \\, h$, o zênite aponta pra $y$. A aceleração de maré é:\n\n$\\vec{a}_M = \\left( \\frac{GM}{d^3_{LO}} d, \\frac{-GM R}{d^3_{LO}}, 0 \\right)$\n\nO componente em $y$ aponta para a direção oposta ao zênite, puxando as ondas para baixo. O outro componente está no horizonte. Portanto, $t_2 = 6 \\, h$ corresponde a uma maré baixa. Por simetria, esse também deve ser o caso para $t_4 = 18 \\, h$. Note que nesses casos o componente puxando as ondas para baixo é muito menor que o componente no horizonte.\n\nDessa forma, as marés altas ocorrem em $t_1 = 0 \\, h$ e $t_3 = 12 \\, h$ e as marés baixas ocorrem aproximadamente em $t_2 = 6 \\, h$ e $t_4 = 18 \\, h$.",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    }
+  ]
+}

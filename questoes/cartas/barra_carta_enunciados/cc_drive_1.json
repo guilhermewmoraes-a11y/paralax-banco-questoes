@@ -1,0 +1,71 @@
+{
+  "arquivo_origem": "CC_drive_1.pdf",
+  "fonte": "Barra Carta",
+  "ano": 2020,
+  "gerado_em": "2026-12-19T14:47:43",
+  "tipo_projecao": "Mista",
+  "hemisferio": "Misto",
+  "instrumentos": [
+    "régua",
+    "transferidor",
+    "compasso",
+    "lápis"
+  ],
+  "etnoastronomia": false,
+  "cultura_etno": "",
+  "carta_limpa_disponivel": false,
+  "precisa_original_limpo": true,
+  "paginas_carta_300dpi": [
+    {
+      "pagina": 2,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/cc_drive_1_p02_300dpi.png",
+      "largura_px": 2481,
+      "altura_px": 3509,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0
+    },
+    {
+      "pagina": 3,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/cc_drive_1_p03_300dpi.png",
+      "largura_px": 2481,
+      "altura_px": 3509,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0013
+    },
+    {
+      "pagina": 5,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/cc_drive_1_p05_300dpi.png",
+      "largura_px": 2481,
+      "altura_px": 3509,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0
+    },
+    {
+      "pagina": 6,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/cc_drive_1_p06_300dpi.png",
+      "largura_px": 2481,
+      "altura_px": 3509,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0
+    },
+    {
+      "pagina": 7,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/cc_drive_1_p07_300dpi.png",
+      "largura_px": 2481,
+      "altura_px": 3509,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0
+    }
+  ],
+  "questoes": []
+}

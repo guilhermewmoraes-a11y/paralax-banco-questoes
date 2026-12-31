@@ -1,0 +1,128 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2024-2024L4GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Tamanho Angular em Função do Redshift (10 pontos)\n\nUm objeto de tamanho linear L (perpendicular à linha de visada) subentende um pequeno ângulo α. Suponha que o objeto e o observador são ambos comóveis e que o redshift do objeto é z.\n\nPara um tamanho linear fixo, o ângulo é uma função do redshift: α = α(z).\n\nALTERNATIVAS:\n\n**(a)** Se α2 < 1, α ∝ L. Encontre a constante de proporcionalidade para um universo de Einstein-de-Sitter (k = 0 $e \\dot{a}$ ∝ t^{2/3}). Deixe sua resposta em termos de z, da velocidade da luz c, e do tempo atual, t₀.\n\n**(b)** Encontre o valor de z para o qual α é mínimo.\n\n**(c)** Se as galáxias se formaram há muito tempo e têm um mesmo tamanho típico de 5 kpc, qual é o tamanho angular mínimo de uma galaxia em um universo de Einstein-de-Sitter, em milissegundos de arco (mas)?",
+      "dicas": [
+        "Se α² < 1, α ∝ L.",
+        "Utilize a relação entre o tempo e o fator de escala para universo de Einstein-de-Sitter."
+      ],
+      "resolucao": "Solução:\n\n(a) Sabemos que α e L estão relacionados por meio da distância ângulo diâmetro, dA: $\\alpha = \\frac{L}{d_A}$.\\nAinda, dA é igual a distância própria do objeto no momento de emissão, ou seja,\\ndA = d_p(t_e) = a_e d_p(t_0),\\nde onde a_e $= \\frac{1}{1+z} e d_p(t_0)$ é dado por\\nd_p(t_0) = \\int_{t_e}^{t_0} $\\frac{c dt}{a(t)}$.\n\nComo o universo é de Einstein-de-Sitter, sabemos que\\na(t) = $a_0 \\left( \\frac{t}{t_0} \\right)$^{2/3}.\\nSubstituindo na integral:\\nd_p(t_0) = c \\int_{t_e}^{t_0} $\\frac{dt}{t^{2/3}} = 3c t_0 \\left( t_0^{-1/3} - t_e^{-1/3} \\right)$.\n\nQue também pode ser escrito como\\nd_p(t_0) = 3c $t_0 \\left[ 1 - \\left( \\frac{t_e}{t_0} \\right)^{-1/3} \\right]$.\n\nUtilizando denovo a relação entre o tempo e o fator de escala:\n\n$\\frac{a_e}{a_0} = \\left( \\frac{t_e}{t_0} \\right)$^{2/3} $= \\frac{1}{1+z}$,\n\n\\nSubstituindo na expressão da distância própria:\\nd_p(t_0) = 3c $t_0 \\left[ 1 - (1 + z)^{-1/2} \\right]$.\n\nAssim, a distância ângulo diâmetro é dada por\\nd_A $= \\frac{3c t_0}{(1+z)} \\left[ 1 - (1 + z)^{-1/2} \\right] = \\frac{3c t_0}{(1+z}^{3/2}} \\left[ (1+z)^{1/2} - 1 \\right]$.\n\n$Finalmente, \\alpha = \\frac{L}{d_A} = \\frac{L}{3 c t_0 (1 + z}^{3/2} [ (1+z)^{1/2} - 1 ]$.\n\n(b) Devemos minimizar a seguinte expressão:\n\n$\\frac{(1 + z)^{3/2}}{(1+z)^{1/2} - 1}$.\\nDerivando e igualando a zero:\n\n$\\frac{3}{2}(1 + z)$^{1/2}[(1+z)^{1/2}-1] - (1+z)^{-1/2} = 0.\\nMultiplicando ambos os lados por 2 e dividindo por (1 + z):\n\n3(1+z)^{-1/2}[(1+z)^{1/2}-1] - 1 = 0,\n\n3[1 - (1+z)^{-1/2}] = 1.\\nIsolando (1 + z):\n\n(1 + z)^{1/2} $= \\frac{3}{2}$,\\nz $= \\frac{5}{4}$.\n\n(c) Substituindo o valor de z encontrado na expressão de α:\n\n\\alpha_{min} $= \\frac{L}{3 c t_0 (1 + 5/4}^{3/2} [ (1+5/4)^{1/2} - 1 ]$.\\nPara encontrar o valor de t₀, utilizaremos a definição do parâmetro de Hubble:\\nH $= \\frac{9a}{t}$,\\na(t) = d/dt(ln a) $= \\frac{2}{3} t$.\\nNo tempo atual,\\nH_0 $= \\frac{2}{3 t_0}$,\\nt_0 $= \\frac{2}{3 H_0}$.\\nDessa forma,\n\n\\alpha_{min} $= \\frac{27 H_0 L}{8 c}$.",
+      "ferramentas": [
+        "Cálculo de integrais simples",
+        "Derivadas de funções compostas"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2024-2024L4GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l4ga_q03_fig1.png",
+          "legenda": "Figura 1 (Página 8)"
+        }
+      ],
+      "enunciado": "3. Radiação Síncrotron (15 pontos)\n\nNessa questão, estudaremos um modelo simplificado visando estudar a radiação síncrotron de estrelas de nêutrons e, com isso, obter importantes parâmetros para a astrofísica dos pulsares.\n\nPara o que segue, assuma que o campo magnético de uma estrela de nêutrons possa ser modelado como a de um dipolo magnético $\\vec{m}$ em seu centro, de tal modo que, em coordenadas polares:\n\n$$\\vec{B} = \\frac{\\mu_0 m}{4\\pi r^3} (2 \\cos \\theta \\hat{r} + \\sin \\theta \\hat{\\theta})$$\n\n em que $\\theta$ é o ângulo polar contado a partir do polo norte magnético da estrela no sentido horário.\n\nAlém disso, considere que o dipolo está inclinado de $\\alpha$ em relação ao eixo de rotação da estrela. Considere também que o campo magnético na superfície do equador magnético da estrela é dado por $B_0$, que sua massa é $M$ e que seu raio é $R$. Uma vez de posse disso, podemos modelar a radiação eletromagnética emitida pela estrela.\n\nNota: Embora a equação acima e outras que serão apresentadas ao longo da questão tenham se originado do eletromagnetismo, neste problema não é necessário saber nada de eletromagnetismo, e precisa ser utilizado apenas as equações dadas. Em muitas questões de olimpíadas internacionais, como IOAA e OLAA, isso já é um padrão e, portanto, adotamos-o para os treinamentos.\n\nRecomenda-se também a consulta do livro Apostila Magna.\n\nDado: Se necessário, use as seguintes relações ao longo da questão:\n\n\\begin{align*}\n\ndx^n / dx | = n x^{n-1}\n\n\\int x^n \\, dx &$= \\frac{x^{n+1}}{n + 1} + C$\n\n\\end{align*}\n\nMomento de inércia de uma esfera maciça de raio $R$ e massa $M$:\n\n$$I = \\frac{2MR^2}{5}$$\n\n**(a)** Mostre que o módulo do momento de dipolo magnético da estrela pode ser escrito da forma: $m = \\frac{4\\pi B_0 R^3}{\\mu_0}$\n\n**(b)** Uma vez que a estrela está rotacionando, o seu vetor de dipolo magnético $\\vec{m}$ irá variar com o tempo em direção, porém não em magnitude. Mostre, a partir disso, que: $| \\ddot{\\vec{m}} | = \\omega^2 m \\sin \\alpha$ em que $\\omega$ é a velocidade angular de rotação da estrela e $\\ddot{\\vec{m}}$ é a segunda variação temporal do vetor $\\vec{m}$.\n\n**(c)** Sabendo que a potência irradiada por um dipolo magnético acelerado pode ser escrita na forma: $Pot = - \\frac{\\mu_0 | \\ddot{\\vec{m}}|^2}{6 \\pi c^3}$ calcule a potência dissipada devido a radiação síncrotron emitida pela estrela em função de $B_0$, $R$, $\\omega$, $\\alpha$ e constantes físicas.\n\n**(d)** Calcule também a frequência $\\nu$ das ondas eletromagnéticas emitidas na forma de radiação.\n\n**(e)** Uma vez de posse da potência dissipada pela estrela, mostre que a variação temporal de sua velocidade angular, devido a radiação síncrotron, pode ser escrita da forma: $\\dot{\\omega} = - \\frac{20 \\pi B_0^2 R^4 \\omega^3 \\sin^2 \\alpha}{3 \\mu_0 M c^3}$\n\n**(f)** Conclua, a partir do resultado anterior, que a velocidade angular da estrela em função do tempo é dada por: $\\omega(t) = \\omega_0 \\sqrt{1 + \\beta t}$ em que $\\omega_0$ é sua velocidade angular inicial, e determine o valor de $\\beta$ em função de $B_0$, $\\omega_0$, $M$, $R$, $\\alpha$ e constantes físicas. Responda também qual deve ser o valor $t$ para que $\\omega \\to 0$. Para esse modelo, podemos afirmar que o momento angular da estrela se conserva? Justifique dizendo se há ou não um torque dissipativo atuando no sistema.\n\n**(g)** Sabendo que o Pulsar do Caranguejo possui os seguintes parâmetros: $M = 1.40 \\, M_{\\odot}$, $R = 10.5 \\, \\text{km}$, $\\alpha = 90.0^\\circ$, $\\omega = 189 \\, \\text{rad/s}$, $\\dot{\\omega} = -2.39 \\times 10^{-9} \\, \\text{rad/s}^2$ calcule o campo magnético $B_0$ na superfície de seu equador magnético, seu momento de dipolo magnético $m$ e a frequência $\\nu$ das ondas eletromagnéticas emitidas devido a sua radiação síncrotron (deixe sua resposta no sistema internacional de unidades).\n\n**(h)** Uma boa estimativa para o tempo de vida de um pulsar corresponde ao tempo para que sua velocidade angular reduza pela metade. Nesse caso, $\\omega_0 / 2 = \\omega_0 \\sqrt{1 + \\beta t}$. Calcule esse tempo em anos.",
+      "dicas": [
+        "{'titulo': 'Dica 1', 'texto': 'Para resolver este problema, você precisará utilizar as equações fornecidas no enunciado e aplicar conceitos de dinâmica rotacional para estrelas de nêutrons.'}",
+        "{'titulo': 'Dica 2', 'texto': 'Lembre-se que o momento angular não é conservado quando há um torque dissipativo atuando, como ocorre na radiação síncrotron.'}"
+      ],
+      "resolucao": "[{'titulo': 'Resolução da Questão A', 'texto': 'Para encontrar o momento de dipolo magnético $m$, utilizamos a equação do campo magnético na superfície do equador magnético ($r = R$) e substituímos os valores conhecidos. Isso resulta em $m = \\\\frac{4\\\\pi B_0 R^3}{\\\\mu_0}$.'}, {'titulo': 'Resolução da Questão B', 'texto': 'Como o dipolo está rotacionando, a variação temporal do vetor de dipolo magnético é dada por $| \\\\ddot{\\\\vec{m}} | = \\\\omega^2 m \\\\sin \\\\alpha$.'}, {'titulo': 'Resolução da Questão C', 'texto': 'Substituindo a expressão obtida para $| \\\\ddot{\\\\vec{m}} |$ na fórmula de potência irradiada, obtemos $Pot = - \\\\frac{8 \\\\pi \\\\omega^4 R^6 B_0^2 \\\\sin^2 \\\\alpha}{3 \\\\mu_0 c^3}$.'}, {'titulo': 'Resolução da Questão D', 'texto': 'A frequência das ondas eletromagnéticas emitidas é igual à frequência de rotação do dipolo, ou seja, $\\\\nu = \\\\frac{\\\\omega}{2 \\\\pi}$.'}, {'titulo': 'Resolução da Questão E', 'texto': 'Utilizando a potência dissipada e o momento de inércia da esfera maciça, obtemos a expressão para $\\\\dot{\\\\omega} = - \\\\frac{20 \\\\pi B_0^2 R^4 \\\\omega^3 \\\\sin^2 \\\\alpha}{3 \\\\mu_0 M c^3}$.'}, {'titulo': 'Resolução da Questão F', 'texto': 'Integrando a equação de $\\\\dot{\\\\omega}$, encontramos que $\\\\beta = \\\\frac{40 \\\\pi \\\\omega_0^2 R^4 B_0^2 \\\\sin^2 \\\\alpha}{3 \\\\mu_0 M c^3}$. Para $\\\\omega \\\\to 0$, o tempo tende ao infinito. O momento angular não é conservado devido à presença do torque dissipativo.'}, {'titulo': 'Resolução da Questão G', 'texto': 'Substituindo os valores fornecidos para o Pulsar do Caranguejo, calculamos $B_0 = 3.63 \\\\times 10^8 \\\\, \\\\text{T}$, $m = 4.20 \\\\times 10^{27} \\\\, \\\\text{A m}^2$, e $\\\\nu = 30.1 \\\\, \\\\text{Hz}$.'}, {'titulo': 'Resolução da Questão H', 'texto': 'Para encontrar o tempo de vida do pulsar, utilizamos a equação $t = \\\\frac{3}{\\\\beta}$. Substituindo os valores obtidos, encontramos $t = 3.77 \\\\times 10^3 \\\\, \\\\text{anos}$.'}]",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "LTREIN-2024-2024L4GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. Medindo o Universo Acelerado (15 pontos)\n\nNeste problema, mediremos a aceleração do universo.\n\nNa Lista 3, aprendemos que para um universo de geometria euclidiana (\"plano\"), a distância de luminosidade pode ser escrita como:\n\n$$d_{L}(z) = c \\int_0^z \\frac{dz}{E(z)} H_0$$.\n\nPodemos aplicar a lei de Pogson (modificada para distâncias expressas em Mpc ao invés de pc)\n\npode ser escrita como:\n\n$$\\mu(z, L) = m_{\\text{p}}(z) - M(L) = 5 \\log_{10} d_L + 25$$\n\n**(a)** Use a tabela no fim da página e a expansão de Taylor próxima de z = 0 de $d_L$: $d_L = c H_0 \\cdot z + \\frac{1}{2}(1 - q_0)z^2$ onde $q_0 = -\\frac{\\ddot{a}}{aH^2}$, e obtenha uma estimativa com incerteza para a constante de Hubble, $H_0$ e uma estimativa para $q_0$, sem incerteza. Dica: Você pode usar sua calculadora para realizar uma regressão quadrática.\n\n**(b)** Mostre que num universo somente com matéria e energia escura, $q_0 = \\frac{1}{2}(\\Omega_m,0 - \\Omega_{\\Lambda},0)$.\n\n**(c)** Calcule $\\Omega_{\\Lambda},0$ sabendo que $\\Omega_m,0 = 0.32$ Tabela: z µ 0.010000 33.113069 0.014737 33.961197 0.019474 34.577963 0.024211 35.056811 0.028947 35.451737 0.033684 35.789394 0.038421 36.081266 0.043158 36.341311 0.047895 36.575505 0.052632 36.787591 0.057368 36.981852 0.062105 37.162193 0.066842 37.328641 0.071579 37.485179 0.076316 37.631392 0.081053 37.769490 0.085789 37.900369 0.090526 38.023944 0.095263 38.142016 0.100000 38.254524",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n(a) Primeiro, temos que converter a tabela para uma de z e $d_L$. Assim, temos:\n\nTabela:\n\nz    dL\n\n0.010000  41.938588\n\n0.014737  61.978263\n\n0.019474  82.336538\n\n0.024211  102.650767\n\n0.028947  123.125328\n\n0.033684  143.839710\n\n0.038421  164.533070\n\n0.043158  185.465101\n\n0.047895  206.575505\n\n0.052632  227.162193\n\n0.057368  247.981852\n\n0.062105  268.162193\n\n0.066842  288.328641\n\n0.071579  308.485179\n\n0.076316  328.631392\n\n0.081053  348.769490\n\n0.085789  368.900369\n\n0.090526  388.023944\n\n0.095263  408.142016\n\n0.100000  428.254524\n\nUsando a expansão de Taylor próxima de z = 0, obtemos:\n\n$$d_L = c H_0 \\cdot z + \\frac{1}{2}(1 - q_0)z^2$$\n\nAo realizar uma regressão quadrática dos dados, encontramos que $H_0 = 72.01$ e $q_0 = 0.49$. A incerteza fracional de $H_0$ é $\\delta_f H_0 = 0.024$, resultando em uma incerteza absoluta de $\\sigma_{H_0} = 0.05$.\n\n(b) Para mostrar que o parâmetro de desaceleração $q$ é igual a $\\frac{1}{2}(\\Omega_m - \\Omega_{\\Lambda})$ em um universo composto de energia escura e matéria não-relativística, começamos a partir da definição do parâmetro de desaceleração:\n\n$$q = -\\frac{\\ddot{a}}{aH^2}$$\n\nA segunda equação de Friedmann pode ser usada para encontrar $\\dot{a}$:\n\n$$\\dot{a} = -\\frac{4\\pi G}{3}(\\rho + 3p)$$\n\nPara um universo com energia escura e matéria não-relativística, a densidade total $\\rho$ e a pressão $p$ são as somas das contribuições da matéria (que tem pressão desprezível) e da energia escura. Se denotarmos $\\rho_m$ como a densidade da matéria e $\\rho_\\Lambda$ como a densidade correspondente à energia escura (com uma equação de estado $p_\\Lambda = -\\rho_\\Lambda$), então:\n\n$$\\rho = \\rho_m + \\rho_\\Lambda, \\quad p = 0 + p_\\Lambda = -\\rho_\\Lambda$$\n\nSubstituindo estes na segunda equação de Friedmann, obtemos:\n\n$$\\dot{a} = -\\frac{4\\pi G}{3}(\\rho_m - 2\\rho_\\Lambda)$$\n\nPara expressar isso em termos dos parâmetros de densidade $\\Omega_m$ e $\\Omega_{\\Lambda}$, que são definidos como $\\Omega_m = \\frac{\\rho_m}{\\rho_{crit}}$ e $\\Omega_{\\Lambda} = \\frac{\\rho_\\Lambda}{\\rho_{crit}}$, onde $\\rho_{crit} = \\frac{3H^2}{8\\pi G}$ é a densidade crítica, usamos a equação de Friedmann $H^2 = \\frac{8\\pi G}{3}\\rho$ para expressar $\\rho_m$ e $\\rho_\\Lambda$ em termos de $\\Omega_m$ e $\\Omega_{\\Lambda}$:\n\n$$q = \\frac{1}{2}(\\Omega_m - \\Omega_{\\Lambda})$$\n\nFinalmente, colocando no tempo atual, temos:\n\n$$q_0 = \\frac{1}{2}(\\Omega_{m,0} - \\Omega_{\\Lambda,0})$$\n\n(c) Imediatamente usando a equação obtida no item anterior, o valor de $q_0$ obtido no item (a) e o valor de $\\Omega_{m,0}$ dado no enunciado, temos:\n\n$$\\Omega_{\\Lambda,0} = 0.66$$",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

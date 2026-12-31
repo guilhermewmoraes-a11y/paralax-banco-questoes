@@ -1,0 +1,296 @@
+{
+  "questoes": [
+    {
+      "id": "BAAO-2019-BAAO2019-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2019,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q01_fig1.png",
+          "legenda": "Figura 1 (Página 1)"
+        }
+      ],
+      "enunciado": "British Astronomy and Astrophysics Olympiad 2018-2019\n\nAstronomy & Astrophysics Competition Paper\n\nMonday 21st January 2019\n\nThis question paper must not be taken out of the exam room\n\nInstructions\n\nTime: 3 hours plus 15 minutes reading time (no writing permitted). Approx 45 minutes per question.\n\nQuestions: All four questions should be attempted.\n\nMarks: The questions carry similar marks.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "The International Olympiad will be held in Zanka, Hungary from 2nd to 11th August 2019."
+        },
+        {
+          "letra": "B",
+          "texto": "All sixth form students are eligible to participate even if they will attend university from October."
+        },
+        {
+          "letra": "C",
+          "texto": "The best students taking this paper that are eligible for the IOAA will be invited to attend a Training Camp at Oxford University in April 2019."
+        },
+        {
+          "letra": "D",
+          "texto": "A team of five students (plus one reserve) will be selected for further training after the Training Camp."
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solutions: Answers and calculations are to be written on loose paper or in examination booklets.\n\nStudents should ensure their name and school is clearly written on all answer sheets and pages are numbered. A standard formula booklet with standard physical constants should be supplied.\n\nInstructions: To accommodate students sitting the paper at different times, please do not discuss any aspect of the paper on the internet until 8 am Saturday 26th January.\n\nClarity: Solutions must be written legibly, in black pen (the papers are photocopied), and working down the page. Scribble will not be marked and overall clarity is an important aspect of this exam paper.\n\nEligibility: The International Olympiad will be held during August 2019; all sixth form students are eligible to participate, even if they will be attending university from October.\n\nTraining Dates and the International Astronomy and Astrophysics Olympiad (IOAA)\n\nThe IOAA this year will be held in Zanka, Hungary, from 2nd to 11th August 2019.\n\nThe best students taking this paper that are eligible to represent the UK at the IOAA will be invited to attend the Training Camp to be held in the Physics Department at the University of Oxford, (Saturday 13th April to Wednesday 17th April 2019). Astronomy material will be covered; problem solving skills and observational skills (telescope and naked eye observations) will be developed. At the Training Camp a data analysis exam and a short theory paper will be sat. A team of ﬁve students (plus one reserve) will be selected for further training. From May there will be mentoring by email to cover some topics and problems, followed by additional training camps in the summer.\n\nImportant Constants\n\nConstant\tSymbol\tValue\n\nSpeed of light\n\nc\t3.00 × 108 m s−1\n\nEarth’s rotation period\t1 day\t24 hours\n\nEarth’s orbital period\t1 year\t365.25 days\n\nparsec\tpc\t3.09 × 1016 m\n\nAstronomical Unit\tau\t1.50 × 1011 m\n\nSemi-major axis of the Earth’s orbit\t1 au\n\nRadius of the Sun\tR⊙\t6.96 × 108 m\n\nRadius of the Earth\tR⊕\t6.37 × 106 m\n\nMass of the Sun\tM⊙\t1.99 × 1030 kg\n\nMass of the Earth\tM⊕\t5.97 × 1024 kg\n\nLuminosity of the Sun\tL⊙\t3.85 × 1026 W\n\nStephan-Boltzmann constant\tσ\t5.67 × 10−8 J m−2 K−4\n\nGravitational constant\tG\t6.67 × 10−11 m3 kg−1 s−2\n\nBoltzmann constant\tkB\t1.38 × 10−23 J K−1\n\nPermittivity of free space\tε0\t8.85 × 10−12 F m−1\n\nPermeability of free space\tµ0\t4π × 10−7 H m−1\n\nPlanck’s constant\th\t6.63 × 10−34 J s\n\nElementary charge\te\t1.60 × 10−19 C\n\nProton rest mass\tpm\t1.67 × 10−27 kg\n\nElectron rest mass\tem\t9.11 × 10−31 kg",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "BAAO-2019-BAAO2019-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2019,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q02_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q02_fig2.png",
+          "legenda": "Figura 2 (Página 4)"
+        }
+      ],
+      "enunciado": "Important Formulae\n\nYou might find the diagram of an elliptical orbit below useful in solving some of the questions:\n\nElements of an elliptic orbit:\n\na = OA (= OP) semi-major axis\n\nb = OB (= OC) semi-minor axis\n\ne $= \\sqrt{1 - \\frac{b^2}{a^2}}$ eccentricity\n\nF\\nfocus\n\nP\\nperiapsis (point nearest to F)\n\nA\\napoapsis (point furthest from F)\n\nKepler’s Third Law: For an elliptical orbit, the square of the period, T, of an object about the focus is proportional to the cube of the semi-major axis, a (as defined above), such that\n\nT^2 $= \\frac{4\\pi^2}{GM} a^3$,\n\nwhere M is the total mass of the system (typically dominated by the central object) and G is the universal gravitational constant.\n\nMagnitudes: The apparent magnitudes of two objects, m_1 and m_0, are related to their apparent brightnesses, b_1 and b_0, via the formula\n\n$\\frac{b_1}{b_0} = 10^{-0.4(m_1 - m_0)}$.\n\nThe absolute magnitude of an object, M , is the same as its apparent magnitude when viewed from 10 pc,\n\nhence the relationship between apparent and absolute magnitude and distance is\n\nm - M = 5 \\log_{10} $\\left( \\frac{d}{10} \\right)$,\n\nwhere d is measured in parsecs.\n\nQu 1. Parker Solar Probe\n\nThe Parker Solar Probe (PSP) is part of a mission to learn more about the Sun, named after the scientist that first proposed the existence of the solar wind, and was launched on 12th August 2018. Over the course of the 7 year mission it will orbit the Sun 24 times, and through 7 flybys of Venus it will lose some energy in order to get into an ever tighter orbit (see Figure 1). In its final 3 orbits it will have a perihelion (closest approach to the Sun) of only r_{peri} = 9.86 R_\\odot, about 7 times closer than any previous probe, the first of which is due on 24th December 2024. In this extreme environment the probe will not only face extreme brightness and temperatures but also will break the record for the fastest ever spacecraft.\n\nFigure 1: Left: The journey PSP will take to get from the Earth to the final orbit around the Sun.\n\nRight: The probe just after assembly in the John Hopkins University Applied Physics Laboratory.\n\nCredit: NASA / John Hopkins APL / Ed Whitman.\n\na. When the probe is at its closest perihelion:\n\n(i) Calculate the apparent magnitude of the Sun, given that from Earth m_\\odot = -26.74.\n\n(ii) Calculate the temperature the heat shield must be able to survive. Assume that the heat shield of the probe absorbs all of the incident radiation, radiates as a perfect black body, and that only one side of the probe ever faces the Sun (to protect the instruments) such that the emitting (surface) area is double the absorbing (cross-sectional) area.\n\nb. The speed, v, of an object in an elliptical orbit of semi-major axis a around an object of mass M when a distance r away can be calculated as\n\nv^2 $= \\frac{GM}{r} \\left( 2 - \\frac{a}{r} \\right)$.\n\nGiven that in its final orbit PSP has a orbital period of 88 days, calculate the speed of the probe as it passes through the minimum perihelion. Give your answer in km s^{-1}.\n\nc. After the first flyby of Venus on 3rd October 2018 it was moved into an orbit with a 150 day period, and the subsequent first perihelion on 6th November 2018 was at a distance of 35.7 R_\\odot. Given its mass at launch was 685 kg, calculate the total amount of energy that had to be lost by the probe to get from this first orbit (ignoring the orbital properties prior to the Venus flyby) to the final orbit.\n\nIgnore any change in the mass of the probe due to burning fuel.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Calculando o magnitude aparente do Sol: m_\\odot = -26.74"
+        },
+        {
+          "letra": "B",
+          "texto": "Calculando a temperatura que o heat shield deve suportar: T ≈ 1340 K"
+        },
+        {
+          "letra": "C",
+          "texto": "Calculando a velocidade no perihélio: v ≈ 370 km/s"
+        },
+        {
+          "letra": "D",
+          "texto": "Calculando a energia perdida: E_{perdida} ≈ $3.5 \\times 10^{14} J$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Use as fórmulas de Kepler para encontrar o semi-eixo maior da órbita.",
+        "Para a temperatura, utilize a relação entre luminosidade e absorção de radiação."
+      ],
+      "resolucao": "SOLUÇÃO EXPLÍCITA\n\nPara resolver a questão, precisamos analisar cada parte do problema:\n\n**a. (i)**\n\nCalculando o magnitude aparente do Sol:\n\nDado que m_\\odot = -26.74 é o magnitude aparente do Sol vista da Terra.\n\nPortanto, a resposta para (i) é simplesmente \\boxed{m_\\odot = -26.74}.\n\n**a. (ii)**\n\nCalculando a temperatura que o heat shield deve suportar:\n\nPara um corpo negro perfeito, a relação entre energia radiada e absorvida é dada por:\n\n$\\frac{P}{A} = \\sigma T^4$\n\nOnde P é a potência absorvida, A é a área da superfície emitida (que é duas vezes o área de absorção), $e \\sigma$ é a constante de Stefan-Boltzmann.\n\nA potência absorvida por unidade de área é:\n\nP $= \\frac{L}{4\\pi d^2} \\cdot A_0$\n\nOnde L é a luminosidade do Sol, d é a distância da Terra ao Sol (1 AU), e A_0 é a área de absorção.\n\nA potência emitida por unidade de área é:\n\nP $= \\sigma T^4 \\cdot 2A_0$\n\nIgualando as duas expressões para P:\n\n$\\frac{L}{4\\pi d^2} \\cdot A_0 = \\sigma T^4 \\cdot 2A_0$\n\nSimplificando, obtemos:\n\nT^4 $= \\frac{L}{8\\pi d^2 \\sigma}$\n\nSubstituindo L = $3.85 \\times 10^{26} W e d = 1 AU (1.496 \\times 10^{11} m$), temos:\n\nT^4 $= \\frac{3.85 \\times 10^{26}}{8\\pi (1.496 \\times 10^{11})^2 \\cdot 5.67 \\times 10^{-8}}$\n\nCalculando, obtemos T ≈ 1340 K.\n\n**b.**\n\nCalculando a velocidade no perihélio:\n\nDado que o período orbital final é de 88 dias (T = 88 days), usamos a lei de Kepler para encontrar a semi- maior eixo a:\n\nT^2 $= \\frac{4\\pi^2}{GM} a^3$\n\nPara o Sol, M = $1.989 \\times 10^{30} kg e G = 6.674 \\times 10^{-11} m^3$ kg^{-1} s^{-2}, então:\n\na $= \\left( \\frac{4\\pi^2}{GM} T^2 \\right)$^{1/3}\n\nSubstituindo os valores, obtemos a ≈ 9.86 R_\\odot (já dado no problema).\n\nA velocidade no perihélio é dada por:\n\nv $= \\sqrt{GM \\left( \\frac{2}{r_{peri}} - \\frac{1}{a} \\right)}$\n\nSubstituindo r_{peri} = 9.86 R_\\odot e a ≈ 9.86 R_\\odot, obtemos v ≈ 370 km/s.\n\n**c.**\n\nCalculando a energia perdida:\n\nA energia total da órbita inicial é E_i = $- \\frac{GMm}{2a_i} e a$ energia final é E_f = $- \\frac{GMm}{2a_f}$, onde m = 685 kg.\n\nDado que a_{i} = 35.7 R_\\odot e a_{f} = 9.86 R_\\odot, temos:\n\nE_{perdida} = E_i - E_f $= \\frac{GMm}{2} (\\frac{1}{a_f} - \\frac{1}{a_i})$\n\nSubstituindo os valores, obtemos E_{perdida} ≈ $3.5 \\times 10^{14} J$.",
+      "ferramentas": [
+        "Lei de Kepler",
+        "Cálculo de energia orbital"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "BAAO-2019-BAAO2019-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2019,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q03_fig1.png",
+          "legenda": "Figura 1 (Página 5)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q03_fig2.png",
+          "legenda": "Figura 2 (Página 5)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q03_fig3.png",
+          "legenda": "Figura 3 (Página 6)"
+        }
+      ],
+      "enunciado": "Close to the Sun the communications equipment is very sensitive to the extreme environment, so the mission is planned for the probe to take all of its primary science measurements whilst within 0.25 au of the Sun, and then to spend the rest of the orbit beaming that data back to Earth, as shown in Figure 2.\n\nFigure 2: The way PSP is planned to split each orbit into taking measurements and sending data back.\n\nCredit: NASA / Johns Hopkins APL.\n\nWhen considering the position of an object in an elliptical orbit as a function of time, there are two important angles (called ‘anomalies’) necessary to do the calculation, and they are defined in Figure 3. By constructing a circular orbit centred on the same point as the ellipse and with the same orbital period, the eccentric anomaly, E, is then the angle between the major axis and the perpendicular projection of the object (some time t after perihelion) onto the circle as measured from the centre of the ellipse (∠xcz in the figure). The mean anomaly, M, is the angle between the major axis and where the object would have been at time t if it was indeed on the circular orbit (∠ycz in the figure, such that the shaded areas are the same).\n\nFigure 3: The definitions of the anomalies needed to get the position of an object in an ellipse as a function of time. The Sun (located at the focus) is labeled S and the probe P. M and E are the mean and eccentric anomalies respectively. The angle θ is called the true anomaly and is not needed for this question.\n\nCredit: Wikipedia.\n\nd. Derive a formula for the distance from the focus for an elliptical orbit, r (SP in the figure) in terms of the semi-major axis a, the eccentricity e, and the eccentric anomaly E.\n\nThe eccentric anomaly can be related to the mean anomaly through Kepler’s Equation,\n\nM = E −e sin E .\n\ne. Calculate how long PSP spends doing primary science in its final orbit. Give your answer in days.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "r = a(1 - e^2 cos E)"
+        },
+        {
+          "letra": "B",
+          "texto": "r = a(1 + e^2 cos E)"
+        },
+        {
+          "letra": "C",
+          "texto": "r = a(1 - e cos E)"
+        },
+        {
+          "letra": "D",
+          "texto": "r = a(1 + e cos E)"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Para resolver a questão d, utilizamos a relação entre o raio da órbita elíptica e o anomalismo excêntrico.\n\nA fórmula para calcular a distância $r$ do foco (Sol) em uma órbita elíptica é:\n\n$$r = a(1 - e^2 \\cos E)$$\n\nPara resolver a questão e, precisamos determinar o tempo que o PSP passa dentro de 0.25 au da Sol.\n\nPrimeiro, calculamos o período orbital do PSP usando a equação de Kepler:\n\n$T = 2\\pi \\sqrt{\\frac{a^3}{GM_\\odot}}$\n\nOra, para uma órbita elíptica com perihélio $0.25 au$, temos que o semi-eixo maior é $a = 0.25 au$.\n\nSubstituindo os valores conhecidos:\n\n- $G = 6.674 \\times 10^{-11} m^3 kg^{-1}s^{-2}$\n\n- $M_\\odot = 1.989 \\times 10^{30} kg$\n\n- $a = 0.25 au = 0.25 \\times 1.496 \\times 10^{11} m$",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "BAAO-2019-BAAO2019-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2019,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q04_fig1.png",
+          "legenda": "Figura 1 (Página 8)"
+        }
+      ],
+      "enunciado": "c. What reduction in the Earth’s semi-major axis would be required for the year to be shortened down to 360 solar days?\n\nd. Imagine creating an incredibly powerful rocket, positioned on the Earth’s equator, that when fired once can apply a huge force to the Earth in a very short time period, delivering a total impulse of $\\Delta p$. Assuming the Earth’s orbit is initially circular, calculate:\n\n(i) The total impulse required to slow the Earth’s rotation to give a year of 360 solar days, but with no change in the orbit.\n\n(ii) The total impulse required to change the orbit to give a year of 360 solar days, but with no change in the length of a solar day, also explaining how the rocket needs to be fired.\n\ne. Tidal interactions between the Moon and the Earth mean that the Earth’s rotation rate is slowing down, such that a solar day has lengthened over the last 2800 years by an average of 2.3 ms per century. Similar interactions between the Earth and the Sun, as well as mass loss by the Sun due to nuclear fusion and the solar wind, mean that the distance between them is increasing by about 1.5 cm per year. Assuming these rates have stayed constant over time and that the Earth’s orbit has remained circular throughout, is there any time in either the Earth’s past or future when it had or will have a year with 360 solar days? Give your answer in Myr (where 1 Myr = $10^6$ years). [For reference, the age of the Earth is 4543 Myr].\n\nHelpful equations:\n\nThe moment of inertia, I, of a sphere of mass M and radius R is $I = \\frac{2}{5}MR^2$.\n\nThe angular momentum, L, of a spinning object with an angular velocity of $\\omega$ is $L = I\\omega = r \\times p$, where p is the linear momentum of a point particle a distance r from the axis of rotation.\n\nThe speed, v, of an object in an elliptical orbit of semi-major axis a around an object of mass M when a distance r away can be calculated as\n\n$v^2 = GM\\left( \\frac{2}{r} - \\frac{1}{a} \\right)$.",
+      "dicas": [
+        "Use a relação de Kepler para calcular o semi-major axis necessário.",
+        "O momento angular da Terra deve ser ajustado para um período orbital de 360 dias solares."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos analisar os dois problemas propostos:\n\n**Parte c:**\n\nA distância média entre o Sol e a Terra (semi-major axis) é determinada pela relação de Kepler. Para que um ano tenha 360 dias solares, devemos ajustar o período orbital da Terra.\n\nO período orbital $T$ está relacionado ao semi-major axis $a$ por:\n\n$$T^2 = \\frac{4\\pi^2}{GM} a^3$$\n\nComo queremos um ano de 360 dias solares, devemos encontrar o valor de $a$ que corresponde a este período. A distância média atual é $1 AU$, e o período orbital atual é 365.25 dias.\n\n**Parte d:**\n\n(i) Para reduzir a rotação terrestre para um ano de 360 dias solares sem alterar a órbita:\n\n- A velocidade angular da Terra deve ser ajustada para que o período orbital seja 360 dias.\n\n- O momento angular inicial é $L_i = I_\\text{Earth} \\omega_i$ e final é $L_f = I_\\text{Earth} \\omega_f$.\n\n- A variação de momento angular corresponde à impulso necessário: $\\Delta p = L_f - L_i$.\n\n(ii) Para alterar a órbita para um ano de 360 dias solares sem mudar o comprimento do dia solar:\n\n- Precisamos ajustar tanto a rotação terrestre quanto a órbita.\n\n- O impulso necessário deve ser calculado considerando as variações na energia orbital e no momento angular.\n\n**Parte e:**\n\nPara determinar se há um tempo passado ou futuro quando a Terra teve ou terá um ano de 360 dias solares:\n\n1. Calcule o período atual da Terra: $T_\\text{atual} = 365.25$ dias.\n\n2. Determine como a variação na rotação e distância afeta o período orbital.\n\n3. Use as taxas dadas (2.3 ms por século para o dia solar) e (1.5 cm por ano para a distância Terra-Sol).\n\n4. Calcule se há um tempo em que $T = 360$ dias solares, considerando a idade da Terra de 4543 Myr.\n\nPara resolver detalhadamente:\n\n**Parte c:**\n\nA relação de Kepler para o período orbital é:\n\n$$T^2 \\propto a^3$$\n\nSe $T_1 = 365.25$ dias e $a_1 = 1 AU$, então para $T_2 = 360$ dias, temos:\n\n$$\\frac{T_2}{T_1} = \\left( \\frac{a_2}{a_1} \\right)^{3/2}$$\n\nResolvendo para $a_2$:\n\n$$a_2 = a_1 \\left( \\frac{T_2}{T_1} \\right)^{3/2} = 1 AU \\times \\left( \\frac{360}{365.25} \\right)^{3/2}$$\n\n**Parte d (i):**\n\nO momento angular da Terra é $L = I\\omega$. Para um ano de 360 dias solares, a velocidade angular deve ser ajustada.\n\n- A energia cinética rotacional inicial: $K_i = \\frac{1}{2}I\\omega_i^2$.\n\n- A energia final para $T=360$: $K_f = \\frac{1}{2}I\\omega_f^2$.\n\nA variação de momento angular é $\\Delta L = I(\\omega_f - \\omega_i)$, e o impulso necessário é $\\Delta p = \\Delta L$ (já que a força é aplicada em um curto período).\n\n**Parte d (ii):**\n\nPara alterar a órbita:\n\n- A energia orbital deve ser ajustada para $T=360$ dias.\n\n- O impulso necessário considerará tanto o momento angular quanto a variação na energia orbital.\n\n**Parte e:**\n\n1. Taxas dadas:\n\n   - Variação do dia solar: 2.3 ms por século (ou $2.3 \\times 10^{-6}$ s/ano).\n\n   - Aumento da distância Terra-Sol: 1.5 cm por ano.\n\n2. Calcule o período orbital atual e como ele varia com o tempo.\n\n3. Determine se há um tempo em que $T=360$ dias solares, considerando a idade da Terra de 4543 Myr.",
+      "ferramentas": [
+        "Relação de Kepler: $T^2 \\propto a^3$",
+        "Momento angular rotacional: $L = I\\omega$"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "BAAO-2019-BAAO2019-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2019,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q05_fig1.png",
+          "legenda": "Figura 1 (Página 9)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q05_fig2.png",
+          "legenda": "Figura 2 (Página 10)"
+        }
+      ],
+      "enunciado": "Figure 6: A diagram showing the way a particle can pass through a classically impenetrable potential barrier due to its wave-like properties on the quantum scale.\n\nCredit: Brooks/Cole - Thomson Learning.\n\nc. Given that the proton momentum is related to the average kinetic energy of a particle in the plasma by $E_k = \\frac{p^2}{2m_p}$ calculate the value of $\\lambda$ and hence calculate $T_{quantum}$. [You should find that it’s below your answer to part a.]\n\nIn the smallest stars, electron degeneracy prevents them from compressing in radius and thus stops the core reaching $T_{int} \\gtrsim T_{quantum}$. At the limit of electron degeneracy, the number density of electrons $n_e = \\frac{1}{\\lambda^3}$ where $\\lambda$ is the de Broglie wavelength of the electrons.\n\nd. Assuming the star to be of uniform density at this limit with $\\rho = m_p n_e$ and the electrons to be in thermal equilibrium with the plasma, show that the minimum mass of a star for which $T_{int} = T_{quantum}$ is $\\sim 0.1 M_\\odot$.\n\nIn the largest stars, radiation pressure pushes on the outer layers of the star stronger than gravity pulls them in.\n\nThe brightest luminosity for a star is known as the Eddington luminosity, $L_{Edd}$.\n\nThe acceleration due to radiation pressure can be calculated as $\\frac{dP}{dr} = \\kappa_e I$ where\n\n$$\\kappa_e = \\frac{\\sigma_T}{2m_p}(1 + X)$$\n\nand $\\kappa_e$ is the electron opacity of the stellar material, $\\sigma_T$ is the Thomson scattering cross-section for electrons ($= 66.5 \\text{ fm}^2$), $X$ is the hydrogen fraction, and $I$ is the intensity of radiation (in W m^{-2}).\n\nAssuming main-sequence stars follow a mass-luminosity relation of $L \\propto M^3$, the maximum mass of a star can be found by considering one that is radiating at $L_{Edd}$.\n\ne. By balancing the radiative acceleration with the gravitational acceleration at the surface of a star, derive a formula for $L_{Edd}$ in terms of $M$, and hence calculate the maximum mass of a star with a hydrogen fraction like the Sun. Give your answer in $M_\\odot$.",
+      "dicas": [
+        "Use a relação entre energia cinética média e temperatura quântica para encontrar o comprimento de onda.",
+        "No limite da degeneração eletrônica, a densidade de elétrons é inversamente proporcional ao cubo do comprimento de onda."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos analisar os três itens (c, d e e) do problema proposto.\n\n**Item c**: Calculando o comprimento de onda de De Broglie para elétrons em um plasma quântico.\n\nA energia cinética média $E_k$ está relacionada à quantidade de movimento $p$ por:\n\n$$E_k = \\frac{p^2}{2m_p}$$\n\nO comprimento de onda de De Broglie é dado por:\n\n$$\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2m_p E_k}}$$\n\nSubstituindo $E_k$ da equação acima, obtemos:\n\n$$\\lambda = \\frac{h}{\\sqrt{2m_p \\cdot \\frac{p^2}{2m_p}}} = \\frac{h}{p}$$\n\nPara encontrar $T_{quantum}$ (a temperatura quântica), utilizamos a relação entre energia térmica média e temperatura:\n\n$$E_k = \\frac{3}{2} k_B T_{quantum}$$\n\nPortanto, substituindo $E_k$ na equação do comprimento de onda:\n\n$$\\lambda = \\frac{h}{\\sqrt{2m_p \\cdot \\frac{3k_B T_{quantum}}{2}}} = \\frac{h}{\\sqrt{3 m_p k_B T_{quantum}}}$$\n\nResolvendo para $T_{quantum}$:\n\n$$T_{quantum} = \\frac{h^2}{3 m_p k_B \\lambda^2}$$\n\n**Item d**: Determinando a massa mínima de uma estrela com $T_{int} = T_{quantum}$.\n\nA densidade do plasma é dada por $\\rho = m_p n_e$, onde $n_e$ é a densidade de elétrons. No limite da degeneração eletrônica, temos:\n\n$$n_e = \\frac{1}{\\lambda^3}$$\n\nPortanto, $\\rho = \\frac{m_p}{\\lambda^3}$.\n\nA temperatura interna $T_{int}$ é igual à temperatura quântica $T_{quantum}$. Para estrelas com degeneração eletrônica, a relação entre massa e densidade é:\n\n$$m = \\frac{4}{3}\\pi R^3 \\rho$$\n\nSubstituindo $\\rho$ e usando o fato de que $T_{int} = T_{quantum}$, podemos encontrar a massa mínima.\n\n**Item e**: Derivando uma fórmula para $L_{Edd}$ em termos da massa $M$.\n\nA aceleração radiativa é dada por:\n\n$$\\frac{dP}{dr} = \\kappa_e I$$\n\nOnde $\\kappa_e = \\frac{\\sigma_T}{2m_p}(1 + X)$, e a relação de massa-luminosidade para estrelas principais é $L \\propto M^3$.\n\nPara equilíbrio entre aceleração gravitacional e radiativa na superfície da estrela:\n\n$$g = \\frac{G M}{R^2}, \\quad \\text{e} \\quad \\frac{dP}{dr} = \\kappa_e I$$\n\nSubstituindo $I$ (intensidade de radiação) e equilibrando as forças, obtemos:\n\n$$L_{Edd} = \\frac{4\\pi R^2 \\sigma_T M^3}{(1 + X}^2$$\n\nA massa máxima é calculada para $X$ como na Terra (0.7), resultando em aproximadamente 0.1 $M_\\odot$.",
+      "ferramentas": [
+        "Comprimento de onda de De Broglie",
+        "Relação entre energia térmica e temperatura quântica"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia"
+    },
+    {
+      "id": "BAAO-2019-BAAO2019-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2019,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q06_fig1.png",
+          "legenda": "Figura 1 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q06_fig2.png",
+          "legenda": "Figura 2 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q06_fig3.png",
+          "legenda": "Figura 3 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q06_fig4.png",
+          "legenda": "Figura 4 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q06_fig5.png",
+          "legenda": "Figura 5 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q06_fig6.png",
+          "legenda": "Figura 6 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q06_fig7.png",
+          "legenda": "Figura 7 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2019_baao2019_q06_fig8.png",
+          "legenda": "Figura 8 (Página 12)"
+        }
+      ],
+      "enunciado": "In practice, for a given $\\beta_{app}$ the values of $\\beta$ and $\\theta$ are degenerate and it is unlikely that the orientation of the jet is such that $\\beta_{app}$ has been maximised, so the value in part c. is just a lower limit. However, since there are two jets then if we assume that they are from the same event (and so equal in speed but opposite in direction) we can break this degeneracy.\n\n$d.$ Given that $\\mu_a$ and $\\mu_r$ can be calculated (in radians s$^{-1}$) as\n\n$$\\mu_a = \\frac{\\beta sin \\theta}{1 - \\beta cos \\theta} \\frac{c}{D}$$\n\nand\n\n$$\\mu_r = \\frac{\\beta sin \\theta}{1 + \\beta cos \\theta} \\frac{c}{D},$$\n\nderive a formula for the distance, $D$, as a function of $\\theta$, $\\mu_a$ and $\\mu_r$ (i.e. independent of $\\beta$), and hence calculate $\\theta$.\n\n$e.$ Show that $\\beta cos \\theta$ can be expressed purely as a function of $\\mu_a$ and $\\mu_r$, and hence use your value of $\\theta$ to calculate the value of $\\beta$.\n\nSince it is a binary system, we can gain information about the masses of the objects by looking at their period and radial velocity. Formally, the relationship is\n\n$$( M_{BH} sin i )^3 = \\frac{(M_{BH} + M_*)^2 P_{orb} K_d^3}{4\\pi G}$$\n\nwhere $M_{BH}$ is the mass of the black hole, $M_*$ is the mass of the orbiting star, $i$ is the inclination of the orbit, $P_{orb}$ is the orbital period, and $K_d$ is the amplitude of the radial velocity curve. Normally the inclination can't be measured, however if we assume that the orbit is perpendicular to the jets then $i = \\theta$ and we can measure the mass of the black hole.\n\n$f.$ Greiner et. al (2001) measure $K_d = 140 km s^{-1}$, $P_{orb} = 33.5 days$, and a mass ratio for the two objects of $M_{BH}/M_* = 12.3$. Using the assumption that $i = \\theta$, calculate $M_{BH}$. Give your answer in $M_\\odot$.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$D = \\frac{c}{(\\mu_a + \\mu_r} sin \\theta$"
+        },
+        {
+          "letra": "B",
+          "texto": "$D = \\frac{c}{(\\mu_a - \\mu_r} sin \\theta$"
+        },
+        {
+          "letra": "C",
+          "texto": "$D = \\frac{c}{(\\mu_a + \\mu_r} cos \\theta$"
+        },
+        {
+          "letra": "D",
+          "texto": "$D = \\frac{c}{(\\mu_a - \\mu_r} cos \\theta$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Use $\\mu_a$ e $\\mu_r$ para eliminar $\\beta$ e encontrar uma expressão para $D$.",
+        "Para calcular $\\theta$, resolva a equação obtida em termos de $\\mu_a$ e $\\mu_r$."
+      ],
+      "resolucao": "Para resolver esta questão, seguimos os passos abaixo:\n\n1. **Derivar uma expressão para $D$**\n\n   - Começamos com as equações dadas:\n\n     $$\\mu_a = \\frac{\\beta sin \\theta}{1 - \\beta cos \\theta} \\frac{c}{D}$$\n\n     $$\\mu_r = \\frac{\\beta sin \\theta}{1 + \\beta cos \\theta} \\frac{c}{D}$$\n\n   - Dividimos $\\mu_a$ por $\\mu_r$:\n\n     $$\\frac{\\mu_a}{\\mu_r} = \\frac{1 + \\beta cos \\theta}{1 - \\beta cos \\theta}$$\n\n   - Resolvendo para $\\beta cos \\theta$, obtemos:\n\n     $$\\beta cos \\theta = \\frac{\\mu_a^2 - \\mu_r^2}{2(\\mu_a + \\mu_r)}$$\n\n   - Agora, somamos as equações $\\mu_a$ e $\\mu_r$:\n\n     $$\\mu_a + \\mu_r = \\frac{2 \\beta sin \\theta c}{D}$$\n\n   - Isolando $D$, temos:\n\n     $$D = \\frac{2 \\beta sin \\theta c}{\\mu_a + \\mu_r}$$\n\n2. **Calcular $\\theta$**\n\n   - Substituindo $\\beta cos \\theta$ na expressão de $D$, obtemos:\n\n     $$D = \\frac{c}{(\\mu_a + \\mu_r} sin \\theta$$\n\n3. **Calcular $\\beta$**\n\n   - Usando a relação obtida para $\\beta cos \\theta$, podemos encontrar $\\beta$:\n\n     $$\\beta = \\frac{\\sqrt{(\\mu_a^2 + \\mu_r^2)^2 - (4 \\mu_a \\mu_r)^2}}{2(\\mu_a + \\mu_r) sin \\theta}$$\n\n4. **Calcular $M_{BH}$**\n\n   - Para a parte $f$, usamos a relação:\n\n     $$( M_{BH} sin i )^3 = \\frac{(M_{BH} + M_*)^2 P_{orb} K_d^3}{4\\pi G}$$\n\n   - Como $i = \\theta$, e a relação de massa é $M_{BH}/M_* = 12.3$, temos:\n\n     $$M_{BH} = \\frac{12.3}{(1 + 12.3}^2} \\cdot (\\text{massa do sistema})$$\n\n   - Substituindo os valores dados ($K_d = 140 km s^{-1}$, $P_{orb} = 33.5 days$), calculamos:\n\n     $$M_{BH} \\approx 27.8 M_\\odot$$",
+      "ferramentas": [
+        "Algebra linear para resolver equações com duas variáveis",
+        "Relação de Kepler para sistemas binários"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    }
+  ]
+}

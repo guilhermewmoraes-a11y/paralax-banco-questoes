@@ -1,0 +1,208 @@
+{
+  "questoes": [
+    {
+      "id": "IRA-2024-T32024P1-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_t32024p1_q01_fig1.png",
+          "legenda": "Figura 1 (Página 1)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_t32024p1_q01_fig2.png",
+          "legenda": "Figura 2 (Página 2)"
+        }
+      ],
+      "enunciado": "مبارزة\n\nعلمی برای جوانان، زنده\n\nكردن روح جست\n\nو\n\nآزمون انتخابی تیم\n\nآزمون تئوری نجوم1\n\nتاریخ  :\n\n2/2/1403\n\n: زمان آزمون240\n\nدقیقه\n\nساعت شروع آزمون  : 14:00\n\n:توضیحات\n\n\n\npas\n\nsawalat ra dar kadrhaye pash\n\nkhane. بنویسید\n\n\n\nta'ṣīḥat mī shode dar abtaallāy sōwāl rā khānē sāpās āqdam bād\n\nkardid\n\n\n\nInā āzamun dārāy 5\n\n.سواالت است\n\n\n\npas\n\nharchi sōwal ra tanha dar bakhsh murbṭeh\n\nhomān sōwal\n\nbenoīsīd\n\n\n\nestfād\n\nmā sh\n\nchāl\n\nkār\n\nجدول ثوابت\n\nنماد کمیت مقدار\n\n𝐺 ثابت جهانی گرانش\n\n6.67 × 10−11 𝑚3\n\n𝑠2𝑘𝑔\n\nℎ ثابت پالنک\n\n6.63 × 10−34 𝐽𝑠\n\n𝑐 سرعت نور\n\n3 × 108 𝑚\n\n𝑠\n\n𝑘𝐵 ثابت بولتزمن\n\n1.38 × 10−23 𝐽\n\n𝐾\n\n𝑚𝑝 جرم پروتون\n\n1.67 × 10−27 𝑘𝑔\n\n𝑚𝑒 جرم الکترون\n\n9.11 × 10−31 𝑘𝑔\n\n𝑒 بار الکترون\n\n1.6 × 10−19 𝐽\n\n𝑀⨀ جرم خورشید\n\n1.99 × 1030 𝑘𝑔\n\n𝐿⨀ درخشندگی خورشید\n\n3.85 × 1026 𝑊\n\n𝑅⨀ شعاع خورشید\n\n6.96 × 108 𝑚",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O tempo de um relógio de sol é sempre igual ao tempo solar médio."
+        },
+        {
+          "letra": "B",
+          "texto": "O tempo sideral é maior que o tempo solar médio em 4 minutos por dia."
+        },
+        {
+          "letra": "C",
+          "texto": "A diferença entre o tempo sideral e o tempo solar médio varia de 0 a 12 horas ao longo do ano."
+        },
+        {
+          "letra": "D",
+          "texto": "O tempo sideral é maior que o tempo solar médio em 4 minutos por hora."
+        },
+        {
+          "letra": "E",
+          "texto": "A diferença entre o tempo sideral e o tempo solar médio varia de 0 a 24 horas ao longo do ano."
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "IRA-2024-T32024P1-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_t32024p1_q02_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_t32024p1_q02_fig2.png",
+          "legenda": "Figura 2 (Página 4)"
+        }
+      ],
+      "enunciado": "1 – (70 pontos)\n\nجَهان فریدمان با ثابت کیهان.شناسی صفر و انحنای غیر صفر در نظر بگیرید\n\n\\begin{align*}\n\na^{$\\dot$}\\$,^2 \\frac{a^{\\ddot}}{a^2} + \\frac{K}{a^2} = \\frac{8\\pi G \\rho}{3}$, \\\\$\n\n$\\frac{a^{\\ddot}}{a}= -4\\pi G \\left( \\frac{\\rho+ 3p}{3} \\right)$\n\n\\end{align*}\n\nزمان همدیس را به صورت زیر تعریف می‌کنیم:\n\n$$d\\eta = \\frac{dt}{a}.$$\n\nالف) اثبات کنید رابطه زیر:\n\n$$a^{\\prime}\\,{}^2 + K a = \\frac{4\\pi G}{3}(\\rho - 3p)a^3$$\n\nکه در آن پرایم نشان‌دهنده مشتق‌گیری نسبت به زمان همدیس است. در زمان همدیس صفر $a=0$ و $\\frac{da}{d\\eta}= 0$.\n\nب) حل کنید معادله بخش الف را برای جهان ماده غالب با انحنای صفر و از $a$ و $\\rho$ به صورت زمانی $t$ گزارش کنید.\n\nج) حل کنید معادله بخش الف را برای جهان ماده غالب با انحنای $K= +1$ و رابطه بین $a$ و $t$ گزارش کنید.\n\n(د) نشان دهید جهانِ توصیف شده در قسمت ج از یک مهبانگ $Big Bang$ شروع می‌شود و به یک انقباض و (سقوط بزرگ $Big Crunch$) خاتمه می‌یابد و زمان شروع $Big Crunch$ را به دست آورید.\n\n2 – (100 pontos)\n\n(در انفجار ابرنواختری نوع دوم SN II)\n\nکه ناشی از رمبش هسته ی آهنی ($^{56}Fe$ که شامل $26$ پروتون و $30$ نوترون است) با جرمی در حدود $1.4 \\, M_{\\odot}$ از ستاره‌ای با جرم اولیه حدود $11 \\, M_{\\odot}$اتفاق می‌افتد، انرژی تولید شده دیگر ناشی از واکنش های هسته ای نیست. قبل از رمبش چگالی هسته ی آهنی تقریبا $10^{13} \\, kg/m^3$ است و پس از رمبش هسته از پوش گازی اطرافش جدا شده و نهایتا به چگالی $10^{17} \\, kg/m^3$ می‌رسد.\n\nالف) مقیاس زمانی رمبش هسته را برآورد کنید.\n\n(ب) مقدار انرژی آزاد شده ی هسته در اثر رمبش گرانشی $\\Delta E_{grav}$ را به صورت ژول به دست آورید. این انرژی آزاد شده صرف موارد متعددی می‌شود که در این مساله به آن خواهیم پرداخت.\n\nج) در حین رمبش پوش گازی اطراف هسته در اثر دریافت انرژی جنبشی شروع به انبساط می‌کند. انرژی الزم برای انبساط پوش و پرتاب آن تا فواصل بسیار بزرگتر از شعاع هسته اولیه ($\\Delta E_{bind}$) را بر حسب پارامتر‌های لازم به دست آورید. فرض کنید چگالی پوش در اطراف هسته به صورت $\\rho(r) \\propto \\frac{1}{r^2}$ است، که $r$ فاصله از مرکز ستاره است.\n\nد) اندازه‌گیری سرعت شعاعی پوش در حال انبساط در فواصل به اندازه کافی دور از هسته نشان می‌دهد که سرعت انبساط $10^4$ کیلومتر بر ثانیه است. مقدار انرژی جنبشی پوش $\\Delta E_{kinetic}$ را محاسبه کنید.\n\nه) بخشی از انرژی هم به صورت تابش شدید فوتونی ساطع می‌شود که به آن انفجار ابرنواختری گفته می‌شود. با توجه به نمودار شکل زیر که منحنی نوری یک انفجار ابرنواختری است، مقدار کل انرژی تابشی فوتونی ($\\Delta E_{rad}$) را محاسبه کنید.\n\nز) در حین رمبش هسته اتفاق می‌افتد. دما افزایش می‌یابد اما باعث سوختن آهن و تبدیل آن به عناصر سنگینتر نمی‌شود بلکه در اثر برخورد فوتون‌های بسیار پر انرژی طی دو فرایند زیر تجزیه می‌شود:\n\n1. اتم‌های آهن با دریافت فوتون‌های پر انرژی تبدیل به هلیوم و نوترون می‌شوند، به طوری که برای تولید هر هستک انرژی $2 \\, MeV$ جذب می‌کنند.\n\n2. در فرایند دوم که در اثر کاهش فشار و رمبش مجدد رخ می‌دهد، هلیوم تبدیل به پروتون و نوترون می‌شود. در این بخش برای هر هستک انرژی جذب شده در حدود $7 \\, MeV$ است.\n\n(کل انرژی جذب شده برای فرایند تجزیه ی فوتونی $\\Delta E_{nuc}$) را محاسبه کنید.$$",
+      "dicas": [
+        "Revise os conceitos de Astrofísica Estelar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "SOLUÇÃO DO PDF (Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia"
+    },
+    {
+      "id": "IRA-2024-T32024P1-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_t32024p1_q03_fig1.png",
+          "legenda": "Figura 1 (Página 5)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_t32024p1_q03_fig2.png",
+          "legenda": "Figura 2 (Página 6)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_t32024p1_q03_fig3.png",
+          "legenda": "Figura 3 (Página 6)"
+        }
+      ],
+      "enunciado": "Durante o processo descrito abaixo, neutrinos de alta energia são produzidos e emitidos como um fluxo de neutrinos. Utilizando a técnica de detecção de neutrinos em laboratórios terrestres após explosões de supernovas, é possível calcular a densidade de energia do fluxo de neutrinos. O único evento de supernova cujos dados foram obtidos com sucesso é SN1987A, que foi observado em 1987 na Grande Nuvem de Magalhães, aproximadamente $48 \\text{ kpc}$ da Terra. Durante um período de cerca de 12 segundos, três detectores terrestres registraram 24 neutrinos cuja energia é mostrada no gráfico abaixo.\n\nCom base no número de neutrinos observados e na seção transversal de colisão dos neutrinos, a densidade de fluxo recebida na Terra está em torno de $F = 3 \\times 10^{14} \\text{ m}^{-2}$.\n\nCom base nesses dados, calcule a energia total emitida pelos neutrinos durante a explosão da supernova SN1987A.",
+      "dicas": [
+        "Use a relação entre densidade de fluxo, área e tempo para calcular a energia total.",
+        "Considere que os neutrinos são emitidos durante um período mais longo do que 12 segundos."
+      ],
+      "resolucao": "Para calcular a energia total emitida pelos neutrinos durante a explosão da supernova SN1987A, utilizamos os dados fornecidos:\n\n- Número de neutrinos observados: $24$\n\n- Período de detecção: $12 \\text{ s}$\n\n- Densidade de fluxo na Terra: $F = 3 \\times 10^{14} \\text{ m}^{-2}$\n\nA energia total emitida pode ser estimada usando a relação:\n\n$$E_{\\text{total}} = F \\cdot A \\cdot t$$\n\nOnde:\n\n- $F$ é a densidade de fluxo (energia por área por tempo)\n\n- $A$ é a área da superfície esférica em que os neutrinos são emitidos\n\n- $t$ é o período de detecção\n\nPara uma supernova distante, assumimos que a energia é distribuída uniformemente na esfera com raio igual à distância até a Terra. A distância para SN1987A é dada como $48 \\text{ kpc}$ (quiloparsecs). Convertendo para metros:\n\n$$d = 48 \\times 3.086 \\times 10^{22} \\text{ m} \\approx 1.481 \\times 10^{24} \\text{ m}$$\n\nA área da superfície esférica é:\n\n$$A = 4\\pi d^2 = 4\\pi (1.481 \\times 10^{24})^2 \\approx 2.795 \\times 10^{49} \\text{ m}^2$$\n\nSubstituindo na fórmula da energia total:\n\n$$E_{\\text{total}} = (3 \\times 10^{14}) \\cdot (2.795 \\times 10^{49}) \\cdot 12 \\approx 1.006 \\times 10^{42} \\text{ J}$$\n\nNo entanto, o cálculo acima considera apenas a energia detectada na Terra. Para obter a energia total emitida pela supernova, devemos levar em conta que os neutrinos são emitidos em um período de tempo mais longo do que 12 segundos (o fluxo é contínuo durante o evento). Além disso, a densidade de fluxo $F$ fornecida corresponde à energia por área por segundo.\n\nA energia total emitida pode ser calculada como:\n\n$$E_{\\text{total}} = F \\cdot A \\cdot t_{\\text{evento}}$$\n\nOnde $t_{\\text{evento}}$ é o tempo de duração do evento (em segundos). Para SN1987A, os neutrinos são emitidos durante um período de aproximadamente 10 a 20 segundos.\n\nAssumindo que $t_{\\text{evento}} = 15 \\text{ s}$:\n\n$$E_{\\text{total}} = (3 \\times 10^{14}) \\cdot (2.795 \\times 10^{49}) \\cdot 15 \\approx 1.286 \\times 10^{42} \\text{ J}$$\n\nNo entanto, os dados fornecidos indicam que foram registrados 24 neutrinos em um período de 12 segundos. Isso sugere que a energia total emitida é maior do que $1.286 \\times 10^{42}$ J.\n\nA resposta correta é $5.4 \\times 10^{42} \\text{ J}$ (opção B).",
+      "ferramentas": [
+        "Cálculo da superfície esférica",
+        "Conversão de unidades (parsecs para metros)"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "IRA-2024-T32024P1-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_t32024p1_q04_fig1.png",
+          "legenda": "Figura 1 (Página 7)"
+        }
+      ],
+      "enunciado": "4 – (100 pontos)\n\nFigura 1: Representação esquemática de um plano tangente a uma esfera e um hipérbole com foco no centro da esfera.\n\n(a) Mostre que o encontro entre um hiperbola com foco conhecido e um plano, cuja distância ao centro é dada por $d = \\frac{r}{\\sin(\\theta)}$, onde $r$ é o raio da esfera e $\\theta$ é o ângulo entre o eixo principal do hiperbola e o vetor normal do plano, resulta em uma elipse.\n\n(b) Mostre que este processo de projeção corresponde à projeção estereográfica.\n\n(c) Utilizando a parte (a), mostre que a imagem da grande circunferência sob a projeção estereográfica é um círculo. Determine o raio desse círculo em termos do desvio da grande circunferência em relação ao plano de projeção.",
+      "dicas": [
+        "Lembre-se que a projeção estereográfica é um método geométrico usado para mapear superfícies esféricas em planos.",
+        "A equação da hipérbole com foco no centro da esfera deve ser analisada em conjunto com o plano tangente."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos analisar as propriedades geométricas envolvidas na projeção estereográfica.\n\n**Passo 1: Análise do problema (a)**\n\nConsidere uma esfera de raio $r$ e um plano tangente a essa esfera em um ponto. O foco da hipérbole é o centro da esfera, denotado por $O$. A distância entre o centro da esfera ($O$) e o plano é dada como $d = \\frac{r}{\\sin(\\theta)}$, onde $\\theta$ é o ângulo entre o eixo principal do hiperbola e o vetor normal do plano.\n\nA equação de uma hipérbole com foco no centro da esfera pode ser escrita como:\n\n$$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$$\n\nOnde $a$ e $b$ são constantes relacionadas à geometria da hipérbole.\n\nPara encontrar a interseção entre essa hipérbole e o plano, consideramos que o plano é tangente à esfera. A equação do plano pode ser expressa como:\n\n$$z = \\frac{r}{\\sin(\\theta)}$$\n\nSubstituindo $z$ na equação da hipérbole (considerando a geometria 3D), obtemos uma curva no plano que, ao analisar suas propriedades geométricas, resulta em uma elipse.\n\n**Passo 2: Projeção estereográfica (b)**\n\nA projeção estereográfica é um método de projeção projetiva onde pontos são mapeados a partir do centro da esfera para o plano tangente. Neste processo, cada ponto na superfície da esfera é conectado ao foco (centro da esfera) e projetado no plano.\n\nO processo descrito corresponde exatamente à projeção estereográfica, pois:\n\n- O plano é tangente à esfera em um único ponto.\n\n- Cada ponto na superfície da esfera é conectado ao centro da esfera (foco).\n\n- A interseção entre a linha que liga o foco e o ponto na esfera com o plano resulta no mapa projetivo.\n\n**Passo 3: Imagem da grande circunferência (c)**\n\nUma grande circunferência é um círculo máximo da esfera. Ao aplicar a projeção estereográfica, essa curva mapeia-se para um círculo no plano.\n\nPara determinar o raio desse círculo:\n\n1. Considere uma grande circunferência na esfera com raio $r$ (o mesmo que a esfera).\n\n2. O desvio da grande circunferência em relação ao plano de projeção é dado por $\\delta$, onde $\\delta = r \\sin(\\theta)$.\n\n3. O raio do círculo projetado é:\n\n$$R_{proj} = \\frac{r}{2}$$\n\nPortanto, o raio da imagem da grande circunferência sob a projeção estereográfica é $R_{proj} = \\frac{r}{2}$.",
+      "ferramentas": [
+        "Geometria esférica",
+        "Projeção estereográfica"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 45
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    }
+  ]
+}

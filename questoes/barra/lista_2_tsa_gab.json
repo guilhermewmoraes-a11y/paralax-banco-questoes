@@ -1,0 +1,164 @@
+{
+  "questoes": [
+    {
+      "id": "TSA-2026-LISTA2TS-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. Equação do Tempo (Seletivas 2024 - Adaptada) A equação do tempo é definida como a diferença entre o tempo solar verdadeiro e o tempo solar médio (que transcorre em ritmo constante, sem considerar fuso-horário ou horário de verão). Para pequenas excentricidades e inclinações orbitais, ela pode ser escrita como a soma de duas componentes:\n\nE.T. = $2e \\cdot \\sin(k_1) + \\tan^2(\\varepsilon/2) \\cdot \\sin(k_2) \\cdot (M + \\lambda_P)$\n\nEm que e é a excentricidade, $\\varepsilon$ a inclinação orbital, M a anomalia média e $\\lambda_P$ a longitude eclíptica do periastro.\n\nDetermine as constantes $k_1$ e $k_2$. Justifique sua resposta.",
+      "dicas": [
+        "Lembre-se que a equação do tempo é uma função periódica que descreve variações no tempo solar verdadeiro em relação ao tempo solar médio.",
+        "Para identificar os períodos das componentes, observe quantos pontos de ventre (máximos e mínimos) existem na curva."
+      ],
+      "resolucao": "Solução:\n\nA E.T. apresenta um ventre quando a velocidade do Sol verdadeiro é igual à velocidade do Sol fictício.\n\nPara uma órbita elíptica, a única simetria é em relação à linha das apsides. Sendo assim, existem dois pontos de ventre.\n\n![Figura 1 (Página 5)](/questoes/imagens/astronomia/barra/tsa_2026_lista2ts_q02_fig1.png)\n\nPara ter dois ventres, o período deve ser igual ao ano todo:\n\n![Figura 2 (Página 5)](/questoes/imagens/astronomia/barra/tsa_2026_lista2ts_q02_fig2.png)\n\n$$\\text{Período} = 1 \\text{ ano}$$\n\nJá considerando a obliquidade da Eclíptica, existem duas simetrias, uma em relação à linha dos Solstícios, a outra, dos Equinócios. Por conta disso, há quatro pontos de ventre.\n\nPara ter quatro ventres, o período deve ser igual à metade do ano:\n\n![Figura 4 (Página 6)](/questoes/imagens/astronomia/barra/tsa_2026_lista2ts_q02_fig4.png)\n\n$$\\text{Período} = \\frac{1}{2} \\text{ ano}$$\n\nSendo assim, encontramos: $k_1 = 1$ (senoide com período de um ano), e $k_2 = 2$ (senoide com período de meio ano).\n\n![Figura 3 (Página 6)](/questoes/imagens/astronomia/barra/tsa_2026_lista2ts_q02_fig3.png)\n\n![Figura 5 (Página 6)](/questoes/imagens/astronomia/barra/tsa_2026_lista2ts_q02_fig5.png)\n\n![Figura 6 (Página 9)](/questoes/imagens/astronomia/barra/tsa_2026_lista2ts_q02_fig6.png)\n\n![Figura 7 (Página 11)](/questoes/imagens/astronomia/barra/tsa_2026_lista2ts_q02_fig7.png)",
+      "ferramentas": [
+        "Análise de funções periódicas",
+        "Conceito de simetria em órbitas elípticas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Etapa 1",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Etapa 2",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Etapa 3",
+          "peso": 45
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TSA-2026-LISTA2TS-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. Analema (Barra 2025) A seguir, está representada a imagem do analema do Sol, sobreposta durante um ano em determinada cidade. A partir da figura e de seus conhecimentos, indique cada alternativa como verdadeira (V) ou falsa (F), justificando brevemente suas respostas:\n\n![Legenda](/questoes/imagens/astronomia/barra/tsa_2026_lista2ts_q04_fig1.png)\n\nFigura 1: Representação do analema. Retirado do Acervo Wikipedia.\n\n**(a)** (5 pontos) A imagem foi tirada com a câmera apontada, aproximadamente, para o ponto cardeal leste.\n\n**(b)** (5 pontos) A linha menor, à direita, aponta para a posição do Sol no solstício de junho.\n\n**(c)** (5 pontos) O analema é resultado de dois fatores: a obliquidade da eclíptica e a precessão dos equinócios.\n\n**(d)** (5 pontos) O nó do analema (o encontro das \"barrigas\" maior e menor) ocorre durante os equinócios de outono e inverno.\n\n**(e)** (5 pontos) A linha sólida que cruza o analema é paralela à eclíptica.\n\n**(f)** (5 pontos) Se a obliquidade da eclíptica fosse nula, o analema seria colinear e contido no Equador.",
+      "dicas": [
+        "O analema é um fenômeno astronômico que representa a trajetória do Sol ao longo de um ano em uma imagem fixa.",
+        "A obliquidade da eclíptica influencia a variação da declinação solar durante o ano."
+      ],
+      "resolucao": "Solução:\n\n(a) V - A \"barriga\" menor do analema do Sol está inteiramente no hemisfério celeste norte, o que ocasiona o ponto cardeal norte estar à esquerda da imagem, enquanto que o ponto cardeal sul estará a direita. Dessa forma, a imagem está voltada para o ponto que está no meio deles, o ponto cardeal leste.\n\n(b) F - O ponto mais afastado da \"barriga\" maior ocorre durante o solstício de dezembro.\n\n(c) F - O analema é resultado da obliquidade da eclíptica, da excentricidade da órbita terrestre e da inclinação da linha das apsides, mas independe, em primeira aproximação, da precessão dos equinócios, uma vez que a oscilação dos Polos não acumula efeito significativo no decorrer de um ano.\n\n(d) F - Os equinócios ocorrem na mediatriz do segmento de reta que liga os pontos mais afastados das \"barrigas\" menor e maior do analema. Não ocorrendo, no ponto de encontro delas.\n\n(e) F - A linha sólida central é um meridiano.\n\n(f) V - Se a obliquidade da eclíptica fosse nula, então a declinação do Sol seria sempre zero, ou seja, as posições que ele ocupa estariam sempre no Equador, portanto colineares.",
+      "ferramentas": [
+        "Analema",
+        "Ecliptica"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TSA-2026-LISTA2TS-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. Paralaxe (Barra 2025) A primeira medição de uma paralaxe estelar ocorreu no início do século XIX por Friedrich Wilhelm Bessel. O astrônomo mediu a paralaxe da binária 61 Cyg, a uma distância de 11,3 anos luz da Terra. Estime (i) a paralaxe de 61 Cyg (em segundos de arco), e (ii) o diâmetro mínimo (em cm) de um telescópio capaz de resolver a máxima distância angular entre duas posições aparentes da estrela, em relação ao céu de fundo. Desconsidere efeitos atmosféricos e considere o comprimento de onda da luz visível centrado em 500 nm.",
+      "dicas": [
+        "Lembre-se que a paralaxe estelar está relacionada à distância da Terra até a estrela (em anos-luz).",
+        "Use a fórmula para resolução angular: $D = \\frac{\\lambda}{\\theta}$, onde $\\lambda$ é o comprimento de onda e $\\theta$ é a paralaxe."
+      ],
+      "resolucao": "Solução:\n\n\\nA paralaxe indica um desvio angular na posição aparente de um corpo, causado pela mudança na posição relativa entre observador e objeto. A paralaxe estelar é causada pelo movimento da Terra ao redor do Sol. A paralaxe de 61 Cyg pode ser calculada como:\n\n$\\frac{1 \\text{ u.a.}}{1,5 \\times 10^{11} \\text{ m/u.a.}} = 2,8 \\times 10^{-6} \\text{ rad}$, o que necessita de um diâmetro mínimo dado por:\n\n$D = \\frac{\\lambda}{\\theta} = \\frac{500 \\times 10^{-9} \\text{ m}}{2,8 \\times 10^{-6} \\text{ rad}} = 178.571 \\text{ mm} = 178,571 \\text{ cm}$\n\n\\nPortanto, a paralaxe de 61 Cyg é $2,8 \\times 10^{-6} \\text{ arcsec}$ e o diâmetro mínimo do telescópio é aproximadamente $179 \\text{ cm}$.",
+      "ferramentas": [
+        "Conversão de unidades (anos-luz para metros)",
+        "Fórmula da resolução angular"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TSA-2026-LISTA2TS-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6. De Olho no Sombreiro (Barra 2025) Larissa acaba de adquirir seu mais novo telescópio, um dobs\n\noniano f/4 de 200 mm de diâmetro, equipado com uma ocular de distância focal 10 mm.\n\n(a) (15 pontos) Larissa tenta apontar para M104 ($\\delta = 11^\\circ37'12.3''$; $\\alpha = 12h39m59,4s$), mas inicialmente observa apenas uma região escura.\n\nEventualmente, sem mover o telescópio,\n\na galáxia começa a aparecer, até atravessar o campo de visão (passando pelo seu centro)\n\ne desaparecer.\n\nO tamanho angular de M104 é de $8.7^\\circ$, e o tempo decorrido ($\\Delta t$) desde que M104 começa a aparecer até o último momento em que alguma parte dela é visível foi $3 \\text{ min } 13 \\text{ s}$. Determine o campo de visão utilizado.\n\n(b) (5 pontos) Larissa começa a se arrepender de suas escolhas quando percebe que 3 minutos é pouco tempo para uma observação. Dê um exemplo de montagem que ela poderia ter preferido a fim de manter o campo visual, mas sem sofrer com esse problema. Seja específico em seu exemplo, ao invés de recorrer a uma classificação geral.",
+      "dicas": [
+        "Revise os conceitos de Carta Celeste & Observação.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n(a) Primeiramente, vamos calcular a velocidade angular da galáxia com relação ao eixo polar. Para isso, precisamos utilizar o dia sideral, pois depende da rotação da Terra em termos absolutos, não em relação ao Sol (dia solar):\n\n$$\\omega_{\\text{polar}} = \\frac{2\\pi}{24 \\text{ h}}$$\n\nEssa é a velocidade angular em relação ao polo, mas perceba que não necessariamente é a velocidade angular em relação ao observador. Por exemplo, uma estrela muito próxima do polo, por percorrer uma trajetória pequena, praticamente não terá movimento angular para um observador, enquanto uma estrela equatorial terá um deslocamento expressivo, pois percorre uma trajetória maior.\n\nPara pequenos ângulos, podemos escrever:\n\n$$\\theta_{\\text{obs}} = \\theta_{\\text{polar}} \\cos pδq$$\n\nnecessário considerar que a galáxia percorreu seu tamanho angular até ficar inteiramente visível, depois o campo de visível, até desaparecer completamente. Portanto, o campo de visão é $FOV = 47.31^\\circ - 8.71^\\circ = 38.60^\\circ$.\n\n(b) Qualquer tipo de montagem equatorial será aceita como resposta desse item. Uma possibilidade é a montagem germânica.\n\n![Figura 1 (Página 14)](/questoes/imagens/astronomia/barra/tsa_2026_lista2ts_q06_fig1.png)\n\n![Figura 2 (Página 15)](/questoes/imagens/astronomia/barra/tsa_2026_lista2ts_q06_fig2.png)\n\n![Figura 3 (Página 15)](/questoes/imagens/astronomia/barra/tsa_2026_lista2ts_q06_fig3.png)\n\n![Figura 4 (Página 16)](/questoes/imagens/astronomia/barra/tsa_2026_lista2ts_q06_fig4.png)",
+      "ferramentas": [
+        "Carta Celeste & Observação"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "origemCartaNaTeorica": true
+    }
+  ]
+}

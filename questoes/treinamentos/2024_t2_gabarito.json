@@ -1,0 +1,203 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2024-2024T2GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap02",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. Interferômetros (10 pontos) Visando captar os sinais da estrela 3PYL-4U, Raul criou um receptor que coletava ondas eletromagnéticas emitidas por 3PYL-4U a partir de dois interferômetros distintos localizados sobre a superfície do equador terrestre. Devido à rotação da Terra e a separação entre as antenas, os sinais recebidos por Raul apresentavam uma diferença de fase, responsável pelo padrão de interferência que ele observava em seu laboratório.\n\nSabendo que todas as observações foram feitas no rádio, $\\lambda = 2$ km, e que o gráfico da intensidade dos sinais resultantes de 3PYL-4U, quando observados por Raul, em função do tempo, é dado por:\n\n![Legenda](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t2ga_q01_fig1.png)\n\ncalcule a separação $L$ entre os dois interferômetros. Considere que a estrela se localiza no equador celeste, que sua posição é fixa e que a distância entre os interferômetros é muito menor que o raio da Terra.\n\nAlém disso, assuma que no instante inicial os interferômetros estavam equidistantes de 3PYL-4U.",
+      "dicas": [
+        "A diferença de caminho óptico é proporcional à separação $L$ e ao ângulo de fase.",
+        "Para pequenos ângulos, a função seno pode ser aproximada por seu argumento."
+      ],
+      "resolucao": "Solução:\n\nPara resolver essa questão, considere o esquema abaixo que representa o caminho da luz emitida por 3PYL-4U até chegar nos interferômetros após um intervalo de tempo $t$.\n\nPerceba que, pela imagem, a diferença de caminho óptico da luz que chega nas antenas é dada por:\n\n$$\\Delta r = L \\sin(\\omega t)$$\n\nPara pequenos ângulos, a expressão acima se reduz para:\n\n$$\\Delta r \\approx L \\omega t$$\n\nPela condição de interferência construtiva, para máximos de intensidade, teremos:\n\n$$L \\omega t = m \\lambda$$\n\nNesse caso, calculando a separação temporal $\\Delta t$ entre dois máximos de interferência consecutivos ($\\Delta m = 1$), obtemos que:\n\n$$L \\omega \\Delta t = \\lambda$$\n\ne então:\n\n$$L = \\frac{\\lambda}{\\omega \\Delta t}$$\n\n![Figura 2 (Página 5)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t2ga_q01_fig2.png)",
+      "ferramentas": [
+        "Análise de interferência em ondas",
+        "Aproximação para pequenos ângulos"
+      ],
+      "capituloRelacionado": "M4 · Cap. 02 — Difração e Critério de Rayleigh",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2024-2024T2GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. Redshift Cosmológico como Efeito Doppler (10 pontos) Para objetos próximos com velocidade de recessão $Hr \\ll c$, a equação do efeito Doppler em primeira ordem nos dá $\\lambda_o/\\lambda_e = 1 + Hr/c$, onde $\\lambda_e$ é o comprimento de onda emitido pelo objeto, $\\lambda_o$ o comprimento de onda observado, $r$ a distância própria até o objeto e $H = \\dot{a}/a$ o parâmetro de Hubble. Neste problema, definimos o fator de redshift como sendo $R = \\lambda_o/\\lambda_e$. Para encontrar o seu valor para um objeto distante, podemos dividir o caminho da luz em muitos pedaços pequenos de forma que $H\\Delta r \\ll c$, onde $\\Delta r$ é o comprimento próprio de um segmento.\n\n(a) (4 pontos) Utilizando a equação do efeito Doppler em primeira ordem, mostre que para um segmento que é percorrido entre os tempos $t$ e $t + \\Delta t$, o fator de redshift entre seu ponto inicial e seu ponto final é aproximadamente $\\left(1 + \\frac{1}{a}\\frac{da}{dt} \\Delta t\\right)$.\n\n(b) (6 pontos) A partir do resultado anterior, obtenha a fórmula usual do redshift cosmológico: $R = \\lambda_o/\\lambda_e = a_0/a_e$. Onde normalmente definimos $a_0 = 1$.",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n(a) Quando a luz vem da distância própria $r + \\Delta r$ até a distância própria $r$, um observador nessa distância $r$ diria que a velocidade de recessão da fonte que emitiu a luz é $H\\Delta r$. Como essa quantidade é muito menor que a velocidade da luz, podemos utilizar a equação do efeito Doppler em primeira ordem:\n\n$$R(t, t + \\Delta t) = \\frac{\\lambda(t + \\Delta t)}{\\lambda(t)} = 1 + \\frac{H\\Delta r}{c}$$\n\nAinda, como $\\Delta r$ é a distância própria percorrida pela luz em um tempo $\\Delta t$, temos que $\\Delta r = c \\cdot \\Delta t$. Substituindo:\n\n$$R(t, t + \\Delta t) = 1 + \\frac{H}{c} \\cdot (c \\cdot \\Delta t) = 1 + H \\Delta t$$\n\nLembrando a definição de $H$: $H = \\dot{a}/a$, temos:\n\n$$R(t, t + \\Delta t) = 1 + \\frac{1}{a}\\frac{da}{dt} \\Delta t$$\n\nComo $\\Delta t$ é muito pequeno, podemos utilizar a aproximação do enunciado (sendo $x$ igual a $H\\Delta r$).\n\n(b) Multiplicando sucessivos fatores de redshift, podemos obter $R(t_e, t_0)$ para um tempo $t_e$ de emissão e um tempo $t_0$ de observação:\n\n$$R(t_e, t_0) = R(t_e, t_e + \\Delta t) \\cdot R(t_e + \\Delta t, t_e + 2\\Delta t) \\cdots R(t_0 - \\Delta t, t_0)$$\n\nIsso é válido pois os sucessivos comprimentos de onda se cancelam, restando apenas o comprimento observado no numerador e o comprimento emitido no denominador. Como a multiplicação de exponenciais equivale a uma soma dos expoentes, podemos aproximar, no limite em que $\\Delta t$ tende a 0:\n\n$$R(t_e, t_0) = \\exp\\left(\\int_{t=t_0}^{t=t_e} \\frac{1}{a}\\frac{da}{dt} dt\\right) = \\exp\\left(\\int_{a_0}^{a_e} \\frac{1}{a} da\\right)$$\n\nSimplificando a integral:\n\n$$R(t_e, t_0) = \\exp\\left(\\ln\\left(\\frac{a_0}{a_e}\\right)\\right) = \\frac{a_0}{a_e}$$",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2024-2024T2GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. Quantas galáxias? (10 pontos)\n\nWesley habita um universo curioso, que apesar de homogêneo e isotrópico, é muito diferente do nosso.\n\nNele, a densidade numérica (quantidade por volume) de galáxias com magnitude absoluta entre M e M ` ∆M, onde |∆M| ăă |M|, pode ser representada por:\n\n$$np(M, \\Delta M) = \\begin{cases}\n\na \\cdot 10^{\\frac{M}{5}} \\cdot \\Delta M | \\text{se } M_i \\leq M \\leq M_f\n\n0 & \\text{caso contrário}\n\n\\end{cases}$$\n\nSabendo que o universo de Wesley é infinito em espaço e em tempo, que não tem curvatura e que nunca se expande nem se contrai, encontre a quantidade de galáxias, $N(m, \\Delta m)$, com magnitude aparente entre $m$ e $m + \\Delta m$.",
+      "dicas": [
+        "Use a relação entre magnitude aparente e absoluta para expressar $r$ em termos de $m$.",
+        "A densidade numérica depende da magnitude absoluta, portanto é necessário integrar sobre o intervalo de magnitudes."
+      ],
+      "resolucao": "Solução:\n\nVamos avaliar as galáxias numa casca esférica de raio $r$ e espessura $\\Delta r$. Para que a galaxia tenha magnitude aparente $m$, sua magnitude absoluta deve ser:\n\n$$M = m + 5 - 5 \\cdot \\log(r)$$\n\nEssa relação é válida para:\n\n$$\\frac{m + 5 - M_i}{5} < \\log(r) < \\frac{m + 5 - M_f}{5}$$\n\nJá para ter magnitude aparente $m + \\Delta m$:\n\n$$M + \\Delta M = m + \\Delta m + 5 - 5 \\cdot \\log(r)\\quad \\text{com } \\Delta M = \\Delta m$$\n\nA quantidade de galáxias com magnitude aparente entre $m$ e $m + \\Delta m$ é igual ao volume da casca vezes a densidade numérica de galáxias com magnitude absoluta $M + \\Delta M$.\n\n$$N(m, \\Delta m) = 4\\pi r^2 \\Delta r \\cdot a \\cdot 10^{\\frac{m}{5}} \\cdot 10^{\\frac{5}{5}} \\cdot 10^{-\\frac{5}{5} \\log(r)} \\cdot \\Delta m$$\n\nSimplificando:\n\n$$N(m, \\Delta m) = 40\\pi r^2 \\Delta r \\cdot a \\cdot 10^{\\frac{m}{5}} \\cdot \\frac{1}{r} \\cdot \\Delta m$$\n\nPerceba que o membro da esquerda é a densidade radial de galáxias. Por fim, calculamos o total de galáxias pela área do gráfico:\n\n$$N(m, \\Delta m) = 40\\pi a \\cdot 10^{\\frac{m}{5}} \\cdot \\left(10^{\\frac{m + 5 - M_i}{5}} - 10^{\\frac{m + 5 - M_f}{5}}\\right) \\Delta m$$\n\n$$N(m, \\Delta m) = 2000\\pi a \\cdot 10^{\\frac{3m}{5}} \\cdot \\left(10^{-\\frac{2M_i}{5}} - 10^{-\\frac{2M_f}{5}}\\right) \\Delta m$$",
+      "ferramentas": [
+        "Relação de distância (magnitude aparente vs. absoluta)",
+        "Integração em coordenadas esféricas"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2024-2024T2GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. Náufrago (30 pontos) Eduardo estava em seu iate particular fazendo uma viagem de 50 dias sozinho\n\nem alto mar no hemisfério sul sem bússola, tentando se guiar apenas pelas estrelas, como modo de\n\ndescansar em suas férias do ITA. Com seu drone, gravou vídeos incríveis da natureza intocada de ilhas\n\nremotas. Em determinado momento, ele cochilou e acordou com o som de sua embarcação se quebrando\n\nna beira de uma praia estranha. Ele imediatamente vê uma cabana abandonada e percebe que está em\n\napuros.\n\n**(a)** Na cabana, Eduardo achou um velho almanaque astronômico em uma língua estranha. Tudo o que conseguiu perceber foi que estava escrita a variação do azimute do Sol naquela ilha ao longo de um ano (∆A = 80,1'). Qual é a latitude de Eduardo?\n\n**(b)** Como Eduardo é um homem excêntrico e que viaja bastante, o seu relógio de pulso marca o Tempo Sideral de Greenwich, que ele acha mais conveniente. Por sorte, quando TSG = 3h13min31s, ele conseguiu observar o nascer de Sirius, estrela esta que ele sabe as coordenadas de cabeça (α = 06h45m09s, δ = -16'42\"1582). Qual é a longitude de Eduardo?\n\n**(c)** Sabendo onde estava, Eduardo sabia que agora poderia, de alguma forma, pedir ajuda. Comendo alguns cocos e conversando com sua bola de vôlei, Eduardo teve uma ideia genial: mandar o seu drone com um pedido de ajuda para um ponto sobre a superfície terrestre onde ele tinha visto a guarda costeira (ϕ = -54'57\"1392, λ = -67'22\"1332). Considerando a direção norte com A = 0', para qual direção, em azimute, ele deve ser mandado?",
+      "dicas": [
+        "Use a Lei dos Senos no triângulo esférico para calcular a latitude",
+        "O Tempo Sideral Local (TSL) é relacionado ao Tempo Sideral de Greenwich (TSG) por TSL = H + α, onde H é o ângulo horário"
+      ],
+      "resolucao": "Solução:\n\na) Podemos facilmente desenhar a situação do Sol ao longo de um ano, tomando como principais pontos 1, 2 e 3, que são, respectivamente, os pontos do nascer do sol no solstício de verão, nos equinócios e no solstício de inverno:\n\nForam desenhados dois círculos menores que representam as trajetórias do sol nos solstícios. Daí, facilmente, vem o triângulo esférico necessário, em vermelho:\n\n![Figura 2 (Página 11)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t2ga_q05_fig2.png)\n\nDa Lei dos Senos:\n\n\\nsin(90° - |ϕ|) $= \\frac{sin ϵ}{sin(∆A/2)}$\\ncos |ϕ| $= \\frac{sin ϵ}{sin(∆A/2)}$\n\nb) Duas relações conhecidas que envolvem o Tempo Sideral Local podem ser utilizadas para chegarmos no que foi pedido:\\nTSL = H + α = TSG + λ\n\nλ = H + α - TSG\\nEm que H é o ângulo horário de Sirius ao nascer e λ é a latitude de Eduardo. É fácil achar H:\\ncos H = -tan ϕ tan δ\\nPerceba que H é negativo, já que a estrela nasce no lado leste do horizonte.\n\nc) Nesse item, era fundamental perceber que o menor ângulo entre o meridiano de Eduardo e o menor arco que liga onde Eduardo está até onde a guarda costeira está vale A - 180°, em que A é o azimute requisitado. Veja:\n\n![Figura 3 (Página 12)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t2ga_q05_fig3.png)\n\nNo triângulo, foi respeitado o fato de que Eduardo está mais a leste do que a Guarda Costeira.\n\nPodemos achar θ com uma simples lei dos cossenos:\\ncos θ = sin ϕg sin ϕE + cos ϕg cos ϕE cos ∆λ\\nAplicando lei dos senos no mesmo triângulo:\\nsin(A - 180°)/sin(90° + ϕg) = sin ∆λ / sin θ\\nsin A = -sin ∆λ cos ϕg / sin θ\n\nPerceba que o azimute escolhido a partir da função seno é o correto porque a guarda costeira está mais perto do Polo Sul do que Eduardo, logo o ângulo A - 180° deve ser menor que 90°.\n\n![Figura 1 (Página 11)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t2ga_q05_fig1.png)",
+      "ferramentas": [
+        "Lei dos Senos (trigonometria esférica)",
+        "Relações entre Tempo Sideral Local e Tempo Sideral de Greenwich"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2024-2024T2GA-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6. A Terra é Oca!\n\n(40 pontos) Em um universo paralelo, a Terra é oca, de modo que sua massa superficial é $M = M'$, seu raio é $R = R'$ e sua velocidade angular de rotação é extremamente alta, com $\\omega = 30\\omega'$. Paulinho, residente desse universo que se situava no equador terrestre, decidiu um dia lançar um foguete de sua casa até a moradia de seu amigo Mychel, que também se localizava no equador terrestre. Sabe-se que, contando a partir do meridiano de Greenwich, a longitude de Paulinho é $\\lambda_P$ e a de Mychel $\\lambda_M$, e que o foguete é lançado com velocidade $v_0$ no referencial do centro da Terra.\n\nContudo, em seus cálculos, Paulinho esqueceu de considerar o movimento relativo de Mychel devido à rotação terrestre, que nesse universo, não era desprezível. Assim, seu modelo se tornou extremamente simplificado e falho.\n\nSabendo disso, responda:\n\n![Legenda](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t2ga_q06_fig1.png)\n\n**(a)** (5 pontos) Determine o semi-eixo maior $a$ e a excentricidade $e$ da órbita do foguete lançado por Paulinho assumindo que ele atingiria Mychel e ignorando a rotação da Terra. Deixe sua resposta em função de $M'$, $R'$, $\\lambda_P$ e $\\lambda_M$ e assuma que $a \\gg R'$. Você pode deixar a expressão da excentricidade em função de $a$.\n\n**(b)** (5 pontos) Escreva uma expressão para o tempo $t_0$ que o foguete levaria para atingir Mychel, ignorando a rotação da Terra. Deixe sua resposta em função de $a$, $e$, $M'$, $R'$, $\\lambda_P$ e $\\lambda_M$. Devido a rotação terrestre, passado um intervalo de tempo $t = t_0$, Mychel terá se deslocado angularmente de $\\alpha = \\omega t_0$ em relação ao centro da Terra, de tal modo que ele não será atingindo pelo foguete de Paulinho. Consequentemente, o foguete irá continuar em sua trajetória e passará a se mover ao longo do interior da Terra oca. Devido a isso, a sua órbita será precessionada periodicamente. Felizmente, para Paulinho, também como resultado da precessão do foguete, passado certo intervalo de tempo $t = t_1$, a órbita do foguete irá inevitavelmente se intersectar com a localização geográfica de Mychel e, finalmente, o atingir. No item (c), você não precisa substituir os valores de $a$, $e$ e $t_0$ encontrados anteriormente.\n\n**(c)** (14 pontos) Escreva uma expressão para o ângulo $\\Delta \\phi$ em que a órbita do foguete é precessionada a cada período de translação.\n\n**(d)** (16 pontos) Considerando $v_0 = 8 \\text{ km/s}$, $\\lambda_P = 70^\\circ$ e $\\lambda_M = 160^\\circ$, determine o valor do tempo $t = t_1$, em horas, para que o foguete lançado por Paulinho atinja Mychel.",
+      "dicas": [
+        "O problema envolve um modelo simplificado de movimento orbital dentro da Terra oca.",
+        "A rotação terrestre é extremamente alta ($\\omega = 30 \\omega'$), o que afeta a dinâmica do foguete."
+      ],
+      "resolucao": "Solução:\n\n(a) Sabendo a energia total da órbita elíptica, podemos encontrar o semi-eixo maior da órbita do foguete de Paulinho. Acompanhe:\n\n$E = \\frac{mv_0^2}{2} - \\frac{GM'm}{R'} = -\\frac{GM'm}{2a}$\n\nManipulando algebricamente, obtemos:\n\n$a = \\frac{GM'R'}{2GM' - v_0^2 R'}$\n\nJá para calcular a excentricidade $e$ da órbita, podemos perceber que, pela figura do enunciado, a anomalia verdadeira da órbita no momento de lançamento é\n\n$\\theta = \\pi - \\lambda_M - \\lambda_P$\n\nSubstituindo na equação polar da elipse, obtemos:\n\n$R' = \\frac{a(1 - e^2)}{1 + e \\cos (\\pi - \\lambda_M - \\lambda_P)/2}$\n\nManipulando, obtemos uma equação de segundo grau para $e$:\n\n$a e^2 - e R' \\cos ((\\lambda_M - \\lambda_P)/2) + R' - a = 0$\n\nDe onde obtemos:\n\n$e = \\frac{R' \\cos ((\\lambda_M - \\lambda_P)/2)}{\\sqrt{(R' \\cos ((\\lambda_M - \\lambda_P)/2))^2 + 4(a - R')}}$\n\nOnde foi pego a raíz positiva, pois caso contrário, $e < 0$, o que é um absurdo.\n\n(b) Nesse caso, podemos utilizar a Equação de Kepler para calcular o tempo de voo $t_0$ do foguete. Calculando a sua anomalia excêntrica no momento inicial:\n\n$R' = a(1 - e \\cos E_0)$\n\nou seja:\n\n$E_0 = \\arccos (\\frac{a - R'}{ae})$\n\ne, no momento final:\n\n$E_f = 2\\pi - \\arccos (\\frac{a - R'}{ae})$\n\nDesse modo, pela equação de Kepler, teremos:\n\n$\\Delta M = E_f - E_0 - e(\\sin E_f - \\sin E_0)$\n\nAssim, substituindo os valores e manipulando, obtemos:\n\n$t_0 = 2 \\sqrt{\\frac{a^3}{GM'}} \\left[ \\pi - \\arccos (\\frac{a - R'}{ae}) - \\frac{a}{2(aR' - R'^2 - a^2(1 - e^2))} \\right]$\n\n![Figura 2 (Página 15)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t2ga_q06_fig2.png)\n\n![Figura 3 (Página 17)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t2ga_q06_fig3.png)",
+      "ferramentas": [
+        "Equação de Kepler para órbitas elípticas",
+        "Anomalia verdadeira e excêntrica"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

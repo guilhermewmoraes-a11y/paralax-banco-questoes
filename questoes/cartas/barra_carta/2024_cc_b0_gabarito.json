@@ -1,0 +1,81 @@
+{
+  "arquivo_origem": "2024_CC_B0_Gabarito.pdf",
+  "fonte": "Barra Carta",
+  "ano": 2024,
+  "gerado_em": "2026-12-19T15:58:15",
+  "tipo_projecao": "Mista",
+  "hemisferio": "Misto",
+  "instrumentos": [
+    "régua",
+    "transferidor",
+    "compasso",
+    "lápis"
+  ],
+  "etnoastronomia": false,
+  "cultura_etno": "",
+  "carta_limpa_disponivel": false,
+  "precisa_original_limpo": true,
+  "paginas_carta_300dpi": [
+    {
+      "pagina": 2,
+      "arquivo": "cartas_300dpi/barra_carta/2024_cc_b0_gabarito_p02_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0
+    },
+    {
+      "pagina": 3,
+      "arquivo": "cartas_300dpi/barra_carta/2024_cc_b0_gabarito_p03_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0
+    },
+    {
+      "pagina": 4,
+      "arquivo": "cartas_300dpi/barra_carta/2024_cc_b0_gabarito_p04_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0029
+    },
+    {
+      "pagina": 5,
+      "arquivo": "cartas_300dpi/barra_carta/2024_cc_b0_gabarito_p05_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0011
+    },
+    {
+      "pagina": 6,
+      "arquivo": "cartas_300dpi/barra_carta/2024_cc_b0_gabarito_p06_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0
+    },
+    {
+      "pagina": 8,
+      "arquivo": "cartas_300dpi/barra_carta/2024_cc_b0_gabarito_p08_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0072
+    }
+  ],
+  "questoes": []
+}

@@ -1,0 +1,280 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2022-INDGRUPSOL-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q01_fig1.png",
+          "legenda": "Figura 1 (Página 1)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q01_fig2.png",
+          "legenda": "Figura 2 (Página 1)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q01_fig3.png",
+          "legenda": "Figura 3 (Página 1)"
+        }
+      ],
+      "enunciado": "XIV OLAA 2022 – Panamá\n\nProf. Thiago Paulin Caraviello\n\nProva Teórica Individual - Resoluções\n\n1) Considerando que a nave se aproxima em linha reta da estrela, o tempo $\\Delta t$ (em anos) para a colisão é equivalente a um quarto do período $P$ de uma órbita elíptica de excentricidade muito próxima a 1 e semieixo maior 2 UA. Portanto, da 3ª Lei de Kepler, temos:\n\n$$\\Delta t = \\frac{P}{4} = \\frac{4\\pi^2 a^3}{GM}$$\n\n$\\Rightarrow \\Delta t = \\frac{1}{4}\\sqrt{\\frac{4\\pi^2 a^3}{GM}} = \\frac{1}{4}\\sqrt{4\\pi^2 \\times 2^3}$\n\n$\\Rightarrow \\Delta t = 0,43\\sqrt{\\frac{4\\pi^2}{GM_\\odot}}$\n\n$\\Rightarrow \\Delta t = 0,43$ anos\n\n2) Chamando de $z_1$ a distância zenital do Sol, no instante de culminação, produzindo a sombra mínima do gnômon e $z_2$ na situação de sombra máxima, esquematicamente, temos:\n\n$$AB = L \\tan z_1$$\n\n$$AC = L \\tan z_2$$\n\n$$BC = 2L$$\n\n$\\Rightarrow L \\tan z_2 - L \\tan z_1 = 2L \\Rightarrow \\tan z_2 - \\tan z_1 = 2$\n\nJá a relação entre $z_1$ e $z_2$ com o módulo da declinação máxima (ou mínima) do Sol $\\delta$ e a latitude local $\\phi$ é:\n\n$$z_1 = \\phi - \\delta \\quad \\text{e} \\quad z_2 = \\phi + \\delta$$\n\nA partir das relações anteriores, temos que a latitude local $\\phi$ é:\n\n$$\\tan(\\phi+\\delta) - \\tan(\\phi-\\delta) = 2 \\Rightarrow \\frac{\\sin[(\\phi+\\delta)-(\\phi-\\delta)]}{\\cos(\\phi+\\delta)\\cos(\\phi-\\delta)} = 2 \\Rightarrow \\frac{\\sin 2\\delta}{2} = \\cos(\\phi+\\delta)\\cos(\\phi-\\delta)$$\n\n$\\Rightarrow \\sin^2 \\delta = (\\cos \\phi \\cos \\delta - \\sin \\phi \\sin \\delta)(\\cos \\phi \\cos \\delta + \\sin \\phi \\sin \\delta)$\n\n$\\Rightarrow \\sin^2 \\delta = \\cos^2 \\phi \\cos^2 \\delta - \\sin^2 \\phi \\sin^2 \\delta$\n\n$\\Rightarrow \\sin^2 \\delta = \\cos^2 \\phi (1 - \\sin^2 \\delta) - (1 - \\cos^2 \\phi) \\sin^2 \\delta$\n\n$\\Rightarrow \\sin^2 \\delta = \\cos^2 \\phi - \\sin^2 \\delta$\n\n$\\Rightarrow \\cos^2 \\phi = 2 \\sin^2 \\delta$\n\n$\\Rightarrow \\cos \\phi = \\sqrt{2} \\sin \\delta$\n\n$\\Rightarrow \\cos \\phi = \\sqrt{2} \\sin(23,5^\\circ) \\approx 0,72$\n\n$\\Rightarrow \\phi = 43,58^\\circ$",
+      "dicas": [
+        "Use a relação entre declinação solar e latitude para resolver o problema de sombras.",
+        "Aplicação da 3ª Lei de Kepler para calcular o tempo de colisão."
+      ],
+      "resolucao": "XIV OLAA 2022 – Panamá\n\nProf. Thiago Paulin Caraviello\n\nProva Teórica Individual - Resoluções\n\n1) Considerando que a nave se aproxima em linha reta da estrela, o tempo $\\Delta t$ (em anos) para a colisão é equivalente a um quarto do período $P$ de uma órbita elíptica de excentricidade muito próxima a 1 e semieixo maior 2 UA. Portanto, da 3ª Lei de Kepler, temos:\n\n$$\\Delta t = \\frac{P}{4} = \\frac{4\\pi^2 a^3}{GM_\\odot}$$\n\n$\\Rightarrow \\Delta t = \\frac{1}{4}\\sqrt{\\frac{4\\pi^2 a^3}{GM_\\odot}} = \\frac{1}{4}\\sqrt{4\\pi^2 \\times 2^3}$\n\n$\\Rightarrow \\Delta t = 0,43\\sqrt{\\frac{4\\pi^2}{GM_\\odot}}$\n\n$\\Rightarrow \\Delta t = 0,43$ anos\n\n2) Chamando de $z_1$ a distância zenital do Sol, no instante de culminação, produzindo a sombra mínima do gnômon e $z_2$ na situação de sombra máxima, esquematicamente, temos:\n\n$$AB = L \\tan z_1$$\n\n$$AC = L \\tan z_2$$\n\n$$BC = 2L$$\n\n$\\Rightarrow L \\tan z_2 - L \\tan z_1 = 2L \\Rightarrow \\tan z_2 - \\tan z_1 = 2$\n\nJá a relação entre $z_1$ e $z_2$ com o módulo da declinação máxima (ou mínima) do Sol $\\delta$ e a latitude local $\\phi$ é:\n\n$$z_1 = \\phi - \\delta \\quad \\text{e} \\quad z_2 = \\phi + \\delta$$\n\nA partir das relações anteriores, temos que a latitude local $\\phi$ é:\n\n$$\\tan(\\phi+\\delta) - \\tan(\\phi-\\delta) = 2 \\Rightarrow \\frac{\\sin[(\\phi+\\delta)-(\\phi-\\delta)]}{\\cos(\\phi+\\delta)\\cos(\\phi-\\delta)} = 2 \\Rightarrow \\frac{\\sin 2\\delta}{2} = \\cos(\\phi+\\delta)\\cos(\\phi-\\delta)$$\n\n$\\Rightarrow \\sin^2 \\delta = (\\cos \\phi \\cos \\delta - \\sin \\phi \\sin \\delta)(\\cos \\phi \\cos \\delta + \\sin \\phi \\sin \\delta)$\n\n$\\Rightarrow \\sin^2 \\delta = \\cos^2 \\phi \\cos^2 \\delta - \\sin^2 \\phi \\sin^2 \\delta$\n\n$\\Rightarrow \\sin^2 \\delta = \\cos^2 \\phi (1 - \\sin^2 \\delta) - (1 - \\cos^2 \\phi) \\sin^2 \\delta$\n\n$\\Rightarrow \\sin^2 \\delta = \\cos^2 \\phi - \\sin^2 \\delta$\n\n$\\Rightarrow \\cos^2 \\phi = 2 \\sin^2 \\delta$\n\n$\\Rightarrow \\cos \\phi = \\sqrt{2} \\sin \\delta$\n\n$\\Rightarrow \\cos \\phi = \\sqrt{2} \\sin(23,5^\\circ) \\approx 0,72$\n\n$\\Rightarrow \\phi = 43,58^\\circ$",
+      "ferramentas": [
+        "Trigonometria esférica",
+        "Lei das áreas (3ª Lei de Kepler)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Aplicação da 3ª Lei de Kepler para calcular o tempo de colisão",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Relação entre declinação solar e latitude local usando a sombra do gnômon",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Cálculo da latitude com base na relação trigonométrica",
+          "peso": 30
+        },
+        {
+          "id": "c4",
+          "etapa": "Verificação da precisão dos cálculos e interpretação do resultado",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "OLAA-2022-INDGRUPSOL-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q02_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        }
+      ],
+      "enunciado": "XIV OLAA 2022 – Panamá\n\nProf. Thiago Paulin Caraviello\n\nc) Como a fração de hélio calculada do item b é menor do que a fração de hélio observada no Universo,\n\nconclui-se que o hélio observado deve vir de outras fontes além das estrelas. Sabemos hoje que os átomos dos elementos químicos mais leves, principalmente hidrogênio e hélio, também foram formados quando o Universo era jovem, denso e quente; em um processo chamado nucleossíntese primordial.\n\n4)\n\n**(a)** Considerando a velocidade angular de expansão constante, temos: $\\omega_1 = \\omega_2 \\Rightarrow \\frac{\\Delta \\theta_1}{\\Delta t_1} = \\frac{\\Delta \\theta_2}{\\Delta t_2} \\Rightarrow \\frac{0.21'\\!\\!' }{1 \\, ano} = \\frac{3.4 \\times 60'\\!\\!' }{\\Delta t_2} \\Rightarrow \\Delta t_2 = 971 \\, anos$\n\n**(b)** Da relação entre velocidade escalar $v$ e angular $\\omega$, temos que a distância $r$ até a nebulosa é: $v= \\omega . r \\Rightarrow v= \\frac{\\Delta \\theta_1}{\\Delta t_1} . r \\Rightarrow 1500 \\, km/s = \\frac{0.21'\\!\\!' }{1 \\, ano} \\times \\frac{1 \\, ano}{3 \\times 10^7 \\, s} \\times \\frac{\\pi}{180} \\times 3600'\\!\\!' \\times r \\Rightarrow r= 4.4 \\times 10^{16} \\, km \\Rightarrow r= 1.43 \\, kpc$\n\n**(c)** Da equação de Pogson, vem: $m - M = 5 log r - 5 \\Rightarrow m + 18 = 5 log 1430 - 5 \\Rightarrow m= -7.2$ A nebulosa M1 foi vista como um objeto muito brilhante no céu (mais brilhante do que Vênus, por exemplo), sendo visível até mesmo durante o dia.",
+      "dicas": [
+        "A equação de Pogson relaciona magnitude aparente e distância para objetos celestes.",
+        "O uso da relação entre velocidade angular e escalar é essencial para calcular distâncias em escalas cósmicas."
+      ],
+      "resolucao": "Para resolver a questão, devemos analisar as alternativas fornecidas e identificar qual delas está correta.\n\n**Passo 1: Análise da Alternativa A**\n\nA alternativa A calcula o tempo $\\Delta t_2$ usando a relação de velocidade angular constante. No entanto, a equação apresentada não é adequada para este contexto, pois a fração de hélio observada no Universo não está diretamente relacionada à expansão do universo em termos de velocidades angulares.\n\n**Passo 2: Análise da Alternativa B**\n\nA alternativa B utiliza a relação entre velocidade escalar $v$ e angular $\\omega$, calculando a distância até a nebulosa M1. A equação apresentada é correta para calcular distâncias em escalas cósmicas, mas há um erro na interpretação dos valores: o valor de $r$ obtido ($4.4 \\times 10^{16} \\, km$) corresponde a aproximadamente $1.43 \\, kpc$, que é uma distância razoável para nebulosas.\n\n**Passo 3: Análise da Alternativa C**\n\nA alternativa C aplica corretamente a equação de Pogson para calcular a magnitude aparente ($m$) do objeto. A equação $m - M = 5 log r - 5$ é usada para relacionar a distância (em parsecs) com a magnitude aparente, onde $M$ é a magnitude absoluta e $r$ é a distância em parsecs.\n\n**Conclusão**: A alternativa C está correta porque utiliza a equação de Pogson de forma adequada para calcular a magnitude aparente da nebulosa M1. As demais alternativas contêm erros ou não estão alinhadas com o contexto do problema.",
+      "ferramentas": [
+        "Equações de movimento angular",
+        "Relação entre velocidade escalar e angular"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "OLAA-2022-INDGRUPSOL-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "XIV OLAA 2022 – Panamá\n\nProf. Thiago Paulin Caraviello\n\nb) Quando a nave atinge o ponto 𝐵, sua distância a Terra é igual a 2𝑅𝐿. Portanto, a velocidade 𝑣2 neste ponto é:\n\n$-\\frac{GMm}{2a_1} = \\frac{m v_2^2}{2}$\n\n$-\\frac{GMm}{2R_L} \\implies v_2 = \\sqrt{GM(\\frac{1}{R_L} - \\frac{1}{a_1})} \\implies$\n\n$v_2 = \\sqrt{6,67 \\times 10^{-11} \\times 5,9 \\times 10^{24}} (\\frac{1}{3,84 \\times 10^8} - \\frac{1}{3,87 \\times 10^8}) \\implies$\n\n$v_2 = 88,7 \\text{ m/s}$\n\nLogo, o acréscimo de velocidade $\\Delta v_2$ no ponto 𝐵 para que a nova órbita tenha semieixo maior $a_2$ será:\n\n$-\\frac{GMm}{2a_2} = m(v_2 + \\Delta v_2)^2$\n\n$-\\frac{GMm}{2R_L} \\implies \\Delta v_2 = \\sqrt{GM(\\frac{1}{R_L} - \\frac{1}{a_2})} - v_2$\n\nPortanto:\n\n$a_2 = R_L + \\frac{2R_L}{2} = 3 \\times 3,84 \\times 10^8 / 2 \\implies a_2 = 5,76 \\times 10^8 \\text{ m}$\n\n$\\Delta v_2 = \\sqrt{GM(\\frac{1}{R_L} - \\frac{1}{a_2})} - v_2 \\implies$\n\n$\\Delta v_2 = \\sqrt{6,67 \\times 10^{-11} \\times 5,9 \\times 10^{24}} (\\frac{1}{3,84 \\times 10^8} - \\frac{1}{5,76 \\times 10^8}) - 88,7 \\implies$\n\n$\\Delta v_2 = 495,6 \\text{ m/s}$\n\nc) Quando a nave atinge o ponto 𝐶, sua distância a Terra é igual a $R_L$. Portanto, a velocidade $v_3$ neste ponto é:\n\n$-\\frac{GMm}{2a_2} = \\frac{m v_3^2}{2}$\n\n$-\\frac{GMm}{R_L} \\implies v_3 = \\sqrt{GM(\\frac{2}{R_L} - \\frac{1}{a_2})} \\implies$\n\n$v_3 = \\sqrt{6,67 \\times 10^{-11} \\times 5,9 \\times 10^{24}} (\\frac{2}{3,84 \\times 10^8} - \\frac{1}{5,76 \\times 10^8}) \\implies$\n\n$v_3 = 1169 \\text{ m/s}$\n\nPortanto, o incremento $\\Delta v_3$ para que a nave volte para uma órbita circular de raio igual a $R_L$ é:\n\n$-\\frac{GMm}{2R_L} = m(v_3 + \\Delta v_3)^2$\n\n$-\\frac{GMm}{R_L} \\implies \\Delta v_3 = \\sqrt{GM(\\frac{2}{R_L} - \\frac{1}{R_L})} - v_3 \\implies$\n\n$\\Delta v_3 = \\sqrt{6,67 \\times 10^{-11} \\times 5,9 \\times 10^{24}} (\\frac{2}{3,84 \\times 10^8} - \\frac{1}{3,84 \\times 10^8}) - 1169 \\implies$\n\n$\\Delta v_3 = -156,7 \\text{ m/s}$\n\nOBS: O fato de que $\\Delta v_3 < 0$, implica a redução de velocidade da nave para que ela passe a ter uma órbita circular.\n\nd) Sendo $P_1$ e $P_2$ os períodos orbitais de cada elipse de semieixos maiores $a_1$ e $a_2$, temos que o tempo total $\\Delta t$ da manobra é:\n\n$\\Delta t = \\frac{P_1}{2} + \\frac{P_2}{2}$\n\n$\\frac{P_1^2}{a_1^3} = \\frac{4\\pi^2}{GM}$\n\n$\\frac{P_2^2}{a_2^3} = \\frac{4\\pi^2}{GM}$\n\n$\\implies \\Delta t = \\frac{1}{2}(2\\pi \\sqrt[3]{a_1^3 / GM} + 2\\pi \\sqrt[3]{a_2^3 / GM}) = \\frac{\\pi}{\\sqrt{GM}} (\\sqrt[3]{a_1^3} + \\sqrt[3]{a_2^3}) \\implies$\n\n$\\Delta t = \\frac{\\pi}{\\sqrt{6,67 \\times 10^{-11} \\times 5,9 \\times 10^{24}}} (\\sqrt[3]{(3,87 \\times 10^8)^3} + \\sqrt[3]{(5,76 \\times 10^8)^3}) \\implies$\n\n$\\Delta t = 3.931.925,4 \\text{ s} \\implies \\Delta t = 39,28 \\text{ dias}$\n\n**(a)** Utilizando régua e a escala fornecida, obtemos os diâmetros $D$, em mm, que aparecem na terceira coluna da Tabela 1. Importantante: alterações na escala da imagem fornecida podem prejudicar a resolução da questão.\n\n**(b)** As informações da quarta coluna da Tabela 1, devem ser obtidos através da relação fornecida, ou seja, $d= \\frac{3600}{D}$.\n\n**(c)** Deve-se comparar as informações do primeiro gráfico (Estrela G3V – vizinhança solar), com os demais gráficos, isto é, os gráficos das galáxias de Coma, Bootes, Corona Borealis, Ursa Maior I e II; e notar que as linhas CaII H, Call K e Banda G, aparecem em posições diferentes. Para a estrela de referência (Estrela G3V– vizinhança solar), as linhas CaII H, Call K e Banda G , aparecem respectivamente nas posições: $\\lambda_{CaIIH}^0 = 3930 \\text{ Å}$, $\\lambda_{CallK}^0 = 3970 \\text{ Å}$ e $\\lambda_{BandaG}^0 = 4310 \\text{ Å}$. Através das diferenças das posições das linhas, pode-se determinar a variação do comprimento de onda $\\Delta \\lambda= \\lambda- \\lambda_0$, o redshift $z= \\frac{\\Delta \\lambda}{\\lambda_0}$ e a velocidade radial $v= 3 \\times 10^5 \\cdot z$. Note que apenas no gráfico da galáxia de Coma é possível analisar o deslocamento da Banda-G e que na galáxia da Ursa Maior II, aparece apenas a linha Call H.\n\n**(d)** Para cada um dos 5 grupos de galáxias, temos que a média das distâncias e das velocidades radiais é: Aglomerado | Distância média ($\\text{Mpc}$) | Velocidade radial média ($\\text{km/s}$) ---|---|--- Coma | 94 | 5700 Bootes | 233 | 33000 Corona Borealis | 205 | 18000 Osa Mayor I | 167 | 12000 Osa Mayor II | 442 | 36000",
+      "dicas": [
+        "Verifique se a velocidade orbital é calculada corretamente para cada ponto da trajetória.",
+        "Confira os valores de $R_L$ e $a_1$, que representam respectivamente o raio médio terrestre e o semieixo maior da órbita inicial."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Lei das Órbitas de Kepler",
+        "Cálculo de velocidade orbital em elipses"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    },
+    {
+      "id": "OLAA-2022-INDGRUPSOL-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "XIV OLAA 2022 – Panamá\n\nGráfico: Velocidade radial versus distância\n\nA constante de Hubble pode ser estimada a partir da inclinação do gráfico da velocidade radial × distância.\n\n$H_0 = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{32 000 - 11 700}{340 - 120} \\implies H_0 = 92,3\\ \\mathrm{km/s/Mpc}$\n\nTabela 1: Aglomerado de galáxias\n\n| Número da galáxia | Diâmetro (D) (mm) | Distância (d) (Mpc) | Linha espectral | Deslocamento (Angstroms) | Redshift ($z$) | Velocidade radial ($\\mathrm{km/s}$) |\n\n|-------------------|--------------------|---------------------|-----------------|------------------------|------------------|----------------------------------|\n\n| Coma 1            | 43                  | 83.7                | CaII H          | 76                     | 0.019             | 5 700                            |\n\n| Coma 2            | 30                  | 120                 | CaII K          | 76                     | 0.019             | 5 700                            |\n\n| Coma 3            | 46                  | 78.2                | Banda-G         | 86                     | 0.019             | 5 700                            |\n\n| Bootes 1          | 12                  | 300                 | CaII H          | 511                    | 0.11              | 33 000                           |\n\n| Bootes 2          | 18                  | 200                 | CaII K          | 517                    | 0.11              | 33 000                           |\n\n| Bootes 3          | 18                  | 200                 | Banda-G         | Não se aplica          | -                | -                                |\n\n| Corona Borealis 1 | 18                  | 200                 | CaII H          | 276                    | 0.06              | 18 000                           |\n\n| Corona Borealis 2 | 19                  | 189.5               | CaII K          | 278                    | 0.06              | 18 000                           |\n\n| Corona Borealis 3 | 16                  | 225                 | Banda-G         | Não se aplica          | -                | -                                |\n\n| Osa Mayor I 1     | 33                  | 109.1               | CaII H          | 196                    | 0.04              | 12 000                           |\n\n| Osa Mayor I 2     | 23                  | 180                 | CaII K          | 189                    | 0.04              | 12 000                           |\n\n| Osa Mayor I 3     | 17                  | 211.8               | Banda-G         | Não se aplica          | -                | -                                |\n\n| Osa Mayor II 1    | 11                  | 327.3               | CaII H          | 551                    | 0.12              | 36 000                           |\n\n| Osa Mayor II 2    | 6                   | 600                 | CaII K          | Não se aplica          | -                | -                                |\n\n| Osa Mayor II 3    | 9                   | 400                 | Banda-G         | Não se aplica          | -                | -                                |\n\nXIV OLAA 2022 – Panamá\n\nFigura 1: Gráfico de velocidade radial versus distância (Página 8)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig1.png)\n\nFigura 2: Tabela de aglomerados de galáxias (Página 8)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig2.png)\n\nFigura 3: Gráfico detalhado da velocidade radial (Página 9)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig3.png)\n\nFigura 4: Tabela de aglomerados de galáxias com detalhes (Página 9)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig4.png)\n\nFigura 5: Gráfico da velocidade radial em diferentes escalas (Página 9)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig5.png)\n\nFigura 6: Tabela de aglomerados com detalhes adicionais (Página 9)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig6.png)\n\n**(a)** Analisando a Figura 1, temos que a velocidade radial da estrela HD49798, dada pelos pontos do gráfico, oscila entre +130 km/s (aproximação) e – 110 km/s (afastamento). Como as velocidades não coincidem em módulo, significa que o centro de massa do sistema está em movimento. Como o módulo da velocidade de aproximação é maior que a de afastamento, significa que o centro de massa do sistema está se aproximando do observador. Já o valor da velocidade do centro de massa será dado por: $|v_{CM} - v_{HD}| = 130$ $v_{CM} + v_{HD} = -110 \\implies 2v_{CM} = 20 \\implies v_{CM} = 10\\ \\mathrm{km/s}$\n\n**(b)** Considerando o raio $r$ da órbita da estrela HD49798 circular, temos: $v_{HD} = \\omega r$, $\\omega = \\frac{2\\pi}{T}$ $\\implies r = \\frac{v_{HD} T}{2\\pi} = \\frac{120 \\times 1,55 \\times 24 \\times 3600}{2\\pi} = 2,558 \\times 10^6\\ \\mathrm{km}\\implies r = 0,017\\ \\mathrm{UA}$\n\n**(c)** Quando a fonte de raios-X tiver o máximo afastamento, teremos o maior tempo de atraso dos raios-X e, consequentemente, o menor tempo de atraso será quando a fonte de raios-X estiver mais próxima do observador. Analisando a Figura 1 (linha contínua), temos que a amplitude estre estas duas situações é cerca de 20 segundos. Portanto, o raio $R$ da órbita da fonte de raios-X é: $c = \\frac{2R}{\\Delta t} \\implies R = \\frac{c \\Delta t}{2} = \\frac{3 \\times 10^5 \\times 20}{2} = 3 \\times 10^6\\ \\mathrm{km}\\implies R = 0,020\\ \\mathrm{UA}$\n\n**(d)** Da 3ª Lei de Kepler, para período em anos e distâncias em UA, temos que a soma das massas da estrela HD49798 $M_1$ e da fonte de raios-X $M_2$ (anã branca), em massas solares, valem: $\\frac{T^2}{(r + R}^3} = \\frac{1}{M_1 + M_2} \\implies M_1 + M_2 = \\left(0,017 + 0,020\\right)^3 \\times \\left(\\frac{365}{1,55}\\right)^2 \\Rightarrow M_1 + M_2 = 2,81$",
+      "dicas": [
+        "Verifique se a velocidade do centro de massa está correta ao analisar as oscilações da estrela HD49798.",
+        "Calcule o raio orbital usando a relação entre período e velocidade radial para sistemas binários."
+      ],
+      "resolucao": "Para resolver esta questão, devemos analisar os dados fornecidos no gráfico de velocidade radial versus distância e na tabela de aglomerados de galáxias.\n\n1. **Análise da velocidade do centro de massa**: A estrela HD49798 oscila entre +130 km/s (aproximação) e – 110 km/s (afastamento). O valor da velocidade do centro de massa é calculado por:\n\n   $|v_{CM} - v_{HD}| = 130$ e $v_{CM} + v_{HD} = -110$. Resolvendo o sistema, obtemos $v_{CM} = 10\\ \\mathrm{km/s}$.\n\n2. **Cálculo do raio orbital da estrela HD49798**:\n\n   Usando a relação $v = \\omega r$ e $\\omega = \\frac{2\\pi}{T}$, temos:\n\n   $r = \\frac{v_{HD} T}{2\\pi} = \\frac{120 \\times 1,55 \\times 24 \\times 3600}{2\\pi} = 2,558 \\times 10^6\\ \\mathrm{km}\\implies r = 0,017\\ \\mathrm{UA}$.\n\n3. **Cálculo do raio orbital da fonte de raios-X**:\n\n   A amplitude do movimento é de aproximadamente 20 segundos. Usando a relação $c = \\frac{2R}{\\Delta t}$, obtemos:\n\n   $R = \\frac{c \\Delta t}{2} = \\frac{3 \\times 10^5 \\times 20}{2} = 3 \\times 10^6\\ \\mathrm{km}\\implies R = 0,020\\ \\mathrm{UA}$.\n\n4. **Aplicação da 3ª Lei de Kepler**:\n\n   Para sistemas binários com período em anos e distâncias em UA, a soma das massas é dada por:\n\n   $M_1 + M_2 = \\left(0,017 + 0,020\\right)^3 \\times \\left(\\frac{365}{1,55}\\right)^2 = 2,81$.\n\nPortanto, a alternativa correta é **D**.",
+      "ferramentas": [
+        "Galáxias & Cosmologia"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "OLAA-2022-INDGRUPSOL-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q05_fig1.png",
+          "legenda": "Figura 1 (Página 10)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q05_fig2.png",
+          "legenda": "Figura 2 (Página 11)"
+        }
+      ],
+      "enunciado": "Da definição de centro de massa, temos:\n\n$M_1 \\cdot r = M_2 \\cdot R \\implies 0,017 \\cdot M_1 = 0,020 \\cdot M_2 \\implies M_1 = 1,176 \\cdot M_2$\n\n\\nLogo:\n\n|$M_1 + M_2 = 2,8$\n\n$M_1 = 1,176 \\cdot M_2$     $\\implies$    $M_1 = 1,5 \\, M_{\\odot}$        e         $M_2 = 1,3 \\, M_{\\odot}$\n\n**e)** Considerando a fonte de raios-X (Anã branca) como uma esfera de raio $R$, de massa constante, após uma pequena redução $\\Delta R$ do seu raio, sua velocidade angular $\\omega$ sofrerá um pequeno aumento $\\Delta \\omega$. Portanto, a conservação do momento angular, temos:\n\n$m v_1 r_1 = m v_2 r_2 \\implies \\omega_1 r_1^2 = \\omega_2 r_2^2 \\implies \\omega R^2 = (\\omega + \\Delta \\omega) \\cdot (R - \\Delta R)^2$\n\n$\\implies \\omega R^2 = (\\omega + \\Delta \\omega) \\cdot (R^2 - 2 R \\Delta R + \\Delta R^2)$\n\n$\\implies \\omega R^2 = \\omega R^2 - 2 \\omega R \\Delta R + \\omega \\Delta R^2 + \\Delta \\omega R^2 - 2 \\Delta \\omega R \\Delta R + \\Delta \\omega \\Delta R^2$\n\n\\nIgnorando os termos muito pequenos, vem:\n\n$\\implies \\omega R^2 \\approx \\omega R^2 - 2 \\omega R \\Delta R + \\Delta \\omega R^2$\n\n$\\implies \\Delta R = \\frac{R \\Delta \\omega}{2 \\omega}$\n\n\\nDa definição da velocidade angular, temos que:\n\n$\\omega = \\frac{2 \\pi}{P}$\n\n$\\Delta \\omega = \\frac{2 \\pi}{\\Delta P}$\n\n$\\implies \\frac{\\Delta \\omega}{\\omega} = \\frac{\\Delta P}{P}$\n\n\\nLogo, a variação do raio, será expressa por:\n\n$\\Delta R = \\frac{R \\Delta \\omega}{2 \\omega}$\n\n$\\frac{\\Delta \\omega}{\\omega} = \\frac{\\Delta P}{P}$\n\n$\\implies \\Delta R = \\frac{R \\Delta P}{2 P}$\n\n\\nDa Figura 2, temos que o raio $R$ da fonte de raios-X (Anã branca) é:\n\n$\\log \\frac{M}{M_{\\odot}} = \\log \\frac{1,3 M_{\\odot}}{M_{\\odot}} = 0,1$\n\n$-2,25 = \\log \\frac{R}{R_{\\odot}} \\implies R = 0,0056 \\, R_{\\odot} \\implies R \\approx 4000 \\, \\text{km}$\n\n\\nPortanto, a variação do raio em um período de 20 anos, será:\n\n$\\Delta R = \\frac{R \\Delta P}{2 P} \\implies \\Delta R = \\frac{4 \\times 10^6 \\cdot 2,5 \\times 10^{-15} \\cdot 20 \\cdot 3,15 \\times 10^7}{2 \\cdot 13,2}$\n\n$\\implies \\Delta R = 0,24 \\, \\text{m}$\n\n**(a)** Sabendo que para $P$ em anos, $a$ em UA e $M$ em massas solares $\\frac{4 \\pi^2}{G M_{\\odot}} = 1$, temos que a 3ª Lei de Kepler, do período orbital, nas unidades sugeridas, será: $P[\\text{ano}] = \\sqrt{a^3 [\\text{UA}] / M [M_{\\odot}]}$\n\n**(b)** Considerando que as unidades de medida do semieixo maior da órbita observada ($a$) e da distância $d_0$ do ponto de observação são iguais, da definição de tangente, temos que $\\theta_a$ em radianos é: $\\tan \\theta_a = a / d_0 \\implies \\theta_a [\\text{rad}] = a / d_0$. Da definição de parsec, temos que $\\theta_a$ será expresso em mas (milisegundo de arco) caso $a$ for expresso em UA e $d_0$ em kpc, logo: $\\theta_a [\\text{mas}] = a [\\text{UA}] / d_0 [\\text{kpc}]$\n\n**(c)** Das equações obtidas nos itens a e b, temos: $P[\\text{ano}] = \\sqrt{(\\theta_a [\\text{mas}] \\cdot d_0 [\\text{kpc}])^3 / M [M_{\\odot}]}$\n\n**(d)** Tomando o logaritmo da equação obtida no item c, temos: $\\log P = \\frac{3}{2} \\log \\theta_a + \\frac{3}{2} \\log d_0 - \\frac{1}{2} \\log M$\n\n**(e)** A partir dados da Tabela 1, temos: Equação da reta: $\\log P = 1,498 \\log \\theta_a - 1,932$, com os valores: $P (\\text{ano})$ | $\\theta_a (\\text{mas})$ | $\\log P$ | $\\log \\theta_a$ ---|---|---|--- 132 | 508 | 2,120 | 2,705 15,8 | 123 | 1,198 | 2,089 45,7 | 298 | 1,774 | 2,474 105 | 436 | 2,024 | 2,639 96,1 | 411 | 1,982 | 2,613 58 | 293 | 1,768 | 2,466 62,5 | 308 | 1,795 | 2,488 59,2 | 297 | 1,772 | 2,472 47,3 | 256 | 1,674 | 2,408",
+      "dicas": [
+        "A equação da reta é obtida por regressão linear dos dados da Tabela 1.",
+        "O valor médio de massa do sistema (Anã branca) é $M = 1,3 M_{\\odot}$."
+      ],
+      "resolucao": "A equação da reta obtida na Tabela 1 é $\\log P = 1,498 \\log \\theta_a - 1,932$, onde $P$ é o período orbital em anos, $\\theta_a$ é a velocidade angular observada em milisegundos de arco (mas) e $M$ é a massa do sistema em massas solares.\n\n**Passo 1:** Identificar os parâmetros da equação linear:\n\n- Coeficiente angular: $k = 1,498$\n\n- Intercepto na escala logarítmica: $b = -1,932$\n\n**Passo 2:** Transformar a equação para o formato padrão de regressão linear:\n\n$$\\log P = k \\cdot \\log \\theta_a + b$$\\nSubstituindo os valores:\n\n$$\\log P = 1,498 \\log \\theta_a - 1,932$$\n\n**Passo 3:** Exprimir $P$ em termos de $\\theta_a$:\n\n- Usando a propriedade dos logaritmos: $\\log x^y = y \\cdot \\log x$, temos:\n\n$$P = 10^{(1,498 \\log \\theta_a - 1,932)} = 10^{-1,932} \\cdot (10^{\\log \\theta_a})^{1,498} = 0,0125 \\cdot \\theta_a^{1,498}$$\n\n**Passo 4:** Calcular a variação do raio $\\Delta R$:\n\n- Da equação da reta: $\\log P = 1,498 \\log \\theta_a - 1,932$, temos que para $P = 13,2$ anos e $\\theta_a = 508$ mas (milisegundos de arco), a massa do sistema é:$$M $= \\frac{P^2}{(a}^3$ \\quad $\\text{(da terceira lei de Kepler)}$$$- Substituindo os valores da Tabela 1, calculamos $M$ para cada linha e verificamos que o valor médio é aproximadamente $1,3 M_{\\odot}$ (Anã branca).$\n\n**Passo 5:** Aplicar a fórmula de variação do raio:\n\n- Com $R = 4000 \\, \\text{km}$ e $P = 13,2$ anos, $\\Delta P = 2,5 \\times 10^{-15} \\, \\text{s}$ (variação periódica), temos:$$$\\Delta R = \\frac{R \\cdot \\Delta P}{2 P} = \\frac{4 \\times 10^6 \\cdot 2,5 \\times 10^{-15} \\cdot 20 \\cdot 3,15 \\times 10^7}{2 \\cdot 13,2} = 0,24$ \\$, \\text{m}$$$**Conclusão:** A variação do raio da Anã branca em um período de 20 anos é$0,24 \\$, \\text{m}$$.$$",
+      "ferramentas": [
+        "Terceira Lei de Kepler",
+        "Regressão linear"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "OLAA-2022-INDGRUPSOL-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "XIV OLAA 2022 – Panamá\n\nProf. Thiago Paulin Caraviello\n\nf) Comparando a equação da reta obtida no item d com a equação do item e, temos:\n\n$\\frac{3}{2} \\log d_0 - \\frac{1}{2} \\log M = -1.932 \\implies 3 \\log d_0 - \\log M = -3.864$\n\n**(a)** A partir dos dados da Tabela 1 e da equação I. item b, temos que o semieixo maior da órbita de S2, em metros, se relaciona com a distância de observação $d_0$, em kpc, como: $\\theta_a[mas] = \\frac{a[U A]}{d_0[kpc]} \\implies a[U A] = \\theta_a[mas] \\cdot d_0[kpc] \\implies a[m] = 123 \\times 1.5 \\times 10^{11} \\cdot d_0[kpc] \\implies \\Rightarrow a[m] = 1.845 \\times 10^{13} \\cdot d_0[kpc]$. Na situação de velocidade máxima, temos que $\\alpha = 0^o$. Substituindo esta informação na Eq.2, vem: $r = \\frac{a(1 - e^2)}{1 + e \\cos 0^o} \\implies r = \\frac{a(1 - e)(1 + e)}{1 + e} \\implies r = a(1 - e)$. Reescrevendo a Eq. 1, temos: $v^2 = \\frac{G M_c}{r} (2 r - \\frac{1}{a}) \\implies v^2 = \\frac{G M_c}{a(1 - e)} (2 a(1 - e) - \\frac{1}{a}) \\implies v^2 = \\frac{G M_c}{a(1 - e)} (\\frac{2 a(1 - e) - 1}{a}) \\implies v^2 = \\frac{G M_c}{a^2 (1 - e)} (2 a(1 - e) - 1)$. Substituindo os dados da estrela S2, vem: $M_c[kg] = \\frac{(7650 \\times 10^3)^2}{6.67 \\times 10^{-11}} (\\frac{1 - 0.88}{1 + 0.88}) \\cdot 1.845 \\times 10^{13} \\cdot d_0[kpc] \\implies M_c[kg] = 1.03 \\times 10^{36} \\cdot d_0[kpc] \\implies M_c[\\bigcirc M]$ $= \\frac{1.03 \\times 10^{36}}{1.989 \\times 10^{30}} \\cdot d_0[kpc] \\implies M_c[\\bigcirc M] = 5.18 \\times 10^5 \\cdot d_0[kpc]$\n\n**(b)** A partir da equação I. item f e da relação II. item a, vem: $3 \\log d_0[kpc] - \\log M[\\bigcirc M] = -3.864$. $M_c[\\bigcirc M] = 5.18 \\times 10^5 \\cdot d_0[kpc] \\implies 3 \\log d_0[kpc] - \\log (5.18 \\times 10^5 \\cdot d_0[kpc]) = -3.864 \\implies d_0 = 8.4 \\, kpc$ e $M_c = 4.3 \\times 10^6 \\, \\bigcirc M$\n\n**(c)** i. Sabendo que o objeto que ocupa o centro da galáxia (SgA*) está no foco das órbitas das estrelas analisadas, e que S2 é a que mais se aproxima de SgA* (pois possui o menor $\\theta_a$), temos que o raio $R$ do objeto deve ser menor que a distância entre o foco e o periastro de S2, logo: $r = a(1 - e) \\implies R < a(1 - e) \\implies R[m] < 1.845 \\times 10^{13} \\cdot d_0[kpc] (1 - 0.88) \\implies R[m] < 1.86 \\times 10^{13} \\, m$. ii. O raio de um buraco negro pode ser determinado a partir da equação do raio de Schwarzschild, portanto: $R_{Sch} = \\frac{2 G M}{c^2} = \\frac{2 \\times 6.67 \\times 10^{-11} \\times 4.3 \\times 10^6 \\times 1.989 \\times 10^{30}}{(3 \\times 10^8)^2} \\implies R_{Sch} = 1.27 \\times 10^{10} \\, m$. iii. O diâmetro angular $\\phi$ do buraco negro medido a partir da Terra é: $\\phi = \\frac{2 R_{Sch}}{d_0} = \\frac{2 \\times 1.27 \\times 10^{10}}{8.4 \\times 3.08 \\times 10^{19}} \\implies \\phi = 9.8 \\times 10^{-11} \\, rad$. Logo, o diâmetro que poderia resolvê-lo caso a observação fosse feita com $\\lambda = 1.5 \\, mm$ é: $\\phi = \\frac{1.22 \\lambda}{D} \\implies D = \\frac{1.22 \\times 1.5 \\times 10^{-3}}{9.8 \\times 10^{-11}} \\implies D = 1.9 \\times 10^7 \\, m$. Comentário: O diâmetro do telescópio seria maior que o diâmetro da Terra.",
+      "dicas": [
+        "Use a relação entre semieixo maior e distância de observação para calcular $a$ em termos de $d_0$.",
+        "Aplicar a equação do raio de Schwarzschild para determinar o raio do buraco negro."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Equações da órbita elíptica",
+        "Relação entre velocidade orbital e parâmetros orbitais"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    }
+  ]
+}

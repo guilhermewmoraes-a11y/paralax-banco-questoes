@@ -1,0 +1,249 @@
+{
+  "questoes": [
+    {
+      "id": "USAAAO-2025-USAAO202-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/usaaao_2025_usaao202_q01_fig1.png",
+          "legenda": "Figura 1 (Página 2)"
+        }
+      ],
+      "enunciado": "1. (15 pontos) Tracking a Bootes Planet\n\nDavid é um pesquisador que está estudando um exoplaneta terrestre próximo à constelação de Bootes, orbitando uma estrela com massa duas vezes maior do que o Sol. Em 14 de março de 2025, o planeta foi observado a 3 UA da sua estrela pai. Após algum tempo, David o observa novamente e descobre que ele já passou seu ponto mais distante da estrela e está agora a 4 UA.\n\nSe o planeta é conhecido por ter um período de 5 anos e uma excentricidade de 0,5, qual é o menor tempo possível que poderia ter se passado desde a primeira observação em 14 de março de 2025? Assuma que David vê a órbita face-on e que o componente da velocidade do exoplaneta ao longo do eixo semimajor tem sinal oposto nos dois pontos de observação.\n\n3 UA\n\n4 UA",
+      "dicas": [
+        "Use a terceira lei de Kepler para encontrar o semi-eixo maior do sistema.",
+        "Converta as distâncias observadas em anomalias verdadeiras usando a equação da órbita elíptica."
+      ],
+      "resolucao": "Solução: Primeiro, precisamos encontrar o semi-eixo maior do planeta usando a terceira lei de Kepler.\n\n$a^3 = \\frac{G M T^2}{4\\pi^2}$\n\nComo a massa da estrela é duas vezes a massa solar ($M = 2 M_{\\odot}$), e considerando que o período é 5 anos, temos:\n\n$a = \\sqrt[3]{\\frac{G (2 M_{\\odot}) T^2}{4\\pi^2}}$\n\nPara simplificar, usamos a relação para sistemas em unidades astronômicas e anos: $a^3 = \\frac{T^2}{M}$, onde $M$ é a massa da estrela em termos de massas solares.\n\nEntão:\n\n$a = \\sqrt[3]{\\frac{5^2}{2}} = \\sqrt[3]{12.5} \\approx 2.32$ UA\n\nPróximo passo: Encontrar a anomalia verdadeira nos dois pontos observados.\n\nPara o ponto em 3 UA:\n\n$r = a (1 - e^2) / (1 + e \\cos f)$\n\n$\\cos f_3 = \\frac{a(1 - e^2)}{r} - 1$\n\nSubstituindo os valores ($e=0.5$, $r=3$ UA, $a\\approx 2.32$):\n\n$\\cos f_3 = \\frac{(2.32)(1-0.25)}{3} - 1 = \\frac{2.32 \\times 0.75}{3} - 1 = 0.58 - 1 = -0.42$\n\n$f_3 \\approx 99^\\circ$ (anomalia verdadeira)\n\nPara o ponto em 4 UA:\n\n$r = a (1 - e^2) / (1 + e \\cos f)$\n\n$\\cos f_4 = \\frac{a(1 - e^2)}{r} - 1$\n\nSubstituindo os valores ($e=0.5$, $r=4$ UA, $a\\approx 2.32$):\n\n$\\cos f_4 = \\frac{(2.32)(1-0.25)}{4} - 1 = \\frac{2.32 \\times 0.75}{4} - 1 = 0.435 - 1 = -0.565$\n\n$f_4 \\approx 231^\\circ$ (anomalia verdadeira)\n\nAgora, convertemos a anomalia verdadeira para a anomalia excêntrica.\n\nPara o ponto em 3 UA:\n\n$E = \\arccos( e + \\cos f / (1 + e \\cos f) )$\n\nSubstituindo os valores ($e=0.5$, $f_3\\approx99^\\circ$):\n\n$E_3 \\approx 68^\\circ$\n\nPara o ponto em 4 UA:\n\n$E = \\arccos( e + \\cos f / (1 + e \\cos f) )$\n\nSubstituindo os valores ($e=0.5$, $f_4\\approx231^\\circ$):\n\n$E_4 \\approx 260^\\circ$\n\nAgora, convertemos a anomalia excêntrica para a anomalia média.\n\nPara o ponto em 3 UA:\n\n$M = E - e \\sin E$\n\nSubstituindo os valores ($E_3\\approx68^\\circ$, $e=0.5$):\n\n$M_3 \\approx 0.7261$ rad (anomalia média)\n\nPara o ponto em 4 UA:\n\n$M = E - e \\sin E$\n\nSubstituindo os valores ($E_4\\approx260^\\circ$, $e=0.5$):\n\n$M_4 \\approx 5.0326$ rad (anomalia média)\n\nPor fim, calculamos o tempo decorrido usando a anomalia média:\n\n$\\Delta M = \\frac{2\\pi}{T} \\Delta t$\n\n$\\Delta t = \\frac{T}{2\\pi} (M_4 - M_3)$\n\nSubstituindo os valores ($T=5$ anos, $M_4 - M_3 \\approx 4.3065$ rad):\n\n$\\Delta t = \\frac{5}{2\\pi} (4.3065) \\approx 3.39$ anos",
+      "ferramentas": [
+        "Terceira Lei de Kepler",
+        "Anomalia Verdadeira",
+        "Anomalia Excêntrica",
+        "Anomalia Média"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2025-USAAO202-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. (15 pontos) O Olho como uma Câmera\n\nDerive o limite de magnitude para visibilidade naked-eye de uma estrela em ambiente noturno escuro, considerando uma analogia a uma câmera CCD.\n\nAssuma que a principal fonte de ruído é o ruído de fótons (shot noise) e que 'visibilidade' requer um relação sinal-ruído (SNR) ≥ 1.\n\nVocê precisará das seguintes informações:\n\n• O pupil dilatado da pessoa em condições de adaptação noturna tem diâmetro de 6 mm. A eficiência quântica dos cones utilizados para visão noturna é aproximadamente 5% (média ao longo do espectro visível), e o tempo de exposição efetivo é cerca de 30 ms.\n\n• Para uma referência de magnitude conveniente, a intensidade da luz solar no espectro visível é $5 \\times 10^2$ W/m², e a magnitude aparente do Sol é -26.7.\n\nSentido: você pode aproximar todos os fótons visíveis como tendo comprimento de onda $\\lambda = 500$ nm para calcular a energia dos fótons. Isso está próximo da sensibilidade máxima para visão noturna humana.",
+      "dicas": [
+        "Revise os conceitos de Radiação & Fotometria.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução: A expressão completa para o relação sinal-ruído em uma câmera CCD é\n\nSNR $= \\frac{IQt}{\\sqrt{IQt + N_d t + N_r^2}}$\n\nPara simplificar, ignoramos outras fontes de ruído aqui (embora algo como 'corrente escura' exista no olho, feche os olhos em uma sala escura para vê-lo!). A expressão reduz-se à expressão do ruído de fótons: SNR $= \\sqrt{IQt}$. Dado $Q = 0.05$ e $t = 0.03$ s, precisamos de $I = 6.7 \\times 10^2$ fótons/s para atingir SNR = 1.\n\nPara fótons com $\\lambda = 500$ nm, essa intensidade $I$ corresponde a uma potência de $I \\frac{hc}{\\lambda} = 2.6 \\times 10^{-16}$ W. Como isso é a potência que entra no pupil, o fluxo correspondente é\n\n$$F_{limit} = \\frac{2.6 \\times 10^{-16}\\ \\text{W}}{\\pi (3\\ \\text{mm})^2} = 9 \\times 10^{-12}\\ \\text{W/m}^2$$\n\nPor fim, precisamos converter isso para magnitude aparente. Usando a magnitude aparente e fluxo do Sol como referência:\n\n$M_{limit} = M_d - 2.5 \\log_{10} \\left(\\frac{F_{limit}}{F_d}\\right)$\n\nSubstituindo os valores:\n\n$M_{limit} = -26.7 - 2.5 \\log_{10} \\left(\\frac{9 \\times 10^{-12}}{5 \\times 10^2}\\right) = 7.7$\n\nNa realidade, o limite de magnitude para céus escuros puros é aproximadamente 6 a 7, com o valor exato dependendo do observador e das condições climáticas. Nós ficamos próximo da resposta correta!",
+      "ferramentas": [
+        "Radiação & Fotometria"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2025-USAAO202-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. (15 pontos) Sailing\n\nConsidere um supostamente solar sail que começa sua trajetória justa fora da superfície do Sol e visa atingir a órbita de Júpiter. Este é um velo quadrado com tamanho l = 50 m, massa m = 2.0 kg e reflexividade η = 85%. Os demais 15% dos fótons são absorvidos pelo velo. Para simplificar os cálculos, considere apenas a gravidade e a pressão radiante do Sol e assuma que o velo está inicialmente parado com relação ao Sol. Estime quanto tempo levaria para este velo atingir a órbita de Júpiter. Pode-se fazer aproximações razoáveis se necessário, mas certifique-se de declarar e justificar quaisquer aproximações que você faça.",
+      "dicas": [
+        "A pressão radiante é calculada considerando a reflexividade do material.",
+        "Para distâncias grandes, o termo $\\frac{1}{r}$ pode ser ignorado na equação da velocidade."
+      ],
+      "resolucao": "Solução: A pressão radiante é resultado do momento linear dos fótons, dado pela seguinte expressão:\n\n$$p = \\frac{E}{c}$$\n\nOnde $p$ corresponde ao momento linear, $E$ é a energia do fóton e $c$ é a velocidade da luz.\n\nComo o momento linear é conservado após a colisão dos fótons com o velo, é possível escrever a seguinte expressão para a pressão radiante sobre o velo:\n\n$$P_r = \\frac{(1 + \\eta) F_d}{c}$$\n\nOnde $P_r$ é a pressão radiante e $F_d$ é o fluxo solar. Note que o termo $1+\\eta$ vem do fato de uma fração $\\eta$ dos fótons sendo refletidos causar um momento linear na direção oposta ao seu movimento antes da colisão com o velo. Para preservar o momento linear, o velo precisa terminar com $1 + \\eta$ vezes o momento inicial para compensar os fótons refletidos.\n\nConsiderando tanto a pressão radiante quanto a gravidade, é possível encontrar uma expressão para a aceleração $a$ como função da distância $r$ ao Sol:\n\n$$ma = \\frac{(1 + \\eta) F_d}{c} - \\frac{GMm}{r^2}$$\n\nSubstituindo $F_d = \\frac{L_{\\odot}}{4\\pi r^2}$, obtemos:\n\n$$a = \\frac{1}{r^2}\\left[\\frac{(1 + \\eta) l^2 L_\\odot}{4\\pi c m} - \\frac{GM}{r^2}\\right]$$\n\nPara simplificar a notação, define-se um termo contendo todas as constantes na expressão:\n\n$$k = \\frac{(1 + \\eta) l^2 L_\\odot}{4\\pi c m} - GM = (1 + 0.85) \\cdot 50^2 \\cdot 3.827 \\times 10^{26} \\div (4\\pi \\cdot 2.998 \\times 10^8 \\cdot 2.0) - 6.674 \\times 10^{-11} \\cdot 1.989 \\times 10^{30} = 1.0 \\times 10^{20}\\,\\text{m}^3\\text{s}^{-2}$$\n\nUsando a definição de aceleração e a regra da cadeia:\n\n$$a = \\frac{dv}{dt} = \\frac{dv}{dr} \\cdot \\frac{dr}{dt} = v \\frac{dv}{dr} \\implies \\frac{k}{r^2} = v \\frac{dv}{dr} \\implies k \\, dr = v \\, dv$$\n\nIntegrando para encontrar a velocidade do velo:\n\n$$\\int_{R_d}^{r} \\frac{k}{u^2} du = \\int_{0}^{v} v' \\, dv' \\implies \\left[ -\\frac{k}{u}\\right]_{R_d}^{r} = \\frac{v^2}{2} \\implies v = \\sqrt{2k \\left( \\frac{1}{R_d} - \\frac{1}{r}\\right)}$$\n\nComo o raio da órbita de Júpiter é muito maior que o raio do Sol, para a maioria da trajetória, a velocidade do velo é aproximadamente:\n\n$$v \\approx \\sqrt{\\frac{2k}{R_d}} = 5.4 \\times 10^5 \\, \\text{m/s}$$\n\nIsso ocorre porque o termo $\\frac{1}{r}$ é negligível comparado a $\\frac{1}{R_d}$ para a maioria da trajetória.\n\nPortanto, é possível estimar o tempo para chegar à Júpiter como segue:\n\n$$t = \\frac{R_j}{v} = \\frac{5.2 \\times 10^{11}}{5.4 \\times 10^5} \\approx 1.4 \\times 10^6 \\, \\text{s} \\approx 16 \\, \\text{dias}$$\n\nRespostas dentro de um dia deste resultado são aceitáveis.",
+      "ferramentas": [
+        "Equações de movimento em campos gravitacionais",
+        "Pressão radiante e fluxo solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2025-USAAO202-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. (20 points) Gravitational Waves\n\nIn a binary neutron star system, two identical neutron stars of mass $M$ each undergo a circular orbit of radius $R$ around their center of mass. This problem explores the general relativistic effect of gravitational waves on this system, but the system can be approximated as Newtonian circular orbits which radiate energy but remain very nearly circular even though the radius is changing very slowly over time.\n\n**(a)** (5 points) The total gravitational wave luminosity of the system, LGW , can be approximated according to general relativity by a single term which includes only a dimensionless constant, the physical constants G and c, and M and R. Furthermore, c and R are raised to the same power. Using the fact that the dimensionless constant from general relativistic calculations is 2 5, determine the expression for LGW . Use the given value of the dimensionless constant for the remainder of this problem.\n\n**(b)** (5 points) Using the expression from part (a), find an expression for dR dt , the rate of change of the radius R of the circular orbit with respect to time, using the same constants and variables. Hint: d dtpxαq “ αxα´1 dx dt .\n\n**(c)** (3 points) Astronomers measure R = 0.750 AU and the orbital period P = 387 days. Calculate M, the mass of each neutron star, in solar masses.\n\n**(d)** (3 points) Verify the assumption that each orbit can be approximated as circular is valid by calculating the dimensionless parameter dR/dt R/P and commenting on what your calculated value means.\n\n**(e)** (4 points) In seconds and years, calculate tm, the time until a merger between the two neutron stars, under the assumptions that the expression from part",
+      "dicas": [
+        "Use a dimensional analysis approach for part (a) to determine the powers of $G$, $c$, $M$, and $R$.",
+        "For parts (b)-(e), apply Newtonian mechanics with Kepler's laws and gravitational wave energy loss."
+      ],
+      "resolucao": "Solution: See Hartle Gravity Chapter 23 or gravitational waves on Wikipedia for more information.\n\n(a) $L_{\\text{GW}}$ has dimensions of energy per time, or $[M][L]^2/[T]$, where $[M]$ is mass, $[L]$ is length, and $[T]$ is time. $G$ has dimensions $[L]^3/[M][T]^2$, $c$ has $[L]/[T]$, $M$ has $[M]$ and $R$ has $[L]$. According to the problem statement,\n\n$$L_{\\text{GW}} = \\frac{2}{5}G^{\\alpha}c^{\\beta}M^\\gamma R^{\\delta}$$\n\nwhere $\\alpha$ through $\\delta$ are powers to be determined. This gives the following system of equations to be solved:\n\n• For $[M]$: 1 = $-\\alpha + \\gamma$, so $\\gamma = 1 + \\alpha$;\n\n• For $[L]$: 2 = $3\\alpha + 2\\beta$;\n\n• For $[T]$: -3 = $-2\\alpha - \\beta$.\n\nAdding twice the equation for $[T]$ to that for $[L]$ gives $-4 = -$$\\alpha$$, so$$\\alpha = 4$$,$$\\beta = -5$$, and$$\\gamma = 5$$. Thus, we have$$L_{\\text{GW}} = \\frac{2G^4M^5}{5R^5c^5}$$(b) According to the virial theorem or the vis-viva equation, the total energy of a circular orbit of masses$M$and$m$with$a$as the distance between the masses is$E = $-\\frac{GMm}{2a}$$. In this case,$m = M$and$a = 2R$, so$E = $-\\frac{GM^2}{4R}$$. Since$L_{$\\text{GW}$} = $-\\frac{dE}{dt}$$, we have$$L_{\\text{GW}} = -\\frac{dE}{dt} = -\\frac{GM^2}{4R^2}\\frac{dR}{dt}$$so$$\\frac{dR}{dt} = -\\frac{4R^2}{GM^2}L_{\\text{GW}} = -\\frac{4R^2}{GM^2}\\left( \\frac{2G^4M^5}{5R^5c^5} \\right) = -\\frac{8G^3M^3}{5R^3c^5}$$(c) According to Kepler’s Third Law,$G(M + m)P^2 = $4\\pi^2a^3$$. Using the same variables as in part (b), we have$GM P^2 = $16\\pi^2R^3$$, so$$M = \\frac{16\\pi^2R^3}{G P^2} = \\frac{16\\pi^2(0.750 \\cdot 1.496 \\times 10^{11})^3}{(6.674 \\times 10^{-11})(387 \\cdot 24 \\cdot 3600)^2} \\frac{1 M_{\\odot}}{1.989 \\times 10^{30}\\,\\text{kg}} = 1.50 M_{\\odot}$$(d) The dimensionless parameter$$\\frac{|dR/dt|}{R/P}$$is an approximation of the fractional change in radius over one orbit. Its magnitude should be much less than one (and negative because the orbit is shrinking) if each orbit is approximately circular.$$\\left| \\frac{dR}{dt} \\cdot \\frac{P}{R} \\right| = \\frac{8G^3M^3P}{5R^4c^5} = \\frac{8(6.674 \\times 10^{-11})(1.50)(1.989 \\times 10^{30})^3(387 \\cdot 24 \\cdot 3600)}{5(0.750 \\cdot 1.496 \\times 10^{11})^4(2.998 \\times 10^8)^5} = 1.11 \\times 10^{-18}$$As expected, this is much smaller than one and therefore consistent with the assumption. (e) From part (b),$$\\frac{dR}{dt} = -\\frac{8G^3M^3}{5R^3c^5}$$. Separating variables and integrating gives:$$t_m = \\int_0^{t_m} dt = -\\frac{5c^5}{8G^3M^3}\\int_{R_0}^0 R^3 dR = \\frac{5c^5R_0^4}{32G^3M^3}$$Substituting the values:$$t_m = \\frac{5(2.998 \\times 10^8)^5(0.750 \\cdot 1.496 \\times 10^{11})^4}{32(6.674 \\times 10^{-11})(1.50)(1.989 \\times 10^{30})^3} = 7.55 \\times 10^{24}\\,\\text{s} = 2.39 \\times 10^{17}\\,\\text{years}$$The time until merger is much larger than the age of the universe ($$\\approx 13.8$$billion years), so any neutron stars observed to collide must have started much closer than$1.5$AU.$",
+      "ferramentas": [
+        "Dimensão de grandezas para determinar a expressão da luminosidade das ondas gravitacionais",
+        "Lei dos períodos de Kepler para calcular a massa dos neurônios estelares"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2025-USAAO202-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. (30 pontos) Stupendous Man’s Saga\n\nVocê pode tentar subseções sem tentar as partes anteriores, fazendo suposições adequadas e justificando-as.\n\nO famoso Stupendous Man está em uma viagem do escritório da G.R.O.S.S. (sua base) até os Shady Acres (um desenvolvimento residencial assustador) para salvar as florestas que estão se expandindo. Ele viaja em seu Carpete Voador, que sempre segue o caminho ótimo (mais curto) entre quaisquer dois pontos na Terra.\n\nStupendous Man recebe a informação de que Shady Acres tem latitude 23° N. Enquanto isso, ele ouve que o escritório da G.R.O.S.S. também está no hemisfério norte, mas não sabe a latitude específica. Suponha que o Tropic of Cancer esteja localizado em 23,5° N.\n\n**(a)** (2 pontos) Em algum momento, Stupendous Man observa que o Carpete Voador está a latitude de 50° N e está se movendo exatamente para Oeste. Stupendous Man wonders if ele atualmente está mais ao Norte do escritório da G.R.O.S.S. É possível responder esta pergunta sem outras informações? Se sim, qual é a resposta? Se não, explique por quê.\n\n**(b)** (9 pontos) Qual fração do restante do caminho de voo (do seu local atual até os Shady Acres) está acima do Tropic of Cancer?\n\n**(c)** (2 pontos) Para destruir os Shady Acres, Stupendous Man precisa ativar um dispositivo que só pode ser ativado se o Sol estiver diretamente sobre ele (no zênite). Para qual fração do caminho de voo isso seria possível (o mês é desconhecido)?\n\n**(d)** (2 pontos) Stupendous Man descobre que o Sol está atualmente diretamente sobre ele em algum ponto do voo e consegue ativar seu dispositivo! Qual é o mês atual? Apenas uma resposta.\n\n**(e)** (15 pontos) Algum tempo depois, é 21 de junho e Stupendous Man está de volta aos Shady Acres para mostrar a sua parceira, Hobbes, como foi bem-sucedido seu ataque. Ele quer mostrar a Hobbes uma vista aérea maravilhosa da natureza que cresceu ali desde com um voo em balão. Ele nota que o Sol está se pondo, dando rise a uma visão bela! Para mesmerizar Hobbes, Stupendous Man quer manter o Sol no horizonte enquanto ele se põe. Stupendous Man e Hobbes estão atualmente em um balão 100 metros acima da superfície terrestre. Neste momento, qual deve ser a velocidade instantânea (em m/s) do balão para manter o Sol no horizonte enquanto ele se põe? Você pode ignorar os efeitos de refração atmosférica. Para ajudá-lo, aqui estão algumas regras de diferenciação: 1. $\\frac{d}{dx} \\text{arccos}(x) = -\\frac{1}{\\sqrt{1-x^2}}$ 2. $\\frac{d}{dx} f(g(x)) = \\frac{df}{dg} \\cdot \\frac{dg}{dx}$ 3. $\\frac{d}{dx} (x^n) = nx^{n-1}$",
+      "dicas": [
+        "Use a regra do cosseno esférico para encontrar os arcos.",
+        "O Sol está se movendo em um pequeno círculo paralelo à Equador Celeste durante o pôr do sol."
+      ],
+      "resolucao": "Solução:\n\n(a) Sabemos que Stupendous Man está no caminho mais curto possível, que deve ser um grande círculo.\n\nPortanto, se Stupendous Man estiver se movendo exatamente para Oeste, isso deve ser o ponto mais norte da trajetória de seu voo e, assim, ele deve estar ao Norte do ponto de partida, já que ambos os destinos estão no Hemisfério Norte.\n\n(b) O Tropic of Cancer é um círculo de latitude na Terra localizado em aproximadamente 23,5° N do Equador (um aluno pode usar um valor mais preciso, o que dará uma resposta ligeiramente diferente).\n\nAgora, desenhe o arco conectando o Pólo Norte da Terra (N) ao local atual de Stupendous Man (A), que sabemos deve ser o ponto mais alto no grande círculo conectando G.R.O.S.S. e Shady Acres. Isso implica que $\\angle BAN = 90^\\circ$.\n\nNote que isso cria o triângulo esférico $\\triangle NBA$ como visto na figura. Em seguida, desenhe o arco conectando N ao ponto de interseção do caminho de voo com o Tropic of Cancer, chamado este ponto T.\n\nEstamos interessados no comprimento do arco AT, que nos dará a fração do caminho de voo acima do Tropic of Cancer.\n\nPara encontrar o comprimento de AT, note que por construção, $NA = 90^\\circ - 50^\\circ = 40^\\circ$, $NT = 90^\\circ - 23.5^\\circ = 66.5^\\circ$. Aplicando a regra do cosseno, encontramos que:\n\n$$\\cos(NT) = \\cos(NA)\\cos(AT) + \\sin(NA)\\sin(AT)\\cos(90^\\circ)$$\n\nA fração do caminho de voo acima do Tropic of Cancer deve ser $AT/AB$. Para encontrar AB, note que $NB = 90^\\circ - 23^\\circ = 67^\\circ$. Aplicando novamente a regra do cosseno:\n\n$$\\cos(NB) = \\cos(NA)\\cos(AB) + \\sin(NA)\\sin(AB)\\cos(90^\\circ)$$\n\nPortanto, a resposta é $58.63^\\circ / 59.33^\\circ = 0.988$.\n\n(c) O declinação máxima que o Sol atinge ao longo do ano é de 23,5° N no Solstício de Verão. Portanto, qualquer parte do caminho abaixo de 23,5° terá algum momento do ano em que o Sol pode estar diretamente sobre ele. Assim, a resposta é simplesmente o complemento da resposta da parte (b), ou seja, $0.012$.\n\n(d) Novamente, se o Sol estiver atualmente diretamente sobre ele, a declinação deve ser próxima do valor máximo de 23,5° N, então a data deve estar próximo ao Solstício de Verão. A resposta é junho/julho.\n\n(e) Como o balão está se movendo verticalmente, primeiro encontramos a velocidade angular do Sol perpendicular ao horizonte. Em seguida, encontramos uma expressão para a velocidade do balão e equacionamos as duas.\n\nDado que é 21 de junho, assumiremos que a data atual é o Solstício de Verão. Em particular, sabemos que $\\delta_d = 23.5^\\circ$ N. Além disso, o Sol move-se em um pequeno círculo paralelo à Equador Celeste.\n\nA velocidade angular do Sol na esfera celeste é $\\omega_c = \\frac{2\\pi}{24h60m60s} = 7.2722e-5$ rad/s.\n\nPara qualquer declinação do Sol, o ângulo horário H varia ao longo do dia a uma taxa constante de $\\frac{dH}{dt} = \\omega_c$.\n\nO próximo passo é obter uma expressão para a taxa de variação da altitude $a$ do Sol (equivalente à velocidade angular do Sol perpendicular ao horizonte) durante o pôr do sol como função de $\\delta_d$, H e a latitude $\\lambda$:\n\n$$\\sin(a) = \\sin(\\delta_d)\\sin(\\lambda) + \\cos(\\delta_d)\\cos(\\lambda)\\cos(H)$$\n\nDiferenciando em relação ao tempo:\n\n$$\\cos(a)\\frac{da}{dt} = -\\cos(\\delta_d)\\cos(\\lambda)\\sin(H)\\frac{dH}{dt}$$\n\nDurante o pôr do sol, $a = 0^\\circ$. Também é conhecido que durante o nascer e o pôr do sol, a seguinte expressão é válida: $\\cos(H) = -\\tan(\\delta_d)\\tan(\\lambda)$.\n\nUsando a identidade trigonométrica $\\sin^2 \\theta + \\cos^2 \\theta = 1$, segue-se que $\\sin(H) = \\sqrt{\\frac{a}{1 - \\tan^2(\\delta_d)\\tan^2(\\lambda)}}$.\n\nComo o Sol se põe a oeste do meridiano local, o ângulo horário deve estar no intervalo $(0h, 12h)$, então seu seno é positivo. Portanto, a expressão final para a velocidade angular do Sol perpendicular ao horizonte é:\n\n$$\\omega = \\frac{da}{dt} = -\\cos(\\delta_d)\\cos(\\lambda)\\sqrt{\\frac{a}{1 - \\tan^2(\\delta_d)\\tan^2(\\lambda)}}\\omega_c = -0.0000603$ $\\text{rad/s}$$\n\nO sinal negativo apenas indica que o Sol está se pondo e não nascer.\n\nAgora, encontramos uma relação entre a altura h do balão e o ângulo abaixo do horizonte θ (veja a figura).$$\n\n![Figura 1 (Página 9)](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaao202_q05_fig1.png)\n\n![Figura 2 (Página 11)](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaao202_q05_fig2.png)",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "USAAAO-2025-USAAO202-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "7. (55 points) Planetary Defense\n\nOh no! Asteroid B612 is on a collision course with the Earth. Its relevant orbital and physical parameters are as follows:\n\nParameter\tValue\n\nSemi-major axis $a$ \t2.00 AU\n\nEccentricity $e$\t0.50\n\nInclination $i$\t10.0\\textdegree\n\nArgument of perihelion $\\omega$\t0\\textdegree\n\nMass $m$\t$6.40 \\times 10^8$ kg\n\nThe orbit is shown in the diagram (not to scale). B612’s orbit crosses Earth’s orbit at B612’s perihelion.\n\nB612 is currently at its aphelion, and is on a course to impact Earth at B612’s next perihelion, half an\n\norbit from now. Specifically, its trajectory puts it on a course to precisely intersect the center of the\n\nEarth (if it could pass through the surface).\n\nAssume for all parts that Earth is on a circular orbit with zero inclination.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaao202_q07_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaao202_q07_fig2.png)\n\n**(a)** (10 points) The effect of Earth’s gravity can make this problem tricky. But there is a useful simplification that you can make. Consider an asteroid that is approaching Earth at relative velocity $v$. If unperturbed by Earth’s gravity, it would pass a distance $b$ from the Earth’s center ($b$ is known as the impact parameter). In the presence of Earth’s gravity, this trajectory might be deflected so that the asteroid impacts Earth, even if $b$ is larger than $R_\\text{E}$ (see diagram.) The largest $b$ such that the asteroid impacts Earth is called $R_{\\text{eff}}$, the effective collision radius. Find an expression for $R_{\\text{eff}}$. What are $v$ and $R_{\\text{eff}}$ for B612’s approach? Once we have calculated $R_{\\text{eff}}$, we can ignore Earth’s gravity for the remaining parts by just assuming there will be an impact if $b < R_{\\text{eff}}$.\n\n**(b)** (5 points) If B612 were to hit Earth, what would be the kinetic energy of the collision? For comparison, a typical nuclear explosion has an energy of around $10^{15}$ to $10^{16}$ J. Thankfully, a spacecraft similar to the 2022 Double Asteroid Redirection Test (DART) mission has just arrived at B612 to impact it at high speed and deflect its trajectory away from Earth. For the rest of this problem, we will determine whether this mission can succeed.\n\n**(c)** (10 points) The kinetic deflector is similar to DART, with a moderate upgrade to mass and speed. It has a mass of 2000 kg and will impact B612 with a relative velocity of $10$ km/s. DART observed a momentum transfer of about $4\\times$ what would be expected from a fully inelastic collision, due to recoil from ejecta produced by the collision. Assume this collision will have the same $4\\times$ enhancement. How much of a change in velocity ($\\Delta v$) can we expect to impart with this kinetic deflector?\n\n**(d)** (5 points) Make the (completely unrealistic) assumption that the kinetic deflector can hit B612 in any direction, and the achievable impact velocity is independent of the direction. What direction(s) would be most effective for deflecting B612 away from the Earth? Justify your reasoning, though you don’t need to prove it rigorously.\n\n**(e)** (5 points) Before the deflection (which occurs at B612’s aphelion), the perihelion of B612’s orbit is at point $P$. After the deflection, the new perihelion is at point $P_1$. What is the distance between $P_1$ and $P$? Is this distance on its own enough for B612 to miss the Earth? Hint: We are doing small perturbations, so make use of first-order Taylor expansions!\n\n**(f)** (5 points) After the deflection, B612 reaches point $P_1$ at time $t_1$. What is $|t_1 - t|$? Knowing that Earth still reaches point $P$ at time $t$, how far is Earth from point $P$ at time $t_1$?\n\n**(g)** (5 points) Shift to a reference frame where Earth is at rest as B612 passes by. As seen in this reference frame, what is the angle between B612’s trajectory and the ecliptic plane as B612 is approaching Earth? Hint: It’s not $10\\textdegree$.\n\n**(h)** (10 points) After the deflection, what is the minimum approach distance $d$ of B612 to Earth? Hints: • The closest approach does not occur at time $t_1$. • Keep using the reference frame from part (g). It makes this part much easier as well. • You will need all the results you got in parts [a] through [h].",
+      "dicas": [
+        "Use conservação de momento angular e energia para encontrar $R_{\\text{eff}}$.",
+        "O impacto ocorre quando a velocidade relativa é suficiente para que o asteroide atinja a Terra."
+      ],
+      "resolucao": "Solução:\n\n(a) Uma abordagem é usar conservação de momento angular e energia.\n\nSe $R_{\\text{eff}}$ é o raio efetivo, então no trajeto perturbado, o asteroide deve justamente tocar a superfície da Terra (a distância $R_\\text{E}$ do centro terrestre). Vamos chamar a velocidade nesse ponto de $v_s$.\n\nO momento angular quando o asteroide entra no campo gravitacional da Terra é $v R_{\\text{eff}}$. A conservação de momento angular diz que\n\n$$v_s R_\\text{E} = v R_{\\text{eff}}$$\n\nQuando o asteroide toca a Terra, ele tem energia potencial gravitacional $- \\frac{G m M_\\text{E}}{R_\\text{E}}$. Quando entra no campo gravitacional da Terra, sua energia potencial gravitacional é (assintoticamente) zero.\n\nA conservação de energia diz que\n\n$$\\frac{1}{2} m v_s^2 - \\frac{G m M_\\text{E}}{R_\\text{E}} = \\frac{1}{2} m v^2$$\n\nJuntando essas equações, podemos resolver para $v_s$ e $R_{\\text{eff}}$ em termos de parâmetros conhecidos, dando:\n\n$$R_{\\text{eff}} = R_\\text{E} \\left( 1 + \\frac{2 G M_\\text{E}}{v^2 R_\\text{E}} \\right)^{-1}$$\n\nIntuitivamente, $R_{\\text{eff}}$ sempre será maior ou igual a $R_\\text{E}$ e é maior para velocidades menores, já que asteroides mais lentos são deflectados com mais força.\n\nAgora precisamos calcular $v$ e $R_{\\text{ef}}$ para este caso específico. Vamos mudar para o referencial do Sol. Na perihelio, a velocidade de B612 é:\n\nv_p $= \\sqrt{G M_\\odot \\left( \\frac{2}{a} - \\frac{1}{a (1-e^2)} \\right)}$\n\nCom $a$ = 2.00 AU e $e$ = 0.50, temos:\n\nv_p $= \\sqrt{G M_\\odot \\left( \\frac{2}{2} - \\frac{1}{2 (1-0.25)} \\right)} = \\sqrt{G M_\\odot \\left( 1 - \\frac{1}{1.5} \\right)} = \\sqrt{G M_\\odot \\cdot \\frac{1}{3}}$\n\nUsando $G M_\\odot$ = $4 \\times 10^2$ km/s² (para 1 AU), temos:\n\nv_p $= \\sqrt{\\frac{4 \\times 10^2}{3}} \\approx 36.5 \\text{ km/s}$\n\nA velocidade do Sol em relação à Terra é $v_\\text{T} = 29.8$ km/s.\n\nO vetor relativo é:\n\nv = |$\\vec{v}_p - \\vec{v}_T$| $= \\sqrt{v_p^2 + v_T^2 - 2 v_p v_T \\cos(10^\\circ)} \\approx 8.8 \\text{ km/s}$\n\nSubstituindo em $R_{\\text{eff}}$:\n\n$$R_{\\text{eff}} = R_\\text{E} \\left( 1 + \\frac{2 G M_\\text{E}}{(8.8)^2 R_\\text{E}} \\right)^{-1} \\approx 1.61 R_\\text{E} = 1.03 \\times 10^4 \\text{ km}$$\n\n(b) O impacto não ocorre com a velocidade $v$ calculada anteriormente, mas com $v_s$, já que B612 ganha velocidade ao cair no campo gravitacional da Terra. A energia cinética de impacto é:\n\nE $= \\frac{1}{2} m v_s$^2\n\nComo encontramos em $(a), \\frac{1}{2} m v_s^2 = \\frac{1}{2} m v^2 + G m M_\\text{E}/R_\\text{E}$, então:\n\nE = $6.5 \\times 10^{16} \\text{ J}$\n\n(c) Em uma colisão completamente inelástica, os dois corpos ficam unidos e o momento linear é conservado:\n\nm_1 v_1 + m_2 v_2 = (m_1 + m_2) v_f\n\nTomando $m_1$ como a nave espacial e $m_2$ como B612 ($m_2 \\approx m_1$), temos:\n\nv_f = $3.1 \\text{ cm/s}$\n\nSe o momento linear transferido é $4\\times$ maior, então podemos alcançar um $\\Delta v$ de $12.5$ cm/s.\n\n(d) A abordagem mais eficiente é impactar B612 ao longo ou contra a direção de seu movimento em torno do Sol. Isso aumenta significativamente a energia cinética, enquanto um impacto perpendicular não altera o momento angular orbital.\n\n![Figura 3 (Página 23)](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaao202_q07_fig3.png)",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

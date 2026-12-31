@@ -1,0 +1,94 @@
+{
+  "questoes": [
+    {
+      "id": "OWAO-2024-OWAO24-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m3-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. Concentration of the molecules — 2 pt. + 1 pt. (formula + estimation)\n\n2. Mean free path — 2 pt. + 1 pt.\n\n3. Characteristic velocity of molecules — 2 pt. + 1 pt.",
+      "dicas": [
+        "Lembre-se das fórmulas básicas de cinética molecular para gases ideais.",
+        "Use valores típicos de temperatura e pressão atmosférica na estimativa."
+      ],
+      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "ferramentas": [
+        "Fórmula da concentração de moléculas em termos de densidade e volume",
+        "Relação entre comprimento médio de livre trajeto e velocidade característica"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Apresentar fórmula correta para concentração de moléculas",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Realizar estimativa razoável da concentração com base em dados reais ou hipotéticos",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Apresentar fórmula correta para comprimento médio de livre trajeto das moléculas",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Realizar estimativa razoável do comprimento médio de livre trajeto com base em dados reais ou hipotéticos",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "Apresentar fórmula correta para velocidade característica das moléculas",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "OWAO-2024-OWAO24-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Um radiotelescopio RT-22 (CrAO) possui um espelho com diâmetro de 22 m e comprimento focal $F$ igual a 9,5 m. Eles vão observar o Sol no primeiro sidelobe do padrão de radiação do telescópio (veja Figura 7) em uma frequência de 420 MHz. Um receptor está localizado no foco principal do espelho. Considere o espelho como esférico. Determine a distância entre o centro do espelho e o centro da sombra do receptor na superfície do espelho.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/owao_2024_owao24_q04_fig1.png)",
+      "dicas": [
+        "Use a fórmula da resolução de difração para calcular o ângulo angular do primeiro sidelobe.",
+        "A distância linear é proporcional ao ângulo angular e à distância focal."
+      ],
+      "resolucao": "Para resolver este problema, precisamos calcular a distância linear correspondente ao primeiro sidelobe do padrão de difração.\n\n1. **Calcular o comprimento de onda**:\n\n   $\\lambda = \\frac{c}{\\nu} = \\frac{3.00 \\times 10^8 \\, \\text{m/s}}{420 \\times 10^6 \\, \\text{Hz}} = 0.714 \\, \\text{m}$.\n\n2. **Estimar o ângulo angular do primeiro sidelobe**:\n\n   O raio angular do disco de Airy é $1.22\\frac{\\lambda}{D}$. A distância entre os mínimos consecutivos é aproximadamente $\\frac{\\lambda}{D}$, então o ângulo angular entre o pico principal e o primeiro sidelobe é cerca de $0.45 \\times \\frac{\\lambda}{D}$.\n\n3. **Calcular a distância linear**:\n\n   A distância linear $d$ é dada por $d = F \\cdot \\theta$, onde $F = 9,5 \\, \\text{m}$ e $\\theta = 0.45 \\times \\frac{\\lambda}{D}$. Substituindo os valores:\n\n   $d = 9.5 \\cdot 0.45 \\cdot \\frac{0.714}{22} \\approx 3,5 \\, \\text{m}$.\n\n**Observações**: A esfericidade do espelho pode ser ignorada devido à pequena amplitude angular obtida. O problema não exige considerar efeitos como aberração cúbica ou diferenças entre caminhos ao longo da superfície do espelho, já que a precisão dos dados fornecidos permite apenas duas casas decimais.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/owao_2024_owao24_q04_fig2.png)",
+      "ferramentas": [
+        "Fórmula da resolução de difração: $1.22\\frac{\\lambda}{D}$",
+        "Relação entre ângulo angular e distância linear"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

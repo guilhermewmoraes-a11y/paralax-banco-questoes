@@ -1,0 +1,371 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2023-2023T2GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Fulano Astronomias (10 pontos)\n\nObservações de uma estrela hipotética da classe M, pertencente à sequência principal e localizada a d = 1,3 pc de distância mostram que seu fluxo tem quedas periódicas regulares a cada 11 dias, o que indicaria a possibilidade de um exoplaneta em órbita da estrela.\n\nSabendo que a magnitude aparente dessa estrela vista da Terra é m = 7,87 e que estrelas da sequência principal obedecem à relação L 9 M 3 de massa-luminosidade, encontre o semi-eixo maior da órbita do possível exoplaneta. Despreze quaisquer efeitos de extinção.",
+      "dicas": [
+        "Use a relação de Pogson para converter magnitude aparente em luminosidade.",
+        "A massa da estrela pode ser calculada usando $L \\propto M^3$."
+      ],
+      "resolucao": "Solução: A razão dos fluxos de duas estrelas pode ser escrita como:\n\n$$\\frac{F_1}{F_2} = \\frac{L_1}{L_2} \\left( \\frac{d_2}{d_1} \\right)^2$$\n\n\\nCom esse resultado, podemos comparar a estrela do exercício com o Sol à distância de 10 pc usando Pogson para encontrar a luminosidade da estrela:\n\n$$m - m_d = -2.5 \\log_{10} \\left( \\frac{L}{L_d} \\right) \\left( \\frac{d}{10 \\, \\text{pc}} \\right)^2$$\n\n\\nLogo, $L = 10^{-3} L_d$.\n\nPela relação massa-luminosidade do enunciado encontramos a massa da estrela:\n\n$$\\left( \\frac{M}{M_d} \\right)^3 = \\frac{L}{L_d}\\quad \\Rightarrow\\quad M = 0.1 M_d$$\n\nAs quedas periódicas do fluxo da estrela indicam momentos de trânsito. O tempo entre dois trânsitos sucessivos nessas condições equivale ao período orbital do exoplaneta, assim $P = 11$ dias. Pela 3° lei de Kepler:\n\n$$\\frac{P^2}{a^3} = \\frac{4\\pi^2}{G M}\\quad \\Rightarrow\\quad a = \\sqrt[3]{\\frac{G M P^2}{4\\pi^2}}$$\n\nAssim, encontramos finalmente que:\\na = 0.045 UA",
+      "ferramentas": [
+        "Relação de Pogson",
+        "Lei de Kepler"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "TREIN-2023-2023T2GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Em Itabaiana (PB) (Φita \" 7\\u2084191462 S, λita \" 35\\u2084191592 O), um observador localiza o Sol com altura h = 43\\u2084451262 e azimute A = 82\\u2084241402, medido a partir do Norte em sentido Leste. No mesmo instante, um observador em Penang (ϕpen \" 5\\u208417172 N) visualiza o Sol no horizonte durante o ocaso. Com isso, calcule a longitude da cidade para que a localizemos no globo. Considere que as observações ocorram no equinócio de outono do hemisfério norte.",
+      "dicas": [
+        "Use a lei dos cossenos para calcular o ângulo horário do Sol em Itabaiana.",
+        "Para Penang, no ocaso, hD = 0\\u2084 e δd = 0\\u2084."
+      ],
+      "resolucao": "Solução:\n\n\\nEm Itabaiana (PB) temos a seguinte situação:\n\n![Figura 1 (Página 5)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t2ga_q02_fig1.png)\n\n\\nJá em Penang a situação é semelhante à essa:\n\n\\nEntão, como as duas observações são feitas no mesmo horário, basta saber a diferença entre os \"ângulos horários\" do Sol nas duas localidades e teremos a diferença de longitudes entre Penang e Itabaiana.\n\n\\nDa lei dos cossenos em Itabaiana temos:\n\n\\ncos(90\\u2084 - h) = cos(90\\u2084 - δd)cos(90\\u2084 - Φ) + sin(90\\u2084 - δd)sin(90\\u2084 - Φ)cos(∆H)\n\n\\nsin h = sin δd sin Φ + cos δd cos Φ cos(∆H)\n\n\\nComo δd = 0\\u2084:\n\n\\nsin h = cos Φ cos(∆H)\n\n\\nComo o azimute está entre 0 e 180\\u2084:\n\n∆H = arccos(sin h / cos Φ)\n\n\\nAssim, ∆H = 45\\u2084471212.\n\n\\nJá em Penang temos, pela lei dos cossenos:\n\n\\ncos(90\\u2084 - hD) = cos(90\\u2084 - δd)cos(90\\u2084 - ΦD) + sin(90\\u2084 - δd)sin(90\\u2084 - ΦD)cos(Hd)\n\n\\nsin hD = sin δd sin ΦD + cos δd cos ΦD cos(Hd)\n\n\\nComo δd = 0\\u2084 e, por ser o pôr do Sol, hD = 0\\u2084:\n\n0 = cos ΦD cos Hd\n\n0 = cos Hd\n\n\\nAssim, Hd = 90\\u2084.\n\n\\nLogo, a diferença de longitudes entre Penang e Itabaiana é ∆λ = ∆H + Hd = 135\\u2084471212.\n\n\\nComo o Sol está mais a Oeste em Penang do que em Itabaiana, Penang só pode estar a Leste de Itabaiana, assim concluindo que a longitude de Penang é:\n\nλ = 100\\u2084271222 E\n\n![Figura 2 (Página 6)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t2ga_q02_fig2.png)",
+      "ferramentas": [
+        "Lei dos cossenos na esfera celestial",
+        "Cálculo de ângulos horários"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2023-2023T2GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. Nédra e Zapiza (12 pontos)\n\nDuas estrelas fictícias, Nédra e Zapiza, se formaram simultaneamente no mesmo local do espaço.\n\nUma vez criadas, considere, por simplicidade, que as estrelas partiram com velocidades de mesmo módulo em sentidos opostos, e se mantiveram em movimento retilíneo e uniforme. Atualmente,\n\nambolas são observadas sobre o mesmo meridiano, com as seguintes propriedades astrométricas:\n\n• Declinação de Nédra: $\\delta_1 = 34,3\"$\n\n• Movimento próprio de Nédra: $\\mu_1 = 44,7$ mas/ano (milissegundos de arco por ano)\n\n• Declinação de Zapiza: $\\delta_2 = -32,3\"$\n\n• Movimento próprio de Zapiza: $\\mu_2 = 22,2$ mas/ano (milissegundos de arco por ano)\n\nDetermine, em milhões de anos, o tempo transcorrido desde a formação das estrelas.",
+      "dicas": [
+        "O movimento próprio é a velocidade angular em declinação.",
+        "Use a lei dos senos para relacionar as distâncias e os ângulos."
+      ],
+      "resolucao": "Solução:\n\nPrimeiramente, deve-se perceber que, devido às estrelas terem se movido de forma retilínea e uniforme e serem observadas sobre o mesmo meridiano atualmente, elas só podem ter se movido, na esfera celeste, ao longo desse meridiano; isto é, o movimento próprio das estrelas é em declinação, somente. Com isso, observe o diagrama a seguir:\n\n![Figura 1 (Página 8)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t2ga_q03_fig1.png)\n\nDefinimos como $v \\rightarrow$ a velocidade das estrelas, $r_1$, $r_2 \\rightarrow$ as distâncias de cada uma até nós atualmente, $T \\rightarrow$ o tempo requerido, bem como os ângulos $\\theta_1$ e $\\theta_2$ mostrados na figura.\n\nPrimeiramente, podemos escrever os movimentos próprios de cada estrela como:\n\n$$\\mu_1 = v \\sin \\theta_1 / r_1$$\n\n$$\\mu_2 = v \\sin \\theta_2 / r_2$$\n\nNo triângulo com vértices no centro da esfera celeste e nas demais estrelas nos dias de hoje, aplicamos a lei dos senos:\n\n$$\\frac{2vT}{\\sin(\\delta_1 - \\delta_2)} = \\frac{r_1}{\\sin \\theta_2} = \\frac{r_2}{\\sin \\theta_1}$$\n\nSubstituindo $\\sin \\theta_1$ e $\\sin \\theta_2$ encontrados previamente na expressão passada:\n\n$$\\frac{2vT}{\\sin(\\delta_1 - \\delta_2)} = \\frac{v r_1}{r_2 \\mu_2} = \\frac{v r_2}{r_1 \\mu_1}$$\n\nDo último par de equações, segue-se facilmente que $r_1 / r_2 = \\sqrt{\\mu_2 / \\mu_1}$. Logo, elevando-se ambos os membros da primeira igualdade ao quadrado e utilizando tal resultado:\n\n$$\\frac{4v^2 T^2}{\\sin^2(\\delta_1 - \\delta_2)} = \\frac{v^2}{\\mu_1 \\mu_2} \\cdot 2 \\sqrt{\\mu_1 \\mu_2}$$\n\nSimplificando, obtemos:\n\n$$T = 3.0 \\times 10^6 \\text{ anos} = 3.0 \\text{ milhões de anos}$$",
+      "ferramentas": [
+        "Lei dos Senos",
+        "Relações trigonométricas"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2023-2023T2GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. Pulsações em um sistema binário (13 pontos)\n\nConsidere um sistema binário composto por duas estrelas de nêutrons de massas idênticas e iguais a 1,5 Md. Uma das estrelas é um pulsar com um período de 2 s. Devido ao efeito Doppler, contudo, existe uma variação aparente no período mensurado aqui na Terra. Calcule a diferença entre os períodos aparentes máximo e mínimo.\n\nDados: O sistema é edge-on, e as órbitas são circulares, demorando 8 h para completar uma revolução.",
+      "dicas": [
+        "Use a Terceira Lei de Kepler para encontrar o semi-eixo maior do sistema binário.",
+        "Calcule a velocidade orbital das estrelas usando a distância ao centro de massa."
+      ],
+      "resolucao": "Solução:\n\nDa Terceira lei de Kepler, podemos encontrar o semi-eixo maior do binário, que equivale à distância entre às estrelas:\n\n$$a = \\left( \\frac{P^2 G M}{4 \\pi^2} \\right)^{1/3}$$\n\nSendo $M = 3 M_d$ a massa total do sistema. Como elas possuem massas iguais, a distância $r$ de uma delas ao centro de massa é $a/2$. Logo, a velocidade orbital $v$ de qualquer estrela é:\n\nv $= \\frac{2\\pi r}{P} = \\frac{\\pi a}{P}$\n\nConsidere que o pulsar esteja em aproximação. Entre duas passagens consecutivas do feixe pela direção da Terra, transcorre um tempo $P$. Nesse tempo, a luz percorreu uma distância $c P$, enquanto o pulsar, $v P$. A distância entre um feixe de luz e o ponto de emissão do próximo, portanto, é $(c - v)P$. Para um observador na Terra, as duas detecções são separadas por um intervalo:\n\n$$P_{\\text{mín}} = \\frac{(c - v)}{c} P$$\n\n. Analogamente, no afastamento, o intervalo mensurado é\n\n$$P_{\\text{máx}} = \\frac{(c + v)}{c} P$$\n\n. A diferença, portanto:\n\n$$\\Delta P = P_{\\text{máx}} - P_{\\text{min}} = \\frac{2v}{c} P$$",
+      "ferramentas": [
+        "Terceira Lei de Kepler",
+        "Efeito Doppler"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2023-2023T2GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap03",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. Extinção interestelar (20 pontos)\n\nConsidere uma estrela B, de magnitude absoluta visual $M_{V,B}$ = -3,18 e correção bolométrica $B_C$ = -1,6, além de outra estrela A, que fica no caminho entre a Terra e B. Astrônomos na Terra coletam os seguintes dados fotométricos:\n\n• Magnitude aparente bolométrica de B: $m_{bol,B}^{T}$ = 17,6\n\n• Índice de cor de B: $(B - V)_B^{T}$ = 2,24\n\n• Índice de cor de A: $(B - V)_A^{T}$ = 1,85\n\nEm que o sub-índice X/Y indica que a medição do astro X foi feita a partir do astro Y. Já astrônomos nas vizinhanças da estrela A coletaram os seguintes dados:\n\n• Magnitude aparente visual do Sol: $V_d^{A}$ = 21,1\n\n• Índice de cor de B: $(B - V)_B^{A}$ = 1,15\n\nQuais são os índices de cor intrínsecos das estrelas A e B? Qual estrela é mais quente?\n\nDica: Considere que o excesso de cor $E_{B-V}$ e a extinção na banda visual $A_V$ se relacionam como:\n\n$$E_{B-V} = \\frac{A_V}{3,1}$$",
+      "dicas": [
+        "Revise os conceitos de Carta Celeste & Observação.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\nPrimeiramente, notamos que:\n\n$$\\begin{cases}\n\nE_{(B-V)}^{B,T} = a_V \\cdot d_B / 3.1 \\\\\n\nE_{(B-V)}^{A,T} = a_V \\cdot d_A / 3.1 \\\\\n\nE_{(B-V)}^{B,A} = a_V \\cdot (d_B - d_A) / 3.1\n\n\\end{cases}$$\n\nAssim:\n\n$$E_{(B-V)}^{B,T} - E_{(B-V)}^{A,T} = E_{(B-V)}^{B,A}$$\n\n$$\\left[(B - V)_B^T - (B - V)_B,0 \\right] - \\left[(B - V)_A^T - (B - V)_A,0 \\right] = \\left[(B - V)_B^A - (B - V)_B,0 \\right]$$\n\nResolvendo:\n\n$$(B - V)_A,0 = (B - V)_B^{A} + (B - V)_A^{T} - (B - V)_B^{T}$$\n\n$$(B - V)_A,0 = 1.15 + 1.85 - 2.24 = 0.76$$\n\nCom isso, podemos encontrar $A_V$, $A_{T}$:\n\n$$A_{V,T} = \\frac{3.1 \\cdot E_{(B-V)}^{A,T}}{(B - V)_A^T - (B - V)_A,0}$$\n\nAgora vamos encontrar a distância $d_A$ da Terra à estrela A. Para isso, usamos o módulo de distância aplicado para o Sol visto a partir de A:\n\n$$V_d^{A} = M_V,d + 5 \\log(d_A) - 5 + A_{V,T}$$\n\nPara encontrar o coeficiente de extinção $a_V$:\n\n$$a_V = \\frac{A_{V,T}}{d_A}$$\n\nPara o cálculo de $V_B^{T}$:\n\nAssim, aplicamos o módulo de distância até B:\n\n$$V_B^{T} - M_V,B = 5 \\log(d_B) - 5 + a_V d_B$$\n\n$$d_B = \\frac{V_B^{T} - M_V,B + 5}{\\log(10)} - \\frac{a_V}{5}$$\n\nPor iteração, obtemos $d_B$ = 8,72 kpc. Finalmente, temos para $(B - V)_B,0$:\n\n$$E_{(B-V),B}^{T} = (B - V)_B^T - (B - V)_B,0$$\n\n$$(B - V)_B,0 = (B - V)_B^T - a_V d_B / 3.1$$\n\n$$(B - V)_B,0 = 2.24 - \\frac{a_V \\cdot 8.72}{3.1}$$\n\nComo $(B - V)_B,0 < (B - V)_A,0$, então a estrela B é mais azul e, portanto, mais quente.",
+      "ferramentas": [
+        "Carta Celeste & Observação"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "origemCartaNaTeorica": true
+    },
+    {
+      "id": "TREIN-2023-2023T2GA-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6. (Pôr do Sol em Dubai - 30 pontos)\n\nO Burj Khalifa é a mais alta estrutura já erguida pela humanidade. O edifício, localizado em Dubai pϕ \" 25°31'56\" Nq, nos Emirados Árabes Unidos, possui um deck de observação a 452 m do solo.\n\nDurante sua curta visita a Dubai, o time da IOAA 2022 se espantou com a grandiosidade da construção. Eles, então, decidiram verificar a esfericidade do nosso planeta. Considere que a observação ocorra no equinócio de outono do hemisfério norte.\n\n(a) (10 pontos) Primeiramente, o time decidiu averiguar a possibilidade de observar dois ocasos no mesmo dia. Considere que o time parta do solo em um dos elevadores quando a borda superior do Sol se esconde no horizonte. Calcule a velocidade média mínima de subida para que a equipe chegue ao deck a tempo de ver a borda inferior do Sol tocar o horizonte novamente.\n\n(b) (20 pontos) Uma vez no deck, um segundo teste a ser feito é fotografar o horizonte, averiguando se existe alguma curvatura aparente. Considere que se fotografa com uma câmera como a da Figura 2, que projeta a imagem em um retângulo de dimensões 120\" (horizontal) por 90\" (vertical). Na Figura 3, vemos uma representação esquemática (exagerada) da foto.\n\nEncontre a razão entre as distâncias w (entre o ponto mais alto e o mais baixo da curvatura do horizonte) e y (altura da imagem), marcados na Figura 3.\n\n![Legenda](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t2ga_q06_fig1.png)\n\nFigura 2: Esquema da projeção simples\n\n![Legenda](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t2ga_q06_fig2.png)",
+      "dicas": [
+        "Use a relação de diferença de altura entre horizontes (DIP) para calcular o deslocamento vertical do Sol.",
+        "Considere que no equinócio, a declinação solar é zero."
+      ],
+      "resolucao": "Solução:\n\n(a) A elevação de um observador em relação ao solo expande seu horizonte sensível, que passa a ser uma circunferência paralela ao horizonte racional. Assumindo a Terra esférica, a diferença de altura entre os horizontes (DIP), pode ser calculada por:\n\n$\\theta = \\arccos \\left( \\frac{R}{R + h} \\right)$\n\nComo observávamos a borda superior no horizonte, e agora observamos a inferior, o deslocamento vertical do Sol é dado por:\n\n$\\Delta t = \\frac{\\theta_2}{\\omega}$\n\nOnde $\\omega = 15^\\circ / h$.\n\nLogo, a velocidade média que um elevador precisa ter, no mínimo, para que se observe os dois fenômenos é:\n\n$v_m = \\frac{h}{\\Delta t} = 11.6 \\text{ m/s} = 42 \\text{ km/h}$\n\nAbordagem por trigonometria esférica: ... (continua)\n\n(b) Geometricamente, temos:\n\n![Figura 6 (Página 16)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t2ga_q06_fig6.png)\n\n$w = d \\cdot \\tan \\theta \\cdot \\left( \\frac{1}{\\cos 60^\\circ} - 1 \\right)$\n\n$y = 2 \\cdot d \\cdot \\tan 45^\\circ$\n\nLogo, a razão é:\n\n$\\frac{w}{y} = \\frac{\\tan \\theta}{2} \\cdot \\left( \\frac{1}{\\cos 60^\\circ} - 1 \\right) = 6 \\times 10^{-3}$\n\n![Figura 3 (Página 13)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t2ga_q06_fig3.png)\n\n![Figura 4 (Página 14)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t2ga_q06_fig4.png)\n\n![Figura 5 (Página 15)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t2ga_q06_fig5.png)",
+      "ferramentas": [
+        "Geometria esférica",
+        "Trigonometria de posição"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2023-2023T2GA-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Ambiente de microgravidade (40 pontos)\n\nAo se planejar uma missão de satélite, um dos fatores a se considerar são as perturbações associadas ao ambiente de microgravidade. Dentre elas, uma das mais relevantes é aquela relacionada ao fato de a Terra não ser perfeitamente esférica. Uma boa aproximação é considerar nosso planeta com um formato de elipsoide de revolução.\n\nAssim, o potencial gravitacional é dado pela expressão:\n\nUg $= \\frac{GMm}{r} \\left(1 - \\frac{J_2 R_e^2}{2 r^2}\\right)\\left(3 \\sin^2 \\phi - 1\\right)$\n\nsendo M a massa da Terra, Re = 6378 km o raio equatorial terrestre, r a distância ao centro de nosso planeta, ϕ a latitude geocêntrica e J_2 = $1082 \\times 10^{-6}$ um coeficiente relacionado ao achatamento da Terra.\n\nPara os dois itens a seguir, considere um satélite em uma órbita equatorial circular, de altura h = 750 km em relação à superfície terrestre.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$(a) \\Delta$ :r = -1,04 mg"
+        },
+        {
+          "letra": "B",
+          "texto": "$(b) \\Delta v = 4,86 m/s$"
+        },
+        {
+          "letra": "C",
+          "texto": "(c) |$\\Delta R$| = 21,5 km (raio equatorial maior que o polar)"
+        },
+        {
+          "letra": "D",
+          "texto": "(d) A aceleração radial é maior para a Terra elipsoidal"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "O potencial gravitacional do elipsoide de revolução é dado por Ug $= \\frac{GMm}{r} \\left(1 - \\frac{J_2 R_e^2}{2 r^2}\\right)\\left(3 \\sin^2 \\phi - 1\\right)$.",
+        "Para a órbita equatorial, ϕ = 0, simplificando a expressão do potencial.",
+        "A diferença de raio entre o equador e o polo é calculada usando a equipotência da superfície terrestre."
+      ],
+      "resolucao": "Solução:\n\n(a) Primeiramente, pode-se determinar que\n\n$\\frac{dU_g}{dr} = - \\frac{GMm}{r^2} + \\frac{3 GM m J_2}{2 r^4} \\left(\\frac{R_e}{r}\\right)^2 (3 \\sin^2 \\phi - 1$)\n\n:r $+ \\Delta$ :r = $- \\frac{GM}{r^2} \\left[1 - \\frac{3 J_2}{2} \\left(\\frac{R_e}{r}\\right)^2 (3 \\sin^2 \\phi - 1)\\right]$\n\nComo, para a órbita dada, ϕ = constante = 0,\n\n:r $+ \\Delta$ :r = $- \\frac{GM}{r^2} \\left[1 + \\frac{3 J_2}{2}\\left(\\frac{R_e}{r}\\right)^2\\right]$\n\nPara uma órbita ao redor da Terra, considerando o modelo esférico, tem-se que:\n\n:r = $- \\frac{GM}{r^2}$\n\n$Logo, \\Delta$ :r = $- \\frac{GM}{r^2} \\left[\\frac{3 J_2}{2}\\left(\\frac{R_e}{r}\\right)^2\\right]$\n\nSubstituindo os valores numéricos:\n\n$\\Delta$ :r = $- \\frac{6,67 \\times 10^{11} \\cdot 5,98 \\times 10^{24}}{(6,378 \\times 10^6 + 750 \\times 10^3)^2} \\cdot \\frac{3 \\times 10^{82} \\times 10^{-6}}{2} \\cdot \\left(\\frac{6378}{6378 + 750}\\right)^2 \\Delta$ :r = -1,04 mg\n\nA variação obtida na aceleração radial foi negativa. Como a aceleração radial :r também é negativa, o módulo da aceleração radial no modelo da Terra elipsoidal é maior.\n\n(b) Tomando-se como base a aceleração radial encontrada no item anterior e igualando-a à centrípeta,\n\n|:r $+ \\Delta$ :r| $= \\frac{GM}{r^2} \\left[1 + \\frac{3 J_2}{2}\\left(\\frac{R_e}{r}\\right)^2\\right] = \\frac{(v + \\Delta v)^2}{r}$\n\nPara a órbita em torno da \"Terra esférica\"\n\n|:r| $= \\frac{GM}{r^2} = \\frac{v^2}{r}$\n\nSubstituindo-se a expressão anterior na primeira equação desse $item, \\frac{GM}{r}\\left[1 + \\frac{3 J_2}{2}\\left(\\frac{R_e}{r}\\right)^2\\right] = v^2 \\left(1 + \\frac{\\Delta v}{v}\\right)$^2\n\nComo $\\Delta v << v$:\n\n1 $+ \\frac{3 J_2}{2}\\left(\\frac{R_e}{r}\\right)^2 = \\left(1 + \\frac{\\Delta v}{v}\\right)^2 \\approx 1 + \\frac{2 \\Delta v}{v}$\n\n$Logo, \\frac{\\Delta v}{v} = \\frac{3 J_2}{4}\\left(\\frac{R_e}{r}\\right)$^2\n\nSubstituindo os valores numéricos:\n\n$\\Delta v = 4,86 m/s$\n\n(c) Tomando-se um ponto sobre o Equador,\n\nU_e = $- \\frac{GMm}{R_e} \\left[1 + \\frac{J_2}{2}\\right] - \\frac{m \\omega^2 R_e^2}{2}$\n\ne analogamente, para um ponto sobre o Polo,\n\nU_p = $- \\frac{GMm}{R_p} \\left[1 - J_2\\left(\\frac{R_e}{R_p}\\right)^2\\right]$\n\nDado que a superfície terrestre é equipotencial, tem-se:\n\n$- \\frac{GM}{R_e} \\left[1 + \\frac{J_2}{2}\\right] - \\frac{m \\omega^2 R_e^2}{2} = - \\frac{GM}{R_p} \\left[1 - J_2\\left(\\frac{R_e}{R_p}\\right)^2\\right]$\n\nEm que se substitui R_p = R_e $+ \\Delta R$:\n\n$- \\frac{GM}{R_e} \\left[1 + \\frac{J_2}{2}\\right] - \\frac{m \\omega^2 R_e^2}{2} = - \\frac{GM}{R_e + \\Delta R} \\left[1 - J_2\\left(\\frac{R_e}{R_e + \\Delta R}\\right)^2\\right]$\n\n$Assumindo-se \\Delta R << R_e$, usa-se a aproximação:\n\n$- \\frac{GM}{R_e} \\left[1 + \\frac{J_2}{2}\\right] - \\frac{m \\omega^2 R_e^2}{2} = - \\frac{GM}{R_e} \\left(1 - \\frac{\\Delta R}{R_e}\\right) + \\frac{GM J_2}{R_e} \\left(1 - 3 \\frac{\\Delta R}{R_e}\\right)$\n\nSimplificando:\n\n$\\frac{GM}{R_e^2} (1 - 3J_2) \\Delta R = \\frac{m \\omega^2 R_e^2}{2}$\n\nO período de rotação da Terra é $\\omega = \\frac{2\\pi}{T}$, onde T = 86400 s.\n\n$Finalmente, \\Delta R = - \\frac{R_e}{2(1 - 3J_2)} \\left[3J_2 + \\frac{\\omega^2 R_e^2}{GM}\\right]$\n\nSubstituindo os valores numéricos:\n\n$\\Delta R = - \\frac{6,378 \\times 10^6}{2(1 - 3 \\times 10^{82} \\times 10^{-6})} \\left[3 \\times 10^{82} \\times 10^{-6} + \\frac{(7,29212 \\times 10^{-5})^2 (6,378 \\times 10^6)^2}{6,67 \\times 10^{11} \\cdot 5,98 \\times 10^{24}}\\right]$\n\n$\\Delta R = -21451 m$\n\nOu seja,\n\nR_p = R_e $+ \\Delta R = 6378 - 21,5 = 6356,5$ km\n\ne isto é, o raio equatorial é maior que o polar.\n\n(d) Conforme o item (a), a aceleração radial é maior, em módulo, para a Terra elipsoidal. Do item anterior, vê-se que o raio polar é menor que o equatorial. Isso indica que uma mesma massa M da Terra está contida em um volume menor. Portanto, a força gravitacional é maior no modelo elipsoidal, pois há mais massa mais a uma distância menor do satélite nessas condições.\n\n![Figura 1 (Página 19)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t2ga_q07_fig1.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2023-2023T2GA-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2023_2023t2ga_q08_fig1.png",
+          "legenda": "Figura 1 (Página 20)"
+        }
+      ],
+      "enunciado": "8. Salsichaverso (50 pontos)\n\nApós estudar o brilho de estrelas variáveis e o núcleo solar, o extraterrestre Koo Tam retorna à Terra, e resolve finalmente revelar a sua origem. Koo Tam advém de um universo com densidade de matéria homogênea e simetria cilíndrica, cujas leis físicas são felizmente idênticas às nossas.\n\nHoje, você é o escolhido para modelar simplificadamente o universo de nosso querido alienígena.\n\nFigura 1: Esquema do modelo simplificado para o universo de Koo Tam. A linha pontilhada representa o eixo do cilindro e as setas indicam o sentido de expansão.\n\nConsidere um cilindro de densidade uniforme $\\rho$, raio atual $R_0$, e comprimento arbitrário, se expandindo somente de forma radial. O cilindro está contido em outro cilindro muito maior de comprimento $L$ tendendo ao infinito e de mesma densidade (na prática, estamos estudando uma porção do universo isoladamente). A dependência temporal do raio do cilindro menor $R(t)$ \" pode ser escrita em termos do fator de escala $a(t)$, i.e., $R(t) = a(t) \\cdot R_0$, sendo o fator de escala atual $a_0 = 1$.\n\n---\n\n**Alternativas:**\n\n**(a)** (20 pontos) Partindo de uma análise Newtoniana para o movimento de uma partícula-teste na borda do cilindro menor, mostre a seguinte expressão e encontre a constante $C_1$: $\\left( \\frac{\\dot{a}}{a} \\right)^2 = C_1 \\cdot \\rho \\cdot \\ln(a) + C_2 \\cdot \\frac{1}{a^2}$ Em que $\\dot{a} = \\frac{da}{dt}$ é a taxa de variação do fator de escala. $C_1$ e $C_2$ são constantes. Se necessário, use: $\\int_{x_1}^{x_2} \\frac{x^2}{x} dx = \\ln \\left| \\frac{x_2}{x_1} \\right|$\n\n**(b)** (15 pontos) Considere que a expansão do cilindro é adiabática, e que a pressão nele possa ser escrita da forma $P = w \\cdot \\rho c^2$, em que $w$ é um fator numérico. A partir da Primeira Lei da Termodinâmica, mostre que: $\\frac{\\dot{\\rho}}{\\rho} + C_3 (w + 1) \\frac{\\dot{a}}{a} = 0$ Em que $\\dot{\\rho} = \\frac{d\\rho}{dt}$ é a taxa de variação temporal da densidade. Encontre a constante $C_3$. Determine, então, $w$ para um universo composto somente por matéria bariônica, radiação e energia escura.\n\n**(c)** (15 pontos) Determine, em função de $K_0$, o tempo total de vida deste universo, ou seja, o tempo transcorrido desde a sua origem (Big Bang) até o seu eventual colapso (Big Crunch). Considere que o parâmetro de Koo Tam atual seja igual à constante de Hubble do nosso universo (i.e., $K_0 = H_0$) e expresse esse tempo em bilhões de anos. Use: $\\int_{0}^{e^2} \\frac{da}{a^2 - \\ln(a)} = \\frac{e^2}{\\sqrt{\\pi}}$",
+      "dicas": [
+        "Use a Lei de Gauss para calcular o campo gravitacional em um cilindro homogêneo.",
+        "Para a equação do movimento, utilize a conservação da energia mecânica ou a Segunda Lei de Newton."
+      ],
+      "resolucao": "Solução:\n\n(a) Primeiramente, devemos calcular a aceleração sofrida pela partícula de teste; i.e., o campo gravitacional produzido na borda do cilindro devido à sua distribuição de massa.\n\nNote que, devido à grande extensão do cilindro, o campo gravitacional será cilindricamente simétrico, dirigido radialmente para fora, conforme ilustra a figura abaixo.\n\nTomando uma gaussiana cilíndrica coaxial com o cilindro de comprimento arbitrário $l$, aplicamos nela a Lei de Gauss:\n\n$$\\oint \\vec{g} \\cdot d\\vec{A} = -4\\pi G M_{in}$$\n\n$|\\vec{g}| \\cdot 2\\pi R l = -4\\pi G \\rho \\pi R^2 l$\n\n$g = -2\\pi G \\rho R$ (sinal negativo indica que a gravidade aponta radialmente para dentro)\n\nAgora, temos dois possíveis caminhos: utilizar a Segunda Lei de Newton na partícula de teste ou aplicar o princípio da conservação de sua energia mecânica. Vamos seguir com cada um separadamente:\n\n**Método 1: Conservação de Energia Mecânica**\n\nA energia mecânica da partícula de teste pode ser escrita como:\n\n$$E = \\frac{1}{2} m \\dot{R}^2 + U$$\n\nSendo $U = U(R)$ a sua energia potencial gravitacional. Da definição de energia potencial:\n\n$$F = -\\frac{dU}{dR}$$\n\nIntegrando de $R_0$ a $R$, temos:\n\n$$U(R) = -\\int_{R_0}^{R} F dR = -m \\int_{R_0}^{R} (-2\\pi G \\rho R') dR' = 2G m \\rho \\ln \\left( \\frac{R}{R_0} \\right)$$\n\nSubstituindo na energia mecânica:\n\n$$E = \\frac{1}{2} m \\dot{R}^2 + 2 G m \\rho \\ln \\left( \\frac{R}{R_0} \\right)$$\n\nSubstituindo $\\dot{R} = \\dot{a} R_0$ e dividindo por $R_0^2$, temos:\n\n$$\\left( \\frac{\\dot{a}}{a} \\right)^2 = C_1 - 4 G \\rho \\ln(a) + C_2 \\cdot \\frac{1}{a^2}$$\n\n**Método 2: Segunda Lei de Newton**\n\nPela Segunda Lei de Newton:\n\n$$m \\ddot{R} = F = -2\\pi G \\rho R$$\n\nIntegrando, obtemos o mesmo resultado do método acima.\n\n(b) Da primeira Lei da Termodinâmica:\n\n$dQ = dU + P dV$\n\nComo o universo não troca calor com os arredores ($dQ = 0$), temos:\n\n$$0 = \\dot{U} + P \\dot{V}$$\n\nSubstituindo $U = \\rho c^2 V$, obtemos:\n\n$$0 = (\\dot{\\rho} c^2 V + \\rho c^2 \\dot{V}) + P \\dot{V}$$\n\nSimplificando, encontramos:\n\n$$\\frac{\\dot{\\rho}}{\\rho} + C_3 (w + 1) \\frac{\\dot{a}}{a} = 0$$\n\n com $C_3 = 2$.\n\nPara matéria bariônica ($w_{mat} = 0$), radiação ($w_{rad} = \\frac{1}{2}$) e energia escura ($w_\\Lambda = -1$).\n\n(c) Para $a_0 = 1$, o fator de escala máximo é $a_{max} = e^2$. O tempo total de vida do universo é:\n\n$$\\Delta t = \\frac{e^2}{\\sqrt{8\\pi}} K_0$$\n\nPara $K_0 = H_0 = 67.8 \\, \\text{km} \\cdot s^{-1} \\cdot \\text{Mpc}^{-1}$, temos:\n\n$$\\Delta t \\approx 2.5 \\times 10^{10} \\, \\text{anos}$$",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2023-2023T2GA-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "9. Stellae (65 pontos)\n\nNeste problema, celebraremos os mecanismos por trás do funcionamento de um dos principais corpos celestes presentes em nosso universo: estrelas!\n\nO colapso de uma nuvem de gás é um processo fundamental na formação de estrelas. Seja U a energia potencial gravitacional de uma nuvem, e K a sua energia cinética interna (associada ao movimento das partículas que a compõe). Podemos escrever a condição de colapso como:\n\n2K ` U ă 0\n\nAqui, consideraremos uma nuvem esférica de raio R e massa M homogeneamente distribuída. Nessa situação, U será dado por:\n\nU “ ´3/5 GM^2/R\n\n**(a)** (8 pontos) Determine a massa mínima MJ (Massa de Jeans) para que uma nuvem de gás esférica e homogênea colapse. Responda em função da temperatura T, do raio R e da massa m das partículas do gás que a compõe, suposto diatômico. Com isso, responda se é provável o colapso de nuvem feita de gás hidrogênio, à temperatura 10 K, de massa 100 Md e de raio 10 pc.\n\n**(b)** (7 pontos) Considere uma estrela esférica, na qual a densidade depende da distância r ao centro da forma ρprq. Sendo mprq a massa englobada por uma esfera de raio r concêntrica à e contida na estrela, mostre que, em um regime de equilíbrio hidrostático, o gradiente de pressão ∆P/∆r é dado por: ∆P/∆r “ ´Gmprqρprq/r^2\n\n**(c)** (6 pontos) No regime radiativo, o gradiente de temperatura no interior da estrela segue uma expressão do tipo: ∆T/∆r “ a · κα · ρβ · Lβ · r^α+γ · T^γ · σδ. Em que a é uma constante adimensional, κ é a opacidade, ρ a densidade, L a luminosidade, T a temperatura e σ a constante de Stefan-Boltzmann. Encontre os valores de α, β, γ e δ. Observação: No SI, a opacidade possui dimensões de kg^-1 · m^2.\n\n**(d)** (18 pontos) Utilizando as equações obtidas nos itens\n\n**(e)** (4 pontos) Baseando-se nos resultados do item anterior, responda: por que estrelas mais massivas possuem menor tempo de vida?\n\n**(f)** (4 pontos) Surpreendentemente, apenas uma pequena fração da massa total de uma estrela está disponível para a geração de energia, aproximadamente 0,8%. Sabendo disso, estime, em bilhões de anos, o período tN (tempo nuclear) pelo qual o Sol consegue sustentar sua luminosidade, assumida constante.\n\n**(g)** (10 pontos) Um meio alternativo de geração de energia e muito importante na fase inicial da vida de uma estrela é o mecanismo de Kelvin-Helmholtz, no qual a contração da estrela diminui sua energia interna, eventualmente emitindo essa diferença de energia na forma de radiação. Estime, em milhões de anos, o período tT (tempo térmico) pelo qual o Sol conseguiria sustentar sua luminosidade, assumida constante, caso essa fosse sua única fonte de energia.\n\n**(h)** (8 pontos) Na gênese estelar, a pressão contrapondo o peso das camadas superiores é praticamente nula, e a estrela contrai. Estime o período tD (tempo dinâmico), em horas, para que o Sol colapsasse caso estivesse nesse regime.\n\n**(i)** (1 ponto) estrelas pouco massivas, nas quais a opacidade segue a lei de opacidade de Kramers: κ ~ ρT^-3,5 (ii) estrelas muito massivas, nas quais a opacidade é dominada por espalhamento de elétrons, e portanto",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "semGabarito": true
+    }
+  ]
+}

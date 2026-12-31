@@ -1,0 +1,111 @@
+{
+  "arquivo_origem": "CC_drive_2.pdf",
+  "fonte": "Barra Carta",
+  "ano": 2021,
+  "gerado_em": "2026-12-19T14:57:49",
+  "tipo_projecao": "Mista",
+  "hemisferio": "Misto",
+  "instrumentos": [
+    "régua",
+    "transferidor",
+    "compasso",
+    "lápis"
+  ],
+  "etnoastronomia": false,
+  "cultura_etno": "",
+  "carta_limpa_disponivel": false,
+  "precisa_original_limpo": true,
+  "paginas_carta_300dpi": [
+    {
+      "pagina": 3,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/cc_drive_2_p03_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0018
+    },
+    {
+      "pagina": 4,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/cc_drive_2_p04_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0
+    },
+    {
+      "pagina": 5,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/cc_drive_2_p05_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0
+    },
+    {
+      "pagina": 6,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/cc_drive_2_p06_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0001
+    },
+    {
+      "pagina": 7,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/cc_drive_2_p07_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0001
+    },
+    {
+      "pagina": 8,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/cc_drive_2_p08_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0
+    },
+    {
+      "pagina": 9,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/cc_drive_2_p09_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0007
+    },
+    {
+      "pagina": 10,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/cc_drive_2_p10_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0002
+    },
+    {
+      "pagina": 11,
+      "arquivo": "cartas_300dpi/barra_carta_enunciados/cc_drive_2_p11_300dpi.png",
+      "largura_px": 2550,
+      "altura_px": 3300,
+      "dpi": 300,
+      "orientacao": "retrato",
+      "indicio_rabisco_gabarito": false,
+      "taxa_cor_marcacao": 0.0
+    }
+  ],
+  "questoes": []
+}

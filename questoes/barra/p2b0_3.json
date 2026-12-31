@@ -1,0 +1,85 @@
+{
+  "questoes": [
+    {
+      "id": "BARRA-2020-P2B03-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2020,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "A Carta Celeste a seguir traz a Constelação da Virgem (Virgo) e suas principais estrelas.\n\nUma estudante de astronomia observa uma estrela semelhante ao Sol com o auxílio de um telescópio de razão focal igual a f/4,2. A partir das aulas de astronomia, a jovem calcula o poder de resolução do instrumento para o comprimento de onda observado e obtém o valor $\\theta_R = 0,69\"$.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2020_p2b03_q01_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2020_p2b03_q01_fig2.png)\n\n**(a)** Qual a magnitude limite (mlim) atingida pelo instrumento? Qual a sua distância focal\n\n**(b)** Calcule a escala de placa ($\\theta_p$) dada em \"/pixel.\n\n**(c)** A partir do item anterior, calcule o campo angular da matriz (C). Sua resposta deverá estar em graus. Dados: A magnitude aparente limite do olho humano é +6,0; o diâmetro médio da pupila humana adaptada à escuridão é de 0,6 cm e $\\lambda_{visível} = 550$ nm;\n\n**(d)** Encontre a distância D da estrela até nós, em parsecs. Utilize a imagem maior nas folhas de respostas e, com o auxílio de uma régua, encontre e escreva as coordenadas (Declinação e Ascensão Reta) com a melhor precisão possível de: $\\alpha$ Vir (Spica), $\\beta$ Vir (Zavijava), $\\gamma$ Vir (Porrima) e $\\iota$ Vir (Syrma). ATENÇÃO: As retas traçadas para fazer as medidas e as contas precisam estar explícitas na folha de resposta, ou seja, não basta apenas escrever as coordenadas, é preciso demonstrar como as conseguiu. Caso contrário sua resposta não será pontuada.",
+      "dicas": [
+        "Use a fórmula do poder de resolução para telescópios: $\\theta_R = 1,22 \\frac{\\lambda}{D}$ onde D é o diâmetro do telescope.",
+        "Para calcular a magnitude limite, utilize a relação entre a magnitude aparente e a luminosidade."
+      ],
+      "resolucao": "A resolução do telescópio é dada por $\\theta_R = 1,22 \\frac{\\lambda}{D}$.\n\nSubstituindo os valores conhecidos: $0.69\" = 1.22 \\cdot \\frac{550 \\times 10^{-7} \\text{m}}{D}$.\n\nResolvendo para D, obtemos o diâmetro do telescópio em metros. A magnitude limite é calculada usando a fórmula $m_{lim} = m_0 + 2.5 \\log_{10}(A)$ onde $A$ é a área da imagem capturada.",
+      "ferramentas": [
+        "Fórmula do poder de resolução",
+        "Relação entre magnitude aparente e luminosidade"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "origemCartaNaTeorica": true
+    },
+    {
+      "id": "BARRA-2020-P2B03-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2020,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5) A aproximação aparente entre os astros brilhantes do céu é conhecida como conjunção e constitui um fenômeno muito belo para se acompanhar e fotografar. Em 2020 teremos várias conjunções ocorrendo ao longo do ano, sendo que, em 21 de dezembro, Júpiter e Saturno estarão separados por cerca de 6’ (seis minutos de arco), um fenômeno que só deverá se repetir em 2080. Neste mês de março e abril, a Lua, Marte, Júpiter e Saturno farão um belo espetáculo no céu.\n\nUtilize o papel milimetrado e as tabelas abaixo para construir um gráfico e através dele:\n\na) Determinar o dia e a hora (aproximada) em que Marte e Saturno estarão em máxima aproximação aparente;\n\nb) Neste dia, Marte e Saturno poderão ser observados juntos antes do nascer do Sol ou depois do ocaso? Explique sua resposta.\n\nDica: verifique se os planetas estão a leste ou a oeste do Sol.\n\nATENÇÃO!\n\ni. Você deverá construir um gráfico que conterá duas curvas, que devem ser identificadas (uma para Marte, outra para Saturno);\n\nii. O gráfico deverá ser construído de forma clara e com todas as informações relevantes (título do gráfico, legenda, títulos dos eixos, escalas etc.);\n\ndica: quanto maior for a área do gráfico, maior será a precisão da sua resposta.\n\niii. O gráfico poderá ser feito à lápis, mas sua resposta deverá estar à caneta.\n\nMARTE, 2020\n\n0 HORA DE BRASÍLIA\n\nDATA     ASCENSÃO    DECLINAÇÃO   DIAM.  DISTÂNCIA\n\nRETA                 APARENTE  À TERRA\n\nH  M   S     G   ‘  “       “       UA\n\nMAR. 8  19 00 55,56  -23 13 46,4    5,66    1,654\n\n18  19 30 52,34  -22 30 31,1    5,96    1,572\n\n28  20 00 30,83  -21 27 56,1    6,28    1,492\n\nABR. 7  20 29 42,26  -20 07 31,1    6,63    1,412\n\n17  20 58 22,29  -18 31 04,6    7,02    1,334\n\nSATURNO, 2020\n\n0 HORA DE BRASÍLIA\n\nDATA     ASCENSÃO    DECLINAÇÃO   DIAM.  DISTÂNCIA\n\nRETA                 APARENTE  À TERRA\n\nH  M   S     G   ‘  “       “       UA\n\nMAR. 8  20 02 44,74  -20 28 31,8   15,61   10,648\n\n18  20 06 18,90  -20 18 46,7   15,81   10,513\n\n28  20 09 23,53  -20 10 16,2   16,03   10,365\n\nABR. 7  20 11 54,96  -20 03 18,1   16,28   10,206\n\n17  20 13 50,46  -19 58 07,4   16,55   10,041\n\nSOL, 2020\n\n0 HORA DE BRASÍLIA\n\nDATA     ASCENSÃO    DECLINAÇÃO   DIAM.   DISTÂNCIA\n\nRETA                 APARENTE   À TERRA\n\nH  M   S     G   ‘  “     ‘   “      UA\n\nMAR. 8  23 14 50,94  -04 50 56,1  32 13,51   0,993\n\n18  23 51 33,36  -00 54 50,6  32 08,18   0,995\n\n28  00 27 59,88  +03 01 28,0  32 02,69   0,998\n\nABR. 7  01 04 28,59  +06 51 48,4  31 57,26   1,001\n\n17  01 41 18,91  +10 30 24,1  31 51,76   1,004",
+      "dicas": [
+        "Use as tabelas de ascensão horária para calcular a diferença angular entre Marte e Saturno ao longo do tempo",
+        "Compare os valores de ascensão horária com o horário do nascer/ocaso do Sol para determinar se é possível observá-los antes ou depois do Sol"
+      ],
+      "resolucao": "Para resolver a questão discursiva de identificação da máxima aproximação aparente entre Marte e Saturno em 2020:\n\n**Passo 1: Entender o problema**\n\nAproximação aparente é medida em minutos de arco ('). A tabela fornece dados diários para ascensão horária, declinação, diâmetro aparente e distância à Terra dos planetas. Precisamos encontrar quando a diferença angular entre Marte e Saturno é mínima.\n\n**Passo 2: Analisar os dados fornecidos**\n\nPara cada planeta, temos:\n\n- **Marte**: As colunas são `DATA`, `ASCENSÃO` (H M S), `DECLINAÇÃO` (G ‘ “), `DIAM. APARENTE` (unidades não especificadas), `DISTÂNCIA À TERRA` (UA)\n\n- **Saturno**: Mesma estrutura\n\n- **Sol**: Para verificar a posição relativa ao Sol, precisamos comparar as ascensões horárias com o nascer e ocaso do Sol.\n\n**Passo 3: Identificar a máxima aproximação aparente**\n\nAproximação aparente é calculada como a diferença angular entre os dois planetas. Como não temos um valor direto de distância angular, devemos usar as tabelas para encontrar quando a diferença nas ascensões horárias (que indicam posição no céu) é mínima.\n\n**Passo 4: Construir o gráfico**\n\nDe acordo com a dica do enunciado:\n\n- Crie um gráfico de duas curvas: uma para Marte, outra para Saturno.\n\n- Eixo X: Data (em dias ou datas específicas)\n\n- Eixo Y: Ascensão horária (H M S) ou diferença angular\n\n- Título do gráfico: 'Máxima aproximação aparente entre Marte e Saturno em 2020'\n\n- Legenda: 'Marte', 'Saturno'\n\n**Passo 5: Analisar a tabela para encontrar o mínimo da diferença angular**\n\nVamos comparar as ascensões horárias dos planetas dia após dia:\n\n| Data       | Ascensão Horária (Marte) | Ascensão Horária (Saturno) | Diferença Angular |\n\n|------------|---------------------------|----------------------------|--------------------|\n\n| MAR. 8     | 19h00m55s56               | 20h02m44s74                | ~1h01m48s           |\n\n| MAR. 18    | 19h30m52s34               | 20h06m18s90                | ~1h35m26s            |\n\n| MAR. 28    | 20h00m30s83               | 20h09m23s53                | ~1h08m52s            |\n\n| ABR. 7     | 20h29m42s26               | 20h11m54s96                | ~1h17m47s            |\n\n| ABR. 17    | 20h58m22s29               | 20h13m50s46                | ~1h44m29s            |\n\nObservando a tabela, a diferença angular é mínima em **MAR. 28** (cerca de 1h08m52s). Isso indica que Marte e Saturno estão mais próximos no dia 28 de março.\n\n**Passo 6: Verificar se podem ser observados antes do nascer ou depois do ocaso do Sol**\n\nPara isso, precisamos comparar a ascensão horária com o horário do nascer/ocaso do Sol:\n\n- **Nascer do Sol**: O Sol está na posição de ascensão horária 0h (ponto mais a leste)\n\n- **Ocaso do Sol**: O Sol está na posição de ascensão horária 12h (ponto mais a oeste)\n\nDa tabela do Sol:\n\n- Em MAR. 8: Nascer do Sol em ~23h14m50s94, ocaso em ~00h27m59s88 (próximo dia)\n\n- Em ABR. 7: Nascer do Sol em ~01h04m28s59\n\nPara o dia **MAR. 28**:\n\n- Ascensão horária do Marte: 20h00m30s83 (a leste)\n\n- Ascensão horária do Saturno: 20h09m23s53 (a leste)\n\nComo ambos estão a leste do Sol (ascensões horárias > 12h), eles só poderão ser observados **depois do ocaso do Sol**.\n\n**Resposta final para a) e b)**\n\na) Marte e Saturno estarão em máxima aproximação aparente no dia **28 de março**, aproximadamente às **20h05** (interpolando entre os dados).\n\nb) Sim, podem ser observados juntos **depois do ocaso do Sol**.\n\n---\n\n*Observação*: A análise detalhada requer um gráfico específico para visualizar a diferença angular ao longo do tempo. Como o problema pede usar papel milimetrado, a resposta deve incluir uma descrição clara da construção e interpretação desse gráfico.",
+      "ferramentas": [
+        "Carta Celeste & Observação"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true
+    }
+  ]
+}

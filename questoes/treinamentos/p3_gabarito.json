@@ -1,0 +1,379 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2025-P3GABARI-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "LSST (15 pontos)\n\nO LSST, ou Legacy Survey of Space and Time (tradução livre: Levantamento para o Legado do Espaço e do Tempo), é um levantamento astronômico, ou seja, um estudo do céu como um todo. O LSST será feito no Observatório Vera C. Rubin, nomeado em homenagem à astrônoma estadunidense que determinou, além de outras coisas, que as curvas de rotação de galáxias não eram explicadas pela matéria observada.\n\nO Observatório Rubin ficará no Cerro Páchon, uma montanha no deserto do Atacama, no Chile.\n\nEsse levantamento tem como objetivo principal entender a matéria e a energia escura, além de realizar um inventário de objetos do sistema solar, buscar por transientes e mapear a via láctea e a sua vizinhança.\n\nPara isso, o LSST observará cerca de metade do céu, ou 18,000 graus quadrados durante um período de 10 anos (2025-2035).\n\nPara que seja possível realizar tamanha tarefa, foi necessário projetar um telescópio e uma câmera que esteja pronto para o desafio. Nessa questão, estudaremos um pouco sobre a instrumentação que torna o LSST possível, incluindo a maior câmera digital existente.\n\n(a) (7 pontos) Observe a imagem a seguir:\n\n![Figura 1](/questoes/imagens/astronomia/treinamentos/trein_2025_p3gabari_q01_fig1.png)\n\nFigura 1: Plano focal do LSST (diâmetro de 64 cm, ilustrado pelo círculo maior), um mosaico que fornece 3.2 gigapixels por imagem; a Lua (30 minutos de arco) ilustra o tamanho do campo de visão.\n\nCrédito: Rubin Observatory/NSF/AURA.\n\nA partir das informações dadas na legenda, determine o campo de visão em graus e a resolução angular do CCD em segundos de arco por píxel. Estime também o tamanho do pixel em µm e assim calcule a escala de placa. Sabendo que o seeing mediano no pico do Cerro Páchon, onde ficará o Observatório Rubin, é de 0.7 segundos de arco, determine se o LSST será limitado pelo seeing ou pela resolução do CCD.\n\n(b) (8 pontos) Leia as alternativas a seguir e marque verdadeiro ou falso, justificando em ambos os casos. Respostas sem uma justificativa correta não serão contabilizadas.\n\n(a) Um telescópio grande como o LSST (8m) que precisa se mover rapidamente entre cada observação precisa uma grande razão focal para facilitar esses movimentos.\n\n(b) O uso da óptica adaptativa se torna mais fácil quanto maior o campo de visão.\n\n(c) A razão sinal-ruído de uma observação feita por um telescópio é proporcional ao tempo de exposição.\n\n(d) O seeing muda quando mudamos o filtro pelo qual fazemos a observação.",
+      "dicas": [
+        "O LSST é um projeto astronômico importante com foco em instrumentação avançada para observações do céu.",
+        "A resolução angular e a escala de placa são conceitos fundamentais na astrofísica de instrumentos."
+      ],
+      "resolucao": "Solução:\n\n(a) Por inspecção, temos 7 luas de ponta a ponta do CCD, o que dá um campo de visão de 3.5\\textdegree.\n\nTambém por inspecção, temos um total de $21 \\times 9$ ` $4 \\times 3$ \" $201$ quadradinhos. Arredondando para 200, obtemos que um quadradinho tem $\\frac{32 \\times 10^8}{(2 \\times 10^2)}$ píxeis/quadradinho.\n\nTemos assim que o lado de um quadradinho tem $4 \\times 10^3$ píxeis. De ponta a ponta, temos um comprimento de $5 \\times 3 \\times 4 \\times 10^3 = 6 \\times 10^4$ píxeis.\n\nConvertendo o campo de visão para segundos de arco: $3.5\\textdegree \\approx 200$ minutos, ou seja, $12000$ segundos de arco.\n\nO número total de pixels é $6 \\times 10^4$, logo a resolução angular do CCD é $\\frac{12000}{6 \\times 10^4} = 0.2$ segundos de arco por píxel.\n\nSabendo que o plano focal tem 64 cm de diâmetro, podemos estimar que um píxel tem $\\frac{64}{6 \\times 10^4} = 1.07 \\times 10^{-3}$ cm ou $10.7$ µm.\n\nA escala de placa é $\\frac{12000 \\text{ segundos}}{6 \\times 10^4 \\text{ píxeis}} = 0.2$ segundos de arco por píxel.\n\nSabendo que o seeing mediano no pico do Cerro Páchon, onde ficará o Observatório Rubin, é de $0.7$ segundos de arco, temos que a resolução angular do CCD ($0.2$ segundos) é menor que o seeing ($0.7$ segundos), logo o LSST será limitado pelo seeing.\n\n(b)\n\n(a) Falso: uma razão focal menor implica um telescópio mais compacto, que exige menos torque para ser rotacionado.\n\n(b) Falso: se o campo de visão é muito grande, o seeing vai variar muito dentro do campo de visão do telescópio, e realizar óptica adaptativa se torna inviável.\n\n(c) Falso: a razão sinal-ruído de uma observação feita por um telescópio é proporcional à raiz quadrada do tempo de exposição.\n\n(d) Verdadeiro: o seeing acontece por conta de refração, que é dependente da frequência da luz observada.",
+      "ferramentas": [
+        "Análise de imagem para determinar campo de visão",
+        "Cálculo da resolução angular do CCD"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Determinação do campo de visão em graus",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Calculo da resolução angular do CCD (segundos de arco por píxel)",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Estimação do tamanho do pixel em µm e escala de placa",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Análise do seeing vs resolução angular para determinar limite da observação",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+    },
+    {
+      "id": "TREIN-2025-P3GABARI-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. Ano Bissexto (15 Pontos)\n\nVocê tem as seguintes informações:\n\n• Duração do ano sideral em dias siderais: 366.256363\n\n• Período de precessão dos equinócios: 25780.00 anos siderais\n\n**(a)** (3 pontos) Utilizando-se apenas das informações dadas, qual é a duração do ano tropical em dias solares?\n\n**(b)** (4,5 pontos) Muitas pessoas pensam que um ano bissexto ocorre simplesmente em anos múltiplos de 4. No entanto, o calendário gregoriano (nosso atual calendário) possui regras adicionais para anos que são múltiplos de 100 e 400. Explique quais são essas ações extras para os anos múltiplos de 100 e 400, e por que elas são necessárias. Para justificar numericamente, utilize a duração do ano, arredondando-a para a quarta casa decimal com o algarismo sendo 5 (Ex: XXX,XXX5) como foi acordado em nosso calendário.\n\n**(c)** (3 pontos) Se não fizéssemos a aproximação anterior, com base nas regras do calendário gregoriano, após quantos anos teríamos um desvio acumulado de um dia em relação às estações?\n\n**(d)** (4,5 pontos) Elchym deu um soco na Terra e o seu período de precessão diminuiu para 2340 anos siderais. Qual nova regra deve ser adotada para anos bissextos?",
+      "dicas": [
+        "Lembre-se que o ano tropical é mais curto do que o sideral devido à precessão dos equinócios.",
+        "O calendário gregoriano corrige a diferença entre o ano solar e o ano sideral com regras específicas para anos múltiplos de 100 e 400."
+      ],
+      "resolucao": "Solução:\n\n(a) Primeiro, convertemos a duração do ano sideral para dias solares, subtraindo 1 (a rotação \"sideral\"extra em relação aos dias solares):\n\nAno sideral em dias solares $366.256363 - 1$ = $365.256363$ dias solares.\n\nEm seguida, calculamos o tempo que a Terra leva para percorrer o deslocamento angular devido à precessão em um ano. Esse tempo deve ser subtraído do ano sideral (em dias solares) para obter o ano tropical, já que o ponto vernal se desloca para oeste.\n\nTempo de precessão por ano = $\\frac{\\text{Ano sideral em dias solares}}{\\text{Período de precessão}}$ = $\\frac{365.256363}{25780}$\n\n(b) A duração real do ano tropical é de aproximadamente 365,2422 dias solares. Para fins de cálculo do calendário gregoriano, uma aproximação comum utilizada é de 365,2425 dias.\n\nO calendário juliano, anterior ao gregoriano, adicionava um dia bissexto a cada 4 anos, resultando em uma duração média de 365,25 dias. Isso gerava um excesso de $365,25 - 365,2425 = 0,0075$ dias por ano. Ao longo de 100 anos, esse erro acumulava $0,0075 \\times 100 = 0,75$ dias, ou seja, quase um dia a cada século.\n\nEntão, ficou definido que todo ano múltiplo de 100, apesar de ser múltiplo de 4, não receberia o bissexto. Contudo, o excesso em 100 anos era de apenas $0,75$, não de $1$. O que significa que então a cada 400 anos (4x$0,75$=3), o excesso era de $3$ dias, portanto em anos múltiplos de 400, poderíamos ter o bissexto novamente.\n\nAs regras extras do calendário gregoriano para anos múltiplos de 100 e 400 são:\n\n• Anos múltiplos de 100 não são bissextos.\n\n• Exceto se forem múltiplos de 400, caso em que são bissextos.\n\n(c) Se usarmos a duração mais precisa do ano tropical calculada no item (a), $365,2422$ dias, e a duração média do ano no calendário gregoriano, $365,2425$ dias, o desvio anual é:\n\n$365,2425 - 365,2422 = 0,0003$ dias por ano.\n\nPara que esse desvio acumulado atinja um dia, levaria:\n\nAnos para $1$ dia de desvio = $\\frac{1}{0,0003} \\approx 3333$ anos.\n\n(d) Se o período de precessão fosse de 2340 anos, o deslocamento angular anual seria maior, impactando a duração do ano tropical. A duração do ano sideral em dias solares permanece $365,256363$ dias.\n\nO tempo de precessão por ano com este novo período seria calculado dividindo a duração do ano sideral em dias solares pelo período de precessão:\n\nTempo de precessão por ano = $\\frac{365,256363}{2340}$\n\nEste valor representa o deslocamento extra em dia solar, indicando o quanto o ano tropical é mais curto que o sideral devido à precessão.\n\nConsequentemente, a duração do ano tropical seria:\n\n$\\text{Ano tropical} = \\text{Ano sideral em dias solares} - \\text{Tempo de precessão por ano}$\n\nUma boa nova regra para bissexto, seria acrescentar um dia para anos múltiplos de 10.",
+      "ferramentas": [
+        "Conversão de unidades (anos siderais para dias solares)",
+        "Cálculo do desvio anual em relação às estações"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2025-P3GABARI-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2025_p3gabari_q03_fig1.png",
+          "legenda": "Figura 1 (Página 7)"
+        }
+      ],
+      "enunciado": "3. Obstáculos dos Paulos (20 pontos)\n\nPlo 1 e Plo 2 estavam navegando tranquilamente em um foguete pelo espaço, até que, subitamentem encontraram uma nuvem composta por poeira de densidade $\\rho$. Sabe-se que a massa inicial do sistema paulos-foguete é $M_0$, que a seção-transversal do foguete é $S$, que as colisões com as partículas de poeira são elásticas e que o foguete ejeta massa à uma taxa constante $\\mu$ e à uma velocidade de ejeção $v_e$ para propulsão. Com base nisso, e de posse que a velocidade inicial do foguete é desprezível, determine a equação do foguete dos Paulos, que relaciona a sua velocidade instântanea e massa instântanea.\n\nDado:\n\n$$\\int \\frac{dx}{x} = \\ln x + C$$\n\n$$\\int \\frac{dx}{1 - ax^2} = \\frac{1}{2}\\sqrt{a}\\ln\\left(\\frac{1 + \\sqrt{ax}}{1 - \\sqrt{ax}}\\right) + C$$",
+      "dicas": [
+        "Use a equação de momento linear para sistemas com variação de massa.",
+        "Lembre-se que as colisões elásticas resultam em uma variação de momento do foguete."
+      ],
+      "resolucao": "Solução: Pela descrição do enunciado, sabemos que as partículas colidem elasticamente no foguete.\n\nSeja a velocidade do foguete $v$, as partículas se aproximam com velocidade $v$ e se afastam com mesma velocidade $v$ em seu referencial, tal que a variação de momento é dada por:\n\n$$dp = -2vdm$$\n\nde onde:\n\n$$dm = \\rho\\pi R^2 v dt$$\n\né a massa varrida pelo foguete em um intervalo de tempo $dt$. Assim:\n\n$$dp = -2\\rho\\pi R^2 v^2 dt$$\n\ne, portanto:\n\n$$\\frac{dp}{dt} = -2\\rho\\pi R^2 v^2$$\n\nPerceba que $dp$ deve ser calculado levando em consideração a variação do momento do sistema foguete-massa ejetada. Tal que:\n\n$$dp = (p_{t+dt} - p_t) = (m - dm)(v + dv) + dmv - \\mu v_e dt - mv$$\n\nsimplificando:\n\n$$dp = m dv - \\mu v_e dt$$\n\ne, portanto:\n\n$$\\frac{dp}{dt} = m \\frac{dv}{dt} - \\mu v_e$$\n\nLogo:\n\n$$m \\frac{dv}{dt} - \\mu v_e = -2\\rho\\pi R^2 v^2$$\n\nmelhorando a expressão, obtemos:\n\n$$\\mu m \\frac{dv}{dm} - \\mu v_e = -2\\rho\\pi R^2 v^2$$\n\ne, assim:\n\n$$\\frac{1}{v_e} \\int_{0}^{v} \\frac{dv}{1 - 2\\pi \\rho R^2 \\frac{v^2}{\\mu v_e}} = \\ln\\left(\\frac{M}{M_0}\\right)$$\n\ndefinindo $k = 2\\pi \\rho R^2 / (\\mu v_e)$, obtemos:\n\n$$\\frac{1}{2 v_e} \\sqrt{k} \\ln\\left(\\frac{1 + \\sqrt{kv}}{1 - \\sqrt{kv}}\\right) = \\ln\\left(\\frac{M}{M_0}\\right)$$\n\ne, finalmente:\n\n$$\\frac{M}{M_0} = \\left(\\frac{1 + \\sqrt{k v}}{1 - \\sqrt{k v}}\\right)^{\\frac{1}{2 v_e} \\sqrt{k}}$$",
+      "ferramentas": [
+        "Equações diferenciais de primeira ordem",
+        "Integração por substituição"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2025-P3GABARI-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. Correção Bolométrica (20 pontos)\n\nCorreção Bolométrica (BC) é o valor de correção para se obter a magnitude bolométrica a partir da magnitude de um dado filtro x:\n\nmbol = mx - BCx.\n\nA magnitude mx de um filtro qualquer é definida de forma que sua correção bolométrica é nula para uma estrela de tipo espectral F5 (TF 5 = 6550 K). Considere que o filtro da banda B possui comprimento de onda central λB = 436 nm e funciona como filtro ideal com largura de banda ∆λB = 94 nm. Sobre esse sistema de magnitudes, responda:\n\nDados:\n\ni) A densidade de radiação, por unidade de comprimento de onda, por unidade de esfero-radiano pode ser aproximada pela expressão de Wien\n\nB_λ(T, λ) $= \\frac{2hc^2}{\\lambda^5} e$^{$-\\frac{hc}{\\lambda kT}$} para $\\frac{hc}{\\lambda kT} = 1$.\n\nii) Um passarinho que sabe integrar por partes uma vez te disse que\n\n\\int_{-a}^{x} e^{-a/x} x^{-5} dx = e^{-a/x}$\\left(\\frac{a^4}{x^3} + \\frac{3a^2}{x^2} + \\frac{6a}{x} + 6\\right) + C$\n\n(a) (10 pontos) Calcule a razão F_0,bol / F_0,B, sendo F_0,bol e F_0,B os fluxos que possuem magnitudes nulas no sistema bolométrico e na banda B, respectivamente.\n\n(b) (10 pontos) Calcule BCB para uma estrela de temperatura T = 4000 K",
+      "dicas": [
+        "Use a lei de Stefan-Boltzmann para calcular a luminosidade total da estrela.",
+        "Aproxime a integral na banda B usando a expressão fornecida pelo passarinho (integrando por partes)."
+      ],
+      "resolucao": "Solução:\n\n(a) Podemos escrever as magnitudes como:\\nmbol = -2.5 log$\\left(\\frac{F_\\text{t}(T)}{F_{0,\\text{bol}}}\\right$)\\nmB = -2.5 log$\\left(\\frac{F_B(T)}{F_{0,B}}\\right$)\n\nCalcular a luminosidade total em função da temperatura é facilmente feito pela lei de Stefan-Boltzman, sendo A a área da estrela:\\$nL_\\text{t}(T) = A \\sigma T^4$$\n\nPara calcular a luminosidade na banda B, precisamos integrar a densidade de fluxo ao longo do intervalo em que o filtro atua. Dessa forma:\\nL_B(T) = A \\int_{\\lambda_B $- \\Delta$\\lambda_B/2}^{\\lambda_B $+ \\Delta$\\lambda_B/2} $B_\\lambda(T, \\lambda) d\\lambda$\n\nSeria muito difícil resolver essa integral utilizando a expressão exata da lei de Planck, porém usando a aproximação de Wien, isso fica mais fácil:\\nL_B(T) $= \\frac{2hc^2 A}{\\int_{\\lambda_B - \\Delta\\lambda_B/2}^{\\lambda_B + \\Delta\\lambda_B/2} \\lambda^{-5} e^{-\\frac{hc}{\\lambda kT}} d\\lambda}$\n\nUtilizando a dica do passarinho tomando a $= \\frac{hc}{kT}$, obtemos:\\nL_B(T) = 2hc^2 A e^{$-\\frac{hc}{\\lambda kT}$} $\\left(\\frac{(hc)^3}{(kT}^3} + \\frac{3(hc)^2}{(kT}^2} + \\frac{6hc}{kT}\\right$)\n\nPor fim, sabemos que mbol = mB para T = 6550 K. Assim:\n\n$\\frac{F_\\text{t}(T)}{F_{0,\\text{bol}}} = \\frac{F_B(T)}{F_{0,B}}$\n\n$\\frac{F_{0,\\text{bol}}}{F_{0,B}} = \\frac{L_\\text{t}(T)}{L_B(T)}$\n\nCalculando os valores para T = 6550 K, obtemos L_B(6550 K) = $A \\cdot 4.532 \\times 10^6$ Wm^{-3}s^{-1} e $L_\\text{t}(6550 K) = A \\cdot 1.044 \\times 10^8$ Wm^{-3}s^{-1}. Dessa forma:\n\n$\\frac{F_{0,\\text{bol}}}{F_{0,B}} = 23.0$\n\n(b) Para calcular BCB para T = 4000 K, realizamos um procedimento análogo:\\nBC_B = mB - mbol = -2.5 log$\\left(\\frac{F_B(T)}{F_\\text{t}(T)} \\cdot \\frac{F_{0,\\text{bol}}}{F_{0,B}}\\right$)\n\nPara T = 4000 K, obtemos L_B(4000 K) = $A \\cdot 1.831 \\times 10^5$ Wm^{-3}s^{-1} e $L_\\text{t}(4000 K) = A \\cdot 1.452 \\times 10^7$ Wm^{-3}s^{-1}. Sabendo a razão F_{$0,\\text{bol}$} / F_{0,B} do item anterior, chegamos então em:\\nBC_B = 1.34$$",
+      "ferramentas": [
+        "Lei de Planck",
+        "Integral por partes"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular a razão F_0,bol / F_0,B para T = 6550 K",
+          "peso": 44
+        },
+        {
+          "id": "c2",
+          "etapa": "Aplicar a correção bolométrica para T = 4000 K",
+          "peso": 33
+        },
+        {
+          "id": "c3",
+          "etapa": "Verificar consistência dos resultados com os dados fornecidos",
+          "peso": 23
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "TREIN-2025-P3GABARI-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2025_p3gabari_q05_fig1.png",
+          "legenda": "Figura 1 (Página 10)"
+        }
+      ],
+      "enunciado": "5. Pesquisas estelares (20 pontos)\n\nDurante suas pesquisas sobre a curva de fluxo de estrelas distantes, Davi se deparou com o seguinte gráfico:\n\nOs dados fornecidos por esse gráfico indicam a possível existência de um exoplaneta nesse sistema estelar. Intrigado com esse corpo celeste, Davi decidiu investigar as características do sistema. Entre as propriedades que ele obteve estão a massa (Me) e o raio da estrela (Re), bem como a excentricidade (e), o semieixo maior (a) e a inclinação orbital (i) do exoplaneta. No entanto, um problema no sistema de seu banco de dados apagou o valor da inclinação orbital.\n\nCom base em seus conhecimentos e nos dados obtidos no gráfico, determine a inclinação orbital do exoplaneta estudado por Davi, sabendo que o ápice do trânsito ocorre no periastro.\n\nDados:\n\nRe = $200\\,R_\\odot$\n\nMe = 15Md\n\ne = 0,7\n\na = 5 UA",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução: Primeiro, representando o trânsito em uma figura:\n\nOnde θ representa a anomalia verdadeira do planeta no final do trânsito.\n\nA partir dessa figura, pode-se representar como seria a órbita ao projetar no plano que corta a estrela em uma vista lateral:\n\n![Figura 3 (Página 11)](/questoes/imagens/astronomia/treinamentos/trein_2025_p3gabari_q05_fig3.png)\n\nEm que o r cos θ é a projeção da distância do planeta ao centro da estrela no plano representado, ainda, i representa o ângulo de inclinação da órbita.\n\nEntão, com a representação anterior, pode-se desenhar como a posição final do trânsito seria vista da Terra, relacionando os comprimentos observados:\n\n![Figura 4 (Página 11)](/questoes/imagens/astronomia/treinamentos/trein_2025_p3gabari_q05_fig4.png)\n\nDa última figura, encontra-se uma relação entre a inclinação orbital, anomalia verdadeira e distância orbital:\n\n$R_e^2 = r^2 \\cos^2 θ \\cos^2 i + r^2 \\sin^2 θ$\n\nDividindo ambos os lados por $r^2$ e sabendo que $\\cos^2 x + \\sin^2 x = 1$:\n\n$\\frac{R_e^2}{r^2} = \\cos^2 θ \\cos^2 i + \\sin^2 θ$\n\n$\\frac{R_e^2}{r^2} = 1 - \\cos^2 θ \\sin^2 i$\n\nAgora, é preciso encontrar uma relação entre $θ$ e o tempo desde a passagem pelo periastro. Essa relação pode ser encontrada a partir da equação de Kepler:\n\n$M = E - e \\sin E$\n\nOnde $M$, a anomalia média, pode ser encontrada por $M = 2\\pi \\frac{\\Delta t}{T}$\n\ne $E$ é a anomalia excêntrica, que se relaciona com a distância orbital pela expressão:\n\n$r = a(1 - e \\cos E)$\n\nAgora, para continuar a resolução, precisa-se encontrar o tempo desde a passagem pelo periastro, o qual pode ser medido diretamente da curva de luz como sendo metade do tempo total do eclipse, e o período da órbita, encontrado pela terceira lei de Kepler:\n\n$\\Delta t = \\frac{\\Delta T}{2} = \\frac{2,0}{2,4 \\times 1,75 \\times 10^6} \\times 2 = 7,5 \\times 10^5 s$\n\n$T^2 = \\frac{a^3}{G M_e}$\n\n$T = 2\\pi \\sqrt{\\frac{a^3}{G M_e}}$\n\nEntão, a anomalia média no final do trânsito será:\n\n$M = 2\\pi \\frac{\\Delta t}{T}$\n\nAgora, para encontrar a anomalia excêntrica é preciso iterar a equação de Kepler, isolando um dos termos, obtendo como resultado:\n\n$1 - e^2 = (1 + e \\cos θ)(1 - e \\cos E)$\n\nCom esse valor, pode-se relacionar a anomalia excêntrica com a verdadeira igualando as expressões para a distância orbital:\n\n$r = a(1 - e \\cos E) = a(1 - e \\cos θ)$\n\n$\\frac{1 - e^2}{1 + e \\cos θ} = 1 - e \\cos E$\n\n$\\cos θ = \\frac{1}{e} \\left[ (1 - e^2) - (1 - e \\cos E) \\right]$\n\nCom esse valor, a distância orbital ao final do trânsito será:\n\n$r = a(1 - e \\cos θ)$\n\nPor fim, substituindo os valores encontrados na expressão:\n\n$i = \\arcsin \\left[ \\sqrt{\\frac{1 - (R_e^2 / r^2)}{\\cos^2 θ}} \\right]$\n\n![Figura 2 (Página 11)](/questoes/imagens/astronomia/treinamentos/trein_2025_p3gabari_q05_fig2.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2025-P3GABARI-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6. Maranhão (20 pontos)\n\nHemettrius, aluno do MIT (Instituto Tecnológico do Maranhão), acaba de testar na sua faculdade um sensor de meteoros muito especial: ele só detecta a trilha de ionização se ela for perfeitamente perpendicular à linha de visada do sensor. Ou seja, se o sensor aponta para um ponto P, o radiante da chuva, ou o ponto de origem aparente, está a 90° de distância de P.\n\nÀs 10:32, horário local, Hemettrius detectou meteoros no horizonte, exatamente na direção leste. Animado com seu brinquedinho novo, ele girou o sensor em 40,0° ao longo do horizonte, para o sul. Após o giro, ele só voltou a detectar meteoros da mesma chuva às 12:32.\n\nConsiderando a ascensão reta do Sol nesse dia de aproximadamente 7h25min, e ignorando a equação do tempo e a diferença entre horário solar e civil, ajude nosso querido Hemettrius e encontre as coordenadas equatoriais do radiante dessa chuva de meteoros. Considere também que o radiante esteve sempre acima do horizonte nas duas observações e Maranhão está em 42,0°N.",
+      "dicas": [
+        "O radiante deve estar no plano perpendicular ao ponto onde um meteoro foi detectado pelo sensor.",
+        "Para a primeira observação (10:32), o azimute do radiante é 90° (leste) e, após girar 40° para sul, o segundo azimute é 130°."
+      ],
+      "resolucao": "Solução:\n\nO radiante de uma chuva de meteoros deve estar no plano perpendicular ao ponto onde um meteoro foi detectado pelo radar.\n\nNo caso da primeira observação, esse plano é o mesmo que contém o meridiano local, o que restringe os possíveis valores de ascensão reta para o radiante. O primeiro valor possível é a ascensão do meridiano local. Ao meio-dia, o meridiano local corresponderia a uma ascensão reta de 7h25min. Dessa forma, às 10:32, a ascensão reta seria de 5h57min. A outra possibilidade seria a ascensão reta de 17h57min, oposta ao meridiano local.\n\nNote que para um intervalo tão curto, a diferença entre o tempo sideral e o tempo solar é desprezível, então não foi necessário realizar nenhuma conversão nos cálculos de ascensão reta.\n\nNa segunda observação, um meteoro foi detectado no horizonte em um azimute de 130°. Dessa forma, o radiante deve estar no círculo máximo que intersecta com o horizonte nos azimutes de 130° - 90° = 40° e 130° + 90° = 220°.\n\nSe o radiante estivesse no meridiano local na primeira observação, o azimute do radiante 2h depois da primeira observação só podia ser de 40°. Da mesma forma, o azimute da segunda observação seria de 220° se o radiante estivesse originalmente no meridiano oposto.\n\nÉ possível utilizar o seguinte triângulo esférico para determinar a declinação do radiante:\n\n![Figura 1 (Página 14)](/questoes/imagens/astronomia/treinamentos/trein_2025_p3gabari_q06_fig1.png)\n\nNesse triângulo esférico, t corresponde ao tempo transcorrido entre as observações dos meteoros. Considerando o caso do azimute de 40° e utilizando a fórmula das quatro partes:\n\ncosp90° - ϕq cos(pt) = sinp90° - ϕq cotp90° - δq - sin(pt) cotp180° - Aq\n\nsin(ϕ) cos(pt) = cosp(ϕ) tan(δ) + sin(pt)\n\ntan(A)\n\ntan(δ) = [tan(ϕ) cos(pt) - sin(pt)] / [cosp(ϕ) tan(A)]\n\ntan(δ) = [tan(42°) cos(30°) - sin(30°)] / [cos(42°) tan(40°)]\n\ntan(δ) = -0,02206\n\nδ = arctan(-0,02206)\n\nδ = -1,26°\n\nNote que no caso para o azimute de 220° o triângulo esférico utilizado é muito similar ao da imagem. As únicas diferenças são que o ângulo do azimute corresponderia a A, não a 180° -A e que o ângulo t seria de 17h57min + 2h - 12h = 7h57min. Contudo, esse azimute seria inviável porque o radiante estaria abaixo do horizonte. Utilizando a fórmula das quatro partes, é possível concluir que a altura do radiante seria negativa na segunda observação.\n\nDessa forma, as coordenadas equatoriais do radiante são δ = -1,26° e α = 5h57m.",
+      "ferramentas": [
+        "Triângulo esférico",
+        "Fórmula das quatro partes"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2025-P3GABARI-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "7. Inflação (30 pontos)\n\nA teoria da inflação cósmica propõe um rápido período de expansão acelerada do universo logo após o Big Bang que elegantemente soluciona alguns dos desafios que o modelo padrão da Cosmologia (ΛCDM) não consegue explicar: o problema do horizonte; a geometria essencialmente plana do universo, e a ausência de monopolos magnéticos. Nessa questão, exploraremos condições físicas para a ocorrência da inflação e como ela pode ser alimentada pela dinâmica de um campo escalar. Assuma, nos itens que seguem, um universo plano e dominado por uma componente com equação de estado $P = w\\rho$, em que $P$ é sua pressão e $\\rho$ a densidade de energia.\n\nALTERNATIVAS:\n\n**(a)** (3 pontos) A densidade em termos do fator de escala pode ser escrita como $\\rho(a) =$ \\rho_0 a^n. Encontre o expoente n em termos de w.\n\n**(b)** (7 pontos) Para que universo esteja em um regime inflacionário, requeremos expansão acelerada $(\\dot{a} > 0$). Mostre que, para isso, devemos ter: w < w_c. E determine w_c. Agora, assuma que a componente é um tipo de matéria uniformemente distribuída no espaço, descrita por uma função escalar $\\phi = \\phi(t)$ (campo escalar homogêneo) associada a um potencial $V(\\phi$). É fornecido que sua densidade de energia e pressão são dadas por: $\\rho = \\frac{1}{2} \\dot{\\phi}^2 + V(\\phi), P = \\frac{1}{2} \\dot{\\phi}^2 - V(\\phi)$.\n\n**(c)** (2 pontos) Verifique que, para V $= \\frac{1}{2}\\phi^2$, o campo escalar respeita a condição do item (b).\n\n**(d)** (4 pontos) Encontre $\\dot{H}$ em termos $de \\dot{\\phi} e M_{Pl} = 1/\\sqrt{8\\pi G}$.\n\n**(e)** (14 pontos) Considere um potencial exponencial do tipo: $V(\\phi$) = V_0 e^{$-\\lambda \\phi / M_{Pl}$}, onde V_0 $e \\lambda$ são constantes. Supondo soluções para $\\phi(t) e a(t)$ do tipo $\\phi(t) = \\alpha \\ln(\\beta t)$, a(t) = (t/t_0)^{$\\gamma$}, com $\\alpha, \\beta, \\gamma e t_0$ constantes,",
+      "dicas": [
+        "Use equações de Friedmann para universo plano.",
+        "Para expansão acelerada, necessária a pressão negativa (w < -1/3)."
+      ],
+      "resolucao": "Solução:\n\n(a) Partimos da equação dos fluidos:\\nUsando $H = \\dot{a}/a$, podemos escrever:\\$nd\\rho/dt = -3(1 + w)\\dot{a}$$\n\n$\\rho = -3(1 + w)$\\int da/a\\nPortanto, o expoente pedido é:\\nn = -3(1 + w)\n\n(b) Do item (a), temos:\n\n$\\rho(a) =$ \\rho_0 a^n,\\ncom\\nn = -3(1 + w)\\nSubstituímos esse resultado na primeira equação de Friedmann para um universo plano:\\nH^2 = $(\\dot{a}/a)^2 = 8\\pi G / 3 \\rho(a) = 8\\pi G / 3$ \\rho_0 a^n\\nSeparando variáveis:\n\n\\int_{a(t)}^{0} a^{-1-n/2} da = $(8\\pi G / 3$ \\rho_0)^{-1} \\int_{t}^{0} dt'\\nIntegrando:\\na^{-n/2}/(-n/2) |_{0}^{a} = $(8\\pi G / 3$ \\rho_0)^{-1} t + const\\nCujo resultado é:\\na^{-n/2} = $(8\\pi G / 3$ \\rho_0)^{1/(n)} t^{2/n}\\nPortanto, derivando duas vezes, temos:\\nSe: a(t) = A t^p, com p = 2/(3(1 + $w)) \\dot{a} = A p t^{p-1}, \\ddot{a} = A p (p - 1) t^{p-2}$\\nQueremos:\n\n$\\ddot{a} > 0$\n\n$\\Rightarrow p(p - 1) > 0$\\nSabendo que p > 0 sempre (para expansão), então p > 1.\n\n2/(3(1 + w)) > $1 \\Rightarrow 2/3 > 1 + w$\n\n$\\Rightarrow w < -1/3 = w_c$\n\n(c) Dado:\n\n$\\rho = \\frac{1}{2} \\dot{\\phi}^2 + V(\\phi)$,\\nP $= \\frac{1}{2} \\dot{\\phi}^2 - V(\\phi)$\\nSe $V = \\frac{1}{2}\\phi^2$, então:\n\n$\\rho = \\frac{1}{2} \\dot{\\phi}^2 + \\frac{1}{2}\\phi^2$,\\nP $= \\frac{1}{2} \\dot{\\phi}^2 - \\frac{1}{2}\\phi^2$\\nLogo, o campo escalar respeita a condição para inflação quando $V = \\frac{1}{2}\\phi^2$.\n\n(d) Usamos a primeira equação de Friedmann:\\nH^2 = $8\\pi G / (3 M_{Pl}^2) [\\frac{1}{2} \\dot{\\phi}^2 + V(\\phi)$]\\nDerivando em relação ao tempo:\n\n2 $H \\dot{H} = -\\frac{8\\pi G}{3 M_{Pl}^2} (\\ddot{\\phi} \\phi + V$' $\\dot{\\phi}$)\\nMas usando a equação dos fluidos:\n\n$\\dot{H} = -\\frac{1}{2 M_{Pl}^2} (\\rho + P) = -\\frac{1}{2 M_{Pl}^2} \\dot{\\phi}^2$\n\n(e) Dado:\\$nV(\\phi$) = V_0 e^{$-\\lambda \\phi / M_{Pl}$}$, \\phi(t) = \\alpha \\ln(\\beta t)$,\\na(t) = (t/t_0)^{$\\gamma$}\\nCalculamos:$\n\n$- \\dot{\\phi} = \\alpha / t$,\\nH $= \\dot{a}/a = \\gamma / t$\\nUsando a equação de Friedmann:\\nH^2 = $8\\pi G / (3 M_{Pl}^2) [\\frac{1}{2} \\dot{\\phi}^2 + V(\\phi)$]\\nSubstituindo:\n\n$\\gamma^2 = 8\\pi G / (3 M_{Pl}^2) [\\alpha^2/(2 t^2) + V_0 e$^{$-\\lambda \\phi / M_{Pl}$}]\\nPara que os termos de $t$ cancelem, exigimos:\n\n$- \\lambda \\phi = 1/2 \\ln(8\\pi G / (3 M_{Pl}^2)$)\\nSubstituindo $em \\dot{H}$:\n\n$\\dot{H} = -\\frac{1}{2 M_{Pl}^2} \\dot{\\phi}^2 = -\\alpha^2/(2 M_{Pl}^2 t^2)$\\nE como:\\nH $= \\gamma / t$,\\nEntão:\n\n$\\gamma^2 = 8\\pi G / (3 M_{Pl}^2) [\\alpha^2/(2 t^2) + V_0 e$^{$-\\lambda \\phi / M_{Pl}$}]\\nPara que o universo esteja em regime inflacionário, requeremos:\n\n$\\ddot{a} > 0$\\nOu seja, um universo com tal mecanismo inflacionário estaria eternamente em inflação se $\\lambda < \\sqrt{2}$.",
+      "ferramentas": [
+        "Equações de Friedmann",
+        "Análise da expansão acelerada"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2025-P3GABARI-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "8. Can You Hear The Music? (30 pontos)\n\nMuitos lembram de Julius Robert Oppenheimer como o pai da bomba atômica. Porém, poucos sabem que ele também contribuiu para a ciência com uma equação importante para o entendimento da estrutura de uma estrela considerando a Relatividade Geral.\n\nPara um corpo simetricamente esférico que não rota, pode valer o equilíbrio hidrostático dado pela Equação de Tolman-Oppenheimer-Volkoff:\n\ndP/dr = - (ρ + P/c²) * [G mprq c² + 4π G r³ P] / [r (c² - 2 G mprq)]\n\nNesta questão, trataremos de uma estrela de nêutrons no limite de se tornar um buraco negro, isto é, incompressível e de densidade uniforme.\n\n**(a)** (4 pontos) Quais seriam as condições necessárias para que a Equação de TOV se aproxime do seu caso clássico?\n\n**(b)** (15 pontos) Agora, considerando a equação do caso geral, deduza uma expressão para a pressão no centro da estrela de nêutrons, em função de sua massa M, seu raio R e constantes físicas. Dica 1: Se necessário, utilize as integrais abaixo: $\\int dx (ax - 1)/x = \\ln |(ax^2 - 1)|/2a + C$ $\\int dx / (x^2 - ax) = \\ln |(a x - 1)/(a)| + C$\\nDica 2: Se achar plausível, utilize a mudança de variável u = ρc² + P, em que ρ é a densidade da estrela, c é a velocidade da luz e P é a pressão em algum ponto.\n\n**(c)** (7 pontos) Sabendo disso, o que seria o limite mínimo para o raio da estrela de nêutrons em função de sua massa M e constantes físicas?\n\n**(d)** (4 pontos) Encontre a máxima massa de uma estrela de nêutrons em massas solares, sabendo da densidade típica de uma estrela de nêutrons incompressível ρn = 3.7 × 10^17 kg/m³.",
+      "dicas": [
+        "Para resolver o equilíbrio hidrostático, utilize as integrais dadas no enunciado para simplificar os cálculos.",
+        "A pressão no centro da estrela não pode ser infinita; isso define um limite mínimo de raio."
+      ],
+      "resolucao": "Solução:\n\n(a) Para uma densidade constante, $m(r) = \\frac{4\\pi r^3 \\rho}{3}$.\n\nDaí, perceba que, ao termos $P \\ll \\rho c^2$ e $2G m(r) \\ll r c^2$, chegamos no caso clássico:\n\n$$\\frac{dP}{dr} = -\\frac{G m(r) \\rho}{r^2}$$\n\n(b) Tratemos a Equação de TOV, sabendo que $m(r) = \\frac{4\\pi r^3 \\rho}{3}$:\n\n$$\\frac{dP}{dr} = -\\left(\\frac{\\rho + P/c^2}{c^2}\\right) \\cdot \\frac{G m(r) c^2 + 4\\pi G r^3 P}{r (c^2 - 2 G m(r))}$$\n\nSubstituindo $m(r)$:\n\n$$\\frac{dP}{dr} = -\\frac{4\\pi G \\rho}{c^2} \\cdot \\left(\\frac{c^2 + 3 P / (r^2)}{1 - 8 G \\pi r^2 \\rho / c^2}\\right)$$\n\nPara facilitar um pouco as contas e adequarmos a equação para usar as integrais dadas, usemos $u = \\rho c^2 + P$ e $\\rho c^2 + 3P = 3u - 2 \\rho c^2$. Perceba também que $du = dP$:\n\n$$\\frac{du}{dr} = -\\frac{4\\pi G}{3c^4} \\cdot \\frac{u (3u - 2 \\rho c^2)}{r} + \\frac{8\\pi G \\rho}{3c^2 r}$$\n\nRearranjando:\n\n$$\\frac{du}{u(3u - 2 \\rho c^2)} = \\frac{4\\pi G}{3c^4} \\cdot \\frac{dr}{r}$$\n\nSabendo que, na superfície da estrela de nêutrons, a pressão deve ser praticamente nula (já que o vácuo tem pressão praticamente nula), temos:\n\n$$\\int_{P_c}^{0} \\frac{du}{u(3u - 2 \\rho c^2)} = \\int_{0}^{R} \\frac{4\\pi G}{3c^4} \\cdot \\frac{dr}{r}$$\n\nResolvendo a integral:\n\n$$\\ln \\left| \\frac{P_c + \\rho c^2}{3 P_c + \\rho c^2} \\right| = \\ln \\left( \\frac{8\\pi G \\rho R^2 / 3c^2 - 1}{2 \\rho c^2 / 3 - 1} \\right)$$\n\nA escolha do sinal no lado esquerdo foi feita para não encontrarmos uma raiz quadrada negativa. O lado direito merece mais atenção: sabendo que $R_s = \\frac{2 G M}{c^2}$ é o Raio de Schwarzschild, o raio de um buraco negro que não gira nem tem carga, fica claro que $R > R_s$, já que a estrela de nêutrons ainda não é um buraco negro. Com isso, ficamos com:\n\n$$\\frac{P_c + \\rho c^2}{3 P_c + \\rho c^2} = 1 - \\frac{2 G M}{R c^2}$$\n\nResolvendo para $P_c$:\n\n$$P_c = \\frac{3 M c^2}{4\\pi R^3} \\cdot \\left( \\frac{1}{1 - \\frac{2 G M}{R c^2}} - 1 \\right)$$\n\n(c) A pressão no centro não pode ser infinita. Dito isso, reveja a sua expressão:\n\n$$P_c = \\frac{3 M c^2}{4\\pi R^3} \\cdot \\left( \\frac{1}{1 - \\frac{2 G M}{R c^2}} - 1 \\right)$$\n\nDaí, o raio limite será tal que é satisfeito $\\frac{1}{1 - \\frac{2 G M}{R c^2}} = 3$. Com isso:\n\n$$R_{lim} = \\frac{9 G M}{4 c^2}$$\n\n(d) Do item anterior, para uma estrela de nêutrons incompressível com densidade $\\rho_n = 3.7 \\times 10^{17}$ kg/m³:\n\n$$M < \\frac{5.92}{c^3} \\cdot \\sqrt[3]{\\frac{1}{3 \\pi \\rho_n G}}$$\n\nAtualmente, a estrela de nêutrons mais pesada que observamos é a PSR J0952–0607, com massa $M = 2.35 \\pm 0.17 M_{\\odot}$. O limite que encontramos para a massa de uma estrela de nêutrons ao utilizarmos uma matemática mais rigorosa seria de cerca de 3 massas solares.",
+      "ferramentas": [
+        "Equação de Tolman-Oppenheimer-Volkoff (TOV)",
+        "Relações entre massa, raio e densidade para estrelas de nêutrons"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    },
+    {
+      "id": "TREIN-2025-P3GABARI-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "10. O Devorar de Kronos (70 pontos)\n\nOs sistemas de anéis planetários são complexas formações compostas por partículas de gelo, poeira e rochas que orbitam um planeta, criando um disco ao seu redor. Presentes principalmente nos gigantes gasosos do Sistema Solar, esses anéis variam em tamanho, densidade e composição, sendo os de Saturno (Kronos) os mais notórios.\n\nA origem desses anéis ainda é debatida, mas as principais hipóteses sugerem que podem ter se formado a partir da destruição de luas ou cometas que chegaram perto demais dos planetas e foram despedaçados pelas forças de maré, ou então serem remanescentes de material primordial que nunca se aglutinou para formar satélites.\n\nPara os itens a seguir, adote MS = 5,7 × 10^26 kg para a massa de Saturno, RS = 5,8 × 10^8 m para o seu raio e aS = 1,43 × 10^12 m para a sua distância ao Sol. Além disso, deixe as respostas finais algébricas em termos somente das variáveis definidas no enunciado da questão e de constantes fundamentais.\n\n**(a)** (4 pontos) Considere um satélite natural esférico, rígido e homogêneo que orbita Saturno. Sabendo que sua densidade é ρ = 1,9 g/cm³, o quão próximo do centro de Saturno esse satélite deve chegar para que comece a se fragmentar? Assuma que o satélite não rotaciona.\n\n**(b)** (5 pontos) Determine uma expressão para a distância do item anterior, agora considerando que o satélite rotaciona com velocidade angular ω em torno de seu próprio eixo.\n\n**(c)** (2 pontos) Na prática, nenhum satélite natural é completamente rígido como o do item (a). Alguns satélites até se aproximam mais de fluídos. Nesse sentido, espera-se que a distância para que uma lua real se desintegre seja maior ou menor que a calculada no item (a), admitindo que ela tenha a mesma densidade ρ? Justifique.\n\n**(d)** (8 pontos) Estime uma expressão para a taxa aproximada com que a partícula de poeira perde momento angular. Denote o momento angular por J e deixe a expressão em função de J. Dica: Modele a reemissão de radiação como se a partícula estivesse perdendo uma massa efetiva dm, associada à energia irradiada via E = mc².\n\n**(e)** (12 pontos)\n\n**(f)** (2 pontos) Compare o valor calculado no item anterior com a idade estimada do Sistema Solar (4,6 Gyr). Com base nessa comparação, o que pode-se afirmar a respeito da permanência do anel E do sistema de Saturno?\n\n**(g)** (8 pontos) Demonstre a fórmula dada. Para os itens abaixo, considere um pequeno grão de poeira esférico de raio R e densidade ρ em órbita circular ao redor de Saturno. Admita que a partícula absorve 100% da radiação solar incidente e que se encontra em equilíbrio.\n\n**(h)** (12 pontos) Encontre a expressão para a taxa de perda de momento angular dessa partícula utilizando a fórmula da aberração da luz.\n\n**(i)** Encontre uma expressão para t, o tempo que a partícula, inicialmente em uma órbita de raio r0 em torno de Saturno, leva para chegar à superfície do planeta devido à perda gradual de momento angular. Considere que a órbita da partícula é sempre aproximadamente circular e que sua distância ao Sol é constante. (ii) O raio médio das partículas de poeira do anel E de Saturno é de 1 µm. Se a densidade dessas partículas é 3,0 g/cm³, quanto tempo uma partícula típica do anel E levaria para espiralar até Saturno a partir de uma distância inicial 5RS?",
+      "dicas": [
+        "O limite de Roche é a distância mínima para que um satélite se desintegre por forças de maré.",
+        "Para calcular o limite de Roche, equilibre as acelerações gravitacionais em dois pontos do satélite."
+      ],
+      "resolucao": "Solução:\n\nFigura 2: Aberração da luz.\n\n(a) A distância teórica mínima ao centro de um corpo central para que um corpo secundário se desintegre devido à força de maré é o chamado limite de Roche. Para deduzir uma expressão para o valor dessa distância x, esquematizamos a situação de maneira genérica:\n\n![Figura 2 (Página 27)](/questoes/imagens/astronomia/treinamentos/trein_2025_p3gabari_q10_fig2.png)\n\nOnde M é a massa do corpo central; m e r são a massa e o raio do corpo secundário. Sejam A e B os pontos do corpo secundário mais próximo e mais distante do corpo central, respectivamente. Sendo ⃗gc o campo gravitacional do corpo central e ⃗gs o campo gravitacional do corpo secundário, podemos determinar os módulos das acelerações gravitacionais em cada ponto:\n\ngA = gc - gs $= \\frac{GM}{(x - r}^2} - \\frac{Gm}{r^2$\n\ngB = gc + gs $= \\frac{GM}{(x + r}^2} + \\frac{Gm}{r^2$\n\nComo o satélite é rígido, não há deformação e a aceleração relativa entre A e B deve ser zero:\n\ngA - gB = $0 \\frac{GM}{(x - r}^2} - \\frac{Gm}{r^2} = \\frac{GM}{(x + r}^2} + \\frac{Gm}{r^2$\n\n$\\frac{GM}{x^2}\\left(1 + \\frac{2r}{x}\\right) - \\frac{Gm}{r^2} = \\frac{GM}{x^2}\\left(1 - \\frac{2r}{x}\\right) + \\frac{Gm}{r^2}$\n\n$\\frac{4GM}{x^3}r - \\frac{4Gm}{r^2} = 0$\n\nx $= \\left(\\frac{3M}{2πρ}\\right$)^{1/3}\n\nSubstituindo os valores dados no enunciado,\n\nx $= \\left(\\frac{3 \\times 5,7 \\times 10^{26}}{2\\pi \\times 1,9 \\times 10^3}\\right)$^{1/3}\n\n![Figura 1 (Página 27)](/questoes/imagens/astronomia/treinamentos/trein_2025_p3gabari_q10_fig1.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "questoes": [
+    {
+      "id": "OWAO-2022-OWAO2022-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Proper motion of some star has reduced by 50 % in 10 000 years. How much has the apparent magnitude of the star changed? Assume that the star was moving linearly at a constant speed.",
+      "dicas": [
+        "Remember that proper motion is related to parallax and thus to distance.",
+        "Apparent magnitude changes are logarithmic: $\\Delta m = -2.5 \\log_{10}(F_1/F_2)$."
+      ],
+      "resolucao": "The problem states that the star's proper motion has reduced by 50% over 10,000 years. Proper motion is a measure of angular speed ($\\theta$) in arcseconds per year. If it reduces by 50%, then $\\theta_{new} = \\frac{1}{2}\\theta_{old}$.\n\nThe apparent magnitude change depends on the star's brightness, which relates to its distance via parallax: $p = \\frac{1}{d}$ (in parsecs), where $d$ is the distance. Since proper motion is inversely proportional to distance ($\\theta \\propto 1/d$), a reduction in proper motion implies an increase in distance.\n\nLet $d_0$ be the initial distance and $d_f$ be the final distance after 10,000 years. Then: $\\frac{\\theta_{new}}{\\theta_{old}} = \\frac{d_0}{d_f} = \\frac{1}{2}$ (since proper motion reduced by 50%). Thus, $d_f = 2d_0$.\n\nThe apparent magnitude change is given by: $\\Delta m = -2.5 \\log_{10}(F_1/F_2)$. Since the star's brightness decreases with distance ($F \\propto 1/d^2$), we have:\n\n$$\\frac{F_1}{F_2} = \\left(\\frac{d_f}{d_0}\\right)^2 = (2)^2 = 4$$\n\nTherefore, $\\Delta m = -2.5 \\log_{10}(4) = -2.5 \\times 0.6021 \\approx -1.505$.\n\nHowever, the problem states that proper motion reduced by 50% in 10,000 years. This implies a change over time, but since the star moves linearly at constant speed, we assume it's an instantaneous change (a simplification). The key is that $d_f = 2d_0$, so the brightness decreases to 1/4 of its original value.\n\nThe apparent magnitude changes by: $\\Delta m = -2.5 \\log_{10}(F_2/F_1) = -2.5 \\log_{10}(1/4) = +1.5$ mag (increase). The closest option is B, which states an increase of 1 mag.",
+      "ferramentas": [
+        "Proper motion and parallax relationship",
+        "Apparent magnitude formula"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ]
+    }
+  ]
+}
