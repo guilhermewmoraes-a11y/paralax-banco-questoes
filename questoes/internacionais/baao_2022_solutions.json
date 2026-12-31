@@ -103,7 +103,7 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "Hence, determine which of the three imaging instruments is diffraction limited for the greatest fraction of its wavelength range.\n\n\\nAt the critical wavelength, $\\theta_{FWHM}= 2 \\times plate scale (in rad)$\n\n$\\theta_{FWHM}= \\frac{1.03\\lambda}{D}$\n\n$\\therefore \\lambda= \\frac{D \\theta_{FWHM}}{1.03}$\n\n$\\therefore \\lambda_{crit}= \\frac{2 D \\times plate scale}{1.03}$\n\n\\nFor each instrument:\n\n$\\lambda_{crit, NIRCam-SW}= \\frac{2 \\times 6.0 \\times (0.031 \\times \\frac{\\pi}{3600 \\times 180})}{1.03} = 1.75 \\mu m$\n\n$\\lambda_{crit, NIRCam-LW}= 3.66 \\mu m$\n\n$\\lambda_{crit, MIRI}= 6.20 \\mu m$\n\n\\nImages will be diffraction limited when $\\theta_{FWHM} \\geq 2 \\times plate scale \\therefore \\lambda \\geq \\lambda_{crit}$\n\n\\nDiffraction limited wavelength range for each instrument:\n\n\\nNIRCam-SW: 1.75 − 2.3 μm (33% of range)\n\n\\nNIRCam-LW: 3.66 − 5.0 μm (51% of range)\n\n\\nMIRI: 6.20 − $2.40 \\mu m (must be in years)$",
+      "enunciado": "Hence, determine which of the three imaging instruments is diffraction limited for the greatest fraction of its wavelength range.\n\nAt the critical wavelength, $\\theta_{FWHM}= 2 \\times plate scale (in rad)$\n\n$\\theta_{FWHM}= \\frac{1.03\\lambda}{D}$\n\n$\\therefore \\lambda= \\frac{D \\theta_{FWHM}}{1.03}$\n\n$\\therefore \\lambda_{crit}= \\frac{2 D \\times plate scale}{1.03}$\n\nFor each instrument:\n\n$\\lambda_{crit, NIRCam-SW}= \\frac{2 \\times 6.0 \\times (0.031 \\times \\frac{\\pi}{3600 \\times 180})}{1.03} = 1.75 \\mu m$\n\n$\\lambda_{crit, NIRCam-LW}= 3.66 \\mu m$\n\n$\\lambda_{crit, MIRI}= 6.20 \\mu m$\n\nImages will be diffraction limited when $\\theta_{FWHM} \\geq 2 \\times plate scale \\therefore \\lambda \\geq \\lambda_{crit}$\n\nDiffraction limited wavelength range for each instrument:\n\nNIRCam-SW: 1.75 − 2.3 μm (33% of range)\n\nNIRCam-LW: 3.66 − 5.0 μm (51% of range)\n\nMIRI: 6.20 − $2.40 \\mu m (must be in years)$",
       "dicas": [
         "Revise os conceitos de Sistema Solar.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
@@ -143,7 +143,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "Calculate the redshift at which the Lyα line is detected in the centre of the F200W filter.\n\n\\nGiven that Lyα = 121.6 nm and the F200W filter is centred at 1.989 μm",
+      "enunciado": "Calculate the redshift at which the Lyα line is detected in the centre of the F200W filter.\n\nGiven that Lyα = 121.6 nm and the F200W filter is centred at 1.989 μm",
       "dicas": [
         "Revise os conceitos de Astronomia de Posição & Tempo.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."

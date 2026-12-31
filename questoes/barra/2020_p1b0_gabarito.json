@@ -1,0 +1,105 @@
+{
+  "questoes": [
+    {
+      "id": "BARRA-2020-2020P1B0-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2020,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_2020p1b0_q08_fig1.png",
+          "legenda": "Figura 1 (Página 10)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_2020p1b0_q08_fig2.png",
+          "legenda": "Figura 2 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_2020p1b0_q08_fig3.png",
+          "legenda": "Figura 3 (Página 13)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_2020p1b0_q08_fig4.png",
+          "legenda": "Figura 4 (Página 14)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2020_2020p1b0_q08_fig5.png",
+          "legenda": "Figura 5 (Página 14)"
+        }
+      ],
+      "enunciado": "Questão 8 - espaço para o cálculo\n\na) A altura $d_2$ do Polo, em graus, corresponde à Latitude Geográfica do lugar, então:\n\n$$\\left(7,7-7,8\\right) \\text{cm} \\rightarrow 90^\\circ - |\\delta_1| = 29^\\circ 11' S$$\n\n$$\\left(8,6-8,7\\right) \\text{cm} \\rightarrow -32^\\circ 11' ou 32^\\circ 11' S \\geq \\phi \\geq -32^\\circ 58' ou 32^\\circ 58' S$$\n\n(1,5 pt)\n\nb) A conta é semelhante à do item a):\n\n$$\\left(7,7-7,8\\right) \\text{cm} \\rightarrow 90^\\circ - |\\delta_1| = 29^\\circ 11' S$$\n\n$$\\left(5,4-5,5\\right) \\text{cm} \\rightarrow 90^\\circ - |\\delta_2| \\rightarrow -69^\\circ 09' ou 69^\\circ 09' S \\geq \\delta_2 \\geq -69^\\circ 48' ou 69^\\circ 48' S$$\n\n(1,5 pt)\n\nc) Como o tempo de exposição é curto, podemos aproximar o arco de circunferência para uma reta:\n\ntan $(\\alpha/2) = \\frac{(2,1-2,2)}{2} / (7,7-7,8) \\rightarrow 15,3^\\circ \\leq \\alpha \\leq 16,3^\\circ$\n\n$$$\\Delta t= \\frac{24 \\text{ h}}{360^\\circ} \\times \\alpha \\rightarrow \\Delta t \\approx (1,02-1,08) \\text{h} \\equiv 1 \\text{ h}$\n\n(1,5 pt)\n\nd) Na culminação inferior o ângulo horário de qualquer estrela vale $H = \\pm 12$ h\n\n(1,5 pt)\n\ne)$$$\\Delta H= \\frac{24 \\text{ h}}{360^\\circ} \\times$ $alpha_2 \\rightarrow$ \\alpha_2 $= \\frac{5,33 \\text{ h} \\times 360^\\circ}{24 \\text{ h}} \\rightarrow$ $alpha_2 \\approx 80^\\circ$$$Do triângulo esférico acima temos: cos($x$) = cos(90° -$|\\delta_1|$) cos(90° -$|\\delta_2|$) + sin(90° -$|\\delta_1|$) sin(90° -$|\\delta_2|$) cos($\\alpha_2$) Substituindo-se os valores, levando-se em conta os valores máximo e mínimo de$\\delta_2$: cos($x$)$_{max}$= \\text{cos}(29,1833^\\circ) \\text{cos}(20,2038^\\circ) + \\text{sin}(29,1833^\\circ) \\text{sin}(20,8452^\\circ) \\text{cos}(80^\\circ)$$cos($x$)$_{min}$$= \\text{cos}(29,1833^\\circ) \\text{cos}(20,8452^\\circ) + \\text{sin}(29,1833^\\circ) \\text{sin}(20,2038^\\circ) \\text{cos}(80^\\circ)$$$cos($x$)$_{max} $\\approx 0,8486 \\rightarrow x \\approx 31,9417^\\circ = 31^\\circ 56,5$'$cos($x$)$_{min} $\\approx 0,8452 \\rightarrow x \\approx 32,3109^\\circ = 32^\\circ 18,6$'$$$\n\n(4 pt)\n\nObservações: nos itens a) e b) o estudante perderá 1 ponto se não colocar o sinal negativo ou a indicação do Hemisfério Sul (S)",
+      "dicas": [
+        "A altura $d_2$ do Polo corresponde à latitude geográfica",
+        "Utilize proporções angulares para calcular intervalos de latitudes",
+        "Na culminação inferior, o ângulo horário é sempre $\\pm 12$ horas"
+      ],
+      "resolucao": "Para resolver esta questão, precisamos analisar os diferentes aspectos da astronomia de posição e tempo relacionados ao cálculo de latitudes geográficas e ângulos horários.\n\n**Passo 1: Entender o contexto do problema**\n\nA questão envolve a análise de como as medidas em uma escala (em cm) correspondem a valores angulares na superfície terrestre, especialmente relacionados à latitude geográfica. O objetivo é determinar intervalos de latitudes e longitudes com base nas variações observadas.\n\n**Passo 2: Análise detalhada dos itens**\n\na) **Cálculo da latitude geográfica**: A altura $d_2$ do Polo corresponde à latitude geográfica. Utilizando a proporção entre as medidas em cm e os valores angulares:\n\n$$\\left(7,7-7,8\\right) \\text{cm} \\rightarrow 90^\\circ - |\\delta_1| = 29^\\circ 11' S$$\n\nIsso indica que a latitude geográfica do lugar está entre $-32^\\circ 58'$ e $-32^\\circ 11'$ (ou $32^\\circ 58'$ e $32^\\circ 11'$ no Hemisfério Sul).\n\nb) **Cálculo da declinação**: O processo é semelhante ao item a), mas com medidas diferentes:\n\n$$\\left(5,4-5,5\\right) \\text{cm} \\rightarrow -69^\\circ 09' ou 69^\\circ 09' S \\geq \\delta_2 \\geq -69^\\circ 48' ou 69^\\circ 48' S$$\n\nA declinação $\\delta_2$ varia entre $-69^\\circ 48'$ e $-69^\\circ 09'$ (ou $69^\\circ 48'$ e $69^\\circ 09'$ no Hemisfério Sul).\n\n**Passo 3: Cálculo do ângulo horário**\n\nc) **Aproximação de arco para reta**: Como o tempo de exposição é curto, usamos a aproximação:\n\ntan $(\\alpha/2) = \\frac{(2,1-2,2)}{2} / (7,7-7,8)$\n\nIsso resulta em $15,3^\\circ \\leq \\alpha \\leq 16,3^\\circ$.\n\nO tempo decorrido é calculado como:\n\n$$\\Delta t= \\frac{24 \\text{ h}}{360^\\circ} \\times \\alpha \\approx (1,02-1,08) \\text{h} \\equiv 1 \\text{ h}$$\n\nd) **Culminação inferior**: Na culminação inferior, o ângulo horário de qualquer estrela é $H = \\pm 12$ horas.\n\ne) **Triângulo esférico**:\n\nPara determinar a latitude máxima e mínima do lugar com base na variação da declinação, utilizamos o triângulo esférico. Substituindo os valores máximos e mínimos de $\\delta_2$, obtemos:\n\ncos($x$)$_{max} \\approx 0,8486 \\rightarrow x \\approx 31^\\circ 56,5'$\n\ncos($x$)$_{min} \\approx 0,8452 \\rightarrow x \\approx 32^\\circ 18,6'$\n\n**Passo 4: Conclusão**\n\nA latitude geográfica do lugar varia entre $31^\\circ 56,5'$ e $32^\\circ 18,6'$ no Hemisfério Sul. A declinação $\\delta_2$ varia entre $-69^\\circ 48'$ e $-69^\\circ 09'$ (ou $69^\\circ 48'$ e $69^\\circ 09'$ no Hemisfério Sul). O tempo decorrido é aproximadamente 1 hora.\n\n**Observações importantes**: Os estudantes devem incluir o sinal negativo e a indicação do Hemisfério Sul (S) para os valores de latitude e declinação, caso contrário perderão pontos.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "BARRA-2020-2020P1B0-Q12",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Questão 12 - espaço para o cálculo\n\na) A velocidade do centro de massa é facilmente encontrada no gráfico. Ela está representada pela linha pontilhada, onde $v_1 = v_2 = v_{\\text{cm}}$.\n\nPela leitura direta do gráfico, temos:\n\n$$v_{\\text{cm}}= -20 \\, \\mathrm{km/s}$$ (1 pt)\n\nO sinal negativo indica que o sistema está se aproximando da Terra.\n\n(1pt)\n\nb) Começamos por achar o módulo das velocidades radiais de cada componente. Novamente pelo gráfico temos:\n\n$|v_1| = |120 - (-20)| = 140 \\, \\mathrm{km/s}$ (1 pt)\n\n$|v_2| = |-175 - (-20)| = 155 \\, \\mathrm{km/s}$ (1 pt)\n\nTemos que:\n\n$$m_1 |v_1| = m_2 |v_2|$$ (0,5 pt)\n\n$$\\therefore \\frac{m_1}{m_2} = \\frac{155}{140} \\rightarrow \\frac{m_1}{m_2} \\approx 1,107 \\quad \\text{ou} \\quad \\frac{m_2}{m_1} \\approx 0,903$$ (1,5 pt)\n\nc) Primeiro vamos calcular a distância do sistema até nós, que será o inverso da sua paralaxe, em parsecs:\n\n$$d = \\frac{1}{\\pi} = \\frac{1}{6,70 \\times 10^{-3}} \\rightarrow d \\approx 149 \\, \\mathrm{pc}$$ (0,5 pt)\n\nA magnitude absoluta do sistema será:\n\n$$m_v - M_v = 5 \\log d - 5 \\quad \\Rightarrow \\quad M_v = 9,64 - 5 \\log(149) + 5 \\rightarrow M_v \\approx 3,77$$ (0,5 pt)\n\nNo gráfico do fluxo medido do sistema, temos dois mínimos que representam os momentos em que uma estrela do binário passa na frente da outra. A queda mais intensa do fluxo será quando a estrela maior eclipsar a estrela menor. Portanto o fluxo medido neste momento será exclusivamente devido à estrela 1.\n\nDo gráfico temos que $F_1 = 0,40 F_{\\text{total}}$:\n\n$$M_v - M_{1,v} = -2,5 \\log \\left( \\frac{F_{\\text{total}}}{F_1} \\right) \\rightarrow M_{1,v} = 3,77 + 2,5 \\log (1,00 / 0,40) \\rightarrow M_{1,v} \\approx 4,76$$ (1 pt)\n\nPara a estrela 2, teremos:\n\n$$M_{2,v} - M_{1,v} = -2,5 \\log \\left( \\frac{F_2}{F_1} \\right) \\equiv -2,5 \\log \\left( \\frac{L_2}{L_1} \\right)$$ (0,5 pt)\n\nPara obtermos a razão entre as luminosidades das estrelas 2 e 1, temos:\n\n$$\\frac{F_{\\text{total}}}{F_1} = \\frac{F_1 + F_2}{F_1} = 1 + \\frac{F_2}{F_1} = 1 + \\frac{L_2 / (4 \\pi d^2)}{L_1 / (4 \\pi d^2)} = 1 + \\left( \\frac{R_2^2 T_2^4}{R_1^2 T_1^4} \\right)$$\n\n$$\\therefore \\frac{L_2}{L_1} = \\frac{F_{\\text{total}}}{F_1} - 1 = \\frac{1,00}{0,40} - 1 = 1,50$$ (0,5 pt)\n\nSubstituindo-se os valores, teremos:\n\n$$M_{2,v} = 4,76 - 2,5 \\log(1,50) \\rightarrow M_{2,v} \\approx 4,32$$ (1 pt)\n\nObservações - Intervalos aceitos:\n\nb) $[150-160]$-$[135-145]$-$[0,843-0,967]$\n\nc) $[149]$-$[3,76-3,78]$-$[4,20-4,30]$-$[0,900-0,915]$-$[4,85-4,95]$",
+      "dicas": [
+        "Lembre-se de que a magnitude absoluta é calculada usando $M_v = m_v + 5 \\log d - 5$.",
+        "O fluxo medido do sistema em mínimos corresponde à eclipses da estrela maior."
+      ],
+      "resolucao": "a) A velocidade do centro de massa é facilmente encontrada no gráfico. Ela está representada pela linha pontilhada, onde $v_1 = v_2 = v_{\\text{cm}}$.\n\nPela leitura direta do gráfico:\n\n$$v_{\\text{cm}}= -20 \\, \\mathrm{km/s}$$\n\nb) Começamos por achar o módulo das velocidades radiais de cada componente. Novamente pelo gráfico temos:\n\n$|v_1| = |120 - (-20)| = 140 \\, \\mathrm{km/s}$\n\n$|v_2| = |-175 - (-20)| = 155 \\, \\mathrm{km/s}$\n\nTemos que:\n\n$$m_1 |v_1| = m_2 |v_2|$$\n\n$$\\therefore \\frac{m_1}{m_2} = \\frac{155}{140} \\approx 1,107 \\quad \\text{ou} \\quad \\frac{m_2}{m_1} \\approx 0,903$$\n\nc) Primeiro vamos calcular a distância do sistema até nós, que será o inverso da sua paralaxe, em parsecs:\n\n$$d = \\frac{1}{\\pi} = \\frac{1}{6,70 \\times 10^{-3}} \\approx 149 \\, \\mathrm{pc}$$\n\nA magnitude absoluta do sistema será:\n\n$$M_v = m_v + 5 \\log d - 5 = 9,64 + 5 \\log(149) - 5 \\approx 3,77$$\n\nNo gráfico do fluxo medido do sistema, temos dois mínimos que representam os momentos em que uma estrela do binário passa na frente da outra. A queda mais intensa do fluxo será quando a estrela maior eclipsar a estrela menor. Portanto o fluxo medido neste momento será exclusivamente devido à estrela 1.\n\nDo gráfico temos que $F_1 = 0,40 F_{\\text{total}}$:\n\n$$M_{1,v} = M_v - 2,5 \\log \\left( \\frac{F_{\\text{total}}}{F_1} \\right) = 3,77 + 2,5 \\log (1 / 0,40) \\approx 4,76$$\n\nPara a estrela 2, teremos:\n\n$$M_{2,v} - M_{1,v} = -2,5 \\log \\left( \\frac{F_2}{F_1} \\right) \\equiv -2,5 \\log \\left( \\frac{L_2}{L_1} \\right)$$\n\nPara obtermos a razão entre as luminosidades das estrelas 2 e 1:\n\n$$\\frac{F_{\\text{total}}}{F_1} = \\frac{F_1 + F_2}{F_1} = 1 + \\left( \\frac{L_2}{L_1} \\right) \\quad \\Rightarrow \\quad \\frac{L_2}{L_1} = \\frac{1,00}{0,40} - 1 = 1,50$$\n\nSubstituindo-se os valores:\n\n$$M_{2,v} = M_{1,v} - 2,5 \\log(1,50) \\approx 4,76 - 2,5 \\log(1,50) \\approx 4,32$$",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    }
+  ]
+}

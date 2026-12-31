@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-30 22:54:40",
-  "totalQuestoes": 833,
-  "totalProvas": 143,
+  "atualizadoEm": "2026-12-30 23:29:14",
+  "totalQuestoes": 838,
+  "totalProvas": 145,
   "totalSemGabarito": 104,
   "provas": [
     {
@@ -89,7 +89,7 @@
       "pdf": "internacionais/baao/BAAO_2019_solutions.pdf",
       "fonte": "BAAO",
       "ano": 2019,
-      "totalQuestoes": 4,
+      "totalQuestoes": 0,
       "semGabarito": 0
     },
     {
@@ -181,11 +181,27 @@
       "semGabarito": 0
     },
     {
+      "arquivo": "questoes/barra/2020_p1b0_gabarito.json",
+      "pdf": "nacionais/barra_teorica/2020_P1B0_Gabarito.pdf",
+      "fonte": "Barra Teórica",
+      "ano": 2020,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/barra/2020_p2b0_gabarito.json",
+      "pdf": "nacionais/barra_teorica/2020_P2B0_Gabarito.pdf",
+      "fonte": "Barra Teórica",
+      "ano": 2020,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
       "arquivo": "questoes/barra/barra_teorica.json",
       "pdf": "nacionais/barra_teorica/Barra teórica.pdf",
       "fonte": "Barra Teórica",
       "ano": 2020,
-      "totalQuestoes": 5,
+      "totalQuestoes": 6,
       "semGabarito": 0
     },
     {
@@ -305,7 +321,7 @@
       "pdf": "internacionais/owao/OWAO 2023 Practical Round Problems.pdf",
       "fonte": "IOAA",
       "ano": 2023,
-      "totalQuestoes": 2,
+      "totalQuestoes": 0,
       "semGabarito": 0
     },
     {
@@ -313,7 +329,7 @@
       "pdf": "internacionais/owao/OWAO 2023 Practical Round Solutions.pdf",
       "fonte": "IOAA",
       "ano": 2023,
-      "totalQuestoes": 8,
+      "totalQuestoes": 0,
       "semGabarito": 0
     },
     {
@@ -337,7 +353,7 @@
       "pdf": "internacionais/owao/OWAO 2022 Practical Round Problems.pdf",
       "fonte": "IOAA",
       "ano": 2022,
-      "totalQuestoes": 1,
+      "totalQuestoes": 0,
       "semGabarito": 0
     },
     {
@@ -377,7 +393,7 @@
       "pdf": "internacionais/ira/Vinhedo 2014 DA S1.pdf",
       "fonte": "IOAA",
       "ano": 2014,
-      "totalQuestoes": 4,
+      "totalQuestoes": 0,
       "semGabarito": 0
     },
     {
@@ -385,7 +401,7 @@
       "pdf": "internacionais/ira/Vinhedo 2014 DA S2.pdf",
       "fonte": "IOAA",
       "ano": 2014,
-      "totalQuestoes": 3,
+      "totalQuestoes": 0,
       "semGabarito": 0
     },
     {
@@ -1065,7 +1081,7 @@
       "pdf": "listas/treinamentos/Gabarito-Lista-2.2.pdf",
       "fonte": "Vinhedo Teórica",
       "ano": 2021,
-      "totalQuestoes": 2,
+      "totalQuestoes": 0,
       "semGabarito": 0
     },
     {
@@ -1073,7 +1089,7 @@
       "pdf": "listas/treinamentos/Gabarito-Lista-3.pdf",
       "fonte": "Vinhedo Teórica",
       "ano": 2021,
-      "totalQuestoes": 2,
+      "totalQuestoes": 0,
       "semGabarito": 0
     },
     {
@@ -1081,7 +1097,7 @@
       "pdf": "listas/treinamentos/Gabarito-Lista-4.pdf",
       "fonte": "Vinhedo Teórica",
       "ano": 2021,
-      "totalQuestoes": 5,
+      "totalQuestoes": 0,
       "semGabarito": 0
     },
     {
@@ -1089,7 +1105,7 @@
       "pdf": "listas/treinamentos/Gabarito-Lista-5.pdf",
       "fonte": "Vinhedo Teórica",
       "ano": 2021,
-      "totalQuestoes": 5,
+      "totalQuestoes": 0,
       "semGabarito": 0
     },
     {
@@ -1097,7 +1113,7 @@
       "pdf": "listas/treinamentos/Gabarito-Lista-6.pdf",
       "fonte": "Vinhedo Teórica",
       "ano": 2021,
-      "totalQuestoes": 5,
+      "totalQuestoes": 0,
       "semGabarito": 0
     },
     {
@@ -1105,7 +1121,7 @@
       "pdf": "listas/treinamentos/Gabarito-Lista-7.pdf",
       "fonte": "Vinhedo Teórica",
       "ano": 2021,
-      "totalQuestoes": 5,
+      "totalQuestoes": 0,
       "semGabarito": 0
     },
     {

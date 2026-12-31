@@ -11,7 +11,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "Certo dia, Shell, viajante internacional, decide observar um de seus planetas favoritos no céu de Falun (φ = 60°N, λ = 15°L). Ele nota que o tal planeta nasce com azimute de A_n = -90° e se põe com azimute de A_p = 90,4°. Além disso ele percebe que o planeta demora um tempo Δt = 3,2s para se por. Baseado na tabela abaixo, descubra qual o planeta em questão e quando a observação ocorreu.\n\nDesconsidere efeitos atmosféricos.\n\nPlaneta | Semi-eixo maior (UA) | Raio do planeta (km) | Excentricidade\n\n---|---|---|---\n\nMercúrio | 0,39 | 2440 | 0,206\n\nVênus | 0,72 | 6050 | 0,007\n\nJúpiter | 5,20 | 69900 | 0,048\n\nSaturno | 9,54 | 58200 | 0,056",
+      "enunciado": "Certo dia, Shell, viajante internacional, decide observar um de seus planetas favoritos no céu de Falun (φ = 60°N, λ = 15°L). Ele nota que o tal planeta nasce com azimute de A_n = -90° e se põe com azimute de A_p = 90,4°. Além disso ele percebe que o planeta demora um tempo Δt = 3,2s para se por. Baseado na tabela abaixo, descubra qual o planeta em questão e quando a observação ocorreu.\n\nDesconsidere efeitos atmosféricos.\n\n| Planeta | Semi-eixo maior (UA) | Raio do planeta (km) | Excentricidade |\n| ---|---|---|--- |\n| Mercúrio | 0,39 | 2440 | 0,206 |\n| Vênus | 0,72 | 6050 | 0,007 |\n| Júpiter | 5,20 | 69900 | 0,048 |\n| Saturno | 9,54 | 58200 | 0,056 |",
       "alternativas": [
         {
           "letra": "A",

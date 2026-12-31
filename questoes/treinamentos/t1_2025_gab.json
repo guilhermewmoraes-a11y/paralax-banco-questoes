@@ -39,7 +39,7 @@
         "Use a equação do tempo sideral local: $T_{SG} + \\lambda = T_{SL}$",
         "O ângulo horário é zero no meridiano da fonte, então $\\lambda = \\alpha - T_{SG}$"
       ],
-      "resolucao": "Lembrando da equação para o tempo sideral local e ângulo horário: $T_{SG} + \\lambda = T_{SL} = H + \\alpha$. Se estamos no meridiano que contem a direção da onda temos que seu ângulo horário $H = 0$, de modo que:\n\n$\\lambda = \\alpha - T_{SG} = (17h 03m 15s) - (14h 7m 57s) = 2h 55m 18s = 43^\\circ 49' 12\"$ L.\n\n\\nTambém temos que na direção do evento, a declinação corresponde à latitude: $\\delta = \\phi = -22^\\circ 28' 11.22\"$ S.\n\n\\nAssim, nosso ponto é $p-22^\\circ 28$' 11.22\" , $43^\\circ 49$' 12\" q.\n\n\\nAplicando a Lei dos Cossenos no triângulo formado por P, o observatório (L ou W) e o Pólo Norte:\n\n\\ncos$\\theta$ = cos$(90^\\circ - \\phi_P)$ cos$(90^\\circ - \\phi)$ + sen$(90^\\circ - \\phi_P)$ sen$(90^\\circ - \\phi)$ cos$(\\Delta\\lambda)$,\n\n\\nobtemos:\n\n$\\theta_L = 138^\\circ 51' 15.22\"$, $\\theta_W = 152^\\circ 26' 49.22\"$.",
+      "resolucao": "Lembrando da equação para o tempo sideral local e ângulo horário: $T_{SG} + \\lambda = T_{SL} = H + \\alpha$. Se estamos no meridiano que contem a direção da onda temos que seu ângulo horário $H = 0$, de modo que:\n\n$\\lambda = \\alpha - T_{SG} = (17h 03m 15s) - (14h 7m 57s) = 2h 55m 18s = 43^\\circ 49' 12\"$ L.\n\nTambém temos que na direção do evento, a declinação corresponde à latitude: $\\delta = \\phi = -22^\\circ 28' 11.22\"$ S.\n\nAssim, nosso ponto é $p-22^\\circ 28$' 11.22\" , $43^\\circ 49$' 12\" q.\n\nAplicando a Lei dos Cossenos no triângulo formado por P, o observatório (L ou W) e o Pólo Norte:\n\n\\ncos$\\theta$ = cos$(90^\\circ - \\phi_P)$ cos$(90^\\circ - \\phi)$ + sen$(90^\\circ - \\phi_P)$ sen$(90^\\circ - \\phi)$ cos$(\\Delta\\lambda)$,\n\n\\nobtemos:\n\n$\\theta_L = 138^\\circ 51' 15.22\"$, $\\theta_W = 152^\\circ 26' 49.22\"$.",
       "ferramentas": [
         "Lei dos Cossenos na esfera celeste",
         "Conversão de tempo sidereal para coordenadas astronômicas"
@@ -223,7 +223,7 @@
         "A gravidade efetiva é a força resultante após considerar o elástico.",
         "Use a equação da gravidade na superfície terrestre como referência."
       ],
-      "resolucao": "Solução: A força que Lucas sente é dada por:\n\n$F = \\frac{G (n M') m}{R^2} - k h_1$\n\n\\nA condição de contorno é que seja igual à força sentida na superfície da Terra, ou seja:\n\n$\\frac{G (n M') m}{R^2} - k h_1 = \\frac{GM' m}{R^2}$\n\n\\nResolvendo para $h_1$:\n\n$\\frac{G M' (n-1) m}{R^2} = k h_1$\n\n$h_1 = \\frac{G M' (n-1) m}{k R^2}$",
+      "resolucao": "Solução: A força que Lucas sente é dada por:\n\n$F = \\frac{G (n M') m}{R^2} - k h_1$\n\nA condição de contorno é que seja igual à força sentida na superfície da Terra, ou seja:\n\n$\\frac{G (n M') m}{R^2} - k h_1 = \\frac{GM' m}{R^2}$\n\nResolvendo para $h_1$:\n\n$\\frac{G M' (n-1) m}{R^2} = k h_1$\n\n$h_1 = \\frac{G M' (n-1) m}{k R^2}$",
       "ferramentas": [
         "Gravidade na superfície terrestre",
         "Força elástica"
