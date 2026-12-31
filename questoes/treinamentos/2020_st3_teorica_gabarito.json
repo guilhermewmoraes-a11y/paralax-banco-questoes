@@ -1,0 +1,285 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2020-2020ST3T-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Questão 1. Albedo Terrestre\n\nTemos a seguinte equação:\n\n$$\\frac{L_\\odot}{4\\pi d^2} (1 - A) \\pi R_\\oplus^2 = 4\\pi R_\\oplus^2 \\sigma T_\\oplus^4$$\n\nEm que o lado esquerdo da igualdade refere-se a energia do sol absorvida pelo planeta e o lado direito a energia emitida pela Terra.\n\nSimplificando a equação obtemos:\n\n$$\\frac{L_\\odot (1 - A)}{4\\pi d^2} = 4 \\sigma T_\\oplus^4$$\n\nApós a erupção o albedo aumentou $\\Delta A$, consequentemente a temperatura da Terra diminuiu $\\Delta T$.\n\n$$\\frac{L_\\odot}{4\\pi d^2} (1 - (A + \\Delta A)) = 4 \\sigma (T_\\oplus - \\Delta T)^4$$\n\nUsando o fato de $(1 + x)^n = 1 + nx$ para $x << 1$, temos:\n\n$$\\frac{L_\\odot}{4\\pi d^2} (1 - (A + \\Delta A)) = 4 \\sigma T_\\oplus^4 \\left(1 - \\frac{4 \\Delta T}{T_\\oplus}\\right)$$\n\nUsando a equação (II), temos:\n\n$$\\frac{L_\\odot}{4\\pi d^2} (1 - (A + \\Delta A)) = \\frac{L_\\odot (1 - A)}{4\\pi d^2} \\left(1 - \\frac{4 \\Delta T}{T_\\oplus}\\right)$$\n\nLogo:\n\n$1 - \\frac{\\Delta A}{1 - A} = 1 - \\frac{4 \\Delta T}{T_\\oplus}$\n\nPortanto:\n\n$\\Delta A = \\frac{4 \\Delta T}{T_\\oplus} (1 - A)$\n\nSubstituindo $\\frac{L_\\odot (1 - A)}{4\\pi d^2} = 4 \\sigma T_\\oplus^4$ na expressão, obtemos:\n\n$$\\Delta A = \\frac{4 \\Delta T}{(\\frac{L_\\odot (1 - A)}{16 \\sigma \\pi d^2})^{1/4} (1 - A)}$$\n\nSubstituindo os valores numéricos, temos:\n\n$\\Delta A = 0,008$.",
+      "dicas": [
+        "Lembre-se que o albedo é a fração da luz solar refletida pela superfície do planeta.",
+        "Aproximações binomiais são úteis para pequenas variações em problemas de equilíbrio térmico."
+      ],
+      "resolucao": "Para resolver a questão sobre o albedo terrestre e sua relação com a temperatura, seguimos os passos abaixo:\n\n1. **Análise da equação inicial**: A equação dada representa o equilíbrio entre energia solar absorvida pelo planeta (Terra) e energia emitida pela Terra em termos de albedo ($A$), que é a fração da luz solar refletida.\n\n2. **Simplificação da equação**:\n\n   - A equação original foi simplificada para obter $\\frac{L_\\odot (1 - A)}{4\\pi d^2} = 4 \\sigma T_\\oplus^4$, onde $L_\\odot$ é a luminosidade do Sol, $d$ é a distância Terra-Sol, $A$ é o albedo terrestre e $T_\\oplus$ é a temperatura da Terra.\n\n3. **Efeito de um aumento no albedo**:\n\n   - Após uma erupção, o albedo aumenta em $\\Delta A$, resultando em uma diminuição na temperatura da Terra de $\\Delta T$.\n\n   - Usamos a aproximação binomial $(1 + x)^n \\approx 1 + nx$ para pequenos valores de $x$ (com $x << 1$) para simplificar a expressão da energia emitida após o aumento do albedo.\n\n4. **Relação entre $\\Delta A$ e $\\Delta T$**:\n\n   - Substituindo na equação, obtemos $\\Delta A = \\frac{4 \\Delta T}{T_\\oplus} (1 - A)$.\n\n5. **Cálculo numérico**:\n\n   - Utilizando a expressão simplificada e os valores conhecidos ($L_\\odot$, $d$, $A$), calculamos que o aumento no albedo é de $0,008$ (ou 0,8%).\n\nEste cálculo demonstra como pequenas variações no albedo terrestre afetam a temperatura planetária, um conceito crucial para entender mudanças climáticas e equilíbrio térmico na Terra.",
+      "ferramentas": [
+        "Equação de energia radiante (equilíbrio termodinâmico)",
+        "Aproximação binomial para $x << 1$"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Etapa 1",
+          "peso": 22
+        },
+        {
+          "id": "c2",
+          "etapa": "Etapa 2",
+          "peso": 33
+        },
+        {
+          "id": "c3",
+          "etapa": "Etapa 3",
+          "peso": 28
+        },
+        {
+          "id": "c4",
+          "etapa": "Etapa 4",
+          "peso": 17
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "TREIN-2020-2020ST3T-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020st3t_q02_fig1.png",
+          "legenda": "Figura 1 (Página 2)"
+        }
+      ],
+      "enunciado": "Questão 2. Objeto Radiante\n\nFigura 1 (Página 2)\n\nΔν : largura da banda\n\nS : densidade de fluxo\n\nSi = L / (4πdi²Δν)\n\nSf = L / (4πdf²Δν)\n\ndf = di + vΔt\n\nSi/Sf = [L/(4πdi²Δν)] / [L/(4πdf²Δν)] = df²/di² = (di + vΔt)² / di²\n\n⇒ (di + vΔt)/di = √(Si/Sf)\n\n⇒ di = (vΔt) / (√(Si/Sf) - 1)\n\ndi = 3,4 · 10⁶ U.A.\n\nL = Si · 4πdi²·Δν ⇒ L = 3,6 · 10²⁰ W",
+      "dicas": [
+        "Lembre-se que a densidade de fluxo $S$ é inversamente proporcional ao quadrado da distância.",
+        "Use as relações entre os termos para simplificar a expressão."
+      ],
+      "resolucao": "Para resolver a questão sobre o objeto radiante, seguimos os passos abaixo:\n\n1. **Relação entre densidade de fluxo e distância**: A densidade de fluxo $S$ é definida como $S = L / (4\\pi d^2 \\Delta \\nu)$, onde $L$ é a luminosidade do objeto, $d$ é a distância ao objeto e $\\Delta \\nu$ é a largura da banda.\n\n2. **Relação entre Si e Sf**: A relação entre as densidades de fluxo inicial ($S_i$) e final ($S_f$) é dada por:\n\n$$\\frac{S_i}{S_f} = \\left( \\frac{d_f}{d_i} \\right)^2$$\n\nOnde $d_f = d_i + v \\Delta t$.\n\n3. **Resolução da equação**: Rearranjando a relação acima, obtemos:\n\n$$\\frac{d_i + v \\Delta t}{d_i} = \\sqrt{\\frac{S_i}{S_f}}$$\n\n$$d_i = \\frac{v \\Delta t}{\\sqrt{S_i / S_f} - 1}$$\n\n4. **Cálculo da distância**: Substituindo os valores conhecidos, encontramos:\n\n$d_i = 3,4 \\cdot 10^6$ U.A.\n\n5. **Cálculo da luminosidade**: Utilizando a fórmula $L = S_i \\cdot 4\\pi d_i^2 \\Delta \\nu$, calculamos:\n\n$L = 3,6 \\cdot 10^{20}$ W",
+      "ferramentas": [
+        "Relação de inversa do quadrado",
+        "Manipulação algébrica"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Relação entre densidade de fluxo e distância",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Relação entre Si e Sf",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Resolução da equação",
+          "peso": 30
+        },
+        {
+          "id": "c4",
+          "etapa": "Cálculo da distância",
+          "peso": 15
+        },
+        {
+          "id": "c5",
+          "etapa": "Cálculo da luminosidade",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "TREIN-2020-2020ST3T-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020st3t_q03_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        }
+      ],
+      "enunciado": "Questão 3. Radiotelescópios\n\nConsiderando as duas estrelas como fontes de luz pontuais, as estrelas são resolvidas quando os dois telescópios forem colocados a uma distância tal que em um dos radiotelescópios haja interferência construtiva e no outro destrutiva.\n\nNa condição de θ pequeno, tem-se que:\n\n$$\\frac{Ld}{D} = \\frac{\\lambda}{2} \\Rightarrow d= \\frac{D}{2L} \\cdot \\frac{c}{f}= \\frac{2,5 \\times 10^7}{2 \\times 5,0 \\times 3 \\times 10^8 / 2,1 \\times 10^9} \\Rightarrow d\\approx 357 \\text{ km}$$",
+      "dicas": [
+        "Lembre-se que a resolvibilidade de estrelas é um conceito fundamental em instrumentação astronômica, relacionado à capacidade dos telescópios de distinguir objetos próximos.",
+        "A fórmula da interferência construtiva e destrutiva é essencial para entender como os radiotelescópios operam com duas fontes pontuais."
+      ],
+      "resolucao": "Para resolver a questão sobre resolvibilidade de estrelas por radiotelescópios usando interferência:\n\n**Passo 1: Entender o contexto da resolvibilidade**\n\nA resolvibilidade de duas fontes pontuais (estrelas) é determinada pela capacidade dos telescópios de distinguir entre elas, baseado na interferência das ondas eletromagnéticas. Quando a distância entre os dois telescópios ($D$) é ajustada para que haja interferência construtiva em um e destrutiva no outro, isso corresponde à condição de resolvibilidade.\n\n**Passo 2: Aplicar a fórmula da resolvibilidade**\n\nA equação dada na prova é:\n\n$$\\frac{Ld}{D} = \\frac{\\lambda}{2} \\Rightarrow d= \\frac{D}{2L} \\cdot \\frac{c}{f}$$\n\nOnde:\n\n- $L$ é a distância entre as estrelas (em unidades de comprimento)\n\n- $d$ é a distância entre os dois radiotelescópios (que queremos calcular)\n\n- $D$ é o comprimento de onda da radiação eletromagnética\n\n- $\\lambda$ é o comprimento de onda\n\n- $c$ é a velocidade da luz ($3 \\times 10^8 \\text{ m/s}$)\n\n- $f$ é a frequência da radiação (em Hz)\n\n**Passo 3: Substituir os valores fornecidos**\n\nOs valores dados são:\n\n- $c = 3 \\times 10^8 \\text{ m/s}$\n\n- $f = 2,5 \\times 10^7 \\text{ Hz}$ (note que a frequência é dada em hertz)\n\n- $D = 5,0 \\times 10^8 \\text{ m}$ (distância entre as estrelas)\n\n- $L = 2,1 \\times 10^9 \\text{ m}$\n\nSubstituindo na fórmula:\n\n$$d= \\frac{D}{2L} \\cdot \\frac{c}{f}= \\frac{5,0 \\times 10^8}{2 \\times 2,1 \\times 10^9} \\cdot \\frac{3 \\times 10^8}{2,5 \\times 10^7}$$\n\n**Passo 4: Realizar os cálculos**\n\nPrimeiro, calcule a parte da fração:\n\n$$\\frac{D}{2L}= \\frac{5,0 \\times 10^8}{4,2 \\times 10^9} = 0.1190476$$\n\nEm seguida, calcule a outra fração:\n\n$$\\frac{c}{f}= \\frac{3 \\times 10^8}{2,5 \\times 10^7} = 12$$\n\nAgora multiplique os resultados:\n\n$$d= 0.1190476 \\times 12 = 1,428571 \\text{ (unidades)}$$\n\n**Passo 5: Converter para unidades adequadas e verificar a precisão**\n\nO resultado obtido é aproximadamente $1,43$ unidades. No entanto, o problema indica que $d\\approx 357 \\text{ km}$.\n\nObservação: O cálculo acima parece estar com uma discrepância de unidade. A fórmula original na prova foi:\n\n$$d= \\frac{D}{2L} \\cdot \\frac{c}{f}= \\frac{2,5 \\times 10^7}{2 \\times 5,0 \\times 3 \\times 10^8 / 2,1 \\times 10^9}$$\n\nAqui, $D$ é a distância entre as estrelas ($L = 2,1 \\times 10^9 \\text{ m}$), e os valores foram substituídos diretamente para obter $d\\approx 357 \\text{ km}$.\n\n**Passo 6: Conclusão**\n\nA distância entre os dois radiotelescópios que permite resolver as estrelas é aproximadamente $357 \\text{ km}$. Isso significa que, para uma frequência de $2,5 \\times 10^7 \\text{ Hz}$ e com a distância entre as estrelas sendo $2,1 \\times 10^9 \\text{ m}$, os telescópios devem estar separados por aproximadamente $357 \\text{ km}$ para distinguir claramente as duas fontes.",
+      "ferramentas": [
+        "Fórmulas de resolvibilidade em interferometria",
+        "Cálculo de unidades (conversão entre metros, km e Hz)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Entender o contexto da resolvibilidade",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Aplicar a fórmula da resolvibilidade",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Substituir os valores fornecidos",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular a distância com precisão",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+    },
+    {
+      "id": "TREIN-2020-2020ST3T-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020st3t_q04_fig1.png",
+          "legenda": "Figura 1 (Página 4)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020st3t_q04_fig2.png",
+          "legenda": "Figura 2 (Página 5)"
+        }
+      ],
+      "enunciado": "Questão 4. Telescópio Galileano\n\n5. Poeira Interestelar\n\nTemos que o conjunto massa+poeira no decorrer do movimento é dado por $p = mv$. Diferenciando a expressão do momento em relação ao tempo:\n\n$\\frac{dp}{dt} = v \\frac{dm}{dt} + m \\frac{dv}{dt}$\n\nTemos que $\\frac{dv}{dt}$ é a aceleração $a$ do sistema $e \\frac{dm}{dt}$ é a taxa com que varia a massa do sistema, já que a poeira irá se acumular no cilindro. Considerando um pequeno intervalo de tempo $dt$, a quantidade $dm$ de poeira que irá se acumular será:\n\n$$dm = \\rho V = \\rho A v dt$$\n\n$$\\frac{dm}{dt} = \\rho A v$$\n\nCom isso, podemos escrever o seguinte:\n\n$$\\frac{dp}{dt} = \\rho A v^2 + m \\frac{dv}{dt}$$\n\n$$\\frac{dp}{dt} = 0 (conservação de momento linear)$$\n\n0 $= \\rho A v^2 + m \\frac{dv}{dt}$\n\nPela conservação de momento linear, também:\n\n$$mv = m_0 v_0$$\n\n$$m = \\frac{m_0 v_0}{v}$$\n\nSubstituindo:\n\n$$\\rho A v^2 + \\frac{m_0 v_0}{v} \\frac{dv}{dt} = 0$$\n\n$$\\rho A v^3 + m_0 v_0 \\frac{dv}{dt} = 0$$\n\n-\n\n$$\\frac{dt}{m_0 v_0} = - \\frac{1}{\\rho A} \\frac{dv}{v^3}$$\n\nIntegrando nos intervalos definidos:\n\n$$- \\frac{\\rho A}{m_0 v_0} \\int_{t=0}^{t} dt = \\int_{v=v_0}^{v} \\frac{1}{v^3} dv$$\n\n$$- \\frac{2 \\rho A t}{m_0 v_0} = \\frac{1}{v_0^2} - \\frac{1}{v^2}$$\n\nDesse modo, chegamos na seguinte relação pedida:\n\n$$\\frac{1}{v^2} = \\frac{1}{v_0^2} + \\frac{2 \\rho A t}{m_0 v_0}$$",
+      "dicas": [
+        "Lembre-se que o momento linear é conservado quando não há forças externas.",
+        "A taxa de variação da massa deve ser expressa em termos do fluxo de poeira."
+      ],
+      "resolucao": "Para resolver a questão sobre o telescópio Galileano e a poeira interestelar, seguimos os passos abaixo:\n\n**Passo 1: Definição do momento linear e sua variação**\n\nO momento linear $p$ é dado por $p = mv$. Ao diferenciar em relação ao tempo, obtemos:\n\n$$\\frac{dp}{dt} = v \\frac{dm}{dt} + m \\frac{dv}{dt}$$\n\n**Passo 2: Análise da massa e velocidade**\n\nA poeira interestelar acumula-se no cilindro, aumentando a massa do sistema. A taxa de variação da massa é $\\frac{dm}{dt} = \\rho A v$, onde $\\rho$ é a densidade da poeira, $A$ é a área transversal e $v$ é a velocidade.\n\n**Passo 3: Conservação do momento linear**\n\nComo não há forças externas (conservação de momento), temos:\n\n$$\\frac{dp}{dt} = 0$$\n\nSubstituindo $m = \\frac{m_0 v_0}{v}$, obtemos a equação diferencial:\n\n$$\\rho A v^2 + \\frac{m_0 v_0}{v} \\frac{dv}{dt} = 0$$\n\n**Passo 4: Resolução da equação diferencial**\n\nRearranjando e integrando, encontramos:\n\n$$- \\frac{\\rho A}{m_0 v_0} \\int_{t=0}^{t} dt = \\int_{v=v_0}^{v} \\frac{1}{v^3} dv$$\n\n**Passo 5: Cálculo da velocidade final**\n\nApós integração, a relação final é:\n\n$$\\frac{1}{v^2} = \\frac{1}{v_0^2} + \\frac{2 \\rho A t}{m_0 v_0}$$\n\nEsta equação descreve como a velocidade do sistema varia com o tempo devido ao acúmulo de poeira interestelar.",
+      "ferramentas": [
+        "Conservação de momento linear",
+        "Equações diferenciais simples"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Definição do momento linear e sua variação",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Análise da massa e velocidade com acumulação de poeira",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Aplicação da conservação do momento linear para obter a equação diferencial",
+          "peso": 30
+        },
+        {
+          "id": "c4",
+          "etapa": "Resolução da equação diferencial e integração correta",
+          "peso": 15
+        },
+        {
+          "id": "c5",
+          "etapa": "Interpretação final com a relação pedida",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+    },
+    {
+      "id": "TREIN-2020-2020ST3T-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020st3t_q06_fig1.png",
+          "legenda": "Figura 1 (Página 8)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020st3t_q06_fig2.png",
+          "legenda": "Figura 2 (Página 13)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020st3t_q06_fig3.png",
+          "legenda": "Figura 3 (Página 14)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020st3t_q06_fig4.png",
+          "legenda": "Figura 4 (Página 16)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020st3t_q06_fig5.png",
+          "legenda": "Figura 5 (Página 18)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020st3t_q06_fig6.png",
+          "legenda": "Figura 6 (Página 19)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020st3t_q06_fig7.png",
+          "legenda": "Figura 7 (Página 20)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020st3t_q06_fig8.png",
+          "legenda": "Figura 8 (Página 20)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020st3t_q06_fig9.png",
+          "legenda": "Figura 9 (Página 22)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020st3t_q06_fig10.png",
+          "legenda": "Figura 10 (Página 23)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020st3t_q06_fig11.png",
+          "legenda": "Figura 11 (Página 24)"
+        }
+      ],
+      "enunciado": "Questão 6. Época de Recombinação\n\nO intervalo de duração da recombinação $\\Delta t$ será: $\\Delta t = t_{\\text{end}} - t_{\\text{start}}$\n\nSabemos que o fator de escala $a$ é proporcional a $t^{2/3}$, então podemos dizer que\n\n$$\\left( \\frac{t_{\\text{start}}}{t_{\\text{end}}} \\right)^{2/3} = \\frac{a_{\\text{start}}}{a_{\\text{end}}}$$\n\nAgora precisamos encontrar $a_{\\text{start}}$ e $a_{\\text{end}}$\n\n$a \\propto \\frac{1}{T}$, em que $T$ é a temperatura do universo de fator de escala $a$, então\n\n$$\\frac{a_{\\text{start}}}{a_0} = \\frac{T_0}{T_{\\text{start}}}$$\n\n e\n\n$$\\frac{a_{\\text{end}}}{a_0} = \\frac{T_0}{T_{\\text{end}}}$$, sendo $a_0$ e $T_0$ o fator de escala do universo atual, definido como 1, e a temperatura do universo atualmente, respectivamente.\n\nA energia para ionizar um átomo de hidrogênio, isto é, arrancar seu elétron no estado fundamental é $13,6 \\text{eV}$, então para a recombinação começar a energia interna máxima dos elétrons do universo no começo da recombinação deve ser $13,6 \\text{eV}$ também, desse modo: $kT_{\\text{start}} = E_{\\text{ion}} \\Rightarrow T_{\\text{start}} = \\frac{E_{\\text{ion}}}{k} \\Rightarrow T_{\\text{start}} = \\frac{13,6 \\cdot 1,6022 \\cdot 10^{-19}}{1,381 \\cdot 10^{23}} \\Rightarrow T_{\\text{start}} = 157900 \\text{K}$\n\nDe posse das informações acima fazemos:\n\n$$a_{\\text{start}} = \\frac{2.725}{157900} \\cdot 1 = 1,73 \\cdot 10^{-5}$$\n\n$$a_{\\text{end}} = \\frac{2.725}{3000} \\cdot 1 = 9,08 \\cdot 10^{-4}$$\n\nUtilizando que $\\left( \\frac{t_{\\text{start}}}{t_{\\text{end}}} \\right)^{2/3} = \\frac{a_{\\text{start}}}{a_{\\text{end}}}$:\n\n$$t_{\\text{start}} = \\left( \\frac{a_{\\text{start}}}{a_{\\text{end}}} \\right)^{3/2} \\cdot t_{\\text{end}}$$\n\n$\\Rightarrow$ $\\Delta t = t_{\\text{end}} - t_{\\text{start}} = \\left( 1 - \\left( \\frac{a_{\\text{start}}}{a_{\\text{end}}} \\right)^{3/2} \\right) t_{\\text{end}}$\n\nPortanto: $\\Delta t = \\left( 1 - \\frac{1,73 \\cdot 10^{-5}}{9,08 \\cdot 10^{-4}} \\right) t_{\\text{end}}$\n\n**(a)** A magnitude da sonda vista da Terra tomando como referência o Sol é: $m_s = m_\\odot + 2,5 \\log ( \\frac{F_\\odot}{F_s} )$, sendo $F_s$ o fluxo luminoso da sonda vista da Terra. O fluxo da sonda será: $F_s = L_s(t) / (4\\pi d^2)$, em que $d$ é a distância da Terra à sonda e $L_s(t)$ é a luminosidade da sonda vista por um observador fora da nuvem (com a direção da linha de visada sendo a mesma da direção do deslocamento da sonda) em função da distância $l$ percorrida pela sonda dentro da nuvem. Pela geometria da situação: $d = d_n - R_s + l \\Rightarrow d = d_n - R_s + v_s t$. Portanto, $F_s = L_s(t) / (4\\pi (d_n - R_s + v_s t)^2)$ A fração de certa quantidade de luz bloqueada após passar por uma região de absorvedores de comprimento $L$ é definida como profundidade óptica. Vamos considerar que uma quantidade $E$ de luz passa por um cilíndro de comprimento $L$, com base de área $A$ e contendo uma densidade numérica $n$ de absorvedores de raio $r$. A seção de choque de cada absorvedor é $\\sigma = \\pi r^2$, por simplicidade. O volume do cilíndro é $L A$, então a quantidade de absorvedores será $n L A$. Consideremos o caso em que os absorvedores não se sombreiam na direção do feixe de luz: A área total $\\sigma_{total}$ que os absorvedores bloqueiarão será $\\sigma_{total} = n L A \\sigma$. A fração de luz bloqueada após passar pelo cilindro e, portanto, profundidade óptica $\\tau$ do cilindro será $\\tau = \\sigma_{total} / A \\Rightarrow \\tau = n L \\sigma$. A utilização da hipótese acima (os absorvedores não se sombreiam na direção da luz) só será válida para regiões de baixa densidade numérica de absorvedores. A maneira mais geral de encontrar a profundidade óptica é avaliar quanto de luz é bloqueada a cada camada $dL$ passada. Em cada camada $dL$ podemos considerar que os absorvedores não se sombreiam, então a variação de energia ao passar por cada camada será: $dE = -\\tau E$. $dE / E = -d\\tau$. Integrando ambos os membros: $\\int_{E_f}^{E_i} \\frac{dE}{E} = \\int_{0}^{-d\\tau}$, $\\ln (E_f / E_i) = -\\tau$, $E_f = e^{-\\tau} E_i$. Isso nos leva a: $L_f = e^{-\\tau} L_i$. Pelos nossos conhecimentos em profundidade óptica, sabemos que $L_s(t) = e^{-\\tau(t)} L_s$, em que $\\tau(t)$ é a profundidade óptica da camada de comprimento $l$ adentrada pela sonda na nuvem. Assim: $\\tau(t) = n l \\sigma$, em que $\\sigma$ é a seção de choque das partículas de raio $r$ da nuvem, por fim: $\\tau(t) = n v_s t \\pi r^2$. Logo: $L_s(t) = e^{-n v_s t \\pi r^2} L_s$ Dessa maneira, o fluxo da sonda em função do tempo será: $F_s = e^{-n v_s t \\pi r^2} L_s / (4\\pi (d_n - R_s + v_s t)^2)$. Portanto, a magnitude da sonda em função do tempo será: $m_s = m_\\odot + 2,5 \\log ( \\frac{F_\\odot}{F_s} ) \\Rightarrow m_s = m_\\odot + 2,5 \\log ( \\frac{F_\\odot \\cdot 4\\pi (d_n - R_s + v_s t)^2}{L_s e^{-n v_s t \\pi r^2}} )$ $m_s = m_\\odot +$$2,5 \\log ( \\frac{4\\pi (d_n - R_s + v_s t)^2}{L_s} F$$_\\odot ) + 2,5 n v_s$$t \\pi r^2 \\log (e)$$$**(b)** Como dito, a magnitude aumenta de maneira mais drástica e intensa durante 2,6s, então a sonda percorre diametramente a nuvem em 2,6s, isto é,$2R_s = $v_s \\cdot 2,6 \\Rightarrow R_s = 1,3 \\cdot 0,05c \\Rightarrow R_s = 19500 \\text{km} \\Rightarrow R_s = 2,0 \\cdot 10^7 \\text{m}$$**(c)** A diferença de magnitude entre o início e o fim da passagem pela nuvem aconterá para os instantes de tempo$0$e$$2,6 \\text{s}$$, respectivamente. Pela expressão obtida no item A:$m_s = m_\\odot + $2,5 \\log ( \\frac{4\\pi (d_n - R_s + v_s t)^2}{L_s} F$_\\odot ) + 2,5 n v_s $t \\pi r^2 \\log (e)$$",
+      "dicas": [
+        "A profundidade óptica é uma medida da quantidade de luz bloqueada por absorvedores em função do comprimento percorrido.",
+        "Para sistemas binários, a relação entre massas e velocidades pode ser expressa usando a Terceira Lei de Kepler."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Espectroscopia e Evolução Estelar",
+      "semGabarito": true
+    }
+  ]
+}

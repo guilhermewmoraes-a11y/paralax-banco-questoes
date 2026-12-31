@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-30 23:29:14",
-  "totalQuestoes": 838,
-  "totalProvas": 145,
-  "totalSemGabarito": 104,
+  "atualizadoEm": "2026-12-31 10:38:58",
+  "totalQuestoes": 1079,
+  "totalProvas": 166,
+  "totalSemGabarito": 107,
   "provas": [
     {
       "arquivo": "questoes/internacionais/baao_r2_2024.json",
@@ -201,7 +201,7 @@
       "pdf": "nacionais/barra_teorica/Barra teórica.pdf",
       "fonte": "Barra Teórica",
       "ano": 2020,
-      "totalQuestoes": 6,
+      "totalQuestoes": 97,
       "semGabarito": 0
     },
     {
@@ -733,6 +733,22 @@
       "semGabarito": 0
     },
     {
+      "arquivo": "questoes/internacionais/usaaao_first_exam_2025_solutions.json",
+      "pdf": "internacionais/usaaao/usaaao_first_exam_2025_solutions.pdf",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "totalQuestoes": 30,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/usaaao_second_exam_2025_solutions.json",
+      "pdf": "internacionais/usaaao/usaaao_second_exam_2025_solutions.pdf",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "totalQuestoes": 6,
+      "semGabarito": 0
+    },
+    {
       "arquivo": "questoes/internacionais/second_exam_2024_1.json",
       "pdf": "internacionais/usaaao/second_exam_2024-1.pdf",
       "fonte": "USAAAO",
@@ -741,10 +757,26 @@
       "semGabarito": 1
     },
     {
+      "arquivo": "questoes/internacionais/usaaao_first_exam_2024_solutions.json",
+      "pdf": "internacionais/usaaao/usaaao_first_exam_2024_solutions.pdf",
+      "fonte": "USAAAO",
+      "ano": 2024,
+      "totalQuestoes": 3,
+      "semGabarito": 1
+    },
+    {
       "arquivo": "questoes/internacionais/second_exam_2023_sols_1.json",
       "pdf": "internacionais/usaaao/second_exam_2023_sols-1.pdf",
       "fonte": "USAAAO",
       "ano": 2023,
+      "totalQuestoes": 9,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/usaaao_second_exam_2022_solutions.json",
+      "pdf": "internacionais/usaaao/usaaao_second_exam_2022_solutions.pdf",
+      "fonte": "USAAAO",
+      "ano": 2022,
       "totalQuestoes": 9,
       "semGabarito": 0
     },
@@ -777,8 +809,8 @@
       "pdf": "listas/treinamentos/L3_GAB_2026.pdf",
       "fonte": "Vinhedo Teórica",
       "ano": 2026,
-      "totalQuestoes": 12,
-      "semGabarito": 2
+      "totalQuestoes": 11,
+      "semGabarito": 0
     },
     {
       "arquivo": "questoes/listas_treinamentos/lista_4_gab_t1_2026.json",
@@ -787,6 +819,22 @@
       "ano": 2026,
       "totalQuestoes": 4,
       "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/quiz1_2026.json",
+      "pdf": "listas/treinamentos/Quiz1_2026.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "totalQuestoes": 4,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/quiz2_2026.json",
+      "pdf": "listas/treinamentos/Quiz2_2026.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "totalQuestoes": 5,
+      "semGabarito": 0
     },
     {
       "arquivo": "questoes/treinamentos/grupal_t3_gab_2026.json",
@@ -933,6 +981,14 @@
       "semGabarito": 0
     },
     {
+      "arquivo": "questoes/listas_treinamentos/2023_l0_gab.json",
+      "pdf": "listas/treinamentos/2023_L0_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "totalQuestoes": 7,
+      "semGabarito": 0
+    },
+    {
       "arquivo": "questoes/listas_treinamentos/2023_l1_gab.json",
       "pdf": "listas/treinamentos/2023_L1_Gab.pdf",
       "fonte": "Vinhedo Teórica",
@@ -1035,6 +1091,30 @@
       "ano": 2022,
       "totalQuestoes": 4,
       "semGabarito": 2
+    },
+    {
+      "arquivo": "questoes/treinamentos/2022_p1_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2022_P1_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "totalQuestoes": 7,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/2022_p2_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2022_P2_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "totalQuestoes": 5,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/2022_p3_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2022_P3_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "totalQuestoes": 9,
+      "semGabarito": 0
     },
     {
       "arquivo": "questoes/treinamentos/2022_t1_gabarito.json",
@@ -1141,6 +1221,22 @@
       "semGabarito": 24
     },
     {
+      "arquivo": "questoes/treinamentos/2021_p1_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2021_P1_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "totalQuestoes": 9,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/2021_p2_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2021_P2_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "totalQuestoes": 8,
+      "semGabarito": 0
+    },
+    {
       "arquivo": "questoes/treinamentos/p1_2021.json",
       "pdf": "nacionais/treinamentos_teorica/P1-2021.pdf",
       "fonte": "Vinhedo Teórica",
@@ -1163,6 +1259,78 @@
       "ano": 2021,
       "totalQuestoes": 26,
       "semGabarito": 13
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2020_l2_gab.json",
+      "pdf": "listas/treinamentos/2020_L2_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "totalQuestoes": 2,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2020_l3_gab.json",
+      "pdf": "listas/treinamentos/2020_L3_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "totalQuestoes": 3,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2020_l4_gab.json",
+      "pdf": "listas/treinamentos/2020_L4_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "totalQuestoes": 7,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2020_l5_gab.json",
+      "pdf": "listas/treinamentos/2020_L5_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "totalQuestoes": 3,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/listas_treinamentos/2020_l6_gab.json",
+      "pdf": "listas/treinamentos/2020_L6_Gab.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "totalQuestoes": 6,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/treinamentos/2020_grupal_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2020_Grupal_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "totalQuestoes": 3,
+      "semGabarito": 1
+    },
+    {
+      "arquivo": "questoes/treinamentos/2020_p1_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2020_P1_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "totalQuestoes": 10,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/2020_p2_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2020_P2_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "totalQuestoes": 10,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/treinamentos/2020_st3_teorica_gabarito.json",
+      "pdf": "nacionais/treinamentos_teorica/2020_ST3_Teorica_Gabarito.pdf",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "totalQuestoes": 5,
+      "semGabarito": 1
     }
   ]
 }

@@ -1,0 +1,288 @@
+{
+  "questoes": [
+    {
+      "id": "USAAAO-2025-USAAAOSE-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/usaaao_2025_usaaaose_q01_fig1.png",
+          "legenda": "Figura 1 (Página 2)"
+        }
+      ],
+      "enunciado": "1. (15 pontos) Tracking a Bootes Planet\n\nDavid é um pesquisador que está estudando um exoplaneta terrestre próximo à constelação de Bootes, orbitando uma estrela com massa duas vezes maior do que o Sol. Em 14 de março de 2025, o planeta foi observado a 3 UA da sua estrela pai. Após algum tempo, David o observa novamente e descobre que ele já passou seu ponto mais distante da estrela e está agora a 4 UA.\n\nSe o planeta é conhecido por ter um período de 5 anos e uma excentricidade de 0,5, qual é o menor tempo possível que poderia ter se passado desde a primeira observação em 14 de março de 2025? Assuma que David vê a órbita face-on e que o componente da velocidade do exoplaneta ao longo do eixo semimajor tem sinal oposto nos dois pontos de observação.\n\n3 UA\n\n4 UA",
+      "dicas": [
+        "Lembre-se de que a excentricidade é dada como $e = 0.5$.",
+        "O cálculo da anomalia verdadeira deve considerar os limites do intervalo para garantir o ponto afelio."
+      ],
+      "resolucao": "Solução: Primeiro, precisamos encontrar o semi-eixo maior do planeta usando a terceira lei de Kepler.\n\n$\\frac{a^3}{T^2} = \\frac{M}{m}$\n\n$a = \\sqrt[3]{MT^2} = \\sqrt[3]{(3) \\cdot (5)^2}$\n\n[2 pontos]\n\nEm seguida, encontramos a anomalia verdadeira nos dois pontos de observação. Isso fornece a posição do planeta na órbita elíptica.\n\nLembre-se que quando o planeta está a 3 UA, ele ainda não passou seu ponto mais distante da estrela pai (ponto afelio), ou seja, sua anomalia verdadeira deve estar entre $0^\\circ$ e $180^\\circ$. Isso também significa que, ao ser observado em 4 UA, a anomalia verdadeira deve estar entre $180^\\circ$ e $360^\\circ$, já que ele passou seu ponto mais distante.\n\n$r = \\frac{a(1 - e^2)}{1 + e \\cos f}$\n\n$\\cos f = \\frac{1}{e} \\cdot \\left(-\\frac{a(1 - e^2)}{r} - 1\\right)$\n\n$f_{3 \\text{ UA}} = 99.51272^\\circ$\n\n$f_{4 \\text{ UA}} = 231.471362^\\circ$\n\n[3 pontos]\n\nA partir da anomalia verdadeira, devemos converter para a anomalia excêntrica. Similarmente, quando o planeta está em 3 UA, sua anomalia excêntrica deve estar entre $0^\\circ$ e $180^\\circ$, enquanto quando ele está em 4 UA, ela deve estar entre $180^\\circ$ e $360^\\circ$.\n\n$\\cos E = \\frac{e + \\cos f}{1 + e \\cos f}$\n\n$E_{3 \\text{ UA}} = 68.12172^\\circ$\n\n$E_{4 \\text{ UA}} = 260.711892^\\circ$\n\n[4 pontos]\n\nA partir da anomalia excêntrica, devemos converter para a anomalia média. Lembre-se que quando o planeta está em 3 UA, sua anomalia média deve estar entre $0$ e $\\pi$, enquanto quando ele está em 4 UA, ela deve estar entre $\\pi$ e $2\\pi$ (os cálculos abaixo estão em radianos).\n\n$M = E - e \\sin E$\n\n$M_{3 \\text{ UA}} = 0.7261 \\text{ rad}$\n\n$M_{4 \\text{ UA}} = 5.0326 \\text{ rad}$\n\n[4 pontos]\n\nA partir da anomalia média, podemos encontrar o tempo decorrido desde 14 de março de 2025.\n\n$M = \\frac{2\\pi}{T} (t - t_0)$\n\n$\\Delta M = \\frac{2\\pi}{T} \\Delta t$\n\n$\\Delta t = \\frac{(M_{4 \\text{ UA}} - M_{3 \\text{ UA}}) \\cdot T}{2\\pi}$\n\n$\\Delta t = \\frac{(5.0326 - 0.7261) \\cdot 5 \\text{ anos}}{2\\pi} \\approx 2.89 \\text{ anos}$",
+      "ferramentas": [
+        "Terceira Lei de Kepler",
+        "Anomalias orbitais (verdadeiras, excêntricas e médias)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Aplicar a terceira lei de Kepler para encontrar o semi-eixo maior",
+          "peso": 24
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular as anomalias verdadeiras nos dois pontos observados",
+          "peso": 24
+        },
+        {
+          "id": "c3",
+          "etapa": "Converter as anomalias verdadeiras para excêntricas",
+          "peso": 24
+        },
+        {
+          "id": "c4",
+          "etapa": "Converter as anomalias excêntricas para médias e calcular o tempo decorrido",
+          "peso": 28
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOSE-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. (15 pontos) O Olho como uma Câmera\n\nDerive o limite de magnitude para visibilidade naked-eye de uma estrela em ambiente noturno escuro, considerando uma analogia a uma câmera CCD.\n\nAssuma que a principal fonte de ruído é o ruído de fótons (shot noise) e que 'visibilidade' requer um relação sinal-ruído (SNR) ≥ 1.\n\nVocê precisará das seguintes informações:\n\n• O pupil dilatado da pessoa em condições de adaptação noturna tem diâmetro de 6 mm. A eficiência quântica dos cones utilizados para visão noturna é aproximadamente 5% (média ao longo do espectro visível), e o tempo de exposição efetivo é cerca de 30 ms.\n\n• Para uma referência de magnitude conveniente, a intensidade da luz solar no espectro visível é $5 \\times 10^2$ W/m², e a magnitude aparente do Sol é -26.7.\n\nSentido: você pode aproximar todos os fótons visíveis como tendo comprimento de onda $\\lambda = 500$ nm para calcular a energia dos fótons. Isso está próximo da sensibilidade máxima para visão noturna humana.",
+      "dicas": [
+        "O olho humano em condições noturnas utiliza células fotorreceptoras (cones) com eficiência quântica baixa (~5%) para visão noturna.",
+        "A magnitude aparente é uma escala logarítmica que relaciona a intensidade luminosa de um objeto ao fluxo solar."
+      ],
+      "resolucao": "Solução: A expressão completa para o relação sinal-ruído em uma câmera CCD é\n\nSNR $= \\frac{IQt}{\\sqrt{IQt + N_d t + N_r^2}}$\n\nPara simplificar, descartamos outras fontes de ruído aqui (embora algo como 'corrente escura' exista no olho, feche os olhos em um quarto escuro para vê-la!). A expressão reduz-se à expressão do ruído de fótons: SNR $= \\sqrt{IQt}$.\n\nDado que $Q = 0.05$ e $t = 0.03$ s, precisamos de $I = 6.7 \\times 10^2$ fótons/s para atingir SNR $= 1$.\n\nPara fótons com $\\lambda = 500$ nm, essa intensidade $I$ corresponde a uma potência de $I \\frac{hc}{\\lambda} = 2.6 \\times 10^{-16}$ W. Como isso é a potência que entra no pupil, o fluxo correspondente é\n\n$$F_{\\text{limit}} = \\frac{2.6 \\times 10^{-16}\\ \\text{W}}{\\pi (3\\ \\text{mm})^2} = 9 \\times 10^{-12}\\ \\text{W/m}^2$$\n\nPor fim, precisamos converter isso para magnitude aparente. Usando a magnitude aparente e fluxo do Sol como referência:\n\n$M_{\\text{limit}} = M_d - 2.5 \\log_{10}\\left(\\frac{F_{\\text{limit}}}{F_d}\\right)$\n\n$= -26.7 - 2.5 \\log_{10}\\left(\\frac{9 \\times 10^{-12}\\ \\text{W/m}^2}{5 \\times 10^{2}\\ \\text{W/m}^2}\\right)$\n\n$= 7.7$\n\nNa realidade, o limite de magnitude para céus escuros puros é aproximadamente 6 a 7, dependendo do observador e das condições climáticas. Nós ficamos próximo da resposta correta!",
+      "ferramentas": [
+        "Cálculo da energia por fóton (E = hc/λ)",
+        "Relação sinal-ruído para sistemas fotônicos",
+        "Conversão entre magnitude aparente e fluxo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular a intensidade mínima de fótons necessária para SNR ≥ 1",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Converter a intensidade de fótons em potência",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular o fluxo limitante em W/m²",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Converter o fluxo limitante em magnitude aparente",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOSE-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. (15 pontos) Navegação\n\nConsidere um suposto painel solar hipotético que começa sua trajetória justamente fora da superfície do Sol e visa atingir a órbita de Júpiter. Este é um quadrado com tamanho l = 50 m, massa m = 2,0 kg e reflexividade η = 85%. Os demais 15% dos fótons são absorvidos pelo painel.\n\nPara simplificar os cálculos, considere apenas a gravidade e a pressão radiante do Sol. Assuma que o painel está inicialmente em repouso com relação ao Sol. Estime quanto tempo levaria para este painel atingir a órbita de Júpiter.\n\nSinta-se livre para fazer aproximações razoáveis se necessário, mas certifique-se de declarar e justificar qualquer aproximação que você faça.",
+      "dicas": [
+        "Use a aproximação de que o raio orbital de Júpiter é muito maior que o raio do Sol para simplificar os cálculos.",
+        "Lembre-se de incluir a reflexividade no cálculo da pressão radiante."
+      ],
+      "resolucao": "Resolução: A pressão radiante é resultado do momento linear dos fótons, dada pela seguinte expressão:\n\n$$p = \\frac{E}{c}$$\n\nOnde $p$ corresponde ao momento linear, $E$ é a energia do fóton e $c$ é a velocidade da luz.\n\nComo o momento linear é conservado após a colisão dos fótons com o painel, é possível escrever a seguinte expressão para a pressão radiante sobre o painel:\n\n$$P_r = \\frac{(1 + \\eta) F_d}{c}$$\n\nOnde $P_r$ é a pressão radiante e $F_d$ é o fluxo solar. Note que o termo $1+\\eta$ surge do fato de uma fração $\\eta$ dos fótons sendo refletidos causar um momento linear no sentido oposto à sua movimentação antes da colisão com o painel. Para preservar o momento linear, o painel precisa terminar com $1 + \\eta$ vezes o momento inicial para compensar os fótons refletidos.\n\nConsiderando tanto a pressão radiante quanto a gravidade, é possível encontrar uma expressão para a aceleração $a$ como função da distância $r$ ao Sol:\n\n$$ma = \\frac{(1 + \\eta) F_d}{c} - \\frac{GMm}{r^2}$$\n\nSubstituindo $F_d = \\frac{L_{\\odot}}{4\\pi r^2}$, obtemos:\n\n$$a = \\frac{1}{r^2}\\left[ \\frac{(1 + \\eta) l^2 L_\\odot}{4\\pi c m} - \\frac{GM}{r^2} \\right]$$\n\nPara simplificar a notação, defina um termo contendo todas as constantes na expressão:\n\n$$k = \\frac{(1 + \\eta) l^2 L_\\odot}{4\\pi c m} - GM = (1 + 0.85) \\cdot 50^2 \\cdot 3.827 \\times 10^{26} \\frac{4\\pi \\cdot 2.998 \\times 10^8 \\cdot 2.0}{-6.674 \\times 10^{-11} \\cdot 1.989 \\times 10^{30}} = 1.0 \\times 10^{20}\\,\\text{m}^3\\text{s}^{-2}$$\n\nUsando a definição de aceleração e a regra da cadeia:\n\n$$a = \\frac{dv}{dt} = \\frac{dv}{dr} \\cdot \\frac{dr}{dt} = v \\frac{dv}{dr} \\implies \\frac{k}{r^2} = v \\frac{dv}{dr} \\implies k \\, dr = v \\, dv$$\n\nIntegrando para encontrar a velocidade do painel:\n\n$$\\int_{R_d}^{r} \\frac{k}{u^2} du = \\int_{0}^{v} v \\, dv \\implies \\left[ -\\frac{k}{u}\\right]_{R_d}^{r} = \\frac{v^2}{2} \\implies v = \\sqrt{2k \\left( \\frac{1}{R_d} - \\frac{1}{r}\\right)}$$\n\nComo o raio da órbita de Júpiter é muito maior que o raio do Sol, para a maioria da trajetória, a velocidade do painel é aproximadamente:\n\n$$v = \\sqrt{\\frac{2k}{R_d}} = 5.4 \\times 10^5 \\, \\text{m/s}$$\n\nIsso ocorre porque o termo $\\frac{1}{r}$ é negligível comparado a $\\frac{1}{R_d}$ para a maioria da trajetória.\n\nPortanto, é possível estimar o tempo para chegar à Júpiter como segue:\n\n$$t = \\frac{R_j}{v} = \\frac{5.2 \\times 10^{11}}{5.4 \\times 10^5} \\approx 1.4 \\times 10^6 \\, \\text{s} \\approx 16 \\, \\text{dias}$$\n\nRespostas dentro de um dia deste resultado são aceitáveis.",
+      "ferramentas": [
+        "Regra da cadeia",
+        "Integração de equações diferenciais simples"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Definição da pressão radiante e expressão para a aceleração",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo do valor de $k$ com base nos dados fornecidos",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Aproximação da velocidade constante e cálculo do tempo",
+          "peso": 50
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOSE-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. (20 pontos) Ondas gravitacionais\n\nEm um sistema de estrelas de nêutrons binário, duas estrelas de nêutrons idênticas de massa $M$ cada realizam uma órbita circular de raio $R$ em torno do centro de massa. Este problema explora o efeito relativístico das ondas gravitacionais neste sistema, mas o sistema pode ser aproximado como órbitas circulares newtonianas que radiam energia, permanecendo muito próximo a circular mesmo com mudanças lentíssimas no raio ao longo do tempo.\n\n(a) (5 pontos) A luminosidade total das ondas gravitacionais do sistema, $L_{\\text{GW}}$, pode ser aproximada segundo a relatividade geral por um único termo que inclui apenas uma constante dimensional, as constantes físicas $G$ e $c$, e $M$ e $R$. Além disso, $c$ e $R$ são elevados à mesma potência. Utilizando o fato de que a constante dimensional da relatividade geral é $\\frac{2}{5}$, determine a expressão para $L_{\\text{GW}}$. Use o valor dado da constante dimensional para o resto deste problema.\n\n(b) (5 pontos) Usando a expressão do item (a), encontre uma expressão para $\\frac{dR}{dt}$, a taxa de variação do raio $R$ da órbita circular com respeito ao tempo, usando as mesmas constantes e variáveis.\n\n(c) (3 pontos) Astrônomos medem $R = 0.750 \\text{ AU}$ e o período orbital $P = 387 \\text{ dias}$. Calcule $M$, a massa de cada estrela de nêutrons, em massas solares.\n\n(d) (3 pontos) Verifique a suposição que cada órbita pode ser aproximada como circular calculando o parâmetro dimensional\\n$\\frac{dR/dt}{R/P}$ e comentando sobre o significado do valor calculado.\n\n(e) (4 pontos) Em segundos e anos, calcule $t_m$, o tempo até a fusão entre as duas estrelas de nêutrons, sob as suposições que a expressão do item (b) é sempre verdadeira e que a fusão ocorre quando $R = 0$ (já que os raios das estrelas de nêutrons são negligíveis comparados ao tamanho da órbita).\n\nDica: $\\int_{a}^{b} x^\\beta dx = \\frac{1}{\\beta+1}(b^{\\beta+1} - a^{\\beta+1})$.",
+      "dicas": [
+        "Use a equação vis-viva para relacionar energia com raio orbital.",
+        "A dimensão do parâmetro $\\frac{dR/dt}{R/P}$ deve ser muito menor que 1 para órbitas circulares."
+      ],
+      "resolucao": "Solução: Veja o Capítulo 23 do livro *Gravity* de Hartle ou ondas gravitacionais no Wikipedia para mais informações.\n\n(a) $L_{\\text{GW}}$ tem dimensões de energia por tempo, ou $[M][L]^2/[T]^3$, onde $[M]$ é massa, $[L]$ é comprimento e $[T]$ é tempo. $G$ tem dimensões $[L]^3/[M][T]^2$, $c$ tem $[L]/[T]$, $M$ tem $[M]$ e $R$ tem $[L]$. De acordo com o enunciado,\\n$$L_{\\text{GW}} = \\frac{2}{5} G^\\alpha c^\\beta M^\\gamma R^\\delta$$\\nonde $\\alpha$, $\\beta$ e $\\gamma$ são potências a serem determinadas. Isso dá o seguinte sistema de equações para resolver:\n\n- Para $[M]$: $1 = -\\alpha + \\gamma$, então $\\gamma = 1 + \\alpha$;\n\n- Para $[L]$: $2 = 3\\alpha + 2\\beta$;\n\n- Para $[T]$: $-3 = -2\\alpha - \\beta$.\n\nSomando duas vezes a equação para $[T]$ àquela para $[L]$ dá $-4 = -\\alpha$, então $\\alpha = 4$, $\\beta = -5$ e $\\gamma = 5$. Assim, temos:\\n$$L_{\\text{GW}} = \\frac{2G^4M^5}{5R^5c^5}$$\n\n(b) De acordo com o teorema virial ou a equação vis-viva, a energia total de uma órbita circular de massas $M$ e $m$ com distância $a$ entre as massas é $E = -\\frac{GMm}{2a}$ (2 pontos).\n\nNeste caso, $m = M$ e $a = 2R$, então $E = -\\frac{GM^2}{4R}$. Como $L_{\\text{GW}} = -\\frac{dE}{dt}$, temos:\\n$$L_{\\text{GW}} = -\\frac{dE}{dt} = -\\frac{GM^2}{4R^2}\\frac{dR}{dt}$$\\nportanto,\\n$$\\frac{dR}{dt} = -\\frac{4R^2}{GM^2}L_{\\text{GW}} = -\\frac{4R^2}{GM^2}\\cdot \\frac{2G^4M^5}{5R^5c^5} = -\\frac{8G^3M^3}{5R^3c^5}$$\n\n(c) De acordo com a Terceira Lei de Kepler, $G(M + m)P^2 = 4\\pi^2a^3$ (2 pontos). Usando as mesmas variáveis do item (b), temos:\n\n- $m = M$, $a = 2R$, então $GP^2 = 16\\pi^2R^3$.\n\nPortanto,\\n$$M = \\frac{16\\pi^2R^3}{GP^2} = \\frac{16\\pi^2(0.750 \\cdot 1.496 \\times 10^{11})^3}{(6.674 \\times 10^{-11})(387 \\cdot 24 \\cdot 3600)^2} \\cdot \\frac{1 M_{\\odot}}{1.989 \\times 10^{30}\\,\\text{kg}} = 1.50 M_{\\odot}$$\n\n(d) O parâmetro dimensional $\\frac{dR/dt}{R/P}$ é uma aproximação da variação fracionária do raio por um período orbital. Seu módulo deve ser muito menor que 1 (e negativo, pois a órbita está se reduzindo) para que cada órbita seja aproximadamente circular; ou seja, o raio deve ser quase constante em um período orbital.\n\nCalculando:\\n$$\\frac{dR/dt}{R/P} = -\\frac{8G^3M^3P}{5R^4c^5} = -\\frac{8(6.674 \\times 10^{-11})(1.50 \\cdot 1.989 \\times 10^{30})^3(387 \\cdot 24 \\cdot 3600)}{5(0.750 \\cdot 1.496 \\times 10^{11})^4(2.998 \\times 10^8)^5} = -1.11 \\times 10^{-18}$$\n\nComo esperado, este valor é muito menor que 1 e portanto está consistente com a suposição feita.\n\n(e) A partir do item (b),\\n$$\\frac{dR}{dt} = -\\frac{8G^3M^3}{5R^3c^5}$$\n\nSeparando as variáveis e integrando (1 ponto), temos:\\n$$t_m = \\int_{0}^{t_m} dt = -\\frac{5c^5}{8G^3M^3}\\int_{R_0}^{0} R^3 dR = \\frac{5c^5}{8G^3M^3}\\int_{0}^{R_0} R^3 dR = \\frac{5c^5R_0^4}{32G^3M^3}$$\n\nSubstituindo os valores:\\n$$t_m = \\frac{5(2.998 \\times 10^8)^5(0.750 \\cdot 1.496 \\times 10^{11})^4}{32(6.674 \\times 10^{-11})(1.50 \\cdot 1.989 \\times 10^{30})^3} = 7.55 \\times 10^{24}\\,\\text{s} = 2.39 \\times 10^{17}\\,\\text{anos}$$\n\nEste valor é muito maior que a idade do universo, portanto estrelas de nêutrons observadas colidindo devem ter começado muito mais próximas de $1.5$ AU!",
+      "ferramentas": [
+        "Análise dimensional",
+        "Equação vis-viva",
+        "Terceira Lei de Kepler"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 15
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "4",
+          "peso": 15
+        },
+        {
+          "id": "c5",
+          "etapa": "5",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOSE-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. (30 pontos) Stupendous Man’s Saga\n\nVocê pode tentar subseções sem tentar as partes anteriores, fazendo suposições adequadas e justificando-as.\n\nO famoso Stupendous Man está em uma viagem do escritório da G.R.O.S.S. (sua base) até os Shady Acres (um desenvolvimento residencial assustador que está invadindo a floresta). Ele viaja em seu Carpete Voando, que sempre segue o caminho ótimo (mais curto) entre quaisquer dois pontos na Terra.\n\nStupendous Man recebe informações de que Shady Acres tem latitude 23° N. Enquanto isso, ele ouve que a base da G.R.O.S.S. também está no hemisfério norte, mas não sabe a latitude específica. Assuma que o Tropic of Cancer (Tropic of Cancer) esteja em 23,5° N.\n\n(a) (2 pontos) Em algum momento, Stupendous Man observa que o Carpete Voando está em latitude 50° N e está se movendo exatamente para Oeste. Stupendous Man wonders se ele atualmente está mais ao Norte do que a base da G.R.O.S.S. É possível responder esta pergunta sem outras informações? Se sim, qual é a resposta? Se não, explique por quê.\n\n(b) (9 pontos) Qual fração do restante do caminho de voo (do seu local atual até os Shady Acres) está acima do Tropic of Cancer?\n\n(c) (2 pontos) Para destruir os Shady Acres, Stupendous Man precisa ativar um dispositivo que só pode ser ativado se o Sol estiver diretamente sobre ele (no zênite). Para qual fração do caminho de voo isso seria possível (o mês é desconhecido)?\n\n(d) (2 pontos) Stupendous Man descobre que o Sol está atualmente exatamente sobre ele em algum ponto no voo e consegue ativar seu dispositivo! Qual é o mês atual? Apenas dê uma resposta.\n\n(e) (15 pontos) Algum tempo depois, é 21 de junho e Stupendous Man está de volta aos Shady Acres para mostrar a sua parceira, Hobbes, como foi bem-sucedido seu ataque. Ele quer mostrar a Hobbes uma vista aérea maravilhosa da natureza que cresceu ali desde com um voo em balão. Ele nota que o Sol está se pondo, dando rise a uma visão bela! Para mesmerizar Hobbes, Stupendous Man quer manter o Sol no horizonte enquanto ele se põe. Stupendous Man e Hobbes estão atualmente em um balão 100 metros acima da superfície terrestre. Neste momento, qual deve ser a velocidade instantânea (em m/s) do balão para manter o Sol no horizonte enquanto ele se põe? Você pode ignorar os efeitos de refração atmosférica.\n\nPara ajudá-lo, aqui estão algumas regras de diferenciação:\n\n1. $\\frac{d}{dx} \\text{arcosin } x = -\\frac{1}{\\sqrt{1-x^2}}$\n\n2. $\\frac{d}{dx} f(g(x)) = \\frac{df}{dg} \\cdot \\frac{dg}{dx}$\n\n3. $\\frac{d}{dx}(x^n) = nx^{n-1}$",
+      "dicas": [
+        "O Solstício de Verão está em 23,5° N",
+        "A velocidade angular do Sol é constante durante o dia",
+        "Use triângulos esféricos para calcular ângulos"
+      ],
+      "resolucao": "Solução:\n\n(a) Sabemos que Stupendous Man está no caminho mais curto possível, que deve ser um grande círculo.\n\nPortanto, se Stupendous Man estiver se movendo exatamente para Oeste, isso deve ser o ponto mais norte da trajetória de voo dele e, assim, ele deve estar ao Norte do seu ponto inicial, já que ambos os destinos estão no Hemisfério Norte.\n\n(b) O Tropic of Cancer é um círculo de latitude na Terra que está em aproximadamente 23,5° N do Equador (um aluno pode usar um valor mais preciso, o que dará uma resposta ligeiramente diferente).\n\nAgora, desenhe o arco conectando o Pólo Norte da Terra (N) ao local atual de Stupendous Man (A), que sabemos deve ser o ponto mais alto no grande círculo conectando G.R.O.S.S. e Shady Acres. Isso implica que $\\angle BAN = 90^\\circ$.\n\nNote que isso cria o triângulo esférico △NBA como visto na figura. Em seguida, desenhe o arco conectando N ao ponto de interseção da trajetória de voo com o Tropic of Cancer, chame esse ponto T.\n\nEstamos interessados no comprimento do arco AT, que nos dará a fração do caminho de voo acima do Tropic of Cancer.\n\nPara encontrar o comprimento de AT, note que por construção, $NA = 90^\\circ - 50^\\circ = 40^\\circ$, $NT = 90^\\circ - 23.5^\\circ = 66.5^\\circ$. Aplicando a regra do cosseno, encontramos que:\n\n$$\\cos(NT) = \\cos(NA) \\cdot \\cos(AT) + \\sin(NA) \\cdot \\sin(AT) \\cdot \\cos(90^\\circ)$$\n\nO comprimento da parte do caminho de voo acima do Tropic of Cancer deve ser $AT/AB$. Para encontrar AB, note que $NB = 90^\\circ - 23^\\circ = 67^\\circ$. Aplicando novamente a regra do cosseno:\n\n$$\\cos(NB) = \\cos(NA) \\cdot \\cos(AB) + \\sin(NA) \\cdot \\sin(AB) \\cdot \\cos(90^\\circ)$$\n\nPortanto, a resposta é $58.63^\\circ / 59.33^\\circ = 0.988$.\n\n(c) A declinação máxima que o Sol atinge ao longo do ano é de 23,5° N no Solstício de Verão. Portanto, qualquer parte do caminho abaixo de 23,5° terá algum momento do ano em que o Sol pode estar diretamente sobre ele. Assim, a resposta é simplesmente o complemento da resposta da parte (b), ou seja, $0.012$.\n\n(d) Novamente, se o Sol estiver atualmente diretamente sobre ele, a declinação deve ser próxima ao valor máximo de 23,5° N, então a data deve estar próximo ao Solstício de Verão. A resposta é junho/julho.\n\n(e) Como o balão está se movendo verticalmente, primeiro encontramos a velocidade angular do Sol perpendicular ao horizonte. Em seguida, encontramos uma expressão para a velocidade do balão e equacionamos as duas.\n\nDado que é 21 de junho, assumiremos que a data atual é o dia do Solstício de Verão. Em particular, sabemos que $\\delta_d = 23.5^\\circ$ N. Além disso, o Sol move-se em um pequeno círculo paralelo à Equador Celeste.\n\nA velocidade angular do Sol na esfera celeste é $\\omega_c = \\frac{2\\pi}{24h60m60s} = \\frac{2\\pi}{86400} \\text{ rad/s}$.\n\nPara qualquer declinação do Sol, o ângulo horário H varia durante o dia a uma taxa constante de $\\frac{dH}{dt} = \\omega_c$.\n\nO próximo passo é obter uma expressão para a taxa de variação da altitude $a$ do Sol (equivalente à velocidade angular do Sol perpendicular ao horizonte) durante o pôr do sol como função de $\\delta_d$, H e a latitude $\\lambda$:\n\n$$\\sin(a) = \\sin(\\delta_d) \\cdot \\sin(\\lambda) + \\cos(\\delta_d) \\cdot \\cos(\\lambda) \\cdot \\cos(H)$$\n\nDiferenciando em relação ao tempo:\n\n$$\\cos(a) \\frac{da}{dt} = -\\cos(\\delta_d) \\cdot \\cos(\\lambda) \\cdot \\sin(H) \\frac{dH}{dt}$$\n\nDurante o pôr do sol, $a = 0^\\circ$. Também é conhecido que durante o nascer e o pôr do sol, a seguinte expressão é válida: $\\cos(H) = -\\tan(\\delta_d) \\cdot \\tan(\\lambda)$. Por meio da identidade trigonométrica $\\sin^2 θ + \\cos^2 θ = 1$, segue-se que $\\sin(H) = \\pm \\frac{\\sqrt{1}}{\\sqrt{1 - \\tan^2(\\delta_d) \\cdot \\tan^2(\\lambda)}}$. Como o Sol se põe a oeste do meridiano local, o ângulo horário deve estar no intervalo $(0h, 12h)$, então seu seno é positivo. Portanto, a expressão final para a velocidade angular do Sol perpendicular ao horizonte é:\n\n$$\\omega = \\frac{da}{dt} = -\\cos(\\delta_d) \\cdot \\cos(\\lambda) \\cdot \\frac{1}{\\sqrt{1 - \\tan^2(\\delta_d) \\cdot \\tan^2(\\lambda)}} \\cdot \\omega_c = -0.0000603 \\text{ rad/s}$$\n\nO sinal negativo apenas indica que o Sol está se pondo e não nascer.\n\nAgora, encontramos uma relação entre a altura $h$ do balão e o ângulo abaixo do horizonte $\\theta$ (veja a figura).\n\nPodemos ver por rastreamento de ângulos que $\\angle AOD = \\theta$ (ambos $\\angle ADO$ e $\\angle ABC$ são 90°). Como $\\triangle ADO$ é um triângulo retângulo, podemos dizer:\n\n$$\\cos(\\theta) = \\frac{RE}{RE + h}$$\n\nNote: na versão do exame que foi enviada aos alunos, a primeira derivada fornecida estava incorreta como $\\frac{d}{dx} \\text{arcosin } x = -\\frac{1}{1-x^2}$ em vez de $\\frac{d}{dx} \\text{arcosin } x = -\\frac{1}{\\sqrt{1-x^2}}$. Essa solução usa a expressão correta para a derivada. Ao avaliar os exames, ambas as soluções usando a expressão correta e a incorreta fornecida foram aceitas.\n\n![Figura 1 (Página 9)](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaaaose_q05_fig1.png)\n\n![Figura 2 (Página 11)](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaaaose_q05_fig2.png)",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOSE-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/usaaao_2025_usaaaose_q06_fig1.png",
+          "legenda": "Figura 1 (Página 14)"
+        }
+      ],
+      "enunciado": "6. (30 pontos) Cluster esférico de estrelas\n\nUm cluster esférico de estrelas, que parece da Terra sob um ângulo sólido de $4.5 \\times 10^{-5}$ sr, contém aproximadamente $2 \\times 10^5$ estrelas e tem uma magnitude bolométrica aparente de $m_{bol} = 5.8$ mag. O cluster está em repouso, o que significa que as velocidades das estrelas são nulas.\n\n(a) (5 pontos) Estime a distância ao cluster bem como a separação angular média entre suas estrelas. Ignore a extinção interestelar. Além disso, calcule o diâmetro do objetivo de um telescópio necessário para distinguir duas estrelas do cluster na região óptica. Declare quais suposições você fez.\n\n(b) (6 pontos) Suponha que o cluster sofra contração gravitacional, que para para quando atinge um estado em que o teorema virial se aplica. Encontre o novo raio do cluster como função de seu raio inicial e calcule seu valor numérico.\n\n(c) (7 pontos) Calcule o tempo médio ($\\tau$) entre dois colisões sucessivas de estrelas como função da massa média de uma estrela no cluster ($m$), sua velocidade relativa ($v$), a densidade numérica de estrelas ($n$) e quaisquer outros parâmetros que você possa precisar. Faça uma substituição numérica para encontrar $\\tau$, após estimar $v$ e $n$.\n\n(d) (6 pontos) Primeiro, relacione $X$, $Y$, $Z$ e calcule a massa molecular média do Sol. Dados são os números atômicos e de massa dos átomos de $^1H$, $^4He$ e metais e você pode assumir que o número de massa é aproximadamente duas vezes o número atômico para metais. Para o Sol, temos $X_d = 0.739$, $Z_d = 0.012$.\n\n(e) (4 pontos) Se o cluster tem $[Fe/H] = -2.53$ dex, encontre a razão $(N_{Fe}/N_H)$ do cluster. O que indica o sinal negativo em $[Fe/H]$?\n\n(f) (2 pontos) Dê uma estimativa para a idade do cluster $t$. Compare com o resultado da questão (a) e com a idade do Universo. Comente como este cluster serve como indicador da idade do Universo. Em qual população estelar da Via Láctea você acha que ele pertence? Você pode usar o gráfico abaixo.",
+      "dicas": [
+        "Use a lei de Pogson para calcular a magnitude absoluta.",
+        "O teorema virial relaciona energia cinética e potencial gravitacional."
+      ],
+      "resolucao": "Solução:\n\n(a) Começamos assumindo que todas as estrelas no cluster são semelhantes ao Sol, portanto a luminosidade total do cluster é $L = N L_d$, onde $N = 2 \\times 10^5$ e $L_d$ é a luminosidade solar. Usando a lei de Pogson encontramos o magnitude absoluto absoluto do cluster:\n\n$$M_{bol} = M_d - 2.5 \\log\\left(\\frac{L}{L_d}\\right) = 4.8 - 2.5 \\log(2 \\times 10^5) = -8.45.$$\n\nAplicamos o módulo de distância (ignorando extinção) para encontrar a distância:\n\n$$M_{bol} - m_{bol} = 5 - 5 \\log d$$\n\nResolvendo para $d$:\n\n$$d = 7100\\,\\text{pc}$$\n\nO ângulo sólido médio que cada estrela ocupa é calculado como:\n\n$$\\theta_{star} = \\frac{\\Phi}{N} = \\frac{4.5 \\times 10^{-5}}{2 \\times 10^5}$$\n\ne, portanto, a separação angular correspondente é aproximadamente:\n\n$$a = 2.25 \\times 10^{-10}\\,\\text{rad} = 1.5 \\times 10^{-5}\\,\\text{rad} = 3\\,\\text{arcsec}$$\n\nUsando a equação de resolvência:\n\n$$D = \\frac{1.22 \\lambda}{\\theta}$$\n\nSubstituindo valores:\n\n$$D = \\frac{1.22 \\times 500 \\times 10^{-9}}{1.5 \\times 10^{-5}}\\,\\text{m} = 0.04\\,\\text{m}$$\n\n(b) Primeiro calculamos o raio inicial do cluster usando a definição de ângulo sólido para uma esfera:\n\n$$\\Phi = \\frac{\\pi R_i^2}{d^2}$$\n\ne obtemos:\n\n$$R_i = 8.3 \\times 10^{17}\\,\\text{m} = 26.9\\,\\text{pc}$$\n\nComo as velocidades das estrelas são inicialmente nulas, a energia mecânica inicial do cluster é exclusivamente sua energia potencial gravitacional:\n\n$$E_i = U_i = -\\frac{3}{5}\\frac{G M^2}{R_i}$$\n\nApós a contração, a energia total é dada por:\n\n$$E_f = K_f + U_f$$\n\nmas o teorema virial também se aplica:\n\n$$2K_f + U_f = 0$$\n\ne portanto,\n\n$$E_f = \\frac{U_f}{2} = -\\frac{3}{10}\\frac{G M^2}{R_f}$$\n\nPela conservação de energia:\n\n$$E_i = E_f$$\n\ne encontramos\n\n$$R_f = \\frac{R_i}{2} = \\frac{26.9\\,\\text{pc}}{2} = 13.5\\,\\text{pc}$$\n\n(c) Para duas estrelas colidirem, devem estar vinculadas (energia negativa), portanto:\n\n$$\\frac{1}{2}mv^2 < \\frac{G m m}{r}$$\n\ne implica que:\n\n$$r < \\frac{2 G m}{v^2}$$\n\nO tempo $\\tau$ é dado por:\n\n$$\\tau = \\frac{\\ell}{v},$$\n\nde onde $\\ell$ é o caminho livre médio.\n\n$$\\ell = \\frac{1}{n \\pi r^2} = \\frac{v^4}{4 \\pi G^2 m^2 n}$$\n\ne, portanto, o tempo entre colisões de estrelas é:\n\n$$\\tau = \\frac{v^3}{4 \\pi G^2 m^2 n}$$\n\n(d) Dado que $X + Y + Z = 1$, e usando os valores:\n\n$X_d = 0.739$, $Z_d = 0.012$\n\ne obtemos:\n\n$Y_d = 1 - X_d - Z_d = 0.249$\n\nA massa molecular média é dada pela relação:\n\n$$\\mu = \\frac{A}{Z} + 1$$\n\nPara diferentes componentes:\n\n$$\\mu_H = \\frac{1}{1+1} = \\frac{1}{2}, \\quad \\mu_{He} = \\frac{4}{2+2} = \\frac{4}{3}, \\quad \\mu_m = \\frac{A_m}{Z_m} \\approx 2$$\n\ne a massa molecular média total é:\n\n$$\\mu = \\frac{1}{2}X + \\frac{3}{4}Y + \\frac{1}{2}Z$$\n\ne para o Sol:\n\n$$\\mu = \\frac{1}{2}X_d + \\frac{3}{4}Y_d + \\frac{1}{2}Z_d = 0.598$$\n\n(e) Temos:\n\n$$\\frac{N_{Fe}}{N_H} = \\frac{Z_d}{X_d} = \\frac{0.012}{0.739} = 0.016$$\n\ne\n\n$$[Fe/H] = \\log\\left(\\frac{N_{Fe}/N_H}{N_{Fe}/N_H}\\right) = \\log\\left(\\frac{(N_{Fe}/N_H)_cluster}{(N_{Fe}/N_H)_d}\\right)$$\n\nportanto:\n\n$$\\left(\\frac{N_{Fe}}{N_H}\\right)_{cluster} = 8.6 \\times 10^{-8}$$\n\nUm valor negativo de $[Fe/H]$ sugere que o cluster é mais pobre em metais do que o Sol.\n\n(f) Ele provavelmente está no halo, e este cluster é um dos globulares antigos do halo. Sua idade varia entre aproximadamente 13 a 14 bilhões de anos, o que é significativamente maior que $\\tau$, mas comparável com a idade aceita do universo (13,8 bilhões de anos). Portanto, clusters velhos são usados para estimar a idade do universo.",
+      "ferramentas": [
+        "Lei de Pogson",
+        "Teorema Virial"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 17
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 21
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 24
+        },
+        {
+          "id": "c4",
+          "etapa": "4",
+          "peso": 21
+        },
+        {
+          "id": "c5",
+          "etapa": "5",
+          "peso": 17
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    }
+  ]
+}

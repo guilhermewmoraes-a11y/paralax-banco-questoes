@@ -1,0 +1,367 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2021-2021P2GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. Estrela Polar (10 pontos) Em suas férIAS, Shell decide viajar para Roma ($\\phi \\approx 41^\\circ 9' N$ e $\\lambda \\approx 12^\\circ 5'$ L). Certo dia, ele decide observar uma estrela perto do polo que possui magnitude 6 quando no zênite de um observador qualquer. Qual a magnitude com a qual ele enxerga a estrela, sabendo que a maior magnitude com a qual ele enxerga a estrela Alkaid ($\\alpha \\approx 13h 48m$, $\\delta \\approx 49^\\circ 19'1''$, $L \\approx 594$ Ld e $p \\approx 31, 4$ pc) é 4,81?",
+      "dicas": [
+        "Lembre-se que a magnitude aparente é afetada pela extinção atmosférica, especialmente em regiões próximas ao zênite.",
+        "A culminação inferior corresponde à menor altura da estrela no céu para um observador fixo."
+      ],
+      "resolucao": "Solução:\n\nPrimeiramente, precisamos descobrir a magnitude visual de Alkaid sem considerar a extinção atmosférica. Comparando com o Sol:\\n\\n$$m_d - m_A = -2,5 \\log \\left( \\frac{L_d / 4\\pi d^2}{d / 4\\pi d^2} \\right)$$\n\nOnde $d = 1/p = 31,8$ pc\n\nDisso, obtemos $m_A = 0,45$.\n\nA maior magnitude de Alkaid será atingida quando Alkaid estiver em sua menor altura, ou seja, em sua culminação inferior. Para este caso $h = \\phi - (90^\\circ - \\delta) = 1^\\circ 13'1''$.\n\nDisso, descobrimos a extinção atmosférica:\\n$$F_1 = F_e^{-\\tau} \\sec z$$\n\n\\n$4,81 - m_A = -2,5 \\log (e^{-\\tau} \\sec 88^\\circ 47'1'')$\n\nDisso $\\tau = 0,085$.\n\nAgora podemos finalmente encontrar a magnitude com que Shell vê a estrela. Como a estrela:\\n$$m - 6 = -2,5 \\log \\left( e^{-\\tau} \\sec (90^\\circ - \\phi) \\right)$$\n\nLogo, $m = 6,05$.",
+      "ferramentas": [
+        "Fórmula de magnitude aparente (m) e brilho absoluto (M)",
+        "Cálculo de extinção atmosférica usando a fórmula $F = F_0 \\sec z$"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular a magnitude de Alkaid sem extinção atmosférica",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Determinar a altura máxima da estrela em culminação inferior",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular a extinção atmosférica usando a magnitude observada de Alkaid",
+          "peso": 30
+        },
+        {
+          "id": "c4",
+          "etapa": "Aplicar a extinção para encontrar a magnitude da estrela polar vista por Shell",
+          "peso": 15
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "TREIN-2021-2021P2GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "O astrônomo Carrit presencia, de seu observatório em Marília (SP), um fenômeno raro: durante a oposição de Júpiter em relação ao Sol, o gigante gasoso oculta a estrela Regulus (α Leo). Considerando as órbitas de Júpiter e da Terra coplanares e circulares, determine qual a distância angular entre Júpiter e Regulus medida pelo astrônomo 600 dias após a configuração citada.\n\nDica: considere nula a latitude eclíptica da estrela (α Leo). Use, se necessário, que o raio da órbita de Júpiter é $R_J \\approx 5,2$ UA.",
+      "dicas": [
+        "Considere nula a latitude eclíptica da estrela (α Leo)."
+      ],
+      "resolucao": "A figura abaixo ilustra os planetas nas configurações inicial (1) e final (2), 600 dias após a primeira.\n\n![Figura 1](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q03_fig1.png)\n\nSeja $r$ a reta que aponta para Regulus na configuração inicial, tem-se:\n\nDo semi-eixo maior de Júpiter, encontras-se que $T_J \\approx R^2 / 3_J = 4331$ dias. Assim,\n\n$$\\alpha_1 = \\frac{360^\\circ}{4331} \\cdot 600 = 49,87^\\circ$$\n\nComo a estrela está muito distante da Terra, traça-se a reta $r_1$, paralela a $r$, para determinar a distância angular $\\theta$ requerida. Projetando-se os raios das órbitas no triângulo retângulo $T_2 - T_1 - J_2$, calcula-se\n\n$$\\tan \\theta = \\frac{R_J \\sin \\alpha + R_J \\sin \\beta}{R_J \\cos \\alpha + R_J \\cos \\beta} = 1,1966$$\n\n$$\\theta = 50,1^\\circ$$",
+      "ferramentas": [
+        "Triângulo retângulo",
+        "Relações trigonométricas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2021-2021P2GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Laser de Raul (12 pontos) Raul IX é o comandante de um império intergaláctico num superaglomerado muito, muito distante. Como imperador, ele quer controlar os nascimentos de estrelas em certas regiões sob seu reinado. Para esse fim, um time de físicos desenvolveu uma poderosa fonte laser de 10^35 W (quase uma galáxia!) que energiza nuvens de gás a ponto de não colapsarem em estrelas.\n\nO teste inicial será em uma nuvem composta por hidrogênio molecular com densidade numérica n = 10^4 partículas por cm³, massa M = 5 × 10^2 M_d e temperatura inicial T_0 = 10 K. Tudo estava correndo bem no dia do teste, até que um astrônomo desatento até então percebeu os efeitos da extinção interestelar, e calculou a profundidade óptica da fonte laser até a nuvem: τ = 0,82.\n\nQual o tempo mínimo t que os cientistas devem aplicar o laser na nuvem para terem sucesso no experimento?\n\nConsidere em primeira aproximação que a nuvem não muda de tamanho, absorve toda a luminosidade incidente e esquenta uniformemente. Use também as seguintes expressões para a massa de Jeans e o calor específico molar a volume constante para moléculas diatômicas:\n\nM_J $= \\left(\\frac{5k_B T}{G\\mu}\\right)$^{3/2} $\\cdot \\sqrt{\\frac{3}{4\\pi\\rho}}$\n\nc_V $= \\frac{5}{2}R$\n\nonde μ é a massa de uma molécula.",
+      "dicas": [
+        "Use a relação entre massa de Jeans e temperatura para determinar a temperatura crítica da nuvem.",
+        "Calcule a capacidade térmica da nuvem considerando o número de mols do hidrogênio molecular."
+      ],
+      "resolucao": "Solução:\n\nPrimeiro encontraremos a temperatura que a nuvem precisa ter para que ela não colapse em uma estrela. Para isso, a sua massa da nuvem deverá ser menor que a de Jeans:\n\nM_J $= \\left(\\frac{5k_B T}{G\\mu}\\right)$^{3/2} $\\cdot \\sqrt{\\frac{3}{4\\pi\\rho}}$\n\nT $= \\left(\\frac{G\\mu}{5k_B}\\right) \\cdot \\left(\\frac{4\\pi\\rho}{3}\\right)$^{1/3} M^{2/3}\n\nA densidade da nuvem é dada por ρ = μn = 3,34 × 10^{-17} kg/m³. Substituindo valores, obtemos T = 167 K.\n\nEm seguida, calcularemos o tempo que a potência do laser leva para esquentar a nuvem até essa temperatura. A capacidade térmica da nuvem é C = c_V N, onde N é o número de mols da nuvem. N é dado pela divisão entre a massa da nuvem e a massa molar do hidrogênio molecular (H_2), 2 g/mol.\n\nC = c_V N \\$n= \\frac{5}{2}R \\cdot \\frac{M}{2 \\text{ g/mol}}$ \\n= 1,03 × 10^{37} J/K$A potência que chega na nuvem é P = P_0 e^{}$$-\\tau$$}, onde P_0 = 10^{35} W. Usando a equação do calor, a nuvem é esquentada até a temperatura T em um tempo Δt:$$P \\Delta t = c_V (T - T_0)$$P_0 e^{}$$-\\tau \\Delta t$$} = c_V (T - T_0) P_0 e^{$$-\\tau$$$$\\Delta t = c_V (T - T_0)$$\n\nSubstituindo valores, temos finalmente Δt = 10 h .",
+      "ferramentas": [
+        "Massa de Jeans (M_J)",
+        "Calor específico molar a volume constante para moléculas diatômicas (c_V)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Determinar a temperatura crítica da nuvem usando a massa de Jeans",
+          "peso": 32
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular a capacidade térmica da nuvem com base na massa e no número de mols",
+          "peso": 26
+        },
+        {
+          "id": "c3",
+          "etapa": "Aplicar a equação do calor para encontrar o tempo mínimo de aplicação do laser",
+          "peso": 42
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2021-2021P2GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. Big Crunch (12 pontos) Juvelino, um astronauta entusiasta, vive em um universo composto apenas por matéria e curvatura não nula que obedece a métrica FLRW. Sabe-se que na atual idade do universo de Juvelino, sua constante de Hubble é dada por $H_0 = 55 \\text{km/s/Mpc}$ e que, para o momento em que seu fator de escala era de $a = 0,5$, sua constante de Hubble era dada por $H = 165 \\text{km/s/Mpc}$. Demonstre que o universo de Juvelino é fechado e calcule o maior fator de escala $a_{\\max}$ que seu universo atinge antes que comece a contrair.",
+      "dicas": [
+        "Lembre-se que o parâmetro de curvatura $k$ é positivo para universos abertos, negativo para fechados e zero para planos.",
+        "Para um universo fechado, a constante de Hubble diminui com o tempo até atingir zero antes da contracção."
+      ],
+      "resolucao": "Solução:\n\nPela Primeira Equação de Friedmann\n\n$$H^2 = \\frac{8\\pi G}{3} \\rho_0 + \\frac{kc^2}{a^2}$$\n\nComo o universo possui apenas a componente de matéria, todas as outras são nulas, o que nos leva à equação:\n\n$$H^2 = \\frac{8\\pi G}{3} \\rho_0 \\left( \\frac{1}{a^3} \\right) + \\frac{kc^2}{a^2}$$\n\nPara $a = 0,5$, teremos:\n\n$$\\frac{165^2}{55^2} = \\frac{8\\pi G}{3} \\rho_0 \\left( \\frac{1}{0.5^3} \\right) + \\frac{kc^2}{0.5^2}$$\n\nResolvendo para $k$, encontramos $k = -1$. Assim, como o parâmetro é menor que um ($|k| > 1$), o universo é fechado ($\\kappa = -1$).\n\nPara a segunda parte do problema, basta percebermos que para o maior valor possível do fator de escala, teremos $H(a) = 0$, já que isso implica que $9a^2 = 0$. Assim:\n\n$$0 = \\frac{8\\pi G}{3} \\rho_0 \\left( \\frac{1}{a_{\\max}^3} \\right) + \\frac{kc^2}{a_{\\max}^2}$$\n\nResolvendo para $a_{\\max}$, encontramos:\n\n$$a_{\\max} = \\sqrt[3]{-\\frac{8\\pi G}{3} \\rho_0}$$",
+      "ferramentas": [
+        "Equação de Friedmann (primeira forma)",
+        "Análise do comportamento da constante de Hubble em universos fechados"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "4",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2021-2021P2GA-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6. Estrela de Barnard (20 pontos) Juvelino, em uma bela noite de observação estelar, tem em suas mãos um telescópio refletor f{4.7 com distância focal de 1200 mm. Ele deseja mensurar a magnitude da famosa Estrela de Barnard, na constelação de Ofiúco.\n\n(a) (4 pontos) Calcule a escala de placa do telescópio (em arcsec/mm), bem como o diâmetro de sua objetiva (em mm).\n\n(b) (6 pontos) Primeiro, Juvelino utiliza um método interessante, mas não muito eficiente, para estimar a magnitude da estrela de Barnard. Ele tampa, aos poucos, a objetiva do telescópio até o momento em que a visualização do objeto se torna impossível. Sabendo que a magnitude limite do olho de Juvelino é de 6 e que ele precisou tampar cerca de 98,65% da área da objetiva para que tal fenômeno ocorresse, calcule a magnitude de Barnard.\n\n(c) (10 pontos) Nosso herói astrônomo, muito curioso, agora deseja descobrir a menor magnitude que a estrela de Barnard atingirá vista a partir da Terra em um futuro distante. Ajude Juvelino e encontre essa magnitude. Desconsidere qualquer fonte de extinção.\n\nDados: A distância à estrela de Barnard é 1,827 pc, seu movimento próprio é de µ = 10393 mas/ano e sua velocidade radial é de -110,5 km/s.",
+      "dicas": [
+        "Lembre-se da relação entre distância focal e diâmetro para telescópios refletores.",
+        "Use a fórmula do movimento próprio para calcular o ângulo de aproximação."
+      ],
+      "resolucao": "Solução:\n\n(a) Calculando primeiro o diâmetro da objetiva\\n$$f \\over D = 4.7 \\Rightarrow D = {1200 \\over 4.7} \\approx 255 \\text{ mm}\n\nAgora, para a escala de placa $\\eta$:\\n$$$\\eta =$ {1 \\over f} = {1 \\over 1200} $\\text{ arcsec/mm}$\n\n![Figura 1 (Página 10)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q06_fig1.png)",
+      "ferramentas": [
+        "Relação de foco (f/D)",
+        "Fórmula de Pogson"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular o diâmetro da objetiva",
+          "peso": 19
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular a escala de placa do telescópio",
+          "peso": 19
+        },
+        {
+          "id": "c3",
+          "etapa": "Estimar a magnitude da estrela de Barnard usando o método descrito",
+          "peso": 23
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular a menor magnitude que a estrela de Barnard atingirá em um futuro distante",
+          "peso": 39
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2021-2021P2GA-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q07_fig1.png",
+          "legenda": "Figura 1 (Página 11)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q07_fig2.png",
+          "legenda": "Figura 2 (Página 11)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q07_fig3.png",
+          "legenda": "Figura 3 (Página 11)"
+        }
+      ],
+      "enunciado": "7. Despedida do Doutor Nefário (25 pontos) No icônico filme \"Meu Malvado Favorito 2\", Doutor Nefário, após perceber que não levava jeito para produção de geleias, decide contar a Gru que recebeu uma proposta de emprego de outro supervilão. Então, Gru e seus minions decidem realizar uma cerimônia de despedida para o querido companheiro. Findada a homenagem, Dr. Nefário monta em sua mobilete tecnológica e segue em movimento ascendente para sair do laboratório por meio de um orifício no meio da cúpula, como mostram as duas figuras a seguir.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Cerimˆonia de Despedida."
+        },
+        {
+          "letra": "B",
+          "texto": "Movimento Ascendente de Nef´ario. Figura 1: Sequˆencia do movimento do personagem. Fonte: Meu Malvado Favorito 2. Dire¸c˜ao: Pierre Coffin e Chris Renaud. Produ¸c˜ao: Illumination Entertainment. Estados Unidos: Universal Pictures, 2013. 1 DVD (98 min). Entretanto, o ve´ıculo do Doutor ´e muito lento, fazendo com que o trajeto entre o ch˜ao e a parte superior da c´upula leve um longo tempo. Nesse intervalo, ele decide observar as estrelas de um c´eu limpo (i.e., n˜ao existe refra¸c˜ao atmosf´erica) por meio do orif´ıcio. O personagem pretende analisar qual a fra¸c˜ao de estrelas do c´eu noturno que ele pode observar durante sua trajet´oria ascendente. Visando simplificar o problema, considere que a estrutura do laborat´orio ´e uma calota esf´erica, assim como mostra a Figura 2. Para esta tarefa, Dr. Nef´ario toma Av como o n´umero de estrelas dentro de seu campo de vis˜ao no intervalo de um ano sideral. Al´em disso, Ao ´e o n´umero de estrelas espalhadas por toda a esfera celeste. Sendo assim, a fra¸c˜ao de estrelas do c´eu que ele pode observar em uma dada posi¸c˜ao ´e dada por Av{Ao. Figura 2: Esquema da c´upula. Considere que θ ´e o ˆangulo de abertura visto pelo doutor para um determinado tempo t. Dados: Velocidade da moto: u. Raio da C´upula: R. Altura da C´upula: h. Latitude do local de observa¸c˜ao: φ. Considere que as estrelas do c´eu est˜ao uniformemente distribu´ıdas no espa¸co. Saiba tamb´em que Doutor Nef´ario come¸ca seu movimento em t = 0 a partir do ponto I."
+        },
+        {
+          "letra": "C",
+          "texto": "(20 pontos) Determine uma express˜ao para Av{Ao para θp0q ď θ ď π{2. Nota: Considere que θp0q ă 90 ´ φ."
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "Use a geometria esférica para determinar o ângulo θ.",
+        "Considere que as estrelas estão uniformemente distribuídas no espaço."
+      ],
+      "resolucao": "Solução:\n\n(a) Os dois primeiros itens do problema irão precisar da análise da geometria da cúpula.\n\nPela imagem abaixo, conseguimos calcular o raio do orifício.\n\nFigura 3: A partir dessa visão geométrica, é possível determinar o ângulo θ qualquer.\n\na $= \\sqrt{h^2 + (2R - h)^2}$\n\n$\\theta = \\arctan\\left( \\frac{a}{h} \\right)$\n\n(b) Particularizando para t = 0, obtém-se: \\theta_0 $= \\arctan\\left( \\frac{h}{2R - h} \\right)$\n\n(c) Segundo o enunciado, θ₀ é menor do que o complementar da latitude. Em decorrência disso, é necessário dividir esse item em dois casos.\n\nPrimeiro caso: θ ≤ 90° - φ\n\nEsquematizando o problema, temos:\n\nFigura 4: Note que podemos encontrar a área visível por Nefário a partir do cálculo da região pintada pela cor amarela. Para isso, iremos determinar a área da calota formada pela região (amarelo + cinza) e retirar a região 1 (cinza).\n\nSabe-se que A = 2π(1 - cosα/2), em que α é o ângulo que observa a região que desejamos determinar. Assim, para a calota 1, temos α/2 = 90° - (φ + θ), que nos permite escrever:\n\n$\\frac{A_{c1}}{A_o} = 2$π(1 - cos[90° - (φ + θ)]) / 4π $= \\frac{1}{2}[1 - sin(φ + θ)]$\n\nAnalogamente, para a calota formada pela região cinza + amarelo, escrevemos:\n\n$\\frac{A_{c2}}{A_o} = \\frac{1}{2}[1 - sin(φ - θ)]$\n\nComo dito anteriormente, a área visível é dada pela região amarela, ou seja, Av = Ac2 - Ac1.\n\nCom um pouco de trigonometria, segue o seguinte desenvolvimento:\n\n$\\frac{Av}{A_o} = \\frac{Ac_2}{A_o} - \\frac{Ac_1}{A_o} = \\frac{1}{2}[1 - sin(φ - θ)] - \\frac{1}{2}[1 - sin(φ + θ)] =$ \\sinθ\\cosφ\n\nSegundo caso: θ ≥ 90° - φ\n\nMais uma vez, esquematizando o problema:\n\nFigura 5: Novamente, a região visível por Nefário será a amarela. Para efeitos de cálculo, iremos subtrair da área total a região cinza.\n\nDo desenho, note que β = 180° - (90° - φ) - θ = 90° - (θ - φ). Assim, a área da região cinza é:\n\n$\\frac{A_c}{A_o} = \\frac{1}{2}[1 - sin(θ - φ)]$\n\nComo Av = A_o - Ac, conseguimos mais um intervalo de valores para Av:\n\n$\\frac{Av}{A_o} = 1 - \\frac{1}{2}[1 - sin(θ - φ)] = \\frac{1}{2}[sin(θ - φ) + 1]$\n\nCuriosidade: podemos confirmar a validade do resultado acima ao fazer θ = π/2, que fornecerá Av/Ao = cos²(φ/2). Esse valor é equivalente à fração de estrelas que podemos observar durante um ano para uma dada latitude.\n\n![Figura 4 (Página 12)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q07_fig4.png)\n\n![Figura 5 (Página 13)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q07_fig5.png)\n\n![Figura 6 (Página 14)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q07_fig6.png)",
+      "ferramentas": [
+        "Geometria esférica",
+        "Trigonometria"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2021-2021P2GA-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m1",
+      "capituloId": "m1-cap02",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "8. Férias em Andrômeda - Parte 2 (55 pontos) Conforme mencionado na questão 1 da lista 3, Bruno decidiu passar suas férias em um planeta desprovido de água e com apenas uma lua em uma estrela na galáxia de Andrômeda. Contudo, ao sentir muita falta do mar, ele começou a imaginar como a lua desse planeta influenciaria as marés na superfície. Por isso, Bruno decidiu determinar uma expressão para calcular a força de maré em um ponto da superfície do planeta em função da anomalia verdadeira da órbita elíptica (Bruno sabia que uma expressão em função do tempo seria muito complicada, por isso ele escolheu a anomalia verdadeira).\n\nPara simplificar os cálculos, considere que no instante $t = 0$ a lua está no periastro, em sua máxima declinação ao norte e exatamente acima do meridiano de longitude de Bruno. Além disso, considere que a distância entre a lua e o centro do planeta é sempre muito maior que o raio do planeta.\n\nTodos os itens dessa questão devem ser resolvidos algebricamente em função de constantes físicas e dos seguintes parâmetros:\n\n• Massa do planeta ($M_P$)\n\n• Massa da lua ($M_L$)\n\n• Massa de Bruno ($m$)\n\n• Raio do planeta ($R$)\n\n• Semieixo maior da órbita da lua ($a$)\n\n• Excentricidade da órbita da lua ($e$)\n\n• Obliquidade da órbita da lua em relação ao Equador do planeta ($\\varepsilon$)\n\n• Latitude de Bruno ($\\phi$)\n\n• Anomalia verdadeira ($\\theta$)\n\nImportante: Considere a massa da lua desprezível em relação à massa do planeta.\n\nImportante: A anomalia verdadeira corresponde ao ângulo entre o periastro, o foco com o planeta e a posição da lua, com vértice no foco.\n\n(a) (5 pontos) Determine uma expressão para o valor inicial da força de maré que Bruno sentiria se ele estivesse no ponto da superfície do planeta localizado exatamente abaixo da lua no instante $t = 0$.\n\n(b) (15 pontos) Deduza uma expressão para determinar a distância entre a lua e o centro do planeta ($r$) em função da anomalia verdadeira.\n\nDica: Uma boa estratégia seria escolher um ponto qualquer na elipse e montar um triângulo com esse ponto e dois outros pontos relevantes para a elipse.\n\nDica: Lembre-se da definição matemática de uma elipse.\n\n(c) (15 pontos) Outro parâmetro importante é o ângulo $\\alpha$ entre Bruno, o centro do planeta e a lua, com vértice no centro do planeta. Determine uma expressão para o valor desse ângulo em função da anomalia verdadeira.\n\n(d) (20 pontos) Deduza uma expressão para calcular a força de maré sobre Bruno em função da anomalia verdadeira. Para simplificar a expressão final, você pode simplesmente utilizar as variáveis $r(\\theta)$ e $\\alpha(\\theta)$ sem substituir as expressões dos itens anteriores na sua resposta final.\n\nAs seguintes aproximações podem ser úteis:\n\nDica: Decomponha os vetores e trabalhe com cada eixo separadamente.",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n(a) Uma possibilidade de resolver esse item seria calcular a força resultante no centro e na superfície e subtrair as duas.\n\nContudo, é muito mais simples derivar a força gravitacional e multiplicar o resultado pelo raio do planeta. Vale ressaltar que esse método só funciona porque o raio do planeta é muito menor que o raio orbital da lua.\n\nPortanto:\n\n$$F = \\frac{G M_L m}{r^2}$$\n\n$$dF/dr = -\\frac{2 G M_L m}{r^3}$$\n\n$$F_m = -\\frac{2 G M_L m R}{r^3}$$\n\nNesse caso, a derivada indica que a força está diminuindo conforme a massa de teste fica mais distante da Lua. Contudo, o ponto em questão está mais próximo da Lua, por isso é necessário utilizar o sinal negativo.\n\nA distância da lua ao centro do planeta é dada pela seguinte expressão:\n\n$$r = a(1 - e)$$\n\nDessa forma, a força de maré sentida por Bruno nesse caso é dada pela seguinte expressão:\n\n$$F_m = \\frac{2 G M_L m R}{a^3 (1 - e}^3$$\n\n(b) Considere a seguinte figura:\n\nPelo Teorema de Pitágoras:\n\n$$r_1^2 = (r \\sin\\theta)^2 + (2ae + r \\cos\\theta)^2$$\n\n$$r_1^2 = r^2 + 4a e pae + r \\cos\\theta)$$\n\n$$r_1^2 - r^2 = 4a e pae + r \\cos\\theta)$$\n\n$$(r_1 - r)(r_1 + r) = 4a e (ae + r \\cos\\theta)$$\n\nConsiderando que, pela definição de uma elipse, $r_1 + r = 2a$:\n\n$$(2a - r - r)(2a) = 4a e (ae + r \\cos\\theta)$$\n\n$a - r = e (ae + r \\cos\\theta)$\n\n$r = \\frac{a(1 - e^2)}{1 + e \\cos\\theta}$\n\n(c) Com base no seguinte triângulo esférico, é possível determinar a declinação da lua:\n\n$$\\frac{\\sin(90^\\circ - \\theta)}{\\sin(90^\\circ)} = \\frac{\\sin(\\delta)}{\\sin(\\varepsilon)}$$\n\n$$\\sin(\\delta) = \\sin(\\varepsilon) \\cos\\theta$$\n\n$\\delta = \\arcsin[\\sin(\\varepsilon) \\cos\\theta]$\n\nO triângulo em questão só é válido para o primeiro quadrante. Contudo, a fórmula ainda é válida nos outros quadrantes. Nos quadrantes 2 e 3, o ângulo $90^\\circ - \\theta$ é substituído por $\\theta - 90^\\circ$. Nesse caso, $\\sin(\\theta - 90^\\circ) = -\\cos\\theta$, mas o sinal negativo da declinação faz com que a expressão final seja igual ao último quadrante. No último quadrante, o ângulo utilizado é $\\theta - ...$\n\n![Figura 1 (Página 17)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q08_fig1.png)\n\n![Figura 2 (Página 18)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q08_fig2.png)\n\n![Figura 3 (Página 19)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q08_fig3.png)",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 02 — Triângulo de Posição e Trigonometria Esférica"
+    },
+    {
+      "id": "TREIN-2021-2021P2GA-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q10_fig1.png",
+          "legenda": "Figura 1 (Página 30)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q10_fig2.png",
+          "legenda": "Figura 2 (Página 30)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q10_fig3.png",
+          "legenda": "Figura 3 (Página 31)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q10_fig4.png",
+          "legenda": "Figura 4 (Página 31)"
+        }
+      ],
+      "enunciado": "HD 89744 b (75 pontos) Para os astrônomos do planeta Kafsh, a curva de velocidade radial da estrela HD89744, localizada fora do sistema kafshminiano, é particularmente intrigante. O exoplaneta de HD89744, HD89744b, é bem conhecido pela comunidade interestelar. Ele possui alta excentricidade e massa de 8,35 massas de Júpiter. Devido à posição da linha de visada com a órbita, essa excentricidade não se reflete nos máximos e mínimos da intrigante curva, como pode-se verificar:\n\nSabe-se que a magnitude aparente observada da estrela de estudo é 6,65 e a inclinação da órbita do exoplaneta é i = 90° para os kafshminianos, isto é, trata-se de um sistema eclipsante. Além disso, as velocidades radiais máxima e mínima acontecem nos semi-latus rectum da mencionada órbita.\n\nConsidere a massa de Júpiter como sendo MJ = 9,5425×10⁻⁴ M☉. Dica: a área destacada abaixo é igual a (ab/2) arcsin(pe) + e√(1 - e²).\n\n(a) (2 pontos) Qual é o período de translação do exoplaneta ao redor de sua estrela?\n\n(b) (12 pontos) Para estudar a situação, os astrônomos produziram um modelo computacional com a mesma configuração do sistema do enunciado, porém com parâmetros arbitrários. Para um certo conjunto-exemplo, obtiveram a seguinte curva:\n\nInterprete a situação da órbita de HD89744, bem como do modelo, e encontre a excentricidade da órbita do sistema estelar do modelo.\n\n(c) (8 pontos) Utilizando o procedimento do item (b) na curva real, obteve-se uma excentricidade de 0,677 para a órbita do exoplaneta e sua estrela. Agora, descubra o primeiro instante, em dias, no qual esse planeta passa por um ponto do seu eixo menor.\n\n(d) (14 pontos) Determine o semi-eixo maior da órbita de HD89744b, em UA.\n\n(e) (5 pontos) Encontre a massa da estrela HD89744, em massas solares.\n\nApós estudos observacionais usando técnicas avançadas de interferometria, os kafshminianos poderam conceber a imagem da estrela HD89744 se movimentando devido ao exoplaneta:\n\n(f) (10 pontos) Encontre a distância a HD89744, em pc, calculada pelo povo de Kafsh. Considere que o baricentro do sistema estelar se move apenas na direção radial do observador.\n\n(g) (12 pontos) Sabe-se que a vizinhança estelar de Kaf ̃a é bem empoeirada, poluída pela associação galáctica. Descubra a profundidade óptica do meio interestelar entre o planeta kafshminiano e a estrela estudada. Despreze a extinção atmosférica.\n\n(h) (12 pontos) Calcule os valores dos movimentos próprios da estrela, em mas{ano} (milissegundos de arco por ano), quando ela estiver passando pelo seu periastro e apoastro.",
+      "dicas": [
+        "{'titulo': 'Entendimento das velocidades radiais', 'descricao': 'As velocidades radiais observadas são referentes à órbita individual da estrela, não à órbita relativa do sistema estrela-exoplaneta.'}",
+        "{'titulo': 'Uso correto da segunda lei de Kepler', 'descricao': 'A área varrida pelo raio-vetor é proporcional ao tempo gasto para percorrer essa região, o que permite relacionar intervalos de tempo com áreas específicas da órbita.'}",
+        "{'titulo': 'Cálculo do semi-eixo menor', 'descricao': 'O primeiro instante em que o exoplaneta passa pelo eixo menor pode ser calculado usando a segunda lei de Kepler, relacionando as áreas varridas até esse ponto com o período total da órbita.'}"
+      ],
+      "resolucao": "Solução:\n\nESCLARECIMENTO: na solução anterior do item (d) desta questão pensou-se nas velocidades radiais do gráfico como sendo referentes a órbita relativa do sistema estrela-exoplaneta, o que é errado.\n\nAs velocidades radiais são da estrela, como o próprio título do gráfico informa, ou seja, dela na sua órbita individual ao redor do centro de massa do conjunto. Sem raciocinar dessa forma, o gráfico foi programado també ̃m de maneira errada, ele, na verdade, informa de fato as velocidades radiais na órbita relativa do sistema.\n\nCom isso, mesmo com uma nova solução, correta, para o item (d), os dados nos levam a uma massa negativa para a estrela HD89744, o que é totalmente incoerente. Finalmente, por isso, decidiu-se resolver o problema, a partir do item (d), apenas algebricamente e anular o item (e), que pede para calcular a massa da estrela.\n\n(a) Inspecionando no gráfico, encontramos:\n\n(b) Se os valores absolutos dos máximos e mínimos são iguais e a órbita é excêntrica, então a linha de visada dos cientistas de Kafsh é coincidente ao eixo maior da órbita do exoplaneta e estrela, como está representado abaixo:\n\nJá que o eixo maior está alinhado com a linha de visada, então as velocidades radiais observadas em Kafsh são nulas quando o exoplaneta passar pelo seu periastro e apoastro.\n\nA partir do gráfico e da informação dada sobre a velocidade radial máxima acontecer no semi-latus rectum, nota-se que a contagem de tempo se inicia quando o exoplaneta está em seu periastro e passa pelo apoastro entre os dias 200 e 250, quando RV = 0 km/s.\n\nCom o acima dito, podemos aplicar a segunda lei de Kepler e encontrar uma relação entre o intervalo de tempo até atingir o semi-latus rectum, P1, e até atingir o apoastro, P2.\n\nA área varrida pelo raio-vetor do planeta até o semi-latus rectum será (πab)/4 - (ab/2) arcsin(pe) + e√(1 - e²) e a área até o apoastro é a metade da área da elipse, isto é, (πab)/2.\n\nAplicando a 2ª lei de Kepler:\n\n(ab/2)[π - arcsin(pe) - e√(1 - e²)] / (πab/2) = P1/P2\n\nπ/2 - [arcsin(pe) + e√(1 - e²)] / π = P1/P2\n\nUtilizando iteração, testando vários valores no primeiro membro da expressão acima para o resultado ser o mais próximo de zero possível, encontramos:\n\n(c) Para achar o instante utilizemos a segunda lei de Kepler:\n\nDa segunda lei, temos: A1/Δt1 = A2/Δt2\n\nAplicando o acima para até chegar no semi-eixo menor, Pb, e até completar uma órbita, P, sendo a área varrida no intervalo de tempo Pb a área destacada abaixo, temos em seguida:\n\n(πab)/P = (πab/4 - ae·b/2) / (Pb/4π)\n\nFazendo as contas, encontramos Pb = 37,9813 dias, então: Pb = 38 dias\n\n(d) - ERRATA\n\nPara encontrar o semi-eixo maior a da órbita do exoplaneta vamos relacionar a equação vis-viva, fórmulas de centro de massa e a terceira lei de Kepler.\n\nA equação vis-viva nos fornece as velocidades na órbita relativa do sistema, porém as velocidades radiais encontradas no gráfico do problema se referem a estrela, ou seja, à sua órbita individual ao redor do baricentro do conjunto. Para ligar tais informações, usemos a expressão da posição do centro de massa:\n\nSeja ⃗r* a posição da estrela para o centro de massa e, analogamente, ⃗rp a posição do exoplaneta. Se definimos a posição do centro de massa como ⃗rCM = ⃗0, então: m⃗r* + M⃗rp = 0\n\nDerivando em relação ao tempo: m⃗v* + M⃗vp = 0\n\nComo a velocidade na órbita relativa é ⃗v = ⃗vp - ⃗v*, então: ⃗v = -M/(m) ⃗v* - ⃗v* = -(M/m + 1) ⃗v*\n\nEm módulo: v* = (m)/(M + m) v\n\nDa terceira lei de Kepler temos:\n\nP² = (4π²/G)(a³/(M + m))\n\nSabendo que l = a(1 - e²), no semi-latus rectum, a velocidade na órbita relativa é: vl = √[G(M + m)/a] * (1 - e) / (1 + e)\n\nSubstituindo M + m da terceira lei de Kepler na expressão anterior, vamos calcular a velocidade da estrela no seu semi-latus rectum:\n\nv* = (m)/(M + m) vl = √[G/(4π²)] * (2π/P) * (1 - e) / (1 + e)\n\nDessa maneira, encontramos uma expressão para encontrar o semi-eixo maior da órbita relativa:\n\na = [mGP]/(2πv*) * (1 + e)/(1 - e)\n\n![Figura 5 (Página 32)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q10_fig5.png)\n\n![Figura 6 (Página 33)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q10_fig6.png)\n\n![Figura 7 (Página 34)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q10_fig7.png)\n\n![Figura 8 (Página 34)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q10_fig8.png)\n\n![Figura 9 (Página 35)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q10_fig9.png)\n\n![Figura 10 (Página 36)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q10_fig10.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    }
+  ]
+}

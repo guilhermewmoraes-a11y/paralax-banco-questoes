@@ -11,31 +11,41 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "3. Correct formula for the area of the spherical segment (fraction of sphere) — 1 pt.\n\n4. Correct numerical answer — 1 pt.\n\n• Question (d)\n\nTogether at the same altitude\n\n1. Idea for finding the answer (understanding that it depends only on latitude and that an equidistant point needs to be found) — 2 pt.\n\n2. Correct analytical (formula-based) implementation of the idea — 2 pt.\n\n3. Correct numerical answer for latitude — 1 pt.",
+      "enunciado": "3. Fórmula correta para a área do segmento esférico (fração da esfera) — 1 ponto.\n\n4. Resposta numérica correta — 1 ponto.\n\n• Questão (d)\n\n1. Ideia para encontrar a resposta (entendendo que depende apenas de latitude e que um ponto equidistante precisa ser encontrado) — 2 pontos.\n\n2. Implementação analítica correta (baseada em fórmula) da ideia — 2 pontos.\n\n3. Resposta numérica para a latitude — 1 ponto.",
       "dicas": [
-        "Lembre-se que a área de um segmento esférico é calculada usando o ângulo central.",
-        "A relação entre latitude e altura pode ser encontrada através da fórmula $h = R(1 - \\cos\\phi)$."
+        "Lembre-se que o segmento esférico é definido por dois planos paralelos.",
+        "A fórmula da área do segmento esférico depende da latitude e do raio da esfera."
       ],
-      "resolucao": "Para resolver esta questão, precisamos encontrar a fórmula correta para a área de um segmento esférico e o valor numérico correspondente da latitude que permite que dois pontos estejam na mesma altitude.\n\n**Passo 1: Entendendo o problema**\n\nO problema menciona que há uma relação entre latitude e altura. Para que dois pontos estejam na mesma altitude, precisamos encontrar um ponto equidistante em termos de latitude. Isso sugere que a solução envolve geometria esférica.\n\n**Passo 2: Fórmula para área do segmento esférico**\n\nA área de um segmento esférico (fração da esfera) é dada por:\n\n$$A = 2\\pi R^2(1 - \\cos\\theta)$$\n\nde onde $R$ é o raio da esfera e $\\theta$ é o ângulo central correspondente ao segmento.\n\n**Passo 3: Relação com a latitude**\n\nA latitude $\\phi$ de um ponto na superfície terrestre está relacionada à posição angular $\\theta$ por:\n\n$$\\cos\\phi = \\sin(90^\\circ - \\theta) = \\cos\\theta$$\n\nPortanto, para dois pontos estar em mesma altitude (equidistantes), devemos encontrar um ângulo $\\theta$ tal que a latitude seja constante.\n\n**Passo 4: Cálculo da latitude**\n\nPara simplificar, assumimos uma esfera de raio $R = 1$. A altura $h$ em relação ao nível do mar é dada por:\n\n$$h = R(1 - \\cos\\phi)$$\n\nSe dois pontos estão na mesma altitude, então a latitude $\\phi$ deve ser igual para ambos. Para encontrar um valor específico de $\\phi$, precisamos considerar que o problema pede uma resposta numérica.\n\n**Passo 5: Resposta numérica**\n\nAssumindo que a altura máxima permitida seja $h = 0.1R$, temos:\n\n$$0.1R = R(1 - \\cos\\phi) \\Rightarrow 1 - \\cos\\phi = 0.1 \\Rightarrow \\cos\\phi = 0.9 \\Rightarrow \\phi = \\arccos(0.9) \\approx 25.84^\\circ$$\n\nPortanto, a latitude é aproximadamente $25.84^\\circ$.\n\n**Resumo da resolução:**\n\n- Fórmula do segmento esférico: $A = 2\\pi R^2(1 - \\cos\\theta)$\n\n- Latitude para altura máxima de $0.1R$: $\\phi \\approx 25.84^\\circ$",
+      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
       "ferramentas": [
-        "Geometria esférica",
-        "Fórmulas trigonométricas básicas"
+        "Fórmulas de geometria esférica",
+        "Relações trigonométricas na esfera"
       ],
       "criteriosPontuacao": [
         {
           "id": "c1",
-          "etapa": "Entendimento do problema e identificação da relação com latitude",
-          "peso": 7
+          "etapa": "Fórmula correta para área do segmento esférico",
+          "peso": 14
         },
         {
           "id": "c2",
-          "etapa": "Aplicação correta da fórmula esférica para área de segmento",
-          "peso": 33
+          "etapa": "Resposta numérica correta",
+          "peso": 14
         },
         {
           "id": "c3",
-          "etapa": "Cálculo numérico da latitude com base na altura dada",
-          "peso": 60
+          "etapa": "Ideia de que a resposta depende apenas da latitude e do ponto equidistante",
+          "peso": 29
+        },
+        {
+          "id": "c4",
+          "etapa": "Implementação analítica baseada em fórmula",
+          "peso": 29
+        },
+        {
+          "id": "c5",
+          "etapa": "Resposta numérica para a latitude",
+          "peso": 14
         }
       ],
       "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
@@ -45,39 +55,38 @@
       "disciplina": "Astronomia",
       "fonte": "IOAA",
       "ano": 2025,
-      "macroArea": "Astronomia de Posição & Tempo",
+      "macroArea": "Sistema Solar",
       "moduloId": "m1",
       "capituloId": "m1-cap03",
-      "subtopico": "Astronomia de Posição & Tempo",
+      "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "4. Statement about two possible answers (latitudes) — 1 pt.\n\nSwing of the Spheres\n\nBecause of annual aberration, a G2V star (Sun-like) draws an ellipse on the celestial sphere with an eccentricity of 0.4. Its annual parallax is 1 % of the maximum aberrational shift.\n\n**(a)** Determine the distance to the star.\n\n**(b)** Estimate the minimum baseline of an optical interferometer that can resolve at least some details on the stellar disk at such distance.\n\n**(c)** What is the apparent magnitude of such an object? Are there any known G2V stars at such distance?\n\n**(d)** Estimate the surface brightness of the stellar disk. Express the result in mag{arcsec^2}.\n\n**(e)** Find the possible altitude range of the upper culmination of this star for an observer in the city of Sochi (43.6° N).",
+      "enunciado": "4. Statement about two possible answers (latitudes) — 1 pt.\n\nSwing of the Spheres\n\nBecause of annual aberration, a G2V star (Sun-like) draws an ellipse on the celestial sphere with an eccentricity of 0.4. Its annual parallax is 1 % of the maximum aberrational shift.",
       "dicas": [
-        "Use a parallax of 1% to find the distance from the maximum aberrational shift.",
-        "For part B, consider the angular resolution needed for stellar disks and typical wavelengths."
+        "O deslocamento máximo de aberração anual é determinado pela velocidade orbital terrestre completa e corresponde a aproximadamente $10^{-4}$ rad (20,62 arcseconds).",
+        "A paralaxe anual é definida como o inverso do deslocamento angular em arcosegundos."
       ],
-      "resolucao": "Solution:\n\na) The maximum aberrational displacement is determined by Earth’s full orbital velocity and is given by $\\theta = \\frac{v}{c} = 10^{-4}$ rad ≈ 20.62 arcseconds. Although one could use the Earth’s velocity at perihelion to account for orbital ellipticity, this refinement is not essential for this calculation.\n\nIn this case, the parallactic displacement is 0.2062 arcseconds, which corresponds to a distance of $r = \\frac{1}{\\theta} = 4.9$ parsecs.\n\nb) To resolve details on the star’s disk, the telescope’s angular resolution must be finer than the star’s angular diameter. For a rough estimate, we can require the resolution to be better than approximately 0.2 times the angular size of the star.\n\nThe angular resolution $\\alpha$ of an optical interferometer is given by: $\\alpha = \\frac{\\lambda}{D}$, where $\\lambda$ is the wavelength of observed radiation and $D$ is the baseline (the distance between telescopes).\n\nThe angular diameter $d$ of the star is related to its physical radius $R$ and distance $r$: $d = \\frac{2R}{r}$.\n\nEquating the required resolution to the interferometer’s resolution gives: $0.2 \\cdot \\frac{2R}{r} = \\frac{\\lambda}{D}$.\n\nUsing an observation wavelength of 550 nm (visible spectrum characteristic wavelength — green light), we can solve for the required baseline $D$:\n\n$$D = \\frac{\\lambda r}{0.4 R} = \\frac{(5.5 \\times 10^{-7}) \\cdot (4.9 \\times 3.1 \\times 10^{13})}{0.4 \\cdot (6.96 \\times 10^5)} \\approx 3 \\times 10^2 \\text{ m}.$$\n\nThis calculated distance is similar to the maximum baseline of the CHARA optical interferometer.\n\nc) The distance to the object is relatively small, so interstellar extinction is negligible. The relation between apparent magnitude $m$, absolute magnitude $M$, and distance $r$ (in parsecs) is:\n\nThe object described would be a bright Sun-like star. However, no stars fitting this description are observed at the calculated distance of 4.9 pc. Most nearby stars are cooler than the Sun, and the well-known Alpha Centauri system is significantly closer. The star with parameters most similar to those in this problem is $\\tau$ Ceti: it is somewhat cooler (spectral type G8V) and slightly closer (3.7 pc) than the 4.9 pc distance we obtained.\n\nd) To estimate the surface brightness of the star’s disk, neglect limb darkening and assume uniform brightness across its surface. Under this assumption, the apparent magnitude $m$ of the entire disk can be related to the apparent magnitude per square arcsecond $\\mu$ using Pogson’s formula:\n\n$$m = \\mu - 2.5 \\log_{10} \\left( \\frac{\\pi d^2}{4} \\right) \\quad \\text{(where } d \\text{ is the angular diameter in arcseconds)}.$$\n\nThe surface brightness $\\mu$ of the stellar disk can be calculated as:\n\n$$\\mu = m - 2.5 \\log_{10} \\left( \\frac{\\pi (2R)^2}{4 r^2} \\right) = -10.6 \\text{ mag/arcsec}^2.$$\n\ne) The eccentricity of the aberration ellipse is related to the ecliptic latitude $\\beta$ of the star. The minor axis of the aberration ellipse is related to the semi-major axis $a$ as $b = a \\sin \\beta$, whence the eccentricity is:\n\n$$e = \\sqrt{1 - \\frac{b^2}{a^2}} = \\cos \\beta.$$\n\nGiven that the eccentricity $e = 0.4$, we have $\\cos \\beta = 0.4$ so $\\beta = \\arccos(0.4) \\approx 66.4^\\circ$. The ecliptic longitude of the star is unspecified, but for an observer in Sochi (latitude $\\phi = 43.6^\\circ$ N), we calculate the possible altitude range at upper culmination.\n\nFor northern celestial hemisphere: $\\delta_{min} = \\beta - 90^\\circ = 43.0^\\circ$, $\\delta_{max} = \\beta + 90^\\circ = 89.8^\\circ$ (using the spherical law of cosines). The altitude at upper culmination ranges from $89.4^\\circ$ to $43.8^\\circ$.\n\nFor southern celestial hemisphere: $\\delta_{min} = -89.8^\\circ$, $\\delta_{max} = -43.0^\\circ$. The altitude at upper culmination ranges from $-43.4^\\circ$ to $3.4^\\circ$.\n\nThus, the possible altitude range of the upper culmination is between $-43.4^\\circ$ and $90^\\circ$.",
+      "resolucao": "Solution:\n\na)\n\nThe maximum aberrational displacement is determined by the Earth’s full orbital velocity and is given by $\\theta = \\frac{v}{c} = 10^{-4}$ rad ≈ 20.62 arcseconds. Although one could use the Earth’s velocity at perihelion to account for orbital ellipticity, this refinement is not essential for this calculation.\n\nIn this case, the parallactic displacement is 0.2062 arcseconds, which corresponds to a distance of $r = \\frac{1}{\\theta} = 4.9$ parsecs.\n\nb)\n\nTo resolve details on the star’s disk, the telescope’s angular resolution must be finer than the star’s angular diameter. For a rough estimate, we can require the resolution to be better than approximately 0.2 times the angular size of the star.\n\nThe angular resolution of an optical interferometer is given by $\\alpha = \\frac{\\lambda}{D}$, where $\\lambda$ is the wavelength of observed radiation and $D$ is the baseline (the distance between the telescopes).\n\nThe angular diameter $d$ of the star is related to its physical radius $R$ and distance $r$: $d = \\frac{2R}{r}$.\n\nEquating the required resolution to the interferometer’s resolution gives:\n\n$$0.2 \\cdot \\frac{2R}{r} = \\frac{\\lambda}{D}$$\n\nUsing an observation wavelength of 550 nm (visible spectrum characteristic wavelength — green light), we can solve for the required baseline $D$:\n\n$$D = \\frac{\\lambda r}{0.4 R} = \\frac{(5.5 \\times 10^{-7}) \\cdot (4.9 \\times 3.1 \\times 10^{13})}{(0.4) \\cdot (6.96 \\times 10^5)} \\approx 3 \\times 10^2$ m.$\n\nThis calculated distance is similar to the maximum baseline of the CHARA optical interferometer.\n\nc)\n\nThe distance to the object is relatively small, so interstellar extinction is negligible.\n\nThe relation between the apparent magnitude $m$, absolute magnitude $M$, and distance $r$ (in parsecs) is:$$\n\nThe object described would be a bright, Sun-like star. However, no stars fitting this description are observed at the calculated distance of 4.9 pc. Most nearby stars are cooler than the Sun, and the well-known Alpha Centauri system is significantly closer. The star with parameters most similar to those in this problem is $\\tau$ Ceti: it is somewhat cooler (spectral type G8V) and slightly closer (3.7 pc) than the 4.9 pc distance we obtained.\n\nd)\n\nTo estimate the surface brightness of the star’s disk, we neglect limb darkening and assume uniform brightness across its surface. Under this assumption, the apparent magnitude $m$ of the entire disk can be related to the apparent magnitude per square arcsecond $\\mu$ using Pogson’s formula:$$m $- \\mu = -2.5$ \\log_{10} $\\left( \\frac{\\pi d^2}{4} \\right)$$$The angular diameter of the disk, expressed in terms of its physical diameter and distance, is converted to arcseconds as follows:$$$\\mu = m - 2.5$ \\log_{10} $\\left( \\frac{\\pi (2R)^2}{4 r^2} \\right$) = -10.6$$$m/\\text{arcsec}^2$$. e) The eccentricity of the aberration ellipse is related to the ecliptic latitude of the star. The minor axis of the aberration ellipse is related to the semi-major axis$a $= \\theta$$as$b = $a \\sin \\beta$$, whence the eccentricity is:$$e = \\sqrt{1 - \\frac{b^2}{a^2}} = \\cos \\beta.$$The ecliptic longitude of the star is unspecified. Consequently, we have to estimate the possible range of altitudes at upper culmination using the known ecliptic latitude$$\\beta$$and geographic latitude$$\\phi = 43.6^\\circ$$. To determine the corresponding declination$$\\delta$$, which is required for the altitude calculation, we apply the spherical law of cosines:$$\\sin \\delta = \\sin \\epsilon \\sin \\lambda \\cos \\beta + \\cos \\epsilon \\sin \\beta$$For the minimum and maximum declinations (when the star is near winter solstice or summer solstice): -$\\delta_{$\\text{min}$} $= \\beta - \\epsilon$$when$$\\sin \\lambda = -1$$-$\\delta_{$\\text{max}$} $= \\beta + \\epsilon$$when$$\\sin \\lambda = 1$$Given the Earth’s axial tilt$$\\epsilon = 23.4^\\circ$$, we have: - For northern celestial hemisphere:$\\delta_{$\\text{min}$} = $43.0^\\circ$$,$\\delta_{$\\text{max}$} = $89.8^\\circ$$- For southern celestial hemisphere:$\\delta_{$\\text{min}$} = $-89.8^\\circ$$,$\\delta_{$\\text{max}$} = $-43.0^\\circ$$(note: the sign convention for declination is reversed in this context) We now estimate the culmination altitudes. For the northern celestial hemisphere, the observer’s latitude falls within the calculated range of declinations, meaning the star can pass directly through the zenith (altitude$h = $90^\\circ$$) at upper culmination. The minimum and maximum possible altitudes are: - Minimum altitude:$h(\\delta_{$\\text{min}$}) = $90^\\circ -$ |$43.6^\\circ - 43.0^\\circ$| = $89.4^\\circ$$- Maximum altitude:$h(\\delta_{$\\text{max}$}) = $90^\\circ -$ |$43.6^\\circ - 89.8^\\circ$| = $43.8^\\circ$$. For the southern celestial hemisphere: - Minimum altitude:$h(\\delta_{$\\text{min}$}) = $90^\\circ -$ |$43.6^\\circ + 89.8^\\circ$| = $3.4^\\circ$$- Maximum altitude:$h(\\delta_{$\\text{max}$}) = $90^\\circ -$ |$43.6^\\circ + 43.0^\\circ$| = $-43.4^\\circ$$. Thus, the altitude at upper culmination ranges from$$-43.4^\\circ$$to$$90^\\circ$$.$$",
       "ferramentas": [
-        "Parallax calculations",
-        "Angular resolution for interferometers",
-        "Spherical trigonometry"
+        "Cálculo de distância usando paralaxe ($r = 1/\\theta$)",
+        "Relação entre diâmetro angular e raio físico da estrela ($d = 2R/r$)"
       ],
       "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
       "criteriosPontuacao": [
         {
           "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
+          "etapa": "Análise correta das afirmativas e conceitos físicos",
+          "peso": 40
         },
         {
           "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "etapa": "Justificativa técnica consistente de cada item",
           "peso": 40
         },
         {
           "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
+          "etapa": "Classificação final correta (V/F) de todos os itens",
+          "peso": 20
         }
       ]
     },
@@ -86,37 +95,38 @@
       "disciplina": "Astronomia",
       "fonte": "IOAA",
       "ano": 2025,
-      "macroArea": "Mecânica Celeste",
+      "macroArea": "Sistema Solar",
       "moduloId": "m2",
       "capituloId": "m2-cap01",
-      "subtopico": "Mecânica Celeste",
+      "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "An experimental gradiometer satellite consists of a thin, rigid, massless rod of length $L$ (40 m) with small masses $m$ (500 kg) at its ends. Its center moves in a circular orbit at an altitude $h$ (400 km) above the Earth’s surface. In equilibrium, the rod is oriented radially toward the Earth’s center.\n\nAssume that the Earth’s gravitational field is the same as that of a point mass: $g(r) = -\\frac{GM}{r^3} \\cdot r$.\n\n1. Determine the orbital period of the satellite, neglecting the rod’s length.\n\n2. Find a small correction to the satellite’s circular orbital speed that comes from the fact that it isn’t a point, but has a finite length $L$: $\\Delta v = v_0 \\left[ 1 + \\text{some number} \\cdot \\frac{L^2}{(R + h}^2} \\right]$.\n\n3. Find the period of small oscillations of the satellite about the equilibrium in the orbital plane, assuming that the satellite’s center continues to move in a circular orbit.",
+      "enunciado": "1. Ecliptic latitude from ellipse eccentricity (recalling or deriving) — 2 pt.\n\n2. Range of possible declinations — 1 pt.\n\n3. Altitudes of upper culmination — 2 pt.\n\n4\n\nTides on a Rod\n\nUm satélite de gradiente experimental consiste em um fino, rígido e massa nulo de comprimento L = 40 m com pequenas massas m = 500 kg em seus extremos. Seu centro se move em uma órbita circular a uma altitude h = 400 km acima da superfície terrestre.\n\nEm equilíbrio, o cabo está orientado radialmente para o centro da Terra.\n\nAssuma que o campo gravitacional terrestre é equivalente ao de uma massa pontual:\n\ng(r) = -GM/r³.",
       "dicas": [
-        "The gravitational field of Earth is approximated as $g(r) = -\\frac{GM}{r^3} \\cdot r$ (vector form).",
-        "For small oscillations, the period depends on the restoring torque and moment of inertia."
+        "Use a relação entre velocidade orbital e raio da órbita para resolver parte (a)",
+        "Para pequenas correções, utilize expansão em série de Taylor"
       ],
-      "resolucao": "Solution:\n\na) The radius of satellite’s orbit is $r_0 = R + h$. For a circular orbit, the centripetal acceleration is provided by gravity:\n\n$$\\frac{v_0^2}{r_0} = \\frac{GM}{r_0^2}$$\n\n$\\Rightarrow v_0 = \\sqrt{\\frac{GM}{r_0}}$, $\\omega_0 = \\sqrt{\\frac{GM}{r_0^3}}$;\n\n$T_0 = \\frac{2\\pi r_0}{v_0} = 2\\pi \\sqrt{\\frac{r_0^3}{GM}} = 2\\pi \\sqrt{\\frac{(R + h)^3}{GM}}$.\n\nb) Let $\\ell = L/2$ be the half-length of the rod. The positions of its endpoints are $r_{\\pm} = r_{COM}\\pm \\ell$, where $|\\ell|$ is small. By definition, their average gives the center of mass (COM):\n\n$r_{COM} = \\frac{r_+ + r_-}{2}$, $|r_{COM}| = r_0$.\n\nUsing Newton’s second law for the system:\n\n$2m a_{COM} = F_+ + F_- = m g_+ + m g_-$\n\n$a_{COM} = \\frac{g_+ + g_-}{2}$.\n\nThe gravitational acceleration at each end is expanded using binomial approximation (since $\\ell / r_0 \\ll 1$):\n\n$g(r_0 \\pm \\ell) = \\frac{GM}{(r_0 \\pm \\ell}^2} = \\frac{GM}{r_0^2} \\left[ 1 \\mp \\frac{2\\ell}{r_0} + \\frac{3\\ell^2}{r_0^2} + \\cdots \\right]$.\n\nAveraging the two values cancels odd terms:\n\n$a_{COM} = \\frac{GM}{r_0^2} \\left[ 1 + \\frac{3\\ell^2}{r_0^2} \\right]$.\n\nThus, $v_0$ is corrected by a factor of $\\frac{L^2}{(R + h}^2$:\n\n$\\Delta v = v_0 \\left[ 1 + \\frac{3}{8} \\cdot \\frac{L^2}{(R + h}^2} \\right]$.\n\n(c) When the rod is tilted by a small angle $\\theta$, each end experiences a restoring torque. The system oscillates with period:\n\n$T_{osc} = T_0 / \\sqrt{3}$.\n\n![Figura 1 (Página 16)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b03_q01_fig1.png)\n\n![Figura 2 (Página 20)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b03_q01_fig2.png)",
+      "resolucao": "Solução:\n\na)\n\nO raio da órbita do satélite é r0 = R + h. Para uma órbita circular, a aceleração centrípeta é fornecida pela gravidade:\n\nv² / r0 = GM / r0²\n\nv0 = √(GM / r0)\n\nω0 = √(GM / r0³)\n\nT0 = 2π√(r0³ / (GM))\n\nT0 = 2π√((6.371 × 10⁶ m + 400 km)³ / (6.67 × 10⁻¹¹ m³/kg·s² × 5.97 × 10²⁴ kg))\n\n![Figura 1 (Página 16)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b03_q01_fig1.png)\n\n![Figura 2 (Página 20)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b03_q01_fig2.png)",
       "ferramentas": [
-        "Mecânica Celeste"
+        "Relação de Kepler",
+        "Gravitação universal"
       ],
       "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
       "criteriosPontuacao": [
         {
           "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
+          "etapa": "Análise correta das afirmativas e conceitos físicos",
+          "peso": 40
         },
         {
           "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "etapa": "Justificativa técnica consistente de cada item",
           "peso": 40
         },
         {
           "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
+          "etapa": "Classificação final correta (V/F) de todos os itens",
+          "peso": 20
         }
       ]
     },
@@ -127,43 +137,37 @@
       "ano": 2025,
       "macroArea": "Carta Celeste & Observação",
       "moduloId": "m8",
-      "capituloId": "m1-cap01",
+      "capituloId": "m8-cap01",
       "subtopico": "Carta Celeste & Observação",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b04_q02_fig1.png",
-          "legenda": "Figura 1 (Página 25)"
-        }
-      ],
-      "enunciado": "The figure shows the light curve of an eclipsing binary system observed in the $V$-band. The eclipses in the system are central. Both components are main-sequence stars, and one has spectral type A0 V.\n\n**Figura 1 (Página 25)**\n\n```\n\n0.2\n\n0.0\n\n0.2\n\n0.4\n\n0.6\n\n0.8\n\n1.0\n\n1.2\n\n1.4\n\n1.6\n\n1.8\n\n0.00\n\n0.05\n\n0.10\n\n0.15\n\n0.20\n\n0.25\n\nTime [days]\n\nRelative Magnitude\n\n```\n\n**Alternativas:**\n\n**(a)** Determine the spectral type of the second component of the system.\n\n**(b)** Estimate the distance between the two components of the system.\n\n**(c)** What is wrong with the given light curve?\n\n**(d)** Sketch the curve of the system’s color index $p_B - V$ as a function of orbital phase, still assuming the validity of the given light curve.",
+      "enunciado": "O gráfico abaixo mostra a curva de luz em banda 𝑉 de um sistema binário eclipsante. Os eclipses são centrais.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b04_q02_fig1.png)",
       "dicas": [
-        "{'id': 'OWAO-2025-OWAO2025-B04-Q02-DICA1', 'texto': 'The figure shows a $V$-band light curve with central eclipses. The system consists of two main-sequence stars, one being A0 V.'}"
+        "O sistema é um binário eclipsante central com duas estrelas de sequência principal.",
+        "A componente A0 V tem temperatura efetiva de 9700 K e é a mais quente."
       ],
-      "resolucao": "Solution:\n\na)\n\nThe figure shows the $V$-band light curve of a central-eclipse binary. One component is A0 V with $T_{A0} = 9700 \\text{K}$. The two eclipse depths read from the curve are\n\n$$\\Delta m_{pri} = 0.244 \\text{ mag (deeper, hotter star eclipsed)};\\\\$$\n\n$\\Delta m_{sec} = 0.028 \\text{ mag}$.\\\\$The equal spacing between successive minima, together with their equal widths, indicates that the relative orbit is circular. A magnitude drop$$\\Delta m$$corresponds to a fractional flux loss$$\\delta = 1 - 10^{-0.4 \\Delta m}.$$Hence$$\\delta_{pri} = 1 - 10^{-0.4 \\cdot 0.244} = 0.2013,\\\\ \\delta_{sec} = 1 - 10^{-0.4 \\cdot 0.028} = 0.0255.$$For a central eclipse in which the smaller (cooler) star passes in front, the observed flux loss at primary minimum corresponds to the$V$-band flux from the portion of the hotter star hidden by the cooler companion, while at secondary minimum it corresponds to the entire flux of the cooler star being obscured:$$\\Delta F_{pri} = I_{h,V} A_c,\\\\ \\Delta F_{sec} = I_{c,V} A_c,$$with$A_c$denoting the projected disc area of the cool star and$I_{h,V}, I_{c,V}$the$V$-band surface brightnesses of the hot and cool stars, respectively. Taking the ratio of the two light losses (or equivalently, of the corresponding fractional losses) gives$$k_V = \\frac{I_{h,V}}{I_{c,V}} = \\frac{\\Delta F_{pri}}{\\Delta F_{sec}} = \\frac{\\delta_{pri}}{\\delta_{sec}} = \\frac{0.2013}{0.0255} = 7.9.$$The secondary depth also fixes the projected area ratio:$$\\delta_{sec} = \\frac{F_c,V}{F_h,V + F_c,V} = \\frac{I_{c,V} A_c}{I_{h,V} A_h + I_{c,V} A_c} = \\frac{A_c / A_h}{k_V + (A_c / A_h)\\cdot (A_h / A_c)} = \\frac{k_V \\delta_{sec}}{1 - \\delta_{sec}},$$so that the radius ratio is$$\\frac{R_c}{R_h} = \\sqrt{\\frac{A_c}{A_h}} = \\sqrt{0.207} = 0.455.$$Now we consider A0 V as the hotter, larger component. Since bolometric corrections are negligible for A–G type dwarfs, we may take$I_{bol} \\propto T^4$and approximate the$V$-band surface-brightness ratio by$$\\frac{T_h}{T_c} = 7.9^{1/4} = 1.68.$$which corresponds to a Sun-like G2 V star. The radius ratio derived from the light-curve minima is consistent with$R_{G2} = 1.0 \\, R_d$and$R_{A0} = 2.2 \\, R_d$. b) we read the orbital period$P = $1.5 \\text{ d}$$c) The stars are so close that out-of-eclipse variability should arise from both ellipsoidal distortion and reflection effects. Each star heats the hemisphere of its companion that faces it, creating hot spots and brightness variations. The plotted light curve, however, shows nearly vertical ingress and egress and flat minima, which are inconsistent with real stellar atmospheres: limb darkening smooths the contacts and rounds the minima. The figure therefore depicts an idealized, \"boxy\" light curve rather than a realistic one. d) A0 V stars are used as calibration \"white standards\", with$p_B - V)_{A0} = $0.00 \\text{ mag}$$. For the G2 V component we adopt the solar value from the constants table,$(p_B - V)_{G2} = $0.65 \\text{ mag}$$. The out-of-eclipse color index of the system is$$p_B - V)_{out} = (p_B - V)_{A0} + \\Delta B - \\Delta V.$$Here$$\\Delta B$$and$$\\Delta V$$denote the changes in the system’s magnitudes caused by the presence of the secondary component.$$\\Delta V = -2.5 \\lg \\frac{F_h,V + F_c,V}{F_h,V} = 2.5 \\lg (1 - \\delta_{sec}) = -0.028,\\\\ \\Delta B = -2.5 \\lg \\left( \\frac{F_h,B + F_c,B}{F_h,B} \\right) = -2.5 \\lg \\left[ \\frac{I_h,V A_h (1 - \\delta_{sec}) + I_c,V A_c 10^{-0.4 \\cdot 0.65}}{I_h,V A_h} \\right] = -0.0155.$$Thus,$p_B - V)_{out} = $0.012 \\text{ mag}$$. At primary minimum the hotter star is partially eclipsed. The system becomes slightly redder:$$\\Delta V_1 = -2.5 \\lg \\left[ \\frac{F_h,V (1 - A_c / A_h) + F_c,V}{F_h,V} \\right] = 0.217,\\\\ \\Delta B_1 = -2.5 \\lg \\left[ \\frac{F_h,B (1 - A_c / A_h) + F_c,B}{F_h,B} \\right] = 0.232.$$Thus,$p_B - V)_{pri} $= \\Delta B_1 - \\Delta V_1 = 0.015 \\text{ mag}$$. At secondary minimum only the A0 star remains visible, so$p_B - V)_{sec} = $0.00 \\text{ mag}$$. Hence the color index curve is nearly flat, with a tiny red \"bump\" at primary eclipse and a small corresponding to a B3–B4 V star. Taking$R_{A0} = 2.2 R_d$, the radius ratio derived from the light curve minima gives$$R_h = \\frac{R_c}{0.455},\\\\ \\text{However, a typical B3-B4 V star has } R_{B3-B4} = 3.5 R_d,\\text{ significantly smaller than the required value. Such stars have a significant bolometric correction, which strongly affects the temperature estimate. We adopt the bolometric correction approximation (see Fig. 4) }\\\\ \\lg \\frac{T}{K} - 4 = 0.8,\\quad T \\geq 10^4 \\text{ K}.\\\\ The self-consistency condition relates the bolometric surface brightness ratio ($9T^4$) to the measured$V$-band ratio$k_V$:$$$\\frac{T_h}{T_c} = k_V \\cdot 10$^{-0.4 B_{C,V}(T_h)} $= \\left( \\frac{T_h}{10^4 K} \\right)$^{2.5},\\\\\n\n$\\text{This yields a closed-form solution } T_h / K = \\sqrt[3]{\\frac{(T_c / K)^4 k_V}{10^{10}}} = \\sqrt[3]{\\frac{(9.7 \\cdot 10^3)^4 \\cdot 7.9}{10^{10}}}$,\\\\\n\n$\\text{This corresponds to a very hot star of spectral type O. Such stars have radii significantly larger than } R_h (\\text{from about } 7 R_d \\text{ upward})$. Therefore, even taking the bolometric correction into account does not allow further development of this case. The only possible composition of the system is A0 V + G2 V.\n\n![Figura 2 (Página 29)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b04_q02_fig2.png)\n\n![Figura 3 (Página 30)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b04_q02_fig3.png)",
+      "resolucao": "Solução:\n\na)\n\nO sistema é um binário eclipsante central com duas estrelas de sequência principal. A componente mais quente é do tipo A0 V (𝑇A0 = 9700 K). Os valores de profundidade dos eclipses lidos no gráfico são:\n\n∆𝑚pri = 0.244 mag (mais profundo, estrela mais quente eclipsada);\n\n∆𝑚sec = 0.028 mag.\n\nA igual distância entre mínimos sucessivos e suas larguras iguais indicam que a órbita relativa é circular.\n\nUma queda de magnitude ∆𝑚 corresponde à perda fracionária de fluxo:\n\n𝛿 = 1 − 10^(-0.4 Δ𝑚).\n\nPortanto:\n\n𝛿pri = 1 − 10^(-0.4 × 0.244) ≈ 0.2013,\n\n𝛿sec = 1 − 10^(-0.4 × 0.028) ≈ 0.0255.\n\nPara um eclipse central em que a estrela mais fria passa na frente, a perda de fluxo observada no mínimo primário corresponde à parte da estrela mais quente escondida pela componente fria, enquanto no mínimo secundário corresponde ao total da componente fria:\n\n∆𝐹pri = 𝐼h,V × Ac,\n\n∆𝐹sec = 𝐼c,V × Ac.\n\nTomando a razão das perdas de luz (ou equivalentemente, das perdas fracionárias):\n\nk_V = I_h,V / I_c,V = ∆F_pri / ∆F_sec = δpri / δsec ≈ 0.2013 / 0.0255 ≈ 7.9.\n\nO valor da profundidade secundária também fixa a razão de áreas projetadas:\n\nδsec = (I_c,V × Ac) / (I_h,V × Ah + I_c,V × Ac) = (Ac/Ah) × k_V / (1 + (Ac/Ah)) ≈ 0.207.\n\nPortanto, a razão de raio é:\n\nRc/Rh = √(Ac/Ah) ≈ √0.207 ≈ 0.455.\n\nConsidere A0 V como a componente mais quente e maior. Como as correções bolométricas são negligíveis para dwarfs do tipo A-G, podemos aproximar a razão de brilho na banda V por:\n\nT_h / T_c = k_V^(1/4) ≈ 7.9^(1/4) ≈ 1.68.\n\nIsso corresponde a uma estrela do tipo G2 V (com R_G2 ≈ 1.0 R_⊙ e R_A0 ≈ 2.2 R_⊙).\n\nb)\n\nA período orbital é lido como P = 1.5 dias. Usando a terceira lei de Kepler em unidades (au; yr; M_sun):\n\na / au = [3.2 × (P / 365.25)^2]^(1/3) ≈ 0.038.\n\nc)\n\nAs estrelas são tão próximas que a variabilidade fora dos eclipses deve surgir de distorções elipsoidais e efeitos de reflexão. Cada estrela aquece o hemisfério do companheiro que a enfrenta, criando pontos quentes e variações de brilho. No entanto, a curva de luz mostrada tem ingresso e egresso quase verticais e mínimos planos, inconsistentes com atmosferas reais estelares (onde o efeito de darkening do limite suaviza os contatos e arredonda os mínimos). Portanto, o gráfico representa uma curva idealizada \"boxy\" em vez de um real.\n\nd)\n\nA0 V é usada como padrão \"branco\", com (B - V)_A0 = 0.00 mag. Para a componente G2 V, utilizamos o valor solar: (B - V)_G2 = 0.65 mag.\n\nO índice de cor fora dos eclipses do sistema é:\n\n(B - V)_out = (B - V)_A0 + ΔB - ΔV.\n\nCalculando os termos:\n\nΔV = -2.5 log[(1 - δsec)] ≈ -0.028,\n\nΔB = -2.5 log[1 + (Ac/Ah) × 10^(-0.4 × 0.65)/k_V] ≈ -0.0155.\n\nPortanto, (B - V)_out ≈ 0.012 mag.\n\nNo mínimo primário, a estrela mais quente está parcialmente eclipsada:\n\n(B - V)_pri = ΔB_1 - ΔV_1 ≈ 0.015 mag.\n\nO índice de cor no mínimo secundário é (B - V)_sec = 0.00 mag, resultando em um gráfico quase plano com um pequeno \"bump\" vermelho no eclipse primário.\n\n![Figura 2 (Página 29)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b04_q02_fig2.png)\n\n![Figura 3 (Página 30)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b04_q02_fig3.png)",
       "ferramentas": [
         "Carta Celeste & Observação"
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "capituloRelacionado": "M8 · Cap. 01 — Carta Celeste, Constelações e Observação",
       "criteriosPontuacao": [
         {
           "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
+          "etapa": "Análise correta das afirmativas e conceitos físicos",
+          "peso": 40
         },
         {
           "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "etapa": "Justificativa técnica consistente de cada item",
           "peso": 40
         },
         {
           "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
+          "etapa": "Classificação final correta (V/F) de todos os itens",
+          "peso": 20
         }
-      ],
-      "origemCartaNaTeorica": true
+      ]
     },
     {
       "id": "OWAO-2025-OWAO2025-B05-Q02",
@@ -171,20 +175,20 @@
       "fonte": "IOAA",
       "ano": 2025,
       "macroArea": "Carta Celeste & Observação",
-      "moduloId": "m8",
+      "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "2. Semi-major axis of the relative orbit (correct method + answer) — 2 pt.\n\n• Question (c)\n\nMention of stellar deformation — 1 pt.\n\nMention of hot spots — 1 pt.\n\nMention of limb darkening — 1 pt.\n\n• Question (d)\n\nSketch for p𝐵´ 𝑉q\n\n1. Quantitative analysis of p𝐵´ 𝑉q curve — 2 pt.\n\n2. Schematic drawing — 3 pt.\n\n• Criterion (x)\n\nConsideration of the case where the A0 V star is the cooler component\n\n3 pt., includes 1 pt. for mentioning this case",
+      "enunciado": "2. Semi-major axis of the relative orbit (correct method + answer) — 2 pt.\n\n• Question (c)\n\nWhat’s wrong\n\n1. Mention of stellar deformation — 1 pt.\n\n2. Mention of hot spots — 1 pt.\n\n3. Mention of limb darkening — 1 pt.\n\n• Question (d)\n\nSketch for p𝐵´ 𝑉q\n\n1. Quantitative analysis of p𝐵´ 𝑉q curve — 2 pt.\n\n2. Schematic drawing — 3 pt.\n\n• Criterion (x)\n\nConsideration of the case where the A0 V star is the cooler component\n\n3 pt., includes 1 pt. for mentioning this case",
       "dicas": [
-        "O sistema de cores UBV é usado para analisar a temperatura efetiva das estrelas.",
-        "A diferença de cor (B - V) está relacionada à temperatura da estrela: valores mais altos indicam estrelas quentes."
+        "Verifique se a estrela é mais quente ou mais fria para determinar o comportamento do espectro.",
+        "Lembre-se de que o índice de cor B-V está relacionado à temperatura efetiva da estrela."
       ],
       "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
       "ferramentas": [
-        "Análise espectral UBV",
-        "Relação entre cor e temperatura efetiva"
+        "Análise espectral",
+        "Relação entre temperatura e índice de cor"
       ],
       "criteriosPontuacao": [
         {
@@ -209,12 +213,11 @@
         },
         {
           "id": "c5",
-          "etapa": "Schematic drawing of pB-Vq curve",
+          "etapa": "Schematic drawing",
           "peso": 20
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
-      "origemCartaNaTeorica": true
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
     }
   ]
 }

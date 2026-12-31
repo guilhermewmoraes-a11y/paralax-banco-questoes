@@ -1,0 +1,142 @@
+{
+  "questoes": [
+    {
+      "id": "USAAAO-2024-USAAAOFI-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "David está caminhando pelo corredor infinito da MIT (latitude 42°21'13.32\") quando ele repentinamente vê o Sol alinhando-se com a janela do final do corredor. Como observador experiente, David imediatemente pega seu compasso e mede que o Sol está em azimute de 245.81°. Esquecendo levar seu casaco, ele é dolorosamente lembrado ao sair para fora que já se passaram menos de seis meses desde a última solstício de inverno. Qual das seguintes opções está mais próxima da data atual? Assuma que o corredor seja paralelo à superfície terrestre.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15 de janeiro"
+        },
+        {
+          "letra": "B",
+          "texto": "30 de janeiro"
+        },
+        {
+          "letra": "C",
+          "texto": "15 de fevereiro"
+        },
+        {
+          "letra": "D",
+          "texto": "20 de março"
+        },
+        {
+          "letra": "E",
+          "texto": "1 de abril"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "O Sol está em azimute de 245.81°, o que indica um posicionamento específico na esfera celeste",
+        "A latitude da MIT é 42°21'13.32\" (aproximadamente 42.36°), importante para cálculos de declinação"
+      ],
+      "resolucao": "Como o corredor é paralelo à superfície terrestre, sabemos que a altitude do Sol é 0 graus. Definimos os pontos na esfera celeste como segue: A é a localização atual de David, B é o Pólo Celeste Norte e C é a posição do Sol.\n\nPela lei dos cossenos esféricos:\n\n$$\\cos a = \\cos A \\sin b \\sin c + \\cos b \\cos c$$\n\nPor definição, A é o ângulo de azimute de 245.81°, $a$ é $90^\\circ - \\delta$, onde $\\delta$ é a declinação do Sol, e $c$ é $90^\\circ - l$, com $l = 42.36^\\circ$ sendo a latitude de Boston. Além disso, $b$ é $90^\\circ$ menos a altitude do Sol, ou seja, $b = 90^\\circ$.\n\nPortanto, nossa equação simplifica para:\n\n$$\\cos(90^\\circ - \\delta) = \\cos(90^\\circ - l)$$\n\nCalculando isso resulta em $\\delta = -17.63^\\circ$.\n\nAgora desenhamos um segundo triângulo esférico. Vamos definir A como a direção do equinócio vernal, B como o Pólo Celeste Norte e C como a direção do Sol.\n\nComo a declinação do Sol é negativa mas já se passaram menos de seis meses desde o último solstício de inverno, sabemos que o ponto C está entre a posição do solstício de inverno e o ponto A. Portanto, o ângulo $A$ é $90^\\circ + i = 113.44^\\circ$, onde $i = 23.44^\\circ$ é o inclinação terrestre.\n\nTambém sabemos que $a = 90^\\circ - \\delta$. Como A está no equador, devemos ter $c = 90^\\circ$.\n\nUsando novamente a lei dos cossenos esféricos:\n\n$$\\cos(90^\\circ - \\delta) = \\cos(113.44^\\circ)$$\n\nDurante 365,25 dias, o Sol percorre 360° na esfera celeste. Portanto, levaria $\\frac{47.64^\\circ}{360^\\circ} \\times 365.25$ dias para chegar ao equinócio vernal a partir de sua posição atual.\n\nAssim, basta contar 48-49 dias atrás do dia 20 de março para obter uma resposta de 30 de janeiro.",
+      "ferramentas": [
+        "Lei dos Cossenos Esférico",
+        "Relação entre declinação solar e época do ano"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "USAAAO-2024-USAAAOFI-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m1",
+      "capituloId": "m1-cap02",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Aliens em um sistema estelar próximo (localizado em uma direção aleatória da Terra) estão procurando planetas próximos usando o método de transito. Qual é a probabilidade que eles possam ver a Terra transitar acima do Sol?\n\n(Considere que observem nosso Sol por vários anos e seus instrumentos sejam sensíveis suficientes para detectar qualquer transito que ocorra.)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "100%"
+        },
+        {
+          "letra": "B",
+          "texto": "5.8%"
+        },
+        {
+          "letra": "C",
+          "texto": "0.93%"
+        },
+        {
+          "letra": "D",
+          "texto": "0.47%"
+        },
+        {
+          "letra": "E",
+          "texto": "0.15%"
+        }
+      ],
+      "gabarito": "D",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 1 (Página 3)](/questoes/imagens/astronomia/internacionais/usaaao_2024_usaaaofi_q03_fig1.png)\n\n![Figura 2 (Página 4)](/questoes/imagens/astronomia/internacionais/usaaao_2024_usaaaofi_q03_fig2.png)\n\n![Figura 3 (Página 5)](/questoes/imagens/astronomia/internacionais/usaaao_2024_usaaaofi_q03_fig3.png)\n\n![Figura 4 (Página 7)](/questoes/imagens/astronomia/internacionais/usaaao_2024_usaaaofi_q03_fig4.png)\n\n![Figura 5 (Página 9)](/questoes/imagens/astronomia/internacionais/usaaao_2024_usaaaofi_q03_fig5.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 02 — Triângulo de Posição e Trigonometria Esférica",
+      "semGabarito": true
+    },
+    {
+      "id": "USAAAO-2024-USAAAOFI-Q17",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2024,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "O telescópio Extremely Large Telescope (ELT) está sendo construído no Chile. A lente primária tem sido planejada para ter um diâmetro de 39,3 m tornando-o o maior telescópio óptico já construído. Um dos objetivos deste telescópio é a imagem direta de exoplanetas. Considere um exoplaneta a uma distância de 1 A.U. de uma estrela. Qual é a máxima distância da Terra para tal sistema estelar-exoplaneta em que o ELT possa resolver o exoplaneta separadamente da estrela? Ignore o efeito atmosférico e assuma comprimento de onda óptico igual a 500 nm.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "112 pc"
+        },
+        {
+          "letra": "B",
+          "texto": "212 pc"
+        },
+        {
+          "letra": "C",
+          "texto": "312 pc"
+        },
+        {
+          "letra": "D",
+          "texto": "412 pc"
+        },
+        {
+          "letra": "E",
+          "texto": "512 pc"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "O critério de Rayleigh é usado para determinar a resolução máxima de um telescópio.",
+        "Lembre-se que 1 A.U. corresponde aproximadamente a 48,5 parsecs."
+      ],
+      "resolucao": "Para resolver este problema, utilizamos o critério de Rayleigh para calcular a resolução máxima.\n\n$\\theta_m = \\frac{1.22 \\lambda}{D}$\n\nOnde $D$ é o diâmetro da lente primária.\n\nA distância máxima ao sistema estelar $d$ é calculada como $d \\cdot \\theta_m = 1 \\text{ A.U.}$. Convertendo a unidade de A.U. para parsecs, obtemos $d = 312 \\text{ pc}$.\n\n![Figura 1 (Página 13)](/questoes/imagens/astronomia/internacionais/usaaao_2024_usaaaofi_q17_fig1.png)\n\n![Figura 2 (Página 14)](/questoes/imagens/astronomia/internacionais/usaaao_2024_usaaaofi_q17_fig2.png)",
+      "ferramentas": [
+        "Critério de Rayleigh",
+        "Conversão entre unidades astronômicas"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+    }
+  ]
+}

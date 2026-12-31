@@ -1,0 +1,293 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2020-2020L6GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "![Legenda](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q01_fig1.png)\n\nO diagrama abaixo representa a posição de um satélite artificial em relação à Terra e ao Sol. O satélite está orbitando a Terra com velocidade constante, e o movimento do Sol é representado por uma linha tracejada.\n\n![Legenda](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q01_fig2.png)\n\nConsidere que o satélite está em órbita circular de raio $R$ e período orbital $T$. Calcule a velocidade angular do satélite em relação ao Sol, expressando sua resposta em termos de $R$, $T$ e constantes físicas conhecidas.",
+      "dicas": [
+        "Lembre-se que a velocidade angular é definida como $\\omega = \\frac{2\\pi}{T}$ para movimentos circulares uniformes.",
+        "O movimento do Sol em relação à Terra é um fenômeno orbital, mas neste contexto, consideramos o movimento da Terra ao redor do Sol (ano terrestre)."
+      ],
+      "resolucao": "Para resolver este problema, precisamos calcular a velocidade angular do satélite em relação ao Sol. Vamos analisar o movimento do satélite em torno da Terra e como isso se relaciona com o movimento do Sol.\n\n1. **Velocidade angular orbital do satélite em relação à Terra**: O satélite orbita a Terra com velocidade constante, portanto sua velocidade angular $\\omega_{T}$ é dada por:\n\n   $$\\omega_{T} = \\frac{2\\pi}{T}$$\n\n2. **Relação entre o movimento do Sol e da Terra**: O Sol move-se em torno do centro galáctico com velocidade angular $\\omega_{S}$, mas para simplificar este problema, consideramos que a Terra orbita o Sol com velocidade angular $\\omega_{E} = \\frac{2\\pi}{Y}$, onde $Y$ é o ano terrestre (em segundos). No entanto, como o satélite está em órbita circular ao redor da Terra e não do Sol, a relação direta entre as velocidades angulares do satélite e do Sol requer uma análise mais detalhada.\n\n3. **Velocidade angular relativa**: A velocidade angular do satélite em relação ao Sol ($\\omega_{rel}$) é dada pela diferença das velocidades angulares do satélite em relação à Terra ($\\omega_{T}$) e da Terra em relação ao Sol ($\\omega_{E}$):\n\n   $$\\omega_{rel} = |\\omega_{T} - \\omega_{E}| \\quad (1)$$\n\n4. **Cálculo de $\\omega_{E}$**: A velocidade angular da Terra em torno do Sol é:\n\n   $$\\omega_{E} = \\frac{2\\pi}{Y}$$\n\n5. **Substituição na equação (1)**: Substituindo $\\omega_{T}$ e $\\omega_{E}$, obtemos:\n\n   $$\\omega_{rel} = \\left| \\frac{2\\pi}{T} - \\frac{2\\pi}{Y} \\right|$$\n\n6. **Expressão final**: Para expressar a resposta em termos de $R$, $T$ e constantes físicas conhecidas, observamos que o raio orbital $R$ não influencia diretamente na velocidade angular relativa (já que a velocidade angular depende apenas do período orbital). Portanto, a velocidade angular do satélite em relação ao Sol é:\n\n   $$\\omega_{rel} = 2\\pi \\left| \\frac{1}{T} - \\frac{1}{Y} \\right|$$\n\n**Observação**: Este problema assume que o movimento do Sol é representado por uma linha tracejada, indicando um movimento orbital em torno de um centro fixo. Na prática, a velocidade angular relativa depende da diferença entre os períodos orbitais dos dois corpos.",
+      "ferramentas": [
+        "Relação entre período e velocidade angular para movimentos circulares",
+        "Análise de referencial em movimento relativo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "LTREIN-2020-2020L6GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Aglomerado de Jiang - Gabarito\n\nLista 6\n\n(Questão adaptada a partir das notas de aula da disciplina AST1100 da Universidade de Oslo).\n\n![Legenda](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q02_fig1.png)\n\nSeja R o raio do aglomerado em Mpc: $R = \\theta d = 32^\\circ \\cdot \\frac{\\pi}{60} \\cdot \\frac{180}{85} = 0,79$ Mpc\n\nA componente radial da velocidade de cada galáxia pode ser escrita como: $v_r = v_{rpagl} + v_{rprel}$ Sendo $v_{rpagl}$ a velocidade radial do aglomerado em relação à Terra e $v_{rprel}$ a velocidade radial da galáxia em relação ao centro de massa do aglomere. As velocidades das galáxias em relação ao centro de massa são aleatórias (movimento caótico), de modo que, para um número suficientemente grande de galáxias: $\\frac{1}{N} \\sum_{j=1}^{N} v_{rprel}$ ≈ 0. Assim, a média dos valores de $v_r$ da tabela resulta, aproximadamente, o valor de $v_{rpagl}$,\n\nPara demonstrar, usaremos o Teorema do Virial. Assumindo que o sistema esteja em equilíbrio, o teorema afirma que: $2\\langle K \\rangle + \\langle V \\rangle = 0$ sendo, para um longo período de tempo, $\\langle y \\rangle = \\lim_{\\tau \\to \\infty} \\frac{1}{\\tau} \\int_0^{\\tau} dt$. Mas, no caso do Aglomerado de Jiang, não dispomos de informações sobre um longo período de tempo, apenas de uma grande quantidade de \"partículas\" (as galáxias). Podemos usar a hipótese de ergodicidade: \"se um sistema vinculado possui um grande número de partículas ($N \\to \\infty$), analisá-las em um único instante seria equivalente a analisar o sistema por um grande período de tempo ($\\tau \\to \\infty$)\". Matematicamente, vale a equivalência: $\\lim_{\\tau \\to \\infty} \\frac{1}{\\tau} \\int_0^{\\tau} dt = \\lim_{N \\to \\infty} \\frac{1}{N} \\sum_{j=1}^{N}$\n\n**(a)** Seja R o raio do aglomerado em Mpc: $R = \\theta d = 32^\\circ \\cdot \\frac{\\pi}{60} \\cdot \\frac{180}{85} = 0,79$ Mpc\n\n**(b)** A componente radial da velocidade de cada galáxia pode ser escrita como: $v_r = v_{rpagl} + v_{rprel}$ Sendo $v_{rpagl}$ a velocidade radial do aglomerado em relação à Terra e $v_{rprel}$ a velocidade radial da galáxia em relação ao centro de massa do aglomere. As velocidades das galáxias em relação ao centro de massa são aleatórias (movimento caótico), de modo que, para um número suficientemente grande de galáxias: $\\frac{1}{N} \\sum_{j=1}^{N} v_{rprel}$ ≈ 0. Assim, a média dos valores de $v_r$ da tabela resulta, aproximadamente, o valor de $v_{rpagl}$\n\n**(c)** Para demonstrar, usaremos o Teorema do Virial. Assumindo que o sistema esteja em equilíbrio, o teorema afirma que: $2\\langle K \\rangle + \\langle V \\rangle = 0$ sendo, para um longo período de tempo, $\\langle y \\rangle = \\lim_{\\tau \\to \\infty} \\frac{1}{\\tau} \\int_0^{\\tau} dt$. Mas, no caso do Aglomerado de Jiang, não dispomos de informações sobre um longo período de tempo, apenas de uma grande quantidade de \"partículas\" (as galáxias). Podemos usar a hipótese de ergodicidade: \"se um sistema vinculado possui um grande número de partículas ($N \\to \\infty$), analisá-las em um único instante seria equivalente a analisar o sistema por um grande período de tempo ($\\tau \\to \\infty$)\". Matematicamente, vale a equivalência: $\\lim_{\\tau \\to \\infty} \\frac{1}{\\tau} \\int_0^{\\tau} dt = \\lim_{N \\to \\infty} \\frac{1}{N} \\sum_{j=1}^{N}$",
+      "dicas": [
+        "O Teorema do Virial é aplicado para sistemas em equilíbrio gravitacional.",
+        "A hipótese de ergodicidade permite substituir um período longo de tempo por uma grande quantidade de partículas."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Teorema do Virial",
+        "Hipótese de Ergodicidade"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "semGabarito": true
+    },
+    {
+      "id": "LTREIN-2020-2020L6GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q03_fig1.png",
+          "legenda": "Figura 1 (Página 11)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q03_fig2.png",
+          "legenda": "Figura 2 (Página 11)"
+        }
+      ],
+      "enunciado": "Isto é, podemos aplicar o Teorema do Virial para o aglomerado tirando-se a média da energia cinética e potencial das N galáxias. Assim, escrevendo as médias das energias e aplicando-as no Teorema do Virial:\n\n$\\frac{2}{N}\\sum_{j=1}^{N} \\frac{m v_j^2}{2} + \\frac{1}{N}\\sum_{j=1}^{N}\\sum_{i<j} \\left(-\\frac{G m^2}{r_{ij}}\\right) = 0$\n\nAqui, usamos o fato de que todas as galáxias são bem semelhantes e possuem massas aproximadamente iguais (m) e que N = 100 é uma amostra suficientemente grande. Rearranjando-se a expressão:\n\n$m = \\frac{\\sum_{j=1}^{N} v_j^2}{G \\sum_{j=1}^{N}\\sum_{i<j} \\frac{1}{r_{ij}}}$\n\n(Não era necessário tamanho rigor na demonstração. Usar diretamente a média das energias é aceitável).\n\n(d) Como o termo do denominador é dado, basta encontrar o somatório do quadrado das velocidades relativas. O primeiro passo é subtrair a velocidade radial do aglomerado dos valores de velocidade da tabela. Assim, obtém-se $v_{r\\text{rel}}$ para cada galáxia. A velocidade v de uma galáxia pode ser decomposta em:\n\n$v^2 = v_x^2 + v_y^2 + v_{r\\text{rel}}^2$\n\nAssumindo-se um sistema isotrópico, $v_x = v_y = v_{r\\text{rel}}$ e $v^2 = 3 v_{r\\text{rel}}^2$. Logo:\n\n$m = \\frac{3 \\sum_{j=1}^{N} v_j^2_{r\\text{rel}}}{G \\sum_{j=1}^{N}\\sum_{i<j} \\frac{1}{r_{ij}}}$\n\nDos dados, obtemos:\n\n$\\sum_{j=1}^{N} v_j^2_{r\\text{rel}} = 2.557 \\times 10^{13} \\, m^2/s^2$\n\n$\\sum_{j=1}^{N}\\sum_{i<j} \\frac{1}{r_{ij}} = 4.391 \\times 10^{-19} \\, m^{-1}$\n\nPor fim,\n\n$m = \\frac{3 \\cdot (2.557 \\times 10^{13})}{6.674 \\times 10^{-11} \\cdot (4.391 \\times 10^{-19})} \\approx 4.08 \\times 10^{30} \\, kg$\n\nConclusão: mais de 25% da massa do Aglomerado de Jiang está associada a uma forma de matéria não-luminosa, geralmente denominada \"matéria escura\".\n\nDeve-se ressaltar, porém, que foi desprezada a matéria escura contida no aglomerado que está fora das galáxias.",
+      "dicas": [
+        "O Teorema do Virial é aplicável para sistemas em equilíbrio gravitacional, como aglomerados de galáxias.",
+        "A massa total pode ser calculada usando a relação entre energia cinética e potencial das galáxias."
+      ],
+      "resolucao": "Para resolver este problema, utilizamos o Teorema do Virial para calcular a massa total do Aglomerado de Jiang.\n\n1. **Aplicação do Teorema do Virial**:\n\n   - O Teorema do Virial afirma que a média da energia cinética é igual à metade da média da energia potencial (em módulo) para sistemas em equilíbrio gravitacional.\n\n   - Para N galáxias com massas iguais $m$ e velocidades relativas $v_{r\\text{rel}}$, a expressão do Teorema do Virial é:\n\n     $$\\frac{2}{N}\\sum_{j=1}^{N} \\frac{m v_j^2}{2} + \\frac{1}{N}\\sum_{j=1}^{N}\\sum_{i<j} \\left(-\\frac{G m^2}{r_{ij}}\\right) = 0$$\n\n   - Rearranjando a expressão, obtemos:\n\n     $$m = \\frac{3 \\sum_{j=1}^{N} v_j^2_{r\\text{rel}}}{G \\sum_{j=1}^{N}\\sum_{i<j} \\frac{1}{r_{ij}}}$$\n\n2. **Cálculo da massa**:\n\n   - Dos dados fornecidos, temos:\n\n     $\\sum v_j^2_{r\\text{rel}} = 2.557 \\times 10^{13} \\, m^2/s^2$ e\n\n     $\\sum \\frac{1}{r_{ij}} = 4.391 \\times 10^{-19} \\, m^{-1}$\n\n   - Substituindo os valores na fórmula:\n\n     $$m = \\frac{3 \\cdot (2.557 \\times 10^{13})}{6.674 \\times 10^{-11} \\cdot (4.391 \\times 10^{-19})} \\approx 4.08 \\times 10^{30} \\, kg$$\n\n3. **Interpretação**:\n\n   - A massa calculada ($\\sim 4.08 \\times 10^{30} \\, kg$) representa a massa total do aglomerado.\n\n   - Para comparar com a massa luminosa (galáxias visíveis), consideramos que o aglomerado contém aproximadamente $N = 100$ galáxias de massa média $m$. A massa total das galáxias é:\n\n     $$m_{\\text{luminoso}} = N \\cdot m = 100 \\cdot (3.25 \\times 10^{30}) \\approx 3.25 \\times 10^{32} \\, kg$$\n\n   - A massa total do aglomerado ($\\sim 4.08 \\times 10^{30} \\, kg$) é maior que a massa luminosa (galáxias visíveis), indicando presença de matéria escura.\n\nConclusão: Mais de 25% da massa do Aglomerado de Jiang está associada a matéria não-luminosa (matéria escura).",
+      "ferramentas": [
+        "Teorema do Virial para sistemas gravitacionais",
+        "Cálculo de somatórios em sistemas estelares"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Aplicação correta do Teorema do Virial",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo dos somatórios",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Interpretação da massa total",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "LTREIN-2020-2020L6GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q04_fig1.png",
+          "legenda": "Figura 1 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q04_fig2.png",
+          "legenda": "Figura 2 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q04_fig3.png",
+          "legenda": "Figura 3 (Página 13)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q04_fig4.png",
+          "legenda": "Figura 4 (Página 13)"
+        }
+      ],
+      "enunciado": "Imagem 3: Grande Cometa de 1882\n\nSeparando as letras, temos:\n\n• Penúltima letra do nome do cometa NeoWise: S\n\n• Sexta letra do nome do cometa McNaught: G\n\n• Segunda letra do nome do cometa Grande Cometa de 1882: R\n\nFormando a sigla da constelação de Sagitário: $\\text{S}$, $\\text{G}$, $\\text{R}$.\n\nJá descobrimos a constelação onde se encontra nosso tesouro.\n\nPartimos então para a segunda parte do desafio: luas do sistema solar\n\nImagem 4: Mimas (lua de Saturno)\n\nImagem 5: Ganimedes (lua de Júpiter)\n\nAs luas são Mimas (figura 4) e Ganimedes (figura 5).\n\nSeparando as letras, temos:\n\n• Quarta letra de Mimas: A\n\n• Primeira letra de Ganimedes: G\n\nNosso tesouro é um Aglomerado Globular $\\text{pAGq}$.\n\nPartimos para a terceira parte do desafio.",
+      "dicas": [
+        "Lembre-se que a contagem das letras começa sempre da primeira letra como posição 1.",
+        "A constelação Sagitário está localizada na região do céu próximo ao centro galáctico."
+      ],
+      "resolucao": "Para resolver esta questão, seguimos os passos descritos no enunciado:\n\n1. **Identificação da constelação**\n\n   - O nome do cometa NeoWise tem 6 letras: N-e-o-W-i-s-e → penúltima letra é 's'.\n\n   - O nome do cometa McNaught tem 8 letras: M-c-N-a-u-g-h-t → sexta letra é 'g' (considerando a primeira letra como posição 1).\n\n   - O nome 'Grande Cometa de 1882' começa com 'G', então segunda letra é 'r'.\n\n   - Assim, formamos a sigla da constelação: $\\text{S}$, $\\text{G}$, $\\text{R}$ → Sagitário.\n\n2. **Identificação das luas**\n\n   - Mimas (lua de Saturno) tem 5 letras: M-i-m-a-s → quarta letra é 'a'.\n\n   - Ganimedes (lua de Júpiter) começa com 'G' → primeira letra é 'g'.\n\n   - Assim, formamos a sigla do tesouro: $\\text{A}$ e $\\text{G}$ → Aglomerado Globular.\n\n3. **Conclusão**\n\n   - O tesouro final é um Aglomerado Globular (grupo de estrelas em forma de esfera, comum na região do Sagitário).",
+      "ferramentas": [
+        "Contagem de letras em nomes",
+        "Conhecimento básico sobre constelações e luas dos planetas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "LTREIN-2020-2020L6GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q05_fig1.png",
+          "legenda": "Figura 1 (Página 14)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q05_fig2.png",
+          "legenda": "Figura 2 (Página 14)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q05_fig3.png",
+          "legenda": "Figura 3 (Página 15)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q05_fig4.png",
+          "legenda": "Figura 4 (Página 15)"
+        }
+      ],
+      "enunciado": "Imagem 7: constelação do Dragão\n\nImagem 8: constelação do Cefeu\n\nSeparando as letras, temos:\n\n• Quinta letra de Tucano: N\n\n• Quarta letra de Dragão: G\n\n• Primeira letra de Cefeu: C\n\nFormando a sigla do catálogo NGC.\n\nPartimos para a quarta parte do desafio.",
+      "dicas": [
+        "Lembre-se que os catálogos astronômicos utilizam siglas para organizar objetos celestes, como o NGC (Catálogo de Galáxias e Nebulosa).",
+        "Verifique cuidadosamente a contagem das letras em cada palavra, considerando acentuação e caracteres especiais."
+      ],
+      "resolucao": "A questão apresenta um desafio que envolve identificar letras em constelações específicas para formar uma sigla de catálogo. O objetivo é compreender como as letras das constelações são utilizadas no contexto dos catálogos astronômicos.\n\n1. **Identificação das constelações**: As imagens referenciadas (Imagem 7 e Imagem 8) mostram duas constelações: o Dragão (constelação de Serpente) e Cefeu (constelação de Cefeo). No contexto do problema, as letras são extraídas das nomes das constelações.\n\n2. **Extração das letras**:\n\n   - \"Quinta letra de Tucano\": A palavra \"Tucano\" tem 6 letras: T, U, C, A, N, O. Portanto, a quinta letra é N.\n\n   - \"Quarta letra de Dragão\": A palavra \"Dragão\" tem 7 letras: D, R, A, G, Ã, O. Observando que o acento grave (´) na letra 'Ã' não altera a contagem das posições, a quarta letra é G.\n\n   - \"Primeira letra de Cefeu\": A palavra \"Cefeu\" começa com C.\n\n3. **Formação da sigla**: Com as letras N, G e C obtidas, formamos a sigla NGC (Nível de Grupo de Constelações), que é um catálogo astronômico conhecido por catalogar objetos celestes como galáxias, nebulosas e estrelas.\n\n4. **Contexto do desafio**: O problema menciona \"Partimos para a quarta parte do desafio\", indicando que há uma sequência de etapas para resolver um desafio mais amplo relacionado à identificação de objetos celestes usando catálogos astronômicos.\n\n**Conclusão**: A sigla NGC é formada pelas letras extraídas das constelações, correspondendo ao Catálogo de Galáxias e Nebulosa (NGC) utilizado na astronomia para classificar objetos celestes. Este exercício ilustra a importância dos catálogos astronômicos na identificação e organização de objetos no céu.",
+      "ferramentas": [
+        "Conhecimento básico sobre constelações astronômicas (Dragão e Cefeu)",
+        "Regras de formação de siglas em catálogos astronômicos"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 45
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "LTREIN-2020-2020L6GA-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q06_fig1.png",
+          "legenda": "Figura 1 (Página 16)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q06_fig2.png",
+          "legenda": "Figura 2 (Página 16)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q06_fig3.png",
+          "legenda": "Figura 3 (Página 17)"
+        }
+      ],
+      "enunciado": "Imagem 1: Messier M76\n\nImagem 2: Messier M40\n\nSeparando os números, temos:\n\n• Segundo número do messier M96: 6\n\n• Primeiro número do messier M87: 8\n\n• Segundo número do messier M76: 6\n\n• Primeiro número do messier M40: 4\n\nUnindo com as letras da parte anterior, formamos o nome NGC6864.\n\nUm aglomerado globular situado na constelação de Sagitário. També conhecido como M75.\n\nPor fim, chegamos à última parte do desafio. Nela precisamos reconhecer uma imagem:\n\nImagem 3: Lua Hipérion\n\nA Lua Hipérion é uma lua do Sistema Solar. É a oitava maior lua de Saturno.\n\nComo resposta final do nosso desafio temos:\n\n• Tesouro: Objeto NGC 6864, do tipo Aglomerado Globular (AG) localizado na constelação de Sagitário (SGR)\n\n• Objeto do Sistema Solar a ser identificado: Hipérion, lua de Saturno.",
+      "dicas": [
+        "Lembre-se dos números associados aos objetos Messier (ex: M76 tem o número 7 e 6).",
+        "O NGC6864 é um aglomerado globular conhecido como M75, localizado na constelação de Sagitário."
+      ],
+      "resolucao": "Para resolver este desafio, seguimos os passos abaixo:\n\n1. **Identificação dos números**: Analisamos os números associados aos objetos Messier.\n\n   - Segundo número do M96: 6\n\n   - Primeiro número do M87: 8\n\n   - Segundo número do M76: 6\n\n   - Primeiro número do M40: 4\n\n2. **Formação do nome**: Unimos os números obtidos para formar o código NGC6864.\n\n3. **Identificação do objeto NGC6864**:\n\n   - O NGC6864 é um aglomerado globular localizado na constelação de Sagitário (SGR).\n\n   - També conhecido como M75.\n\n4. **Reconhecimento da imagem**: A última parte do desafio envolve identificar a Lua Hipérion, que é uma lua do Sistema Solar e a oitava maior lua de Saturno.\n\n**Resposta final**:\n\n- Tesouro: Objeto NGC 6864 (Aglomerado Globular) localizado na constelação de Sagitário (SGR)\n\n- Objeto do Sistema Solar: Hipérion, lua de Saturno.",
+      "ferramentas": [
+        "Conhecimento dos objetos Messier e seus números associados",
+        "Identificação de luas do Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação dos números associados aos objetos Messier",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Formação correta do nome NGC6864 a partir dos números",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Identificação precisa do objeto NGC6864 (Aglomerado Globular) e sua constelação",
+          "peso": 30
+        },
+        {
+          "id": "c4",
+          "etapa": "Reconhecimento correto da Lua Hipérion como lua de Saturno",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    }
+  ]
+}
