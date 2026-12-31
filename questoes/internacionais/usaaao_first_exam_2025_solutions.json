@@ -57,7 +57,7 @@
       "subtopico": "Astrofísica Estelar",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "2. Use the following information for the next two questions.\n\nSuppose a spherical gas giant has radius $R$, temperature $T$, uniform density and composition, and fixed volumetric heat capacity. Assuming heat leaves solely through blackbody radiation, calculate how the planet’s cooling rate $\\frac{dT}{dt}$ depends on $R$ and $T$.",
+      "enunciado": "2. Utilize as informações a seguir para as próximas duas questões.\n\nSuponha um gigante gasoso esférico com raio $R$, temperatura $T$, densidade e composição uniformes, e capacidade calorífica volumétrica fixa. Assumindo que o calor irradia exclusivamente por radiação de corpo negro, calcule como a taxa de resfriamento do planeta $\\frac{dT}{dt}$ depende de $R$ e $T$.",
       "alternativas": [
         {
           "letra": "A",

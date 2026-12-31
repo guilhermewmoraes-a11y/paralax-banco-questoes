@@ -11,7 +11,7 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "Anti-Earth\n\nImagine that Anti-Earth really exists and moves exactly along the orbit of the Earth so that it passes aphelion at the moment when the Earth passes perihelion and vice versa. Neglect the gravitational interaction between the Earth and Anti-Earth.\n\nLet the Earth be at perihelion, Anti-Earth at aphelion at some point in time. Which of them and how much earlier will cross the minor axis of the orbit? Can observers detect Anti-Earth when the Earth crosses the minor axis of the orbit?",
+      "enunciado": "Anti-Terra\n\nImagine que a Anti-Terra realmente exista e se mova exatamente ao longo da órbita da Terra, de modo que passe por seu apogeu no momento em que a Terra passa por seu periastro e vice-versa. Desprezar a interação gravitacional entre a Terra e a Anti-Terra.\n\nSuponha que a Terra esteja em seu periastro, a Anti-Terra em seu apogeu em algum momento. Qual deles e em quanto tempo mais cedo cruzará o eixo menor da órbita? Os observadores poderão detectar a Anti-Terra quando a Terra cruzar o eixo menor da órbita?",
       "alternativas": [
         {
           "letra": "A",
@@ -35,7 +35,7 @@
         "Use Kepler's second law to relate orbital areas and time intervals",
         "Calculate the difference in time using the eccentricity of Earth's orbit"
       ],
-      "resolucao": "Using Kepler’s second law and observing the symmetry, one may conclude that\n\n$\\tau_E = \\frac{1}{4} (1 - e) \\frac{2\\pi}{T}$,\n\n$\\tau_A = \\frac{1}{4} (1 + e) \\frac{2\\pi}{T}$,\n\nwhere $A_1 = \\frac{1}{4}\\pi ab$ is the area of a quarter of the ellipse and $A_2 = \\frac{1}{2} b c = \\frac{e}{2}ab$ is the area of the highlighted triangle. The Earth crosses the minor axis earlier,\n\n$\\Delta \\tau = \\frac{e}{\\pi} T = 365.26 \\text{d} \\times 0.0167$.\n\nThe distance between the center of the Sun and the center of the Earth’s orbit is $c = e a = 0.0167 \\times 149.6 \\times 10^6 \\text{ km} = 2.5 \\times 10^6 \\text{ km} = 3.6 R_\\odot$.\n\nTherefore, Anti-Earth is definitely visible next to the Sun at that moment. The fact that it did not reach the minor axis only improves the conditions for its visibility.\n\n![Figura 1 (Página 3)](/questoes/imagens/astronomia/internacionais/owao_2022_owao2022_q02_fig1.png)",
+      "resolucao": "Utilizando a Segunda Lei de Kepler e observando a simetria, pode-se concluir que\n\n$\\tau_E = \\frac{1}{4} (1 - e) \\frac{2\\pi}{T}$,\n\n$\\tau_A = \\frac{1}{4} (1 + e) \\frac{2\\pi}{T}$,\n\nonde $A_1 = \\frac{1}{4}\\pi ab$ é a área de um quarto de elipse e $A_2 = \\frac{1}{2} b c = \\frac{e}{2}ab$ é a área do triângulo destacado. A Terra cruza o eixo menor mais cedo,\n\n$\\Delta \\tau = \\frac{e}{\\pi} T = 365.26 \\text{d} \\times 0.0167$.\n\nA distância entre o centro do Sol e o centro da órbita da Terra é $c = e a = 0.0167 \\times 149.6 \\times 10^6 \\text{ km} = 2.5 \\times 10^6 \\text{ km} = 3.6 R_\\odot$.\n\nPortanto, a Terra Anti (Anti-Earth) é definitivamente visível ao lado do Sol naquele momento. O fato de não ter atingido o eixo menor apenas melhora as condições para sua visibilidade.",
       "ferramentas": [
         "Lei dos Senos (trigonométrica)",
         "Relação entre a excentricidade e o tempo orbital"

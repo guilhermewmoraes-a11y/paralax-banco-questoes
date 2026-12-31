@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-31 15:34:49",
-  "totalQuestoes": 850,
+  "atualizadoEm": "2026-12-31 20:39:34",
+  "totalQuestoes": 847,
   "totalProvas": 137,
-  "totalSemGabarito": 58,
+  "totalSemGabarito": 50,
   "provas": [
     {
       "arquivo": "questoes/internacionais/baao_r2_2024_solutions.json",
@@ -25,23 +25,23 @@
       "pdf": "internacionais/baao/BAAO_2022_solutions.pdf",
       "fonte": "BAAO",
       "ano": 2022,
-      "totalQuestoes": 7,
-      "semGabarito": 5
+      "totalQuestoes": 3,
+      "semGabarito": 0
     },
     {
       "arquivo": "questoes/internacionais/baao_2021_solutions.json",
       "pdf": "internacionais/baao/BAAO_2021_solutions.pdf",
       "fonte": "BAAO",
       "ano": 2021,
-      "totalQuestoes": 9,
-      "semGabarito": 3
+      "totalQuestoes": 3,
+      "semGabarito": 0
     },
     {
       "arquivo": "questoes/internacionais/baao_2020_solutions.json",
       "pdf": "internacionais/baao/BAAO_2020_solutions.pdf",
       "fonte": "BAAO",
       "ano": 2020,
-      "totalQuestoes": 2,
+      "totalQuestoes": 3,
       "semGabarito": 0
     },
     {
@@ -49,7 +49,7 @@
       "pdf": "internacionais/baao/BAAO_2018_solutions.pdf",
       "fonte": "BAAO",
       "ano": 2018,
-      "totalQuestoes": 1,
+      "totalQuestoes": 4,
       "semGabarito": 0
     },
     {
@@ -154,14 +154,6 @@
       "fonte": "Barra Teórica",
       "ano": 2020,
       "totalQuestoes": 2,
-      "semGabarito": 0
-    },
-    {
-      "arquivo": "questoes/internacionais/owao_2025_theoretical_solutions.json",
-      "pdf": "internacionais/owao/OWAO_2025_Theoretical_Solutions.pdf",
-      "fonte": "IOAA",
-      "ano": 2025,
-      "totalQuestoes": 5,
       "semGabarito": 0
     },
     {
@@ -546,6 +538,14 @@
       "fonte": "OLAA",
       "ano": 2009,
       "totalQuestoes": 1,
+      "semGabarito": 0
+    },
+    {
+      "arquivo": "questoes/internacionais/owao_2025_theoretical_solutions.json",
+      "pdf": "internacionais/owao/OWAO_2025_Theoretical_Solutions.pdf",
+      "fonte": "OWAO",
+      "ano": 2025,
+      "totalQuestoes": 8,
       "semGabarito": 0
     },
     {

@@ -1,118 +1,25 @@
 {
   "questoes": [
     {
-      "id": "BAAO-2022-BAAO2022-B02-Q00",
+      "id": "BAAO-2022-BAAO_202-Q01",
       "disciplina": "Astronomia",
       "fonte": "BAAO",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_baao2022_b02_q00_fig2.png",
-          "legenda": "Figura 2 (Página 8)"
-        }
-      ],
-      "enunciado": "A figura abaixo mostra um modelo do núcleo do Sol com temperatura central $T_c$ e densidade média $\\rho_c$. O objetivo é estimar o tempo típico que um próton precisa esperar para undergoer fusão, considerando a taxa de reação de fusão.\n\n![](/questoes/imagens/astronomia/internacionais/baao_2022_baao2022_b02_q00_fig1.png)\n\n**Termos da figura:** Semi-eixo maior (Semimajor axis); Distância (Distance); ...",
+      "enunciado": "Q1. Nascer do Sol em Oxford\n\nÉ frequentemente dito que o Sol nasce no Leste e se põe no Oeste, no entanto isso é verdade apenas duas vezes ao ano –\n\nnas equações do solstício. No Hemisfério Norte, o Sol nascerá norte da Leste no solstício de Junho,\n\ne sul da Leste no solstício de Dezembro; isso está diretamente ligado ao comprimento variável do dia,\n\njá que o Sol tem uma distância maior ou menor para percorrer no céu (veja a Figura 1).\n\nFigura 1: Esquerda: O caminho do Sol no céu durante as equações do solstícios, conforme visto por um observador\n\nno Hemisfério Norte, com uma latitude de ∼40◦. Crédito: Daniel V. Schroeder / Weber State University.\n\nDireita: A mesma ideia, mas vista da Islândia, com uma latitude de 65◦, onde, estando tão perto do Círculo Polar Ártico,\n\no dia pode chegar a 24 horas em Junho e quase sem luz em Dezembro. Crédito: Kristín Bjarnadóttir /\n\nUniversity of Iceland.\n\nDurante as equações do solstício, o Sol viaja ao longo da projeção da equação do Equador da Terra. Nesta questão,\n\nassumiremos uma órbita circular para a Terra e todos os ângulos serão calculados em graus.\n\nUm modelo simples para o ângulo vertical entre o Sol e o horizonte (conhecido como altitude), h, como\n\numa função da direção no horizonte, A (medida no sentido horário a partir do Norte, também chamado de azimute), o\n\nA latitude do observador, φ (positiva no hemisfério norte, negativa no hemisfério sul), e o ângulo vertical do Sol em relação à eclíptica celeste (conhecido como declinação solar), δ, são dados por:\n\n$$h = −(90◦−\\phi ) cos(A) + \\delta$$\n\nA declinação solar pode ser considerada variando sinusoidalmente ao longo do ano, indo de um máximo de\n\nδ = +23.44◦ no solstício de junho (aproximadamente 21 de junho) a um mínimo de δ = −23.44◦ no solstício de dezembro\n\n(aproximadamente 21 de dezembro).\n\na. Considere um observador em Oxford (φ = +51.8◦) no solstício de junho.\n\n(i) Calcule a direção do nascer do sol.\n\nConsidere o Sol como uma fonte pontual e ignore quaisquer efeitos atmosféricos.\n\n(ii) Ao calcular o ângulo que o caminho solar faz com o horizonte, η, no nascer do sol para o solstício e o equinócio, estime a duração do nascer do sol no solstício se o nascer do sol leva 3\n\nminutos e 26 segundos no equinócio. Assuma a mesma velocidade angular solar em ambos os casos.\n\n[Dica: d\n\n$$dx cos(\\alpha x) = −\\alpha \\pi$$\n\n180 sin(αx) se x é em graus (isso fornecerá uma resposta em graus\n\npor grau, em vez de graus por radiano, como seria sem o\n\nπ\n\n180 fator).]\n\nPode-se mostrar usando trigonometria esférica que o modelo preciso que conecta δ, h, φ e A é:\n\n$$sin(\\delta ) = sin(h) sin(\\phi ) + cos(h) cos(\\phi ) cos(A).$$\n\nb. Considerando apenas a direção do nascer do sol, sugira (com justificativa qualitativa apenas) qual das seguintes situações o modelo simples será a melhor aproximação para o modelo preciso:\n\nA) um polo na estação do solstício;\n\nB) um polo na estação do equinócio;\n\nC) o equador na estação do solstício; ou\n\nD) o equador na estação do equinócio.\n\nUtilizando o modelo preciso, o trajeto do Sol no céu forma uma forma que não é exatamente a forma coseno do modelo simples, e é mostrado na Figura 2.\n\nFigura 2: A altitude do Sol em função da direção durante os equinócios e solstícios, conforme vista por um observador com latitude de +56◦. Embora se assemelhe bem à forma coseno do modelo simples nesta latitude, existem pequenas desvios. Crédito: Wikipedia.\n\nAo utilizar mais trigonometria esférica, podemos derivar uma segunda equação útil no modelo preciso:\n\n$$sin(h) = sin(\\phi ) sin(\\delta ) + cos(\\phi ) cos(\\delta ) cos(H).$$\n\nAqui, H é o ângulo horário solar, que mede o ângulo entre o Sol e o meio-dia solar, medido ao longo da projeção da equação do planeta na esfera celeste. Convencionalmente, H = 0◦ no meio-dia solar, é negativo antes do meio-dia solar e é positivo após. Como o ângulo horário solar aumenta aproximadamente a uma taxa constante devido à rotação da Terra, podemos converter este ângulo em tempo usando a conversão 360◦ = 24h.\n\nc. Reconsidere o observatório de Oxford na data do solstício de junho, mas desta vez utilize as duas equações do modelo preciso. Ignore quaisquer efeitos atmosféricos.\n\n(i) Calcule a direção do nascer do sol e a duração do dia (em horas e minutos), considerando o Sol como uma fonte pontual.\n\n(ii) Calcule a duração do nascer do sol (em minutos e segundos), assumindo um diâmetro angular solar de 0,525◦.\n\nd. Esta prova está sendo realizada em 24 de janeiro e tem 3 horas de duração.\n\n(i) Estime a declinação solar nesta data.\n\n(ii) Portanto, calcule a latitude onde o dia presente é igual à duração da prova, considerando o Sol como uma fonte pontual.\n\n(iii) Qual é a latitude com o maior nascer do sol hoje? Dê sua duração em minutos e segundos.",
       "dicas": [
-        "Use a expressão para a densidade do núcleo $\\rho_c = \\frac{p c m_p}{k_B T (2X + \\frac{3}{4}Y)}$ com os valores fornecidos.",
-        "Calcule o número de prótons por metro cúbico no centro do núcleo $n_p = \\frac{X \\rho_c}{m_p}$."
+        "Revise os fundamentos de Sistema Solar.",
+        "Verifique cuidadosamente todas as unidades e aproximações solicitadas."
       ],
-      "resolucao": "Para estimar o tempo típico que um próton precisa esperar para undergoer fusão, consideramos a taxa de reação de fusão.\n\nPrimeiro, calculamos a densidade do núcleo $\\rho_c$ usando os valores fornecidos:\n\n$$\\rho_c = \\frac{1.96 \\times 10^{16} \\times 1.67 \\times 10^{-27}}{1.38 \\times 10^{-23} \\times 9.80 \\times 10^6 \\times (2 \\times 0.70 + \\frac{3}{4} \\times 0.30)} = 1.49 \\times 10^5 \\, \\text{kg m}^{-3}.$$\n\nEm seguida, calculamos o número de prótons por metro cúbico no centro do núcleo:\n\n$$n_p = \\frac{X \\rho_c}{m_p} = \\frac{0.70 \\times 1.49 \\times 10^5}{1.27 \\times 10^{-27}} = 6.24 \\times 10^{31} \\, \\text{m}^{-3}.$$\n\nA taxa de fusão é dada por $\\frac{1}{n_p R}$, onde $R$ é a velocidade de reação. Usando os valores calculados para $n_p$ e $R$, obtemos:\n\n$$t = \\frac{1}{n_p R} = \\frac{1}{6.24 \\times 10^{31} \\times 1.98 \\times 10^{-50}} = 8.10 \\times 10^{17} \\, \\text{s}.$$\n\nConvertendo para anos:\n\n$$t = \\frac{8.10 \\times 10^{17}}{3.154 \\times 10^7} = 2.57 \\times 10^{10} \\, \\text{anos}.$$\n\nPortanto, o tempo típico que um próton precisa esperar para undergoer fusão é $\\boxed{2.57 \\times 10^{10}}$ anos.",
-      "ferramentas": [
-        "Cálculo de densidade nuclear",
-        "Conversão de unidades (s para anos)"
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
-    },
-    {
-      "id": "BAAO-2022-BAAO2022-B03-Q06",
-      "disciplina": "Astronomia",
-      "fonte": "BAAO",
-      "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_baao2022_b03_q06_fig1.png",
-          "legenda": "Figura 1 (Página 10)"
-        }
-      ],
-      "enunciado": "6.67×10−11×5.97×1024 (6.55 × 108)3\n\n= 5.28 × 106 s [allow ecf with their a]\n\n[1]\n\nWe want only half the period to get the time to go from apogee to perigee\n\n1/2 T = 2.64 × 106 s = 30.6 days     [must be in days for final mark]\n\n[1]\n\n[3]",
-      "dicas": [
-        "Use a fórmula da gravitação universal para calcular o período orbital.",
-        "Lembre-se que o tempo desejado é metade do período orbital."
-      ],
-      "resolucao": "Para resolver este problema, utilizamos a fórmula da gravitação universal para encontrar o período orbital de um satélite em torno da Terra. A equação geral é:\n\n$$T = 2\\pi \\sqrt{\\frac{a^3}{GM}}$$\n\nOnde:\n\n- $G$ é a constante gravitacional ($6.67×10^{-11} \\text{m}^3 \\text{kg}^{-1} \\text{s}^{-2}$)\n\n- $M$ é a massa da Terra ($5.97×10^{24} \\text{kg}$)\n\n- $a$ é o raio médio do órbita (aproximadamente $6.55 × 10^8 \\text{m}$ para este problema)\n\nSubstituindo os valores:\n\n$$T = 2\\pi \\sqrt{\\frac{(6.55×10^8)^3}{(6.67×10^{-11})(5.97×10^{24})}} = 5.28 × 10^6 \\text{s}$$\n\nComo o problema pede apenas metade do período para obter o tempo de transição entre apogeo e perigeu:\n\n$$\\frac{1}{2}T = 2.64 × 10^6 \\text{s} = 30.6 \\text{ dias}$$",
-      "ferramentas": [
-        "Fórmula da gravitação universal",
-        "Cálculo de raiz quadrada"
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
-    },
-    {
-      "id": "BAAO-2022-BAAO2022-Q06-1",
-      "disciplina": "Astronomia",
-      "fonte": "BAAO",
-      "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "Hence, determine which of the three imaging instruments is diffraction limited for the greatest fraction of its wavelength range.\n\nAt the critical wavelength, $\\theta_{FWHM}= 2 \\times plate scale (in rad)$\n\n$\\theta_{FWHM}= \\frac{1.03\\lambda}{D}$\n\n$\\therefore \\lambda= \\frac{D \\theta_{FWHM}}{1.03}$\n\n$\\therefore \\lambda_{crit}= \\frac{2 D \\times plate scale}{1.03}$\n\nFor each instrument:\n\n$\\lambda_{crit, NIRCam-SW}= \\frac{2 \\times 6.0 \\times (0.031 \\times \\frac{\\pi}{3600 \\times 180})}{1.03} = 1.75 \\mu m$\n\n$\\lambda_{crit, NIRCam-LW}= 3.66 \\mu m$\n\n$\\lambda_{crit, MIRI}= 6.20 \\mu m$\n\nImages will be diffraction limited when $\\theta_{FWHM} \\geq 2 \\times plate scale \\therefore \\lambda \\geq \\lambda_{crit}$\n\nDiffraction limited wavelength range for each instrument:\n\nNIRCam-SW: 1.75 − 2.3 μm (33% of range)\n\nNIRCam-LW: 3.66 − 5.0 μm (51% of range)\n\nMIRI: 6.20 − $2.40 \\mu m (must be in years)$",
-      "dicas": [
-        "Revise os conceitos de Sistema Solar.",
-        "Organize os dados fornecidos e verifique as unidades antes de calcular."
-      ],
-      "resolucao": "Resolução a revisar.",
+      "resolucao": "Q1 – Nascer do Sol em Oxford\n\n[30 pontos]\n\na. Considere um observador em Oxford (φ = +51,8°) no solstício de junho.\n\ni. Calcule a direção do nascer do sol. Considere o Sol como uma fonte pontual e ignore quaisquer efeitos atmosféricos.\n\nO nascer do sol corresponde a ℎ= 0.\n\nColocando isso na fórmula dada:\n\n$$0 = -(90° − \\phi ) cosA + \\delta$$\n\n∴ cosA =\n\nδ\n\n$$90° − \\phi =$$\n\n23,44°\n\n90° − 51,8° = 0,614\n\n∴ A = 52,1°\n\nii. Ao calcular o ângulo que a trajetória solar faz com o horizonte, η, no nascer do sol para o solstício e o equinócio, estime a duração do nascer do sol no solstício se o nascer do sol leva 3 min 26 s no equinócio. Assuma a mesma velocidade angular solar nos dois casos.\n\nUsando a dica fornecida para diferenciar a fórmula,\n\ndℎ\n\n$$dA = (90° − \\phi ) sinA$$\n\nConsiderando o ângulo solar, η, é claro que\n\ntan η =\n\ndℎ\n\ndA\n\nAvaliar dℎ/dA em A = 90° (para o equinócio) e em A = 52,1° (para o solstício de junho) dá:\n\n$$ηeq = tan⁻^1(90° − 51,8°) = 33,7°$$\n\n$$ηsol = tan⁻^1[(90° − 51,8°) sin 52,1°] = 27,8°$$\n\nO Sol precisa percorrer verticalmente um ângulo fixo Δh para se pôr, considerando o componente vertical de sua velocidade angular, ω\n\nt =\n\nΔℎ\n\nω sin η\n\n∴\n\ntsol\n\nteq =\n\nΔℎ/(ω sin ηsol)\n\n$$\\Delta ℎ/(\\omega sin ηeq) =$$\n\nsin ηeq\n\nsin ηsol ∴ tsol =\n\nsin ηeq\n\nsin ηsol teq = 1,19 * teq = 4 min 5 s\n\nSe o aluno incorretamente assume que o pôr do sol no solstício é mais curto do que no equinócio e, portanto, tiver a fração de sin η do lado errado, perdendo a 4ª marca, mas recebendo ECF na 5ª; a mesma penalidade se aplicar ao usar a razão de dh/dA em vez da razão de sin(tan-1(dh/dA)), resultando em 4 min 21 s. Se ambas as falhas forem cometidas (resultando em 2 min 43 s), subtrair uma marca adicional.\n\nPermitir 1 ECF marca para 𝜂𝑒𝑞= 38.2° se alguma justificativa for dada.\n\nb. Considerando apenas a direção do nascer do sol, sugira (com justificativa qualitativa apenas) qual das seguintes situações o modelo simples será a melhor aproximação para o modelo preciso:\n\nA) um polo no solstício; B) um polo no equinócio; C) o equador no solstício; ou D) o equador no equinócio.\n\nQuando ℎ= 0°, o modelo simples se torna 𝛿= (90° −𝜙) cos 𝐴\n\nSimilarmente, o modelo preciso se torna sin𝛿= cos 𝜙cos 𝐴\n\n∴ precisa sin 𝛿≈𝛿, portanto precisa 𝛿 pequena o suficiente para usar a aproximação de pequeno ângulo ∴ equinócio\n\ne precisa cos 𝜙= sin(90° −𝜙) ≈(90° −𝜙)\n\n∴ precisa (90° −𝜙) ser pequeno ∴𝜙≈90° ∴ polo\n\nA melhor opção é, portanto, B (um polo no equinócio).\n\nc. Reconsiderar o observador de Oxford no solstício de junho, mas desta vez usar as duas equações do modelo preciso. Ignorar quaisquer efeitos atmosféricos.\n\ni.\n\nCalcule o azimute do nascer do sol e a duração do dia (em horas e minutos), considerando o Sol como uma fonte pontual.\n\nQuando ℎ= 0°, o modelo preciso se torna sin𝛿= cos𝜙cos 𝐴\n\n[1]\n\n[Esta marca pode ser concedida a partir do trabalho em parte b. se não estiver explicitamente presente aqui]\n\n∴cos 𝐴=\n\nsin𝛿\n\ncos 𝜙=\n\nsin23.44°\n\ncos 51.8° = 0.643\n\n∴𝐴= 50.0°\n\n[1]\n\n[2]\n\nUtilizando a segunda fórmula dada do modelo preciso com ℎ= 0°\n\n0 = sin 𝜙sin 𝛿+ cos𝜙cos 𝛿cos 𝐻\n\n∴cos 𝐻= −tan 𝜙tan 𝛿\n\n[1]\n\n= −tan 51.8°tan 23.44° = −0.551\n\n∴𝐻= −123.4°\n\n[1]\n\nA duração do dia é o tempo que o Sol leva para ir de −123.4° a +123.4°\n\n∴ dia =\n\nΔ𝐻\n\n360° × 24h\n\n[1]\n\n=\n\n2×123.4°\n\n360°\n\n× 24h = 16.46 hr = 16 hr 27 min\n\n[1]\n\n[4]\n\n[Devido à simetria do nascer e do pôr do sol, não penalize a entrega apenas de um valor positivo de H.\n\nDeve ser expresso em horas e minutos para a marca final]\n\n[Isso mostra que o modelo simples fez um trabalho razoavelmente bem ao determinar o azimute do nascer do sol\n\ncom um erro inferior a 5%. É claro que o nascer do sol ocorre no Nordeste, e não no Leste, no solstício de Junho (e, por simetria, no Sudeste no solstício de Dezembro)]\n\nii.\n\nCalcule a duração do nascer do sol (em minutos e segundos), assumindo um diâmetro angular solar de 0,525°.\n\nO valor de ℎ agora corresponde ao ângulo que o centro do disco solar faz com o\n\nO horizonte, ou seja, o nascer do sol começa (ℎ−) quando ℎ é 1 radiano angular solar abaixo do horizonte, e termina (ℎ+) quando é 1 radiano angular solar acima do horizonte.\n\n∴ℎ−= −0.525°\n\n2\n\n= −0.2625°\n\ne\n\nℎ+ = +0.525°\n\n2\n\n= +0.2625°\n\n[1]\n\nUsando a segunda fórmula dada, podemos determinar o ângulo solar horário correspondente,\n\ncos 𝐻−=\n\nsinℎ−−sin𝜙sin𝛿\n\ncos 𝜙cos 𝛿\n\n=\n\nsin(−0.2625°)−sin51.8°sin 23.44°\n\ncos 51.8°cos 23.44°\n\n= −0.559 ∴𝐻−= −124.0°\n\n[1]\n\nSimilarmente, 𝐻+ = −122.9°\n\n[Novamente, sem penalidade por valores de H positivos] [1]\n\n$$∴𝑡= \\Delta 𝐻$$\n\n360° × 24h = 1.11°\n\n360° × 24h = 0.074 hr = 4.44 min = 4 min 26 s [1]\n\n[4]\n\n[Este está dentro de 1 segundo do valor real (ignorando os efeitos atmosféricos), com a discrepância\n\nsendo apenas devido ao não uso de um valor mais preciso para o diâmetro angular solar. O modelo simples não funcionou tão bem aqui quanto fez para a balha, sendo cerca de 8% fora do valor em comparação com 5% para a balha – esta extra discrepância é principalmente devido ao fato de que ω é ligeiramente diferente no equinócio e no solstício devido à forma elíptica da órbita da Terra]\n\nd. Este exame está sendo realizado em 24 de janeiro e tem 3 horas de duração.\n\ni.\n\nEstime a declinação solar nesta data.\n\nDado que nos é dito que a declinação varia sinusoidalmente de -23,44° em 21 de dezembro a +23,44° em 21 de junho, uma aproximação razoável para δ (em graus) seria\n\n𝛿= −23.44 cos (\n\ndias desde o solstício de dezembro\n\n1 ano\n\n× 360°)\n\nDesde que existem 31 dias em dezembro, o dia 24 de janeiro é 34 dias desde o solstício.\n\n$$∴ \\delta today = −23.44 cos (34/365.25 × 360°) = −19.54°$$\n\n[3]\n\n[Aceitar outros modelos razoáveis e usar 365.25 dias para 1 ano. A segunda marca é para o número de dias desde o solstício de inverno – permitir tentativas baseadas no número de dias desde/antes do solstício de junho. Sem pontos para o uso de um modelo linear]\n\n[A declinação solar real é de -19.17°, esta é uma boa estimativa]\n\nii.\n\nCalcule a latitude onde o dia de hoje tem o mesmo comprimento que o comprimento do exame, considerando o Sol como uma fonte pontual.\n\nSe o comprimento do dia é de 3 horas, então quando h = 0, é necessário H = −1.5h = −22.5°.\n\nUsando uma abordagem semelhante à c. (i)\n\n$$cos H = −tan \\phi tan \\delta$$\n\n$$∴ tan \\phi = −cos H / tan \\delta = −cos(−22.5°) / tan(−19.54°) = 2.60$$\n\n∴ φ = arctan(2.60) = 69.0°\n\n[2]\n\niii.\n\nQual é a latitude com o nascer do sol mais longo hoje? Dê sua duração em minutos e segundos.\n\nO nascer do sol mais longo possível ocorrerá quando ele apenas terminar no meio-dia solar\n\n∴ h = h + quando H+ = 0° [Permitir diagrama ou declaração qualitativa]\n\nColocando isso na segunda equação dada e usando uma identidade trigonométrica adequada\n\n$$sin h+ = sin \\phi sin \\delta + cos \\phi cos \\delta$$\n\n$$= cos(\\phi - \\delta )$$\n\n$$∴ \\phi = cos⁻^1(sin h+) - \\delta = cos⁻^1(sin0.2625°) - 19.54° = 70.2°$$\n\nDuração do nascer do sol:\n\ncos 𝐻−=\n\nsinℎ−−sin𝜙sin𝛿\n\ncos 𝜙cos 𝛿\n\n=\n\nsin(−0,2625°)−sin70,2°sin(−19,54°)\n\ncos 70,2°cos(−19,54°)\n\n= 0,971 ∴𝐻−= −13,8°\n\n[1]\n\n∴𝑡=\n\nΔ𝐻\n\n360° × 24h =\n\n13,8°\n\n360° × 24h = 0,917 hr = 55,04 min = 55 min 3 s [1]\n\n[2]\n\n[Isso significa que o nascer do sol dura metade do dia, e é quase um terço do comprimento deste exame!]",
       "ferramentas": [
         "Sistema Solar"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -130,29 +37,38 @@
           "peso": 30
         }
       ],
-      "semGabarito": true
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q01_en_fig1.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q01_en_fig2.png",
+          "legenda": ""
+        }
+      ]
     },
     {
-      "id": "BAAO-2022-BAAO2022-Q06-2",
+      "id": "BAAO-2022-BAAO_202-Q02",
       "disciplina": "Astronomia",
       "fonte": "BAAO",
       "ano": 2022,
-      "macroArea": "Astronomia de Posição & Tempo",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
-      "enunciado": "Calculate the redshift at which the Lyα line is detected in the centre of the F200W filter.\n\nGiven that Lyα = 121.6 nm and the F200W filter is centred at 1.989 μm",
+      "enunciado": "Qu 2. Estrutura Estelar\n\nO Sol é a nossa estrela mais próxima, portanto é,arguavelmente, a mais estudada. Resultados de observações detalhadas sobre como as ondas sonoras se propagam através do plasma do Sol permitem-nos obter uma noção da estrutura geral do Sol, com uma camada superior de plasma em convecção (que leva à “borbulha” que observamos na superfície através da granulação) e transferência de calor radiativa abaixo, incluindo uma região central do núcleo onde a pressão e a temperatura são grandes o suficiente para que ocorra a fusão nuclear (ver Figura 3).\n\nFigura 3: Esquerda: A estrutura geral do Sol, com um núcleo onde todas as reações nucleares ocorrem e células de convecção em uma camada externa. Crédito: Dmitri Pogosyan / University of Alberta.\n\nDireita: A fração da massa do Sol e a contribuição para a luminosidade do Sol em função do raio solar, conforme determinado por simulações computacionais detalhadas. Essencialmente, todas as reações nucleares que criam os fótons para a luminosidade do Sol ocorrem em um núcleo com um raio de 0,20 R⊙ e uma massa de 0,35 M⊙. Crédito: Kevin France / University of Colorado.\n\nA estimativa das condições nos núcleos das estrelas é um aspecto importante na construção de modelos estelares. Esta questão explora algumas das equações que governam a estrutura estelar e estima a temperatura e a pressão central do Sol.\n\na. Sejam r a distância do centro de uma estrela. Definimos as variáveis ρ(r), p(r) e T(r) como a densidade, pressão e temperatura em um raio r, respectivamente, e m(r) como a massa contida dentro de um raio r. Agora, tentaremos derivar uma estimativa para a pressão no centro do Sol.\n\n(i) Considerando as forças sobre uma caixa de altura dr em um raio r, mostre que\n\n$$\\frac{dp}{dr} = -\\frac{\\rho GM}{r^2}.$$\n\n[Esta é conhecida como a equação de equilíbrio hidrostático.]\n\n(ii) Podemos obter uma boa estimativa da pressão central se usarmos m como nossa variável independente, em vez de r. Derive uma expressão para $\\frac{dm}{dr}$ em termos de r e ρ, e, consequentemente, expresse $\\frac{dp}{dm}$ em termos de m e r.\n\n(iii) Assumindo que a pressão na superfície, ps, é desprezível em comparação com a pressão no centro do Sol, pc, a borda do núcleo está em r = 0,20 R⊙ e envolve uma massa de m = 0,35 M⊙, e que $\\frac{dp}{dm}$ é constante em toda a estrela e igual ao valor na borda do núcleo, calcule um valor para pc.\n\nb. O Sol é composto predominantemente por hidrogênio e hélio ionizados, com frações de massa aproximadas X = 0,70 e Y = 0,30, respectivamente (consideradas constantes em toda a estrela). Esses núcleos e elétrons ionizados podem ser tratados como um gás monoatômico ideal, obedecendo à equação de estado\n\n$pV = NkBT$,\n\nonde N é o número de partículas contidas em um volume V e kB é a constante de Boltzmann.\n\nEles também possuem uma energia cinética média por partícula\n\n$EK = \\frac{3}{2}kBT$\n\n(i) Demonstrar que a energia cinética por unidade de massa do plasma solar é dada por:\n\n$u = \\frac{3}{2} \\frac{kBT}{m_p}$\n\nonde $m_p$ é a massa de um próton (tratada como igual à massa de um nêutron).\n\n(ii) O Teorema de Virial afirma que para um sistema de partículas gravitacionalmente ligado e estável, a energia cinética total no sistema, $EK$, e a energia potencial gravitacional total no sistema, $EG$, estão relacionadas como\n\n$EK = -\\frac{2}{3}EG$\n\nNo contexto do plasma no Sol, isso se torna\n\n$\\int_0^{M_\\odot} u dm = -\\frac{2}{3} \\int_0^{M_\\odot} -G\\frac{m}{r} dm$\n\nUsando o Teorema de Virial, e dado que $EG \\approx G \\frac{M_\\odot^2}{R_\\odot}$, estimar a temperatura média do Sol\n\n$\\langle T \\rangle_\\odot = \\frac{1}{M_\\odot} \\int_0^{M_\\odot} T dm$\n\n[Este é nosso limite inferior para a temperatura central]\n\nO principal caminho de fusão nuclear responsável por grande parte da luminosidade do Sol é chamado de cadeia próton-próton (p-p chain). Todos os passos mais comuns são mostrados na Figura 4.\n\nFigura 4: Uma visão geral de todos os passos na forma mais comum da cadeia p-p, transformando quatro prótons em um núcleo de hélio-4, mais algumas partículas de luz e fótons. Crédito: Wikipedia.\n\nA reação líquida da cadeia p-p é\n\n$4^{1}H \\rightarrow {}^{4}He + 2e^+ + 2ν_e + 2\\gamma$\n\nA etapa limitante é a primeira ( $^{1}H + ^{1}H$) como a probabilidade de interação é muito baixa, pois é tão pequena.\n\nRequer a decaimento de um próton em um nêutron e, portanto, envolve a força nuclear fraca.\n\nA física nuclear permite calcular o coeficiente de taxa de reação, R, a energia produzida por reação, Q, e, consequentemente, a taxa de geração de energia, q. A taxa de reação está relacionada ao número de partículas que possuem energia suficiente para sofrer tunelamento quântico, e a distribuição em função da energia é conhecida como pico de Gamow, com o topo da curva na energia E0. Para dois núcleos, Ai Zi Ci e Aj Zj Cj, com frações de massa Xi e Xj, então, para primeira ordem e ignorando o screening eletrônico,\n\nR =\n\n4\n\n32.5π2\n\nh\n\nµrmp\n\n4πε0\n\nZiZje2 S(E0)τ 2e−τ ,\n\nonde µr =\n\nAiAj\n\nAi + Aj\n\n,\n\ne S(E0) mede a probabilidade de interação no máximo do pico de Gamow, enquanto τ é uma largura característica do pico de Gamow,\n\n$$\\tau = 3E0$$\n\nkBT\n\nonde E0 =\n\n\u0012bkBT\n\n2\n\n\u00132/3\n\ndado b =\n\nrµrmp\n\n2\n\nπZiZje2\n\nhε0\n\n.\n\nAqui, h é a constante de Planck, ε0 é a permissividade do espaço livre e e é a carga elementar (a carga de um próton). Finalmente, a taxa de geração de energia por unidade de massa é\n\n$$q = \\rho$$\n\nm2p\n\n\u0012\n\n1\n\n1 + δij\n\n\u0013 XiXj\n\nAiAj\n\nRQ ,\n\nonde δij é o delta de Kronecker, o que significa que é igual a 1 quando i = j e 0 caso contrário.\n\nAvaliar as constantes fundamentais e definindo T6 ≡\n\nT\n\n106 K dá\n\n$$\\tau = 42.59$$\n\n\u0002\n\nZ2\n\ni Z2\n\nj µrT −1\n\n6\n\n\u00031/3 ,\n\nEnquanto para a interação próton-próton Q = 13,366 MeV (metade da energia total da cadeia p-p),\n\nZi = Zj = Ai = Aj = δij = 1, e S(E0) é 4,01 × 10−50 keV m2 (Adelberger et al. 2011), então\n\nR = 6,55 × 10−43 T−2/3\n\n6\n\ne−33,80T −1/3\n\n6\n\n$$m3 s−1 and q = 0,251\\rho X2T −2/3$$\n\n6\n\ne−33,80T −1/3\n\n6\n\nW kg−1.\n\nc. Considerando as equações avaliadas para τ, R e q, podemos usar isso com a luminosidade medida\n\ndo Sol para obter uma nova estimativa para a temperatura central.\n\n(i) Considerando a equação simplificada para q e assumindo que o núcleo tem uma massa de 0,35 M⊙,\n\natravés da qual T e ρ são constantes, e que a luminosidade do Sol é igual à potência\n\nproduzida pelos processos de fusão da cadeia p-p ocorrendo em seu núcleo, estime a temperatura central. [Dica: você também é dado que u = 3\n\n2\n\npc\n\nρc\n\nonde ρc é a densidade central, e você\n\npode precisar usar um método numérico com ⟨T⊙⟩ como uma estimativa inicial.]\n\n(ii) Usando esta nova temperatura central e considerando R e a densidade numérica central\n\nde prótons, np, estime a quantidade típica de tempo que um próton precisa esperar para sofrer fusão,\n\nfornecendo sua resposta em anos.\n\n[Esta é uma estimativa para o tempo que o Sol passa na sequência principal.]\n\n(iii) Como q ∝τ 2e−τ e τ ∝T −1/3, pode ser aproximado a uma dada temperatura como q ∝T α,\n\nQuantificando a sensibilidade da reação de fusão à temperatura. Considerando d(ln q) / d(ln T), derive uma expressão para α em função de τ e calcule-o na sua temperatura central.\n\n(iv) O ciclo carbono-nitrogênio-oxigênio (CNO) é uma via alternativa que se torna importante em temperaturas mais elevadas, onde elementos mais pesados catalisam o processo de conversão de hidrogênio em hélio. Neste caso, a etapa limitante é a entre 14N e 1H. Compare a dependência de temperatura do ciclo CNO à da cadeia p-p na temperatura central do Sol.",
       "dicas": [
-        "Revise os conceitos de Astronomia de Posição & Tempo.",
-        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+        "Revise os fundamentos de Astrofísica Estelar.",
+        "Verifique cuidadosamente todas as unidades e aproximações solicitadas."
       ],
-      "resolucao": "Resolução a revisar.",
+      "resolucao": "Q2 – Estrutura Estelar\n\n[35 pontos]\n\na. Seja r a distância do centro de uma estrela. Definimos as variáveis ρ(r), p(r) e T(r) como a densidade, pressão e temperatura em um raio r, respectivamente, e m(r) como a massa contida dentro de um raio r. Vamos tentar derivar uma estimativa para a pressão no centro do Sol.\n\ni.\n\nConsiderando as forças sobre uma caixa de altura dr no raio r, mostre que dp/dr = -ρGm/r2.\n\nDiagrama adequado (por exemplo, lateral, como abaixo) mostrando todas as forças relevantes\n\n[1]\n\nEquilibrando as forças:\n\nFup = Fg + Fdown\n\ndp dA = Gm mbox / r2 + (p + dp) dA\n\n$$dp dA = Gm (\\rho dA dr) / r2 + (p + dp) dA$$\n\ndA e p dos dois lados cancelam, resultando em:\n\n$$dp = - Gm\\rho dr / r2$$\n\ndp/dr = -ρGm/r2 (como exigido)\n\n[Since it was a ‘show that’ question, there is no credit for the final formula, just the working]\n\nii.\n\nPodemos obter uma boa estimativa da pressão central se usarmos m como nossa variável independente, em vez de r. Derive uma expressão para dm/dr em termos de r e ρ, e então expresse dp/dm em termos de m e r.\n\nConsiderando uma única esfera concêntrica de densidade ρ e espessura dr, sua massa é dada como:\n\ndm = ρ × volume = ρ × 4πr2 dr\n\n$$dm/dr = 4\\pi \\rho r2$$\n\n[1]\n\n[1]\n\nAplicando a regra da cadeia com este resultado:\n\n$$dp/dm = (dp/dr) * (dr/dm) = -\\rho Gm/r2 * (1 / 4\\pi \\rho r2)$$\n\n$$dp/dm = -Gm / 4\\pi r4$$\n\n[1]\n\n[1]\n\niii.\n\nAssumindo que a pressão na superfície, ps, é desprezível em comparação com a pressão no centro...\n\nO centro do Sol, pc, a borda do núcleo está em r = 0,20 R⊙ e envolve uma massa de m = 0,35 M⊙, e que dp/dm é constante em toda a estrela e igual ao valor na borda do núcleo, calcule um valor para pc.\n\nAvaliando dp/dm na borda do núcleo:\n\nd𝑝/d𝑚= −\n\n𝐺(0.35 𝑀⊙)\n\n4𝜋(0.20 𝑅⊙)\n\n4\n\n= −\n\n6.67×10−11×(0.35×1.99×1030)\n\n4𝜋(0.20×6.96×108)4\n\n= −9.85 × 10−15 Pa kg−1\n\n[1]\n\nComo dp/dm é constante:\n\nd𝑝/d𝑚=\n\nΔ𝑝\n\n$$\\Delta 𝑚=$$\n\n𝑝𝑠−𝑝𝑐\n\n𝑀⊙≈−\n\n𝑝𝑐\n\n𝑀⊙\n\n[1]\n\n∴𝑝𝑐= −\n\nd𝑝/d𝑚𝑀⊙= 9.85 × 10−15 × 1.99 × 1030 = 1.96 × 1016 Pa\n\n[1]\n\n[3]\n\n[Este valor é bastante próximo do valor real de 2,34 × 1016 Pa, que é muito grande em comparação com os valores que estamos acostumados, como sendo aproximadamente 1011 atmosferas! O gráfico abaixo mostra como varia em função do raio (onde 1 dina/cm2 = 10 Pa) justificando ps ≈ 0]\n\nb. O Sol é composto predominantemente de hidrogênio e hélio iônicos, com frações de massa aproximadas X = 0,70 e Y = 0,30, respectivamente (consideradas constantes em todo o Sol).\n\ni.\n\nDemonstrar que a energia cinética por unidade de massa do plasma solar é dada pela fórmula.\n\nExpressando as frações de massa em termos do número de cada átomo, N, e a massa de cada átomo (ignorando os elétrons):\n\n𝑋=\n\n𝑚𝐻𝑁𝐻\n\n𝑀⊙\n\n=\n\n𝑚𝑝𝑁𝐻\n\n𝑀⊙\n\ne\n\n𝑌=\n\n𝑚𝐻𝑒𝑁𝐻𝑒\n\n𝑀⊙\n\n=\n\n4𝑚𝑝𝑁𝐻𝑒\n\n𝑀⊙\n\n[1]\n\nEm um plasma totalmente ionizado, cada átomo de hidrogênio contribui com dois constituintes (1 núcleo e 1 elétron).\n\nConsiderando o elétron (electron) enquanto cada átomo de hélio contribui com três partículas (1 núcleo e 2 elétrons) de modo que\n\no número total de partículas é\n\n𝑁= 2𝑁𝐻+ 3𝑁𝐻𝑒\n\n[1]\n\nEm equilíbrio termodinâmico, todas as partículas terão a mesma energia cinética média (KE), portanto, para obter a KE por unidade de massa, precisamos dividir a KE média pela massa média de uma partícula\n\n𝑢=\n\n3\n\n2𝑘𝐵𝑇\n\n𝑀⊙/𝑁\n\n[1]\n\n=\n\n3𝑘𝐵𝑇\n\n2𝑀⊙(2𝑁𝐻+ 3𝑁𝐻𝑒) =\n\n3𝑘𝐵𝑇\n\n2𝑀⊙(2\n\n𝑋𝑀⊙\n\n𝑚𝑝+ 3\n\n𝑌𝑀⊙\n\n4𝑚𝑝)\n\n[1]\n\n[4]\n\nO 𝑀⊙ cancela, deixando 𝑢=\n\n3𝑘𝐵𝑇\n\n2𝑚𝑝(2𝑋+\n\n3\n\n4 𝑌)\n\n[1]\n\n[Desde que se tratasse de uma questão de “mostrar o processo”, não há crédito para a fórmula final, apenas o desenvolvimento]\n\nii.\n\nUtilizando o Teorema de Virial, e dado 𝐸𝐺≈𝐺𝑀⊙\n\n2 /𝑅⊙, estime a temperatura média do Sol.\n\nCombinando a integral para o lado esquerdo (LHS) e a expressão dada para EG com a forma não-integral do lado direito (RHS), nossa expressão para o Teorema de Virial se torna\n\n∫\n\n𝑢\n\n𝑀⊙\n\n0\n\n𝑑𝑚= −\n\n1\n\n2 𝐸𝐺\n\n∴∫\n\n3𝑘𝐵𝑇\n\n2𝑚𝑝(2𝑋+\n\n3\n\n4 𝑌)\n\n𝑀⊙\n\n0\n\n𝑑𝑚=\n\n𝐺𝑀⊙\n\n2\n\n2𝑅⊙\n\n[ignorar qualquer sinal de menos no RHS] [1]\n\nComparando com a forma que estamos buscando\n\n〈𝑇⊙〉=\n\n1\n\n𝑀⊙∫\n\n𝑇\n\n𝑀⊙\n\n0\n\n𝑑𝑚=\n\n𝐺𝑀⊙\n\n2𝑅⊙\n\n3𝑘𝐵\n\n2𝑚𝑝(2𝑋+3\n\n4𝑌) =\n\n𝐺𝑀⊙𝑚𝑝\n\n3𝑅⊙𝑘𝐵(2𝑋+3\n\n4𝑌)\n\n[1]\n\n= (6.67×10−11)(1.99×1030)(1.67×10−27) / (3×6.96×108×1.38×10−23)(2×0.70+3×0.30) = 4.73 × 106 K\n\n[1]\n\n[3]\n\nc. Considerando as equações avaliadas para τ, R, e q, podemos usar isso com a luminosidade medida do Sol para obter uma nova estimativa para a temperatura central.\n\ni.\n\nConsiderando a equação simplificada para q e assumindo que o núcleo possui uma massa de 0,35 M⊙,\n\nonde T e ρ são constantes, e que a luminosidade do Sol é igual à potência\n\nproduzida pelos processos de fusão da cadeia p-p que ocorrem em seu núcleo, estime a temperatura central. [Você é fornecido com u = 3pc/2ρc.]\n\nCombinando a expressão dada para u = 3𝑘𝐵𝑇 / (2𝑚𝑝(2𝑋+3/4𝑌)) com a de (i),\n\n𝑢=\n\n3𝑘𝐵𝑇\n\n2𝑚𝑝(2𝑋+\n\n3\n\n4 𝑌) =\n\n3𝑝𝑐\n\n2𝜌𝑐\n\n∴𝜌𝑐=\n\n𝑝𝑐𝑚𝑝\n\n𝑘𝐵𝑇(2𝑋+\n\n3\n\n4𝑌)\n\n[1]\n\nAssumindo que toda a potência de saída do Sol provém da reação no núcleo\n\n𝐿⊙= 𝑞× 0.35𝑀⊙\n\n[1]\n\nEquacionando a expressão dada para q com esta,\n\n0.251𝜌𝑐𝑋2𝑇6\n\n−2/3𝑒−33.80𝑇6\n\n−1/3 =\n\n𝐿⊙\n\n0.35𝑀⊙\n\n∴0.251\n\n𝑝𝑐𝑚𝑝\n\n𝑘𝐵𝑇(2𝑋+\n\n3\n\n4𝑌) 𝑋2𝑇6\n\n−2/3𝑒−33.80𝑇6\n\n−1/3 =\n\n𝐿⊙\n\n0.35𝑀⊙\n\n[1]\n\n∴𝑇6\n\n−5/3𝑒−33.80𝑇6\n\n−1/3 =\n\n106𝐿⊙𝑘𝐵(2𝑋+\n\n3\n\n4𝑌)\n\n0.251𝑋2𝑝𝑐𝑚𝑝(0.35𝑀⊙)\n\n[1]\n\n=\n\n106×3.85×1026×1.38×10−23(2×0.70+3\n\n4×0.30)\n\n0.251×0.702×1.96×1016×1.67×10−27×0.35×1.99×1030\n\n= 3.08 × 10−9\n\n[1]\n\nUtilizando um método iterativo apropriado com T6 = 4.73 como ponto de partida\n\n[1]\n\nIsto resulta em 𝑇6 = 9.80\n\n∴𝑇𝑐= 9.80 × 106 K\n\n[1]\n\n[7]\n\n[Aceitar qualquer método numérico válido para resolver a equação, embora vários alunos possam ter um “solve” button em seus calculadores ou plotar o gráfico e, portanto, não mostrar muito trabalho. Um valor avaliado para ρc não é útil aqui, pois obscureceria sua dependência de T, no entanto]\n\nCalcula-se então uma marca na próxima parte que pode ser atribuída aqui em vez disso.\n\nO valor real é 15,7 × 10⁶ K, portanto, nosso modelo subestimou em cerca de um terço – isso ocorre\n\nporque assumimos que a densidade e a temperatura são constantes dentro do núcleo,\n\nenquanto na prática esta é uma má aproximação, conforme mostrado nos gráficos abaixo. Interessantemente,\n\npoderíamos chegar mais perto do valor real usando nosso valor de 〈𝑇⊙〉 e escalando-o assumindo que\n\no plasma fora do núcleo é muito mais frio do que o interior, de modo que\n\n𝑇𝑐=\n\n𝑀⊙\n\n𝑀𝑐〈𝑇⊙〉=\n\n1\n\n0,35 × 4,73 × 106 = 13,5 × 106 K\n\nii.\n\nUsando esta nova temperatura central e considerando R e a densidade numérica central de prótons, np, estime a quantidade típica de tempo que um próton precisa esperar para sofrer fusão,\n\nfornecendo sua resposta em anos.\n\nAvalia-se a densidade central\n\n𝜌𝑐=\n\n𝑝𝑐𝑚𝑝\n\n𝑘𝐵𝑇(2𝑋+3\n\n4𝑌)\n\n=\n\n1,96×1016×1,67×10−27\n\n1,38×10−23×9,80×106×(2×0,70+3\n\n4×0,30) = 1,49 × 105 kg m−3\n\n[1]\n\n[Esta marca pode ser atribuída a partir do trabalho em parte c. (i) se não estiver explicitamente presente aqui. Como declaramos uma densidade constante no núcleo, aceitamos 𝜌𝑐=\n\n0,35 𝑀⊙\n\n4\n\n3𝜋(0,20 𝑅⊙)\n\n3 = 6,16 × 104 kg m−3]\n\nUsando a expressão avaliada para R com T6 = 9,80\n\n𝑅= 6,55 × 10−43𝑇6\n\n−2/3𝑒−33,80𝑇6\n\n−1/3 = 1,98 × 10−50 m3 s−1\n\n[1]\n\nA densidade numérica de prótons no centro do núcleo é\n\n𝑛𝑝=\n\n𝑋𝜌𝑐\n\n𝑚𝑝=\n\n0,70×1,49×105\n\n1,27×10−27\n\n= 6,24 × 1031 m−3\n\nSe 𝑛𝑝𝑅 é o número de prótons sofrendo fusão a cada segundo, o inverso deve\n\ndar o tempo esperado que um próton tem para sofrer fusão\n\n∴𝑡=\n\n1\n\n𝑛𝑝𝑅=\n\n1\n\n6.24×1031×1.98×10−50 = 8.10 × 1017 s = 2.57 × 1010 yrs [1]\n\n[4]\n\n[A resposta final deve ser em anos para a pontuação final. Observar se os alunos esquecem o fator X na expressão para np e, assim, perdem a 3ª marca, mas permitir ecf para a 4ª marca (obtem 1.80 × 1010 yrs). Usando a densidade de núcleo alternativa, obtém-se 6.21 × 1010 yrs]\n\n[O valor para R enfatiza o quão pouco fusão realmente está ocorrendo dentro de um metro cúbico do núcleo do Sol a cada segundo – é simplesmente o tamanho enorme do núcleo que produz pressão suficiente para equilibrar as forças gravitacionais. Nosso valor de ρc está muito próximo do real de 1.52 × 105 kg m-3, que é aproximadamente 80 vezes mais denso que o ouro! Usando a temperatura e a pressão centrais corretas, obtém-se uma vida útil da sequência principal um pouco abaixo de 1010 anos – a lentidão desta reação é a razão pela qual estrelas como o Sol permanecem na sequência principal por tanto tempo]\n\niii.\n\nSe 𝑞∝𝜏2𝑒−𝜏 e 𝜏∝𝑇−1/3, pode-se aproximar a uma dada temperatura como 𝑞∝𝑇𝛼,\n\nquantificando a sensibilidade da reação de fusão à temperatura. Ao considerar d(ln q)/d(ln\n\nT) dar uma expressão para α como uma função de τ e calcule-a na sua temperatura central.\n\nInserindo as constantes de proporcionalidade nas expressões para q e τ\n\n𝜏= 𝐴𝑇−1/3\n\ne\n\n𝑞= 𝐵𝜏2𝑒−𝜏\n\nDiferenciando ambos em relação a T (e utilizando a regra do produto para q)\n\nd𝜏\n\nd𝑇= −\n\n1\n\n3 𝐴𝑇−4/3 = −\n\n𝜏\n\n3𝑇\n\n[1]\n\nd𝑞\n\nd𝑇= 2𝐵𝜏𝑒−𝜏d𝜏\n\nd𝑇−𝐵𝜏2𝑒−𝜏d𝜏\n\nd𝑇\n\n[1]\n\nUtilizando o resultado padrão de que\n\nd\n\nd𝑥(ln 𝑥) =\n\n1\n\n𝑥 então\n\nd(ln 𝑞)\n\nd(ln𝑇) =\n\n𝑇\n\n𝑞\n\nd𝑞\n\nd𝑇=\n\n𝑇\n\n𝐵𝜏2𝑒−𝜏(2𝐵𝜏𝑒−𝜏) (−\n\n𝜏\n\n3𝑇) −\n\n𝑇\n\n𝐵𝜏2𝑒−𝜏(𝐵𝜏2𝑒−𝜏) (−\n\n𝜏\n\n3𝑇)\n\n[1]\n\n= −\n\n2\n\n3 +\n\n𝜏\n\n3 =\n\n𝜏−2\n\n3\n\n[must be simplified]\n\n[1]\n\n[4]\n\n[Esta é apenas uma rota – permita qualquer método válido para chegar aqui, embora a expressão final\n\ndeve ser como uma função de τ e não uma função de T (indicando que a pergunta foi lida incorretamente)]\n\nAo comparar com a expressão avaliada para q e colocando no valor calculado de Tc\n\n𝜏= 33.80 𝑇6\n\n−1/3 = 33.80 × 9.80−1/3 = 15.8\n\n[1]\n\n∴𝛼=\n\n15.79−2\n\n3\n\n= 4.60\n\n[1]\n\n[2]\n\n[Para a temperatura central de carbono, a ≈4, mostrando a dependência razoável da temperatura\n\nda reação – esta é a razão pela qual muito pouco fusão ocorre fora do núcleo]\n\niv.\n\nO ciclo carbono-nitrogênio-oxigênio (CNO) é um caminho alternativo que se torna importante em temperaturas mais altas, onde elementos mais pesados catalisam o processo de transformar hidrogênio em hélio. Nesse caso, o passo limitante é entre o nitrogênio-14 e o hidrogênio-1. Compare a dependência de temperatura do ciclo CNO com a cadeia p-p na temperatura central do Sol.\n\nPara a reação entre nitrogênio-14 e hidrogênio-1:\n\n𝜇𝑟=\n\n𝐴𝑖𝐴𝑗\n\n𝐴𝑖+𝐴𝑗=\n\n14×1\n\n14+1 =\n\n14\n\n15\n\n$$\\tau = 42.59 [Z_i^2 Z_j^2 \\mu_r T^{-1}]^{1/3}$$\n\n$$\\tau = 42.59 [72 \\times 12 \\times \\frac{14}{15} \\times 9.80^{-1}]^{1/3}$$\n\n$$= 71.2 [1]$$\n\n∴𝛼=\n\n71.2−2\n\n3\n\n= 23.06\n\n[1]\n\n[3]\n\nEsta é uma dependência de temperatura muito mais acentuada do que a cadeia p-p.\n\n[1]\n\n[1]\n\n[Este valor de α é o motivo pelo qual o ciclo CNO domina em temperaturas mais elevadas, mas é quase irrelevante no Sol. Em temperaturas ainda mais altas, o processo triple-alfa (uma forma de fundir núcleos de hélio em carbono) domina com uma dependência de temperatura ainda mais acentuada de 𝛼≈41 – à medida que você usa a nucleossíntese para se mover ao longo do sistema periódico, o valor de α tende a aumentar. Esta é a razão pela qual as regiões de diferentes nucleossínteses ocorrem em cascas bem definidas na estrela após deixar a sequência principal.]\n\n![](/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q02_sol_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q02_sol_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q02_sol_fig3.png)\n\n![](/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q02_sol_fig4.png)",
       "ferramentas": [
-        "Astronomia de Posição & Tempo"
+        "Astrofísica Estelar"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -170,29 +86,38 @@
           "peso": 30
         }
       ],
-      "semGabarito": true
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q02_en_fig1.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q02_en_fig2.png",
+          "legenda": ""
+        }
+      ]
     },
     {
-      "id": "BAAO-2022-BAAO2022-Q06-3",
+      "id": "BAAO-2022-BAAO_202-Q03",
       "disciplina": "Astronomia",
       "fonte": "BAAO",
       "ano": 2022,
-      "macroArea": "Astronomia de Posição & Tempo",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
-      "enunciado": "How long after the Big Bang does this correspond to? Give your answer in years.",
+      "enunciado": "O Telescópio Espacial James Webb (JWST) é um telescópio de próxima geração incrivelmente excitante que foi lançado com sucesso em 25 de dezembro de 2021. Sua espelho tem aproximadamente 6,5 m de diâmetro, muito maior que o espelho de 2,4 m do Telescópio Espacial Hubble (HST), e, portanto, possui resolução e sensibilidade muito maiores. Enquanto o HST emulou em grande parte no visível, o JWST realizará a maior parte do seu trabalho no infravermelho próximo (NIR) e no infravermelho médio (MIR), respectivamente. Isso permitirá que ele capture luz fortemente redshiftada, como a dos primeiros grupos de estrelas nas primeiras galáxias.\n\nFigura 5: Esquerda: Um modelo em escala do JWST ao lado de alguns dos cientistas e engenheiros envolvidos em seu desenvolvimento no Centro de Voo Espacial da Goddard. Crédito: NASA / Centro de Voo Espacial da Goddard / Pat Izzo.\n\nDireita: A posição do ponto lagrangiano secundário, L2, em relação à Terra. Crédito: ESA.\n\na. O telescópio passará sua missão esperada de 10 a 20 anos em uma órbita halo no ponto lagrangiano secundário, L2 (veja a Figura 5). Este é um dos cinco pontos especiais no sistema Sol-Terra onde as forças gravitacionais dos dois corpos fornecem a força centrípeta necessária para que um objeto de massa (pequena) ali tenha um período orbital idêntico ao da Terra. No ponto L2, isso significa que ele orbita mais rapidamente do que se esperaria para um objeto naquela distância do Sol.\n\n(i) Considerando 1 ano como 365,25 dias e 1 au como 1,496 × 10¹¹ m, utilizando métodos numéricos, demonstre que a distância entre a Terra e L2 é ∼1,5 × 10⁶ km. Apresente sua resposta com 4 casas decimais.\n\n(ii) Em vez de ir diretamente para L2, a JWST está em uma órbita que a levará a uma distância de 200.000 km de L2, onde realizará uma queima final dos foguetes para inserir a nave na órbita halo ao redor de L2. Assumindo que está em uma órbita elíptica simples, ignorando a influência do Sol, e com uma perigeo a uma altitude de 2100 km acima da superfície da Terra, determine o tempo que a JWST levará para atingir a fase de inserção orbital em L2 de sua missão. Apresente sua resposta em dias.\n\nA resolução de um telescópio é definida pela quantidade de luz difratada que os feixes experimentam ao entrar no sistema, e está relacionada ao diâmetro do telescópio, D, e ao comprimento de onda observado, λ. A resolução de um CCD é definida pelo tamanho dos pixels.\n\nTrês dos instrumentos de imagem da JWST são listados abaixo com algumas propriedades:\n\nInstrumento\n\nFaixa de comprimento de onda (µm)\n\nEscala de placa do CCD (arcsegundos / pixel)\n\nNIRCam (onda curta)\n\n0,6 – 2,3\n\n0,031\n\nNIRCam (onda longa)\n\n2,4 – 5,0\n\n0,065\n\nMIRI\n\n5,6 – 25,5\n\n0,11\n\nUm arcsegundo é uma medida de ângulo onde 1◦ = 3600 arcsegundos.\n\nA variação familiar na intensidade em uma tela, Islit, devido à difração através de uma fenda infinita e única, é dada como\n\nIslit = I0\n\n\u0012sin(x) / x\n\n$$x = \\pi D\\theta$$\n\nλ\n\n,\n\ne onde I0 é a intensidade inicial. Para uma abertura circular, a fórmula é ligeiramente diferente e é dada como\n\n$$I_{circ} = I_0 \\left(\\frac{2J_1(x)}{x}\\right)^2$$\n\nAqui, J1(x) é a função de Bessel do primeiro tipo e é calculada como:\n\n$$J_n(x) = \\sum_{r=0}^{\\infty} \\frac{(-1)^r r!(n+r)!}{x^{2n+2r}} x^{n+2r}$$\n\ne assim,  $J_1(x) = x^2 \\left(1 - x^2\\right)^{1/2} \\left(1 + \\frac{x^4}{192} + \\dots\\right)$\n\nOs interceptos do eixo x e a forma dos máximos são bastante diferentes, conforme mostrado na Figura 6. A posição do primeiro mínimo de Islit é em xmin = π, o que significa que θmin,slit = λ/D, enquanto que para Icirc é em xmin = 3.8317..., o que implica θmin,circ ≈ 1.22λ/D. Esta é uma forma de definir a resolução angular mínima, embora, dado que o fluxo diminui tão drasticamente para longe do máximo central, seja mais conveniente usar o ângulo correspondente à largura do máximo em metade (FWHM).\n\nFigura 6: Esquerda: As funções Islit (roxa) e Icirc (azul - o máximo central mais amplo), normalizadas de modo que I0 = 1. Pode-se observar que as formas e os interceptos do eixo x são diferentes.\n\nDireita: Como xmin e o FWHM são definidos. Aqui é mostrado para Icirc.\n\nb. Para atingir uma amostragem adequada, uma imagem será considerada limitada pela difração quando tiver ≥2 pixels por θFWHM. O diâmetro do espelho primário do JWST é de 6,5 m, no entanto, como é composto por hexágonos e hexagonal, não é imediato calcular a resolução angular.\n\nDiâmetro equivalente do espelho circular no olho. Para uma boa aproximação, pode ser tomado como 6,0 m.\n\n(i) Dado $\\theta$ FWHM = $\\alpha \\lambda$\n\nD, encontre $\\alpha$ para $I_{circ}$, fornecendo sua resposta com 3 casas decimais.\n\n(ii) Portanto, determine qual dos três instrumentos de imagem é limitado por difração para a maior fração de sua faixa de comprimento de onda.\n\nAlém de ter o maior espelho de qualquer telescópio espacial lançado, também é um dos mais sensíveis, com sua maior sensibilidade no filtro NIRCam F200W (centrado em um comprimento de onda de 1,989 µm), onde, após 104 segundos, pode detectar um fluxo de 9,1 nJy (1 Jy = 10⁻²⁶ W m⁻² Hz⁻¹) com uma razão sinal-ruído (S/N) de 10, correspondendo a um magnitude aparente de $m$ = 29,0.\n\nEsta sensibilidade extraordinária pode ser usada para captar a luz das primeiras galáxias no Universo.\n\nO fator de escala, *a*, parametriza a expansão do Universo desde o Big Bang, e está relacionado ao redshift, *z*, como\n\n$$a = (1 + z)^{-1} \\text{ onde } z \\equiv \\lambda_{obs} - \\lambda_{emit}$$\n\ncom $\\lambda_{emit}$ o comprimento de onda de repouso e $\\lambda_{obs}$ o comprimento de onda observado. A taxa atual de expansão do Universo é dada pela constante de Hubble, *H₀*, e esta está relacionada ao tempo de Hubble atual, *tH₀*, e à distância de Hubble atual, *DH₀*, como\n\n$$t_{H0} \\equiv H_{−1}^{0} \\text{ e } DH_{0} \\equiv c t_{H0}$$\n\nAqui, o subscrito 0 indica que os valores são medidos hoje. A constante de Hubble é mais apropriadamente\n\nO parâmetro de Hubble, também conhecido como função de tempo, e a evolução de H em função de z é dada por\n\nE(z) = H0\n\n≡\n\n\u0002\n\nΩ0,m(1 + z)3 + Ω0,Λ + Ω0,r(1 + z)4\u00031/2 ,\n\nonde Ω é o parâmetro de densidade normalizado, e os subscritos m, r e Λ indicam a contribuição para Ω de matéria, radiação e energia escura, respectivamente. A idade propriamente dita do Universo t(z) em redshift z é melhor avaliada em termos de a, conforme\n\nt = tH0\n\n∫0(1+z)−1\n\na\n\n(Ω0,ma + Ω0,Λa4 + Ω0,r)1/2 da .\n\nSe Ω0,r = 0 e Ω0,m + Ω0,Λ = 1 (correspondendo a um Universo plano, conforme conhecido), então, através da integral padrão\n\nR\n\n(b2 +x2)−1/2 dx = ln(x+\n\n√\n\nb2 + x2)+C, esta integral pode ser avaliada analiticamente\n\npara dar\n\nt = tH0\n\n2\n\n3Ω1/2\n\n0,Λ\n\nln\n\n\"\u0012 Ω0,Λ\n\nΩ0,m\n\n\u00131/2\n\n(1 + z)−3/2 +\n\n\u0012\n\nΩ0,Λ\n\nΩ0,m(1 + z)3 + 1\n\n\u00131/2#\n\n.\n\nFinalmente, a distância de luminosidade, DL(z), correspondente à distância que um objeto aparenta estar, devido à sua luminosidade intrínseca medida (i.e. f ≡L/4πD2\n\nL), é dada por\n\nDL = (1 + zi)DH0\n\n∫zi0\n\n1\n\nE(z) dz = (1 + zi)DH0\n\n∫1ai\n\n1\n\n(Ω0,ma + Ω0,Λa4 + Ω0,r)1/2 da\n\nonde zi é o redshift de interesse e ai é o fator de escala equivalente. Mesmo no caso do Universo plano com Ω0,r = 0, esta integral não pode ser resolvida analiticamente e deve ser avaliada numericamente.\n\nc. Modelos computacionais sugerem que as primeiras galáxias se formaram em torno de z ∼10 −20. Uma das melhores formas\n\nPara identificar galáxias de alta redshift, é preciso tentar detectar a emissão da linha de emissão do Límia Alpha (Lyα) a λemit = 121,6 nm, uma vez que é uma linha relativamente brilhante. Algumas das galáxias mais brilhantes dessa era inicial de formação de galáxias teriam uma magnitude absoluta de M ∼−20. Nesta questão, é fornecido que Ω0,m = 0,3, Ω0,Λ = 0,7, Ω0,r = 0 e H0 = 70 km s−1 Mpc−1.\n\n(i) Calcule o redshift em que a linha Lyα é detectada no centro do filtro F200W.\n\n(ii) Quanto tempo após o Big Bang isso corresponde? Apresente sua resposta em anos.\n\n(iii) Calcule a distância de luminosidade para a galáxia e, consequentemente, sua magnitude aparente. Assuma que todo o fluxo emitido é capturado pelo telescópio.\n\n(iv) Se o fluxo mínimo detectável diminui proporcionalmente a t1/2 exp, onde texp é o tempo de exposição, estime o tempo de exposição mínimo necessário para o JWST imergir esta galáxia com uma razão sinal-ruído (SNR) de 10. Apresente sua resposta em horas.",
       "dicas": [
-        "Revise os conceitos de Astronomia de Posição & Tempo.",
-        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+        "Revise os fundamentos de Galáxias & Cosmologia.",
+        "Verifique cuidadosamente todas as unidades e aproximações solicitadas."
       ],
-      "resolucao": "Resolução a revisar.",
+      "resolucao": "Q3 – Telescópio James Webb Espacial\n\n[35 pontos]\n\na. O telescópio passará sua missão esperada de 10 a 20 anos em uma órbita halo no ponto de Lagrange L2 (ver Figura 5). Este é um dos cinco pontos especiais no sistema Sol-Terra onde as forças gravitacionais dos dois corpos fornecem a força centrípeta necessária para que um objeto de massa (pequena) ali tenha um período orbital idêntico ao da Terra. No ponto L2, isso significa que ele orbita mais rapidamente do que você esperaria para um objeto naquela distância do Sol.\n\ni.  Considerando 1 ano como 365,25 dias e 1 AU como 1,496 × 1011 m, usando métodos numéricos, determine que a distância entre a Terra e L2 é ~ 1,5 × 106 km. Apresente sua resposta com 4 SF.\n\nNo ponto L2, as forças gravitacionais do Sol e da Terra equilibram a força centrípeta: 𝐹𝐺,⊙+ 𝐹𝐺,𝐸= 𝐹𝑐𝑒𝑛𝑡𝑟𝑖𝑝𝑒𝑡𝑎𝑙\n\nDefinindo 𝑥 como a distância entre a Terra e L2 e 𝑚 como a massa do probe:\n\n$$\\frac{GM_{\\odot}x^2}{(1 \\text{ AU} + x)^2} + \\frac{GM_{\\text{E}}m}{(1 \\text{ AU} + x)^2} = m \\frac{v^2}{r}$$\n\n$$\\frac{4\\pi^2}{(1 \\text{ year})^2} = 0$$\n\n$$\\frac{GM_{\\odot}x^2}{(1 \\text{ AU} + x)^2} + \\frac{GM_{\\text{E}}m}{(1 \\text{ AU} + x)^2} = \\frac{m(1 \\text{ AU} + x)^2}{4\\pi^2}$$\n\nUsando qualquer método numérico de busca de raízes com 𝑥0 = 1,5 × 109 m\n\n𝑥= 1,502 × 109 m\n\n(aproximadamente 1,5 × 106 km, como esperado)\n\n1.19141 × 10<sup>26</sup>x + 8.91176 × 10<sup>36</sup> = 0. Para a 4ª marca, o método de Newton-Raphson funciona bem com a forma expandida, embora, como o valor inicial está tão próximo da raiz, métodos de bisseção de intervalo ou busca decimal são muito mais rápidos e não exigem a forma expandida – esta é a abordagem recomendada para este tipo de problema. Como a raiz necessária é a única raiz não complexa do polinômio de quinto grau, mesmo métodos que convergem lentamente chegarão lá. A resposta final deve ser de 4 casas decimais para a última marca.\n\n[Vários outros satélites foram enviados para L2, como as sondas WMAP e Planck, que examinaram o micro-ondas cósmico. L2 está cerca de 4 vezes mais distante que a Lua e está aproximadamente um milhão de quilômetros de distância (o que traz contexto para a frase comum!).]\n\nii.\n\nO JWST está em uma órbita que o levará a uma distância de 200 000 km de L2, onde então realizará um grande impulso nos foguetes para inseri-lo na órbita halo ao redor de L2. Assumindo que está em uma órbita elíptica simples de transferência, ignorando a influência do Sol, e tendo uma perigeu a uma altitude de 2100 km acima da superfície da Terra, quanto tempo levará para o JWST chegar à fase de inserção orbital em L2 de sua missão? Forneça sua resposta em dias.\n\nEncontrando o semi-eixo maior da órbita elíptica\n\n𝑎=\n\n1\n\n2 (𝑟𝑝𝑒𝑟𝑖𝑔𝑒𝑒+ 𝑟𝑎𝑝𝑜𝑔𝑒𝑒)\n\n=\n\n1\n\n2 ((2100 + 6370) × 10<sup>3</sup> + (1.502 −0.2) × 10<sup>9</sup>) = 6.55 × 10<sup>8</sup> m [1]\n\nUsando a Lei Terceira de Kepler\n\n𝑇2 =\n\n4𝜋2\n\n𝐺𝑀𝐸𝑎3\n\n∴𝑇= √\n\n4𝜋2\n\n6.67×10−11×5.97×1024 (6.55 × 108)3\n\n= 5.28 × 106 s\n\n[permitir ecf com seu a]\n\n[1]\n\nQueremos apenas metade do período para obter o tempo para ir do apogeu ao perigeu\n\n1\n\n2 𝑇= 2.64 × 106 s = 30.6 dias [deve estar em dias para a marca final]\n\n[1]\n\n[3]\n\n[A questão pretendia que a sonda estivesse 200 000 km distante de L2, no entanto é ambíguo\n\nda formulação, portanto aceite se o aluno tratar de 200 000 km além de L2 (obtendo\n\n𝑎 = 8.55 × 108 m, 𝑇 = 7.88 × 106 s e assim um tempo final da missão de 45.6 dias )]\n\n[O tempo esperado para chegar a L2 era de cerca de um mês, então nossa aproximação de transferência elíptica não fez tão mal – a forma orbital real é muito mais complexa. Devido ao tempo\n\nlevado para chegar lá, seria impossível para qualquer missão tripulada ser lançada para corrigir quaisquer\n\nfalhas com o telescópio (como necessário para o Hubble Space Telescope)]\n\nb. Para atingir uma amostragem adequada, uma imagem será considerada limitada por difração quando tiver ≥ 2 pixels\n\npor θFWHM. O diâmetro do espelho primário do JWST é de 6,5 m, no entanto como é composto por hexágonos e hexagonal em forma, não é direto para calcular o diâmetro de espelho circular equivalente. Para uma boa aproximação, pode ser considerado 6,0 m.\n\ni.\n\nDado θFWHM = αλ/D, encontre α para Icirc, dando sua resposta com 3 s.f.\n\nSubstituindo na expansão dada de 𝐽1(𝑥)\n\n𝐼𝑐𝑖𝑟𝑐= 𝐼0 (\n\n2J1(x)\n\nx\n\n)\n\n2\n\n= I0 (1 −\n\nx2\n\n8 +\n\nx4\n\n192)\n\n2\n\n[1]\n\nAt FWHM, I<sub>circ</sub>= 1/2 I0\n\n∴ 1/2 = (1 −\n\nx2\n\n8 +\n\nx4\n\n192)\n\n2\n\n∴ 1/192 x<sup>4</sup> − 1/8 x<sup>2</sup> + (1 − 1/√2) = 0\n\n[1]\n\nQualquer método razoável para resolver esta equação quíntica\n\n[1]\n\n[A abordagem esperada é usar a substituição y = x<sup>2</sup> e resolver a equação quadrática resultante, que fornece y = 21.37 ou y = 2.632]\n\nx = ±4.623\n\nou\n\nx = ±1.622\n\n[Não penalizar se estiver faltando ±]\n\n[1]\n\nConsiderando apenas as raízes positivas da quíntica, e dado que 1/2 α = x/π, então α = 2.943 ou α = 1.033\n\n[1]\n\nDa Figura 6, é claro que θ<sub>FWHM</sub> < θ<sub>min</sub>, portanto α < 1.22, portanto α = 1.03\n\n[1]\n\n[7]\n\n[Assumindo α = x/π, apenas perderá a 6ª marca – permita ecf na escolha correta da raiz para a 7ª marca. Deve ser 3 SF para a marca final. Expandindo o parêntese na segunda linha e indo apenas até o termo x<sup>4</sup> leva a α = 1.07 – esta abordagem só perderá a segunda marca e terá ecf para o restante]\n\nii.\n\nDetermine qual dos três instrumentos de imagem é limitado por difração para a maior fração de seu intervalo de comprimento de onda.\n\nNa onda crítica, θ<sub>FWHM</sub> = 2 × platoforma (em rad)\n\n$$\\theta <sub>FWHM</sub> = 1.03 \\lambda / D$$\n\n$$∴ \\lambda = D\\theta <sub>FWHM</sub> / 1.03$$\n\n∴ λ<sub>cr</sub> = 2D × platoforma / 1.03\n\nPara cada instrumento\n\n$$\\lambda <sub>cr</sub>,NIRCam-SW = 2 × 6.0 × (0.031 × \\pi / 3600 × 180) / 1.03$$\n\n$$= 1.75 \\mu m$$\n\n[1]\n\n$$\\lambda <sub>cr</sub>,NIRCam-LW = 3.66 \\mu m$$\n\n[1]\n\n$$\\lambda <sub>cr</sub>,MIR = 6.20 \\mu m$$\n\n[1]\n\nAs imagens serão limitadas pela difração quando 𝜃FWH𝑀≥2 × escala de placa ∴𝜆≥𝜆crít\n\n[1]\n\nFaixa de comprimento de onda limitada pela difração para cada instrumento\n\nNIRCam-SW\n\n1,75 −2,3 μm\n\n(33% da faixa)\n\nNIRCam-LW\n\n3,66 −5,0 μm\n\n(51% da faixa)\n\nMIRI\n\n6,20 −25,5 μm\n\n(97% da faixa) ∴MIRI\n\n[1]\n\n[6]\n\n[Uma afirmação de MIRI sem funcionamento recebe apenas a nota final. A primeira nota é para alguma compreensão de como usar a escala de placa dada (seja como uma declaração ou em uma fórmula). A porcentagem de cada faixa não é necessária para a nota final. Sem ecf na nota final se a 5ª nota não for alcançada (por exemplo, o aluno olha incorretamente para 𝜆≤𝜆crít). Total ecf em seu valor de α]\n\n[É por isso que a JWST não é considerada totalmente a sucessora direta do Telescópio Espacial Hubble (HST), pois, nas regiões laranja/vermelhas do visível que ela pode imitar, não será limitada pela difração (ao contrário do Telescópio Espacial Hubble, que foi limitado pela difração ao longo da maior parte da faixa visível) – sua especialização é muito mais no infravermelho]\n\nc. Modelos computacionais sugerem que as primeiras galáxias se formaram em torno de 𝑧 ~ 10 – 20. Uma das melhores maneiras de procurar por galáxias de alta-redshift é tentar detectar a emissão da linha de emissão do hidrogênio alfa (Lyα) a λemit = 121,6 nm, pois é uma linha relativamente brilhante. Algumas das galáxias mais brilhantes daquela era inicial incluem\n\nA formação da galáxia teria uma magnitude absoluta de ℳ∼20. Nesta questão, é fornecido que\n\n$$\\Omega 0,m = 0.3, \\Omega 0,Λ= 0.7, \\Omega 0,r = 0 and H0 = 70 km s-1 Mpc-1.$$\n\ni.\n\nCalcule o redshift em que a linha de Lyα é detectada no centro do filtro F200W.\n\nDado que Lyα = 121,6 nm e o filtro F200W está centrado em 1,989 μm\n\n𝑧=\n\n𝜆𝑜𝑏𝑠−𝜆𝑒𝑚𝑖𝑡\n\n𝜆𝑒𝑚𝑖𝑡\n\n=\n\n1989−121.6\n\n121.6\n\n= 15,4\n\n[1]\n\n[1]\n\nii.\n\nQuanto tempo depois do Big Bang isso corresponde? Dê sua resposta em anos.\n\nCalculando o tempo de Hubble (após converter as unidades de 𝐻0)\n\n[Aceitar folha de fórmula 𝐻0]\n\n𝑡𝐻0 =\n\n1\n\n𝐻0 =\n\n3.09×1016×106\n\n70×103\n\n= 4,41 × 1017 s (= 1,40 × 1010 anos)\n\n[1]\n\nSubstituindo os valores de 𝑧, 𝑡𝐻0, Ω0,𝑚= 0,3 e Ω0,Λ = 0,7 na fórmula dada\n\n𝑡= 𝑡𝐻0\n\n2\n\n3Ω0,Λ\n\n1/2 ln [(\n\nΩ0,Λ\n\nΩ0,𝑚)\n\n1/2\n\n(1 + 𝑧)−3/2 + (\n\nΩ0,Λ\n\nΩ0,𝑚(1+𝑧)3 + 1)\n\n1/2\n\n]\n\n= 1,40 × 1010 ×\n\n2\n\n3×√0,7 ln [(\n\n0,7\n\n0,3)\n\n1/2\n\n(1 + 15,4)−3/2 + (\n\n0,7\n\n0,3(1+15,4)3 + 1)\n\n1/2\n\n] [1]\n\n= 2,58 × 108 anos [deve ser em anos]\n\n[1]\n\n[3]\n\n[Isso mostra que o JWST está investigando um período na história do Universo quando ele é inferior a 2% de sua idade atual!]\n\niii.\n\nCalcule a distância de luminosidade para a galáxia e, consequentemente, sua magnitude aparente. Assuma que todo o fluxo emitido é captado pelo telescópio.\n\nCalculando a distância de Hubble\n\n𝐷𝐻0 = 𝑐𝑡𝐻0\n\n= 3,00 × 108 × 4,41 × 1017 = 1,32 × 1026 m (= 4286 Mpc)\n\nEncontrando o fator de escala correspondente a 𝑧= 15.4\n\n𝑎= (1 + 𝑧)−1 = (1 + 15.4)−1 = 0.0611\n\n[1]\n\nIsso significa que a integral a ser calculada é\n\n∫\n\n(0.3𝑎+ 0.7𝑎4)−1/2\n\n1\n\n0.0611\n\nd𝑎\n\n[1]\n\n[Esta marca também poderia ser concedida pela substituição correta na integral com 𝑧]\n\nQualquer método razoável para integrar numericamente esta expressão\n\n[1]\n\nIntegral = 2.40225 …\n\n[1]\n\n[A regra do trapézio com 10 passos dá 2.34, a regra de Simpson com 10 passos dá 2.41, a maioria das funções embutidas em calculadoras dará 2.40 – em geral, aceite 2.40 ± 0.06]\n\nPortanto, a distância de luminosidade é\n\n𝐷𝐿= (1 + 𝑧𝑖)𝐷𝐻0 × Integral\n\n= (1 + 15.4) × 4.286 × 2.402 = 168 Gpc [Aceitar ±5 Gpc]\n\n[1]\n\nConsequentemente, a magnitude aparente é\n\n𝓂−ℳ= 5 log (\n\n𝐷𝐿\n\n10)\n\n∴𝓂= 5 log (\n\n𝐷𝐿\n\n10) + ℳ\n\n= 5 log (\n\n168×109\n\n10\n\n) −20 = 31.1\n\n[1]\n\n[1]\n\n[Isto é tão fraco quanto qualquer objeto detectado pelo HST no Campo Profundo Extremo (XDF). Na prática, o filtro só captura parte do espectro emitido e, portanto, precisamos levar em conta a largura da linha Lyα devido ao redshift e uma inclinação espectral assumida para converter entre o fluxo detectado e emitido – este é um cálculo muito mais complexo. Supernovas do fim das primeiras estrelas teriam uma magnitude aparente semelhante, portanto, o JWST será capaz de investigar a física das primeiras populações estelares também]\n\nConsiderando que o fluxo mínimo detectável diminui proporcionalmente a 𝑡𝑒𝑥𝑝<sup>1/2</sup>, onde 𝑡𝑒𝑥𝑝 é o tempo de exposição, estime o tempo de exposição mínimo necessário para o JWST imajar esta galáxia com uma razão sinal-ruído (S/N) de 10. Apresente a resposta em horas.\n\nCalculando a razão entre o fluxo da galáxia e o limite dado após 104 s:\n\n𝑏𝑙𝑖𝑚\n\n𝑏𝑔𝑎𝑙= 10−0.4(𝓂𝑙𝑖𝑚−𝓂𝑔𝑎𝑙) = 10−0.4(29.0−31.1) = 7.12\n\n[1]\n\nSabemos que 𝑏∝𝑡𝑒𝑥𝑝<sup>−1/2</sup>, portanto:\n\n𝑏𝑙𝑖𝑚\n\n𝑏𝑔𝑎𝑙= (\n\n104\n\n𝑡𝑒𝑥𝑝)\n\n−1/2\n\n∴𝑡𝑒𝑥𝑝= 104 × (\n\n𝑏𝑙𝑖𝑚\n\n𝑏𝑔𝑎𝑙)\n\n2\n\n[1]\n\n= 104 × 7.122 = 5.07 × 10<sup>5</sup> s = 141 hrs [1]\n\n[3]\n\n[O primeiro ponto também pode ser dado pelo cálculo de 𝑏𝑔𝑎𝑙= 1.28 nJy.  É necessário apresentar a resposta em horas para a pontuação final.]\n\n[Em prática, S/N = 5 (como usado pelo HST XDF) seria suficiente para a maioria dos propósitos de descoberta, o que corresponderia a cerca da metade do tempo. O JWST foi projetado para ser mais sensível a 2 μm, onde também possui a melhor resolução angular da faixa de difração de qualquer uma de suas câmeras – isso deve proporcionar uma oportunidade incrível de explorar o Universo de alta distância redacional em escalas de tempo razoáveis.]",
       "ferramentas": [
-        "Astronomia de Posição & Tempo"
+        "Galáxias & Cosmologia"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -210,87 +135,41 @@
           "peso": 30
         }
       ],
-      "semGabarito": true
-    },
-    {
-      "id": "BAAO-2022-BAAO2022-Q06-4",
-      "disciplina": "Astronomia",
-      "fonte": "BAAO",
-      "ano": 2022,
-      "macroArea": "Astronomia de Posição & Tempo",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "Calculate the luminosity distance to the galaxy and hence its apparent magnitude. Assume all emitted flux is picked up by the telescope.",
-      "dicas": [
-        "Revise os conceitos de Astronomia de Posição & Tempo.",
-        "Organize os dados fornecidos e verifique as unidades antes de calcular."
-      ],
-      "resolucao": "Resolução a revisar.",
-      "ferramentas": [
-        "Astronomia de Posição & Tempo"
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
+      "imagens": [
         {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q03_en_fig1.png",
+          "legenda": ""
         },
         {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q03_en_fig2.png",
+          "legenda": ""
         },
         {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q03_en_fig3.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q03_en_fig4.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q03_en_fig5.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q03_en_fig6.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q03_en_fig7.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q03_en_fig8.png",
+          "legenda": ""
         }
-      ],
-      "semGabarito": true
-    },
-    {
-      "id": "BAAO-2022-BAAO2022-Q06-5",
-      "disciplina": "Astronomia",
-      "fonte": "BAAO",
-      "ano": 2022,
-      "macroArea": "Astronomia de Posição & Tempo",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "If the minimum flux detectable decreases proportionally to $t_{exp}^{1/2}$ where texp is the length of exposure, estimate the minimum exposure time necessary for JWST to image this galaxy with S/N = 10. Give your answer in hours.",
-      "dicas": [
-        "Revise os conceitos de Astronomia de Posição & Tempo.",
-        "Organize os dados fornecidos e verifique as unidades antes de calcular."
-      ],
-      "resolucao": "Resolução a revisar.",
-      "ferramentas": [
-        "Astronomia de Posição & Tempo"
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "semGabarito": true
+      ]
     }
   ]
 }

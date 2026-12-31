@@ -1,322 +1,24 @@
 {
   "questoes": [
     {
-      "id": "BAAO-2021-BAAO2021-B01-Q06",
-      "disciplina": "Astronomia",
-      "fonte": "BAAO",
-      "ano": 2021,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m2-cap01",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_b01_q06_fig1.png",
-          "legenda": "Figura 1 (Página 3)"
-        },
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_b01_q06_fig2.png",
-          "legenda": "Figura 2 (Página 8)"
-        },
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_b01_q06_fig3.png",
-          "legenda": "Figura 3 (Página 9)"
-        }
-      ],
-      "enunciado": "6.67×10−11×1.99×1030 × (0.387 × 1.50 × 1011)3\n\n= 7.63 × 106 s = 88.28 days\n\n**(a)** Calcule quantas vezes maior é o torque tidal quando Mercúrio está no periélio do que quando está no afélio, dado a excentricidade da órbita é 0.206.\n\n**(b)** Supondo que o torque tidal no periélio seja o fator dominante para definir a taxa de rotação de Mercúrio, preveja o período rotacional de Mercúrio se ele estivesse comportando-se como se fosse tidalmente preso ao passar pelo periélio. Compare isso com o valor medido e comente sobre a validade da suposição.\n\n**(c)** Figura 3 mostra a orientação do eixo de momento de inércia mínimo (o eixo em que atua o torque tidal) se a razão fosse 1:1. Redesenhe este diagrama mas para a razão encontrada na parte b(ii). Assuma que a orientação inicial no periélio seja a mesma nos dois casos (então apenas as cinco posições restantes são necessárias, separadas igualmente no tempo) e que o planeta tanto orbite quanto gire em sentido anti-horário.",
-      "dicas": [
-        "Use um referencial girando com Júpiter para calcular o período sinódico.",
-        "O torque tidal depende de $r^{-6}$, então a razão no periélio em relação ao afélio é $(\\frac{1-e}{1+e})^{-6}$."
-      ],
-      "resolucao": "Podemos agora calcular a razão $\\frac{T_{orb}}{T_{rot}} = \\frac{88.28}{58.617} = 1.506 \\approx 1.5$ [aceita ECF com $T_{rot}$ = 60 dias]\n\nPortanto, a razão é 3:2",
-      "ferramentas": [
-        "Vis-viva equation",
-        "Tidal torque formula"
-      ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
-    },
-    {
-      "id": "BAAO-2021-BAAO2021-B02-Q06",
-      "disciplina": "Astronomia",
-      "fonte": "BAAO",
-      "ano": 2021,
-      "macroArea": "Mecânica Celeste",
-      "moduloId": "m2",
-      "capituloId": "m1-cap03",
-      "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "6.67×10−11×1.99×1030 (0.7478 × 1.50 × 1011)3\n\n= 1.0244 × 107 s = 118.567 days\n\nSo we need 15th June – 118.567 days\n\n118.567 days = 15 in June + 31 in May + 30 in April + 31 in March + 11.567 in Feb\n\nso will be 29 – 11.567 = 17.433 ∴17th Feb [allow 18th Feb]",
-      "dicas": [
-        "Use a calendar to count the days from 15th June backwards.",
-        "Allow for rounding errors in the day calculation."
-      ],
-      "resolucao": "The time taken for the probe to reach perihelion is calculated using Kepler's third law: $T^2 = \\frac{4\\pi^2}{GM}a^3$.\n\nGiven:\n\n- Gravitational constant $G = 6.67 \\times 10^{-11}$ m$^3$ kg$^{-1}$ s$^{-2}$\n\n- Mass of the Sun $M_{\\odot} = 1.99 \\times 10^{30}$ kg\n\n- Semi-major axis $a = 0.7478$ AU (where 1 AU = $1.50 \\times 10^{11}$ m)\n\nFirst, convert the semi-major axis to meters: $a = 0.7478 \\times 1.50 \\times 10^{11} = 1.1217 \\times 10^{11}$ m.\n\nThen apply Kepler's third law:\n\n$T^2 = \\frac{4\\pi^2}{6.67 \\times 10^{-11} \\times 1.99 \\times 10^{30}} (1.1217 \\times 10^{11})^3$\n\nSolving for $T$ gives $T = 1.0244 \\times 10^7$ s, which is approximately 118.567 days.\n\nStarting from June 15th and subtracting 118.567 days:\n\n- June: 15 days\n\n- May: 31 days\n\n- April: 30 days\n\n- March: 31 days\n\n- February: $118.567 - (15 + 31 + 30 + 31) = 11.567$ days\n\nThis means the launch date is February 29th minus 11.567 days, which equals approximately February 17th.\n\nNote: The problem allows for rounding errors (e.g., 18th February).\n\n![Figura 1 (Página 13)](/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_b02_q06_fig1.png)\n\n![Figura 2 (Página 13)](/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_b02_q06_fig2.png)",
-      "ferramentas": [
-        "Kepler's third law",
-        "Calendar calculations"
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
-    },
-    {
-      "id": "BAAO-2021-BAAO2021-Q03-1",
-      "disciplina": "Astronomia",
-      "fonte": "BAAO",
-      "ano": 2021,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m2-cap01",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "Jupiter tem um período de 4332,589 dias e Saturno tem um período de 10759,22 dias (onde 1 dia = 24 horas). Observação: cuidado com os erros de arredondamento em suas calculações.\n\ni. Calcule o tempo entre conjunções grandes vistas do centro do Sistema Solar (isso será igual ao período sinódico médio). Dê sua resposta em anos (onde 1 ano = 365,25 dias). [Dica: considere um referencial de movimento que gire com a mesma velocidade que Júpiter].\n\nii. Use sua resposta para prever a data (arredondada para o dia) da próxima conjunção grande.\n\niii. Alguns astrônomos sugeriram que a 'Estrela do Natal' vista pelos magos na sua caminhada até o nascimento de Jesus foi, na verdade, uma conjunção grande. Use seu período sinódico médio para encontrar a data da conjunção grande no primeiro década antes de Cristo e dê sua resposta arredondada para o mês.",
-      "dicas": [
-        "Revise os conceitos de Sistema Solar.",
-        "Organize os dados fornecidos e verifique as unidades antes de calcular."
-      ],
-      "resolucao": "Resolução a revisar.",
-      "ferramentas": [
-        "Sistema Solar"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
-      "semGabarito": true
-    },
-    {
-      "id": "BAAO-2021-BAAO2021-Q03-2",
-      "disciplina": "Astronomia",
-      "fonte": "BAAO",
-      "ano": 2021,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m2-cap01",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "Ao ajustar empíricamente uma função senoidal (que é assumida ser a mesma para cada trilha, com apenas uma diferença de fase fixa entre elas) e assumindo que todas as conjunções estão separadas pelo período sinódico médio, podemos dar estimativas aproximadas das distâncias de qualquer conjunção grande.\n\nObservação: cuidado com os erros de arredondamento em suas calculações.\n\ni. Ao ler o gráfico, dê uma equação para a Trilha A no formato $\\theta = |D \\sin(\\frac{2\\pi t}{\\lambda} + \\phi_A)|$, onde $t$ é a data decimalizada em anos e $D$, $\\lambda$ e $-\\frac{\\pi}{2} < \\phi_A \\leq \\frac{\\pi}{2}$ são valores que precisam ser determinados.\n\nii. Sem ter que ler nada mais no gráfico, escreva as equações para as Trilhas B e C, considerando as mesmas restrições sobre $\\phi_B$ e $\\phi_C$.",
-      "dicas": [
-        "Revise os conceitos de Sistema Solar.",
-        "Organize os dados fornecidos e verifique as unidades antes de calcular."
-      ],
-      "resolucao": "Resolução a revisar.",
-      "ferramentas": [
-        "Sistema Solar"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
-      "semGabarito": true
-    },
-    {
-      "id": "BAAO-2021-BAAO2021-Q04",
-      "disciplina": "Astronomia",
-      "fonte": "BAAO",
-      "ano": 2021,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m2-cap01",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_baao2021_q04_fig1.png",
-          "legenda": "Figura 1 (Página 8)"
-        }
-      ],
-      "enunciado": "iii. Indique em qual trilha está localizado o grande encontro das estrelas do 'Cristo da Manhã' e utilize a equação relevante para prever sua separação angular. Como isso se compara com o grande encontro de 2020?\n\nQueremos 102 ciclos antes do grande encontro de 2020, e 102 é divisível por 3\n\n∴ Trilha A\n\n[1]\n\n[1]\n\n∴𝜃= |1.20 $\\sin(\\frac{2\\pi t}{2500} + 1.12$)|\n\n       = |1.20 $\\sin(\\frac{2\\pi \\times -4.63}{2500} + 1.12$)| = 1.07°\n\n[1]\n\n[1]\n\nIsso está muito mais distante do que o grande encontro de 2020.\n\n[1]\n\n[1]\n\n[Nota: outras trilhas coincidencialmente dão valores semelhantes para θ; caso a trilha esteja errada, não será concedido pontos]\n\n[Dado que essa separação é mais de 10 vezes maior do que o grande encontro de 2020 (a separação real foi quase idêntica ao modelo), isso adiciona evidências para sugerir que esse grande encontro não teria sido tão espetacular no céu (e certamente não próximo o suficiente para parecer uma única estrela), portanto, essa particular grande conjunção provavelmente não é a explicação do 'Cristo da Manhã']\n\niv. Quando será o próximo grande encontro com separação angular pelo menos igual à de 2020 (ou seja, 𝜃≤0.102°)? Indique seu ano e o valor de 𝜃.\n\nEm vez de usar força bruta para encontrá-lo, o gráfico sugere um bom candidato: o próximo ponto após 2020 na Trilha A\n\n∴𝑡= 2020.975 + (3 × 19.86) = 2080.55\n\n∴ano = 2080\n\n[1]\n\n[1]\n\n∴𝜃= |1.20 $\\sin(\\frac{2\\pi \\times 2080.55}{2500} + 1.12$)| = 0.078° (boa estimativa)\n\n[1]\n\n[1]\n\n[Usando intuição aqui economizou muito tempo. A data real é 15 de março de 2080, e a separação real será quase idêntica ao grande encontro de 2020]\n\nv. Similarmente, quando foi o último grande encontro com separação angular pelo menos igual à de 2020? Indique seu ano e o valor de 𝜃.\n\nNovamente, para evitar força bruta, o gráfico sugere se há algo adequado ao redor do último intercepto x da Trilha B\n\n0 = 1.20 $\\sin(\\frac{2\\pi t}{2500} -0.98$) ∴𝑡$= \\frac{2500 \\times 0.98}{2\\pi} = 388$\n\nEsses se repetem a cada metade de λ, então o último foi 388 $+ \\frac{2500}{2} = 1638$\n\n[1]\n\nAnalisando quantos intervalos de trilha precisamos voltar,\n\n$n= \\frac{(2020.975+19.86)-1638}{3\\times 19.86} = 6.76$ ∴ tentemos 7 intervalos antes do ano 2040\n\n[1]\n\n∴𝑡= (2020.975 + 19.86) - $(7 \\times 3 \\times 19.86$) = 1623.80\n\n∴ano = 1623\n\n[1]\n\n[3]\n\n∴𝜃= |1.20 $\\sin(\\frac{2\\pi \\times (2020.975+19.86)}{2500} -0.98$)| = 0.043° (boa estimativa) [1]\n\n[1]\n\n[Outro exemplo de intuição economizando muito tempo. Adicionamos o 19.86 ao 2020.975 para mover da Trilha A para a Trilha B. O real foi em 16 de julho de 1623 (o modelo prevê 19 de outubro) e teve separação angular de 0.086°. Alguns encontros mais próximos acontecem, incluindo transições (onde o disco de Júpiter sobrepõe-se com o disco de Saturno), os próximos são em 7541 e 8674; ocultações (onde Júpiter bloqueia completamente Saturno) ocorrem em 7541, 13340 e 13738. (Nota: 7541 vê parte de uma sequência chamada 'três conjunções', onde a movimentação retrógrada significa que Júpiter e Saturno se encontram três vezes em um curto período. A transição ocorre em fevereiro e a ocultação em junho)]\n\nvi. Utilizando suas equações, calcule a probabilidade de que um grande encontro tenha 𝜃≤0.102°.\n\nPrecisamos saber por quantos anos em cada ciclo o gráfico tem valores abaixo de 0.102° e comparar isso com o comprimento do ciclo para obter a probabilidade geral\n\nUsando a notação do diagrama acima,\n\nprobabilidade $= \\frac{x}{\\lambda/4}$\n\n[1]\n\nPodemos ignorar informações de fase, pois não afetam o tamanho de 𝑥, apenas as coordenadas dos pontos de início e fim, portanto podemos simplificar a expressão para 𝜃 para encontrar 𝑥\n\n0.102 = 1.20 $\\sin(\\frac{2\\pi x}{2500}$) ∴𝑥$= \\frac{2500}{2\\pi} \\times$$$$\\sin^{-1}(\\frac{0.102}{1.20})$$= 33.86 anos$[1] ∴probabilidade$$= \\frac{33.86}{2500/4}$$= 0.0542 = 5,42% [1] [3] [Aceite como decimal ou porcentagem. Nota: λ cancela na expressão para probabilidade, portanto depende apenas do valor de D, dando probabilidade$$= \\frac{\\sin^{-1}(0.102/D)}{\\pi/2}$$; essa abordagem ganha todos os pontos e dá valores entre 5,00% e 5,91% no intervalo permitido para D. Permita qualquer outro método sensato que dê resultados dentro desse intervalo]$$$\n\n[O valor real (tomado do número de conjunções satisfazendo essa condição em 16000 anos) é 5,34% (38 casos em 711), mostrando como bem o modelo se comporta. Os órbitas dos planetas mudam ligeiramente ao longo do tempo devido a interações gravitacionais, portanto estender esse padrão indefinidamente para o futuro ou passado é improvável de dar resultados precisos]",
-      "dicas": [
-        "O problema envolve calcular probabilidades e prever grandes conjunções entre Júpiter e Saturno com base em um modelo matemático dado.",
-        "O modelo utiliza funções seno com parâmetros específicos para descrever a separação angular (θ) dos planetas ao longo do tempo."
-      ],
-      "resolucao": "Resolução a revisar.",
-      "ferramentas": [
-        "Sistema Solar"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
-      "semGabarito": true
-    },
-    {
-      "id": "BAAO-2021-BAAO2021-Q06-1",
-      "disciplina": "Astronomia",
-      "fonte": "BAAO",
-      "ano": 2021,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "Encontre os valores de D e E, dadas como frações em sua forma mais simples, e calcule um novo valor para a distância percorrida pelo probe (também com 4 algarismos significativos). Compare isso com a aproximação da parte anterior e comente seu resultado.\n\nUtilizando a fórmula de expansão binomial dada,\n\n$$I = \\int_{0}^{\\pi/2} (1 - e^2 \\sin^2 t)^{1/2} dt$$\n\n= \\int_{0}^{$\\pi/2$} [1 $+ \\frac{1}{2}$(−$e^2 \\sin^2 t) + \\frac{1}{2}$(−$\\frac{1}{2}$)^2 (−$e^2 \\sin^2 t$)^2 + \\cdots] dt\n\n= \\int_{0}^{$\\pi/2$} [1 $- \\frac{1}{2} e^2 \\sin^2 t - \\frac{1}{8} e^4 \\sin^4 t$]\\,dt",
-      "dicas": [
-        "Use a identidade trigonométrica $\\sin^2 x = \\frac{1}{2} - \\frac{1}{2}\\cos 2x$ para simplificar as integrais.",
-        "Aproximação de Ramanujan é conhecida por ser muito precisa para essa equação."
-      ],
-      "resolucao": "Para resolver a integral, utilizamos a expansão binomial até o termo quadrático em $e^2$. Primeiro, calculamos as integrais das funções trigonométricas usando identidades padrões:\n\n1. Para $\\int_{0}^{\\pi/2} \\sin^2 t dt = \\frac{\\pi}{4}$,\n\n2. Para $\\int_{0}^{\\pi/2} \\sin^4 t dt = \\frac{3\\pi}{16}$.\n\nSubstituindo esses valores na expressão original, obtemos:\n\n$$C = 4aI = 4a\\left(\\frac{\\pi}{2} - \\frac{1}{2}e^2 \\cdot \\frac{\\pi}{4} - \\frac{1}{8}e^4 \\cdot \\frac{3\\pi}{16}\\right) = 2\\pi a \\left[1 - \\frac{1}{4}e^2 - \\frac{3}{64}e^4\\right].$$\n\nPortanto, os valores são $D = \\frac{1}{4}$ e $E = \\frac{3}{64}$.",
-      "ferramentas": [
-        "Sistema Solar"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
-    },
-    {
-      "id": "BAAO-2021-BAAO2021-Q06-2",
-      "disciplina": "Astronomia",
-      "fonte": "BAAO",
-      "ano": 2021,
-      "macroArea": "Radiação & Fotometria",
-      "moduloId": "m3",
-      "capituloId": "m3-cap01",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "A densidade de energia do radiação de corpo negro, $u$, e a densidade de partículas, $n$, em temperatura $T$ são dadas. i. O valor médio da energia por fóton é dado como $\\bar{E} = \\frac{u}{n} = \\varepsilon k_B T$. Encontre o valor numérico de $\\varepsilon$.",
-      "dicas": [
-        "Use a substituição $x = \\frac{h\\nu}{k_B T}$ para simplificar a integral.",
-        "O valor de $\\varepsilon$ é uma constante que não depende da temperatura."
-      ],
-      "resolucao": "Para encontrar o valor médio da energia por fóton, utilizamos a relação dada:\n\n$$\\bar{E} = \\frac{u}{n} = \\varepsilon k_B T.$$\n\nSubstituindo $u$ e $n$, obtemos:\n\n$$\\varepsilon = \\frac{\\pi^4}{30 \\zeta(3)} = 2.701,$$\n\nde onde o valor numérico é aproximadamente $2.701$.",
-      "ferramentas": [
-        "Sistema Solar"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
-    },
-    {
-      "id": "BAAO-2021-BAAO2021-Q06-3",
+      "id": "BAAO-2021-BAAO_202-Q01",
       "disciplina": "Astronomia",
       "fonte": "BAAO",
       "ano": 2021,
       "macroArea": "Astrofísica Estelar",
       "moduloId": "m5",
       "capituloId": "m5-cap01",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
-      "enunciado": "Assumindo que o plasma de íons Fe esteja em equilíbrio térmico com os fótons, e que a energia média dos fótons seja igual à energia de ionização do FeX (que é 22540 kJ mol^-1), calcule a temperatura do plasma. Dê sua resposta com 4 algarismos significativos.",
+      "enunciado": "Q1. Período de Rotação de Mercúrio com o Telescópio Aricebo\n\nEm novembro de 2020, o Telescópio Aricebo, localizado no National Astronomy and Ionosphere Centre (NAIC) em Porto Rico, foi desativado devido a preocupações com segurança após danos extensivos causados por tempestades. Inaugurado em novembro de 1963, este telescópio encerrou uma contribuição ilustre à astronomia de rádio, onde, com um diâmetro de 304,8 m (1000 ft), era o maior telescópio de rádio do mundo até 2016. Suas descobertas importantes abrangem a detecção dos primeiros exoplanetas ao redor de um pulsar, bursts de rádio de alta frequência, bem como um papel fundamental na busca por inteligência extraterrestre (SETI), no entanto, nesta questão exploraremos sua primeira revelação importante: que Mercúrio não estava bloqueado gravitacionalmente.\n\nFigura 1: Esquerda: O telescópio Aricebo antes dos danos. Crédito: NAIC.\n\nDireita: Ao transmitir um pulso de um telescópio de rádio, a difração impede que o feixe permaneça perfeitamente paralelo e, portanto, a largura do feixe aumenta em 2θ. Crédito: OpenStax, College Physics.\n\nMercúrio já havia sido estudado com telescópios ópticos e infravermelhos, no entanto, a vantagem de um telescópio de rádio era que era possível enviar pulsos e receber suas reflexões.\n\nEssa técnica de radar-ranging já havia sido utilizada com Vênus para medir a distância até ela e, portanto, fornecer os dados necessários para uma medição definitiva da unidade astronômica em metros.\n\nO eco de radar de Mercúrio é muito mais difícil de detectar devido à distância extra percorrida e à sua menor área de seção transversal (seu raio é de 2440 km). Em abril de 1965, Pettengill e Dyce enviaram uma série de 500 µs pulsos a 430 MHz com uma potência transmitida de 2,0 MW em direção a Mercúrio enquanto este se encontrava em seu ponto mais próximo da Terra. Em circunstâncias ideais, o feixe permaneceria paralelo, no entanto, a difração amplia o feixe, conforme mostrado na figura 1 à direita.\n\na. Calcule a potência de cada eco recebido pelo telescópio Aricebo e, consequentemente, determine o número total de fótons em cada eco, dado que o eco foi detectado 579,3 s após ser transmitido e que a superfície de Mercúrio reflete apenas 6,5% dos fótons radioativos incidentes. Assuma θ = 0,16◦ e que os fótons refletidos de Mercúrio são espalhados aleatoriamente dentro de apenas a hemisfério que enfrenta a Terra. A relação sinal-ruído desse eco era alta o suficiente para que a expansão Doppler do sinal recebido fosse detectada de forma confiável, permitindo a determinação da taxa de rotação de Mercúrio. Em agosto de 1965, os mesmos cientistas enviaram pulsos de 100 µs e amostraram o eco em escalas de tempo curtas à medida que ele retornava. O eco mais forte (recebido primeiro) veio do ponto do planeta mais próximo da Terra (chamado de ponto sub-radar), com ecos posteriores vindo de outras partes da superfície em um anel de raio crescente (veja a figura 2).\n\nFótons provenientes do lado em aproximação seriam azul-deslocados para uma frequência mais alta, enquanto aqueles provenientes do lado em recuo seriam vermelho-deslocados para uma frequência mais baixa.  Dessa forma, medindo o deslocamento Doppler e o atraso temporal, é possível mapear a velocidade de rotação em função da longitude aparente e, consequentemente, calcular a taxa de rotação aparente (além da direção de rotação e das coordenadas do polo).\n\nFigura 2: Esquerda: Snapshots das reflexões de um pulso de 100 µs. A intensidade do eco diminui à medida que se move para atrasos posteriores (representado pelo fator de escala no canto superior direito de cada snapshot) e, portanto, é necessário utilizar um anel em vez de detecções do horizonte. As pequenas setas indicam o deslocamento Doppler da frequência associado à interseção do anel com a equador aparente para cada atraso. O eixo horizontal está em ciclos por segundo (e, portanto, 1 c/s = 1 Hz). Crédito: Dyce, Pettengill e Shapiro (1967).\n\nTopo direito: Os princípios-chave da técnica de atraso-deslocamento Doppler, visualizando uma seção transversal do planeta. No centro exato está o ponto sub-radar (o ponto na superfície do planeta mais próximo da Terra). À medida que se afasta do ponto sub-radar, a luz precisa percorrer uma distância maior antes de ser refletida, e, portanto, o eco dessas regiões...\n\nAs informações chegam mais tarde. O ponto mais brilhante de qualquer annulus é onde ele intercepta o equador aparente (devido à maior área de reflexão), e, portanto, em cada um dos snapshots, as extremas desvios Doppler são amplificadas em relação ao centro. Crédito: Shapiro (1967).\n\nNa parte inferior direita: O mesmo que os snapshots, mas desta vez somado nos primeiros 500 µs de reflexões. Aqui, a diferença entre as frequências extremas esquerda e direita detectada de forma confiável é de ∼5 Hz, mas quando corrigido pela velocidade relativa da Terra e de Mercúrio, torna-se o valor dado na parte c. Crédito: Pettengill, Dyce e Campbell (1967).\n\nO deslocamento Doppler com a luz é dado por\n\n$$\\Delta f = \\frac{v}{c}$$\n\nonde $$\\Delta f$$ é o deslocamento na frequência, $$v$$ é a velocidade da linha de visão do objeto emissor e $$c$$ é a velocidade da luz.\n\nb. Ao calcular a média de uma série de pulsos de agosto de 1965, após corrigir pela velocidade relativa da Terra e de Mercúrio e pela taxa de rotação da Terra durante as observações, a diferença entre as frequências de fótons das extremidades esquerda e direita de um annulus recebido 500 µs após o eco inicial foi $$\\Delta f_{total} = 4.27 \\text{ Hz}$$.\n\n(i) Dado que o pulso foi Doppler deslocado duas vezes (uma vez quando refletido, outra vez quando recebido de volta em Aricebo), mostre que o período de rotação de Mercúrio é de ∼60 dias. Assuma\n\nAs regras estabelecem que o eixo de rotação é normal ao plano de observação. [1 dia = 24 horas]\n\n(ii) Mercúrio possui semi-eixo maior de 0,387 au. Arredondando se necessário, expresse a razão\n\nperíodo orbital : período de rotação em uma forma inteira simples (os inteiros devem ser < 10).\n\nDesde as primeiras cartas da superfície de Mercúrio por Schiaparelli no final da década de 1880, muitos na comunidade científica acreditavam que Mercúrio seria tidalmente bloqueado e, portanto, sempre apresentaria o mesmo hemisfério\n\nao Sol. A razão pela qual eles esperavam que o período de rotação fosse o mesmo que seu período orbital (ou seja, uma\n\nrazão de 1:1), semelhante à da Lua, é devido à sua proximidade com o Sol e aos torques de maré que causam essa\n\nsincronia, que são proporcionais a r−6, onde r é a distância do corpo massivo. Dado que é o planeta mais próximo do Sol, ele recebe, de longe, os maiores torques, portanto, a descoberta de que ele estava em uma razão diferente foi uma surpresa completa para muitos dos cientistas da época.\n\nc. A excentricidade da órbita do planeta tornou-se o principal suspeito de por que sua razão real seria estável ao longo de longos períodos.\n\n(i) Calcule quantas vezes maior é o torque de maré quando Mercúrio está em periélio do que quando está em afélio, dado que a excentricidade da órbita é 0,206.\n\n(ii) Assumindo que o torque de maré em periélio é o fator dominante no estabelecimento da rotação de Mercúrio\n\nDetermine a taxa, preveja o período de rotação de Mercúrio se este se comportasse como se estivesse tidalmente bloqueado durante a passagem por periélio. Compare este valor com o valor medido e comente sobre a validade da suposição.\n\n(iii) A Figura 3 mostra a orientação do eixo de menor momento de inércia de Mercúrio (o eixo sobre o qual o torque tidal atua) se a razão tivesse sido 1:1. Redesenhe este diagrama, mas para a razão encontrada na parte b (ii). Assuma que a orientação inicial no periélio seja a mesma em ambos os casos (portanto, apenas as outras cinco posições são necessárias, separadas igualmente no tempo) e que o planeta orbita e se rotaciona em sentido anti-horário. [Nota: a orientação quando retorna ao periélio pode não ser a mesma que a inicial.]\n\nFigura 3: A orientação do eixo de menor momento de inércia de Mercúrio (o eixo sobre o qual o torque tidal atua) exibida em seis pontos de sua órbita (equidistantes no tempo) se a razão tivesse sido 1:1. Crédito: Colombo e Shapiro (1966).",
       "dicas": [
-        "Converta a energia de ionização para energia por fóton.",
-        "Use $T = \\frac{\\bar{E}}{\\varepsilon k_B}$ para encontrar a temperatura."
+        "Revise os fundamentos de Astrofísica Estelar.",
+        "Verifique cuidadosamente todas as unidades e aproximações solicitadas."
       ],
-      "resolucao": "Primeiro, convertamos a energia de ionização do FeX em energia por fóton:\n\n$$\\bar{E} = \\frac{22540 \\times 10^3}{6.02 \\times 10^{23}} = 3.744 \\times 10^{-17}\\,J.$$\n\nEm seguida, utilize a relação $T = \\frac{\\bar{E}}{\\varepsilon k_B}$ com $\\varepsilon = 2.701$ e $k_B = 1.38 \\times 10^{-23}\\,J/K$, obtendo:\n\n$$T = \\frac{3.744 \\times 10^{-17}}{2.701 \\times 1.38 \\times 10^{-23}} = 1.004 \\times 10^6\\,K.$$\n\nPortanto, a temperatura do plasma é $1.004 \\times 10^6$ K.",
+      "resolucao": "Q1 – Mercúrio: Período de Rotação com Aricebo\n\n[25 pontos]\n\na. Calcule a potência de cada eco recebido pelo telescópio Aricebo e, consequentemente, determine o número total de fótons em cada eco, dado que o eco foi detectado 579,3 s após ser transmitido e que a superfície de Mercúrio reflete apenas 6,5% dos fótons de rádio incidentes. Assuma θ = 0,16° e que os fótons refletidos de Mercúrio são espalhados aleatoriamente dentro apenas da hemisfério que enfrenta a Terra. Podemos usar o tempo de viagem da luz para obter a distância para Mercúrio:\n\n$$d_{Mer} = c \\times \\frac{t_{Mer}}{2} = 3.00 \\times 10^8 \\times \\frac{579.3}{2} = 8.69 \\times 10^{10} \\text{ m}$$\n\n[1]\n\nDesta distância, podemos determinar o raio do feixe:\n\n$$r_{feixe} = d_{Mer} \\tan \\theta = 8.69 \\times 10^{10} \\times \\tan 0.16^\\circ = 2.43 \\times 10^8 \\text{ m}$$\n\n[1]\n\n[Aceita-se $r_{feixe} = d_{Mer} \\tan \\theta + R_{Aricebo}$ embora o efeito de $R_{Aricebo}$ seja desprezível devido à grande distância de Mercúrio. Também aceita-se a aproximação do pequeno ângulo se θ for corretamente convertido em radianos]\n\nConsequentemente, a intensidade do feixe em Mercúrio é:\n\n$$b_{Mer} = \\frac{P}{\\pi r_{feixe}^2} = \\frac{2.0 \\times 10^6}{\\pi (2.43 \\times 10^8}^2} = 1.08 \\times 10^{-11} \\text{ W m}^{-2$$\n\n[1]\n\nIsto significa que a potência refletida total é:\n\n$$P_{ref} = b_{Mer} \\times \\pi R_{Mer}^2 \\times 0.065 = 1.08 \\times 10^{-11} \\times \\pi (2440 \\times 10^3)^2 \\times 0.065 = 13.1 \\text{ W}$$\n\n[1]\n\nTratando-o como uma fonte pontual que irradia apenas no hemisfério que enfrenta a Terra:\n\n$$b_{Terra} = \\frac{P_{ref}}{2\\pi d_{Mer}^2} = \\frac{13.1}{2\\pi (8.69 \\times 10^{10})^2} = 2.77 \\times 10^{-22} \\text{ W m}^{-2}$$\n\n[1]\n\nConsequentemente, a potência recebida pelo Aricebo é:\n\n$$P_{recebida} = b_{Terra} \\times \\pi R_{Aricebo}^2$$\n\n$$= 2.77 × 10⁻^2^2 × 𝜋($$\n\n304.8\n\n2 )\n\n2\n\n$$= 2.02 × 10⁻^1^7 W$$\n\n[1]\n\n[6]\n\nConvertendo para o número de fótons:\n\n$$𝐸𝑝ℎ𝑜𝑡= ℎ𝑓= 6.63 × 10⁻^3^4 × 430 × 10^6 = 2.85 × 10⁻^2^5 J$$\n\n[1]\n\n𝑛=\n\n𝐸𝑡𝑜𝑡\n\n𝐸𝑝ℎ𝑜𝑡=\n\nPotência recebida pelo pulso\n\n𝐸𝑝ℎ𝑜𝑡\n\n=\n\n2.02×10⁻¹⁷×500×10⁻⁶\n\n2.85×10⁻²⁵\n\n= 35500 fótons\n\n[1]\n\n[2]\n\n[Esta queda de potência de 10²³ é a razão pela qual é necessário um transmissor tão potente e uma antena parabólica tão grande para captar o eco, e, portanto, por que foi uma medição tão difícil de realizar na época]\n\nb.  Averejando ao longo de uma série de pulsos de agosto de 1965, após corrigir pelo movimento relativo da Terra e de Mercúrio, e pela taxa de rotação da Terra durante as observações, a diferença entre as frequências dos fótons das extremidades esquerda e direita de um anel recebido 500 μs após o eco inicial foi Δftotal = 4.27 Hz.\n\ni.\n\nDado que o pulso foi Doppler deslocado duas vezes (uma vez quando refletido e outra vez quando recebido de volta em Aricebo), mostrar que o período de rotação de Mercúrio é ≈ 60 dias. Assumir que o eixo de rotação é normal ao plano de observação. [1 dia = 24 horas]\n\nDiagrama útil da situação\n\n[1]\n\nCalculando x a partir da diferença de caminho entre um feixe que reflete de um ponto sub-radar e a borda do anel:\n\n𝑥= 𝑐×\n\n1\n\n2 𝑡= 3.00 × 10⁸ ×\n\n1\n\n$$2 × 500 × 10⁻^6 = 7.50 × 10^4 m$$\n\n[1]\n\nPodemos agora calcular α,\n\ncos 𝛼=\n\n𝑅−𝑥\n\n𝑅=\n\n2440−75\n\n2440\n\n= 0.969 ∴𝛼= 14.2°\n\n[1]\n\nUsando a equação do efeito Doppler dada, com Δ𝑓 reduzido em duas vezes (uma vez para as duas viagens, outra para comparar do ponto sub-radar à borda em vez da borda para o ponto central),\n\n𝑣𝑜𝑏𝑠=\n\n1\n\n4Δ𝑓𝑡𝑜𝑡𝑎𝑙\n\n𝑓\n\n𝑐=\n\n1\n\n4×4.27\n\n430×106 × 3.00 × 108 = 0.745 m s−1\n\n[1]\n\nConsiderando a geometria da situação para obter a velocidade tangencial (rotacional),\n\n𝑣𝑟𝑜𝑡=\n\n𝑣𝑜𝑏𝑠\n\nsin𝛼=\n\n0.745\n\nsin14.2° = 3.027 m s−1\n\n[1]\n\n∴𝑇𝑟𝑜𝑡=\n\n2𝜋𝑅𝑀𝑒𝑟𝑐\n\n𝑣𝑟𝑜𝑡\n\n=\n\n2𝜋×2440×103\n\n3.027\n\n= 5.06 × 106 𝑠= 58.6 dias\n\n[1]\n\n[6]\n\n[Alunos que usam 𝑣𝑟𝑜𝑡=\n\nΔ𝑓𝑡𝑜𝑡𝑎𝑙\n\n𝑓\n\n𝑐= 2.98 𝑚 𝑠−1 para obter 𝑇𝑟𝑜𝑡= 59.56 dias obtêm apenas a pontuação final para ecf em seu 𝑣𝑟𝑜𝑡 (ou seja, 1 de 6). 𝑇𝑟𝑜𝑡 pode ser fornecido em segundos ou dias, mas se em segundos, uma comparação com 60 dias deve ser feita]\n\n[Somos sortudos que o eixo de rotação de Mercúrio é quase perfeitamente normal ao plano de observação, portanto, este é quase idêntico ao período de rotação real]\n\nii.\n\nMercúrio tem um semi-eixo maior de 0,387 UA. Arredondando se necessário, expresse a razão período orbital : período de rotação em uma forma inteira simples (os inteiros devem ser < 10).\n\nA partir da terceira lei de Kepler,\n\n𝑇𝑜𝑟𝑏= √\n\n4𝜋2𝑎3\n\n𝐺𝑀⊙= √\n\n4𝜋2\n\n6.67×10−11×1.99×1030 × (0.387 × 1.50 × 1011)3\n\n[1]\n\n= 7.63 × 106 s = 88.28 dias\n\n[1]\n\nPodemos agora calcular a razão\n\n∴razão =\n\n𝑇𝑜𝑟𝑏\n\n𝑇𝑟𝑜𝑡=\n\n88.2836\n\n58.617 = 1.506 ≈1.5 [permitir ecf com 𝑇𝑟𝑜𝑡 = 60 dias] [0.5]\n\n∴3: 2\n\n[0.5]\n\n[3]\n\nc. A excentricidade da órbita do planeta tornou-se o principal suspeito para explicar a estabilidade de sua razão real ao longo de longos períodos.\n\ni.\n\nCalcule quantas vezes o torque das marés é maior quando Mercúrio está em periélio do que quando está em afélio, dado que a excentricidade da órbita é 0,206.\n\nDado 𝑟𝑝𝑒𝑟𝑖= 𝑎(1 −𝑒) e 𝑟𝑎𝑝ℎ= 𝑎(1 + 𝑒) e 𝜏∝𝑟−6\n\n∴\n\n𝜏𝑝𝑒𝑟𝑖\n\n𝜏𝑎𝑝ℎ= (\n\n𝑟𝑝𝑒𝑟𝑖\n\n𝑟𝑎𝑝ℎ)\n\n−6\n\n= (\n\n1−𝑒\n\n1+𝑒)\n\n−6\n\n= (\n\n1−0,206\n\n1+0,206)\n\n−6\n\n= 12,3\n\n[1]\n\n[1]\n\nii.\n\nSupondo que o torque das marés em periélio é o fator dominante no estabelecimento da taxa de rotação de Mercúrio, preveja o período de rotação de Mercúrio se este se comportasse como se estivesse tidicamente travado ao passar por periélio. Compare este valor com o valor medido e comente sobre a validade da suposição.\n\nCalculando primeiro a distância do periélio\n\n𝑟𝑝𝑒𝑟𝑖= 𝑎(1 −𝑒)\n\n= (0,387 × 1,50 × 1011)(1 −0,206) = 4,61 × 1010 m\n\n[1]\n\n[Dar esta marca se eles já tiverem calculado rperi em c) i) em vez disso]\n\nUsando a equação de Vis-Viva dada no início do artigo,\n\n𝑣𝑝𝑒𝑟𝑖= √𝐺𝑀⊙(\n\n2\n\n𝑟𝑝𝑒𝑟𝑖−\n\n1\n\n𝑎)\n\n= √6,67 × 10−11 × 1,99 × 1030 (\n\n2\n\n4,61×1010 −\n\n1\n\n0,387×1,50×1011)\n\n= 5,89 × 104 m s−1\n\n[1]\n\nCalculando a velocidade angular orbital,\n\n𝜔𝑜𝑟𝑏=\n\n𝑣𝑝𝑒𝑟𝑖\n\n𝑟𝑝𝑒𝑟𝑖=\n\n5,89×104\n\n4,61×1010 = 1,28 × 10−6 rad s−1\n\n[1]\n\nSe 𝜔𝑜𝑟𝑏= 𝜔𝑟𝑜𝑡 [o que dá 𝑣𝑟𝑜𝑡= 3,12 m s−1]\n\n∴𝑇𝑟𝑜𝑡=\n\n2𝜋\n\n𝜔𝑟𝑜𝑡=\n\n2𝜋\n\n1,28×10−6 = 4,91 × 106 s = 56,9 dias\n\n[1]\n\nEsta é similar ao valor medido de Trot, portanto, a suposição é válida.\n\niii.\n\nA Figura 3 mostra a orientação do eixo de menor momento de inércia de Mercúrio (o eixo sobre o qual o torque tidal atua) se a razão tivesse sido 1:1. Redesenhe este diagrama para a razão encontrada na parte b (ii). Assuma que a orientação em periélio é a mesma nos dois casos (portanto, apenas os outros cinco pontos são necessários, separados igualmente no tempo) e que o planeta orbita e gira em sentido anti-horário. [Nota: a orientação quando retorna ao periélio pode não ser a mesma que a inicial.]\n\nNovos eixos são linhas verticais e horizontais alternadas.\n\n[1]\n\n[1]\n\nAs extremidades de a e b estão corretamente rotuladas.\n\n[1]\n\n[1]\n\n[Isto significa que são necessários dois anos mercurianos antes que a orientação do periélio seja a mesma – como tal, um dia solar em Mercúrio dura dois anos!]\n\n![/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q01_sol_fig1.png](/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q01_sol_fig1.png)\n\n![/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q01_sol_fig2.png](/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q01_sol_fig2.png)",
       "ferramentas": [
-        "Sistema Solar"
+        "Astrofísica Estelar"
       ],
       "criteriosPontuacao": [
         {
@@ -335,25 +37,43 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q01_en_fig1.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q01_en_fig2.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q01_en_fig3.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q01_en_fig4.png",
+          "legenda": ""
+        }
+      ]
     },
     {
-      "id": "BAAO-2021-BAAO2021-Q06-4",
+      "id": "BAAO-2021-BAAO_202-Q02",
       "disciplina": "Astronomia",
       "fonte": "BAAO",
       "ano": 2021,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
-      "enunciado": "Determine o diâmetro angular teórico mínimo de um elemento resolvível por este sistema óptico. Dê sua resposta em arcseconds (\").",
+      "enunciado": "Qu 2. Grandes Conjunções e a Estrela de Belém\n\nEm 21 de dezembro de 2020, Júpiter e Saturno formaram um espetáculo verdadeiramente notável no céu sudoeste, logo após o pôr do sol no Reino Unido, separados por apenas 0,102◦. Isso é próximo o suficiente para que, quando visualizados através de um telescópio, ambos os planetas e suas luas pudessem ser vistos no mesmo campo de visão (veja Fig. 4).\n\nQuando dois planetas ocupam a mesma porção do céu, isso é conhecido como conjunção, e quando se trata de Júpiter e Saturno, é chamada de grande conjunção (chamada assim porque são as mais raras das conjunções planetárias visíveis a olho nu). A razão pela qual isso acontece é que a velocidade orbital de Júpiter é maior que a de Saturno, e, portanto, com o tempo, Júpiter alcança e ultrapassa Saturno (pelo menos como visto da Terra), com o momento da ultrapassagem correspondendo à conjunção. O processo de aproximação crescente dos dois planetas tem sido observado no céu ao longo do ano (veja Fig. 5).\n\nFigura 4: Esquerda: A visão dos planetas no dia anterior à sua aproximação mais próxima, conforme capturado pelo telescópio de 16” no Instituto de Astronomia, Cambridge. Crédito: Robin Catchpole.\n\nDireita: A visão de Arizona no dia da aproximação mais próxima, conforme vista com o Lowell Discovery Telescope. Crédito: Levine / Elbert / Bosh / Lowell Observatory.\n\na. Em condições de observação ideais, os dois planetas estão suficientemente distantes para que eles deveriam estar (quase)\n\nVisíveis a olho nu, contudo, para alguns observadores em condições imperfeitas, eles apareceriam como um único ponto brilhante, mais brilhante do que ambos os planetas individualmente.\n\n(i) Durante a conjunção, as magnitudes aparentes de Júpiter e Saturno foram mJ = −1,97 e mS = 0,63, respectivamente (ignorando o ofuscamento pela atmosfera). Qual seria a magnitude aparente dos dois planetas se eles aparecessem a um observador como um único ponto?\n\n[Dica: não é simplesmente −1,97 − 0,63 = −2,60.]\n\n(ii) Embora eles aparecessem próximos em ângulo, havia uma distância considerável entre os dois planetas. Na conjunção, Júpiter estava a 5,926 UA da Terra, enquanto Saturno estava a 10,827 UA (ver Fig. 5). Se eles estivessem realmente lado a lado no espaço, de forma que pudessem ser tratados como um único objeto, a que distância da Terra (em UA) eles precisariam estar para ter a mesma magnitude aparente que calculada na parte anterior? Para simplificar, assuma que ambos os planetas podem ser modelados como estrelas (com luminosidade muito baixa) de forma que a mudança no brilho seja apenas devido à mudança da distância da Terra (ou seja, ignore as complicações da mudança da distância do Sol afetando o número de fótons refletidos e a mudança da geometria afetando a fração iluminada da superfície do planeta).\n\nFigura 5: Esquerda: Demonstrando como Júpiter e Saturno têm se aproximado cada vez mais ao longo do tempo.\n\nVários meses. As separações são dadas em graus e arcminutos (1/60º de grau). Crédito: Pete Lawrence.\n\nÀ Direita: As posições da Terra, Júpiter e Saturno que foram responsáveis pela grande conjunção de 2020. O tempo preciso de alinhamento aparente é claramente sensível à posição da Terra em sua órbita. Crédito: timeanddate.com.\n\nO tempo entre as conjunções é conhecido como o período sinódico. Embora este período mude ligeiramente de conjunção para conjunção devido a diferentes linhas de perspectiva como vistas da Terra (veja Fig. 5), podemos determinar o período médio entre as grandes conjunções considerando que ambos os planetas viajam em órbitas circulares coplanares e ignorando a posição da Terra.\n\nb. Júpiter tem um período de 4332,589 dias e Saturno tem um período de 10 759,22 dias (onde 1 dia = 24 horas). Nota: tenha cuidado, pois seus cálculos serão muito sensíveis a erros de arredondamento.\n\n(i) Calcule o tempo entre as grandes conjunções, conforme visto do centro do Sistema Solar (este será igual ao período sinódico médio). Apresente sua resposta em anos (onde 1 ano = 365,25 dias). [Dica: considere um referencial rotativo à mesma taxa que Júpiter.]\n\n(ii) Use sua resposta para prever a data (até o dia mais próximo) da próxima grande conjunção.\n\n(iii) Alguns astrônomos sugeriram que a “Estrela de Belém” vista pelos magos (“sábios”)\n\nA aproximação da jornada de Júpiter e Saturno em direção ao nascimento de Jesus foi, na verdade, uma grande conjunção. Utilize o período sinódico médio para determinar a data da grande conjunção na primeira década a.C. e forneça a resposta com precisão de um mês. [Nota: tenha cuidado com os anos a.C., onde o ano 0 em seus cálculos é equivalente a 1 a.C., já que 31 de dezembro de 1 a.C. é seguido por 1º de janeiro de 1 d.C.]\n\nPara órbitas circulares e coplanares, o centro do disco de Júpiter passaria na frente do centro do disco de Saturno em cada conjunção, e, portanto, teria uma separação angular de θ = 0◦ (medida a partir do centro de cada disco). Na prática, os planetas seguem órbitas elípticas que estão em planos inclinados em diferentes ângulos uns aos outros.\n\nA Figura 6 mostra como isso afeta os valores reais para mais de 8000 anos de dados, juntamente com diferentes períodos sinódicos entre as conjunções, o que torna o problema difícil de resolver precisamente sem um computador. No entanto, após um período sinódico, Saturno terá se movido aproximadamente 2/3 ao redor de sua órbita, e, portanto, aproximadamente a cada 3 períodos sinódicos ele estará em uma posição semelhante no céu. Consequentemente, cada terceira grande conjunção segue um padrão razoavelmente regular que pode ser ajustado com uma função sinusoidal.\n\nc. Ao ajustar empiricamente uma função sinusoidal (que se assume ser a mesma para cada trilha, apenas com uma diferença de fase fixa entre elas) e assumindo que todas as conjunções são separadas por um\n\nPeríodo sinódico médio, podemos fornecer estimativas grosseiras para as separações de qualquer grande conjunção dada. Observe: tenha cuidado, pois seus cálculos serão muito sensíveis a erros de arredondamento.\n\n(i) Lendo o gráfico, forneça uma equação para o Rastro A na forma θ = |D sin(2πtλ + φA)|, onde t é a data (decimalizada) em anos, e D, λ e −π/2 < φA ≤π/2 são valores que precisam ser determinados. [Dica: certifique-se de que sua função passe pelo ponto de dados de 2020 e que a função esteja decrescente à medida que ela faz.]\n\n(ii) Sem ter que ler nada mais do gráfico, escreva as equações para os Rastres B e C, dadas as mesmas restrições em φB e φC.\n\n(iii) Declare em qual rastro a grande conjunção da “Estrela de Belém” se encontra e, portanto, use a equação relevante para prever sua separação. Como ela se compara com a grande conjunção de 2020?\n\n(iv) Quando a próxima grande conjunção é pelo menos tão próxima quanto a de 2020 (ou seja, θ ≤0,102◦)? Forneça seu ano e o valor de θ.\n\n(v) Da mesma forma, quando a última grande conjunção foi pelo menos tão próxima quanto a de 2020? Forneça seu ano e o valor de θ.\n\n(vi) Usando suas equações, calcule a probabilidade de uma grande conjunção ter θ ≤0,102◦.\n\nFigura 6: Topo: Todas as grandes conjunções de 1800 a 2300, calculadas para a mecânica celeste real do Sistema Solar\n\nSistema. Podemos observar que cada grande conjunção pertence a uma das três séries ou trilhas distintas, com a Trilha A indicada por círculos laranja, a Trilha B por quadrados verdes e a Trilha C por triângulos azuis.\n\nNa parte inferior: A mesma ideia estendida por uma faixa de tempo muito maior, até 10.000 d.C. É claro que as séries distintas formam padrões ondulatórios amplos, que podem ser utilizados com o período sincrônico médio para fornecer previsões aproximadas das separações das grandes conjunções. A opacidade dos pontos está relacionada à separação angular de cada conjunção em relação ao Sol (onde a baixa opacidade significa próximo ao Sol, tornando-as mais difíceis de serem observadas por observadores). Crédito: Nick Koukouﬁlippas, mas inspirado pelo trabalho de Steffen Thorsen e Graham Jones / Sky & Telescope.",
       "dicas": [
-        "Use a fórmula do critério de Rayleigh: $\\theta = \\frac{1.22 \\lambda}{D}$.",
-        "Converta o resultado para arcseconds."
+        "Revise os fundamentos de Sistema Solar.",
+        "Verifique cuidadosamente todas as unidades e aproximações solicitadas."
       ],
-      "resolucao": "Para encontrar o diâmetro angular mínimo, utilizamos:\n\n$$\\theta = 1.22 \\cdot \\frac{\\lambda}{D}.$$\n\nPrimeiro, calculemos a comprimento de onda $\\lambda$ usando a energia fóton:\n\n$$\\lambda = \\frac{hc}{E} = \\frac{6.63 \\times 10^{-34} \\cdot 3.00 \\times 10^8}{71.0372 \\cdot 1.60 \\times 10^{-19}} = 1.75 \\times 10^{-8}\\,m.$$\n\nSubstituindo na fórmula do critério de Rayleigh:\n\n$$\\theta = 1.22 \\cdot \\frac{1.75 \\times 10^{-8}}{47.4 \\times 10^{-3}} = 4.50 \\times 10^{-7}\\,rad.$$\n\nConvertendo para arcseconds:\n\n$$\\theta = 4.50 \\times 10^{-7} \\cdot (206265) = 0.0929\".$$",
+      "resolucao": "Q2 – Grande Conjunção e a Estrela de Belém\n\n[35 pontos]\n\na. Em condições de observação ideais, os dois planetas estão suficientemente distantes para que possam ser (quase)\n\ndistinguíveis a olho nu, no entanto, alguns observadores em condições imperfeitas\n\napariam como um único ponto brilhante, mais brilhante do que qualquer um dos planetas\n\nindividualmente.\n\ni.\n\nDurante a conjunção, as magnitudes aparentes de Júpiter e Saturno foram 𝑚𝐽= −1,97\n\ne 𝑚𝑆= 0,63, respectivamente (ignorando o ofuscamento pela atmosfera). Qual seria a\n\nmagnitude aparente dos dois planetas se eles aparecessem a um observador como um\n\núnico ponto?\n\n[Dica: não é simplesmente −1,97 – 0,63 = −2,60]\n\nDado que a luminosidade se adiciona linearmente, a luminosidade conjunta de Júpiter e Saturno 𝑏𝐽+𝑆\n\né\n\n𝑏𝐽+𝑆\n\n𝑏𝑆=\n\n𝑏𝐽+𝑏𝑆\n\n𝑏𝑆\n\n=\n\n𝑏𝐽\n\n𝑏𝑆+ 1\n\n[1]\n\nUsando a fórmula que conecta magnitudes e luminosidade dada no início do artigo,\n\n𝑏𝐽+𝑆\n\n𝑏𝑆= 10−0,4(𝑚𝐽+𝑆−𝑚𝑆) ∴𝑚𝐽+𝑆= 𝑚𝑆−2,5 log (\n\n𝑏𝐽\n\n𝑏𝑆+ 1)\n\n= 𝑚𝑆−2,5 log(10−0,4(𝑚𝐽−𝑚𝑆) + 1)\n\n= 0,63 −2,5 log(10−0,4(−1,97−0,63) + 1)\n\n= −2,06\n\n[1]\n\n[1]\n\n[Coincidentemente, −√(−1,97)2 + (0,63)2 = −2,068 ; esta abordagem recebe 0 pontos]\n\nii.\n\nEmbora eles tenham aparecido próximos em ângulo, havia uma distância considerável entre\n\nos dois planetas. Na conjunção, Júpiter estava a 5,926 AU da Terra enquanto Saturno\n\nestava a 10,827 AU\n\nSe eles estivessem realmente próximos no espaço, de forma que pudessem ser tratados como um único objeto, a que distância da Terra (em AU) eles precisariam estar para ter a mesma magnitude aparente calculada na parte anterior? Para simplificar, assuma que ambos os planetas podem ser modelados como estrelas de baixa luminosidade, de modo que a mudança no brilho seja apenas devido à mudança da distância da Terra (ou seja, ignore as complicações da mudança da distância do Sol afetando o número de fótons refletidos e a geometria em mudança afetando a fração iluminada da superfície do planeta).\n\nPara equilibrar as magnitudes para a mesma distância, podemos usar as magnitudes absolutas usando a fórmula no início do artigo (com distâncias convertidas em pc):\n\nℳ𝐽 = 𝓂𝐽 − 5 log (𝑑𝐽 / 10) = −1,97 − 5 log (5,926 × 1,50 × 1011 / 10 × 3,09 × 1016) = 25,7\n\nSimilarmente, ℳ𝑆 = 27,0\n\n[necessário ambas as magnitudes absolutas para a marca]\n\n[1]\n\nUsando uma abordagem semelhante à parte anterior da questão para obter a magnitude absoluta combinada,\n\nℳ𝐽 + 𝑆 = ℳ𝑆 − 2,5 log (10 − 0,4(ℳ𝐽 − ℳ𝑆) + 1)\n\n= 27,0 − 2,5 log (10 − 0,4(25,7 − 27,0) + 1) = 25,4\n\n[1]\n\n∴ 𝑑𝐽 + 𝑆 = 10 pc × 10 (𝓂𝐽 + 𝑆 − ℳ𝐽 + 𝑆) / 5\n\n= 10 pc × 10 (−2,06 − 25,4) / 5\n\n= 3,15 × 10−15 pc = 9,72 × 1011 m = 6,48 AU\n\n[1]\n\n[3]\n\n[Deve ser em AU para a marca final. Faça alguma margem para a alta sensibilidade a erros de arredondamento]\n\nRegras: Mesmo a uma distância padronizada, Júpiter ainda é consideravelmente mais brilhante. Se tivéssemos mantido apenas os fótons refletidos e tivéssemos que considerar a mudança na radiação incidente, obteríamos 𝑑𝐽+𝑆= 6.91 au, demonstrando que nossa aproximação simplificadora é razoável.\n\nb. Júpiter tem um período de 4332,589 dias e Saturno tem um período de 10759,22 dias (onde 1 dia = 24 horas). Note: tenha cuidado, pois seus cálculos serão muito sensíveis a erros de arredondamento.\n\ni. Calcule o tempo entre as grandes conjunções, conforme observado do centro do Sistema Solar (este será igual ao período sincrônico médio). Apresente sua resposta em anos (onde 1 ano = 365,25 dias). [Dica: considere um referencial rotativo na mesma taxa que Júpiter.]\n\nMovendo-se para um referencial onde Júpiter é estacionário,\n\n𝜔𝐽+𝑆= 𝜔𝐽−𝜔𝑆∴\n\n1\n\n𝑇𝐽+𝑆=\n\n1\n\n𝑇𝐽−\n\n1\n\n𝑇𝑆\n\n[1]\n\n∴𝑇𝐽+𝑆= (\n\n1\n\n4332,589 −\n\n1\n\n10759,22)\n\n−1\n\n= 7253,455 dias = 19,86 anos\n\n[1]\n\n[2]\n\n[Deve ser em anos para a nota final. O primeiro ponto é para qualquer abordagem sensível em termos de ω]\n\nii. Use sua resposta para prever a data (até o dia mais próximo) da próxima grande conjunção. Reescrevendo 𝑇𝐽+𝑆 em algo mais conveniente\n\n𝑇𝐽+𝑆= 20 anos −51,545 dias\n\n∴ próxima conjunção 52 dias antes de 21 de Dez\n\n[1]\n\n52 dias = 21 em Dez + 30 em Nov + 1 em Out ∴30 de Outubro de 2040\n\n[2]\n\n[3]\n\nUma pontuação para o ano (2040), uma para a data. Permitir ±1 dia. Alternativamente, alguns alunos podem procurar o 304º dia em 2040.\n\n[A data real é 31 de outubro de 2040, portanto este modelo teve um desempenho notável – devido à dependência da posição da Terra em sua órbita, o intervalo entre as conjunções pode variar até ∼320 dias acima ou abaixo do valor médio]\n\niii.\n\nAlguns astrônomos sugeriram que a ‘Estrela de Belém’ vista pelos magos (‘homens sábios’) em sua jornada para a natividade de Jesus foi, na verdade, uma grande conjunção. Utilize o período sincrônico médio para encontrar a data da grande conjunção na primeira década a.C. e forneça a resposta, arredondada para o mês. [Observe: tenha cuidado com os anos a.C., pois o ano 0 em seu cálculo é equivalente a 1 a.C., desde que 31 de dezembro de 1 a.C. seja seguido por 1 de janeiro de 1 d.C.]\n\nEm 2020 anos, houve\n\n2020\n\n19,86 = 101,7 ciclos\n\n∴ precisa de 102 ciclos antes da conjunção de 2020\n\n[1]\n\nData inicial = 10 dias antes do final do ano = 2020 +\n\n356\n\n365,25 = 2020,975\n\n[1]\n\n[Conceder esta pontuação se eles já tiverem calculado uma data inicial decimalizada em b) ii) em vez disso. O numerador superior deve ser 356, pois 2020 é um ano bissexto – perder esta pontuação para outros valores]\n\n∴ data final = 2020,975 − (102 × 19,86) = -4,63\n\n[1]\n\n0,63 anos = 7,57 meses antes de 31 de dezembro ∴ maio\n\n[1]\n\nComo um número entre 0 e 1 corresponde a 1 a.C., entre -1 e 0 corresponde a 2 a.C.\n\nand so on, ∴ a number between -5 and -4 corresponds to 6 BC ∴May 6 BC\n\n[1]\n\n[5]\n\n[One mark for the year (6BC), one for the month. Allow ±1 month]\n\n[From our data a more precise prediction is 230.4 days before 31st Dec and so 14th May 6 BC.\n\nThe real great conjunction in that decade occurred on 3rd June 6 BC, so is rather close to our\n\npredicted date. This is before the death of King Herod in 4 BC, as required to fit in with the\n\nstory, but it would have been seen in the constellation of Pisces in the NNE, so is unlikely to\n\nhave been a ‘star in the East’]\n\nc. By empirically fitting a sinusoidal function (which is assumed to be the same for each track, just with\n\na fixed phase difference between them) and assuming all conjunctions are separated by the average\n\nsynodic period, we can give rough estimations for the separations of any given great conjunction.\n\nNote: be careful as your calculations will be very sensitive to rounding errors.\n\ni.\n\nBy reading off the graph, give an equation for Track A of the form 𝜃= |𝐷sin(\n\n2𝜋𝑡\n\n𝜆+ 𝜙𝐴)|,\n\nwhere 𝑡 is the (decimalised) date in years, and 𝐷, 𝜆, and −𝜋/2 < 𝜙𝐴≤𝜋/2 are values that\n\nneed to be determined. [Hint: ensure your function passes through the 2020 data point, and\n\nthe function is decreasing as it does.]\n\nReading off the graph the amplitude (D) and the period (λ) of the sine wave:\n\n𝐷= 1.20°\n\n[allow 1.10° ≤𝐷≤1.30°]\n\n[1]\n\n[1]\n\n𝜆= 2500 anos\n\n[permitir ±300 anos]\n\n[1]\n\n[1]\n\n[Ao longo do restante desta questão, propague os valores do aluno adequadamente]\n\n[Nota: na realidade D é definido pela diferença nas inclinações das órbitas de Júpiter e Saturno]\n\nPara 𝜙𝐴, as propriedades exigidas são:\n\nComportamento correto (ou seja, a função diminui à medida que passa por 2020) [1]\n\nNo intervalo especificado (ou seja, −𝜋/2 < 𝜙𝐴≤𝜋/2)\n\n[1]\n\n[2]\n\nOrientação na atribuição de pontos para 𝜙𝐴:\n\n𝜙𝐴= sin−1 (\n\n0.102\n\n1.2 ) −\n\n2𝜋×2020.975\n\n2500\n\n= −4.99 rad (= −286.1°)\n\nNão no intervalo correto, ou comportamento incorreto, portanto 0 pontos\n\n𝜙𝐴= −4.99 + 𝜋= −1.85 rad (= −106.1°)\n\nNão no intervalo correto, ou comportamento incorreto, portanto 0 pontos\n\n𝜙𝐴= −4.99 + 2𝜋= 1.29 rad (= 73.8°)\n\nNo intervalo correto, mas comportamento incorreto, portanto 1 ponto\n\n𝜙𝐴= (𝜋−sin−1 (\n\n0.102\n\n1.2 )) −\n\n2𝜋×2020.975\n\n2500\n\n= −2.02 rad (= −115.9°)\n\nNão no intervalo correto, mas comportamento correto, portanto 1 ponto\n\n𝜙𝐴= −2.02 + 𝜋= 1.12 rad (= 64.1°)\n\nNo intervalo correto e comportamento correto, portanto 2 pontos\n\n[Assim, a fórmula final é 𝜃= |1.20 sin (\n\n2𝜋𝑡\n\n2500 + 1.12)|, mas não penalize os alunos por não escrever\n\nisso, desde que seus valores de D, λ e 𝜙𝐴 sejam claros]\n\nii.\n\nSem ter que ler nada mais do gráfico, escreva as equações para os Trilhos B\n\ne C, sob as mesmas restrições em 𝜙𝐵 e 𝜙𝐶.\n\nD e λ permanecem os mesmos [isso pode ser implícito por cálculos em partes posteriores]\n\n[1]\n\n[1]\n\nA diferença de fase é π/3, a única consideração adicional é permanecer na faixa exigida.\n\n𝜙𝐵 = 𝜙𝐴 − 2𝜋/3 = −0,98 rad (= −55,9°)\n\n[1]\n\n[1]\n\n𝜃 = |1,20 sin (2𝜋𝑡/2500 − 0,98)|\n\n𝜙𝐶 = 𝜙𝐴 − 𝜋/3 = 0,07 rad (= 4,1°)\n\n[1]\n\n[1]\n\n𝜃 = |1,20 sin (2𝜋𝑡/2500 + 0,07)|\n\n[Se eles saírem da faixa exigida, por exemplo, 𝜙𝐵 = 𝜙𝐴 + 𝜋/3 = 2,17 rad (= 124,1°), percam\n\nesse ponto, a menos que já tenham sido penalizados na parte i. por estarem fora da faixa (no\n\nqual caso permita ecf total). Como na parte anterior, não penalize os alunos por não escreverem\n\nas equações na forma 𝜃 = ⋯, desde que seus valores de D, λ e 𝜙𝐴 sejam claros]\n\niii.\n\nDeclare qual trilha a \"Estrela de Belém\" grande conjunção está, e use a equação relevante para prever sua separação. Como isso se compara à conjunção de 2020?\n\nQuer 102 ciclos antes da conjunção de 2020, e 102 é divisível por 3\n\n∴ Trilha A\n\n[1]\n\n[1]\n\n∴ 𝜃 = |1,20 sin (2𝜋𝑡/2500 + 1,12)|\n\n= |1,20 sin(2𝜋×−4,63/2500 + 1,12)| = 1,07°\n\n[1]\n\n[1]\n\nIsto está muito mais distante do que a conjunção de 2020\n\n[1]\n\n[1]\n\n[Nota: outros trilhos coincidentemente dão valores de θ semelhantes; atribua 0 pontos se a trilha errada for usada]\n\n[Como esta separação é mais de 10 vezes maior do que a conjunção de 2020 (a separação real foi quase a mesma que neste modelo), isso adiciona evidências para sugerir que não\n\nAs conjunções grega foram tão espetaculares no céu (e certamente não próximas o suficiente para parecerem uma única estrela),\n\nde modo que aquela conjunção grega particular provavelmente não é uma explicação para a Estrela de Belém].\n\niv.\n\nQuando a próxima conjunção grega está pelo menos tão próxima quanto a de 2020 (ou seja, 𝜃≤0,102°)? Dê\n\nseu ano e o valor de 𝜃.\n\nEm vez de usar força bruta para encontrá-la, o gráfico sugere um bom candidato é o próximo\n\nponto após 2020 no Rastro A\n\n∴𝑡= 2020,975 + (3 × 19,86) = 2080,55\n\n∴ano = 2080\n\n[1]\n\n[1]\n\n∴𝜃= |1,20 sin (\n\n2𝜋×2080,55\n\n2500\n\n+ 1,12)| = 0,078° (boa suposição)\n\n[1]\n\n[1]\n\n[Usando intuição aqui economizou muito tempo. A data real é 15 de março de 2080 e a separação real será quase idêntica à conjunção grega de 2020]\n\nv.\n\nDa mesma forma, quando a última conjunção grega está pelo menos tão próxima quanto a de 2020? Dê\n\nseu ano e o valor de 𝜃.\n\nNovamente, para evitar a força bruta, o gráfico sugere que verificamos se há algo adequado\n\nao redor do último x-intercept do Rastro B\n\n0 = 1,20 sin (\n\n2𝜋𝑡\n\n2500 −0,98) ∴𝑡=\n\n2500×0,98\n\n2𝜋\n\n= 388\n\nEssas se repetem a cada ½ λ, portanto a última foi 388 +\n\n2500\n\n2\n\n= 1638\n\n[1]\n\nObservando o número de intervalos do rastreador que precisamos retroceder,\n\n𝑛=\n\n(2020,975+19,86)−1638\n\n3×19,86\n\n= 6,76 ∴ tentemos 7 intervalos de volta de 2040\n\n[1]\n\n∴𝑡= (2020,975 + 19,86) −(7 × 3 × 19,86) = 1623,80\n\n∴ano = 1623\n\n[3]\n\n∴𝜃= |1,20 sin (\n\n2𝜋×(2020,975+19,86)\n\n2500\n\n−0.98)| = 0.043° (boa estimativa) [1]\n\n[1]\n\n[Exemplo adicional que nos poupa muito tempo. Adicionamos 19,86 à 2020,975 para passar de Track A para Track B. O valor real ocorreu em 16 de julho de 1623 (nosso modelo prediz 19 de outubro) e teve uma separação de 0,086°. Separações mais próximas também ocorrem, incluindo transitos (onde o disco de Júpiter se sobrepõe ao disco de Saturno), da próxima vez que ocorrerão em 7541 e 8674, e ocluções (onde Júpiter bloqueia completamente Saturno) em 7541, 13340 e 13738. (Nota: 7541 vê parte de uma sequência chamada de tríplice conjunção, onde a retrogradação significa que Júpiter e Saturno se encontram três vezes em um curto período. O transito ocorre em fevereiro e a oclusão em junho)]\n\nvi.\n\nUtilizando suas equações, calcule a probabilidade de uma grande conjunção ter 𝜃≤0,102°.\n\nPrecisamos saber por quanto tempo em cada ciclo a curva tem um valor abaixo de 0,102° e comparar isso com o comprimento de cada ciclo para obter a probabilidade geral\n\nUtilizando a notação do diagrama acima,\n\nprobabilidade =\n\n𝑥\n\n𝜆/4\n\n[1]\n\nPodemos ignorar a informação de fase, pois isso não afetará o tamanho de 𝑥, apenas as coordenadas de seu ponto de partida e fim, e, portanto, podemos simplificar a expressão para 𝜃 para encontrar 𝑥\n\n0,102 = 1,20 sin (\n\n2𝜋𝑥\n\n2500) ∴𝑥=\n\n2500\n\n2𝜋× sin−1 (\n\n0,102\n\n1,20 ) = 33,86 anos\n\n[1]\n\n∴prob =\n\n33,86\n\n2500/4 = 0,0542 = 5,42%\n\n[1]\n\n[3]\n\nAceite-o, dado como decimal ou porcentagem. Note que λ cancela na expressão para a probabilidade, portanto, ela depende apenas de seu valor de D, dando prob =\n\nsin<sup>-1</sup>(0,102/D)\n\nπ/2; esta abordagem obtém todas as marcas e fornece valores variando de 5,00% a 5,91% no intervalo permitido de D. Permita qualquer outra abordagem sensível que forneça resultados dentro desta faixa.\n\nO valor real (obtido a partir do número de conjunções que satisfazem esta condição em 16000 anos de conjunções) é 5,34% (38 instâncias de 711) mostrando quão bem este modelo funciona. As órbitas dos planetas mudam ligeiramente ao longo do tempo devido às suas interações gravitacionais, portanto, estender este padrão arbitrariamente para o futuro ou para o passado é improvável que forneça resultados precisos.\n\n![](/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q02_sol_fig1.png)",
       "ferramentas": [
         "Sistema Solar"
       ],
@@ -374,7 +94,86 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q02_en_fig1.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q02_en_fig2.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q02_en_fig3.png",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "BAAO-2021-BAAO_202-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "BAAO",
+      "ano": 2021,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Qu 3. Fotos Estelares de Alta Resolução\n\nA superfície do Sol possui uma temperatura de ∼5700 K, contudo a coroa solar (uma região de plasma muito tênue, normalmente visível da Terra durante um eclipse solar) é consideravelmente mais quente, em torno de 106 K. A fonte de aquecimento da coroa é um mistério e, portanto, compreender como isso pode ocorrer é um dos principais objetivos científicos da espaçonave Solar Orbiter. Ela está equipada com uma matriz de câmeras e irá capturar fotos do Sol a distâncias mais próximas do que nunca (outros sondas se aproximarão, mas nenhuma delas possui câmeras).\n\nFigura 7: Esquerda: A coroa solar (colorida em verde) como vista na luz visível (580-640 nm) capturada com o instrumento coronógrafo METIS a bordo da Solar Orbiter. O coronógrafo é um disco que bloqueia a luz do Sol (seu tamanho e posição indicados pelo círculo branco no centro) para que a tênue coroa possa ser vista. Esta foi tirada logo após a primeira periélsis e já possui uma resolução apenas igualada por telescópios terrestres durante um eclipse solar - uma vez que entra na fase principal da missão, quando está ainda mais próxima, suas fotos serão sem precedentes. Crédito: METIS Team / ESA & NASA\n\nDireita: Uma imagem de alta resolução do Imager de Ultravioleta Extremo (EUI), capturada com o telescópio HRIEUV.\n\nAntes do primeiro periélio. O círculo no canto inferior direito indica o tamanho da Terra para escala. A seta aponta\n\npara uma das características ubíquas da superfície solar, chamada ‘campﬁres’, que foram descobertas por esta espaçonave\n\ne que podem desempenhar um papel importante no aquecimento da coroa. Crédito: EUI Team / ESA & NASA.\n\nLançada em fevereiro de 2020 (e considerada em apélio no lançamento), chegou ao seu primeiro periélio em\n\n15 de junho de 2020 e enviou algumas das imagens de maior resolução da superfície do Sol (ou seja, a\n\nbase da coroa) que já vimos, e identificou fenômenos apelidados de ‘campﬁres’ (veja Fig 7), que já estão sendo\n\nconsiderados como um possível principal contribuinte para o mecanismo de aquecimento coronal. Mais tarde em sua\n\nmissão, ela se aproximará ainda mais, e assim tirará fotos do Sol em detalhes sem precedentes.\n\na. Quando atingiu o primeiro periélio, os sinais de rádio da sonda levaram 446,58 s para chegar à Terra.\n\n(i) Mostre que a periélio da espaçonave é ∼0,5 au, dando sua resposta a 4 s.f., e, portanto, estime a data de lançamento, assumindo que a órbita da Terra é circular. Observe que 2020 é um ano bissexto e considere 1 ano = 365,25 dias. [Dica: Você pode desejar usar um método numérico.]\n\n(ii) A circunferência de uma elipse, ao contrário de um círculo, não tem uma forma fechada.\n\nUma boa\n\naproximação de Ramanujan (1914) é\n\nC ≈π(a + b)\n\n1 +\n\n3j2\n\n10 +\n\np\n\n4 −3j2\n\nRegra, onde j = a − b\n\na + b ,\n\ne onde a e b representam os semi-eixos maior e menor, respectivamente. Utilize isso para determinar a distância percorrida pelo probe entre o lançamento e o periélio em 4 casas decimais.\n\n(iii) A solução exata para a circunferência é\n\nC = 4a\n\nZ π/2\n\n0\n\np\n\n1 −e2 sin2 t dt ,\n\nonde e é a excentricidade e t é um ângulo em radianos. A integral não possui solução analítica, mas pode ser escrita como uma expansão em série infinita e, portanto, a expressão se torna\n\n$$C = 2a\\pi [1 −De2 −Ee4 −$$\n\n5\n\n256e6 −. . .] .\n\nEncontre os valores de D e E, dados como frações em sua forma mais simples, e, consequentemente, calcule um novo valor para a distância percorrida pelo probe (também com 4 casas decimais). Compare isso com a aproximação da parte anterior e comente sobre sua resposta.\n\n[Uma expansão em série infinita útil é (1+x)n = 1+nx+ n(n−1)\n\n2\n\nx2 + n(n−1)(n−2)\n\n6\n\nx3 +. . .]\n\nAs imagens de maior resolução são obtidas com o Extreme Ultraviolet Imager (EUI), que consiste em três câmeras separadas. Uma delas, o Extreme Ultraviolet High Resolution Imager (HRIEUV), é projetada para captar uma linha de emissão de átomos de ferro altamente ionizados na coroa. O ferro detectado perdeu 9 elétrons (ou seja, Fe9+) embora seja chamado de Fe X (‘dez’) por astrônomos (como Fe I é o átomo neutro). Sua presença pode ser usada para determinar a temperatura da parte da coroa investigada.\n\nAs informações são fornecidas pelo instrumento.\n\nb. A densidade de energia da radiação de corpo negro, u, em uma temperatura T é dada por\n\n$$u = \\int_0^\\infty \\frac{8\\pi h\\nu^3}{c^3} \\frac{1}{exp(h\\nu/kBT} - 1} d\\nu$$\n\ne a densidade numérica da radiação de corpo negro, n, em uma temperatura T é dada por\n\n$$n = \\frac{16\\pi \\zeta(3)}{kBT \\cdot \\frac{hc}{3}}$$\n\nOnde h é a constante de Planck, ν é a frequência, c é a velocidade da luz, kB é a constante de Boltzmann e ζ é a função zeta de Riemann para a qual ζ(3) ≈ 1.202.\n\n(i) A energia média por fóton é dada por ⟨E⟩ = u/n = εkBT. Determine o valor numérico de ε.\n\n[Integral padrão: I = ∫₀^∞ x³$$exp(x)−1 dx = \\pi 4$$]\n\n(ii) Assumindo que o plasma de íons de Fe está em equilíbrio térmico com os fótons, e que a energia média dos fótons é igual à energia de ionização do Fe X (que é 22 540 kJ mol−1), calcule a temperatura do plasma. Apresente sua resposta com 4 casas decimais.\n\nOs fótons detectados pelo HRIEUV são emitidos por uma reorganização dos elétrons no íon Fe X, correspondendo a uma energia de fóton de 71.0372 eV (onde 1 eV = 1.60 × 10−19 J). O telescópio HRIEUV tem um campo de visão (FOV) de 1000′′ por 1000′′ e um diâmetro da pupila de entrada de 47.4 mm, alguns espelhos que fornecem uma distância focal efetiva de 4187 mm e a imagem é capturada por um CCD com 2048 por 2048 pixels, cada um com 10 µm x 10 µm.\n\nEmbora estejamos visualizando as emissões de íons Fe X, a vasta maioria do plasma na coroa é composta por hidrogênio e hélio, e os movimentos em grande escala desse plasma determinam as escalas de tempo sobre as quais os fenômenos visíveis mudam. Em particular, a velocidade do som é muito importante se não quisermos que o desfoque de movimento afete nossas imagens de alta resolução, pois esta define o limite dos tempos de exposição.\n\nc. O critério de Rayleigh é\n\n$$\\theta = 1.22 \\lambda$$\n\nonde θ é o diâmetro angular mínimo (em radianos) que pode ser resolvido por um telescópio, λ é o comprimento de onda da observação e D é o diâmetro da abertura do telescópio.\n\nA velocidade do som em um plasma é\n\n$$vs = \\frac{s}{\\gamma k_B T} \\frac{1}{µ}$$\n\npara o qual µ =\n\n$$\\frac{mp}{2X + \\frac{3Y}{4} + \\frac{Z}{2}}$$\n\nonde µ é a massa média da partícula (X, Y , Z são as frações de massa de hidrogênio, hélio e elementos mais pesados que o hélio, respectivamente), mp é a massa de um próton e γ é a razão adiabática.\n\n(i) Determine o diâmetro angular mínimo teórico de um elemento resolúvel por este sistema óptico. Apresente sua resposta em segundos de arco (′′).\n\n(ii) Na prática, isso não é alcançado, pois os pixels não são pequenos o suficiente. Dado que cada elemento de pixel é espalhado por dois pixels (em 1D) para permitir uma amostragem adequada, qual é o ângulo mínimo real resolvido no CCD? Apresente sua resposta em segundos de arco (′′). [Dica: considere\n\nAs regras da geometria do sistema óptico e note que os ângulos são pequenos o suficiente para que a aproximação de pequeno ângulo possa ser utilizada.\n\n(iii) Posteriormente, durante sua missão, o Solar Orbiter terá uma periélico de 0,284 au. Calcule o tamanho físico na superfície do Sol (em km) de cada elemento de imagem em uma imagem capturada com HRIEUV, bem como o FOV em unidades de R⊙.\n\n(iv) Se as frações de massa da superfície do Sol são X = 0,7381, Y = 0,2485 e Z = 0,0134, e tratando o plasma como um gás monômico ideal, de modo que γ = 5/3, determine a velocidade do som do plasma (em km s−1) na base da coroa. Assim, por comparação com sua resposta da parte anterior, estime o limite superior no comprimento de uma exposição para evitar o desfoque de movimento no plasma. Deve-se ignorar qualquer desfoque de movimento devido ao movimento relativo da espaçonave ou à rotação do Sol.",
+      "dicas": [
+        "Revise os fundamentos de Instrumentação & Telescópios.",
+        "Verifique cuidadosamente todas as unidades e aproximações solicitadas."
+      ],
+      "resolucao": "Q3 – Fotos Estelares de Alta Resolução\n\n[40 pontos]\n\na. Ao atingir a primeira periélsis, os sinais de rádio da sonda levaram 446,58 s para chegar à Terra.\n\ni.\n\nDemonstre que a periélsis da espaçonave é ≈ 0,5 AU, fornecendo sua resposta com 4 s.f., e, portanto, estime a data de lançamento, assumindo que a órbita da Terra é circular. Observe que 2020 é um ano bissexto e considere 1 ano = 365,25 dias. [Dica: Você pode desejar usar um método numérico.]\n\nEste é um diagrama da situação (nota: Terra e sonda estão orbitando no sentido horário)\n\nDado o tempo de viagem da luz,\n\n𝑥= 446,58 × 3,00 × 108 = 1,3397 × 1011 m = 0,8932 AU\n\n[1]\n\nConsiderando a geometria do triângulo Terra-Sol-Sonda após viajar por um tempo t:\n\n𝑥2 = 𝑟𝑝𝑒𝑟𝑖2 + (1 AU)2 − 2𝑟𝑝𝑒𝑟𝑖(1 AU) cos 𝜃\n\n[Lei dos Cossenos]\n\n[0,5]\n\n𝜃= 𝜋 − 2𝜋𝑡\n\n1 ano\n\n[0,5]\n\nMantendo 𝑟𝑝𝑒𝑟𝑖 em AU e dado que t é metade do período da órbita da sonda, T, podemos usar a Terceira Lei de Kepler [= K3] para determinar t em unidades SI:\n\n𝑎= 1/2 (1 + 𝑟𝑝𝑒𝑟𝑖)(1 AU) e (2𝑡)2 = 4𝜋2 / (𝐺𝑀⊙𝑎3)\n\n∴𝑡= √ (𝜋2 / 8𝐺𝑀⊙) ((1,50 × 1011)(1 + 𝑟𝑝𝑒𝑟𝑖))3\n\n[2]\n\nSubstituindo isso em nossas equações acima para formar uma onde 𝑟𝑝𝑒𝑟𝑖 é a única incógnita:\n\n𝑟𝑝𝑒𝑟𝑖2 + 1 − 2𝑟𝑝𝑒𝑟𝑖cos(𝜋 − 2𝜋𝑡 / 1 ano) = 𝑥2 [1]\n\nUsando um método numérico apropriado, 𝑟𝑝𝑒𝑟𝑖= 0,4956 AU\n\n[2]\n\n[7]\n\n[Permitir qualquer método válido para encontrar a raiz da equação, como Newton-Raphson, começando]\n\nCom rperi = 0,5 AU, utilizando uma calculadora gráfica para encontrar as raízes ou até mesmo por tentativa e erro (partindo de 0,5 AU), a resposta final deve ser de 4 casas decimais, caso contrário, a nota é perdida. Se fornecido em metros, uma comparação deve ser feita com 0,5 AU (também em metros) para demonstrar que são aproximadamente iguais.\n\n[Se os alunos utilizarem a versão ‘simples’ de K3, 𝑇2 = 𝑎3, onde 𝑇 já está em anos e 𝑎 já está em AU, então obterão 𝑡= √1/32 (1 + rperi)3, portanto a equação a ser resolvida é\n\n𝑟𝑝𝑒𝑟𝑖2 + 1 −2𝑟𝑝𝑒𝑟𝑖cos (𝜋−2𝜋√1/32 (1 + rperi)3) −𝑥2 = 0, que fornece 𝑟𝑝𝑒𝑟𝑖 = 0,4998 AU.\n\nEsta abordagem recebe pontuação máxima (e é um pouco mais simples de digitar em uma calculadora).]\n\nDado que sabemos 𝑟𝑝𝑒𝑟𝑖, podemos encontrar 𝑎, 𝑡 e, portanto, a data de lançamento:\n\n𝑎= (𝑟𝑝𝑒𝑟𝑖+1)/2 = (0,4998+1)/2 = 0,7499 AU\n\n[1]\n\n[Esta nota pode ser dada na parte (iii) em vez daqui se não for concedida aqui]\n\n∴𝑡= 1/2 √ (4𝜋2 / (𝐺𝑀⊙𝑎3)) = 1/2 √ (4𝜋2 / (6,67×10−11×1,99×1030 (0,7499 × 1,50 × 1011)3))\n\n= 1,0244 × 107 s = 118,592 dias\n\n[1]\n\n[1]\n\nPortanto, precisamos de 15 de junho – 118,592 dias\n\n118,592 dias = 15 em junho + 31 em maio + 30 em abril + 31 em março + 11,592 em fevereiro\n\nportanto será 29 – 11,592 = 17,408 ∴17º de fevereiro\n\n[permitir 18º de fevereiro]\n\n[4]\n\n[Utilizando a versão ‘simples’ de K3, obtemos a = 0,7499 AU, t = 118,592 dias e a mesma data de lançamento. Isso é efetivamente o mesmo que se os alunos utilizarem o rperi = 0,5 AU fornecido, embora fazer]\n\nCom a versão SI de K3, obtemos t = 119,090 dias e, portanto, 16 de fevereiro. Utilizando o valor simplificado de K3, obtemos t = 118,618 dias. Uma data de lançamento de 17 de fevereiro corresponde a uma chegada à periélsis às 00:00 em 15 de junho, enquanto 18 de fevereiro permite que os alunos presumam um horário de chegada posterior (até 23:59 em 15 de junho). Conceder ECF na data de lançamento com base em seus próprios valores de t.\n\nNa realidade, a sonda alcançou uma distância de periélsis de 0,514 AU e foi lançada em 10 de fevereiro. A razão para a discrepância é que a órbita da Terra é elíptica e atinge a periélsis em 4 de janeiro, portanto, a sonda não estava realmente na apoélsis no lançamento (embora tenha alcançado-a em 17 de fevereiro), e a distância da apoélsis foi de 0,986 AU.\n\nii.\n\nUtilize a aproximação de Ramanujan para calcular a distância percorrida pela sonda entre o lançamento e a periélsis até 4 casas decimais.\n\nUtilizando as equações fornecidas no início do artigo,\n\n𝑟𝑝𝑒𝑟𝑖= 𝑎(1 −𝑒) ∴𝑒= 1 −\n\n𝑟𝑝𝑒𝑟𝑖\n\n𝑎= 1 −\n\n0,4956\n\n0,7478 = 0,3372\n\n√1 −\n\n𝑏2\n\n𝑎2 ∴𝑏= 𝑎√1 −𝑒2 = 0,4956√1 −0,33722 = 0,7040 AU\n\n∴𝑗=\n\n𝑎−𝑏\n\n𝑎+𝑏=\n\n0,7478−0,7040\n\n0,7478+0,7040 = 0,030176\n\n∴𝐶= 𝜋(𝑎+ 𝑏) [1 +\n\n3𝑗2\n\n10+√4−3𝑗2]\n\n= 𝜋(0,7478 + 0,7040) [1 +\n\n3(0,030176)2\n\n10+√4−3(0,030176)2] = 4,562 AU\n\nMas apenas metade da elipse foi coberta, portanto, a distância percorrida é de 2,281 AU.\n\nRegras devem ser 4 SF para a nota final. Carregar valores da versão “simples” de K3\n\ndá e = 0,3335, b = 0,7070 au, j = 0,02947, C = 4,578 au e, portanto, a distância percorrida é 2,289\n\nau (essencialmente a mesma que se usasse o rperi dado).\n\niii.\n\nEncontre os valores de D e E, dados como frações em sua forma mais simples, e calcule, consequentemente, um\n\nnovo valor para a distância percorrida pelo probe (também com 4 SF). Compare isso com\n\na aproximação da parte anterior e comente sobre sua resposta.\n\nUsando a fórmula dada para a expansão binomial,\n\n𝐼= ∫\n\n(1 −𝑒2 sin2 𝑡)1/2\n\n𝜋/2\n\n0\n\nd𝑡\n\n= ∫\n\n1 +\n\n1\n\n2 (−𝑒2 sin2 𝑡) +\n\n1\n\n2(−1\n\n2)\n\n2\n\n(−𝑒2 sin2 𝑡)2 + ⋯\n\n𝜋/2\n\n0\n\nd𝑡\n\n= ∫\n\n1 −\n\n1\n\n2 𝑒2 sin2 𝑡−\n\n1\n\n8 𝑒4 sin4 𝑡\n\n𝜋/2\n\n0\n\nd𝑡\n\n[expansão corretamente simplificada] [1]\n\n= ∫\n\n1\n\n𝜋/2\n\n0\n\nd𝑡−\n\n1\n\n2 𝑒2 ∫\n\nsin2 𝑡\n\n𝜋2\n\n⁄\n\n0\n\nd𝑡−\n\n1\n\n8 𝑒4 ∫\n\nsin4 𝑡\n\n𝜋2\n\n⁄\n\n0\n\nd𝑡\n\nO primeiro termo é muito fácil de avaliar (e já está efetivamente dado),\n\n∫\n\n1\n\n𝜋/2\n\n0\n\nd𝑡= [𝑡]0\n\n𝜋/2 =\n\n𝜋\n\n2\n\nPara avaliar os outros integrais, precisamos usar as identidades trigonométricas:\n\nsin2 𝑥=\n\n1\n\n2 −\n\n1\n\n2 cos 2𝑥 e cos2 𝑥=\n\n1\n\n2 +\n\n1\n\n2 cos2𝑥\n\nO segundo termo,\n\n∫\n\nsin2 𝑡\n\n𝜋/2\n\n0\n\nd𝑡= ∫\n\n(\n\n1\n\n2 −\n\n1\n\n2 cos 2𝑡)\n\n𝜋/2\n\n0\n\nd𝑡= [\n\n1\n\n2 𝑡−\n\n1\n\n4 sin 2𝑡]\n\n0\n\n𝜋/2\n\n=\n\n𝜋\n\n4\n\n[1]\n\nO terceiro termo,\n\n∫\n\nsin4 𝑡\n\n𝜋/2\n\n0\n\n𝑑𝑡\n\n= ∫\n\n(\n\n1\n\n2 −\n\n1\n\n2 cos 2𝑡)\n\n2\n\n𝜋/2\n\n0\n\n𝑑𝑡\n\n= ∫\n\n1\n\n4 −\n\n1\n\n2 cos 2𝑡+\n\n1\n\n4 cos2 2𝑡\n\n𝜋/2\n\n0\n\n𝑑𝑡\n\n= ∫\n\n1\n\n4 −\n\n1\n\n2 cos 2𝑡+\n\n1\n\n4 (\n\n1\n\n2 +\n\n1\n\n2 cos 4𝑡\n\n𝜋/2\n\n0\n\n𝑑𝑡\n\n= ∫\n\n3\n\n8 −\n\n1\n\n2 cos 2𝑡+\n\n1\n\n8 cos 4𝑡\n\n𝜋/2\n\n0\n\n𝑑𝑡\n\n= [\n\n3\n\n8 𝑡−\n\n1\n\n4 sin2𝑡+\n\n1\n\n32 sin4𝑡]\n\n0\n\n𝜋/2\n\n=\n\n3𝜋\n\n16\n\n[3]\n\nConsiderando que C= 4𝑎𝐼= 4𝑎(\n\n𝜋\n\n2 −\n\n1\n\n2 𝑒2 [\n\n𝜋\n\n4] −\n\n1\n\n8 𝑒4 [\n\n3𝜋\n\n16] −⋯) = 2𝜋𝑎[1 −\n\n1\n\n4 𝑒2 −\n\n3\n\n64 𝑒4 −⋯], temos:\n\n∴𝐷=\n\n1\n\n4 and 𝐸=\n\n3\n\n64\n\n[uma marca para cada fração correta]\n\nPodemos agora avaliar C numericamente,\n\n𝐶≈2𝜋𝑎[1 −\n\n1\n\n4 𝑒2 −\n\n3\n\n64 𝑒4 −\n\n5\n\n256 𝑒6]\n\n= 2𝜋(0.7478) [1 −\n\n1\n\n4 (0.3372)2 −\n\n3\n\n64 (0.3372)4 −\n\n5\n\n256 (0.3372)6]\n\n= 4.562 au\n\n∴ distância percorrida = 2.281 au\n\nPara 4 sf, isso é o mesmo que a aproximação de Ramanujan (tão bom!),\n\n[1]\n\n[1]\n\nA densidade de energia da radiação de corpo negro, u, e a densidade numérica, n, à temperatura T são dadas.\n\ni.\n\nA energia média por fóton é dada como 𝐸̅ =\n\n𝑢\n\n𝑛= 𝜀𝑘𝐵𝑇 . Encontre o valor numérico de 𝜀.\n\nPara obter a integral como a forma padrão, precisamos usar uma substituição:\n\nUse 𝑥=\n\nℎ𝜈\n\n𝑘𝐵𝑇∴𝜈=\n\n𝑘𝐵𝑇\n\nℎ𝑥∴d𝜈=\n\n𝑘𝐵𝑇\n\nℎd𝑥 [necessário o correto dν para marca]\n\n[1]\n\nSubstituindo isso na integral original,\n\n𝑢= ∫\n\n8𝜋ℎ𝜈3\n\n𝑐3\n\n1\n\nexp( ℎ𝜈\n\n𝑘𝐵𝑇)−1\n\n∞\n\n0\n\n𝑑𝜈= ∫\n\n8𝜋ℎ\n\n𝑐3 (\n\n𝑘𝐵𝑇\n\nℎ)\n\n3\n\n𝑥3\n\nexp(𝑥)−1\n\n𝑘𝐵𝑇\n\nℎ\n\n∞\n\n0\n\n𝑑𝑥\n\n[1]\n\n=\n\n8𝜋ℎ\n\n𝑐3 (\n\n𝑘𝐵𝑇\n\nℎ)\n\n4\n\n[\n\n𝜋4\n\n15] =\n\n8\n\n15 𝜋5 (\n\n𝑘𝐵𝑇\n\nℎ𝑐)\n\n3\n\n𝑘𝐵𝑇\n\n[1]\n\n∴𝐸̅ =\n\n𝑢\n\n𝑛=\n\n8\n\n15𝜋5(𝑘𝐵𝑇\n\nℎ𝑐)\n\n3\n\n𝑘𝐵𝑇\n\n16𝜋(𝑘𝐵𝑇\n\nℎ𝑐)\n\n3\n\nζ(3)\n\n=\n\n𝜋4\n\n30𝜁(3) 𝑘𝐵𝑇\n\n[1]\n\n∴𝜀=\n\n𝜋4\n\n30𝜁(3) = 2.701\n\n[1]\n\n[5]\n\n[Terceira marca é por uma tentativa de simplificação da expressão algébrica. Não há exigência de SF nesta questão, mas espere pelo menos 2 SF (e realmente use 4 SF na próxima parte da questão). Se obter dν = dx e, portanto, um valor de ε que ainda contém T, isso é considerado um erro grave e não há ECF]\n\nii.\n\nAssumindo que o plasma de íons de Fe está em equilíbrio térmico com os fótons, e que a energia média dos fótons é igual à energia de ionização do FeX (que é 22 540 kJ mol-1), calcule a temperatura do plasma. Apresente sua resposta com 4 SF.\n\nConvertendo a energia de ionização em energia de cada fóton\n\n𝐸̅ =\n\n22540×103\n\n𝑁𝐴\n\n=\n\n22540×103\n\n6.02×1023 = 3.744 × 10−17 J\n\n[1]\n\n∴𝑇=\n\n𝐸̅\n\n𝜀𝑘𝐵=\n\n3.744×10−17\n\n2.701×1.38×10−23 = 1.004 × 106 K [deve ser 4 SF]\n\n[1]\n\n[2]\n\nApesar das consideráveis simplificações que fizemos em nosso modelo, este é notavelmente próximo do valor real da temperatura para a qual o Fe X é a fração dominante. Na realidade, ele forma um equilíbrio em uma faixa de temperaturas (contribuindo uma fração detectável de aproximadamente 105,4 a 106,4 K) com vários outros íons em equilíbrio iônico – você apenas pode calcular a fração iônica em uma dada temperatura (ou seja, o plasma nunca é puramente um único íon).\n\nc. O critério de Rayleigh e a velocidade do som em um plasma são dados.\n\ni.\n\nDetermine o diâmetro angular teórico mínimo de um elemento resolvível por este sistema óptico. Apresente sua resposta em segundos de arco (“).\n\nPrimeiro, podemos determinar a onda com a energia do fóton,\n\n𝐸=\n\nℎ𝑐\n\n𝜆∴𝜆=\n\nℎ𝑐\n\n𝐸=\n\n6,63×10−34×3,00×108\n\n71,0372×1,60×10−19 = 1,75 × 10−8 m\n\n[1]\n\n∴𝜃= 1,22\n\n𝜆\n\n𝐷= 1,22 ×\n\n1,75×10−8\n\n47,4×10−3 = 4,50 × 10−7 rad = 0,0929\"\n\n[1]\n\n[2]\n\n[Deve ser em segundos de arco para a pontuação final]\n\n[Dado que o comprimento de onda investigado é 17,5 nm, ele claramente está na região do ultravioleta extremo]\n\nii.\n\nNa prática, isso não é alcançado, pois os pixels não são pequenos o suficiente. Dado que cada elemento de imagem é espalhado por dois pixels (em 1D) para permitir uma amostragem adequada, qual é o ângulo mínimo real resolvido no CCD? Apresente sua resposta em segundos de arco (“). [Dica: considere a geometria do sistema óptico e observe que os ângulos são pequenos o suficiente para que o pequeno\n\nA aproximação de ângulo pode ser utilizada.\n\nConsiderando a geometria da situação:\n\nonde *s* é a distância no CCD e *f* é o comprimento focal. Utilizando a pequena aproximação de ângulo:\n\ntan 𝜃 ≈ 𝜃 =  𝑠 / 𝑓\n\n[1]\n\n$$∴ 𝜃 = 2 × 10 × 10⁻^6 / 4187 × 10⁻^3 = 4.78 × 10⁻^6 rad = 0.985\"$$\n\n[1]\n\n[2]\n\n[Deve ser em arcosegundos para a pontuação final. Se for feito apenas para s = 1 pixel (i.e. 10 μm), perderá 1 ponto. Outra abordagem válida para a primeira marca é usar a fórmula para a escala da placa,\n\n$$𝜃 = s / 𝑟 = 1 / f = 0.239 rad m⁻^1 = 2.39 × 10⁻^6 rad pixel⁻^1 = 0.493\" pixel⁻^1]$$\n\niii.\n\nPosteriormente, na sua missão, o Solar Orbiter terá uma periélico de 0.284 au. Calcule o tamanho físico no Sol (em km) de cada elemento de imagem em uma imagem capturada com HRIEUV, bem como o FOV em unidades de R⊙.\n\nUtilizando a geometria semelhante à parte anterior da questão,\n\nonde *d* é a distância no Sol e *r* é a distância para o Sol. Utilizando a pequena aproximação de ângulo novamente,\n\n𝑑 ≈ 𝑟𝜃 = (0.284 × 1.50 × 10¹¹) × 4.78 × 10⁻⁶ = 203 km\n\n[1]\n\n[1]\n\nConsiderando o campo de visão (FOV) do telescópio, precisamos converter 1000\" em rad:\n\n𝐹𝑂𝑉 = 𝑟𝜃 = (0.284 × 1.50 × 10¹¹) × (1000 / 3600 × 𝜋 / 180) = 2.07 × 10⁸ m\n\n= 0.297 R⊙\n\n[1]\n\n[1]\n\n[Portanto, o FOV é 0.297 R⊙ por 0.297 R⊙. A primeira resposta deve estar em km e a segunda em R⊙ para a marcação]\n\n[Originalmente, o plano da missão era ir ainda mais perto, mas foi ajustado para ter uma\n\nO periélio mínimo deve ser > 0,28 UA para que a tecnologia de painéis solares pudesse ser reutilizada da missão BepiColombo, que entrará em órbita ao redor de Mercúrio em dezembro de 2025. O periélio de Mercúrio é ≈ 0,30 UA, portanto o Solar Orbiter passará totalmente dentro da órbita de Mercúrio. O periélio mínimo para o Solar Orbiter ocorrerá em 7 de fevereiro de 2027.\n\niv.\n\nSe as frações de massa da superfície do Sol são X = 0,7381, Y = 0,2485 e Z = 0,0134, e tratando o plasma como um gás monômico ideal, com γ = 5/3, determine a velocidade do som do plasma (em km/s) na base da coroa. Comparando sua resposta da parte anterior, estime o limite superior no comprimento de uma exposição para evitar o desfoque de movimento no plasma. Ignore qualquer desfoque de movimento devido ao movimento relativo da espaçonave ou à rotação do Sol.\n\nUsando as frações de massa fornecidas e as fórmulas, mais a temperatura de b. (ii), temos:\n\n𝜇=\n\n𝑚𝑝\n\n2𝑋+3𝑌\n\n4\n\n+𝑍\n\n2\n\n=\n\n𝑚𝑝\n\n2(0,7381)+3(0,2485)\n\n4\n\n+0,0134\n\n2\n\n= 0,599𝑚𝑝= 1,00 × 10−27 kg [1]\n\n∴𝑣𝑠= √\n\n𝛾𝑘𝐵𝑇\n\n𝜇\n\n= √\n\n5\n\n3×1,38×10−23×1,004×106\n\n1,00×10−27\n\n= 152 km/s−1\n\n[1]\n\n[2]\n\n[A resposta deve ser em km/s para a nota final. Se os alunos não obtiverem um valor para T da parte b, eles deveriam ter visto no parágrafo de abertura da questão que as temperaturas típicas da coroa são 106 K e usá-las – penalizar aqueles que usam a temperatura da superfície do Sol]\n\nAo comparar com o tamanho físico de cada elemento de imagem,\n\n𝑡=\n\n𝑑\n\n𝑣𝑠=\n\n203\n\n152 = 1.34 s\n\n[1]\n\n[1]\n\n[O HRIEUV irá capturar imagens com tempo de exposição de 1 segundo (com tempos de exposição mais curtos em subcampos do FOV) a cada segundo no programa ‘Discovery’, no entanto a maioria das imagens terá um tempo de exposição de 2 segundos, com o intervalo entre as imagens variando de segundos a minutos, dependendo dos diferentes programas de observação]\n\n![](/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q03_sol_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q03_sol_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q03_sol_fig3.png)",
+      "ferramentas": [
+        "Instrumentação & Telescópios"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q03_en_fig1.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q03_en_fig2.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q03_en_fig3.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q03_en_fig4.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q03_en_fig5.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/baao_2021_solutions_q03_en_fig6.png",
+          "legenda": ""
+        }
+      ]
     }
   ]
 }

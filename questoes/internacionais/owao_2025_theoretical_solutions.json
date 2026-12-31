@@ -1,223 +1,429 @@
 {
   "questoes": [
     {
-      "id": "OWAO-2025-OWAO2025-B01-Q03",
+      "id": "OWAO-2025-OWAO_202-Q01",
       "disciplina": "Astronomia",
-      "fonte": "IOAA",
-      "ano": 2025,
-      "macroArea": "Astronomia de Posição & Tempo",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "3. Fórmula correta para a área do segmento esférico (fração da esfera) — 1 ponto.\n\n4. Resposta numérica correta — 1 ponto.\n\n• Questão (d)\n\n1. Ideia para encontrar a resposta (entendendo que depende apenas de latitude e que um ponto equidistante precisa ser encontrado) — 2 pontos.\n\n2. Implementação analítica correta (baseada em fórmula) da ideia — 2 pontos.\n\n3. Resposta numérica para a latitude — 1 ponto.",
-      "dicas": [
-        "Lembre-se que o segmento esférico é definido por dois planos paralelos.",
-        "A fórmula da área do segmento esférico depende da latitude e do raio da esfera."
-      ],
-      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
-      "ferramentas": [
-        "Fórmulas de geometria esférica",
-        "Relações trigonométricas na esfera"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Fórmula correta para área do segmento esférico",
-          "peso": 14
-        },
-        {
-          "id": "c2",
-          "etapa": "Resposta numérica correta",
-          "peso": 14
-        },
-        {
-          "id": "c3",
-          "etapa": "Ideia de que a resposta depende apenas da latitude e do ponto equidistante",
-          "peso": 29
-        },
-        {
-          "id": "c4",
-          "etapa": "Implementação analítica baseada em fórmula",
-          "peso": 29
-        },
-        {
-          "id": "c5",
-          "etapa": "Resposta numérica para a latitude",
-          "peso": 14
-        }
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
-    },
-    {
-      "id": "OWAO-2025-OWAO2025-B02-Q04",
-      "disciplina": "Astronomia",
-      "fonte": "IOAA",
+      "fonte": "OWAO",
       "ano": 2025,
       "macroArea": "Sistema Solar",
       "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "capituloId": "m6-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
-      "enunciado": "Swing of the Spheres\n\nBecause of annual aberration, a G2V star (Sun-like) draws an ellipse on the celestial sphere with an eccentricity of 0.4. Its annual parallax is 1 % of the maximum aberrational shift.",
+      "enunciado": "Pausa Celestial\n\nDa oposição ao ponto de referência mais próximo, o diâmetro angular aparente de um asteroide diminui em 10%. Um ponto de referência é o ponto no qual o movimento aparente do asteroide se inverte. O observador está localizado na superfície da Terra. Assuma que a órbita do asteroide é circular e está no plano da eclíptica.\n\na) Determine o raio da órbita do asteroide.\n\nb) Quanto tempo passa entre esses dois momentos?",
       "dicas": [
-        "O deslocamento máximo de aberração anual é determinado pela velocidade orbital terrestre completa e corresponde a aproximadamente $10^{-4}$ rad (20,62 arcseconds).",
-        "A paralaxe anual é definida como o inverso do deslocamento angular em arcosegundos."
+        "Revise os fundamentos de Sistema Solar.",
+        "Verifique cuidadosamente todas as unidades e aproximações solicitadas."
       ],
-      "resolucao": "Solution:\n\na)\n\nThe maximum aberrational displacement is determined by the Earth’s full orbital velocity and is given by $\\theta = \\frac{v}{c} = 10^{-4}$ rad ≈ 20.62 arcseconds. Although one could use the Earth’s velocity at perihelion to account for orbital ellipticity, this refinement is not essential for this calculation.\n\nIn this case, the parallactic displacement is 0.2062 arcseconds, which corresponds to a distance of $r = \\frac{1}{\\theta} = 4.9$ parsecs.\n\nb)\n\nTo resolve details on the star’s disk, the telescope’s angular resolution must be finer than the star’s angular diameter. For a rough estimate, we can require the resolution to be better than approximately 0.2 times the angular size of the star.\n\nThe angular resolution of an optical interferometer is given by $\\alpha = \\frac{\\lambda}{D}$, where $\\lambda$ is the wavelength of observed radiation and $D$ is the baseline (the distance between the telescopes).\n\nThe angular diameter $d$ of the star is related to its physical radius $R$ and distance $r$: $d = \\frac{2R}{r}$.\n\nEquating the required resolution to the interferometer’s resolution gives:\n\n$$0.2 \\cdot \\frac{2R}{r} = \\frac{\\lambda}{D}$$\n\nUsing an observation wavelength of 550 nm (visible spectrum characteristic wavelength — green light), we can solve for the required baseline $D$:\n\n$$D = \\frac{\\lambda r}{0.4 R} = \\frac{(5.5 \\times 10^{-7}) \\cdot (4.9 \\times 3.1 \\times 10^{13})}{(0.4) \\cdot (6.96 \\times 10^5)} \\approx 3 \\times 10^2$ m.$\n\nThis calculated distance is similar to the maximum baseline of the CHARA optical interferometer.\n\nc)\n\nThe distance to the object is relatively small, so interstellar extinction is negligible.\n\nThe relation between the apparent magnitude $m$, absolute magnitude $M$, and distance $r$ (in parsecs) is:$$\n\nThe object described would be a bright, Sun-like star. However, no stars fitting this description are observed at the calculated distance of 4.9 pc. Most nearby stars are cooler than the Sun, and the well-known Alpha Centauri system is significantly closer. The star with parameters most similar to those in this problem is $\\tau$ Ceti: it is somewhat cooler (spectral type G8V) and slightly closer (3.7 pc) than the 4.9 pc distance we obtained.\n\nd)\n\nTo estimate the surface brightness of the star’s disk, we neglect limb darkening and assume uniform brightness across its surface. Under this assumption, the apparent magnitude $m$ of the entire disk can be related to the apparent magnitude per square arcsecond $\\mu$ using Pogson’s formula:$$m $- \\mu = -2.5$ \\log_{10} $\\left( \\frac{\\pi d^2}{4} \\right)$$$The angular diameter of the disk, expressed in terms of its physical diameter and distance, is converted to arcseconds as follows:$$$\\mu = m - 2.5$ \\log_{10} $\\left( \\frac{\\pi (2R)^2}{4 r^2} \\right$) = -10.6$$$m/\\text{arcsec}^2$$. e) The eccentricity of the aberration ellipse is related to the ecliptic latitude of the star. The minor axis of the aberration ellipse is related to the semi-major axis$a $= \\theta$$as$b = $a \\sin \\beta$$, whence the eccentricity is:$$e = \\sqrt{1 - \\frac{b^2}{a^2}} = \\cos \\beta.$$The ecliptic longitude of the star is unspecified. Consequently, we have to estimate the possible range of altitudes at upper culmination using the known ecliptic latitude$$\\beta$$and geographic latitude$$\\phi = 43.6^\\circ$$. To determine the corresponding declination$$\\delta$$, which is required for the altitude calculation, we apply the spherical law of cosines:$$\\sin \\delta = \\sin \\epsilon \\sin \\lambda \\cos \\beta + \\cos \\epsilon \\sin \\beta$$For the minimum and maximum declinations (when the star is near winter solstice or summer solstice): -$\\delta_{$\\text{min}$} $= \\beta - \\epsilon$$when$$\\sin \\lambda = -1$$-$\\delta_{$\\text{max}$} $= \\beta + \\epsilon$$when$$\\sin \\lambda = 1$$Given the Earth’s axial tilt$$\\epsilon = 23.4^\\circ$$, we have: - For northern celestial hemisphere:$\\delta_{$\\text{min}$} = $43.0^\\circ$$,$\\delta_{$\\text{max}$} = $89.8^\\circ$$- For southern celestial hemisphere:$\\delta_{$\\text{min}$} = $-89.8^\\circ$$,$\\delta_{$\\text{max}$} = $-43.0^\\circ$$(note: the sign convention for declination is reversed in this context) We now estimate the culmination altitudes. For the northern celestial hemisphere, the observer’s latitude falls within the calculated range of declinations, meaning the star can pass directly through the zenith (altitude$h = $90^\\circ$$) at upper culmination. The minimum and maximum possible altitudes are: - Minimum altitude:$h(\\delta_{$\\text{min}$}) = $90^\\circ -$ |$43.6^\\circ - 43.0^\\circ$| = $89.4^\\circ$$- Maximum altitude:$h(\\delta_{$\\text{max}$}) = $90^\\circ -$ |$43.6^\\circ - 89.8^\\circ$| = $43.8^\\circ$$. For the southern celestial hemisphere: - Minimum altitude:$h(\\delta_{$\\text{min}$}) = $90^\\circ -$ |$43.6^\\circ + 89.8^\\circ$| = $3.4^\\circ$$- Maximum altitude:$h(\\delta_{$\\text{max}$}) = $90^\\circ -$ |$43.6^\\circ + 43.0^\\circ$| = $-43.4^\\circ$$. Thus, the altitude at upper culmination ranges from$$-43.4^\\circ$$to$$90^\\circ$$.$$",
+      "resolucao": "a)\n\nUm ponto de equilíbrio é uma configuração em que a velocidade relativa entre o observador e o asteroide é dirigida ao longo da linha de visada, ou seja, não há componente tangencial relativa. Os pontos de equilíbrio são simétricos em relação à oposição.\n\nDeixe 𝜆 denotar a diferença nas longitudes heliocêntricas da Terra e do asteroide. A distância entre eles é\n\n$$𝐴𝐸^2 = 𝐸𝑆^2 + 𝐴𝑆^2 - 2𝐸𝑆 · 𝐴𝑆 cos(𝜆)$$\n\nb)\n\nExpressando os componentes tangenciais da velocidade:\n\n𝑣𝐾𝐸 = 𝑣𝐸 sin(𝑝) cos(𝑆𝐸𝐴) = 𝑣𝐸 cos(𝑆𝐸𝐴);\n\n𝑣𝐾𝐴 = 𝑣𝐴 sin(𝑝) cos(𝑆𝐴𝐸) = 𝑣𝐴 cos(𝑆𝐴𝐸).\n\nOnde 𝑎𝐸 é a semi-eixo maior da órbita da Terra e 𝑎𝐴 é a semi-eixo maior da órbita do asteroide.\n\n𝑣⃗𝐸 e 𝑣⃗𝐴\n\n𝑣‖𝐸 e 𝑣‖𝐴\n\n𝑣𝐾𝐸 e 𝑣𝐾𝐴\n\nFigure 1: On determining the position of the stationary point\n\nAplique o teorema de cosenos ao triângulo 𝑆𝐸𝐴:\n\n$$𝑆𝐴^2 = 𝑆𝐸^2 + 𝐴𝐸^2 - 2𝑆𝐸 · 𝐴𝐸 cos(𝑆𝐸𝐴)$$\n\n$$cos(𝑆𝐸𝐴) = (𝑆𝐸^2 + 𝐴𝐸^2 - 𝑆𝐴^2) / (2𝑆𝐸 · 𝐴𝐸)$$\n\n$$𝑆𝐸^2 = 𝑆𝐴^2 + 𝐴𝐸^2 - 2𝑆𝐴 · 𝐴𝐸 cos(𝑆𝐸𝐴)$$\n\n$$cos(𝑆𝐴𝐸) = (𝑆𝐴^2 + 𝐴𝐸^2 - 𝑆𝐸^2) / (2𝑆𝐴 · 𝐴𝐸)$$\n\n$$cos(𝑆𝐸𝐴) = 𝑎𝐸^2 / (𝑎𝐸^2 + 𝑎^2 cos(𝜆))$$\n\n$$cos(𝑆𝐴𝐸) = 𝑎^2 / (𝑎𝐸^2 + 𝑎^2 cos(𝜆))$$\n\nAssumindo órbitas circulares, igualamos os componentes tangenciais das velocidades orbitais:\n\n𝑣𝐾𝐸 = 𝑣𝐸 cos(𝑆𝐸𝐴) = 𝑣𝐴 cos(𝑆𝐴𝐸)\n\n𝑎𝐸 / (𝑎𝐸 + 𝑎 cos(𝜆)) = 𝑎 / (𝑎𝐸 + 𝑎 cos(𝜆))\n\n𝑎 cos(𝜆) / (𝑎𝐸 + 𝑎) = 𝑎 / (𝑎𝐸 + 𝑎 cos(𝜆))\n\na\n\n𝑎²\n\n𝐸` 𝑎² ´ 2𝑎𝐸𝑎cos 𝜆\n\n“\n\nc\n\n𝐺$M_\\odot$\n\n𝑎\n\n¨\n\n𝑎´ 𝑎𝐸cos 𝜆\n\na\n\n𝑎²\n\n𝐸` 𝑎² ´ 2𝑎𝐸𝑎cos 𝜆\n\n,\n\nA distância ao asteroide na oposição é 𝑟𝑜 = 𝑎 + 𝑎 cos(𝜆).\n\nA equação é derivada utilizando a relação geométrica envolvendo cos 𝜆. A razão dos tamanhos angulares do asteroide nestes dois pontos leva à seguinte equação:\n\np𝑎´ 𝑎𝐸q2 “ 0.92\n\nˆ\n\n𝑎2\n\n𝐸` 𝑎2 ´ 2𝑎𝐸𝑎¨ 𝑎?𝑎𝐸` 𝑎𝐸\n\n?𝑎\n\n𝑎?𝑎` 𝑎𝐸\n\n?𝑎𝐸\n\n˙\n\n.\n\nVamos medir as distâncias em au, onde 𝑎𝐸“ 1. A equação simplifica para:\n\n𝑎2 ´ 2𝑎` 1 “ 0.81\n\nˆ\n\n1 ` 𝑎2 ´ 2𝑎¨ 𝑎` ?𝑎\n\n𝑎?𝑎` 1\n\n˙\n\nùñ\n\n𝑎“ 5.6 au.\n\nb)\n\nEm seguida, determine o intervalo de tempo entre a oposição e o ponto de estacionário.\n\nA diferença nas longitudes heliocêntricas no ponto de estacionário é\n\n𝜆“ arccos 𝑎` ?𝑎\n\n𝑎?𝑎` 1 “ 56°.\n\nA variação na diferença das longitudes heliocêntricas está relacionada ao período sinódico 𝑆. Então, o intervalo de tempo é proporcional à diferença nas longitudes heliocêntricas:\n\n𝑆“\n\n𝑇𝑇‘\n\n𝑇´ 𝑇‘\n\n“ 𝑎1.5 ¨ 1\n\n𝑎1.5 ´ 1 “ 1.08y,\n\n∆𝑇“ 𝑆¨\n\n𝜆\n\n360° “ 0.17y “ 61d.",
       "ferramentas": [
-        "Cálculo de distância usando paralaxe ($r = 1/\\theta$)",
-        "Relação entre diâmetro angular e raio físico da estrela ($d = 2R/r$)"
+        "Sistema Solar"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
       "criteriosPontuacao": [
         {
           "id": "c1",
-          "etapa": "Análise correta das afirmativas e conceitos físicos",
-          "peso": 40
+          "etapa": "Geometric and kinematic relations for the stationary point",
+          "peso": 25
         },
         {
           "id": "c2",
-          "etapa": "Justificativa técnica consistente de cada item",
-          "peso": 40
+          "etapa": "Valid technique to solve the equation for the orbital radius",
+          "peso": 25
         },
         {
           "id": "c3",
-          "etapa": "Classificação final correta (V/F) de todos os itens",
-          "peso": 20
-        }
-      ]
-    },
-    {
-      "id": "OWAO-2025-OWAO2025-B03-Q01",
-      "disciplina": "Astronomia",
-      "fonte": "IOAA",
-      "ano": 2025,
-      "macroArea": "Mecânica Celeste",
-      "moduloId": "m2",
-      "capituloId": "m2-cap01",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "4\n\nTides on a Rod\n\nUm satélite de gradiente experimental consiste em um fino, rígido e massa nulo de comprimento L = 40 m com pequenas massas m = 500 kg em seus extremos. Seu centro se move em uma órbita circular a uma altitude h = 400 km acima da superfície terrestre.\n\nEm equilíbrio, o cabo está orientado radialmente para o centro da Terra.\n\nAssuma que o campo gravitacional terrestre é equivalente ao de uma massa pontual:\n\n$$g(r) = -GM/r^3.$$",
-      "dicas": [
-        "Use a relação entre velocidade orbital e raio da órbita para resolver parte (a)",
-        "Para pequenas correções, utilize expansão em série de Taylor"
-      ],
-      "resolucao": "Solução:\n\na)\n\nO raio da órbita do satélite é r0 = R + h. Para uma órbita circular, a aceleração centrípeta é fornecida pela gravidade:\n\n$$v^2 / r0 = GM / r0^2$$\n\nv0 = √(GM / r0)\n\n$$\\omega 0 = √(GM / r0³)$$\n\n$$T0 = 2\\pi √(r0³ / (GM))$$\n\n$$T0 = 2\\pi √((6.371 × 10⁶ m + 400 km)³ / (6.67 × 10⁻¹¹ m³/kg·s² × 5.97 × 10²⁴ kg))$$\n\n![Figura 1 (Página 16)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b03_q01_fig1.png)\n\n![Figura 2 (Página 20)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b03_q01_fig2.png)",
-      "ferramentas": [
-        "Relação de Kepler",
-        "Gravitação universal"
-      ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Análise correta das afirmativas e conceitos físicos",
-          "peso": 40
+          "etapa": "Correct numerical result",
+          "peso": 15
         },
         {
-          "id": "c2",
-          "etapa": "Justificativa técnica consistente de cada item",
-          "peso": 40
+          "id": "c4",
+          "etapa": "Synodic period, difference in heliocentric longitudes at the stationary point",
+          "peso": 25
         },
         {
-          "id": "c3",
-          "etapa": "Classificação final correta (V/F) de todos os itens",
-          "peso": 20
+          "id": "c5",
+          "etapa": "Correct numerical result",
+          "peso": 10
         }
-      ]
+      ],
+      "capituloRelacionado": "M6 · Cap. 01 — Sistema Solar, Planetas e Exoplanetas"
     },
     {
-      "id": "OWAO-2025-OWAO2025-B04-Q02",
+      "id": "OWAO-2025-OWAO_202-Q02",
       "disciplina": "Astronomia",
-      "fonte": "IOAA",
+      "fonte": "OWAO",
       "ano": 2025,
       "macroArea": "Carta Celeste & Observação",
       "moduloId": "m8",
       "capituloId": "m8-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
-      "enunciado": "O gráfico abaixo mostra a curva de luz em banda 𝑉 de um sistema binário eclipsante. Os eclipses são centrais.\n\n![](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b04_q02_fig1.png)",
+      "enunciado": "Ensemble Invernal\n\nO Triângulo Invernal é uma asterismo formado por Sirius, Prociona e Betegeuze.\n\nSuas\n\ncoordenadas equatoriais são listadas na tabela.\n\nEstrela\n\nAscensão Reta\n\nDeclinação\n\nSirius\n\n6h 45m\n\n´16° 451\n\nProcyon\n\n7h 40m\n\n`05° 101\n\nBetelgeuse\n\n5h 56m\n\n`07° 241\n\na) Escreva qual estrela é designada por cada número.\n\nb) Em qual fração da superfície da Terra todas as três estrelas do Triângulo Invernal estão sempre acima do horizonte?\n\nc) Em qual fração da superfície da Terra todas as três estrelas podem estar acima do horizonte ao mesmo tempo, pelo menos ocasionalmente?\n\nd) A que latitude todas as três estrelas podem estar na mesma altitude ao mesmo tempo?\n\nNegligenciar a refração atmosférica.",
       "dicas": [
-        "O sistema é um binário eclipsante central com duas estrelas de sequência principal.",
-        "A componente A0 V tem temperatura efetiva de 9700 K e é a mais quente."
+        "Revise os fundamentos de Carta Celeste & Observação.",
+        "Verifique cuidadosamente todas as unidades e aproximações solicitadas."
       ],
-      "resolucao": "Solução:\n\na)\n\nO sistema é um binário eclipsante central com duas estrelas de sequência principal. A componente mais quente é do tipo A0 V (𝑇A0 = 9700 K). Os valores de profundidade dos eclipses lidos no gráfico são:\n\n∆𝑚pri = 0.244 mag (mais profundo, estrela mais quente eclipsada);\n\n∆𝑚sec = 0.028 mag.\n\nA igual distância entre mínimos sucessivos e suas larguras iguais indicam que a órbita relativa é circular.\n\nUma queda de magnitude ∆𝑚 corresponde à perda fracionária de fluxo:\n\n$$𝛿 = 1 − 10^{-0.4 \\Delta 𝑚}.$$\n\nPortanto:\n\n$$𝛿pri = 1 − 10^{-0.4 × 0.244} ≈ 0.2013,$$\n\n$$𝛿sec = 1 − 10^{-0.4 × 0.028} ≈ 0.0255.$$\n\nPara um eclipse central em que a estrela mais fria passa na frente, a perda de fluxo observada no mínimo primário corresponde à parte da estrela mais quente escondida pela componente fria, enquanto no mínimo secundário corresponde ao total da componente fria:\n\n∆𝐹pri = 𝐼h,V × Ac,\n\n∆𝐹sec = 𝐼c,V × Ac.\n\nTomando a razão das perdas de luz (ou equivalentemente, das perdas fracionárias):\n\n$$k_V = I_h,V / I_c,V = ∆F_pri / ∆F_sec = \\delta pri / \\delta sec ≈ 0.2013 / 0.0255 ≈ 7.9.$$\n\nO valor da profundidade secundária também fixa a razão de áreas projetadas:\n\n$$\\delta sec = (I_c,V × Ac) / (I_h,V × Ah + I_c,V × Ac) = (Ac/Ah) × k_V / (1 + (Ac/Ah)) ≈ 0.207.$$\n\nPortanto, a razão de raio é:\n\nRc/Rh = √(Ac/Ah) ≈ √0.207 ≈ 0.455.\n\nConsidere A0 V como a componente mais quente e maior. Como as correções bolométricas são negligíveis para dwarfs do tipo A-G, podemos aproximar a razão de brilho na banda V por:\n\n$$T_h / T_c = k_V^{1/4} ≈ 7.9^{1/4} ≈ 1.68.$$\n\nIsso corresponde a uma estrela do tipo G2 V (com R_G2 ≈ 1.0 R_⊙ e R_A0 ≈ 2.2 R_⊙).\n\nb)\n\nA período orbital é lido como P = 1.5 dias. Usando a terceira lei de Kepler em unidades (au; yr; M_sun):\n\n$$a / au = [3.2 × (P / 365.25)^2]^{1/3} ≈ 0.038.$$\n\nc)\n\nAs estrelas são tão próximas que a variabilidade fora dos eclipses deve surgir de distorções elipsoidais e efeitos de reflexão. Cada estrela aquece o hemisfério do companheiro que a enfrenta, criando pontos quentes e variações de brilho. No entanto, a curva de luz mostrada tem ingresso e egresso quase verticais e mínimos planos, inconsistentes com atmosferas reais estelares (onde o efeito de darkening do limite suaviza os contatos e arredonda os mínimos). Portanto, o gráfico representa uma curva idealizada \"boxy\" em vez de um real.\n\nd)\n\nA0 V é usada como padrão \"branco\", com (B - V)_A0 = 0.00 mag. Para a componente G2 V, utilizamos o valor solar: (B - V)_G2 = 0.65 mag.\n\nO índice de cor fora dos eclipses do sistema é:\n\n$$(B - V)_out = (B - V)_A0 + \\Delta B - \\Delta V.$$\n\nCalculando os termos:\n\n$$\\Delta V = -2.5 log[(1 - \\delta sec)] ≈ -0.028,$$\n\n$$\\Delta B = -2.5 log[1 + (Ac/Ah) × 10^{-0.4 × 0.65}/k_V] ≈ -0.0155.$$\n\nPortanto, (B - V)_out ≈ 0.012 mag.\n\nNo mínimo primário, a estrela mais quente está parcialmente eclipsada:\n\n$$(B - V)_pri = \\Delta B_1 - \\Delta V_1 ≈ 0.015 mag.$$\n\nO índice de cor no mínimo secundário é (B - V)_sec = 0.00 mag, resultando em um gráfico quase plano com um pequeno \"bump\" vermelho no eclipse primário.\n\n![Figura 2 (Página 29)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b04_q02_fig2.png)\n\n![Figura 3 (Página 30)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b04_q02_fig3.png)",
+      "resolucao": "Solution:\n\na)\n\nThe stars in the figure can be identified in several ways.\n\nBetelgeuse (2) is located\n\nin the constellation of Orion, whose distinct asterism is clearly visible in the picture. Sirius,\n\nlabeled number 3, is the brightest star in the night sky. Procyon is labeled number 1.\n\nCelestial coordinates provide another method for orientation.\n\nThe position of the Orion\n\nconstellation is well-known — the celestial equator passes through Orion’s belt.\n\nThe star\n\nnumber 3 (Sirius) has a negative declination, as it lies noticeably lower in the sky. The remaining\n\ntwo stars can be distinguished by their right ascension. In the diagram, Procyon (1) is to the left\n\nof Betelgeuse (2), consistent with right ascension increasing counterclockwise when viewing the\n\ncelestial sphere from the north.\n\nb)\n\nThe Winter Triangle asterism includes stars both above and below the celestial equator.\n\nFor a star to be circumpolar at a given location, its declination must share the sign\n\nof the location’s latitude. Since the Winter Triangle contains stars with opposing declinations,\n\nit is impossible for the entire asterism to be circumpolar simultaneously at any point\n\non the Earth.\n\nTherefore, the fraction of the Earth’s surface from which the entire Winter\n\nTriangle is circumpolar is zero.\n\nc)\n\nTo determine the latitudes from which all stars in the asterism are visible (i.e., they all\n\nrise above the horizon), we require that each star’s upper culmination altitude is non-negative:\n\nℎ“ 90° ´ |𝜙´ 𝛿| ě 0°. Let us find the range of latitudes that satisfies this condition for both\n\nPage 5 of 31\n\nthe northernmost and southernmost stars in the group:\n\n$& % 90° ´ |𝜙´ 07° 241| ě 0°, 90° ´ |𝜙` 16° 451| ě 0° ùñ ´82° 361 ď 𝜙ď 73° 151. We have so far determined the range of latitudes where all stars in the asterism are theoretically visible (i.e., they each rise above the horizon at some point). However, we should verify that they can be observed simultaneously. At the northernmost latitude, we verify whether the other two stars are above the horizon at the moment of Sirius’s upper culmination. This occurs when the local sidereal time equals Sirius’s right ascension: 𝑠“ 𝛼“ 6h 45m. At the same moment the hour angles of Betelgeuse and Procyon are 𝑡𝐵“ 6h 45m ´ 5h 56m “ 49m “ 12.25°, 𝑡𝑃“ 6h 45m ´ 7h 40m “ ´55m “ ´13.75°. We then calculate the stars’ altitudes at these hour angles: sin ℎ𝐵“ sin 𝜙sin 𝛿𝐵` cos 𝜙cos 𝛿𝐵cos 𝑡𝐵, sin ℎ𝐵“ sin 73° 151 sin 7° 241 ` cos 73° 151 cos 7° 241 cos 12.25°, sin ℎ𝐵“ 0.40 ùñ ℎ𝐵“ 23.7° ą 0°; sin ℎ𝑃“ sin 𝜙sin 𝛿𝑃` cos 𝜙cos 𝛿𝑃cos 𝑡𝑃, sin ℎ𝑃“ sin 73° 151 sin 5° 101 ` cos 73° 151 cos 5° 101 cos p´13.75°q , sin ℎ𝑃“ 0.37 ùñ ℎ𝑃“ 21.4° ą 0°. At this moment, the other two stars are indeed above the horizon. As the latitude decreases from this maximum, the altitudes of all stars at culmination will initially increase. This continues until the northernmost star reaches the zenith. After this point, the culmination altitudes will begin to decrease as the stars culminate north of the zenith. Similarly, for the southernmost latitude, we check the visibility of the other stars at the moment of Betelgeuse’s upper culmination, which corresponds to the sidereal time 𝛼𝐵“ 5h 56m. The hour angles of Sirius and Procyon are: 𝑡𝑆“ 5h 56m ´ 6h 45m “ ´49m “ ´12.25°, 𝑡𝑃“ 5h 56m ´ 7h 40m “ ´1h 44m “ ´26.00°. Page 6 of 31 We then calculate the stars’ altitudes at these hour angles: sin ℎ𝑆“ sin 𝜙sin 𝛿𝑆` cos 𝜙cos 𝛿𝑆cos 𝑡𝑆, sin ℎ𝑆“ sin p´82°361q sin p´16°451q ` cos p´82°361q cos p´16°451q cos p´12.25°q , sin ℎ𝑆“ 0.41 ùñ ℎ𝑆“ 24° ą 0°. sin ℎ𝑃“ sin 𝜙sin 𝛿𝑃` cos 𝜙cos 𝛿𝑃cos 𝑡𝑃, sin ℎ𝑃“ sin p´82°361q sin 5°101 ` cos p´82°361q cos 5°101 cos p´26.00°q , sin ℎ𝑃“ 0.026 ùñ ℎ𝑃“ 1.5° ą 0°. At the moment of Betelgeuse’s upper culmination, the other two stars are also confirmed to be above the horizon. Therefore, the entire range of latitudes from ´82°361 to 73°151 is suitable for simultaneously observing the asterism. The fraction of the Earth’s surface area within this latitudinal range is given by 1 ´ 1 ´ sin 73° 151 2 ´ 1 ´ | sinp´82° 361q| 2 “ 0.97. d) If the altitudes of all stars in the triangle are equal, the zenith must be equidistant from the vertices of the triangle on the celestial sphere. Our goal is to find the equatorial coordinates p𝛼0; 𝛿0q of this point, which is equidistant from the three stellar positions. On the unit sphere, the condition for equal angular distances is equivalent to the dot products between the unit vector to the zenith and the unit vectors to each star being equal. Representing these vectors in the Cartesian equatorial coordinate system, we have: r𝑃“ ¨ ˚ ˚ ° cos 𝛿𝑃cos 𝛼𝑃 cos 𝛿𝑃sin 𝛼𝑃 sin 𝛿𝑃 ˛ ‹‹‚“ ¨ ˚ ˚ ° ´0.421 0.903 0.090 ˛ ‹‹‚, r𝑆“ ¨ ˚ ˚ ° cos 𝛿𝑆cos 𝛼𝑆 cos 𝛿𝑆sin 𝛼𝑆 sin 𝛿𝑆 ˛ ‹‹‚“ ¨ ˚ ˚ ° ´0.187 0.939 ´0.288 ˛ ‹‹‚, r𝐵“ ¨ ˚ ˚ ° cos 𝛿𝐵cos 𝛼𝐵 cos 𝛿𝐵sin 𝛼𝐵 sin 𝛿𝐵 ˛ ‹‹‚“ ¨ ˚ ˚ ° 0.017 0.992 0.129 ˛ ‹‹‚, r𝑧“ ¨ ˚ ˚ ° cos 𝛿0 cos 𝛼0 cos 𝛿0 sin 𝛼0 sin 𝛿0 ˛ ‹‹‚“ ¨ ˚ ˚ ° 𝑋0 𝑌0 𝑍0 ˛ ‹‹‚.$\n\n’\n\n’\n\n&\n\n’\n\n’\n\n%\n\nr𝑃¨ r𝑧“ r𝑆¨ r𝑧,\n\nr𝑃¨ r𝑧“ r𝐵¨ r𝑧,\n\n𝑋2\n\n0 ` 𝑌2\n\n0 ` 𝑍2\n\n0 “ 1\n\nùñ\n\n$’ ’ & ’ ’ % ´0.421𝑋0 ` 0.903𝑌0 ` 0.090𝑍0 “ ´0.187𝑋0 ` 0.939𝑌0 ´ 0.288𝑍0 , ´0.421𝑋0 ` 0.903𝑌0 ` 0.090𝑍0 “ 0.017𝑋0 ` 0.992𝑌0 ` 0.129𝑍0 , 𝑋2 0 ` 𝑌2 0 ` 𝑍2 0 “ 1. Page 7 of 31 We can solve the system by first expressing 𝑋0 and 𝑌0 in terms of 𝑍0 using the first two equations. Substituting these expressions into the third equation yields an equation for 𝑍0.$\n\n’\n\n’\n\n&\n\n’\n\n’\n\n%\n\n𝑋0 “ 6.929𝑍0 ,\n\n𝑌0 “ ´34.54𝑍0 ,\n\n𝑋2\n\n0 ` 𝑌2\n\n0 ` 𝑍2\n\n0 “ 1\n\nùñ\n\n’\n\n’\n\n&\n\n’\n\n’\n\n%\n\n𝑋0 “ 6.929𝑍0 ,\n\n𝑌0 “ ´34.54𝑍0 ,\n\n|𝑍0| “ | sin 𝛿0| “ 0.028.\n\nThe declination of the zenith point corresponds directly to the observer’s latitude. Therefore,\n\nthe possible observation latitudes are ˘ arcsinp0.028q “ ˘1.6°.\n\nFurthermore, the geometry of the configuration indicates that for an observer in the northern\n\nhemisphere the point of equal altitude will be located near the nadir. Conversely, for an observer\n\nin the southern hemisphere it will be near the zenith.\n\n![](/questoes/imagens/astronomia/internacionais/owao_2025_theoretical_solutions_q02_sol_fig1.png)",
       "ferramentas": [
         "Carta Celeste & Observação"
       ],
-      "capituloRelacionado": "M8 · Cap. 01 — Carta Celeste, Constelações e Observação",
       "criteriosPontuacao": [
         {
           "id": "c1",
-          "etapa": "Análise correta das afirmativas e conceitos físicos",
-          "peso": 40
+          "etapa": "Any meaningful drawing",
+          "peso": 11
         },
         {
           "id": "c2",
-          "etapa": "Justificativa técnica consistente de cada item",
-          "peso": 40
+          "etapa": "Correct answer (0)",
+          "peso": 22
         },
         {
           "id": "c3",
-          "etapa": "Classificação final correta (V/F) de todos os itens",
-          "peso": 20
+          "etapa": "Any approximately correct culminations are written down",
+          "peso": 22
+        },
+        {
+          "id": "c4",
+          "etapa": "Proof of simultaneity by any correct method",
+          "peso": 22
+        },
+        {
+          "id": "c5",
+          "etapa": "Correct formula for the area of the spherical segment (fraction of sphere)",
+          "peso": 11
+        },
+        {
+          "id": "c6",
+          "etapa": "Correct numerical answer",
+          "peso": 12
+        }
+      ],
+      "capituloRelacionado": "M8 · Cap. 01 — Carta Celeste, Constelações e Observação",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/owao_2025_theoretical_solutions_q02_en_fig1.png",
+          "legenda": ""
         }
       ]
     },
     {
-      "id": "OWAO-2025-OWAO2025-B05-Q02",
+      "id": "OWAO-2025-OWAO_202-Q03",
       "disciplina": "Astronomia",
-      "fonte": "IOAA",
+      "fonte": "OWAO",
       "ano": 2025,
-      "macroArea": "Carta Celeste & Observação",
-      "moduloId": "m8",
-      "capituloId": "m1-cap01",
-      "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
-      "enunciado": "What’s wrong\n\nSketch for p𝐵´ 𝑉q\n\n• Criterion (x)\n\nConsideration of the case where the A0 V star is the cooler component\n\n3 pt., includes 1 pt. for mentioning this case",
+      "enunciado": "Desvio das Esferas\n\nDevido ao desvio anual, uma estrela G2V (semelhante ao Sol) traça uma elipse na esfera celeste com uma excentricidade de 0.4. Sua paralaxe anual é 1% da máxima variação aberracional.\n\na) Determine a distância para a estrela.\n\nb) Estime a base mínima de um interferômetro óptico que possa resolver pelo menos alguns detalhes no disco estelar a tal distância.\n\nc) Qual é o magnitude aparente de tal objeto? Existem estrelas G2V conhecidas a tal distância?\n\nd) Estime a luminosidade superficial do disco estelar. Expresse o resultado em mag/arcsec².\n\ne) Encontre a possível faixa de altitude da culminação superior desta estrela para um observador na cidade de Sochi (43.6° N).",
       "dicas": [
-        "Verifique se a estrela é mais quente ou mais fria para determinar o comportamento do espectro.",
-        "Lembre-se de que o índice de cor B-V está relacionado à temperatura efetiva da estrela."
+        "Revise os fundamentos de Sistema Solar.",
+        "Verifique cuidadosamente todas as unidades e aproximações solicitadas."
       ],
-      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "resolucao": "a)\n\nO deslocamento aberracional máximo é determinado pela velocidade orbital completa da Terra e é dado por 𝜃“ 𝑣‘/𝑐“ 10⁴ rad = 20,62. Embora fosse possível usar a velocidade da Terra em periélio para levar em conta a ellipticidade orbital, essa refinamento não é essencial para este cálculo. Neste caso, o deslocamento paralático é de 0,2062, o que corresponde a uma distância de 𝑟“ 1/0,206 « 4,9 rpcs.\n\nb)\n\nPara resolver detalhes no disco da estrela, a resolução angular do telescópio deve ser mais fina do que o diâmetro angular da estrela. Para uma estimativa grosseira, podemos exigir que a resolução seja melhor do que aproximadamente 0,2 vezes o tamanho angular. Os participantes podem usar qualquer fator razoável para esta estimativa.\n\nA resolução angular de um interferômetro óptico é dada por:\n\n𝛼„ 𝜆\n\n𝐷,\n\nonde 𝜆 é o comprimento de onda da radiação observada e 𝐷 é a base (a distância entre os telescópios).\n\nO diâmetro angular 𝑑 da estrela está relacionado ao seu raio físico 𝑅 e distância 𝑟:\n\n𝑑“ 2𝑅\n\n𝑟.\n\nIgualando a resolução necessária à resolução do interferômetro, obtemos:\n\n0,2 ¨ 2𝑅\n\n𝑟„ 𝜆\n\n𝐷.\n\nUsando um comprimento de onda de observação de 550 nm (comprimento de onda característico do espectro visível — luz verde), podemos resolver para a base necessária 𝐷:\n\n𝐷„\n\n𝜆𝑟\n\n0,4𝑅d\n\n“ 5,5 ¨ 10⁷ m ¨ 4,9 ˆ 3,1 ¨ 10¹³ km\n\n0,4 ˆ 6,96 ¨ 10⁵ km\n\n„ 3 ¨ 10² m.\n\nEsta distância calculada é similar à base máxima do interferômetro óptico CHARA.\n\nc)\n\nA distância para o objeto é relativamente pequena, portanto a extinção interestelar é desprezível.\n\nA relação entre a magnitude aparente 𝑚, a magnitude absoluta 𝑀 e a distância 𝑟 (em parsecs) é:\n\n𝑚 = 𝑀 + 5 log(𝑟) − 4.8𝑚 + 5 log(4.9) − 3.3𝑚.\n\nO objeto descrito seria uma estrela brilhante, semelhante ao Sol. No entanto, nenhuma estrela com esta descrição é observada na distância calculada de 4.9 pc. A maioria das estrelas próximas é mais fria que o Sol, e o bem conhecido sistema Alpha Centauri está significativamente mais próximo. A estrela com parâmetros mais similares a estes no problema é 𝜏Ceti: é um pouco mais fria (tipo espectral G8V) e ligeiramente mais próxima (3.7 pc) do que a distância de 4.9 pc que obtivemos.\n\nd)\n\nPara estimar a luminosidade superficial do disco da estrela, negligenciamos o desaparecimento oblíquo e assumimos uniformidade de brilho em sua superfície. Sob esta suposição, a magnitude aparente do disco inteiro 𝑚 pode ser relacionada à magnitude aparente por unidade de arco-segundo 𝜇 usando a fórmula de Pogson:\n\n𝑚 = 𝜇log(𝑆/arcsec²) + 2.5 log(𝜋d²/4).\n\nO diâmetro angular do disco, expresso em termos de seu diâmetro físico e distância, é convertido para arco-segundos como:\n\n𝜇 = 10.6𝑚/arcsec².\n\nAlternativa. Pode-se relembrar que, na ausência de absorção, a luminosidade superficial de objetos não depende da distância. A quantidade desejada é igual à luminosidade superficial do disco solar. O diâmetro solar aparente é aproximadamente 311 “ 1 8602: 𝜇 “ ´26.7m ` 2.5 log 𝜋 ¨ 18602/4 ˘ “ ´10.6m/arcsec2.\n\ne)\n\nA excentricidade da elipse de aberração está relacionada à latitude eclíptica da estrela. O eixo menor da elipse de aberração está relacionado ao semi-eixo maior 𝑎 “ 𝜃as, e o eixo maior 𝑏 “ 𝜃sin 𝛽, portanto a excentricidade é\n\n𝑒 “\n\nc\n\n1 ´ 𝑏2\n\n𝑎2 “\n\nb\n\n1 ´ sin2 𝛽“ cos 𝛽.\n\nConsequentemente, para uma excentricidade de 𝑒 “ 0.4, a latitude eclíptica é 𝛽“ ˘ arccos 0.4 « ˘66.4°.\n\nPágina 10 de 31\n\nA longitude eclíptica da estrela não está especificada. Consequentemente, temos que estimar a possível faixa de altitudes na culminação superior usando a latitude eclíptica conhecida 𝛽 e a latitude geográfica 𝜙“ 43.6°. Para determinar a declinação correspondente 𝛿, que é necessária para o cálculo da altitude, aplicamos a lei dos cossenos esféricos:\n\nsin 𝛿“ sin 𝜀sin 𝜆cos 𝛽` cos 𝜀sin 𝛽.\n\nsin 𝛿min “ cos 𝜀sin 𝛽´ sin 𝜀cos 𝛽“ sinp𝛽` 𝜀q\n\nùñ\n\n𝛿min “ 𝛽´ 𝜀,\n\nsin 𝛿max “ cos 𝜀sin 𝛽` sin 𝜀cos 𝛽“ sinp𝛽` 𝜀q\n\nùñ\n\n𝛿max “ 𝛽` 𝜀.\n\nA declinação mínima ocorre quando a estrela está localizada próximo ao ponto da solstício de inverno (sin 𝜆“ ´1), e a declinação máxima ocorre próximo ao ponto da solstício de verão (sin 𝜆“ `1).\n\nHemisfério Norte\n\nHemisfério Sul\n\n𝛽“ `66.4°\n\n𝛽“ ´66.4°\n\n𝛿min “ `43.0°\n\n𝛿min “ ´89.8°\n\n𝛿max “ `89.8°\n\n𝛿max “ ´43.0°\n\nEstimamos agora as altitudes de culminação.\n\nPara o hemisfério celeste norte, a latitude do observador se encontra dentro da faixa calculada de declinações, o que significa que a declinação da estrela pode ser igual à latitude. Isso implica que a estrela pode passar diretamente pelo zênite (altitude ℎ“ 90°) na culminação superior. Para encontrar a altitude mínima possível na culminação superior, usamos os valores extremos de declinação:\n\nℎp𝛿minq “ 90° ´ |𝜙´ 𝛿min| “ 90° ´ |43.6° ´ 43.0°| “ 89.4°,\nℎp𝛿maxq “ 90° ´ |𝜙´ 𝛿max| “ 90° ´ |43.6° ´ 89.8°| “ 43.8°.\n\nAssim, a altitude na culminação superior varia de 43.8° a 90°.\n\nPara o hemisfério celeste sul,\n\nℎp𝛿minq “ 90° ´ |𝜙´ 𝛿min| “ 90° ´ |43.6° ` 43.0°| “ `3.4°,\nℎp𝛿maxq “ 90° ´ |𝜙´ 𝛿max| “ 90° ´ |43.6° ` 89.8°| “ ´43.4°.\n\nAssim, a altitude na culminação superior varia de -43.4° a 3.4°.",
       "ferramentas": [
-        "Análise espectral",
-        "Relação entre temperatura e índice de cor"
+        "Sistema Solar"
       ],
       "criteriosPontuacao": [
         {
           "id": "c1",
-          "etapa": "Mention of stellar deformation",
+          "etapa": "Estimate of maximum aberration",
+          "peso": 11
+        },
+        {
+          "id": "c2",
+          "etapa": "Parallax",
+          "peso": 11
+        },
+        {
+          "id": "c3",
+          "etapa": "Distance from parallax",
+          "peso": 22
+        },
+        {
+          "id": "c4",
+          "etapa": "Angular size of the star",
+          "peso": 22
+        },
+        {
+          "id": "c5",
+          "etapa": "Baseline length",
+          "peso": 22
+        },
+        {
+          "id": "c6",
+          "etapa": "Comparison with the Sun, using the apparent magnitude",
+          "peso": 12
+        }
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+    },
+    {
+      "id": "OWAO-2025-OWAO_202-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OWAO",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Marés em um Vativo\n\n𝑚\n\n𝑚\n\n𝐿\n\nUm satélite gradiômetro experimental consiste em um vativo fino, rígido e sem massa,\n\nde comprimento 𝐿“ 40 m com pequenas massas 𝑚“ 500 kg em suas extremidades. Seu centro\n\nse move em uma órbita circular a uma altitude ℎ“ 400 km acima da superfície da Terra.\n\nEm equilíbrio, o vativo é orientado radialmente em direção ao centro gravitacional da Terra.\n\nAssuma que o campo gravitacional da Terra é o mesmo que aquele de uma massa pontual:\n\n𝑔(𝑟) “ ´𝐺𝑀‘\n\n𝑟3\n\nr.\n\na) Determine o período orbital do satélite, desprezando o comprimento do vativo.\n\nb) Encontre uma pequena correção à velocidade circular do satélite que deriva do fato de que ele não é um ponto, mas possui um comprimento finito 𝐿:\n\n𝑣«\n\nd\n\n𝐺𝑀‘\n\n𝑅‘ ` ℎ\n\nˆ\n\n1 ` [algum número]\n\n𝐿2\n\np𝑅‘ ` ℎq2\n\n˙\n\n.\n\nc) Determine o período de pequenas oscilações do satélite em torno do equilíbrio no plano orbital, assumindo que o centro do satélite continua a se mover em uma órbita circular.",
+      "dicas": [
+        "Revise os fundamentos de Mecânica Celeste.",
+        "Verifique cuidadosamente todas as unidades e aproximações solicitadas."
+      ],
+      "resolucao": "a)\n\nO raio da órbita do satélite é $r_0 = R + h$. Para uma órbita circular, a aceleração centrípeta é fornecida pela gravidade:\n\n$$\\frac{v_0^2}{r_0} = \\frac{GM}{r_0^2}$$\n\n$$v_0 = \\sqrt{\\frac{GM}{r_0}}$$\n\n$$\\omega_0 = \\frac{GM}{r_0^3}$$\n\n$$T_0 = \\frac{2\\pi r_0}{v_0} = \\frac{2\\pi}{\\sqrt{\\frac{GM}{r_0}}} = 2\\pi \\sqrt{\\frac{r_0}{GM}} = 2\\pi \\sqrt{\\frac{6.371 \\times 10^6}{6.67 \\times 10^{11}}} = 2\\pi \\times 5.5 \\times 10^3 \\text{ s} = 92 \\text{ m} \\approx 1.5 \\text{ h}$$\n\nb)\n\nSeja $\\ell = L/2$ o comprimento da metade da haste. As posições dos seus pontos finais são $r = r_{COM} \\rho$, onde $| \\rho | = \\ell$. Por definição, a média deles dá o centro de massa (COM):\n\n$$r_{COM} = \\frac{r + r'}{2}$$\n\n$$|r_{COM}| = r_0$$\n\nComo as forças internas se cancelam, a segunda lei de Newton para o sistema dá\n\n$$2ma_{COM} = F + F' = ma + ma'$$\n\n$$a_{COM} = \\frac{G M}{r_0^2} \\left( \\frac{\\ell}{r_0} + \\frac{\\ell}{r_0} \\right) = \\frac{G M}{r_0^2} \\frac{2\\ell}{r_0} = \\frac{2G M \\ell}{r_0^3}$$\n\nConsiderando $x = \\frac{\\ell}{r_0} \\approx 1$, podemos calcular a aceleração gravitacional nos pontos finais usando a expansão binomial:\n\n$$g(r_0, \\ell) = \\frac{GM}{r_0^2} \\left( 1 + \\frac{\\ell}{r_0} \\right)^2 = \\frac{GM}{r_0^2} \\left( 1 + 2 \\frac{\\ell}{r_0} + \\frac{\\ell^2}{r_0^2} \\right) = \\frac{GM}{r_0^2} + \\frac{2GM \\ell}{r_0^3} + \\frac{GM \\ell^2}{r_0^4}$$\n\nA média dos dois valores cancela o termo 3ℓ²/r0²:\n\n$$a_{COM} = g(r_0, \\ell) + g(r_0, -\\ell) = \\frac{GM}{r_0^2} \\left( 1 + \\frac{2\\ell}{r_0} + \\frac{\\ell^2}{r_0^2} \\right) + \\frac{GM}{r_0^2} \\left( 1 - \\frac{2\\ell}{r_0} + \\frac{\\ell^2}{r_0^2} \\right) = \\frac{2GM \\ell}{r_0^3}$$\n\nAlternativamente, se $x = \\frac{\\ell}{r_0} \\approx 1$, temos:\n\n$$\\frac{1}{(1+x}^2} + \\frac{1}{(1-x}^2} = \\frac{1+2x+x^2+1-2x+x^2}{(1+x}^2(1-x)^2} = \\frac{2+2x^2}{(1-x^2}^2} = \\frac{2(1+x^2)}{(1-x^2}^2$$\n\n1 ` 3𝑥2 ` 2𝑥4\n\n1 ` p2𝑥2 ´ 3q𝑥4\n\nup to 𝑥2\n\n«\n\n2 ¨ p1 ` 3𝑥2q.\n\nEste resultado simplifica o cálculo da aceleração do centro de massa:\n\n𝑎COM “ 1\n\n2 p𝑔` ` 𝑔´q “ 𝐺M‘ ¨ 1\n\n2\n\n„\n\n1\n\np𝑟0 ` ℓq2 `\n\n1\n\np𝑟0 ´ ℓq2\n\nȷ\n\n“\n\n“ 𝐺M‘\n\n𝑟2\n\n0\n\n¨ 1\n\n2\n\n„\n\n1\n\np1 ` 𝑥q2 `\n\n1\n\np1 ´ 𝑥q2\n\nȷ\n\n« 𝐺M‘\n\n𝑟2\n\n0\n\nˆ\n\n1 ` 3ℓ2\n\n𝑟2\n\n0\n\n˙\n\n.\n\nPara uma órbita de centro de massa circular,\n\n𝑎COM “ 𝑣2\n\n𝑟0\n\nùñ\n\n𝑣2 « 𝐺M‘\n\n𝑟0\n\nˆ\n\n1 ` 3ℓ2\n\n𝑟2\n\n0\n\n˙\n\nùñ\n\n𝑣«\n\nc\n\n𝐺M‘\n\n𝑟0\n\nˆ\n\n1 ` 3\n\n8\n\n𝐿2\n\np𝑅‘ ` ℎq2\n\n˙\n\n.\n\nAssim, [algum número] “ 3\n\n8, e a correção relativa à velocidade é\n\n𝑣´ 𝑣0\n\n𝑣0\n\n“ 3\n\n8\n\nˆ\n\n𝐿\n\n𝑅‘ ` ℎ\n\n˙2\n\n“ 3\n\n8 ˆ\n\nˆ\n\n40 m\n\n6.371 ¨ 106 m ` 0.4 ¨ 106 m\n\n˙2\n\n“ 1.3 ¨ 10´11.\n\nc)\n\nQuando o viga é inclinada por um pequeno ângulo 𝜃, cada extremidade sente uma força que é\n\n• ligeiramente mais forte/fraca devido estar mais/mais distante, e\n\n• aponta em uma direção virada por um pequeno ângulo devido à extremidade ser deslocada lateralmente.\n\nA combinação desses efeitos produz um torque resultante em torno do centro de massa, que age\n\ncomo um torque restaurador:\n\n𝑀“ 𝐹` ¨ 𝐿\n\n2 sin 𝜃` ´ 𝐹´ ¨ 𝐿\n\n2 sin 𝜃´,\n\nonde\n\n𝐹˘ “ 𝑚¨ 𝑔p𝑟0 ˘ ℓcos 𝜃q,\n\n𝜃˘ « 𝜃¯ ℓsin 𝜃\n\n𝑟0\n\n.\n\nComeçamos expandindo a aceleração gravitacional em cada extremidade da viga 𝑔p𝑟0 ˘ ℓcos 𝜃q,\n\nobservando que ℓ/𝑟0 ! 1:\n\n𝑔p𝑟0 ˘ ℓcos 𝜃q “\n\n𝐺M‘\n\np𝑟0 ˘ ℓcos 𝜃q2 “ 𝐺M‘\n\n𝑟2\n\n0\n\nˆ\n\n1 ˘ ℓcos 𝜃\n\n𝑟0\n\n˙´2\n\n“ 𝐺M‘\n\n𝑟2\n\n0\n\n„\n\n1 ¯ 2ℓcos 𝜃\n\n𝑟0\n\n` ¨ ¨ ¨\n\nȷ\n\n.\n\nPara pequenos ângulos 𝜃! 1, utilizamos as aproximações sin 𝜃« 𝜃, cos 𝜃« 1. O torque restaurador\n\nem torno do centro de massa, calculado até o primeiro ordem, é\n\n𝑀« 𝐺M‘𝑚\n\n𝑟2\n\n0\n\n¨ ℓ𝜃¨\n\n„ˆ\n\n1 ´ 2 ℓ\n\n𝑟0\n\n˙\n\n¨\n\nˆ\n\n1 ´ ℓ\n\n𝑟0\n\n˙\n\n´\n\nˆ\n\n1 ` 2 ℓ\n\n𝑟0\n\n˙\n\n¨\n\nˆ\n\n1 ` ℓ\n\n𝑟0\n\n˙ȷ\n\n« ´6𝐺M‘𝑚\n\n𝑟2\n\n0\n\nℓ2\n\n𝑟0\n\n𝜃.\n\nO momento de inércia das duas massas nas extremidades em relação ao COM no plano orbital é\n\n𝐽“ 2𝑚ℓ2.\n\nUtilizando o torque acima, obtemos a equação de movimento para um oscilador harmônico\n\n𝐽:𝜃“ 𝑀\n\nùñ\n\n:𝜃` 3𝐺M‘\n\n𝑟3\n\n0\n\n𝜃“ 0.\n\nPortanto, a frequência angular e o período de pequenas libertações são:\n\n𝜔osc “\n\n?\n\n3 ¨\n\nd\n\n𝐺M‘\n\n𝑟3\n\n0\n\n“\n\n?\n\n3𝜔0,\n\n𝑇osc “ 2𝜋\n\n𝜔osc\n\n“ 𝑇0\n\n?\n\n3 “ 5.5 ¨ 103 s\n\n1.73\n\n“ 3.2 ¨ 103 s = 53m « 0.9h.\n\nAtalho elegante.\n\nNo referencial co-rotacional com o centro de massa do bastão,\n\no potencial efetivo combina a gravidade da Terra e o potencial centrífugo:\n\n𝑈p𝑟q “ ´𝐺M‘\n\n𝑟\n\n´ 1\n\n2𝜔2\n\n0𝑟2.\n\nO centro de massa está em equilíbrio mecânico no raio orbital 𝑟“ 𝑟0, satisfazendo:\n\n𝑈1p𝑟q\n\nˇˇˇ\n\n𝑟“𝑟0 “ 0 “ 𝐺M‘\n\n𝑟2\n\n0\n\n´ 𝜔2\n\n0𝑟0\n\nùñ\n\n𝜔2\n\n0 “ 𝐺M‘\n\n𝑟3\n\n0\n\n,\n\nque é a expressão padrão para a velocidade angular orbital.\n\nPara pequenas deflexões angulares, o sistema pode ser modelado como dois pêndulos simples de comprimento 𝐿/2, oscilando no campo gravitacional efetivo, cada um em um campo uniforme com aceleração\n\n$$g_{eff} = \\frac{3GM}{r^3}$$\n\n$$T_{osc} = \\frac{2\\pi}{d} \\frac{L/2}{g_{eff}} = \\frac{2\\pi}{d} \\frac{L/2}{\\frac{3GM}{r^3}} = T_0 \\cdot \\frac{r^3}{3GM}$$\n\nonde 𝑇0 é o período de tempo original.",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Correct expression for the period",
+          "peso": 14
+        },
+        {
+          "id": "c2",
+          "etapa": "Calculations and correct answer",
+          "peso": 14
+        },
+        {
+          "id": "c3",
+          "etapa": "Correct Newton’s 2nd law",
+          "peso": 14
+        },
+        {
+          "id": "c4",
+          "etapa": "Correct series expansion",
+          "peso": 29
+        },
+        {
+          "id": "c5",
+          "etapa": "Correct numerical result",
+          "peso": 14
+        },
+        {
+          "id": "c6",
+          "etapa": "Correct harmonic motion equation",
+          "peso": 15
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "OWAO-2025-OWAO_202-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "OWAO",
+      "ano": 2025,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Acima da Fotosfera\n\nPara uma estrela da sequência principal,\n\na diferença na aceleração pela queda livre entre a fotosfera\n\ne a borda superior do cromosfera (10 000 km acima da fotosfera),\n\nmedida acima do polo da estrela, é de 8 m/s². Também se sabe que, a partir da borda superior\n\ndo cromosfera, apenas 0,7 % da fotosfera total é visível.\n\na) Estime a massa, o raio e a temperatura da estrela.\n\nb) A qual classe espectral e de luminosidade esta estrela pertence?\n\nc) Estime o período rotacional mínimo possível da estrela.",
+      "dicas": [
+        "Revise os fundamentos de Sistema Solar.",
+        "Verifique cuidadosamente todas as unidades e aproximações solicitadas."
+      ],
+      "resolucao": "O\n\nCP\n\nRP\n\nR\n\nr\n\nh\n\nθ\n\nθ\n\na)\n\nUm observador (ponto 𝑂) a uma altura ℎ acima da fotosfera de uma estrela de raio 𝑅 vê um disco parabólico definido pelo ângulo 𝜃.\n\nA expressão para o ângulo sólido (Ω) subtendido por este disco é:\n\nΩ = 2𝜋p1 + cos 𝜃q,\n\nonde cos 𝜃 = R/h.\n\nA fração 𝑓 da totalidade de 4𝜋 estereádianos é, portanto:\n\n$$𝑓 = Ω / 4𝜋 = (2𝜋p1 + cos 𝜃q) / (4𝜋) = 1 * cos 𝜃 / 2 = 1 * (R/h)^2 = h^2/ (2R^2).$$\n\nResolvendo para o raio 𝑅:\n\n$$R = h * √(2𝑓) = h * √(2 * (h^2/ (2R^2))) = h * √(h^2/R^2) = h/R.$$\n\nA aceleração da gravidade livre a uma distância 𝑟 do centro é:\n\n$$g = GM / r^2$$\n\nA diferença na aceleração gravitacional entre duas localizações é:\n\n$$\\Delta g = GM / R^2 * GM / (R^2 + h^2) = GM^2 / (R^2(R^2 + h^2))$$\n\nDado que h = R, a expressão entre parênteses se simplifica para:\n\n$$GM^2 / (R^2(R^2 + R^2)) = GM^2 / (R^2 * 2R^2) = GM^2 / (2R^4) = GM / (2R^3)$$\n\nPortanto,\n\n$$\\Delta g = GM / (2R^3)$$\n\nResolvendo para a massa:\n\n$$M = \\Delta g * R^3 / (2G) = (8 m/s^2) * (7.0 * 10^8 m)^3 / (2 * 6.67 * 10⁻^1^1 m^3 kg⁻^1 s⁻^2)$$\n\nM ≈ 2.06 * 10³⁰ kg ≈ 1.04 * M☉\n\nUsando a relação massa-luminosidade L ≈ M⁴, encontramos a luminosidade relativa ao Sol:\n\n$$L/L☉ = M/M☉^4 = 1.044 ≈ 1.2.$$\n\nA lei de Stefan-Boltzmann (L = 4πR²σT⁴) em termos relativos é:\n\n$$L/L☉ = (R/R☉)^2 * (T/T☉)^4$$\n\n$$T = L / (4\\pi R^2\\sigma ) = L/L☉ * (R☉/R)^2 * (T☉/T)^4$$\n\n$$T = 1.2 * (R☉/R)^2 * (T☉/T)^4$$\n\nOnde R = h/R e T = T☉/T, então:\n\nL/L☉ = 1.2\n\n1.044\n\n1.02 « 1.04.\n\nb)\n\nTais temperaturas são típicas de estrelas G-tipo iniciais ou F-tipo tardias. Elas são bastante similares ao Sol (G2 V, 5778 K). A estrela está na sequência principal (classe de luminosidade V).\n\nc)\n\nO período de rotação mínimo ocorre quando a velocidade equatorial da estrela atinge a primeira velocidade cósmica (circular). Neste limite, a força centrífuga equilibra a gravidade no equador. Portanto, o período correspondente mínimo é o período orbital:\n\n$$T_{min} = \\frac{2\\pi R}{v_{max}} = \\frac{2\\pi}{\\sqrt{g c R^3}}$$\n\nonde:\n\n$$G = 6.67 \\times 10^{-11} \\frac{N m^2}{kg^2}$$\n\n$$M = 2 \\times 10^{30} kg$$\n\n$$\\mu = 2 \\times 10^{30} kg$$\n\n$$\\pi = 3.14$$\n\nd)\n\nÉ importante notar que esta é uma estimativa simplificada.\n\nNa realidade, à medida que a velocidade de rotação aumenta, a estrela se deforma em um esferoide oblato. Um tratamento mais preciso exigiria o modelagem da superfície como um equipotencial, onde a gravidade efetiva incorpora o potencial centrífugo. No entanto, para o propósito de uma estimativa grosseira, o modelo esférico é adequado.\n\n![](/questoes/imagens/astronomia/internacionais/owao_2025_theoretical_solutions_q05_sol_fig1.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Maximum possible velocity on the equator or equivalent",
+          "peso": 50
+        },
+        {
+          "id": "c2",
+          "etapa": "Minimum rotational period",
+          "peso": 50
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "OWAO-2025-OWAO_202-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "OWAO",
+      "ano": 2025,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "6\n\nVislumbre do GLIMPSE\n\nO aglomerado GLIMPSE-C01 está localizado na Via Láctea.\n\nA ponta da rampa dos gigantes vermelhos\n\n(TRGB) corresponde a uma magnitude aparente de 𝐾𝑝 8.7m. Sua magnitude absoluta, assumindo\n\numa metalicidade de rFe/Hs “ ´1.5, é 𝑀𝐾𝑝“ ´6.1m (Ivanov et al., 2005).\n\na) Assumindo que a extinção é 𝑎𝐾𝑝 0.45 mag/kpc, estime a distância para o aglomerado.\n\nb) Estime a extinção total 𝐴𝑉 no espectro V, dada as coordenadas galácticas do aglomerado:\n\nlatitude 𝑏“ 0°, longitude 𝑙“ 31°.\n\nNota. Segundo Rieke & Lebofsky (1985), 𝑎𝑉/𝑎𝐾𝑝“ 9.\n\nc) Na realidade, a extinção, mesmo no espectro 𝐾𝑝, é incerta: 𝑎𝐾𝑝 0.45 ˘ 0.08 mag/kpc.\n\nEncontre a incerteza na distância.\n\nd) Este aglomerado é mais provável um aglomerado globular ou um aglomerado aberto? Explique.",
+      "dicas": [
+        "Revise os fundamentos de Sistema Solar.",
+        "Verifique cuidadosamente todas as unidades e aproximações solicitadas."
+      ],
+      "resolucao": "a)\n\nA relação entre a magnitude aparente, a magnitude absoluta, a distância e a extinção interestelar é dada por\n\n𝐾“ 𝑀𝐾´ 5 ` 5 lgp𝑟/pcq ` 𝑎𝐾¨ p𝑟/1000 pcq\n\n$$\\upsilon$$\n\n5 lgp𝑟/pcq ` 0.45 ¨ p𝑟/1000 pcq = 19.8m.\n\nResolvemos esta equação numericamente utilizando o método da bisseção. Como ambos os termos no lado esquerdo são funções monotonicamente crescentes de 𝑟, a equação possui uma única raiz. Definimos a função:\n\n𝑓p𝑟q “ 5 lgp𝑟/pcq ` 0.45 ¨ p𝑟/1000 pcq ´ 19.8.\n\nAvalizamos esta função em vários pontos de teste para delimitar a raiz:\n\n𝑟/pc\n\nr1000\n\n10000s\n\nr3000\n\n5000s\n\n4000\n\n𝑓p𝑟q\n\n´4.35\n\n4.70\n\n´1.06\n\n0.94\n\n0.01\n\nPortanto, a distância é aproximadamente 4 kpc.\n\nb)\n\nO problema fornece a razão dos coeficientes de absorção em duas bandas. Dado a distância previamente determinada e o coeficiente de absorção no 𝐾-band, a absorção total no 𝑉-band é:\n\n𝐴𝑉“ 𝑎𝑉¨ 𝑟“ 9𝑎𝐾¨ 𝑟“ 9 ˆ 0.45 mag/kpc ˆ 4 kpc = 16.2 mag.\n\nc) A incerteza no valor da extinção é significativa. Embora esta incerteza seja simétrica no espaço de magnitude, ela se traduz em uma faixa de distâncias possíveis assimétrica. O método mais direto para determinar esta faixa é calcular a distância utilizando os limites superior e inferior do coeficiente de extinção:\n\n5 lgp𝑟min/pcq ` 0.53 ¨ p𝑟min/1000 pcq = 19.8m\n\n$$\\upsilon$$\n\n𝑟min “ 3.7 ¨ 103 pc.\n\n5 lgp𝑟max/pcq ` 0.37 ¨ p𝑟max/1000 pcq = 19.8m\n\n𝑟max “ 4,3 × 10³ pc.\n\nAssim, considerando o arredondamento, a estimativa da distância é 4,0 ± 0,3 kpc.\n\nNa realidade, um cálculo mais preciso utilizando dados iniciais melhores provavelmente resultaria em uma incerteza superior ligeiramente maior, revelando um intervalo de erro assimétrico.\n\nd)\n\nA condição especificada de baixa metalicidade elimina imediatamente a possibilidade de um aglomerado aberto jovem.\n\nA alta magnitude absoluta do ápice da rampa dos gigantes vermelhos indica a presença de estrelas altamente luminosas e evoluídas. Essa população estelar é mais típica de um aglomerado globular ou de um aglomerado aberto muito antigo — o último sendo bastante raro. A localização do objeto no plano galáctico, combinada com sua longitude apontando para a região central, é consistente com a distribuição conhecida de aglomerados globulares, que podem ter tais coordenadas.\n\nEm conclusão, o objeto é mais provavelmente um aglomerado globular (o que é consistente com sua identidade real), embora um aglomerado aberto antigo permaneça uma possibilidade teórica remota.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Equation relating stellar magnitudes, distance, and absorption",
           "peso": 20
         },
         {
           "id": "c2",
-          "etapa": "Mention of hot spots",
-          "peso": 20
+          "etapa": "Number of possible solutions to the equation",
+          "peso": 13
         },
         {
           "id": "c3",
-          "etapa": "Mention of limb darkening",
-          "peso": 20
+          "etapa": "Correct answer",
+          "peso": 13
         },
         {
           "id": "c4",
-          "etapa": "Quantitative analysis of pB-Vq curve",
-          "peso": 20
+          "etapa": "Relation for absorption in two bands",
+          "peso": 13
         },
         {
           "id": "c5",
-          "etapa": "Schematic drawing",
-          "peso": 20
+          "etapa": "Correct answer",
+          "peso": 13
+        },
+        {
+          "id": "c6",
+          "etapa": "Correct reasoning concerning the cluster’s classification",
+          "peso": 28
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "OWAO-2025-OWAO_202-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "OWAO",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "7\n\nNada a Fazer\n\nUma espaçonave se move ao longo de uma elipse de transferência de Hohmann no plano eclíptico da Terra para Júpiter. Esta elipse toca a órbita da Terra no periélio e a órbita de Júpiter no afélio.\n\na) Quanto tempo a espaçonave levaria para viajar da Terra para Júpiter ao longo desta trajetória?\n\nNo verdadeiro anomalista 𝜃₀ “ 90° (distância heliocêntrica 𝑟𝑓), o motor é acionado brevemente. A espaçonave recebe uma variação de velocidade *w* com magnitude |*w*| = 1/2 |*v𝑓*|, onde *v𝑓* é sua velocidade atual.\n\nO impulso faz um ângulo 𝑖₀ “ 20° ao plano da órbita inicial, e sua projeção no eclípto é alinhada com a velocidade inicial. Assume-se que as órbitas da Terra e de Júpiter são circulares e estão no mesmo plano.\n\nb) Em que ângulo 𝛾 a velocidade do vetor da espaçonave é desviada após o impulso?\n\nc) Determine o semi-eixo maior, a excentricidade e a inclinação da nova órbita após o impulso.\n\nd) A que distância acima da órbita de Júpiter (𝑟𝑧) a espaçonave passará?\n\n𝑟𝑧\n\n𝑎𝐽\n\n𝑟𝑓\n\nv𝑓\n\nv\n\nw\n\n𝛾\n\n𝑖₀\n\n𝜃₀",
+      "dicas": [
+        "Revise os fundamentos de Sistema Solar.",
+        "Verifique cuidadosamente todas as unidades e aproximações solicitadas."
+      ],
+      "resolucao": "a)\n\nPrimeiramente, determinamos o semi-eixo maior e a excentricidade da elipse de transferência de Hohmann:\n\n$a_0$ “ $a'_0$ ` $a_J$\n\n$2$ “ 1.00 au ` 5.20 au\n\n$2$ “ 3.10 au,\n\n$e_0$ “ 1 ´ $a'_0$\n\n$a_0$ “ 1 ´ 1.00\n\n3.10 “ 0.68.\n\nVamos estimar o tempo de viagem.\n\nA transferência ao longo da elipse de Hohmann cobre metade\n\nde sua circunferência, portanto o tempo de voo é metade de seu período orbital:\n\n$\\Delta T$/yr = 1/2$p$a_0/auq$3/2$ “ 1/2 ˆ 3.103/2 « 2.70.\n\nb)\n\nA distância do Sol em uma órbita elíptica depende da anomalia verdadeira como segue:\n\n$r_p\\theta_q$ “ $a_p(1 + e^2)q$ $1$ ` $e\\cos\\theta$.\n\nPara $\\theta_0$ “ 90° obtemos\n\n$r_f$“ $a_0$ `\n\n1 ´ $e^2$\n\n0\n\n˘\n\n“ 3.10 au ˆ p1 ´ 0.682q “ 1.68 au.\n\nPodemos então encontrar a velocidade neste ponto usando a equação de vis-viva:\n\n$v_f^2$ “ $G(M_\\odot)$\n\nˆ 2\n\n$r_f$\n\n´ 1\n\n$a_0$\n\n˙\n\n$\\hat{u}$ñ\n\n$v_f$“\n\nd\n\n6.67 ¨ 10´11\n\nm3\n\nkg ¨ s2 ˆ 1.99 ¨ 1030 kg\n\n1.496 ¨ 1011 m ˆ\n\nˆ 2\n\n1.68 ´\n\n1\n\n3.10\n\n˙\n\n“ 27.8 km/s.\n\nA magnitude do incremento de velocidade é |w| “ $w$“ 0.5$v_f$“ 13.9 km/s. A magnitude final do vetor de velocidade do foguete após o impulso pode ser encontrada aplicando o teorema de cosenos ao triângulo de vetores de velocidade:\n\n$v^2$ “ $v_f^2$ ` $w^2$ ´ 2$v_f$¨ $w$¨ cos 180° ´ $i_0q$\n\n$\\hat{u}$ñ\n\n$v$Lkm\n\ns “ ?\n\n27.82 ` 13.92 ` 2 ˆ 27.8 ˆ 13.9 ˆ cos 20° “ 41.2.\n\nFinalmente, determinamos os novos parâmetros orbitais. O ângulo de inclinação $\\gamma$ do vetor de velocidade em relação ao plano da eclíptica é encontrado aplicando o teorema de cosenos novamente:\n\n$w^2$ “ $v_f^2$ ` $v^2$ ´ 2$v_v_f$cos $\\gamma$\n\n$\\hat{u}$ñ\n\n$\\gamma$“ arccos $v_f^2$ ` $v^2$ ´ $w^2$\n\n“ arccos 27.82 ` 41.22 ´ 13.92\n\n2 ˆ 41.2 ˆ 27.8\n\n“ 6.6°.\n\nc)\n\nO semi-eixo maior da nova órbita é encontrado utilizando a equação de Vis-Viva:\n\n𝑣2 “ 𝐺($M_\\odot$)\n\nˆ 2\n\n𝑟𝑓\n\n´ 1\n\n𝑎\n\n˙\n\nùñ\n\n𝑎“\n\n𝑟𝑓\n\n2 ´ 𝑣2𝑟𝑓\n\n𝐺($M_\\odot$)\n\n“\n\n1.68 au\n\n2 ´ p41.2 ¨ 103 m/s2 ˆ 1.68 ˆ 1.496 ¨ 1011 m\n\n6.67 ¨ 10-11 m3/s2 ˆ 1.99 ¨ 1030 kg\n\n“ ´1.4 au.\n\nA órbita é hiperbólica. Estimamos a excentricidade da órbita utilizando a conservação do momento angular. Isso requer encontrar o ângulo entre o vetor velocidade novo e o vetor raio.\n\nIntroduzimos um sistema de coordenadas cartesiano com sua origem no Sol. O eixo x é direcionado para o vértice do parâmetro focal, o eixo y para o apogeu da órbita de Hohmann e o eixo z é perpendicular ao plano eclíptico. O ângulo entre r𝑓 e v𝑓 é então determinado a partir da lei da conservação do momento angular:\n\n𝑣𝑓𝑟𝑓sin 𝛼“\n\nb\n\n𝐺Md𝑎0p1 ´ 𝑒2\n\n0q “\n\na\n\n𝐺Md𝑟𝑓\n\nùñ\n\n𝛼“ 55.9°.\n\nOs componentes do vetor velocidade v𝑓 são:\n\n𝑣𝑓,𝑥“ 𝑣𝑓cos 𝛼“ 15.6 km/s,\n\n𝑣𝑓,𝑦“ 𝑣𝑓sin 𝛼“ 23.0 km/s,\n\n𝑣𝑓,𝑧“ 0 km/s.\n\nO novo vetor velocidade v, que está inclinado ao plano eclíptico, tem uma projeção no plano eclíptico que também forma um ângulo 𝛼 com o vetor raio. Seus componentes são:\n\n𝑣𝑥“ 𝑣cos 𝛼cos 𝛾“ 22.9 km/s,\n\n𝑣𝑦“ 𝑣sin 𝛼cos 𝛾“ 33.9 km/s,\n\n𝑣𝑧“ 𝑣sin 𝛾“ 4.8 km/s.\n\nO vetor posição r𝑓 tem componentes:\n\n𝑟𝑓,𝑥“ 𝑟𝑓“ 1.68 au,\n\n𝑟𝑓,𝑦“ 0 au,\n\n𝑟𝑓,𝑧“ 0 au.\n\nO ângulo 𝛽 entre **r<sub>f</sub>** e **v** é encontrado a partir do produto escalar:\n\ncos 𝛽 = (v · r<sub>f</sub>) / (v · v)\n\nonde v · r<sub>f</sub> = v<sub>x</sub>r<sub>f,x</sub> + v<sub>y</sub>r<sub>f,y</sub> + v<sub>z</sub>r<sub>f,z</sub>\n\ncos 𝛽 = 0.557\n\n𝛽 = 56.1°.\n\nPágina 23 de 31\n\nA excentricidade da nova órbita é calculada usando a conservação do momento angular:\n\nv r<sub>f</sub> sin 𝛽 = a (G M<sub>☉</sub> / a<sup>2</sup>) e<sup>2</sup>\n\nonde a é o semi-eixo maior, G é a constante gravitacional, M<sub>☉</sub> é a massa do Sol, e e é a excentricidade.\n\ne = √(1 - (b<sup>2</sup>/a<sup>2</sup>))\n\ne = √(1 - (1.68 × 10<sup>3</sup> m/s<sup>2</sup>)<sup>2</sup> / (1.496 × 10<sup>11</sup> m<sup>2</sup>)) ≈ 1.9\n\nA inclinação orbital é determinada a partir da componente z do vetor momento angular:\n\nL = r ̂ v ̂ = (r<sub>f,x</sub>v<sub>y</sub> - r<sub>f,y</sub>v<sub>x</sub>) / r<sub>f</sub>\n\ninclinação = arcsin(L<sub>z</sub> / L)\n\ninclinação = 8°.\n\nd)\n\nPara determinar o ponto onde a espaçonave passará acima da órbita de Júpiter, usamos a condição de que sua posição no sistema de coordenadas definido anteriormente deve satisfazer r<sup>2</sup><sub>x</sub> + r<sup>2</sup><sub>y</sub> = a<sup>2</sup><sub>J</sub>\n\nCalculando esta posição com precisão requer encontrar o ângulo de rotação da linha dos ápices em relação ao vetor raio no ponto de manobra (o nó ascendente da órbita). Começamos encontrando a anomalia verdadeira 𝜃<sub>1</sub> da manobra no trajeto hiperbólico:\n\nr<sub>f</sub> = a(1 + e<sup>2</sup>) / (1 - e cos 𝜃<sub>1</sub>)\n\ncos 𝜃<sub>1</sub> = 1/e\n\n𝜃<sub>1</sub> = 0°\n\nA inclinação da nova órbita em relação à eclíptica é dada por:\n\ninclinação = arcsin(L<sub>z</sub> / L)\n\ninclinação = 8°.\n\n1\n\n1.9\n\np´1.4q ˆ p1 ´ 1.92q\n\n1.68\n\n´ 1\n\nȷ\n\n“ 0.62\n\nùñ\n\n𝜃1 “ 51°.\n\nSeja 𝑟 a distância do Sol a um ponto na trajetória. As coordenadas cartesianas do ponto são definidas como:\n\n𝑟𝑥“ 𝑟cos𝜃´ 𝜃1q,\n\n𝑟𝑦“ 𝑟sin𝜃´ 𝜃1q cos 𝑖,\n\n𝑟𝑧“ 𝑟sin𝜃´ 𝜃1q sin 𝑖.\n\nA condição para passar acima da órbita de Júpiter leva à seguinte equação após substituir a equação orbital:\n\np𝑟cos𝜃´ 𝜃1qq2 ` p𝑟sin𝜃´ 𝜃1q cos 𝑖q2 “ 𝑎𝐽²,\n\n1\n\np1 ` 𝑒cos 𝜃q2 ¨\n\n`\n\ncos2𝜃´ 𝜃1q ` sin2𝜃´ 𝜃1q cos2 𝑖\n\n˘\n\n“\n\nˆ\n\n𝑎𝐽\n\n𝑎p1 ´ 𝑒2q\n\n˙2\n\n.\n\nEsta equação é resolvida para a anomalia verdadeira 𝜃 usando o método da bisseção.\n\nDefinimos a função\n\n𝑓p𝜃q “\n\n1\n\np1 ` 𝑒cos 𝜃q2 ¨\n\n`\n\ncos2𝜃´ 𝜃1q ` sin2𝜃´ 𝜃1q cos2 𝑖\n\n˘\n\n´\n\nˆ\n\n𝑎𝐽\n\n𝑎p1 ´ 𝑒2q\n\n˙2\n\n.\n\nOs valores da função em vários pontos de teste são listados na tabela abaixo.\n\n𝜃\n\nr10°\n\n100°s\n\nr75°\n\n90°s\n\nr95°\n\n99°s\n\n98°\n\n𝑓p𝜃q\n\n´1.86\n\n0.227\n\n´1.53\n\n´0.99\n\n´0.56\n\n0.03\n\n´0.15\n\nO zero da equação está entre 𝜃“ 98° e 𝜃“ 99°. Para uma solução aproximada, tomamos 𝜃“ 99°. A coordenada 𝑧 correspondente é então\n\n𝑟𝑧“ 𝑎p1 ´ 𝑒2q\n\n1 ` 𝑒cos 𝜃sin𝜃´ 𝜃1q sin 𝑖« 0.54 au.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Formula for the elliptical radius vector, substituting 𝜃0 “ 90˝",
+          "peso": 12
+        },
+        {
+          "id": "c2",
+          "etapa": "Velocity at the impulse point using the vis-viva equation",
+          "peso": 12
+        },
+        {
+          "id": "c3",
+          "etapa": "Correct estimate for the semi-major axis",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Angle 𝛼on the initial orbit and projections of r𝑓and v𝑓",
+          "peso": 12
+        },
+        {
+          "id": "c5",
+          "etapa": "Expressions for the angle 𝛽and for the magnitude of angular momentum",
+          "peso": 12
+        },
+        {
+          "id": "c6",
+          "etapa": "Correct estimate for the eccentricity",
+          "peso": 27
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/owao_2025_theoretical_solutions_q07_en_fig1.png",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "OWAO-2025-OWAO_202-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "OWAO",
+      "ano": 2025,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "8\n\nMisturas Estelares\n\nA figura mostra a curva de luz de um sistema binário eclipsante observado no λband.\n\nOs eclipses no sistema são centrais. Ambos os componentes são estrelas da sequência principal, e um possui tipo espectral A0 V.\n\n´0.2\n\n0.0\n\n0.2\n\n0.4\n\n0.6\n\n0.8\n\n1.0\n\n1.2\n\n1.4\n\n1.6\n\n1.8\n\n0.00\n\n0.05\n\n0.10\n\n0.15\n\n0.20\n\n0.25\n\nTempo [dias]\n\nMagnitude Relativa\n\na) Determine o tipo espectral do segundo componente do sistema.\n\nb) Estime a distância entre os dois componentes do sistema.\n\nc) O que está errado com a curva de luz fornecida?\n\nd) Esboce a curva do índice de cor p𝐵´ 𝑉q do sistema como função da fase orbital, ainda assumindo a validade da curva de luz fornecida.",
+      "dicas": [
+        "Revise os fundamentos de Sistema Solar.",
+        "Verifique cuidadosamente todas as unidades e aproximações solicitadas."
+      ],
+      "resolucao": "a)\n\nA figura mostra a curva de luz no espectro V de um sistema binário de eclipse central. Um dos componentes é um A0 V com 𝑇A0 ≈ 9700 K. As duas profundezas de eclipse, lidas da curva, são:\n\n∆𝑚pri = 0,244 mag (eclipse mais profundo, estrela mais quente eclipsada);\n\n∆𝑚sec = 0,028 mag.\n\nO espaçamento igual entre os mínimos sucessivos, juntamente com suas larguras iguais, indicam que a órbita relativa é circular.\n\nA variação de magnitude ∆𝑚 corresponde a uma perda fracionária de fluxo\n\n$$\\delta = 10⁻^0˙^4 \\Delta 𝑚.$$\n\nPortanto:\n\n$$\\delta pri = 10⁻^0˙^4 ^0˙^2^4^4 = 0,2013,$$\n\n$$\\delta sec = 10⁻^0˙^4 ^0˙^0^2^8 = 0,0255.$$\n\nPara um eclipse central em que a estrela menor (mais fria) passa na frente, a perda de fluxo observada no mínimo primário corresponde ao fluxo no espectro V da porção da estrela mais quente oculta pela companheira mais fria, enquanto no mínimo secundário corresponde ao fluxo total da estrela mais fria sendo obscurecida:\n\n∆𝐹pri = 𝐼ℎ,𝑉𝐴𝑐,\n\n∆𝐹sec = 𝐼𝑐,𝑉𝐴𝑐,\n\nonde 𝐴𝑐 denota a área projetada da estrela fria e 𝐼ℎ,𝑉 e 𝐼𝑐,𝑉 são as grandezas de brilho superficial no espectro V das estrelas quentes e frias, respectivamente. A razão entre as duas perdas de fluxo (ou, equivalentemente, as perdas fracionárias correspondentes) dá:\n\n𝑘𝑉 = 𝐼ℎ,𝑉\n\n𝐼𝑐,𝑉\n\n= ∆𝐹pri\n\n∆𝐹sec\n\n$$= \\delta pri$$\n\nδsec\n\n= 0,2013\n\n0,0255 = 7,9.\n\nA profundidade secundária também fixa a razão da área projetada:\n\n$$\\delta sec =$$\n\n𝐹𝑐,𝑉\n\n𝐹ℎ,𝑉 * 𝐹𝑐,𝑉\n\n=\n\n𝐼𝑐,𝑉𝐴𝑐\n\n𝐼ℎ,𝑉𝐴ℎ\n\n=\n\n𝐴𝑐\n\n𝐴ℎ\n\n* 𝑘𝑉\n\n$$= 𝑘𝑉 \\delta sec$$\n\n= 7,9 ˆ 0,0255\n\n1.  0.0255 “ 0.207,\n\n    para que a razão de raios seja\n\n    $$\\frac{R_c}{R_h}$$\n\n    em relação a\n\n    $$\\frac{A_c}{A_h}$$?$$0.207 “ 0.455.\n\n    Agora consideramos A0 V como o componente mais quente e maior.\n\n    Como as correções bolométricas são desprezíveis para anãs A–G, podemos assumir que 𝐼bol ≈ 𝑇4\n\n    e aproximar a razão de brilho da banda V por$$$\\frac{T_h}{T_c}$$$« 𝑘^(1/4)$$$\\frac{V}{7.91/4}$$$« 1.68.\n\n    Com 𝑇h ≈ 𝑇A0 ≈ 9700 K, a temperatura do companheiro segue como 𝑇c ≈ 𝑇h/1.68 ≈ 5.77 × 10³ K,\n\n    o que corresponde a uma estrela G2 V semelhante ao Sol. A razão de raios derivada dos mínimos da curva de luz é consistente com 𝑅G2 ≈ 1.0 𝑅d e 𝑅A0 ≈ 2.2 𝑅d.\n\n    b)\n\n    Adote massas principais 𝑀A0 V ≈ $2.2\\,M_\\odot$ e MG2 V ≈ $1.0\\,M_\\odot$. Da curva de luz, lemos o período orbital 𝑃 ≈ 1.5 d.\n\n    Assim, a terceira lei de Kepler em unidades (au; yr; $M_\\odot$) dá:$$$\\frac{a}{au} = 3a \\frac{P}{yr}^2$$$«$$$\\frac{3.2 \\times 10^{3}}{365.25}$$$˙2^(1/3)\n\n    « 0.038;\n\n    𝑎 ≈ 0.038 au = 5.7 × 10⁶ km « 8 𝑅d.\n\n    c)\n\n    Observe que 𝑅A0 V + 𝑅G2 V ≈ 2.2 𝑅d + 1.0 𝑅d ≈ 3.2 𝑅d.\n\n    A0 V\n\n    G2 V\n\n    Borda da Lobe de Roche\n\n    Figura 2: Visão esquemática do sistema\n\n    Como as estrelas estão tão perto, a variabilidade de fora de eclipse deve surgir tanto da distorção elipsoidal quanto dos efeitos de reflexão. Cada estrela aquece a hemisfério do seu companheiro que a enfrenta, criando pontos quentes e variações de brilho. A curva de luz plotada, no entanto, mostra variações quase constantes.\n\nAs mínimas de ingressos e egresso e as mínimas planas são inconsistentes com as atmosferas estelares reais: o escorrimento da luz nas bordas suaviza os contatos e arredonda as mínimas. A figura, portanto, representa uma curva de luz idealizada, “caixa”, em vez de uma realista.\n\nd)\n\nAs estrelas A0 V são usadas como “padrões brancos” de calibração, com p𝐵´𝑉qA0 “ 0.00 mag. Para o componente G2 V, adotamos o valor solar da tabela de constantes, p𝐵´𝑉qG2 “ 0.65 mag.\n\nO índice de cor fora de eclipse do sistema é:\n\np𝐵´𝑉qout “ \u0018 \u0018 \u0018 \u0018 \u0018\n\n: 0\n\np𝐵´𝑉qA0\n\n` ∆𝐵´ ∆𝑉.\n\nAqui ∆𝐵 e ∆𝑉 denotam as mudanças nas magnitudes do sistema causadas pela presença do componente secundário.\n\nPágina 28 de 31\n\n∆𝑉“ ´2.5 lg 𝐹ℎ,𝑉` 𝐹𝑐,𝑉\n\n𝐹ℎ,𝑉\n\n“ 2.5 lgp1 ´ 𝛿secq “ 2.5 lgp1 ´ 0.0255q “ ´0.028,\n\n∆𝐵“ ´2.5 lg 𝐹ℎ,𝐵` 𝐹𝑐,𝐵\n\n𝐹ℎ,𝐵\n\n“ ´2.5 lg 𝐹ℎ,𝑉` 𝐹𝑐,𝑉¨ 10´0.4ˆ0.65\n\n𝐹ℎ,𝑉\n\n“\n\n“ ´2.5 lg 𝐼ℎ,𝑉𝐴ℎ` 𝐼𝑐,𝑉𝐴𝑐¨ 10´0.4ˆ0.65\n\n𝐼ℎ,𝑉𝐴ℎ\n\n“ ´2.5 lg\n\nˆ\n\n1 ` 𝐴𝑐¨ 10´0.4ˆ0.65\n\n𝑘𝑉𝐴ℎ\n\n˙\n\n“\n\n“ ´2.5 lg\n\nˆ\n\n1 ` 0.207\n\n7.9\n\nˆ 10´0.4ˆ0.65\n\n˙\n\n“ ´0.0155.\n\n6 p𝐵´𝑉qout “ 0.012 mag.\n\nNo mínimo primário, a estrela mais quente é parcialmente eclipsada. O sistema torna-se ligeiramente mais avermelhado:\n\n∆𝑉1 “ ´2.5 lg\n\n𝐹ℎ,𝑉¨\n\n´\n\n1 ´ 𝐴𝑐\n\n𝐴ℎ\n\n¯\n\n` 𝐹𝑐,𝑉\n\n𝐹ℎ,𝑉\n\n“ ´2.5 lg\n\n𝐼ℎ,𝑉𝐴ℎ¨\n\n´\n\n1 ´ 𝐴𝑐\n\n𝐴ℎ\n\n¯\n\n` 𝐼𝑐,𝑉𝐴𝑐\n\n𝐼ℎ,𝑉𝐴ℎ\n\n“\n\n“ ´2.5 lg\n\n„ˆ\n\n1 ´ 𝐴𝑐\n\n𝐴ℎ\n\n˙\n\n` 𝐴𝑐\n\n𝐴ℎ\n\n¨ 1\n\n𝑘𝑉\n\nȷ\n\n“ ´2.5 lg\n\n„\n\n1 ´ 𝐴𝑐\n\n𝐴ℎ\n\nˆ\n\n1 ´ 1\n\n𝑘𝑉\n\n˙ȷ\n\n“\n\n“ ´2.5 lg\n\n„\n\n1 ´ 0.207 ˆ 6.9\n\n7.9\n\nȷ\n\n“ 0.217,\n\n∆𝐵1 “ ´2.5 lg\n\n𝐹ℎ,𝐵¨\n\n´\n\n1 ´ 𝐴𝑐\n\n𝐴ℎ\n\n¯\n\n` 𝐹𝑐,𝐵\n\n𝐹ℎ,𝐵\n\n“2.5 lg$$$F_{h,V}$ \\propto $\\frac{1}{A_c}$$$$$A_h$$¯\n\n` $F_c,V \\propto 10^{0.4} \\times 0.65$$$F_{h,V}$$“\n\n“2.5 lg$$I_{h,VAh} \\propto $\\frac{1}{A_c}$$$$$A_h$$¯\n\n` $I_c,VAc \\propto 10^{0.4} \\times 0.65$$$I_{h,VAh}$$“\n\n“2.5 lg$$\\propto $\\frac{1}{A_c}$$$$$A_c$$$$A_h$$¨ 10^{0.4} $\\times 0.65$$$$$kV$$ȷ\n\n“\n\n“2.5 lg$$\\propto $\\frac{1}{A_c}$$$$$A_c$$$$A_h$$ˆ 10^{0.4} $\\times 0.65$$$$$kV$$˙ȷ\n\n“\n\n“2.5 lg$$\\propto $\\frac{1}{A_c}$$$$$A_c$$$$A_h$$ˆ 10^{0.4} $\\times 0.65$$$7.9 ˙ȷ “ 0.232. 6 pB’Vqpri “ ∆B1 ´ ∆V1 = 0.015 mag. Brief consistency check: ∆V1 “ ∆mpri ´ ∆msec. At secondary minimum only the A0 star remains visible, so pB’Vqsec “ 0.00 mag. Hence the color index curve is nearly flat, with a tiny red “bump” at primary eclipse and a small blueward excursion (back to « 0) at secondary eclipse (see Fig. 3). Page 29 of 31 ´0.2´0.1 0.0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1.0 1.1 1.2 1.3 0.000 0.005 0.010 0.015 Orbital Phase Color Index pB’Vq Figure 3: Sketch of the color index curve of the system Let A0 V be the cooler star. With 𝑇c“ 𝑇A0 “ 9700 K, the companion’s temperature is 𝑇h“ 𝑇cˆ 1.68 « 16.3 ˆ 103 K, corresponding to a B3–B4 V star. Taking 𝑅A0 “ 2.2 𝑅d, the radius ratio derived from the light curve minima gives 𝑅h“ 𝑅c 0.455 « 4.8 𝑅d. However, a typical B3–B4 V star has 𝑅B3–B4 « 3.5 𝑅d, significantly smaller than the required value. Such stars have a significant bolometric correction, which strongly affects the temperature estimate. We adopt the bolometric correction approximation (see Fig. 4) BCV = 5.0 lg T/K = 4 0.8 , T<sub>e</sub> = 10<sup>4</sup> K. A condição de auto-consistência relaciona a razão de brilho bolométrica da superfície (9T<sub>4</sub>) à razão V-band medida k<sub>V</sub>:$$$\\frac{T_4}{T_4} = \\frac{h}{k_V} \\cdot \\frac{BCV_p T_h q}{10^{0.4}}$$$$$T_h $= \\frac{10^{10}}{ \\sqrt[3]{\\frac{9.7 \\times 10^3}{T_e^2}}} \\cdot \\frac{T_A^0}{10^{10}} \\cdot \\frac{10^{0.4}}{ \\sqrt[3]{\\frac{9.7 \\times 10^3}{T_e^2}}} \\cdot 3.7 \\times 10^4$$$\n\nEste corresponde a uma estrela muito quente do tipo espectral O. Tais estrelas têm raios significativamente maiores que R<sub>h</sub> (em torno de 7 R<sub>d</sub> ou mais). Portanto, mesmo levando em conta a correção bolométrica, não é possível desenvolver este caso.\n\nA única composição possível do sistema é A0 V + G2 V.\n\nFigura 4: Relação entre correção bolométrica e temperatura efetiva de acordo com Flower (1996)\n\n![](/questoes/imagens/astronomia/internacionais/owao_2025_theoretical_solutions_q08_sol_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/owao_2025_theoretical_solutions_q08_sol_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/owao_2025_theoretical_solutions_q08_sol_fig3.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Ratio of the stars’ temperatures",
+          "peso": 27
+        },
+        {
+          "id": "c2",
+          "etapa": "Spectral type",
+          "peso": 18
+        },
+        {
+          "id": "c3",
+          "etapa": "Mass-luminosity relation or a comparable method",
+          "peso": 18
+        },
+        {
+          "id": "c4",
+          "etapa": "Semi-major axis of the relative orbit (correct method + answer)",
+          "peso": 18
+        },
+        {
+          "id": "c5",
+          "etapa": "Mention of stellar deformation",
+          "peso": 9
+        },
+        {
+          "id": "c6",
+          "etapa": "Mention of hot spots",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/owao_2025_theoretical_solutions_q08_en_fig1.png",
+          "legenda": ""
+        }
+      ]
     }
   ]
 }
