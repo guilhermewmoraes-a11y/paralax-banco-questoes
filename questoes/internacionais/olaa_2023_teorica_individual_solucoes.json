@@ -132,7 +132,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "Qual é a altura angular do Sol nesse momento? (2 pontos)\n\nO Sol está no meridiano ao meio-dia (culminação superior) em 21 de junho, quando sua declinação é δ = 23.4°. A altura angular h pode ser calculada usando a fórmula:\n\nh = 90° − φ + δ\n\nCom φ = 35° (latitude do local), obtemos h = 63.4°.",
+      "enunciado": "Qual é a altura angular do Sol nesse momento? (2 pontos)\n\nO Sol está no meridiano ao meio-dia (culminação superior) em 21 de junho, quando sua declinação é δ = 23.4°. A altura angular h pode ser calculada usando a fórmula:\n\n$$h = 90° − \\phi + \\delta$$\n\nCom φ = 35° (latitude do local), obtemos h = 63.4°.",
       "dicas": [
         "A altura angular do Sol no meridiano é calculada por h = 90° - φ + δ, onde φ é a latitude e δ a declinação solar.",
         "No hemisfério sul, o Sol ao meio-dia está ao norte da vertical, então a sombra aponta para o sul."

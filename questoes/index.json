@@ -1,17 +1,9 @@
 {
-  "atualizadoEm": "2026-12-31 10:38:58",
-  "totalQuestoes": 1079,
-  "totalProvas": 166,
-  "totalSemGabarito": 107,
+  "atualizadoEm": "2026-12-31 11:25:40",
+  "totalQuestoes": 974,
+  "totalProvas": 151,
+  "totalSemGabarito": 58,
   "provas": [
-    {
-      "arquivo": "questoes/internacionais/baao_r2_2024.json",
-      "pdf": "internacionais/baao/BAAO_R2_2024.pdf",
-      "fonte": "BAAO",
-      "ano": 2024,
-      "totalQuestoes": 5,
-      "semGabarito": 3
-    },
     {
       "arquivo": "questoes/internacionais/baao_r2_2024_solutions.json",
       "pdf": "internacionais/baao/BAAO_R2_2024_solutions.pdf",
@@ -29,28 +21,12 @@
       "semGabarito": 0
     },
     {
-      "arquivo": "questoes/internacionais/baao_2022.json",
-      "pdf": "internacionais/baao/BAAO_2022.pdf",
-      "fonte": "BAAO",
-      "ano": 2022,
-      "totalQuestoes": 5,
-      "semGabarito": 1
-    },
-    {
       "arquivo": "questoes/internacionais/baao_2022_solutions.json",
       "pdf": "internacionais/baao/BAAO_2022_solutions.pdf",
       "fonte": "BAAO",
       "ano": 2022,
       "totalQuestoes": 7,
       "semGabarito": 5
-    },
-    {
-      "arquivo": "questoes/internacionais/baao_2021.json",
-      "pdf": "internacionais/baao/BAAO_2021.pdf",
-      "fonte": "BAAO",
-      "ano": 2021,
-      "totalQuestoes": 6,
-      "semGabarito": 1
     },
     {
       "arquivo": "questoes/internacionais/baao_2021_solutions.json",
@@ -61,14 +37,6 @@
       "semGabarito": 3
     },
     {
-      "arquivo": "questoes/internacionais/baao_2020.json",
-      "pdf": "internacionais/baao/BAAO_2020.pdf",
-      "fonte": "BAAO",
-      "ano": 2020,
-      "totalQuestoes": 5,
-      "semGabarito": 1
-    },
-    {
       "arquivo": "questoes/internacionais/baao_2020_solutions.json",
       "pdf": "internacionais/baao/BAAO_2020_solutions.pdf",
       "fonte": "BAAO",
@@ -77,27 +45,11 @@
       "semGabarito": 0
     },
     {
-      "arquivo": "questoes/internacionais/baao_2019.json",
-      "pdf": "internacionais/baao/BAAO_2019.pdf",
-      "fonte": "BAAO",
-      "ano": 2019,
-      "totalQuestoes": 6,
-      "semGabarito": 0
-    },
-    {
       "arquivo": "questoes/internacionais/baao_2019_solutions.json",
       "pdf": "internacionais/baao/BAAO_2019_solutions.pdf",
       "fonte": "BAAO",
       "ano": 2019,
       "totalQuestoes": 0,
-      "semGabarito": 0
-    },
-    {
-      "arquivo": "questoes/internacionais/baao_2018.json",
-      "pdf": "internacionais/baao/BAAO_2018.pdf",
-      "fonte": "BAAO",
-      "ano": 2018,
-      "totalQuestoes": 5,
       "semGabarito": 0
     },
     {
@@ -301,28 +253,12 @@
       "semGabarito": 0
     },
     {
-      "arquivo": "questoes/internacionais/barra_2023_teo_q.json",
-      "pdf": "internacionais/ira/Barra 2023 Teo Q.pdf",
-      "fonte": "IOAA",
-      "ano": 2023,
-      "totalQuestoes": 4,
-      "semGabarito": 1
-    },
-    {
       "arquivo": "questoes/internacionais/barra_2023_teo_s.json",
       "pdf": "internacionais/ira/Barra 2023 Teo S.pdf",
       "fonte": "IOAA",
       "ano": 2023,
       "totalQuestoes": 14,
       "semGabarito": 2
-    },
-    {
-      "arquivo": "questoes/internacionais/owao_2023_practical_round_problems.json",
-      "pdf": "internacionais/owao/OWAO 2023 Practical Round Problems.pdf",
-      "fonte": "IOAA",
-      "ano": 2023,
-      "totalQuestoes": 0,
-      "semGabarito": 0
     },
     {
       "arquivo": "questoes/internacionais/owao_2023_practical_round_solutions.json",
@@ -333,14 +269,6 @@
       "semGabarito": 0
     },
     {
-      "arquivo": "questoes/internacionais/owao_2023_theoretical_round_problems.json",
-      "pdf": "internacionais/owao/OWAO 2023 Theoretical Round Problems.pdf",
-      "fonte": "IOAA",
-      "ano": 2023,
-      "totalQuestoes": 2,
-      "semGabarito": 1
-    },
-    {
       "arquivo": "questoes/internacionais/owao_2023_theoretical_round_solutions.json",
       "pdf": "internacionais/owao/OWAO 2023 Theoretical Round Solutions.pdf",
       "fonte": "IOAA",
@@ -349,24 +277,8 @@
       "semGabarito": 0
     },
     {
-      "arquivo": "questoes/internacionais/owao_2022_practical_round_problems.json",
-      "pdf": "internacionais/owao/OWAO 2022 Practical Round Problems.pdf",
-      "fonte": "IOAA",
-      "ano": 2022,
-      "totalQuestoes": 0,
-      "semGabarito": 0
-    },
-    {
       "arquivo": "questoes/internacionais/owao_2022_practical_round_solutions.json",
       "pdf": "internacionais/owao/OWAO 2022 Practical Round Solutions.pdf",
-      "fonte": "IOAA",
-      "ano": 2022,
-      "totalQuestoes": 1,
-      "semGabarito": 0
-    },
-    {
-      "arquivo": "questoes/internacionais/owao_2022_theoretical_round_problems.json",
-      "pdf": "internacionais/owao/OWAO 2022 Theoretical Round Problems.pdf",
       "fonte": "IOAA",
       "ano": 2022,
       "totalQuestoes": 1,
@@ -723,14 +635,6 @@
       "ano": 2026,
       "totalQuestoes": 7,
       "semGabarito": 1
-    },
-    {
-      "arquivo": "questoes/internacionais/usaao_2025.json",
-      "pdf": "internacionais/usaaao/Usaao 2025.pdf",
-      "fonte": "USAAAO",
-      "ano": 2025,
-      "totalQuestoes": 6,
-      "semGabarito": 0
     },
     {
       "arquivo": "questoes/internacionais/usaaao_first_exam_2025_solutions.json",
@@ -1213,14 +1117,6 @@
       "semGabarito": 0
     },
     {
-      "arquivo": "questoes/listas_treinamentos/listas_treinamentos.json",
-      "pdf": "listas/treinamentos/LIstas Treinamentos.pdf",
-      "fonte": "Vinhedo Teórica",
-      "ano": 2021,
-      "totalQuestoes": 24,
-      "semGabarito": 24
-    },
-    {
       "arquivo": "questoes/treinamentos/2021_p1_gabarito.json",
       "pdf": "nacionais/treinamentos_teorica/2021_P1_Gabarito.pdf",
       "fonte": "Vinhedo Teórica",
@@ -1237,28 +1133,12 @@
       "semGabarito": 0
     },
     {
-      "arquivo": "questoes/treinamentos/p1_2021.json",
-      "pdf": "nacionais/treinamentos_teorica/P1-2021.pdf",
-      "fonte": "Vinhedo Teórica",
-      "ano": 2021,
-      "totalQuestoes": 10,
-      "semGabarito": 4
-    },
-    {
       "arquivo": "questoes/treinamentos/p2_2021.json",
       "pdf": "nacionais/treinamentos_teorica/P2-2021.pdf",
       "fonte": "Vinhedo Teórica",
       "ano": 2021,
       "totalQuestoes": 9,
       "semGabarito": 0
-    },
-    {
-      "arquivo": "questoes/treinamentos/treinamentos_teoricas.json",
-      "pdf": "nacionais/treinamentos_teorica/Treinamentos Teóricas.pdf",
-      "fonte": "Vinhedo Teórica",
-      "ano": 2021,
-      "totalQuestoes": 26,
-      "semGabarito": 13
     },
     {
       "arquivo": "questoes/listas_treinamentos/2020_l2_gab.json",

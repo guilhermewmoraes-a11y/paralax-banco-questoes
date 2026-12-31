@@ -746,27 +746,27 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "17. Considere uma estrela gigante com raio R. O núcleo tem temperatura Tc e a superfície tem temperatura Ts ! Tc. Dados R, Tc e Ts, Alice e Bob estimam o raio do núcleo de duas formas diferentes, ambas assumindo que a estrela está em equilíbrio térmico:\n\n• Alice: O núcleo radia energia.\n\n• Bob: O interior da estrela conduz calor com condutividade térmica constante κ tal que $\\kappa R = \\frac{4\\pi \\sigma T_s^4}{T_c}$.\n\nQual é a razão RA/RB proporcional?",
+      "enunciado": "17. Considere uma estrela gigante com raio R. O núcleo tem temperatura Tc e a superfície tem temperatura $Ts \\ll Tc$. Dados R, Tc e Ts, Alice e Bob estimam o raio do núcleo de duas formas diferentes, ambas assumindo que a estrela está em equilíbrio térmico:\n\n• Alice: O núcleo radia energia.\n\n• Bob: O interior da estrela conduz calor com condutividade térmica constante κ tal que $\\kappa R = \\frac{4\\pi \\sigma T_s^4}{T_c}$.\n\nQual é a razão RA/RB proporcional?",
       "alternativas": [
         {
           "letra": "A",
-          "texto": "Ts{Tc"
+          "texto": "Ts/Tc"
         },
         {
           "letra": "B",
-          "texto": "T 2 s {T 2 c"
+          "texto": "T 2 s /T 2 c"
         },
         {
           "letra": "C",
-          "texto": "1{RTcT 2 s"
+          "texto": "1/RTcT 2 s"
         },
         {
           "letra": "D",
-          "texto": "R2{T 4 s T 2 c"
+          "texto": "R2/T 4 s T 2 c"
         },
         {
           "letra": "E",
-          "texto": "T 4 s T 2 c {R"
+          "texto": "T 4 s T 2 c /R"
         }
       ],
       "gabarito": "C",
@@ -774,7 +774,7 @@
         "Lembre-se que a equação de energia para um corpo em equilíbrio térmico envolve o fluxo de calor e radiação.",
         "Para Alice, use a relação entre potência radiada e temperatura do núcleo."
       ],
-      "resolucao": "Solução: Para ambos os observadores, a estrela emite potência P = 4πR²σT_s⁴.\n\nPara Alice, note que o núcleo radia com potência 4πR_c²T_c⁴. Como a estrela está em equilíbrio térmico, essa potência equivale a P, dando R_c = (T_s / T_c)² * R.\n\nPara Bob, na distância r do centro da estrela, temos a equação de calor: P = -κ(4πr²) dT/dr.\n\nPortanto,\n\n\\int_{Rc}^{R} $\\frac{P dr}{r^2} = -$ \\int_{T_c}^{T_s} $\\frac{4πκ dT}{1/R - 1/R_c}$\n\n1/(4πκ T_c P) + 1/R * P/(4πκ T_c) = R² σ T_s⁴ / κ T_c\n\nAssim, a razão entre os raios é RA/RB = (α RT_s² T_c)/R.\n\nResposta: C",
+      "resolucao": "Solução: Para ambos os observadores, a estrela emite potência P = 4πR²σT_s⁴.\n\nPara Alice, note que o núcleo radia com potência 4πR_c²T_c⁴. Como a estrela está em equilíbrio térmico, essa potência equivale a P, dando R_c = (T_s / T_c)² * R.\n\nPara Bob, na distância r do centro da estrela, temos a equação de calor: P = -κ(4πr²) dT/dr.\n\nPortanto,\n\n\\int_{Rc}^{R} $\\frac{P dr}{r^2} = -$ \\int_{T_c}^{T_s} $\\frac{4πκ dT}{1/R - 1/R_c}$\n\n$$1/(4\\pi κ T_c P) + 1/R * P/(4\\pi κ T_c) = R² \\sigma T_s⁴ / κ T_c$$\n\n$$Assim, a razão entre os raios é RA/RB = (\\alpha RT_s² T_c)/R.$$\n\nResposta: C",
       "ferramentas": [
         "Equações de equilíbrio térmico",
         "Relação de Stefan-Boltzmann"
@@ -912,7 +912,7 @@
         "O problema envolve a relação entre horário solar local e tempo médio.",
         "No equinócio, o horário solar é 6h no amanhecer."
       ],
-      "resolucao": "A ideia apresentada neste problema é que sistemas de cronometragem podem ser utilizados para navegar e medir longitude.\n\nA pergunta pede a longitude de Christopher no equinócio da outono. A equação do tempo fornece:\n\nLST = LMT + 8m\n\nonde LST é horário solar local e LMT é tempo médio local. O tempo médio local está relacionado ao GMT (que também é UTC) pela longitude (λ):\n\nLMT = GMT + λ\n\nPortanto,\n\nLST = GMT + λ + 8m\n\nNo amanhecer em um equinócio, LST = 6h. Assim:\n\nλ = 43°W",
+      "resolucao": "A ideia apresentada neste problema é que sistemas de cronometragem podem ser utilizados para navegar e medir longitude.\n\nA pergunta pede a longitude de Christopher no equinócio da outono. A equação do tempo fornece:\n\nLST = LMT + 8m\n\nonde LST é horário solar local e LMT é tempo médio local. O tempo médio local está relacionado ao GMT (que também é UTC) pela longitude (λ):\n\n$$LMT = GMT + \\lambda$$\n\nPortanto,\n\n$$LST = GMT + \\lambda + 8m$$\n\nNo amanhecer em um equinócio, LST = 6h. Assim:\n\n$$\\lambda = 43°W$$",
       "ferramentas": [
         "Relação entre horário solar local e tempo médio",
         "Cálculo de longitude a partir do horário"

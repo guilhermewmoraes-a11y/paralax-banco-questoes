@@ -96,7 +96,7 @@
         "Use as unidades adequadas para energia e tempo",
         "Considere que a massa do próton é 1.67 × 10^-27 kg"
       ],
-      "resolucao": "a.\n\nE = L * t = N_He / 26.7 MeV\n\nN_He = (3.828 × 10^26 W) * (10^10 yr) * (3 × 10^7 s/yr) / (26.7 × 10^6 J)\n\nN_He ≈ 2.7 × 10^5\n\n(2 pontos)\n\nb.\n\nM_He = N_He * m_p = 2.7 × 10^5 * 4 * 1.67 × 10^-27 kg = 1.8 × 10^29 kg\n\nM_He / M_sol = 0.09 = 9%   (1 ponto)\n\nc.\n\nNão há suficiente He produzido em estrelas como o Sol. Portanto, ele deve ter vindo de outra fonte: a Big Bang. O He no Universo é primordial! (2 pontos)",
+      "resolucao": "a.\n\n$$E = L * t = N_He / 26.7 MeV$$\n\n$$N_He = (3.828 × 10^26 W) * (10^10 yr) * (3 × 10^7 s/yr) / (26.7 × 10^6 J)$$\n\nN_He ≈ 2.7 × 10^5\n\n(2 pontos)\n\nb.\n\n$$M_He = N_He * m_p = 2.7 × 10^5 * 4 * 1.67 × 10^-27 kg = 1.8 × 10^29 kg$$\n\n$$M_He / M_sol = 0.09 = 9% (1 ponto)$$\n\nc.\n\nNão há suficiente He produzido em estrelas como o Sol. Portanto, ele deve ter vindo de outra fonte: a Big Bang. O He no Universo é primordial! (2 pontos)",
       "ferramentas": [
         "Cálculo de potências",
         "Conversão de unidades (anos para segundos)"

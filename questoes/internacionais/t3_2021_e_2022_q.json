@@ -494,7 +494,7 @@
         "Use as leis de Newton em coordenadas cilíndricas para resolver o problema.",
         "Para a parte (a), determine a equação da superfície curva que permite movimento sem atrito."
       ],
-      "resolucao": "Para resolver este problema, utilizamos as leis de Newton no sistema de coordenadas cilíndricas.\n\n**Parte (a):** A superfície curva deve ser uma parábola para garantir o movimento sem atrito. Usando a equação da energia mecânica:\n\n$$\\frac{1}{2} m v^2 = \\frac{1}{2} m r^2 \\omega_0^2 + m g z$$\n\nComo $z = f(r)$, temos:\n\n$$f(r) = \\frac{r^2 \\omega_0^2}{2g} - \\frac{r^2}{2}$$\n\n**Parte (b):** A força tangencial no sistema cilíndrico é dada por:\n\n$$F_{\\theta} = m r \\ddot{\\theta} + 2 m \\dot{r} \\dot{\\theta} = m \\frac{d}{dt}(r^2 \\dot{\\theta})$$\n\n**Parte (c):** Substituindo as condições iniciais e usando a equação de energia, obtemos:\n\nk = 4 \\omega_0 g\n\nl = m r_0^2 \\omega_0\n\n**Parte (d):** Usando aproximações para $r(t)$ e $\\theta(t)$ até a primeira ordem, temos que o raio do movimento varia com pequeno deslocamento inicial $\\dot{r}_0$.",
+      "resolucao": "Para resolver este problema, utilizamos as leis de Newton no sistema de coordenadas cilíndricas.\n\n**Parte (a):** A superfície curva deve ser uma parábola para garantir o movimento sem atrito. Usando a equação da energia mecânica:\n\n$$\\frac{1}{2} m v^2 = \\frac{1}{2} m r^2 \\omega_0^2 + m g z$$\n\nComo $z = f(r)$, temos:\n\n$$f(r) = \\frac{r^2 \\omega_0^2}{2g} - \\frac{r^2}{2}$$\n\n**Parte (b):** A força tangencial no sistema cilíndrico é dada por:\n\n$$F_{\\theta} = m r \\ddot{\\theta} + 2 m \\dot{r} \\dot{\\theta} = m \\frac{d}{dt}(r^2 \\dot{\\theta})$$\n\n**Parte (c):** Substituindo as condições iniciais e usando a equação de energia, obtemos:\n\n$$k = 4 \\omega_0 g$$\n\n$$l = m r_0^2 \\omega_0$$\n\n**Parte (d):** Usando aproximações para $r(t)$ e $\\theta(t)$ até a primeira ordem, temos que o raio do movimento varia com pequeno deslocamento inicial $\\dot{r}_0$.",
       "ferramentas": [
         "Leis de Newton em coordenadas cilíndricas",
         "Equação da energia mecânica"
@@ -1765,7 +1765,7 @@
       "subtopico": "Carta Celeste & Observação",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "Um observador está realizando a coleta de luz estelar com um telescópio que não possui lentes. Suponha que este observador deseje observar as estrelas Polux e Capella e que o telescópio seja apontado para um ponto do céu onde receba a maior energia das duas estrelas. As coordenadas equatoriais dessas estrelas são:\n\nPolux: α = 7h45m, δ = 28°, m = 1.14\n\nCapella: α = 5h16m, δ = 46°, m = 0.08\n\nPara qual ponto do céu o telescópio deve ser apontado?",
+      "enunciado": "Um observador está realizando a coleta de luz estelar com um telescópio que não possui lentes. Suponha que este observador deseje observar as estrelas Polux e Capella e que o telescópio seja apontado para um ponto do céu onde receba a maior energia das duas estrelas. As coordenadas equatoriais dessas estrelas são:\n\n$$Polux: \\alpha = 7h45m, \\delta = 28°, m = 1.14$$\n\nCapella: α = 5h16m, δ = 46°, m = 0.08\n\nPara qual ponto do céu o telescópio deve ser apontado?",
       "alternativas": [
         {
           "letra": "A",
@@ -1789,7 +1789,7 @@
         "O ponto do céu onde o telescópio deve ser apontado é a posição média das estrelas Polux e Capella.",
         "Use as coordenadas equatoriais para calcular a posição média."
       ],
-      "resolucao": "Para determinar o ponto no céu onde o telescópio deve ser apontado, calculamos a média aritmética das coordenadas equatoriais (α e δ) das estrelas Polux e Capella.\n\n1. Cálculo da longitude média (α):\n\n   α_Polux = 7h45m = 7 + 45/60 = 7.75 h\n\n   α_Capella = 5h16m = 5 + 16/60 ≈ 5.2667 h\n\n   α_média = (α_Polux + α_Capella) / 2 = (7.75 + 5.2667) / 2 ≈ 6.5083 h → 6h30m\n\n2. Cálculo da latitude média (δ):\n\n   δ_Polux = 28°\n\n   δ_Capella = 46°\n\n   δ_média = (28 + 46) / 2 = 37°\n\nPortanto, o ponto do céu onde o telescópio deve ser apontado é α = 6h30m, δ = 37°.\n\nResposta: Alternativa C",
+      "resolucao": "Para determinar o ponto no céu onde o telescópio deve ser apontado, calculamos a média aritmética das coordenadas equatoriais (α e δ) das estrelas Polux e Capella.\n\n1. Cálculo da longitude média (α):\n\n$$\\alpha _Polux = 7h45m = 7 + 45/60 = 7.75 h$$\n\n   α_Capella = 5h16m = 5 + 16/60 ≈ 5.2667 h\n\n   α_média = (α_Polux + α_Capella) / 2 = (7.75 + 5.2667) / 2 ≈ 6.5083 h → 6h30m\n\n2. Cálculo da latitude média (δ):\n\n$$\\delta _Polux = 28°$$\n\n   δ_Capella = 46°\n\n$$\\delta _média = (28 + 46) / 2 = 37°$$\n\nPortanto, o ponto do céu onde o telescópio deve ser apontado é α = 6h30m, δ = 37°.\n\nResposta: Alternativa C",
       "ferramentas": [
         "Cálculo de média aritmética para coordenadas equatoriais",
         "Conversão de minutos para horas em coordenadas horárias"
