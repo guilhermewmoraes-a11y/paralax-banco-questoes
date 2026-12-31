@@ -96,9 +96,9 @@
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2020,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -135,7 +135,7 @@
           "peso": 40
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
     },
     {
       "id": "OLAA-2020-IND-B04-Q04",

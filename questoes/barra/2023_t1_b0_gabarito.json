@@ -91,9 +91,9 @@
       "disciplina": "Astronomia",
       "fonte": "Barra Teórica",
       "ano": 2023,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m2-cap03",
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
@@ -136,7 +136,7 @@
         "Terceira Lei de Kepler",
         "Manobra de Hohmann"
       ],
-      "capituloRelacionado": "M2 · Cap. 03 — Equação Vis-Viva e Transferência de Hohmann"
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
     },
     {
       "id": "BARRA-2023-2023T1B0-Q04",

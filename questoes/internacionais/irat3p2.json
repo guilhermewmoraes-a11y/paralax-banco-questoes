@@ -1,56 +1,6 @@
 {
   "questoes": [
     {
-      "id": "IRA-2024-IRAT3P2-Q01",
-      "disciplina": "Astronomia",
-      "fonte": "IOAA",
-      "ano": 2024,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_irat3p2_q01_fig1.png",
-          "legenda": "Figura 1 (Página 3)"
-        },
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_irat3p2_q01_fig2.png",
-          "legenda": "Figura 2 (Página 3)"
-        }
-      ],
-      "enunciado": "Irã T3 2024\n\nEm Seu Nome, o Altíssimo\n\nRepública Islâmica do Irã\n\nMinistério da Educação\n\nA luta científica pelos jovens é reviver o espírito de busca e descoberta da realidade. \"Em Gonah\"\n\nTeste Seletivo da Equipe\n\nProva de Astronomia 2\n\nData: 1403/02/03\n\nDuração do teste: 210 minutos\n\nHora de início do teste: 14:00\n\nInstruções:\n\n- Escreva as respostas das perguntas nos quadros da folha de respostas.\n\n- Recomenda-se ler todas as perguntas primeiro e depois começar a responder.\n\n- Este teste contém 6 questões.\n\n- Escreva a resposta de cada questão apenas na seção correspondente a essa questão.\n\n- O uso de calculadora é permitido.\n\n**(a)** O sistema apresenta uma magnitude bolométrica observada igual à magnitude efetiva da primeira esfera.\n\n**(b)** O sistema apresenta uma magnitude bolométrica observada igual à média aritmética das magnitudes efetivas das duas esferas.\n\n**(c)** O sistema apresenta uma magnitude bolométrica observada que é a média ponderada entre as magnitudes efetivas das duas esferas, com pesos inversos dos raios das esferas.\n\n**(d)** O sistema apresenta uma magnitude bolométrica observada que é a média ponderada entre as magnitudes efetivas das duas esferas, com pesos inversos do quadrado dos raios das esferas.\n\n**(e)** O sistema apresenta uma magnitude bolométrica observada que é a média ponderada entre as magnitudes efetivas das duas esferas, com pesos inversos do cubo dos raios das esferas.",
-      "dicas": [
-        "Lembre-se de que a magnitude bolométrica é uma medida da luminosidade total em todas as bandas espectrais.",
-        "O problema não permite aproximações como DB ≫ RB ou DS ≫ RS, portanto deve ser resolvido usando geometria esférica e leis de refração."
-      ],
-      "resolucao": "Para resolver o problema da magnitude bolométrica observada do sistema de duas esferas, devemos considerar a luminosidade total que é visível.\n\n1. **Luminosidade das esferas**: Cada esfera emite luz com uma luminosidade $L = 4\\pi R^2 \\sigma T^4$ (Lei de Stefan-Boltzmann), onde $R$ é o raio e $T$ a temperatura efetiva.\n\n2. **Visibilidade**: Como parte da primeira esfera permanece visível, devemos calcular a área projetada que está visível para cada esfera. A área projetada de uma esfera em relação à linha de visada é dada por $A = 4\\pi R^2 \\cdot (1 - \\cos(\\theta))$, onde $\\theta$ é o ângulo entre a linha de visada e o centro da esfera.\n\n3. **Cálculo do ângulo**: Para determinar $\\theta$, utilizamos a geometria das duas esferas. A distância entre os centros das esferas é $D = DS - DB$ (já que ambas estão na mesma linha de visada). O raio da primeira esfera ($RS$) e do segundo ($RB$) formam um triângulo retângulo com a distância $D$, então:\n\n$$\\cos(\\theta) = \\frac{DS - DB}{DS} = 1 - \\frac{DB}{DS}$$\n\n4. **Área projetada visível**: A área projetada da primeira esfera que é visível é $A_1 = 4\\pi RS^2 (1 - \\cos(\\theta))$.\n\n5. **Luminosidade observável**: A luminosidade total observável do sistema é a soma das luminosidades das áreas projetadas:\n\n$$L_{obs} = L_1 + L_2 = 4\\pi RS^2 (1 - \\cos(\\theta)) \\sigma T_S^4 + 4\\pi RB^2 \\sigma T_B^4$$\n\n6. **Magnitude bolométrica**: A magnitude bolométrica $m_b$ é definida como:\n\n$$m_b = -2.5 \\log_{10}(L / L_\\odot) + m_{b,\\odot}$$\n\nOnde $L_\\odot$ é a luminosidade do Sol e $m_{b,\\odot}$ é a magnitude bolométrica do Sol.\n\n7. **Resultado**: Como o problema não permite aproximações como $DB \\gg RB$, devemos considerar que a magnitude observada depende da geometria esférica das duas esferas. A resposta correta é a opção C, pois a magnitude bolométrica observada é uma média ponderada entre as magnitudes efetivas das duas esferas com pesos inversos dos raios.\n\n**Resposta**: $\\boxed{C}$",
-      "ferramentas": [
-        "Lei de Stefan-Boltzmann ($L = 4\\pi R^2 \\sigma T^4$)",
-        "Geometria esférica para cálculo da área projetada visível"
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
-    },
-    {
       "id": "IRA-2024-IRAT3P2-Q02",
       "disciplina": "Astronomia",
       "fonte": "IOAA",
@@ -61,7 +11,7 @@
       "subtopico": "Galáxias & Cosmologia",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "Questão 3 (100 pontos)\n\nConsidere uma gal´axia em forma de disco circular com diˆametro de 1000 pc e espessura de 20 kpc, contendo 1000 estrelas semelhantes ao Sol distribu´ıdas uniformemente em seu volume. Al´em disso, h´a g´as interestelar (HI) com massa total igual a $10^{-6}$ da massa total das estrelas, tamb´em uniformemente distribu´ıdo.\n\nSe observarmos a gal´axia sob um ˆangulo θ, conforme mostrado na figura abaixo,\n\ndetermine a magnitude bolom´etrica superficial observada em fun¸c˜ao do ˆangulo θ. Para simplificar, vocˆe pode aproximar a se¸c˜ao transversal efetiva de intera¸c˜ao dos f´otons com os ´atomos como sendo igual `a se¸c˜ao transversal geom´etrica dos ´atomos.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2024_irat3p2_q02_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2024_irat3p2_q02_fig2.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2024_irat3p2_q02_fig3.png)",
+      "enunciado": "Questão 3 (100 pontos)\n\nConsidere uma gal´axia em forma de disco circular com diˆametro de 1000 pc e espessura de 20 kpc, contendo 1000 estrelas semelhantes ao Sol distribu´ıdas uniformemente em seu volume. Al´em disso, h´a g´as interestelar (HI) com massa total igual a $10^{-6}$ da massa total das estrelas, tamb´em uniformemente distribu´ıdo.\n\nSe observarmos a gal´axia sob um ˆangulo θ, conforme mostrado na figura abaixo,\n\ndetermine a magnitude bolom´etrica superficial observada em fun¸c˜ao do ˆangulo θ. Para simplificar, vocˆe pode aproximar a se¸c˜ao transversal efetiva de intera¸c˜ao dos f´otons com os ´atomos como sendo igual `a se¸c˜ao transversal geom´etrica dos ´atomos.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_irat3p2_q02_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_irat3p2_q02_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_irat3p2_q02_fig3.png)",
       "dicas": [
         "Revise os conceitos de Galáxias & Cosmologia.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."

@@ -100,7 +100,7 @@
       "subtopico": "Astrofísica Estelar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "O modelo simplificado para a nuvem de neblina é um cilindro com altura igual a 1/10 do raio do cilindro. Com um leve aquecimento do ar, observamos que a névoa desaparece e o solo se enche de umidade (o método mais importante de irrigação em altitudes). Após a desaparição da névoa, a umidade do solo é aproximadamente 6 mg por cm². Qual é a densidade da névoa em g/m³?\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q03_fig1.png)",
+      "enunciado": "O modelo simplificado para a nuvem de neblina é um cilindro com altura igual a 1/10 do raio do cilindro. Com um leve aquecimento do ar, observamos que a névoa desaparece e o solo se enche de umidade (o método mais importante de irrigação em altitudes). Após a desaparição da névoa, a umidade do solo é aproximadamente 6 mg por cm². Qual é a densidade da névoa em g/m³?\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q03_fig1.png)",
       "dicas": [
         "Use a relação entre densidade, massa e volume para resolver o problema.",
         "Converta unidades de medida adequadamente (mg/cm² para g/m³)."
@@ -134,9 +134,9 @@
       "disciplina": "Astronomia",
       "fonte": "IOAA",
       "ano": 2021,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -167,7 +167,7 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia"
     },
     {
       "id": "IRA-2021-T32021E2-Q05",
@@ -859,7 +859,7 @@
       "subtopico": "Carta Celeste & Observação",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "A figura abaixo mostra uma carta celeste com um objeto marcado como \"Y ۱\" (página 39 do documento).\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q20_fig1.png)\n\nA página 39 do documento foi intencionalmente deixada em branco para evitar que o objeto seja identificado por meio de uma análise visual. O objetivo desta questão é analisar a estratégia utilizada na carta celeste.\n\nResponda:\n\n- Qual é a posição angular do objeto Y ۱?\n\n- Como essa posição foi determinada sem usar a análise visual?",
+      "enunciado": "A figura abaixo mostra uma carta celeste com um objeto marcado como \"Y ۱\" (página 39 do documento).\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q20_fig1.png)\n\nA página 39 do documento foi intencionalmente deixada em branco para evitar que o objeto seja identificado por meio de uma análise visual. O objetivo desta questão é analisar a estratégia utilizada na carta celeste.\n\nResponda:\n\n- Qual é a posição angular do objeto Y ۱?\n\n- Como essa posição foi determinada sem usar a análise visual?",
       "dicas": [
         "Em cartas celeste, a posição angular é definida por coordenadas equatoriais ou horizontais.",
         "A estratégia de deixar uma página em branco é comum para evitar identificação visual."
@@ -905,7 +905,7 @@
       "subtopico": "Astrofísica Estelar",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "O Sol apresenta um ciclo de atividade solar com períodos de 2023 a 2026, onde o número máximo de manchas solares é alcançado. Recentemente, foram observadas manchas solares interessantes na superfície do Sol usando filtros específicos.\n\nNo diagrama abaixo, estão representados dois registros fotográficos do disco solar em horário de 12:00:\n\n- Figura 1: Disco solar em modo de contraste (quinta-feira, 14 de agosto de 2021)\n\n- Figura 2: Disco solar em modo de contraste (sábado, 15 de agosto de 2021)\n\nEm ambos os registros, o eixo equatorial do Sol está completamente horizontal. A maneira como as coordenadas são definidas é semelhante à da Lua para latitudes específicas (acima da linha ecuatorial até 90° norte e abaixo dela até 90° sul), mas para longitudes geográficas, o sistema começa no meridiano central do meio-dia (que conecta o polo norte ao sul) e vai de 0° a 180° em direção leste e oeste respectivamente (direita e esquerda do observador terrestre). Além disso, há um registro detalhado da região com maior densidade de manchas solares no sábado, 15 de agosto de 2021, capturado por um telescópio Galileiano de 10 cm em comprimento de onda Hα.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q21_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q21_fig2.png)",
+      "enunciado": "O Sol apresenta um ciclo de atividade solar com períodos de 2023 a 2026, onde o número máximo de manchas solares é alcançado. Recentemente, foram observadas manchas solares interessantes na superfície do Sol usando filtros específicos.\n\nNo diagrama abaixo, estão representados dois registros fotográficos do disco solar em horário de 12:00:\n\n- Figura 1: Disco solar em modo de contraste (quinta-feira, 14 de agosto de 2021)\n\n- Figura 2: Disco solar em modo de contraste (sábado, 15 de agosto de 2021)\n\nEm ambos os registros, o eixo equatorial do Sol está completamente horizontal. A maneira como as coordenadas são definidas é semelhante à da Lua para latitudes específicas (acima da linha ecuatorial até 90° norte e abaixo dela até 90° sul), mas para longitudes geográficas, o sistema começa no meridiano central do meio-dia (que conecta o polo norte ao sul) e vai de 0° a 180° em direção leste e oeste respectivamente (direita e esquerda do observador terrestre). Além disso, há um registro detalhado da região com maior densidade de manchas solares no sábado, 15 de agosto de 2021, capturado por um telescópio Galileiano de 10 cm em comprimento de onda Hα.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q21_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q21_fig2.png)",
       "alternativas": [
         {
           "letra": "A",
@@ -1136,7 +1136,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": ".\n\nتسطیح اسطرالب دو ویژگی بسیار مهم دارد\n\n۱)\n\nتصویر دایره صغیره و عظیمه بر روی صفحه، دایره است. دقت نمایید مرکز دایره ی تسطیح شده با تصوirm\n\nمرکز دایره صغیره یا عظیمه الزاما یکی نیست\n\n۲)\n\nزاویه ی بین دایره عظیمه ها حفظ می .شود\n\nحال اگر تسطیح به مرکزیت نقطه یS\n\n،انجام شود𝜃𝑜\n\nبرابر با فاصله زاویه ای مرکز دایره صغیره تا نقطه یS  و𝜓\n\n.نیز برابر با شعاع دایره صغیره بر روی کره باشد، روابط زیر برقرار هستند\n\n$D= \\frac{C}{\\sin \\theta_o} \\cos \\psi + \\cos \\theta_o R$\n\n$R= \\frac{C}{\\sin \\psi} \\cos \\psi + \\cos \\theta_o C$\n\nدر این روابطC\n\n،برابر با ضریب مقیاسD\n\nبرابر با فاصله ی مرکز دایره\n\nصغیره ی تسطیح شده تا نقطه یS\n\nوR\n\nنیز برابر با شعاع دایره صغیره.ی تسطیح شده بر روی تصویر است\n\nشکل۱\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q26_fig1.png)\n\nنقشه ی۲\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q26_fig2.png)",
+      "enunciado": ".\n\nتسطیح اسطرالب دو ویژگی بسیار مهم دارد\n\n۱)\n\nتصویر دایره صغیره و عظیمه بر روی صفحه، دایره است. دقت نمایید مرکز دایره ی تسطیح شده با تصوirm\n\nمرکز دایره صغیره یا عظیمه الزاما یکی نیست\n\n۲)\n\nزاویه ی بین دایره عظیمه ها حفظ می .شود\n\nحال اگر تسطیح به مرکزیت نقطه یS\n\n،انجام شود𝜃𝑜\n\nبرابر با فاصله زاویه ای مرکز دایره صغیره تا نقطه یS  و𝜓\n\n.نیز برابر با شعاع دایره صغیره بر روی کره باشد، روابط زیر برقرار هستند\n\n$D= \\frac{C}{\\sin \\theta_o} \\cos \\psi + \\cos \\theta_o R$\n\n$R= \\frac{C}{\\sin \\psi} \\cos \\psi + \\cos \\theta_o C$\n\nدر این روابطC\n\n،برابر با ضریب مقیاسD\n\nبرابر با فاصله ی مرکز دایره\n\nصغیره ی تسطیح شده تا نقطه یS\n\nوR\n\nنیز برابر با شعاع دایره صغیره.ی تسطیح شده بر روی تصویر است\n\nشکل۱\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q26_fig1.png)\n\nنقشه ی۲\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q26_fig2.png)",
       "alternativas": [
         {
           "letra": "A",
@@ -1178,7 +1178,7 @@
       "subtopico": "Instrumentação & Telescópios",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "O Sextant é um tipo de instrumento óptico astronômico utilizado para medir ângulos (entre estrelas, altura de corpos celestes e ...) . Este instrumento utiliza uma lente e um espelho que formam seu arranjo ótico, como mostrado na Figura 2.\n\nA luz do objeto a ser medido atinge primeiro o espelho principal (todo o espelho) e reflete-se no segundo espelho para retornar ao instrumento. O segundo espelho está ajustado de modo que seu eixo movel esteja alinhado com zero graus de inclinação, como mostrado na Figura 3.\n\nAo girar o braço fixo conectado ao primeiro espelho, é possível medir a altura do objeto em questão através da leitura no ângulo inferior.\n\nFigura 1 (Página 53)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q27_fig1.png)\n\nFigura 2 (Página 54)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q27_fig2.png)",
+      "enunciado": "O Sextant é um tipo de instrumento óptico astronômico utilizado para medir ângulos (entre estrelas, altura de corpos celestes e ...) . Este instrumento utiliza uma lente e um espelho que formam seu arranjo ótico, como mostrado na Figura 2.\n\nA luz do objeto a ser medido atinge primeiro o espelho principal (todo o espelho) e reflete-se no segundo espelho para retornar ao instrumento. O segundo espelho está ajustado de modo que seu eixo movel esteja alinhado com zero graus de inclinação, como mostrado na Figura 3.\n\nAo girar o braço fixo conectado ao primeiro espelho, é possível medir a altura do objeto em questão através da leitura no ângulo inferior.\n\nFigura 1 (Página 53)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q27_fig1.png)\n\nFigura 2 (Página 54)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q27_fig2.png)",
       "dicas": [
         "Relação entre ângulos em instrumentos ópticos.",
         "Análise de erros no sistema de medição."
@@ -1605,7 +1605,7 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "Um observador está posicionado no centro de um espaço vazio entre paredes que se estendem até o infinito. Se a altura das paredes é 3 m e o comprimento do interior é 5 m, qual porcentagem do céu ele consegue ver? Considere o observador com a mesma altitude da superfície terrestre.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q37_fig1.png)",
+      "enunciado": "Um observador está posicionado no centro de um espaço vazio entre paredes que se estendem até o infinito. Se a altura das paredes é 3 m e o comprimento do interior é 5 m, qual porcentagem do céu ele consegue ver? Considere o observador com a mesma altitude da superfície terrestre.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q37_fig1.png)",
       "dicas": [
         "O problema envolve cálculo de ângulos visuais em um espaço limitado por paredes verticais.",
         "Use a geometria esférica para determinar o ângulo máximo do céu visível."
@@ -2121,7 +2121,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "O gráfico abaixo mostra a relação entre a intensidade luminosa e o comprimento de onda. Analise as equações de ajuste linear para determinar qual das seguintes afirmações é correta.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q48_fig1.png)\n\nRelações de ajuste linear:\n\n\\begin{equation*}\n\ny = A + Bx \\end{equation*}\n\n\\begin{equation*}\n\nd_i = x_i - (A + Bx_i) \\end{equation*}\n\n\\begin{equation*}\n\nB $= \\frac{\\sum_{i=1}^{N} y_i(x_i - \\bar{x})}{\\sum_{i=1}^{N}(x_i - \\bar{x})^2}$\n\n\\end{equation*}\n\n\\begin{equation*}\n\nA $= \\bar{y} - B\\bar{x}$\n\n\\end{equation*}\n\n\\begin{equation*}\n\n$\\Delta B^2 = \\frac{1}{N-2}\\left( \\frac{\\sum_{i=1}^{N} d_i^2}{\\sum_{i=1}^{N}(x_i - \\bar{x})^2} \\right$)\n\n\\end{equation*}\n\n\\begin{equation*}\n\n$\\Delta A^2 = \\left( \\frac{1}{N+}\\right)\\left( \\frac{\\sum_{i=1}^{N} d_i^2}{\\sum_{i=1}^{N}(x_i - \\bar{x})^2} \\right$)\n\n\\end{equation*}\n\nRelações de ajuste linear para passagem por origem:\n\n\\begin{equation*}\n\ny = Bx \\end{equation*}\n\n\\begin{equation*}\n\nB $= \\frac{\\sum_{i=1}^{N} x_i y_i}{\\sum_{i=1}^{N} x_i^2}$\n\n\\end{equation*}\n\n\\begin{equation*}\n\n$\\Delta B^2 = \\frac{1}{N-2}\\left( \\frac{\\sum_{i=1}^{N} d_i^2}{\\sum_{i=1}^{N} x_i^2} \\right$)\n\n\\end{equation*}",
+      "enunciado": "O gráfico abaixo mostra a relação entre a intensidade luminosa e o comprimento de onda. Analise as equações de ajuste linear para determinar qual das seguintes afirmações é correta.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q48_fig1.png)\n\nRelações de ajuste linear:\n\n\\begin{equation*}\n\ny = A + Bx \\end{equation*}\n\n\\begin{equation*}\n\nd_i = x_i - (A + Bx_i) \\end{equation*}\n\n\\begin{equation*}\n\nB $= \\frac{\\sum_{i=1}^{N} y_i(x_i - \\bar{x})}{\\sum_{i=1}^{N}(x_i - \\bar{x})^2}$\n\n\\end{equation*}\n\n\\begin{equation*}\n\nA $= \\bar{y} - B\\bar{x}$\n\n\\end{equation*}\n\n\\begin{equation*}\n\n$\\Delta B^2 = \\frac{1}{N-2}\\left( \\frac{\\sum_{i=1}^{N} d_i^2}{\\sum_{i=1}^{N}(x_i - \\bar{x})^2} \\right$)\n\n\\end{equation*}\n\n\\begin{equation*}\n\n$\\Delta A^2 = \\left( \\frac{1}{N+}\\right)\\left( \\frac{\\sum_{i=1}^{N} d_i^2}{\\sum_{i=1}^{N}(x_i - \\bar{x})^2} \\right$)\n\n\\end{equation*}\n\nRelações de ajuste linear para passagem por origem:\n\n\\begin{equation*}\n\ny = Bx \\end{equation*}\n\n\\begin{equation*}\n\nB $= \\frac{\\sum_{i=1}^{N} x_i y_i}{\\sum_{i=1}^{N} x_i^2}$\n\n\\end{equation*}\n\n\\begin{equation*}\n\n$\\Delta B^2 = \\frac{1}{N-2}\\left( \\frac{\\sum_{i=1}^{N} d_i^2}{\\sum_{i=1}^{N} x_i^2} \\right$)\n\n\\end{equation*}",
       "alternativas": [
         {
           "letra": "A",
@@ -2163,7 +2163,7 @@
       "subtopico": "Astrofísica Estelar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "O gráfico abaixo representa o Diagrama de Hertzsprung-Russell (HR) para estrelas com massa entre 0,8 e 2,4 M☉. As estrelas A, B, C e D estão marcadas no diagrama.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q49_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q49_fig2.png)\n\n**(a)** Quais estrelas estão na sequência principal?\n\n**(b)** Quais estrelas estão na sequência principal?\n\n**(c)** Quais estrelas estão na sequência principal?\n\n**(d)** Quais estrelas estão na sequência principal?",
+      "enunciado": "O gráfico abaixo representa o Diagrama de Hertzsprung-Russell (HR) para estrelas com massa entre 0,8 e 2,4 M☉. As estrelas A, B, C e D estão marcadas no diagrama.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q49_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q49_fig2.png)\n\n**(a)** Quais estrelas estão na sequência principal?\n\n**(b)** Quais estrelas estão na sequência principal?\n\n**(c)** Quais estrelas estão na sequência principal?\n\n**(d)** Quais estrelas estão na sequência principal?",
       "dicas": [
         "O Diagrama de Hertzsprung-Russell (HR) relaciona luminosidade e temperatura efetiva das estrelas.",
         "Estrelas na sequência principal têm massa entre 0,8 e 2,4 M☉."
@@ -2203,7 +2203,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "O teste consiste em três partes, separadas umas das outras.\n\nParte 1\n\nMostre que $y - \\theta(x - E(x))$ é um estimador de $y$.\n\nParte 2\n\nUm telescópio gira aleatoriamente seu próprio eixo e olha para o campo visual. Suponha que não haja estrelas no campo visual com probabilidade $\\frac{1}{3}$, que haja um par de estrelas no campo visual com probabilidade $\\frac{1}{3}$ e que haja uma única estrela no campo visual com probabilidade $\\frac{1}{3}$. Se esse processo for repetido 300 vezes; qual é a probabilidade de pelo menos 32 estrelas serem vistas durante essas operações?\n\nParte 3\n\nEm uma escola há alunos do programa Olimpíada de Matemática, Física, Química e Astronomia. 30% dos alunos são da Olimpíada de Astronomia, 25% dos alunos são da Olimpíada de Matemática, 20% dos alunos são da Olimpíada de Física e 20% dos alunos são da Olimpíada de Química. Dentre esses alunos, 70% dos que participam da Olimpíada de Astronomia usam a biblioteca, 50% dos que participam da Olimpíada de Física e 30% dos que participam da Olimpíada de Matemática também utilizam a biblioteca. Qual é o percentual total de alunos do programa Olimpíada que usam a biblioteca?\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q50_fig1.png)\n\n**(b)** Parte 1 Mostre que $y - \\theta(x - E(x))$ é um estimador de $y$.\n\n**(c)** Parte 2 Um telescópio gira aleatoriamente seu próprio eixo e olha para o campo visual. Suponha que não haja estrelas no campo visual com probabilidade $\\frac{1}{3}$, que haja um par de estrelas no campo visual com probabilidade $\\frac{1}{3}$ e que haja uma única estrela no campo visual com probabilidade $\\frac{1}{3}$. Se esse processo for repetido 300 vezes; qual é a probabilidade de pelo menos 32 estrelas serem vistas durante essas operações?\n\n**(d)** Parte 3 Em uma escola há alunos do programa Olimpíada de Matemática, Física, Química e Astronomia. 30% dos alunos são da Olimpíada de Astronomia, 25% dos alunos são da Olimpíada de Matemática, 20% dos alunos são da Olimpíada de Física e 20% dos alunos são da Olimpíada de Química. Dentre esses alunos, 70% dos que participam da Olimpíada de Astronomia usam a biblioteca, 50% dos que participam da Olimpíada de Física e 30% dos que participam da Olimpíada de Matemática também utilizam a biblioteca. Qual é o percentual total de alunos do programa Olimpíada que usam a biblioteca?",
+      "enunciado": "O teste consiste em três partes, separadas umas das outras.\n\nParte 1\n\nMostre que $y - \\theta(x - E(x))$ é um estimador de $y$.\n\nParte 2\n\nUm telescópio gira aleatoriamente seu próprio eixo e olha para o campo visual. Suponha que não haja estrelas no campo visual com probabilidade $\\frac{1}{3}$, que haja um par de estrelas no campo visual com probabilidade $\\frac{1}{3}$ e que haja uma única estrela no campo visual com probabilidade $\\frac{1}{3}$. Se esse processo for repetido 300 vezes; qual é a probabilidade de pelo menos 32 estrelas serem vistas durante essas operações?\n\nParte 3\n\nEm uma escola há alunos do programa Olimpíada de Matemática, Física, Química e Astronomia. 30% dos alunos são da Olimpíada de Astronomia, 25% dos alunos são da Olimpíada de Matemática, 20% dos alunos são da Olimpíada de Física e 20% dos alunos são da Olimpíada de Química. Dentre esses alunos, 70% dos que participam da Olimpíada de Astronomia usam a biblioteca, 50% dos que participam da Olimpíada de Física e 30% dos que participam da Olimpíada de Matemática também utilizam a biblioteca. Qual é o percentual total de alunos do programa Olimpíada que usam a biblioteca?\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q50_fig1.png)\n\n**(b)** Parte 1 Mostre que $y - \\theta(x - E(x))$ é um estimador de $y$.\n\n**(c)** Parte 2 Um telescópio gira aleatoriamente seu próprio eixo e olha para o campo visual. Suponha que não haja estrelas no campo visual com probabilidade $\\frac{1}{3}$, que haja um par de estrelas no campo visual com probabilidade $\\frac{1}{3}$ e que haja uma única estrela no campo visual com probabilidade $\\frac{1}{3}$. Se esse processo for repetido 300 vezes; qual é a probabilidade de pelo menos 32 estrelas serem vistas durante essas operações?\n\n**(d)** Parte 3 Em uma escola há alunos do programa Olimpíada de Matemática, Física, Química e Astronomia. 30% dos alunos são da Olimpíada de Astronomia, 25% dos alunos são da Olimpíada de Matemática, 20% dos alunos são da Olimpíada de Física e 20% dos alunos são da Olimpíada de Química. Dentre esses alunos, 70% dos que participam da Olimpíada de Astronomia usam a biblioteca, 50% dos que participam da Olimpíada de Física e 30% dos que participam da Olimpíada de Matemática também utilizam a biblioteca. Qual é o percentual total de alunos do programa Olimpíada que usam a biblioteca?",
       "dicas": [
         "Use estimadores e propriedades estatísticas para resolver a Parte 1.",
         "Calcule probabilidades usando distribuição binomial para a Parte 2."
@@ -2329,58 +2329,6 @@
       "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
     },
     {
-      "id": "IRA-2021-T32021E2-Q53",
-      "disciplina": "Astronomia",
-      "fonte": "IOAA",
-      "ano": 2021,
-      "macroArea": "Astronomia de Posição & Tempo",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Objetiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q53_fig1.png",
-          "legenda": "Figura 1 (Página 107)"
-        },
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q53_fig2.png",
-          "legenda": "Figura 2 (Página 107)"
-        }
-      ],
-      "enunciado": "O\n\nAssim, o tempo sideral é definido como a diferença entre o tempo solar médio e o tempo sidereal médio.\n\n$\\theta = \\frac{2\\pi}{T} t$\n\nonde $t$ é o tempo em segundos desde um ponto de referência fixo (ex: 1970-01-01T00:00:00 UTC), e $T$ é a constante de precessão do eixo terrestre.\n\nO tempo sideral médio ($\\theta_{med}$) é dado por:\n\n$$\\theta_{med} = 2\\pi - \\frac{2\\pi}{P} t$$\n\nonde $P$ é o período de precessão do eixo terrestre (aproximadamente 41.000 anos).\n\nO tempo sideral verdadeiro ($\\theta_{ver}$) é dado por:\n\n$$\\theta_{ver} = \\frac{2\\pi}{T} t + \\delta$$\n\nonde $\\delta$ é a diferença de precessão do eixo terrestre.\n\nA equação do tempo solar médio ($t_{med}$) é dada por:\n\n$$t_{med} = 2\\pi - \\frac{2\\pi}{P} t$$\n\nO tempo sideral verdadeiro ($\\theta_{ver}$) é relacionado ao tempo solar médio ($t_{med}$) pela equação:\n\n$\\theta_{ver} = t_{med} + \\delta$",
-      "alternativas": [
-        {
-          "letra": "A",
-          "texto": "$\\theta_{ver} = t_{med} + \\delta$"
-        },
-        {
-          "letra": "B",
-          "texto": "$\\theta_{ver} = t_{med} - \\delta$"
-        },
-        {
-          "letra": "C",
-          "texto": "$\\theta_{ver} = 2\\pi - t_{med}$"
-        },
-        {
-          "letra": "D",
-          "texto": "$\\theta_{ver} = 2\\pi + \\delta$"
-        }
-      ],
-      "gabarito": "A",
-      "dicas": [
-        "Lembre-se que o tempo sideral verdadeiro inclui a diferença de precessão do eixo terrestre.",
-        "Compare as equações dadas para $\\theta_{med}$ e $t_{med}$."
-      ],
-      "resolucao": "A equação do tempo sideral verdadeiro ($\\theta_{ver}$) pode ser expressa como a soma do tempo sideral médio ($\\theta_{med}$) e da diferença de precessão ($\\delta$):\n\n$$\\theta_{ver} = \\theta_{med} + \\delta$$\n\nSubstituindo $\\theta_{med}$:\n\n$$\\theta_{ver} = \\left(2\\pi - \\frac{2\\pi}{P} t\\right) + \\delta$$\n\nDa equação do tempo solar médio ($t_{med}$):\n\n$$t_{med} = 2\\pi - \\frac{2\\pi}{P} t$$\n\nPortanto, $\\theta_{ver} = t_{med} + \\delta$.\n\n**Resposta:** A equação do tempo sideral verdadeiro é dada por $\\theta_{ver} = t_{med} + \\delta$, onde $t_{med}$ é o tempo solar médio e $\\delta$ é a diferença de precessão do eixo terrestre.",
-      "ferramentas": [
-        "Relação entre tempo sideral médio e verdadeiro",
-        "Equações de precessão do eixo terrestre"
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
-    },
-    {
       "id": "IRA-2021-T32021E2-Q54",
       "disciplina": "Astronomia",
       "fonte": "IOAA",
@@ -2449,7 +2397,7 @@
           "legenda": "Figura 2 (Página 111)"
         }
       ],
-      "enunciado": "O diagrama abaixo representa um\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q55_fig1.png)\n\nA figura 1 (Página 110) e a figura 2 (Página 111) mostram dois diagramas de coordenadas celestes.\n\nO que é representado na figura 1?\n\nA. Coordenadas horizontais\n\nB. Coordenadas equatoriais\n\nC. Coordenadas eclípticas\n\nD. Coordenadas galácticas",
+      "enunciado": "O diagrama abaixo representa um\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q55_fig1.png)\n\nA figura 1 (Página 110) e a figura 2 (Página 111) mostram dois diagramas de coordenadas celestes.\n\nO que é representado na figura 1?\n\nA. Coordenadas horizontais\n\nB. Coordenadas equatoriais\n\nC. Coordenadas eclípticas\n\nD. Coordenadas galácticas",
       "alternativas": [
         {
           "letra": "A",
@@ -2702,7 +2650,7 @@
       "subtopico": "Instrumentação & Telescópios",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "O observador deseja realizar uma foto de estrela com seu telescópio. Para isso, ele executa todas as imagens necessárias: Bias, Dark Current, Flat Field e Science. Os quatro padrões abaixo foram capturados.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q61_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q61_fig2.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q61_fig3.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q61_fig4.png)\n\nExplique qual é o propósito e as condições de obtenção de cada tipo de imagem (Bias, Dark Current, Flat Field e Science) e identifique qual das quatro imagens 1 a 4 corresponde a cada um desses tipos.",
+      "enunciado": "O observador deseja realizar uma foto de estrela com seu telescópio. Para isso, ele executa todas as imagens necessárias: Bias, Dark Current, Flat Field e Science. Os quatro padrões abaixo foram capturados.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q61_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q61_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q61_fig3.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q61_fig4.png)\n\nExplique qual é o propósito e as condições de obtenção de cada tipo de imagem (Bias, Dark Current, Flat Field e Science) e identifique qual das quatro imagens 1 a 4 corresponde a cada um desses tipos.",
       "dicas": [
         "Entenda os diferentes tipos de ruído em CCD: Bias (ruído eletrônico), Dark Current (ruído térmico) e Flat Field (correção de sensibilidade).",
         "Imagem Science é a única que contém luz real da estrela, enquanto as outras são padrões para correções."
@@ -2915,7 +2863,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "As três figuras abaixo representam mapas celestes (mapas de coordenadas) para um observador em uma posição fixa na Terra. As setas indicam a direção do movimento aparente dos astros no céu.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q65_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q65_fig2.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q65_fig3.png)",
+      "enunciado": "As três figuras abaixo representam mapas celestes (mapas de coordenadas) para um observador em uma posição fixa na Terra. As setas indicam a direção do movimento aparente dos astros no céu.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q65_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q65_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q65_fig3.png)",
       "alternativas": [
         {
           "letra": "A",

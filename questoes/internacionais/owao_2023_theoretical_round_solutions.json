@@ -5,9 +5,9 @@
       "disciplina": "Astronomia",
       "fonte": "IOAA",
       "ano": 2023,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap01",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -48,20 +48,20 @@
           "peso": 18
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
     },
     {
       "id": "OWAO-2023-OWAO2023-Q04",
       "disciplina": "Astronomia",
       "fonte": "IOAA",
       "ano": 2023,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "b) Próximo passo é estimar a resolução angular do JWST:\n\n$\\beta = \\frac{\\lambda}{D} = \\frac{3.8 \\times 10^{-6}}{6.5}$\n\nPode-se notar que a distância angular máxima entre o planeta e a estrela excede a resolução angular do telescópio.\n\nO problema discute o sistema planetário HIP 65426, o planeta foi observado diretamente (Carter et al., 2023, arXiv:2208.14990).\n\nEsquema de correção:\n\n• Magnitude absoluta da estrela $M$ — 1,5 pt.\n\n• Luminosidade da estrela $L$ — 1,5 pt.\n\n• Estimativa de massa: $L \\propto M^{\\alpha}$\n\n    – $\\alpha = 3.5; 4.0 \\pm s$ — 1,5 pt.\n\n    – $\\alpha = 3.0; 3.5 \\pm q$ — 1 pt.\n\n• Raio da órbita $a$ — 1,5 pt.\n\n• Distância angular máxima $\\alpha$ — 1 pt.\n\n• Estimativa de resolução angular $\\beta$ — 2 pt.\n\n• Conclusão sobre a resolução — 1 pt.",
+      "enunciado": "b) Próximo passo é estimar a resolução angular do JWST:\n\n$\\beta = \\frac{\\lambda}{D} = \\frac{3.8 \\times 10^{-6}}{6.5}$\n\nPode-se notar que a distância angular máxima entre o planeta e a estrela excede a resolução angular do telescópio.\n\nO problema discute o sistema planetário HIP 65426, o planeta foi observado diretamente (Carter et al., 2023, arXiv:2208.14990).\n\nEsquema de correção:\n\n• Estimativa de massa: $L \\propto M^{\\alpha}$",
       "alternativas": [
         {
           "letra": "A",
@@ -90,16 +90,16 @@
         "Lei de Stefan-Boltzmann",
         "Relação massa-luminosidade para estrelas da sequência principal"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
     },
     {
       "id": "OWAO-2023-OWAO2023-Q05",
       "disciplina": "Astronomia",
       "fonte": "IOAA",
       "ano": 2023,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -130,7 +130,7 @@
           "peso": 65
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
     },
     {
       "id": "OWAO-2023-OWAO2023-Q06",
@@ -217,9 +217,9 @@
       "disciplina": "Astronomia",
       "fonte": "IOAA",
       "ano": 2023,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -233,7 +233,7 @@
         "Lei dos cosenos esférico",
         "Relação de poder entre massa e luminosidade"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -359,7 +359,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "Marking Scheme:\n\n• Expression for latitude 𝜙— 3 pt.\n\n• Expression for longitude 𝜆— 3 pt.\n\n• Angular momentum conservation — 3 pt.\n\n• Accounting the rotation of the Earth, like (3) — 3 pt.\n\n• Expression for longitude 𝜆1 taking into account rotation — 3 pt.\n\n• Angular velocity of a geosynchronous satellite — 2 pt.\n\n• Plot of the ground track — 3 pt.",
+      "enunciado": "Marking Scheme:",
       "dicas": [
         "Revise os conceitos de Astronomia de Posição & Tempo.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."

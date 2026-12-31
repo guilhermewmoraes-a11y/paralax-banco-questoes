@@ -136,9 +136,9 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2023,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -151,7 +151,7 @@
       "ferramentas": [
         "Sistema Solar"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
       "criteriosPontuacao": [
         {
           "id": "c1",

@@ -137,7 +137,7 @@
         "A altura angular do Sol no meridiano é calculada por h = 90° - φ + δ, onde φ é a latitude e δ a declinação solar.",
         "No hemisfério sul, o Sol ao meio-dia está ao norte da vertical, então a sombra aponta para o sul."
       ],
-      "resolucao": "![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2023_indsol_b04_q03_fig1.png)\n\nPara resolver o problema, consideramos um triângulo retângulo com vértices no plano (A), sombra (S) e nadir nas nuvens (N). Os catetos do triângulo são:\n\n- AN = 8550 m (distância vertical entre o plano e o nadir)\n\n- NS = ? (distância horizontal buscada)\n\nO ângulo ∠NSA é igual à altura angular do Sol h = 63.4°, logo o ângulo ∠NAS = 90° - h = 26.6°.\n\nPortanto:\n\nNS = AN * tan(∠NAS) = 8550 m * tan(26.6°) ≈ 4281 m",
+      "resolucao": "![](/questoes/imagens/astronomia/internacionais/olaa_2023_indsol_b04_q03_fig1.png)\n\nPara resolver o problema, consideramos um triângulo retângulo com vértices no plano (A), sombra (S) e nadir nas nuvens (N). Os catetos do triângulo são:\n\n- AN = 8550 m (distância vertical entre o plano e o nadir)\n\n- NS = ? (distância horizontal buscada)\n\nO ângulo ∠NSA é igual à altura angular do Sol h = 63.4°, logo o ângulo ∠NAS = 90° - h = 26.6°.\n\nPortanto:\n\nNS = AN * tan(∠NAS) = 8550 m * tan(26.6°) ≈ 4281 m",
       "ferramentas": [
         "Fórmula de altura angular do Sol",
         "Triângulo retângulo na geometria esférica"

@@ -6,7 +6,7 @@
       "fonte": "USAAAO",
       "ano": 2025,
       "macroArea": "Sistema Solar",
-      "moduloId": "m2",
+      "moduloId": "m6",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -103,7 +103,7 @@
       "fonte": "USAAAO",
       "ano": 2025,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -143,7 +143,7 @@
       "fonte": "USAAAO",
       "ano": 2025,
       "macroArea": "Mecânica Celeste",
-      "moduloId": "m1",
+      "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
       "nivel": "Seletivas / Barra",
@@ -233,9 +233,9 @@
       "disciplina": "Astronomia",
       "fonte": "USAAAO",
       "ano": 2025,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -282,7 +282,7 @@
           "peso": 17
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
     }
   ]
 }

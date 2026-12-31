@@ -5,9 +5,9 @@
       "disciplina": "Astronomia",
       "fonte": "TSA",
       "ano": 2026,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m2-cap03",
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -21,7 +21,7 @@
         "Segunda Lei de Kepler",
         "Terceira Lei de Kepler"
       ],
-      "capituloRelacionado": "M2 · Cap. 03 — Equação Vis-Viva e Transferência de Hohmann",
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -87,8 +87,8 @@
       "disciplina": "Astronomia",
       "fonte": "TSA",
       "ano": 2026,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -213,9 +213,9 @@
       "disciplina": "Astronomia",
       "fonte": "TSA",
       "ano": 2026,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -228,7 +228,7 @@
       "ferramentas": [
         "Sistema Solar"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -258,7 +258,7 @@
       "subtopico": "Galáxias & Cosmologia",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "7. Tully-Fisher (Seletivas 2022) A equação de Tully-Fisher é uma correlação empírica entre a espessura da linha de hidrogênio de 21 cm e a luminosidade para cada tipo de galáxia. Esse resultado é equivalente a uma correlação geral entre a massa bariônica e a velocidade terminal, chamada de Relação Bariônica de Tully-Fisher (BTFR). O resultado abre margem à discussão sobre a existência de matéria escura.\n\nSegundo uma corrente chamada Dinâmica Newtoniana Modificada (MOND), não existe matéria escura, e, para longas distâncias as centro galáctico, a aceleração gravitacional efetiva assume a forma:\n\ng_{$\\text{eff}$} $= \\sqrt{g_N \\cdot a_0}$\n\nEm que $g_N$ é a gravidade newtoniana comum e $a_0$ é uma constante determinada empiricamente.\n\nObserve o gráfico a seguir, com base nele, justifique, com cálculos, se a MOND é condizente com a BTFR:\n\n![Legenda](/questoes/imagens/astronomia/barra/tsa_2026_lista6ts_q07_fig1.png)",
+      "enunciado": "7. Tully-Fisher (Seletivas 2022) A equação de Tully-Fisher é uma correlação empírica entre a espessura da linha de hidrogênio de 21 cm e a luminosidade para cada tipo de galáxia. Esse resultado é equivalente a uma correlação geral entre a massa bariônica e a velocidade terminal, chamada de Relação Bariônica de Tully-Fisher (BTFR). O resultado abre margem à discussão sobre a existência de matéria escura.\n\nSegundo uma corrente chamada Dinâmica Newtoniana Modificada (MOND), não existe matéria escura, e, para longas distâncias as centro galáctico, a aceleração gravitacional efetiva assume a forma:\n\ng_{$\\text{eff}$} $= \\sqrt{g_N \\cdot a_0}$\n\nEm que $g_N$ é a gravidade newtoniana comum e $a_0$ é uma constante determinada empiricamente.\n\nObserve o gráfico a seguir, com base nele, justifique, com cálculos, se a MOND é condizente com a BTFR:\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista6ts_q07_fig1.png)",
       "dicas": [
         "Revise os conceitos de Galáxias & Cosmologia.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."

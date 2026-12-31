@@ -11,7 +11,7 @@
       "subtopico": "Radiação & Fotometria",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "2. Estrela Polar (10 pontos) Em suas férias, Shell decide viajar para Roma (φ ≈ 41,9° N e λ ≈ 12,5° L). Certo dia, ele decide observar uma estrela perto do polo que possui magnitude 6 quando no zênite de um observador qualquer. Qual a magnitude com a qual ele enxerga a estrela, sabendo que a maior magnitude com a qual ele enxerga a estrela Alkaid (α = 13h 48m, δ = 49° 19′ 12″, L = 594Ld e p = 31,4 mas) é 4,81?\n\nObservação: A magnitude aparente de uma estrela depende da posição angular em relação ao observador. Para estrelas próximas do polo celeste (δ ≈ ±90°), a magnitude aparente m pode ser calculada por:\n\n$$m = m_0 + 2,5 log_{10}(cos(\\theta ))$$\n\nOnde: m_0 é a magnitude quando no zênite (θ = 0°), θ é o ângulo entre a estrela e o polo celeste.",
+      "enunciado": "2. Estrela Polar (10 pontos) Em suas férias, Shell decide viajar para Roma (φ ≈ 41,9° N e λ ≈ 12,5° L). Certo dia, ele decide observar uma estrela perto do polo que possui magnitude 6 quando no zênite de um observador qualquer. Qual a magnitude com a qual ele enxerga a estrela, sabendo que a maior magnitude com a qual ele enxerga a estrela Alkaid (α = 13h 48m, δ = 49° 19′ 12″, L = $594\\,L_\\odot$ e p = 31,4 mas) é 4,81?\n\nObservação: A magnitude aparente de uma estrela depende da posição angular em relação ao observador. Para estrelas próximas do polo celeste (δ ≈ ±90°), a magnitude aparente m pode ser calculada por:\n\n$$m = m_0 + 2,5 log_{10}(cos(\\theta ))$$\n\nOnde: m_0 é a magnitude quando no zênite (θ = 0°), θ é o ângulo entre a estrela e o polo celeste.",
       "alternativas": [
         {
           "letra": "A",
@@ -35,7 +35,7 @@
         "Use a fórmula da magnitude aparente para estrelas próximas do polo celeste: m = m_0 + 2,5 log_{10}(cos(θ))",
         "Calcule θ usando as coordenadas equatorial (δ) e o declínio do observador (φ)."
       ],
-      "resolucao": "Para resolver este problema, precisamos relacionar a magnitude aparente de uma estrela com sua posição angular em relação ao polo celeste. A fórmula dada é:\n\n$$m = m_0 + 2,5 log_{10}(cos(\\theta ))$$\n\nOnde:\n\n- m: magnitude aparente da estrela\n\n- m_0: magnitude quando no zênite (θ = 0°)\n\n- θ: ângulo entre a estrela e o polo celeste\n\n**Passo 1**: Identificar as coordenadas equatoriais da estrela Alkaid.\n\nAlkaid tem:\n\nα = 13h 48m (hora sidérea)\n\nδ = 49° 19′ 12″ (declínio)\n\nL = 594Ld (longitude do observador, não relevante para cálculo de θ)\n\np = 31,4 mas (distância parallaxal, não relevante para cálculo de θ)\n\n**Passo 2**: Calcular o ângulo θ.\n\nO ângulo θ é dado pela diferença entre o declínio da estrela e o declínio do observador. Como Shell está em Roma (φ ≈ 41,9° N), o declínio do observador é φ = 41,9°.\n\nθ = |δ - φ| = |49° 19′ 12″ - 41,9°|\n\nConvertendo para graus:\n\n49° 19′ 12″ = 49 + (19/60) + (12/3600) ≈ 49,3178°\n\nθ = |49,3178 - 41,9| = 7,4178°\n\n**Passo 3**: Calcular a magnitude aparente.\n\n$$m = m_0 + 2,5 log_{10}(cos(\\theta ))$$\n\nSubstituindo os valores:\n\n$$m = 6 + 2,5 log_{10}(cos(7,4178°))$$\n\nCalculando:\n\ncos(7,4178°) ≈ 0,9913\n\nlog_{10}(0,9913) ≈ -0,0038\n\n2,5 × (-0.0038) = -0,0095\n\nm ≈ 6 - 0,0095 = 5,9905 ≈ 6,0\n\n**Resposta**: A magnitude com a qual Shell enxerga a estrela é aproximadamente **6,0**.",
+      "resolucao": "Para resolver este problema, precisamos relacionar a magnitude aparente de uma estrela com sua posição angular em relação ao polo celeste. A fórmula dada é:\n\n$$m = m_0 + 2,5 log_{10}(cos(\\theta ))$$\n\nOnde:\n\n- m: magnitude aparente da estrela\n\n- m_0: magnitude quando no zênite (θ = 0°)\n\n- θ: ângulo entre a estrela e o polo celeste\n\n**Passo 1**: Identificar as coordenadas equatoriais da estrela Alkaid.\n\nAlkaid tem:\n\nα = 13h 48m (hora sidérea)\n\nδ = 49° 19′ 12″ (declínio)\n\nL = $594\\,L_\\odot$ (longitude do observador, não relevante para cálculo de θ)\n\np = 31,4 mas (distância parallaxal, não relevante para cálculo de θ)\n\n**Passo 2**: Calcular o ângulo θ.\n\nO ângulo θ é dado pela diferença entre o declínio da estrela e o declínio do observador. Como Shell está em Roma (φ ≈ 41,9° N), o declínio do observador é φ = 41,9°.\n\nθ = |δ - φ| = |49° 19′ 12″ - 41,9°|\n\nConvertendo para graus:\n\n49° 19′ 12″ = 49 + (19/60) + (12/3600) ≈ 49,3178°\n\nθ = |49,3178 - 41,9| = 7,4178°\n\n**Passo 3**: Calcular a magnitude aparente.\n\n$$m = m_0 + 2,5 log_{10}(cos(\\theta ))$$\n\nSubstituindo os valores:\n\n$$m = 6 + 2,5 log_{10}(cos(7,4178°))$$\n\nCalculando:\n\ncos(7,4178°) ≈ 0,9913\n\nlog_{10}(0,9913) ≈ -0,0038\n\n2,5 × (-0.0038) = -0,0095\n\nm ≈ 6 - 0,0095 = 5,9905 ≈ 6,0\n\n**Resposta**: A magnitude com a qual Shell enxerga a estrela é aproximadamente **6,0**.",
       "ferramentas": [
         "Fórmula da magnitude aparente para estrelas próximas do polo celeste",
         "Conversão de coordenadas astronômicas (minutos e segundos para graus)"
@@ -166,9 +166,9 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2021,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -182,47 +182,7 @@
         "Relação entre distância focal e diâmetro da objetiva para telescópios refletor.",
         "Cálculo de magnitudes usando logaritmos."
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
-    },
-    {
-      "id": "TREIN-2021-P22021-Q07",
-      "disciplina": "Astronomia",
-      "fonte": "Vinhedo Teórica",
-      "ano": 2021,
-      "macroArea": "Astronomia de Posição & Tempo",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "7. Despedida do Doutor Nefário (25 pontos) No icônico filme \"Meu Malvado Favorito 2\", Doutor Nefário, após perceber que não levava jeito para produção de geleias, decide contar a Gru que recebeu uma proposta de emprego de outro supervilão. Então, Gru e seus minions decidem realizar uma cerimônia de despedida para o querido companheiro. Findada a homenagem, Dr. Nefário monta em sua mobilete tecnológica e segue em movimento ascendente para sair do laboratório por meio de um orifício no meio da cúpula, como mostram as duas figuras a seguir.\n\n![Figura 1 (Página 6)](/questoes/imagens/astronomia/treinamentos/trein_2021_p22021_q07_fig1.png)\n\n![Figura 2 (Página 6)](/questoes/imagens/astronomia/treinamentos/trein_2021_p22021_q07_fig2.png)\n\n![Figura 3 (Página 7)](/questoes/imagens/astronomia/treinamentos/trein_2021_p22021_q07_fig3.png)\n\n**(a)** Cerimônia de Despedida.\n\n**(b)** Movimento Ascendente de Nefário. Figura 1: Sequência do movimento do personagem. Fonte: Meu Malvado Favorito 2. Direção: Pierre Coffin e Chris Renaud. Produção: Illumination Entertainment. Estados Unidos: Universal Pictures, 2013. 1 DVD (98 min).\n\n**(c)** (20 pontos) Determine uma expressão para Av/Ao para θp0q ď θ ď π/2. Nota: Considere que θp0q < 90° - ϕ.",
-      "dicas": [
-        "Use a relação entre o ângulo de abertura θ e a latitude do local observado ϕ.",
-        "Considere que as estrelas estão uniformemente distribuídas no espaço para calcular a fração Av/Ao."
-      ],
-      "resolucao": "Para determinar a expressão da fração de estrelas observáveis $\\frac{Av}{Ao}$ durante o movimento ascendente do Doutor Nefário, consideramos que:\n\n1. A estrutura do laboratório é uma calota esférica com raio $R$ e altura $h$, onde a latitude do local de observação é $\\phi$.\n\n2. O ângulo de abertura visto pelo Doutor Nefário para um tempo $t$ é denotado por $\\theta(t)$, que varia no intervalo $[\\theta_0, \\pi/2]$ (com $\\theta_0 < 90^\\circ - \\phi$).\n\n3. As estrelas estão uniformemente distribuídas na esfera celeste.\n\n**Passo 1: Relação entre ângulo de abertura e latitude**\n\nO ângulo máximo de observação $\\theta_0$ está relacionado à latitude $\\phi$ por:\n\n$$\\theta_0 = 90^\\circ - \\phi$$\n\n**Passo 2: Cálculo da fração de estrelas**\n\nA fração de estrelas observáveis é dada pela proporção do volume esférico correspondente ao ângulo $\\theta$ em relação ao volume total da esfera celeste. Para um ângulo $\\theta$, o número de estrelas dentro desse ângulo é proporcional a:\n\n$$Av = Ao \\cdot \\frac{1}{4\\pi} \\int_{0}^{2\\pi} \\int_{0}^{|\\theta|} \\sin(\\alpha) d\\alpha d\\beta$$\n\n**Passo 3: Simplificação para $\\theta_0 \\leq \\theta \\leq \\pi/2$**\n\nPara $\\theta$ no intervalo $[\\theta_0, \\pi/2]$, a fração de estrelas é:\n\n$$\\frac{Av}{Ao} = \\frac{1}{4\\pi} \\int_{0}^{2\\pi} \\int_{0}^{|\\theta|} \\sin(\\alpha) d\\alpha d\\beta$$\n\n**Passo 4: Resultado final**\n\nA expressão simplificada para $\\frac{Av}{Ao}$ é:\n\n$$\\boxed{\\frac{1}{2} (1 - \\cos(\\theta))}$$",
-      "ferramentas": [
-        "Integração em coordenadas esféricas",
-        "Relação entre latitude e ângulo de observação"
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -298,7 +258,7 @@
           "legenda": "Figura 2 (Página 9)"
         }
       ],
-      "enunciado": "9. Modelando a Terra Plana (75 pontos) Imagine a possibilidade da existência de dois planetas similares à Terra, porém de formatos singulares: um disco preenchido uniformemente (Planeta 5H33L) e um disco oco (Planeta 5H00J1).\n\nSendo os discos completamente planos, podemos imaginar esses dois planetas como possíveis \"Terras Planas\". Considere que os dois corpos possuem altura $H$, enquanto 5H33L possui massa específica $\\rho$ e 5H00J1 possui massa superficial $\\sigma$.\n\nFigura 3: Modelo escolhido para os planetas.\n\nNessa questão, iremos estudar como o campo gravitacional se comporta nos arredores dos centros desses objetos. Para isso, assuma que o plano é muito extenso quando comparado a qualquer outra dimensão, desprezando, assim, efeitos de borda. Aqui, você deve utilizar a referência dos sistemas coordenados como o centro de cada planeta, como mostra a figura 4.\n\nFigura 4: Eixo coordenado indicado para cada disco. Utilize a notação $z_S$ para 5H33L e $z_L$ para 5H00J1.\n\nTome $g_p(z)$ a intensidade do campo gravitacional como uma função da coordenada $z$, ou seja, a distância vertical entre o centro do planeta e o objeto de prova.\n\nParte A: Modelo de Campo\n\n![Legenda](/questoes/imagens/astronomia/treinamentos/trein_2021_p22021_q09_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/treinamentos/trein_2_2021_p22021_q09_fig2.png)\n\n![Legenda](/questoes/imagens/astronomia/treinamentos/trein_2021_p22021_q09_fig3.png)\n\n**(a)** (15 pontos) Encontre o intervalo de valores que $g_p(z)$ pode assumir para os planetas 5H33L e 5H00J1. Como esses intervalos se diferenciam? Deixe sua resposta em função de constantes físicas, de $\\rho$, $\\sigma$ e $z$. Dica: Lembre-se da Lei de Gauss para o campo elétrico, $\\Phi = \\int \\vec{E} \\cdot d\\vec{A} = \\frac{q}{\\epsilon}$, em que $\\epsilon = \\frac{1}{4\\pi K_e}$, sendo $K_e$ a constante eletrostática do meio. A partir de uma analogia, procure expressar o fluxo do campo gravitacional para calcular o que se pede.\n\n**(b)** (5 pontos) Esboce o gráfico de $g_p(z)$ em função da coordenada $z$ para cada um dos discos. Qual a principal diferença observada?\n\n**(c)** (5 pontos) Considere que a Terra, 5H00J1 e 5H33L possuem a mesma gravidade superficial. Nesse caso, determine a espessura $H_S$, sabendo que 5H33L e a Terra possuem mesma densidade. A partir desse resultado, encontre o valor numérico da densidade superficial de 5H00J1, $\\sigma$. Dados: Densidade da Terra: $\\rho = 5571 kg/m^3$. Raio da Terra: $6370 km$.\n\n**(d)** (12 pontos) Para estudar como funciona a intensidade desse campo gravitacional, uma equipe de cientistas abandonou uma bolinha no começo de cada túnel. Sendo $t_T$, $t_S$ e $t_L$ os tempos necessários para que a bolinha vá de um polo até o outro, determine esses valores. Esclareça o tipo de movimento descrito pela bolinha em cada caso, justificando a ocorrência ou não de uma trajetória.\n\n**(e)** (30 pontos) Determine uma equação para o potencial gravitacional, $U_p(z)$, da Terra, de 5H33L e de 5H00J1 como função da coordenada $z$. Sua resposta deve ser literal e estar em função de constantes físicas, de $\\rho$, $\\sigma$ e $z$. Nota: Para 5H33LL e 5H00J1, adote o potencial gravitacional na superfície como $U_{sup} = 0$. Para a Terra, utilize como referência o infinito para a energia potencial gravitacional nula. Caso necessário, use $M$ para a massa da Terra e $R$ para seu raio. Dica (1): É possível escrever uma força conservativa em função do potencial da seguinte forma: $F = -\\frac{dU}{dx}$. Dica (2): Você não precisa de cálculo para resolver a questão: analise os gráficos esboçados no item (A.2) e tire suas conclusões.\n\n**(f)** (5 pontos) Calcule a velocidade inicial, $v_S$, em m/s, necessária para a realização dessa manobra.\n\n**(g)** (3 pontos) Se a bolinha estivesse presa a essa mesma distância, porém na Terra, quantas vezes a velocidade necessária seria maior ou menor para realizar a manobra análoga (ou seja, a partir da mesma distância em relação ao centro terrestre)? Expresse sua resposta na forma $v_T / v_S$, sendo $v_T$ a velocidade mínima para o lançamento na Terra.",
+      "enunciado": "9. Modelando a Terra Plana (75 pontos) Imagine a possibilidade da existência de dois planetas similares à Terra, porém de formatos singulares: um disco preenchido uniformemente (Planeta 5H33L) e um disco oco (Planeta 5H00J1).\n\nSendo os discos completamente planos, podemos imaginar esses dois planetas como possíveis \"Terras Planas\". Considere que os dois corpos possuem altura $H$, enquanto 5H33L possui massa específica $\\rho$ e 5H00J1 possui massa superficial $\\sigma$.\n\nFigura 3: Modelo escolhido para os planetas.\n\nNessa questão, iremos estudar como o campo gravitacional se comporta nos arredores dos centros desses objetos. Para isso, assuma que o plano é muito extenso quando comparado a qualquer outra dimensão, desprezando, assim, efeitos de borda. Aqui, você deve utilizar a referência dos sistemas coordenados como o centro de cada planeta, como mostra a figura 4.\n\nFigura 4: Eixo coordenado indicado para cada disco. Utilize a notação $z_S$ para 5H33L e $z_L$ para 5H00J1.\n\nTome $g_p(z)$ a intensidade do campo gravitacional como uma função da coordenada $z$, ou seja, a distância vertical entre o centro do planeta e o objeto de prova.\n\nParte A: Modelo de Campo\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2021_p22021_q09_fig1.png)\n\n\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2021_p22021_q09_fig3.png)\n\n**(a)** (15 pontos) Encontre o intervalo de valores que $g_p(z)$ pode assumir para os planetas 5H33L e 5H00J1. Como esses intervalos se diferenciam? Deixe sua resposta em função de constantes físicas, de $\\rho$, $\\sigma$ e $z$. Dica: Lembre-se da Lei de Gauss para o campo elétrico, $\\Phi = \\int \\vec{E} \\cdot d\\vec{A} = \\frac{q}{\\epsilon}$, em que $\\epsilon = \\frac{1}{4\\pi K_e}$, sendo $K_e$ a constante eletrostática do meio. A partir de uma analogia, procure expressar o fluxo do campo gravitacional para calcular o que se pede.\n\n**(b)** (5 pontos) Esboce o gráfico de $g_p(z)$ em função da coordenada $z$ para cada um dos discos. Qual a principal diferença observada?\n\n**(c)** (5 pontos) Considere que a Terra, 5H00J1 e 5H33L possuem a mesma gravidade superficial. Nesse caso, determine a espessura $H_S$, sabendo que 5H33L e a Terra possuem mesma densidade. A partir desse resultado, encontre o valor numérico da densidade superficial de 5H00J1, $\\sigma$. Dados: Densidade da Terra: $\\rho = 5571 kg/m^3$. Raio da Terra: $6370 km$.\n\n**(d)** (12 pontos) Para estudar como funciona a intensidade desse campo gravitacional, uma equipe de cientistas abandonou uma bolinha no começo de cada túnel. Sendo $t_T$, $t_S$ e $t_L$ os tempos necessários para que a bolinha vá de um polo até o outro, determine esses valores. Esclareça o tipo de movimento descrito pela bolinha em cada caso, justificando a ocorrência ou não de uma trajetória.\n\n**(e)** (30 pontos) Determine uma equação para o potencial gravitacional, $U_p(z)$, da Terra, de 5H33L e de 5H00J1 como função da coordenada $z$. Sua resposta deve ser literal e estar em função de constantes físicas, de $\\rho$, $\\sigma$ e $z$. Nota: Para 5H33LL e 5H00J1, adote o potencial gravitacional na superfície como $U_{sup} = 0$. Para a Terra, utilize como referência o infinito para a energia potencial gravitacional nula. Caso necessário, use $M$ para a massa da Terra e $R$ para seu raio. Dica (1): É possível escrever uma força conservativa em função do potencial da seguinte forma: $F = -\\frac{dU}{dx}$. Dica (2): Você não precisa de cálculo para resolver a questão: analise os gráficos esboçados no item (A.2) e tire suas conclusões.\n\n**(f)** (5 pontos) Calcule a velocidade inicial, $v_S$, em m/s, necessária para a realização dessa manobra.\n\n**(g)** (3 pontos) Se a bolinha estivesse presa a essa mesma distância, porém na Terra, quantas vezes a velocidade necessária seria maior ou menor para realizar a manobra análoga (ou seja, a partir da mesma distância em relação ao centro terrestre)? Expresse sua resposta na forma $v_T / v_S$, sendo $v_T$ a velocidade mínima para o lançamento na Terra.",
       "dicas": [
         "Lembre-se da Lei de Gauss para o campo elétrico, $\\Phi = \\int \\vec{E} \\cdot d\\vec{A} = \\frac{q}{\\epsilon}$, em que $\\epsilon = \\frac{1}{4\\pi K_e}$",
         "Para discos planos, a distribuição de massa é uniforme e o campo gravitacional varia com a distância do centro"
@@ -307,64 +267,6 @@
       "ferramentas": [
         "Lei de Gauss para campos conservativos",
         "Relação entre densidade superficial e gravidade"
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
-    },
-    {
-      "id": "TREIN-2021-P22021-Q10",
-      "disciplina": "Astronomia",
-      "fonte": "Vinhedo Teórica",
-      "ano": 2021,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_p22021_q10_fig1.png",
-          "legenda": "Figura 1 (Página 11)"
-        },
-        {
-          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_p22021_q10_fig2.png",
-          "legenda": "Figura 2 (Página 11)"
-        },
-        {
-          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_p22021_q10_fig3.png",
-          "legenda": "Figura 3 (Página 12)"
-        },
-        {
-          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_p22021_q10_fig4.png",
-          "legenda": "Figura 4 (Página 12)"
-        }
-      ],
-      "enunciado": "HD 89744 b (75 pontos) Para os astrônomos do planeta Kafsh, a curva de velocidade radial da estrela HD89744, localizada fora do sistema kafshminiano, é particularmente intrigante. O exoplaneta de HD89744, HD89744b, é bem conhecido pela comunidade interestelar. Ele possui alta excentricidade e massa de 8, 35 massas de Júpiter. Devido à posição da linha de visada com a órbita, essa excentricidade não se reflete nos máximos e mínimos da intrigante curva, como pode verificar:\n\nSabe-se que a magnitude aparente observada da estrela de estudo é 6, 65 e a inclinação da órbita do exoplaneta é i = 90° para os kafshminianos, isto é, trata-se de um sistema eclipsante. Além disso, as velocidades radiais máxima e mínima acontecem nos semi-latus rectum da mencionada órbita.\n\nConsidere a massa de Júpiter como sendo MJ = 9, 5425×10⁻⁴ M☉. Dica: a área destacada abaixo é igual a (ab²/2) arcsin(peq) + e√(1 - e²).\n\n**(a)** (2 pontos) Qual é o período de translação do exoplaneta ao redor de sua estrela?\n\n**(b)** (12 pontos) Para estudar a situação, os astrônomos produziram um modelo computacional com a mesma configuração do sistema do enunciado, porém com parâmetros arbitrários. Para um certo conjunto-exemplo, obtiveram a seguinte curva: Interprete a situação da órbita de HD89744, bem como a do modelo, e encontre a excentricidade da órbita do sistema estelar do modelo.\n\n**(c)** (8 pontos) Utilizando o procedimento do item\n\n**(d)** (14 pontos) Determine o semi-eixo maior da órbita de HD89744b, em UA.\n\n**(e)** (5 pontos) Encontre a massa da estrela HD89744, em massas solares. Após estudos observacionais usando técnicas avançadas de interferometria, os kafshminianos poderam conceber a imagem da estrela HD89744 se movimentando devido ao exoplaneta:\n\n**(f)** (10 pontos) Encontre a distância a HD89744, em pc, calculada pelo povo de Kafsh. Considere que o baricentro do sistema estelar se move apenas na direção radial do observador.\n\n**(g)** (12 pontos) Sabe-se que a vizinhança estelar de Kafsh é bem empoeirada, poluída pela associação galáctica. Descubra a profundidade óptica do meio interestelar entre o planeta kafshminiano e a estrela estudada. Despreze a extinção atmosférica. Dica: lembre-se das diferentes maneiras de se encontrar luminosidade. Uma delas o ajudará.\n\n**(h)** (12 pontos) Calcule os valores dos movimentos próprios da estrela, em mas{ano} (milisegundos de arco por ano), quando ela estiver passando pelo seu periastro e apoastro.",
-      "dicas": [
-        "Use a relação entre velocidade radial máxima/mínima e o semi-latus rectum para calcular o período orbital.",
-        "Analise como os parâmetros arbitrários afetam a excentricidade orbital no modelo computacional."
-      ],
-      "resolucao": "A resolução completa da questão deve ser desenvolvida com base nos dados fornecidos, incluindo os cálculos para o período de translação do exoplaneta, a excentricidade da órbita, o semi-eixo maior da órbita em UA, a massa da estrela em massas solares e outras quantidades solicitadas. A análise detalhada envolve:\n\n1. **Cálculo do período de translação**: Utilizando a relação entre a velocidade radial máxima/mínima e o semi-latus rectum.\n\n2. **Interpretação da curva computacional**: Analisando como os parâmetros arbitrários afetam a excentricidade orbital.\n\n3. **Determinação do semi-eixo maior**: Aplicando as leis de Kepler e a relação entre massa, distância e período.\n\n4. **Cálculo da massa estelar**: Usando o método de velocidades radiais ou eclipses para estimar a massa.\n\n5. **Distância ao sistema estelar**: Calculando a distância em parsecs com base na observação do baricentro.\n\n6. **Profundidade óptica**: Considerando extinção interestelar e luminosidade observada.\n\n7. **Movimentos próprios**: Determinando os valores de movimento próprio no periastro e apoastro.\n\nPara cada item, são necessários cálculos específicos com base nas equações astronômicas relevantes.",
-      "ferramentas": [
-        "Leis de Kepler",
-        "Relação entre massa estelar, distância e período orbital"
       ],
       "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
       "criteriosPontuacao": [

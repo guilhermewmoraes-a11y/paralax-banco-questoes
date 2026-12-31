@@ -44,9 +44,9 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2023,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -77,7 +77,7 @@
           "peso": 45
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia"
     },
     {
       "id": "TREIN-2023-2023T3GA-Q03",
@@ -204,13 +204,13 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2023,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap01",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "6. Polônia 2022 (30 pontos)\n\nO gráfico abaixo representa um trecho da curva de luminosidade de uma binária eclipsante.\n\nAssumindo que as componentes desse binário são estrelas de sequência principal de idade zero, que suas órbitas são circulares e que são coplanares ao observador, encontre qual dos mínimos de brilho (primário ou secundário) está representado no gráfico.\n\nObservação: Na solução, utilize apenas os dados fornecidos no enunciado ou na folha de constantes.\n\n![Legenda](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q06_fig1.png)\n\nFigura 1: Trecho de curva de luz de uma binária eclipsante.",
+      "enunciado": "6. Polônia 2022 (30 pontos)\n\nO gráfico abaixo representa um trecho da curva de luminosidade de uma binária eclipsante.\n\nAssumindo que as componentes desse binário são estrelas de sequência principal de idade zero, que suas órbitas são circulares e que são coplanares ao observador, encontre qual dos mínimos de brilho (primário ou secundário) está representado no gráfico.\n\nObservação: Na solução, utilize apenas os dados fornecidos no enunciado ou na folha de constantes.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q06_fig1.png)\n\nFigura 1: Trecho de curva de luz de uma binária eclipsante.",
       "dicas": [
         "As estrelas são da sequência principal, portanto a relação entre raio e luminosidade é direta.",
         "O mínimo primário corresponde à ocultação (menor variação de magnitude) enquanto o secundário é o trânsito."
@@ -220,7 +220,7 @@
         "Relação entre raio e luminosidade para estrelas da sequência principal",
         "Equações de Pogson para binárias eclipsantes"
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -274,7 +274,7 @@
         "Lembre-se que o ângulo α é dado como 15,0\\\" (segundos de arco).",
         "O cálculo envolve a relação entre a inclinação do caminho da totalidade e os ângulos na Terra."
       ],
-      "resolucao": "Solução:\n\nNa figura abaixo está um esquema da Terra e o caminho da totalidade em sua superfície vistos a partir do Sol (e da Lua).\n\nNo dia do equinócio de março, o equador será visto nesta projeção como a linha inclinada com relação à eclíptica pelo ângulo ε ≈ 23,45\\\". O sistema \"Terra-Lua\" se move como um todo ao longo da eclíptica, mas esse movimento não importa para esse problema. O básico é o movimento da Lua e sua sombra em relação ao centro da Terra, que é mostrado como uma seta na figura. Está direcionada para a direita, pois a Lua gira no sentido anti-horário ao redor da Terra, se olharmos do norte. A Lua está situada perto do nó ascendente da órbita e se move (com a sombra) não paralela ao plano da eclíptica, mas pelo ângulo i ≈ 5,14\\\". O ângulo γ é igual à inclinação do caminho da totalidade com relação ao Equador, portanto:\n\n$$\\gamma = \\varepsilon + i$$\n\nO eclipse central em altitude máxima será visível no ponto M, que é o ponto mais próximo do ponto O, onde o Sol é visível no zênite. Sendo R o raio da Terra, o comprimento do segmento MO (nesta projeção) é igual a:\n\n$$d = R sin \\delta$$\n\nem que δ é o ângulo \\angle MCO, sendo C o centro da Terra. Para encontrar o ângulo δ, temos o seguinte triângulo esférico:\n\nPela lei dos senos:\n\n$$sin \\beta / sin(90° - \\alpha ) = sin \\delta / sin \\gamma$$\n\nPela lei dos 4 elementos:\n\n$$sin \\delta / cos \\alpha = sin \\gamma / (cos \\gamma )$$\n\nLogo:\n\n$$cos \\delta = cos \\gamma * cos \\alpha$$\n\nPara determinar a altitude do Sol no ponto M, vamos olhar para a figura em projeção lateral relativamente à direção Sol-Lua:\n\nCom isso, vemos que\n\ncos h = d / R\n\nAgora, vamos encontrar a latitude do ponto M. Pela primeira figura, a latitude de M é igual à latitude do ponto L, pois o segmento conectando esses pontos na projeção é paralelo ao Equador. O comprimento do segmento OL é igual a\n\n$$ℓ = d cos \\gamma$$\n\nAnalogamente à relação entre o ângulo δ e a distância d, temos que a relação entre a latitude φ e a distância ℓ é sin φ = ℓ / R. Logo:\n\nφ = arcsin(ℓ / R)\n\nNote que a rotação da Terra influencia apenas na longitude do ponto M, não alterando a resposta do problema.\n\n![Legenda](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q07_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q07_fig2.png)\n\n**Observação:** As imagens foram incluídas conforme as especificações do problema. A primeira imagem representa o esquema da Terra e o caminho da totalidade, enquanto a segunda é uma projeção lateral para determinar a altitude máxima.\n\n![Figura 3 (Página 12)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q07_fig3.png)",
+      "resolucao": "Solução:\n\nNa figura abaixo está um esquema da Terra e o caminho da totalidade em sua superfície vistos a partir do Sol (e da Lua).\n\nNo dia do equinócio de março, o equador será visto nesta projeção como a linha inclinada com relação à eclíptica pelo ângulo ε ≈ 23,45\\\". O sistema \"Terra-Lua\" se move como um todo ao longo da eclíptica, mas esse movimento não importa para esse problema. O básico é o movimento da Lua e sua sombra em relação ao centro da Terra, que é mostrado como uma seta na figura. Está direcionada para a direita, pois a Lua gira no sentido anti-horário ao redor da Terra, se olharmos do norte. A Lua está situada perto do nó ascendente da órbita e se move (com a sombra) não paralela ao plano da eclíptica, mas pelo ângulo i ≈ 5,14\\\". O ângulo γ é igual à inclinação do caminho da totalidade com relação ao Equador, portanto:\n\n$$\\gamma = \\varepsilon + i$$\n\nO eclipse central em altitude máxima será visível no ponto M, que é o ponto mais próximo do ponto O, onde o Sol é visível no zênite. Sendo R o raio da Terra, o comprimento do segmento MO (nesta projeção) é igual a:\n\n$$d = R sin \\delta$$\n\nem que δ é o ângulo \\angle MCO, sendo C o centro da Terra. Para encontrar o ângulo δ, temos o seguinte triângulo esférico:\n\nPela lei dos senos:\n\n$$sin \\beta / sin(90° - \\alpha ) = sin \\delta / sin \\gamma$$\n\nPela lei dos 4 elementos:\n\n$$sin \\delta / cos \\alpha = sin \\gamma / (cos \\gamma )$$\n\nLogo:\n\n$$cos \\delta = cos \\gamma * cos \\alpha$$\n\nPara determinar a altitude do Sol no ponto M, vamos olhar para a figura em projeção lateral relativamente à direção Sol-Lua:\n\nCom isso, vemos que\n\ncos h = d / R\n\nAgora, vamos encontrar a latitude do ponto M. Pela primeira figura, a latitude de M é igual à latitude do ponto L, pois o segmento conectando esses pontos na projeção é paralelo ao Equador. O comprimento do segmento OL é igual a\n\n$$ℓ = d cos \\gamma$$\n\nAnalogamente à relação entre o ângulo δ e a distância d, temos que a relação entre a latitude φ e a distância ℓ é sin φ = ℓ / R. Logo:\n\nφ = arcsin(ℓ / R)\n\nNote que a rotação da Terra influencia apenas na longitude do ponto M, não alterando a resposta do problema.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q07_fig1.png)\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q07_fig2.png)\n\n**Observação:** As imagens foram incluídas conforme as especificações do problema. A primeira imagem representa o esquema da Terra e o caminho da totalidade, enquanto a segunda é uma projeção lateral para determinar a altitude máxima.\n\n![Figura 3 (Página 12)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t3ga_q07_fig3.png)",
       "ferramentas": [
         "Lei dos senos no triângulo esférico",
         "Relação de projeção lateral para determinar altitude"

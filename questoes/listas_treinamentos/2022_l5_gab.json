@@ -5,9 +5,9 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m2-cap01",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -37,7 +37,7 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
     },
     {
       "id": "LTREIN-2022-2022L5GA-Q02",
@@ -89,9 +89,9 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -105,7 +105,7 @@
         "Terceira Lei de Kepler para sistemas binários",
         "Conservação da quantidade de movimento"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -129,9 +129,9 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m5-cap01",
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -161,7 +161,7 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia"
     },
     {
       "id": "LTREIN-2022-2022L5GA-Q05",

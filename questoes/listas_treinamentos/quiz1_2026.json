@@ -6,7 +6,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2026,
       "macroArea": "Mecânica Celeste",
-      "moduloId": "m1",
+      "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
       "nivel": "Seletivas / Barra",
@@ -97,7 +97,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2026,
       "macroArea": "Carta Celeste & Observação",
-      "moduloId": "m1",
+      "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
       "nivel": "Seletivas / Barra",
@@ -141,9 +141,9 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2026,
-      "macroArea": "Sistema Solar",
+      "macroArea": "Astronomia de Posição & Tempo",
       "moduloId": "m1",
-      "capituloId": "m1-cap03",
+      "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -175,7 +175,7 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
     }
   ]
 }

@@ -5,9 +5,9 @@
       "disciplina": "Astronomia",
       "fonte": "Barra Teórica",
       "ano": 2024,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m3-cap01",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -21,7 +21,7 @@
         "Relação entre declinação e tempo de passagem em telescópio equatorial",
         "Conversão de unidades para cálculo preciso"
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -252,9 +252,9 @@
       "disciplina": "Astronomia",
       "fonte": "Barra Teórica",
       "ano": 2024,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -268,7 +268,7 @@
         "Lei da gravitação universal de Newton",
         "Força centrípeta"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -292,24 +292,24 @@
       "disciplina": "Astronomia",
       "fonte": "Barra Teórica",
       "ano": 2024,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m2-cap01",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "8. Função de Massa (45 pontos)\n\nDurante sua estadia no Hotel Fazenda Ribeirão, Hugo observava a estrela Plo I com seu telescópio.\n\nComparando o seu espectro com o de outras estrelas, ele descobre que Plo I é uma estrela de nêutrons e estima sua massa como sendo M1 ≈ 2Md. Ele também observa que Plo I possui variações senoidais em sua velocidade radial ao longo do tempo e conclui que Plo I deve fazer parte de um sistema binário com outro corpo celeste, Plo II. Observando a curva de velocidade de Plo I, Hugo também determina que Plo I possui uma órbita circular de período P e velocidade radial máxima K. Porém, ele não sabe qual é a massa M2 de Plo II e nem qual é a inclinação i do plano orbital do binário em relação ao plano do céu, representada na figura a seguir.\n\n![Figura 1 (Página 12)](/questoes/imagens/astronomia/barra/barra_2024_2024t1b0_q08_fig1.png)\n\n**(a)** (30 pontos) A partir da 3ª lei de Kepler e da 2ª lei de Newton, encontre uma expressão para a função de massa do sistema binário formado por Plo I e Plo II em termos de P, K e constantes universais. Você pode utilizar que a função de massa é dada por: f ≈ M³ / (2 sin³ i) * (M1 + M2)²\n\n**(b)** (10 pontos) Utilizando suas medidas, Hugo calcula que a função de massa do binário é f ≈ 46,2Md. Desejamos encontrar o valor mínimo M2,min para a massa de Plo II, sabendo que ele corresponde ao caso em que i = 90°. Suponha M2,min = M1. A partir disso, determine M2,min. Seu resultado é condizente com a hipótese? Responda SIM ou NÃO, justificando com cálculos.\n\n**(c)** (5 pontos) Com base em sua resposta do item anterior, conclua: é mais provável que Plo II seja um exoplaneta, uma anã branca, uma estrela de nêutrons ou um buraco negro?",
+      "enunciado": "8. Função de Massa (45 pontos)\n\nDurante sua estadia no Hotel Fazenda Ribeirão, Hugo observava a estrela Plo I com seu telescópio.\n\nComparando o seu espectro com o de outras estrelas, ele descobre que Plo I é uma estrela de nêutrons e estima sua massa como sendo M1 ≈ $2\\,M_\\odot$. Ele também observa que Plo I possui variações senoidais em sua velocidade radial ao longo do tempo e conclui que Plo I deve fazer parte de um sistema binário com outro corpo celeste, Plo II. Observando a curva de velocidade de Plo I, Hugo também determina que Plo I possui uma órbita circular de período P e velocidade radial máxima K. Porém, ele não sabe qual é a massa M2 de Plo II e nem qual é a inclinação i do plano orbital do binário em relação ao plano do céu, representada na figura a seguir.\n\n![Figura 1 (Página 12)](/questoes/imagens/astronomia/barra/barra_2024_2024t1b0_q08_fig1.png)\n\n**(a)** (30 pontos) A partir da 3ª lei de Kepler e da 2ª lei de Newton, encontre uma expressão para a função de massa do sistema binário formado por Plo I e Plo II em termos de P, K e constantes universais. Você pode utilizar que a função de massa é dada por: f ≈ M³ / (2 sin³ i) * (M1 + M2)²\n\n**(b)** (10 pontos) Utilizando suas medidas, Hugo calcula que a função de massa do binário é f ≈ $46,2\\,M_\\odot$. Desejamos encontrar o valor mínimo M2,min para a massa de Plo II, sabendo que ele corresponde ao caso em que i = 90°. Suponha M2,min = M1. A partir disso, determine M2,min. Seu resultado é condizente com a hipótese? Responda SIM ou NÃO, justificando com cálculos.\n\n**(c)** (5 pontos) Com base em sua resposta do item anterior, conclua: é mais provável que Plo II seja um exoplaneta, uma anã branca, uma estrela de nêutrons ou um buraco negro?",
       "dicas": [
         "Use a 3ª lei de Kepler para relacionar o período orbital com a massa total do sistema.",
         "A função de massa é dada por f = M₂³ sin³ i / (M₁ + M₂)², onde i é a inclinação orbital."
       ],
-      "resolucao": "Solução:\n\n(a) Seguindo a dica do enunciado, pela 3ª lei de Kepler, temos que\n\n$$P² = 4\\pi ² / [G(M₁ + M₂)] * a³$$\n\nUtilizaremos a 2ª lei de Newton para nos livrarmos do semi-eixo maior a do binário na equação acima. Seja v₁ a velocidade de Plo I em sua órbita circular e a₁ o raio dessa órbita. Pela 2ª lei de Newton:\n\nGM₁M₂ / a² = M₁v₁² / a₁\n\nAinda, pela definição do centro de massa:\n\nM₂/a₁ = (M₁ + M₂) * a₂\n\nSubstituindo na equação da 2ª lei de Newton e manipulando os termos, encontramos que o raio orbital a é dado por:\n\na = GM₂² sin² i / [(M₁ + M₂)K²]\n\nSubstituindo na 3ª lei de Kepler, obtemos a expressão para a função de massa do sistema binário:\n\n$$f = M₂³ sin³ i / (M₁ + M₂)² = PK³ / (2\\pi G)$$\n\n(b) Como o caso em que i = 90° corresponde a M₂ = M₂,min, temos que\n\nf = M₂,min³ / (M₁ + M₂,min)²\n\nSupondo M₂,min = M₁, obtemos:\n\nf ≈ M₁² * [1 + M₁/M₂,min]⁻²\n\nPelo resultado encontrado, observamos que nossa hipótese de que M₂,min = M₁ é válida.\n\n(c) Pelo resultado do item anterior, podemos afirmar que Plo II provavelmente é um buraco negro.",
+      "resolucao": "Solução:\n\n(a) Seguindo a dica do enunciado, pela 3ª lei de Kepler, temos que\n\n$$P² = 4\\pi ² / [G(M₁ + M₂)] * a³$$\n\nUtilizaremos a 2ª lei de Newton para nos livrarmos do semi-eixo maior a do binário na equação acima. Seja v₁ a velocidade de Plo I em sua órbita circular e a₁ o raio dessa órbita. Pela 2ª lei de Newton:\n\n$$GM₁M₂ / a^2 = M₁v₁^2 / a₁$$\n\nAinda, pela definição do centro de massa:\n\nM₂/a₁ = (M₁ + M₂) * a₂\n\nSubstituindo na equação da 2ª lei de Newton e manipulando os termos, encontramos que o raio orbital a é dado por:\n\n$$a = GM₂^2 sin^2 i / [(M₁ + M₂)K^2]$$\n\nSubstituindo na 3ª lei de Kepler, obtemos a expressão para a função de massa do sistema binário:\n\n$$f = M₂³ sin³ i / (M₁ + M₂)² = PK³ / (2\\pi G)$$\n\n(b) Como o caso em que i = 90° corresponde a M₂ = M₂,min, temos que\n\n$$f = M₂,min^3 / (M₁ + M₂,min)^2$$\n\nSupondo M₂,min = M₁, obtemos:\n\nf ≈ M₁² * [1 + M₁/M₂,min]⁻²\n\nPelo resultado encontrado, observamos que nossa hipótese de que M₂,min = M₁ é válida.\n\n(c) Pelo resultado do item anterior, podemos afirmar que Plo II provavelmente é um buraco negro.",
       "ferramentas": [
         "3ª Lei de Kepler (relação entre período orbital e massa total)",
         "2ª Lei de Newton para sistemas binários",
         "Função de Massa em Binários"
       ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
       "criteriosPontuacao": [
         {
           "id": "c1",

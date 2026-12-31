@@ -11,7 +11,7 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "Destruição por Maré (10 pontos)\n\nNo final da década de 1970, astrofísicos teorizaram que a passagem de uma estrela próxima a um Buraco Negro Supermassivo (BNS) resultaria em sua destruição pelas forças de maré, criando um fluxo de detritos que espiralariam em direção ao buraco negro. O consequente aquecimento deste material produziria um clarão luminoso de radiação, servindo como uma assinatura reveladora da presença do BNS, cuja detecção direta seria impossível.\n\nA distância na qual uma estrela que se aproxima começa a ser dilacerada pela maré de um BNS de massa $M_{\\text{BN}}$ é chamada de raio de ruptura de maré $R_{\\text{RM}}$, e que pode ser calculado, aproximadamente, através da seguinte fórmula:\n\n$$R_{\\text{RM}} = \\left( \\frac{M_{\\text{BN}}}{M_\\star} \\right)^{1/3} R_\\star$$\n\nOnde $R_\\star$ e $M_\\star$ são, respectivamente, o raio e a massa da estrela. Um esquema, fora de escala, é mostrado na imagem a seguir.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2025_ind_q01_fig1.png)\n\nFonte: M. J.Rees, Nature 333, 523 - 1988 (adaptado)",
+      "enunciado": "Destruição por Maré (10 pontos)\n\nNo final da década de 1970, astrofísicos teorizaram que a passagem de uma estrela próxima a um Buraco Negro Supermassivo (BNS) resultaria em sua destruição pelas forças de maré, criando um fluxo de detritos que espiralariam em direção ao buraco negro. O consequente aquecimento deste material produziria um clarão luminoso de radiação, servindo como uma assinatura reveladora da presença do BNS, cuja detecção direta seria impossível.\n\nA distância na qual uma estrela que se aproxima começa a ser dilacerada pela maré de um BNS de massa $M_{\\text{BN}}$ é chamada de raio de ruptura de maré $R_{\\text{RM}}$, e que pode ser calculado, aproximadamente, através da seguinte fórmula:\n\n$$R_{\\text{RM}} = \\left( \\frac{M_{\\text{BN}}}{M_\\star} \\right)^{1/3} R_\\star$$\n\nOnde $R_\\star$ e $M_\\star$ são, respectivamente, o raio e a massa da estrela. Um esquema, fora de escala, é mostrado na imagem a seguir.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2025_ind_q01_fig1.png)\n\nFonte: M. J.Rees, Nature 333, 523 - 1988 (adaptado)",
       "dicas": [
         "Lembre-se que a massa do Sagittarius A* é $4,02 \\times 10^6 M_d$.",
         "O raio orbital de Vênus é próximo de $0,74$ UA."
@@ -55,8 +55,8 @@
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2025,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -111,7 +111,7 @@
       "subtopico": "Galáxias & Cosmologia",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "Q3. NGC 6744 (10 pontos)\n\nO NGC 6744, localizado na constelação Pavo (Pavão), é a galáxia espiral mais próxima e mais brilhante do hemisfério Sul a possuir características morfológicas semelhantes às da Via Láctea. A figura abaixo mostra o espectro (fluxo vs. comprimento de onda em Å) desse objeto.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2025_ind_q03_fig1.png)\n\n(a) (3 pontos) A partir do gráfico, estime o redshift ($z$) da galáxia.\n\n(b) (3 pontos) Obtenha a distância até a galáxia, em megaparsecs (Mpc).\n\n(c) (4 pontos) Devido à expansão do universo, o redshift da galáxia muda lentamente com o passar do tempo, um efeito conhecido como redshift drift. Calcule a taxa de mudança temporal do redshift ($\\frac{\\Delta z}{\\Delta t}$) da galáxia atualmente, em ano$^{-1}$.",
+      "enunciado": "Q3. NGC 6744 (10 pontos)\n\nO NGC 6744, localizado na constelação Pavo (Pavão), é a galáxia espiral mais próxima e mais brilhante do hemisfério Sul a possuir características morfológicas semelhantes às da Via Láctea. A figura abaixo mostra o espectro (fluxo vs. comprimento de onda em Å) desse objeto.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2025_ind_q03_fig1.png)\n\n(a) (3 pontos) A partir do gráfico, estime o redshift ($z$) da galáxia.\n\n(b) (3 pontos) Obtenha a distância até a galáxia, em megaparsecs (Mpc).\n\n(c) (4 pontos) Devido à expansão do universo, o redshift da galáxia muda lentamente com o passar do tempo, um efeito conhecido como redshift drift. Calcule a taxa de mudança temporal do redshift ($\\frac{\\Delta z}{\\Delta t}$) da galáxia atualmente, em ano$^{-1}$.",
       "dicas": [
         "Use a Lei de Hubble para relacionar velocidade de recessão e distância.",
         "O redshift é definido como $z = \\frac{\\lambda_{obs} - \\lambda_{Hα}}{\\lambda_{Hα}}$."
@@ -254,9 +254,9 @@
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2025,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -303,7 +303,7 @@
           "peso": 20
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
     },
     {
       "id": "OLAA-2025-IND-Q07",

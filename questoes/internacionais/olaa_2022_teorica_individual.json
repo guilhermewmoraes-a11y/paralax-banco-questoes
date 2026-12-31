@@ -124,9 +124,9 @@
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -140,7 +140,7 @@
         "Relação de expansão de supernovas (v = R/t)",
         "Conversão de unidades: anos → segundos, km → parsecs"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -164,9 +164,9 @@
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -181,7 +181,7 @@
         "Relação de transito para cálculo de raios",
         "Radio de Hill para sistemas planetários"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
       "criteriosPontuacao": [
         {
           "id": "c1",

@@ -51,7 +51,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "4. Analema (Barra 2025) A seguir, está representada a imagem do analema do Sol, sobreposta durante um ano em determinada cidade. A partir da figura e de seus conhecimentos, indique cada alternativa como verdadeira (V) ou falsa (F), justificando brevemente suas respostas:\n\n![Legenda](/questoes/imagens/astronomia/barra/tsa_2026_lista2ts_q04_fig1.png)\n\nFigura 1: Representação do analema. Retirado do Acervo Wikipedia.\n\n**(a)** (5 pontos) A imagem foi tirada com a câmera apontada, aproximadamente, para o ponto cardeal leste.\n\n**(b)** (5 pontos) A linha menor, à direita, aponta para a posição do Sol no solstício de junho.\n\n**(c)** (5 pontos) O analema é resultado de dois fatores: a obliquidade da eclíptica e a precessão dos equinócios.\n\n**(d)** (5 pontos) O nó do analema (o encontro das \"barrigas\" maior e menor) ocorre durante os equinócios de outono e inverno.\n\n**(e)** (5 pontos) A linha sólida que cruza o analema é paralela à eclíptica.\n\n**(f)** (5 pontos) Se a obliquidade da eclíptica fosse nula, o analema seria colinear e contido no Equador.",
+      "enunciado": "4. Analema (Barra 2025) A seguir, está representada a imagem do analema do Sol, sobreposta durante um ano em determinada cidade. A partir da figura e de seus conhecimentos, indique cada alternativa como verdadeira (V) ou falsa (F), justificando brevemente suas respostas:\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista2ts_q04_fig1.png)\n\nFigura 1: Representação do analema. Retirado do Acervo Wikipedia.\n\n**(a)** (5 pontos) A imagem foi tirada com a câmera apontada, aproximadamente, para o ponto cardeal leste.\n\n**(b)** (5 pontos) A linha menor, à direita, aponta para a posição do Sol no solstício de junho.\n\n**(c)** (5 pontos) O analema é resultado de dois fatores: a obliquidade da eclíptica e a precessão dos equinócios.\n\n**(d)** (5 pontos) O nó do analema (o encontro das \"barrigas\" maior e menor) ocorre durante os equinócios de outono e inverno.\n\n**(e)** (5 pontos) A linha sólida que cruza o analema é paralela à eclíptica.\n\n**(f)** (5 pontos) Se a obliquidade da eclíptica fosse nula, o analema seria colinear e contido no Equador.",
       "dicas": [
         "O analema é um fenômeno astronômico que representa a trajetória do Sol ao longo de um ano em uma imagem fixa.",
         "A obliquidade da eclíptica influencia a variação da declinação solar durante o ano."
@@ -85,9 +85,9 @@
       "disciplina": "Astronomia",
       "fonte": "TSA",
       "ano": 2026,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -101,7 +101,7 @@
         "Conversão de unidades (anos-luz para metros)",
         "Fórmula da resolução angular"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
       "criteriosPontuacao": [
         {
           "id": "c1",

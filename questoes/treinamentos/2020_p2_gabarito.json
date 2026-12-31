@@ -6,7 +6,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
       "macroArea": "Galáxias & Cosmologia",
-      "moduloId": "m5",
+      "moduloId": "m7",
       "capituloId": "m5-cap02",
       "subtopico": "Galáxias & Cosmologia",
       "nivel": "Seletivas / Barra",
@@ -95,9 +95,9 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m1",
-      "capituloId": "m1-cap01",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -128,7 +128,7 @@
           "peso": 20
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
     },
     {
       "id": "TREIN-2020-2020P2GA-Q04",
@@ -136,7 +136,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -181,7 +181,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -272,7 +272,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
       "macroArea": "Galáxias & Cosmologia",
-      "moduloId": "m5",
+      "moduloId": "m7",
       "capituloId": "m5-cap01",
       "subtopico": "Galáxias & Cosmologia",
       "nivel": "Seletivas / Barra",
@@ -317,7 +317,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -357,7 +357,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
       "macroArea": "Astronomia de Posição & Tempo",
-      "moduloId": "m5",
+      "moduloId": "m1",
       "capituloId": "m5-cap02",
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
@@ -396,9 +396,9 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
-      "macroArea": "Sistema Solar",
+      "macroArea": "Astronomia de Posição & Tempo",
       "moduloId": "m1",
-      "capituloId": "m1-cap02",
+      "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -408,12 +408,12 @@
           "legenda": "Figura 1 (Página 17)"
         }
       ],
-      "enunciado": "10. (Sistema αVir - 80 pontos) Um dos sistemas binários mais famosos é o da estrela Spica, αVir, localizado na constelação de Virgem. As estrelas que o compõem possuem massas da mesma ordem de grandeza e descrevem órbitas elípticas em torno do centro de massa.\n\nNa imagem acima, vemos as órbitas individuais de cada uma das estrelas para um referencial em repouso em relação ao baricentro do conjunto.\n\nNathan e Shell, diante dessas informações, decidiram medir alguns parâmetros do sistema em questão e determinar a massa de cada componente. Nathan mede a paralaxe do baricentro Π = 11,90 mas, o período orbital P = 4,01 dias e a inclinação do plano da órbita i = 66,00. Shell, enquanto isso, consegue obter a separação angular máxima S = 1,68 mas entre as componentes e a mínima s = 1,31 mas. Além disso, traça a curva de velocidades radiais e determina a velocidade do centro de massa vrCM = -1,70 km/s e a velocidade radial da estrela de menor massa em seu apoastro vr2min = +165,48 km/s. Ambos também concluem que os eixos maiores das órbitas do sistema são ortogonais à linha de visada.\n\nObservação: a unidade mas é equivalente, em português, a milissegundos de arco.\n\n(a) (5 pontos) Determine a distância do sistema até a Terra em pc.\n\n(b) (5 pontos) Encontre a energia mecânica total do sistema em termos de m1, m2, r1, r2, v1, v2 (velocidades orbitais de cada estrela) e a constante da gravitação universal G.\n\nAo lidar com sistemas binários, é conveniente a análise da órbita relativa, isto é, a órbita que uma estrela descreve em relação à outra, que, em geral, é a da estrela de menor massa no referencial da mais massiva.\n\n(c) (20 pontos) Reescreva a equação do item anterior a partir dos parâmetros r = r1 + r2, µ = m1m2/(m1 + m2) (massa reduzida), v (velocidade não nula de uma das estrelas na órbita relativa) e M = m1 + m2. Sugestão: aplique uma abordagem vetorial para as velocidades, separe-nas em suas componentes horizontais e verticais para um caso genérico.\n\n(d) (10 pontos) Calcule o semi-eixo maior da órbita relativa do sistema, em UA, e a soma das massas das componentes em Md.\n\n(e) (5 pontos) Expresse o semi-eixo maior a da órbita relativa em função dos semi-eixos maiores das órbitas individuais a1 e a2 e determine a excentricidade da órbita relativa.\n\n(f) (20 pontos) Mostre algebricamente que as excentricidades e1 e e2 das órbitas individuais são iguais e, em seguida, da mesma maneira, mostre que a excentricidade da órbita relativa é igual às individuais.\n\n(g) (15 pontos) Encontre as massas m1 e m2 das componentes em Md.",
+      "enunciado": "10. (Sistema αVir - 80 pontos) Um dos sistemas binários mais famosos é o da estrela Spica, αVir, localizado na constelação de Virgem. As estrelas que o compõem possuem massas da mesma ordem de grandeza e descrevem órbitas elípticas em torno do centro de massa.\n\nNa imagem acima, vemos as órbitas individuais de cada uma das estrelas para um referencial em repouso em relação ao baricentro do conjunto.\n\nNathan e Shell, diante dessas informações, decidiram medir alguns parâmetros do sistema em questão e determinar a massa de cada componente. Nathan mede a paralaxe do baricentro Π = 11,90 mas, o período orbital P = 4,01 dias e a inclinação do plano da órbita i = 66,00. Shell, enquanto isso, consegue obter a separação angular máxima S = 1,68 mas entre as componentes e a mínima s = 1,31 mas. Além disso, traça a curva de velocidades radiais e determina a velocidade do centro de massa vrCM = -1,70 km/s e a velocidade radial da estrela de menor massa em seu apoastro vr2min = +165,48 km/s. Ambos também concluem que os eixos maiores das órbitas do sistema são ortogonais à linha de visada.\n\nObservação: a unidade mas é equivalente, em português, a milissegundos de arco.\n\n(a) (5 pontos) Determine a distância do sistema até a Terra em pc.\n\n(b) (5 pontos) Encontre a energia mecânica total do sistema em termos de m1, m2, r1, r2, v1, v2 (velocidades orbitais de cada estrela) e a constante da gravitação universal G.\n\nAo lidar com sistemas binários, é conveniente a análise da órbita relativa, isto é, a órbita que uma estrela descreve em relação à outra, que, em geral, é a da estrela de menor massa no referencial da mais massiva.\n\n(c) (20 pontos) Reescreva a equação do item anterior a partir dos parâmetros r = r1 + r2, µ = m1m2/(m1 + m2) (massa reduzida), v (velocidade não nula de uma das estrelas na órbita relativa) e M = m1 + m2. Sugestão: aplique uma abordagem vetorial para as velocidades, separe-nas em suas componentes horizontais e verticais para um caso genérico.\n\n(d) (10 pontos) Calcule o semi-eixo maior da órbita relativa do sistema, em UA, e a soma das massas das componentes em $M_\\odot$.\n\n(e) (5 pontos) Expresse o semi-eixo maior a da órbita relativa em função dos semi-eixos maiores das órbitas individuais a1 e a2 e determine a excentricidade da órbita relativa.\n\n(f) (20 pontos) Mostre algebricamente que as excentricidades e1 e e2 das órbitas individuais são iguais e, em seguida, da mesma maneira, mostre que a excentricidade da órbita relativa é igual às individuais.\n\n(g) (15 pontos) Encontre as massas m1 e m2 das componentes em $M_\\odot$.",
       "dicas": [
         "Revise os conceitos de Sistema Solar.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
       ],
-      "resolucao": "Solution:\n\n(a)\n\nA distância em parsec será simplesmente:\n\nd = 1/Π = 1/(11,90 × 10⁻³) = 84,03 pc\n\n(b)\n\nA energia mecânica E pedida será simplesmente a soma das energias cinéticas individuais com a potencial do par:\n\nE = m₁v₁²/2 + m₂v₂²/2 - Gm₁m₂/(r₁ + r₂)\n\n(c)\n\nSeparamos as velocidades em suas componentes horizontais e verticais: ⃗v₁ = (v₁ₓ, v₁ᵧ) ⃗v₂ = (v₂ₓ, v₂ᵧ) ⃗v = (vₓ, vᵧ)\n\nDa definição de centro de massa, temos:\n\n$$m₁⃗v₁ + m₂⃗v₂ = (m₁ + m₂)⃗v_CM$$\n\nPara o referencial em questão, em repouso em relação ao baricentro do sistema, ⃗v_CM = ⃗0 = (0, 0), então:\n\nm₁v₁ₓ = -m₂v₂ₓ\n\nm₁v₁ᵧ = -m₂v₂ᵧ\n\nvₓ = v₂ₓ - v₁ₓ; (para y é análogo)\n\n-É possível separar também a energia cinética para cada eixo, já que:\n\nv₂² = v₂ₓ² + v₂ᵧ²; v₁² = v₁ₓ² + v₁ᵧ²; v₂² = v₂ₓ² + v₂ᵧ²\n\nFazemos então:\n\nE = m₁v₁²/2 + m₂v₂²/2 - Gm₁m₂/(r₁ + r₂)\n\n= m₁v₁ₓ²/2 + m₁v₁ᵧ²/2 + m₂v₂ₓ²/2 + m₂v₂ᵧ²/2 - Gm₁m₂/(r₁ + r₂)\n\nE = m₁/2 × (m₂/(m₁ + m₂))² vₓ² + m₂/2 × (m₁/(m₁ + m₂))² vₓ² + ... - GMµ/r\n\nE = µvₓ²/2 + µvᵧ²/2 - GMµ/r\n\nE = µ/2 (vₓ² + vᵧ²) - GMµ/r\n\nE = µ/2 (v² - 2GM/r)\n\n(d)\n\nO semi-eixo maior da órbita relativa é a distância média entre as estrelas que pode ser expressa simplesmente pela média aritmética entre a separação máxima e mínima entre elas:\n\n$$a = (S + s)/2 × \\pi /180 × 3600 × 1/(Π) × 180 × 3600/\\pi$$\n\n= (1,31 + 1,68)/2 × 11,90\n\na = 0,1256 UA\n\nPara encontrar a soma das massas basta aplicar a terceira lei de Kepler:\n\n$$P² = (4\\pi ²)/(G) × (m₁ + m₂)a³$$\n\nm₁ + m₂ = 16,44 Md\n\n(e)\n\nFaremos a demonstração de três fatos que serão extremamente úteis para a resolução dos próximos itens: (i) a excentricidade das órbitas individuais é a mesma; (ii) a órbita relativa também é elíptica, com excentricidade igual às das órbitas individuais; (iii) o semi-eixo maior é a soma dos semi-eixos maiores.\n\n(i) Para que a posição do baricentro não mude em relação às órbitas, as estrelas sempre estarão em posições equivalentes nas órbitas individuais. Isto é, quando 1 estiver no periastro de sua órbita, 2 também estará. Usando esse argumento, para o periastro e apoastro:\n\nM₁a₁(1 - e₁) = M₂a₂(1 - e₂)\n\nM₁a₁(1 + e₁) = M₂a₂(1 + e₂)\n\nDividindo-se uma equação pela outra:\n\ne₁ = e₂\n\n(ii) e (iii) Usando a equação polar das órbitas individuais, tomando como base a figura:\n\nTomemos a posição da estrela 2 em relação à estrela 1. O vetor da posição relativa ⃗r = ⃗r₂ - ⃗r₁ pode ser expresso em coordenadas polares:\n\n$$⃗r₁ = -a₁(1-e)²/(1+e cos \\theta ) ⃗r₂ = a₂(1-e)²/(1+e cos \\theta )$$\n\n1 + e cos θ ⃗r\n\n$$1 + e cos \\theta ⃗r + a₁(1 - e)²/(1 + e cos \\theta ) ⃗r = (a₁ + a₂)(1 - e)²/(1 + e cos \\theta ) ⃗r$$\n\nChegamos, portanto, em outra equação polar de elipse com parâmetros:\n\nar = a₁ + a₂\n\ner = e = e₁ = e₂\n\nque descreve a órbita relativa das estrelas.\n\nDo ponto de separação máxima:\n\ns = (S + s)/2 = 0,124\n\n(f)\n\nA demonstração foi feita no item e).\n\n(g)\n\nO semi-eixo maior da órbita 2 pode ser facilmente calculado lembrando-se da definição da Segunda Lei de Kepler. Seja o ponto B da figura abaixo o apoastro da estrela 2. Após um intervalo de tempo ∆t muito pequeno, a estrela atinge a posição C, percorrendo uma distância ∆S = v₂apo∆t.\n\nDa Segunda Lei de Kepler:\n\n$$v₂apo × ∆t / (a₂(1 + e)²/2) = \\pi a₂b²/T$$\n\n$$v₂apo²(1 - e²)/2 = \\pi a₂²/(T)$$\n\n$$v₂apo = v₂min - v_CM sin i$$\n\n= 165,48 + 1,70 / sin(66,0°)\n\n= 183,00 km/s\n\nAssim, a₂ = 1,143 × 10¹⁰ m = 7,62 × 10⁻² UA e a₁ = 4,94 × 10⁻² UA.\n\nDa soma das massas obtida anteriormente, e da definição do centro de massa:\n\nm₁ + m₂ = 16,44\n\nm₁ × 4,94 × 10⁻² = m₂ × 7,62 × 10⁻²\n\nm₁ = 9,97 Md e m₂ = 6,47 Md\n\n![Figura 2 (Página 21)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p2ga_q10_fig2.png)\n\n![Figura 3 (Página 22)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p2ga_q10_fig3.png)",
+      "resolucao": "Solution:\n\n(a)\n\nA distância em parsec será simplesmente:\n\n$$d = 1/Π = 1/(11,90 × 10⁻^3) = 84,03 pc$$\n\n(b)\n\nA energia mecânica E pedida será simplesmente a soma das energias cinéticas individuais com a potencial do par:\n\n$$E = m₁v₁^2/2 + m₂v₂^2/2 - Gm₁m₂/(r₁ + r₂)$$\n\n(c)\n\nSeparamos as velocidades em suas componentes horizontais e verticais: ⃗v₁ = (v₁ₓ, v₁ᵧ) ⃗v₂ = (v₂ₓ, v₂ᵧ) ⃗v = (vₓ, vᵧ)\n\nDa definição de centro de massa, temos:\n\n$$m₁⃗v₁ + m₂⃗v₂ = (m₁ + m₂)⃗v_CM$$\n\nPara o referencial em questão, em repouso em relação ao baricentro do sistema, ⃗v_CM = ⃗0 = (0, 0), então:\n\nm₁v₁ₓ = -m₂v₂ₓ\n\nm₁v₁ᵧ = -m₂v₂ᵧ\n\nvₓ = v₂ₓ - v₁ₓ; (para y é análogo)\n\n-É possível separar também a energia cinética para cada eixo, já que:\n\n$$v₂^2 = v₂ₓ^2 + v₂ᵧ^2; v₁^2 = v₁ₓ^2 + v₁ᵧ^2; v₂^2 = v₂ₓ^2 + v₂ᵧ^2$$\n\nFazemos então:\n\n$$E = m₁v₁^2/2 + m₂v₂^2/2 - Gm₁m₂/(r₁ + r₂)$$\n\n$$= m₁v₁ₓ^2/2 + m₁v₁ᵧ^2/2 + m₂v₂ₓ^2/2 + m₂v₂ᵧ^2/2 - Gm₁m₂/(r₁ + r₂)$$\n\n$$E = m₁/2 × (m₂/(m₁ + m₂))^2 vₓ^2 + m₂/2 × (m₁/(m₁ + m₂))^2 vₓ^2 + ... - GMµ/r$$\n\n$$E = µvₓ^2/2 + µvᵧ^2/2 - GMµ/r$$\n\n$$E = µ/2 (vₓ^2 + vᵧ^2) - GMµ/r$$\n\n$$E = µ/2 (v^2 - 2GM/r)$$\n\n(d)\n\nO semi-eixo maior da órbita relativa é a distância média entre as estrelas que pode ser expressa simplesmente pela média aritmética entre a separação máxima e mínima entre elas:\n\n$$a = (S + s)/2 × \\pi /180 × 3600 × 1/(Π) × 180 × 3600/\\pi$$\n\n= (1,31 + 1,68)/2 × 11,90\n\na = 0,1256 UA\n\nPara encontrar a soma das massas basta aplicar a terceira lei de Kepler:\n\n$$P² = (4\\pi ²)/(G) × (m₁ + m₂)a³$$\n\nm₁ + m₂ = $16,44\\,M_\\odot$\n\n(e)\n\nFaremos a demonstração de três fatos que serão extremamente úteis para a resolução dos próximos itens: (i) a excentricidade das órbitas individuais é a mesma; (ii) a órbita relativa também é elíptica, com excentricidade igual às das órbitas individuais; (iii) o semi-eixo maior é a soma dos semi-eixos maiores.\n\n(i) Para que a posição do baricentro não mude em relação às órbitas, as estrelas sempre estarão em posições equivalentes nas órbitas individuais. Isto é, quando 1 estiver no periastro de sua órbita, 2 também estará. Usando esse argumento, para o periastro e apoastro:\n\nM₁a₁(1 - e₁) = M₂a₂(1 - e₂)\n\nM₁a₁(1 + e₁) = M₂a₂(1 + e₂)\n\nDividindo-se uma equação pela outra:\n\ne₁ = e₂\n\n(ii) e (iii) Usando a equação polar das órbitas individuais, tomando como base a figura:\n\nTomemos a posição da estrela 2 em relação à estrela 1. O vetor da posição relativa ⃗r = ⃗r₂ - ⃗r₁ pode ser expresso em coordenadas polares:\n\n$$⃗r₁ = -a₁(1-e)²/(1+e cos \\theta ) ⃗r₂ = a₂(1-e)²/(1+e cos \\theta )$$\n\n1 + e cos θ ⃗r\n\n$$1 + e cos \\theta ⃗r + a₁(1 - e)²/(1 + e cos \\theta ) ⃗r = (a₁ + a₂)(1 - e)²/(1 + e cos \\theta ) ⃗r$$\n\nChegamos, portanto, em outra equação polar de elipse com parâmetros:\n\nar = a₁ + a₂\n\ner = e = e₁ = e₂\n\nque descreve a órbita relativa das estrelas.\n\nDo ponto de separação máxima:\n\ns = (S + s)/2 = 0,124\n\n(f)\n\nA demonstração foi feita no item e).\n\n(g)\n\nO semi-eixo maior da órbita 2 pode ser facilmente calculado lembrando-se da definição da Segunda Lei de Kepler. Seja o ponto B da figura abaixo o apoastro da estrela 2. Após um intervalo de tempo ∆t muito pequeno, a estrela atinge a posição C, percorrendo uma distância ∆S = v₂apo∆t.\n\nDa Segunda Lei de Kepler:\n\n$$v₂apo × ∆t / (a₂(1 + e)²/2) = \\pi a₂b²/T$$\n\n$$v₂apo²(1 - e²)/2 = \\pi a₂²/(T)$$\n\n$$v₂apo = v₂min - v_CM sin i$$\n\n= 165,48 + 1,70 / sin(66,0°)\n\n= 183,00 km/s\n\n$$Assim, a₂ = 1,143 × 10^1^0 m = 7,62 × 10⁻^2 UA e a₁ = 4,94 × 10⁻^2 UA.$$\n\nDa soma das massas obtida anteriormente, e da definição do centro de massa:\n\nm₁ + m₂ = 16,44\n\n$$m₁ × 4,94 × 10⁻^2 = m₂ × 7,62 × 10⁻^2$$\n\nm₁ = $9,97\\,M_\\odot$ e m₂ = $6,47\\,M_\\odot$\n\n![Figura 2 (Página 21)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p2ga_q10_fig2.png)\n\n![Figura 3 (Página 22)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p2ga_q10_fig3.png)",
       "ferramentas": [
         "Sistema Solar"
       ],
@@ -434,7 +434,7 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 02 — Triângulo de Posição e Trigonometria Esférica"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
     }
   ]
 }

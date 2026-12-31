@@ -5,9 +5,9 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m3",
-      "capituloId": "m3-cap01",
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -16,7 +16,7 @@
         "Lembre-se que uma elipse degenerada é aquela com excentricidade tendendo a 1 (segmento de reta).",
         "Use a Segunda Lei de Kepler para calcular o tempo de viagem em fun\n\ncia do período da órbita."
       ],
-      "resolucao": "Solution: Primeiramente, calcularemos o tempo de viagem de Carrit usando a Segunda Lei de Kepler. Para tanto, ele percorre a área hachurada abaixo:\n\n![Legenda](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q01_fig2.png)\n\nNotamos que o semi-eixo maior da órbita de transferência é a $\\frac{3R}{2}$. Sendo $b$ o semi-eixo menor da elipse e $T$ o período, temos:\n\n$$\\frac{πab}{T} = \\frac{πab}{2}$$\n\nOu seja, o tempo de viagem é metade do período da órbita. Da Terceira Lei de Kepler, em que $M$ é a massa da Terra:\n\n$$T^2 = \\frac{4π^2}{GM} a^3$$\n\nNo caso de Juventino, usaremos o conceito de elipse degenerada. O caminho de sua nave até a sua superfície pode ser considerado uma elipse com excentricidade tendendo a 1 (um segmento de reta pode ser interpretado como uma elipse de excentricidade tendendo a 1). Teríamos, então, uma elipse de semi-eixo maior $a = R$, como ilustra a figura.\n\nSe a elipse é degenerada, $b \\to 0$ e o arco compreendido pelos pontos B e C determina um segmento de reta. Além disso, o centro da Terra coincide com um dos focos da elipse. Assim, a área hachurada percorrida seria um quarto da elipse mais a área do triângulo retângulo.\n\n$$\\frac{πab}{T} = \\frac{πab}{4} + \\frac{ab}{2}$$\n\nDa Terceira Lei de Kepler, analogamente:\n\n$$T^2 = \\frac{4π^2}{GM} a^3$$\n\nTemos, por fim:\n\n$\\Delta t_{Carrit} = 1.30$ hora\n\n$\\Delta t_{Juventino} = 0.58$ hora\n\nJuventino vence a corrida!\n\n![Figura 1 (Página 1)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q01_fig1.png)",
+      "resolucao": "Solution: Primeiramente, calcularemos o tempo de viagem de Carrit usando a Segunda Lei de Kepler. Para tanto, ele percorre a área hachurada abaixo:\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q01_fig2.png)\n\nNotamos que o semi-eixo maior da órbita de transferência é a $\\frac{3R}{2}$. Sendo $b$ o semi-eixo menor da elipse e $T$ o período, temos:\n\n$$\\frac{πab}{T} = \\frac{πab}{2}$$\n\nOu seja, o tempo de viagem é metade do período da órbita. Da Terceira Lei de Kepler, em que $M$ é a massa da Terra:\n\n$$T^2 = \\frac{4π^2}{GM} a^3$$\n\nNo caso de Juventino, usaremos o conceito de elipse degenerada. O caminho de sua nave até a sua superfície pode ser considerado uma elipse com excentricidade tendendo a 1 (um segmento de reta pode ser interpretado como uma elipse de excentricidade tendendo a 1). Teríamos, então, uma elipse de semi-eixo maior $a = R$, como ilustra a figura.\n\nSe a elipse é degenerada, $b \\to 0$ e o arco compreendido pelos pontos B e C determina um segmento de reta. Além disso, o centro da Terra coincide com um dos focos da elipse. Assim, a área hachurada percorrida seria um quarto da elipse mais a área do triângulo retângulo.\n\n$$\\frac{πab}{T} = \\frac{πab}{4} + \\frac{ab}{2}$$\n\nDa Terceira Lei de Kepler, analogamente:\n\n$$T^2 = \\frac{4π^2}{GM} a^3$$\n\nTemos, por fim:\n\n$\\Delta t_{Carrit} = 1.30$ hora\n\n$\\Delta t_{Juventino} = 0.58$ hora\n\nJuventino vence a corrida!\n\n![Figura 1 (Página 1)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q01_fig1.png)",
       "ferramentas": [
         "Segunda Lei de Kepler: $\\frac{dA}{dt} = \\frac{L}{2m}$",
         "Terceira Lei de Kepler: $T^2 = \\frac{4π^2}{GM} a^3$"
@@ -38,7 +38,7 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
     },
     {
       "id": "TREIN-2020-2020P1GA-Q02",
@@ -126,7 +126,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -221,7 +221,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
       "macroArea": "Carta Celeste & Observação",
-      "moduloId": "m1",
+      "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
       "nivel": "Seletivas / Barra",
@@ -317,7 +317,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -362,9 +362,9 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -400,7 +400,7 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
     },
     {
       "id": "TREIN-2020-2020P1GA-Q10",

@@ -188,7 +188,7 @@
           "legenda": "Figura 1 (Página 10)"
         }
       ],
-      "enunciado": "5. Pesquisas estelares (20 pontos)\n\nDurante suas pesquisas sobre a curva de fluxo de estrelas distantes, Davi se deparou com o seguinte gráfico:\n\nOs dados fornecidos por esse gráfico indicam a possível existência de um exoplaneta nesse sistema estelar. Intrigado com esse corpo celeste, Davi decidiu investigar as características do sistema. Entre as propriedades que ele obteve estão a massa (Me) e o raio da estrela (Re), bem como a excentricidade (e), o semieixo maior (a) e a inclinação orbital (i) do exoplaneta. No entanto, um problema no sistema de seu banco de dados apagou o valor da inclinação orbital.\n\nCom base em seus conhecimentos e nos dados obtidos no gráfico, determine a inclinação orbital do exoplaneta estudado por Davi, sabendo que o ápice do trânsito ocorre no periastro.\n\nDados:\n\nRe = $200\\,R_\\odot$\n\nMe = 15Md\n\ne = 0,7\n\na = 5 UA",
+      "enunciado": "5. Pesquisas estelares (20 pontos)\n\nDurante suas pesquisas sobre a curva de fluxo de estrelas distantes, Davi se deparou com o seguinte gráfico:\n\nOs dados fornecidos por esse gráfico indicam a possível existência de um exoplaneta nesse sistema estelar. Intrigado com esse corpo celeste, Davi decidiu investigar as características do sistema. Entre as propriedades que ele obteve estão a massa (Me) e o raio da estrela (Re), bem como a excentricidade (e), o semieixo maior (a) e a inclinação orbital (i) do exoplaneta. No entanto, um problema no sistema de seu banco de dados apagou o valor da inclinação orbital.\n\nCom base em seus conhecimentos e nos dados obtidos no gráfico, determine a inclinação orbital do exoplaneta estudado por Davi, sabendo que o ápice do trânsito ocorre no periastro.\n\nDados:\n\nRe = $200\\,R_\\odot$\n\nMe = $15\\,M_\\odot$\n\ne = 0,7\n\na = 5 UA",
       "dicas": [
         "Revise os conceitos de Sistema Solar.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
@@ -341,9 +341,9 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2025,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -356,7 +356,7 @@
       "ferramentas": [
         "Sistema Solar"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
       "criteriosPontuacao": [
         {
           "id": "c1",

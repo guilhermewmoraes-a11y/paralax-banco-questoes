@@ -85,9 +85,9 @@
       "disciplina": "Astronomia",
       "fonte": "Barra Teórica",
       "ano": 2025,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
@@ -120,7 +120,7 @@
         "Conversão entre anos-luz e parsecs",
         "Cálculo de paralaxe estelar"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
     },
     {
       "id": "BARRA-2025-P1GABRUB-Q04",
@@ -228,9 +228,9 @@
       "disciplina": "Astronomia",
       "fonte": "Barra Teórica",
       "ano": 2025,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -244,7 +244,7 @@
         "Terceira Lei de Kepler",
         "Equação vis-viva"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -308,9 +308,9 @@
       "disciplina": "Astronomia",
       "fonte": "Barra Teórica",
       "ano": 2025,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -330,7 +330,7 @@
         "Relação entre excentricidade e separações angulares",
         "Terceira lei de Kepler para sistemas binários"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -360,7 +360,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "9. Gira-gira Planetário (50 pontos) Durante muitos séculos, modelos geocêntricos foram creditados como descrições precisas das dinâmicas planetárias. No entanto, mesmo as modelagens geocêntricas, como a de Ptolomeu, admitiam a órbita de Vênus e Mercúrio ao redor do Sol.\n\nNessa questão, vamos estudar previsões obtidas se essa consideração não for realizada, ou seja, previsões de um modelo puramente geocêntrico.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2025_p1gabrub_q09_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2025_p1gabrub_q09_fig2.png)\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2025_p1gabrub_q09_fig3.png)\n\n**(a)** (20 pontos) Determine a fração iluminada de Vênus, $\\eta$, em função do ângulo $\\epsilon$ entre o Sol e a Terra, com vértice em Vênus. Considere a área plana da projeção para um observador na Terra.\n\n**(b)** (12 pontos) Considerando o modelo puramente geocêntrico, i.e., em que Vênus orbita ao redor da Terra, expresse a fração iluminada do planeta em função dos parâmetros geométricos apresentados na figura.\n\n**(c)** (12 pontos) Considerando o modelo heliocêntrico, expresse a fração iluminada de Vênus em função dos parâmetros geométricos apresentados na figura.\n\n**(d)** (6 pontos) A imagem a seguir mostra Vênus em sua fase cheia. Para cada um dos modelos, encontre o valor do respectivo ângulo ($\\theta$ ou $\\gamma$) em que Vênus precisa estar para ser visto nessa fase.",
+      "enunciado": "9. Gira-gira Planetário (50 pontos) Durante muitos séculos, modelos geocêntricos foram creditados como descrições precisas das dinâmicas planetárias. No entanto, mesmo as modelagens geocêntricas, como a de Ptolomeu, admitiam a órbita de Vênus e Mercúrio ao redor do Sol.\n\nNessa questão, vamos estudar previsões obtidas se essa consideração não for realizada, ou seja, previsões de um modelo puramente geocêntrico.\n\n![](/questoes/imagens/astronomia/barra/barra_2025_p1gabrub_q09_fig1.png)\n\n![](/questoes/imagens/astronomia/barra/barra_2025_p1gabrub_q09_fig2.png)\n\n![](/questoes/imagens/astronomia/barra/barra_2025_p1gabrub_q09_fig3.png)\n\n**(a)** (20 pontos) Determine a fração iluminada de Vênus, $\\eta$, em função do ângulo $\\epsilon$ entre o Sol e a Terra, com vértice em Vênus. Considere a área plana da projeção para um observador na Terra.\n\n**(b)** (12 pontos) Considerando o modelo puramente geocêntrico, i.e., em que Vênus orbita ao redor da Terra, expresse a fração iluminada do planeta em função dos parâmetros geométricos apresentados na figura.\n\n**(c)** (12 pontos) Considerando o modelo heliocêntrico, expresse a fração iluminada de Vênus em função dos parâmetros geométricos apresentados na figura.\n\n**(d)** (6 pontos) A imagem a seguir mostra Vênus em sua fase cheia. Para cada um dos modelos, encontre o valor do respectivo ângulo ($\\theta$ ou $\\gamma$) em que Vênus precisa estar para ser visto nessa fase.",
       "dicas": [
         "Use a geometria esférica para modelar a visibilidade da luz solar em Vênus.",
         "Lembre-se de que a fração iluminada depende do ângulo entre o Sol e Vênus visto da Terra."
@@ -394,8 +394,8 @@
       "disciplina": "Astronomia",
       "fonte": "Barra Teórica",
       "ano": 2025,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",

@@ -5,9 +5,9 @@
       "disciplina": "Astronomia",
       "fonte": "USAAAO",
       "ano": 2024,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m2-cap01",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -21,7 +21,7 @@
         "Leis dos Gases Ideais",
         "Relações Adiabáticas"
       ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -45,9 +45,9 @@
       "disciplina": "Astronomia",
       "fonte": "USAAAO",
       "ano": 2024,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -78,15 +78,15 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
     },
     {
       "id": "USAAAO-2024-SECONDEX-B03-Q03",
       "disciplina": "Astronomia",
       "fonte": "USAAAO",
       "ano": 2024,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -258,7 +258,7 @@
       "subtopico": "Radiação & Fotometria",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "1. (50 pontos) TESS\n\nDavid the observation master just launched his new telescope into a geostationary orbit, which he calls the Terrestrial Earth Stalking Satellite (TESS)! To test his telescope, he aims it straight down at his friend Matthew.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/usaaao_2024_secondex_b07_q01_fig1.png)\n\n**(a)** (9 pontos) Assume Matthew is a perfect gray body radiator with an albedo of $a = 0.60$. Matthew has a surface area of $1.95 \\, m^2$ and a temperature of $37 ^\\circ C$. Estimate his apparent bolometric magnitude as seen by TESS. You may make the slightly unrealistic assumption that Matthew is in full sunlight (i.e., his full surface area is reflecting light coming solely from the Sun). Also assume that the Earth’s albedo is $0.30$, that Matthew is directly below the telescope, and that he radiates isotropically. Hint: The Stefan-Boltzmann Law can be modified for gray bodies with albedo $a$ by multiplying the power by a factor of $p1 - aq$. The absolute bolometric magnitude of the Sun is $4.74$.\n\n**(b)** (6 pontos) What is the maximum signal to noise ratio (SNR) David can get from a single exposure before his pixels saturate? What exposure time would this correspond to? Hint: The value of $m_0$ corresponds to the magnitude at which the detector registers one count/second. The signal to noise ratio for a single CCD pixel with photon flux $P$ can be calculated using the following formula (where $t$ is the exposure time, $D$ is the dark current and $N_r$ is the read noise): SNR $= \\frac{Pt}{\\sqrt{Pt + Dt + N^2_r}}$\n\n**(c)** (10 pontos) Looking closer at the data, David realizes that there are photon sources other than Matthew. Specifically, the ground produces a lot of background noise. David realizes he cannot include these counts as signal, but they still contribute to the $\\sqrt{n}$ photon (shot) noise. You can use the albedo of the Earth given in part A.\n\n**(d)** (3 pontos) What would the minimum angular velocity of the satellite have to be in order to explain this movement? Express your answer in arcseconds per minute.\n\n**(e)** (4 pontos) What would the minimum velocity Matthew would have to run to produce this movement?\n\n**(f)** David hypothesizes that these dips are due to trees being planted at regular intervals along the route, blocking some fraction of the sunlight incident on Matthew (you may assume that the trees are not directly over Matthew and so they do not block any of the light reflected off him).",
+      "enunciado": "1. (50 pontos) TESS\n\nDavid the observation master just launched his new telescope into a geostationary orbit, which he calls the Terrestrial Earth Stalking Satellite (TESS)! To test his telescope, he aims it straight down at his friend Matthew.\n\n![](/questoes/imagens/astronomia/internacionais/usaaao_2024_secondex_b07_q01_fig1.png)\n\n**(a)** (9 pontos) Assume Matthew is a perfect gray body radiator with an albedo of $a = 0.60$. Matthew has a surface area of $1.95 \\, m^2$ and a temperature of $37 ^\\circ C$. Estimate his apparent bolometric magnitude as seen by TESS. You may make the slightly unrealistic assumption that Matthew is in full sunlight (i.e., his full surface area is reflecting light coming solely from the Sun). Also assume that the Earth’s albedo is $0.30$, that Matthew is directly below the telescope, and that he radiates isotropically. Hint: The Stefan-Boltzmann Law can be modified for gray bodies with albedo $a$ by multiplying the power by a factor of $p1 - aq$. The absolute bolometric magnitude of the Sun is $4.74$.\n\n**(b)** (6 pontos) What is the maximum signal to noise ratio (SNR) David can get from a single exposure before his pixels saturate? What exposure time would this correspond to? Hint: The value of $m_0$ corresponds to the magnitude at which the detector registers one count/second. The signal to noise ratio for a single CCD pixel with photon flux $P$ can be calculated using the following formula (where $t$ is the exposure time, $D$ is the dark current and $N_r$ is the read noise): SNR $= \\frac{Pt}{\\sqrt{Pt + Dt + N^2_r}}$\n\n**(c)** (10 pontos) Looking closer at the data, David realizes that there are photon sources other than Matthew. Specifically, the ground produces a lot of background noise. David realizes he cannot include these counts as signal, but they still contribute to the $\\sqrt{n}$ photon (shot) noise. You can use the albedo of the Earth given in part A.\n\n**(d)** (3 pontos) What would the minimum angular velocity of the satellite have to be in order to explain this movement? Express your answer in arcseconds per minute.\n\n**(e)** (4 pontos) What would the minimum velocity Matthew would have to run to produce this movement?\n\n**(f)** David hypothesizes that these dips are due to trees being planted at regular intervals along the route, blocking some fraction of the sunlight incident on Matthew (you may assume that the trees are not directly over Matthew and so they do not block any of the light reflected off him).",
       "dicas": [
         "Use a albedo de $0.60$ para Matthew e $0.30$ para a Terra.",
         "O cálculo do raio orbital geostacionário é essencial para determinar a distância entre TESS e Matthew."

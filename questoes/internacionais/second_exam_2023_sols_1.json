@@ -45,9 +45,9 @@
       "disciplina": "Astronomia",
       "fonte": "USAAAO",
       "ano": 2023,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -61,7 +61,7 @@
         "Relação entre deslocamento vermelho e velocidade radial",
         "Lei de Hubble"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -171,7 +171,7 @@
       "subtopico": "Astrofísica Estelar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "2. (20 pontos) A astrofísica estuda tanto as escalas mais pequenas quanto as mais grandes da física. O último é um dos principais focos da cosmologia. Aqui, analisamos a primeira - o papel da mecânica quântica na astrofísica de estrelas. Para este problema, assuma que a densidade de número de prótons no núcleo do Sol seja\n\n![Legenda](/questoes/imagens/astronomia/internacionais/usaaao_2023_secondex_b05_q02_fig1.png)\n\n**(a)** (2 pontos) Suponha que dois núcleos de hidrogênio (prótons) estejam se movendo um para o outro com energia cinética inicial igual e esta energia cinética inicial venha da energia térmica média de um gás ideal, qual seria a temperatura Tclassical necessária para \"fusão\" ocorrer? Em mecânica quântica, partículas são descritas por funções de onda ψ, cujos módulos ao quadrado |ψ|² governam a probabilidade de encontrar a partícula em um estado particular (por exemplo, tendo uma posição, momento ou energia específica). Partículas se comportam como ondas com comprimento de onda dado pela fórmula de Broglie λ = h/p, onde p é o momento da partícula e h é a constante de Planck. É conveniente definir p = ℏk, onde k é o vetor de onda e ℏ = h/(2π).\n\n**(b)** (2 pontos) Calcule o comprimento de onda de Broglie λdB em fm (1 fm = 10^{-15} m) para um próton com a energia térmica média de um gás ideal na temperatura do núcleo do Sol, Tc. Na Figura 1, vemos que é claramente impossível clássicamente que um núcleo faça passar pelo potencial da barreira com U0 > E (energia potencial maior que a energia total). No entanto, mecânica quântica dá uma probabilidade não nula de \"tunel\" através da barreira. Para resolver ψ nas regiões antes, dentro e depois da barreira, podemos usar um ansatz ψ(x) = Ae^{ikx}, onde A é uma constante de normalização e k(x) $= \\sqrt{2m(E - V(x))}/$\\hbar.\n\n**(c)** (2 pontos) Em quais regiões da Figura 1 o valor de k é puramente real? Puramente imaginário?\n\n**(d)** (2 pontos) Modelando a reação principal de fusão do Sol como um único processo onde dois prótons e dois nêutrons se combinam para formar um núcleo He-4, calcule quantas unidades de energia são liberadas em uma única reação de fusão.\n\n**(e)** (6 pontos) Não todo colisão próton-próton resulta em fusão. Calcule a probabilidade Pfusion por próton necessária para sustentar a luminosidade atual do Sol. Você pode assumir que 1% da massa do Sol é composta de prótons disponíveis para fusão. Para esta parte, trate a reação de fusão como uma colisão entre dois prótons (ou seja, ignore os nêutrons). Assuma que a seção transversal para colisão é dada por πλ^2_{dB}, onde λdB é o comprimento de onda de Broglie correspondente a estar em equilíbrio térmico na temperatura Tc.\n\n**(f)** (6 pontos) Considere um próton (movendo-se) no potencial do outro (em repouso) no modelo simplificado 1D da Figura 1. Suponha que U0 seja dado pela energia de repulsão coulombiana dos dois núcleos para um parâmetro de impacto específico, onde um próton é repelido por força coulombiana com energia cinética inicial (fora da barreira) igual à energia térmica média E. Assumindo que a energia potencial V(x) = 0 fora da barreira, calcule a temperatura Tquantum tal que a probabilidade de prótons tunelarem através da barreira e fusão seja Pfusion.",
+      "enunciado": "2. (20 pontos) A astrofísica estuda tanto as escalas mais pequenas quanto as mais grandes da física. O último é um dos principais focos da cosmologia. Aqui, analisamos a primeira - o papel da mecânica quântica na astrofísica de estrelas. Para este problema, assuma que a densidade de número de prótons no núcleo do Sol seja\n\n![](/questoes/imagens/astronomia/internacionais/usaaao_2023_secondex_b05_q02_fig1.png)\n\n**(a)** (2 pontos) Suponha que dois núcleos de hidrogênio (prótons) estejam se movendo um para o outro com energia cinética inicial igual e esta energia cinética inicial venha da energia térmica média de um gás ideal, qual seria a temperatura Tclassical necessária para \"fusão\" ocorrer? Em mecânica quântica, partículas são descritas por funções de onda ψ, cujos módulos ao quadrado |ψ|² governam a probabilidade de encontrar a partícula em um estado particular (por exemplo, tendo uma posição, momento ou energia específica). Partículas se comportam como ondas com comprimento de onda dado pela fórmula de Broglie λ = h/p, onde p é o momento da partícula e h é a constante de Planck. É conveniente definir p = ℏk, onde k é o vetor de onda e ℏ = h/(2π).\n\n**(b)** (2 pontos) Calcule o comprimento de onda de Broglie λdB em fm (1 fm = 10^{-15} m) para um próton com a energia térmica média de um gás ideal na temperatura do núcleo do Sol, Tc. Na Figura 1, vemos que é claramente impossível clássicamente que um núcleo faça passar pelo potencial da barreira com U0 > E (energia potencial maior que a energia total). No entanto, mecânica quântica dá uma probabilidade não nula de \"tunel\" através da barreira. Para resolver ψ nas regiões antes, dentro e depois da barreira, podemos usar um ansatz ψ(x) = Ae^{ikx}, onde A é uma constante de normalização e k(x) $= \\sqrt{2m(E - V(x))}/$\\hbar.\n\n**(c)** (2 pontos) Em quais regiões da Figura 1 o valor de k é puramente real? Puramente imaginário?\n\n**(d)** (2 pontos) Modelando a reação principal de fusão do Sol como um único processo onde dois prótons e dois nêutrons se combinam para formar um núcleo He-4, calcule quantas unidades de energia são liberadas em uma única reação de fusão.\n\n**(e)** (6 pontos) Não todo colisão próton-próton resulta em fusão. Calcule a probabilidade Pfusion por próton necessária para sustentar a luminosidade atual do Sol. Você pode assumir que 1% da massa do Sol é composta de prótons disponíveis para fusão. Para esta parte, trate a reação de fusão como uma colisão entre dois prótons (ou seja, ignore os nêutrons). Assuma que a seção transversal para colisão é dada por πλ^2_{dB}, onde λdB é o comprimento de onda de Broglie correspondente a estar em equilíbrio térmico na temperatura Tc.\n\n**(f)** (6 pontos) Considere um próton (movendo-se) no potencial do outro (em repouso) no modelo simplificado 1D da Figura 1. Suponha que U0 seja dado pela energia de repulsão coulombiana dos dois núcleos para um parâmetro de impacto específico, onde um próton é repelido por força coulombiana com energia cinética inicial (fora da barreira) igual à energia térmica média E. Assumindo que a energia potencial V(x) = 0 fora da barreira, calcule a temperatura Tquantum tal que a probabilidade de prótons tunelarem através da barreira e fusão seja Pfusion.",
       "dicas": [
         "Use o modelo clássico para calcular a energia térmica média de um gás ideal.",
         "O comprimento de onda de Broglie é crucial para entender a probabilidade quântica de tunelamento."
@@ -205,9 +205,9 @@
       "disciplina": "Astronomia",
       "fonte": "USAAAO",
       "ano": 2023,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -221,7 +221,7 @@
         "Lei de Kepler (terceira lei)",
         "Cálculo da massa de um objeto esférico"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -245,9 +245,9 @@
       "disciplina": "Astronomia",
       "fonte": "USAAAO",
       "ano": 2023,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m3-cap01",
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -260,7 +260,7 @@
       "ferramentas": [
         "Sistema Solar"
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -290,7 +290,7 @@
       "subtopico": "Mecânica Celeste",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "2. (40 pontos) Um novo cometa interestelar está prestes a entrar no sistema solar, e Erez está muito animado para calcular alguns elementos keplerianos em sua aproximação e descobrir onde ele vai!\n\nO cometa, dubiado Scratcher Crab pela comunidade astronômica (por nenhum motivo particular), está se aproximando do sistema solar com uma velocidade de 29.8 km/s na direção de Altair, que tem coordenadas equatoriais α = 19h51m e δ = 8°51'. Se o cometa continuasse viajando em linha reta com sua velocidade atual, sua proximidade mais próxima do Sol seria a distância de 1 AU, e em 21 de março, ele passaria brevemente por conjunção superior.\n\nPara referência, segue um diagrama dos elementos orbitais. Note que o longitude do nó ascendente é medido a partir de Aries e o argumento do periastro é medido a partir do nó ascendente:\n\n![Legenda](/questoes/imagens/astronomia/internacionais/usaaao_2023_secondex_b08_q02_fig1.png)\n\n**(a)** Quais são a excentricidade e o semi-eixo maior da órbita?\n\n**(b)** Quais são a inclinação da órbita e o longitude do nó ascendente, ambos medidos com referência ao plano equatorial (não à eclíptica)?\n\n**(c)** Qual é a distância angular entre as trajetórias de entrada e saída do cometa?\n\n**(d)** Qual é o argumento do periastro?\n\n**(e)** Quais são as coordenadas equatoriais de saída do cometa?\n\n**(f)** Erez quer verificar seus cálculos fazendo algumas observações quando o cometa cruza o plano da eclíptica. Neste momento, qual é a movimento próprio do cometa no referencial do Sol (não da Terra)? Dê sua resposta em suas componentes equatoriais µα e µδ.",
+      "enunciado": "2. (40 pontos) Um novo cometa interestelar está prestes a entrar no sistema solar, e Erez está muito animado para calcular alguns elementos keplerianos em sua aproximação e descobrir onde ele vai!\n\nO cometa, dubiado Scratcher Crab pela comunidade astronômica (por nenhum motivo particular), está se aproximando do sistema solar com uma velocidade de 29.8 km/s na direção de Altair, que tem coordenadas equatoriais α = 19h51m e δ = 8°51'. Se o cometa continuasse viajando em linha reta com sua velocidade atual, sua proximidade mais próxima do Sol seria a distância de 1 AU, e em 21 de março, ele passaria brevemente por conjunção superior.\n\nPara referência, segue um diagrama dos elementos orbitais. Note que o longitude do nó ascendente é medido a partir de Aries e o argumento do periastro é medido a partir do nó ascendente:\n\n![](/questoes/imagens/astronomia/internacionais/usaaao_2023_secondex_b08_q02_fig1.png)\n\n**(a)** Quais são a excentricidade e o semi-eixo maior da órbita?\n\n**(b)** Quais são a inclinação da órbita e o longitude do nó ascendente, ambos medidos com referência ao plano equatorial (não à eclíptica)?\n\n**(c)** Qual é a distância angular entre as trajetórias de entrada e saída do cometa?\n\n**(d)** Qual é o argumento do periastro?\n\n**(e)** Quais são as coordenadas equatoriais de saída do cometa?\n\n**(f)** Erez quer verificar seus cálculos fazendo algumas observações quando o cometa cruza o plano da eclíptica. Neste momento, qual é a movimento próprio do cometa no referencial do Sol (não da Terra)? Dê sua resposta em suas componentes equatoriais µα e µδ.",
       "dicas": [
         "Use o conceito de impact parameter para encontrar a excentricidade.",
         "O plano orbital do cometa está no plano que contém o Sol, Altair e Aries (equinócio)."

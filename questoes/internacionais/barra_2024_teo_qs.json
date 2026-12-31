@@ -435,7 +435,7 @@
       "subtopico": "Mecânica Celeste",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "Um satélite em órbita circular de raio $R$ gira com velocidade angular constante $\\Omega$. Seu movimento é descrito por:\n\n$$\\omega = \\frac{rE \\sin \\beta}{r + E \\cos \\beta}$$\n\nOnde $r$ é a distância do satélite ao centro da Terra, $E$ é uma constante de energia e $\\beta$ é um ângulo fixo. Determine o valor de $\\omega$ em função de $R$, $E$ e $\\beta$. (Figura 1)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2024_barra202_q10_fig1.png)",
+      "enunciado": "Um satélite em órbita circular de raio $R$ gira com velocidade angular constante $\\Omega$. Seu movimento é descrito por:\n\n$$\\omega = \\frac{rE \\sin \\beta}{r + E \\cos \\beta}$$\n\nOnde $r$ é a distância do satélite ao centro da Terra, $E$ é uma constante de energia e $\\beta$ é um ângulo fixo. Determine o valor de $\\omega$ em função de $R$, $E$ e $\\beta$. (Figura 1)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_barra202_q10_fig1.png)",
       "alternativas": [
         {
           "letra": "A",

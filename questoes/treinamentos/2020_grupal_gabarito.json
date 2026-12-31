@@ -6,7 +6,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -46,7 +46,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
       "macroArea": "Astronomia de Posição & Tempo",
-      "moduloId": "m5",
+      "moduloId": "m1",
       "capituloId": "m5-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
@@ -75,9 +75,9 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -114,7 +114,7 @@
           "peso": 50
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
     }
   ]
 }

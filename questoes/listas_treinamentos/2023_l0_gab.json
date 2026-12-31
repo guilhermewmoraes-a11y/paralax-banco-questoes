@@ -91,7 +91,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2023,
       "macroArea": "Carta Celeste & Observação",
-      "moduloId": "m1",
+      "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
       "nivel": "Seletivas / Barra",
@@ -130,9 +130,9 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2023,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -163,7 +163,7 @@
           "peso": 34
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
     },
     {
       "id": "LTREIN-2023-2023L0GA-Q05",
@@ -171,12 +171,12 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2023,
       "macroArea": "Mecânica Celeste",
-      "moduloId": "m1",
+      "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "5. (A Terra é Oca)\n\nsua rotina de apagar incêndios pelo universo, o astronauta Eduardo viaja pelo cosmos em sua moderna espaçonave de bombeiro, quando avista então o exoplaneta 2018 LLHES, do sistema V-4550-UR45. Ele possui massa M \" M' e raio R \" R', idênticos aos da Terra. Instigado,\n\nele resolve seguir curso até o planeta, quando entra em desespero ao notar uma falha no sistema mecânico da nave, forçando-o a permanecer o tempo todo com o motor desligado, i.e., o movimento da nave é influenciado somente pela gravidade do planeta. Considere que, inicialmente, a nave encontrava-se a uma grande distância do planeta (no infinito), e movia-se com velocidade de módulo v8 = 5,00 km/s em relação à ele, com um parâmetro de impacto b = 1,5R conforme ilustra a figura a seguir.\n\n![Legenda](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l0ga_q05_fig1.png)\n\n(a) À medida que a nave se aproxima cada vez mais do planeta, Eduardo resolve se acalmar e aceitar seu destino cruel. Em um certo momento, a espaçonave colide com a superfície do astro. Definimos φ como sendo o menor ângulo entre o vetor velocidade da nave imediatamente antes do choque e a linha radial do planeta. Calcule o ângulo φ.\n\n(b) Calcule o ângulo β, que caracteriza o ponto de colisão da nave com o planeta.",
+      "enunciado": "5. (A Terra é Oca)\n\nsua rotina de apagar incêndios pelo universo, o astronauta Eduardo viaja pelo cosmos em sua moderna espaçonave de bombeiro, quando avista então o exoplaneta 2018 LLHES, do sistema V-4550-UR45. Ele possui massa M \" M' e raio R \" R', idênticos aos da Terra. Instigado,\n\nele resolve seguir curso até o planeta, quando entra em desespero ao notar uma falha no sistema mecânico da nave, forçando-o a permanecer o tempo todo com o motor desligado, i.e., o movimento da nave é influenciado somente pela gravidade do planeta. Considere que, inicialmente, a nave encontrava-se a uma grande distância do planeta (no infinito), e movia-se com velocidade de módulo v8 = 5,00 km/s em relação à ele, com um parâmetro de impacto b = 1,5R conforme ilustra a figura a seguir.\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l0ga_q05_fig1.png)\n\n(a) À medida que a nave se aproxima cada vez mais do planeta, Eduardo resolve se acalmar e aceitar seu destino cruel. Em um certo momento, a espaçonave colide com a superfície do astro. Definimos φ como sendo o menor ângulo entre o vetor velocidade da nave imediatamente antes do choque e a linha radial do planeta. Calcule o ângulo φ.\n\n(b) Calcule o ângulo β, que caracteriza o ponto de colisão da nave com o planeta.",
       "dicas": [
         "Revise os conceitos de Mecânica Celeste.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
@@ -250,7 +250,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2023,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",

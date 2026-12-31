@@ -5,9 +5,9 @@
       "disciplina": "Astronomia",
       "fonte": "USAAAO",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m2",
-      "capituloId": "m2-cap01",
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -38,7 +38,7 @@
           "peso": 45
         }
       ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia"
     },
     {
       "id": "USAAAO-2022-USAAAOSE-B02-Q02",
@@ -46,7 +46,7 @@
       "fonte": "USAAAO",
       "ano": 2022,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -86,7 +86,7 @@
       "fonte": "USAAAO",
       "ano": 2022,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -126,7 +126,7 @@
       "fonte": "USAAAO",
       "ano": 2022,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -166,7 +166,7 @@
       "fonte": "USAAAO",
       "ano": 2022,
       "macroArea": "Mecânica Celeste",
-      "moduloId": "m1",
+      "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
       "nivel": "Seletivas / Barra",
@@ -216,7 +216,7 @@
       "fonte": "USAAAO",
       "ano": 2022,
       "macroArea": "Sistema Solar",
-      "moduloId": "m3",
+      "moduloId": "m6",
       "capituloId": "m3-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -261,7 +261,7 @@
       "fonte": "USAAAO",
       "ano": 2022,
       "macroArea": "Mecânica Celeste",
-      "moduloId": "m1",
+      "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
       "nivel": "Seletivas / Barra",
@@ -300,13 +300,13 @@
       "disciplina": "Astronomia",
       "fonte": "USAAAO",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m3",
-      "capituloId": "m3-cap01",
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "1. (45 pontos) O Órbita Curiosa do James Webb\n\nPara sua apresentação no Clube de Astronomia, Will pesquisa o telescópio espacial James Webb (JWST), o próximo telescópio projetado como sucessor do Hubble Space Telescope. O maior telescópio espacial já construído, o JWST utiliza sua grande área coletora para observar no espectro infravermelho. Ele orbita em torno do ponto de Lagrange L2 do sistema Terra-Sol.\n\nPontos de Lagrange são pontos de equilíbrio para um corpo pequeno no sistema Terra-Sol; L2 é o ponto na linha Terra-Sol localizado além da órbita terrestre.\n\nNo problema, considere M e m como as massas do Sol e da Terra, respectivamente, com M \" m. Além disso, considere os raios solares e terrestres como Rd e R‘, respectivamente, e a Terra orbitando o Sol em uma órbita circular de raio R.\n\n(a) (2 pontos) A órbita do JWST foi projetada para girar ao redor de L2 em uma órbita grande o suficiente para evitar a sombra da Terra. Qual é o benefício de i) estar em um ponto de Lagrange e ii) evitar a sombra terrestre?\n\n(b) (5 pontos) Considerando aproximações de primeira ordem, quantos quilômetros está L2 da Terra?\n\nExpresse sua resposta tanto em termos das variáveis definidas quanto numericamente, em km.\n\n(c) (5 pontos) No referencial rotativo no qual a Terra e o Sol estão estacionários, o JWST orbita L2 no plano perpendicular à linha Terra-Sol que passa por L2. Se o JWST orbita em um círculo de raio r ao redor de L2 neste referencial, qual é o mínimo r que evita a sombra terrestre a todo momento?\n\nExpresse sua resposta tanto em termos das variáveis definidas quanto numericamente, em km.\n\n(d) (20 pontos) Considere um cenário onde o JWST está estacionário no referencial rotativo mencionado anteriormente e tem uma pequena deslocamento δr = δxî + δyĵ relativo a L2, onde î é o vetor unitário ao longo da linha Terra-Sol afastando do Sol e ĵ é um vetor unitário perpendicular a î. Ambos î e ĵ são estacionários no referencial rotativo. Para primeira ordem (ou seja, assumindo |δr| ! x), qual é a aceleração do JWST neste referencial?\n\n(e) (5 pontos) A presença da força de Coriolis no referencial rotativo destabiliza órbitas ao redor de L1, L2 e L3 enquanto estabiliza órbitas ao redor de L4 e L5. Ignorando a força de Coriolis para esta parte apenas, as órbitas são estáveis em torno de L2 quando não há força de Coriolis? É este resultado geralizável? Ou seja, o que se pode dizer sobre a estabilidade das órbitas ao redor de um ponto arbitrário estacionário onde não há massas dentro da órbita e sem forças fictícias envolvidas?\n\n(f) (8 pontos) Suponha que o JWST orbita no círculo descrito na parte (c) com velocidade constante e raio orbital de 500.000 km. Suponha ainda que a propulsão de jato do JWST seja programada para contrabalançar apenas a força de Coriolis; o resto do movimento é devido à dinâmica gravitacional natural em L2. Usando a suposição que a expressão da primeira ordem derivada na parte (d) ainda se aplica, se o JWST tem massa de 6500 kg, qual é o módulo médio da força ao longo de um período prolongado? Os seguintes valores médimos (calculados de 0 a 2π) podem ser úteis:\n\n|sin x| = 2/π\n\nsin²x = 1/2\n\n|sin³x| = 4/(3π)\n\nPara referência, o módulo da força de Coriolis é dado como,\n\n|F| = 2m|ω × v|",
+      "enunciado": "1. (45 pontos) O Órbita Curiosa do James Webb\n\nPara sua apresentação no Clube de Astronomia, Will pesquisa o telescópio espacial James Webb (JWST), o próximo telescópio projetado como sucessor do Hubble Space Telescope. O maior telescópio espacial já construído, o JWST utiliza sua grande área coletora para observar no espectro infravermelho. Ele orbita em torno do ponto de Lagrange L2 do sistema Terra-Sol.\n\nPontos de Lagrange são pontos de equilíbrio para um corpo pequeno no sistema Terra-Sol; L2 é o ponto na linha Terra-Sol localizado além da órbita terrestre.\n\nNo problema, considere M e m como as massas do Sol e da Terra, respectivamente, com M \" m. Além disso, considere os raios solares e terrestres como $R_\\odot$ e R‘, respectivamente, e a Terra orbitando o Sol em uma órbita circular de raio R.\n\n(a) (2 pontos) A órbita do JWST foi projetada para girar ao redor de L2 em uma órbita grande o suficiente para evitar a sombra da Terra. Qual é o benefício de i) estar em um ponto de Lagrange e ii) evitar a sombra terrestre?\n\n(b) (5 pontos) Considerando aproximações de primeira ordem, quantos quilômetros está L2 da Terra?\n\nExpresse sua resposta tanto em termos das variáveis definidas quanto numericamente, em km.\n\n(c) (5 pontos) No referencial rotativo no qual a Terra e o Sol estão estacionários, o JWST orbita L2 no plano perpendicular à linha Terra-Sol que passa por L2. Se o JWST orbita em um círculo de raio r ao redor de L2 neste referencial, qual é o mínimo r que evita a sombra terrestre a todo momento?\n\nExpresse sua resposta tanto em termos das variáveis definidas quanto numericamente, em km.\n\n(d) (20 pontos) Considere um cenário onde o JWST está estacionário no referencial rotativo mencionado anteriormente e tem uma pequena deslocamento δr = δxî + δyĵ relativo a L2, onde î é o vetor unitário ao longo da linha Terra-Sol afastando do Sol e ĵ é um vetor unitário perpendicular a î. Ambos î e ĵ são estacionários no referencial rotativo. Para primeira ordem (ou seja, assumindo |δr| ! x), qual é a aceleração do JWST neste referencial?\n\n(e) (5 pontos) A presença da força de Coriolis no referencial rotativo destabiliza órbitas ao redor de L1, L2 e L3 enquanto estabiliza órbitas ao redor de L4 e L5. Ignorando a força de Coriolis para esta parte apenas, as órbitas são estáveis em torno de L2 quando não há força de Coriolis? É este resultado geralizável? Ou seja, o que se pode dizer sobre a estabilidade das órbitas ao redor de um ponto arbitrário estacionário onde não há massas dentro da órbita e sem forças fictícias envolvidas?\n\n(f) (8 pontos) Suponha que o JWST orbita no círculo descrito na parte (c) com velocidade constante e raio orbital de 500.000 km. Suponha ainda que a propulsão de jato do JWST seja programada para contrabalançar apenas a força de Coriolis; o resto do movimento é devido à dinâmica gravitacional natural em L2. Usando a suposição que a expressão da primeira ordem derivada na parte (d) ainda se aplica, se o JWST tem massa de 6500 kg, qual é o módulo médio da força ao longo de um período prolongado? Os seguintes valores médimos (calculados de 0 a 2π) podem ser úteis:\n\n|sin x| = 2/π\n\n$$sin^2x = 1/2$$\n\n|sin³x| = 4/(3π)\n\nPara referência, o módulo da força de Coriolis é dado como,\n\n|F| = 2m|ω × v|",
       "dicas": [
         "Lembre-se que os pontos de Lagrange são equilíbrio para corpos pequenos no sistema Terra-Sol.",
         "Para problemas de primeira ordem, use aproximações binomiais e ignore termos de segunda ordem."
@@ -343,20 +343,20 @@
           "peso": 15
         }
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia"
     },
     {
       "id": "USAAAO-2022-USAAAOSE-B09-Q02",
       "disciplina": "Astronomia",
       "fonte": "USAAAO",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
+      "macroArea": "Astronomia de Posição & Tempo",
       "moduloId": "m1",
-      "capituloId": "m1-cap03",
+      "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "2. (45 pontos) O Relógio de Sol I\n\nEnquanto caminhava na Universidade de Princeton, Leo encontrou o seguinte relógio de sol montado na parede sul de um edifício:\n\n![Legenda](/questoes/imagens/astronomia/internacionais/usaaao_2022_usaaaose_b09_q02_fig1.png) (Figura 1: Foto tirada por Leo Yao, dezembro de 2020)\n\nEle estava familiarizado com as linhas que indicam o tempo do dia a partir do centro. No entanto, também notou três curvas cruzando essas linhas. Após um pouco de reflexão, ele percebeu que essas curvas marcavam o caminho da sombra nos equinócios e solstícios.\n\n(a) (3 pontos) Para cada um dos dois equinócios e solstícios, associe o dia à curva (superior, média, inferior) indicando o caminho da sombra nesse dia. (Não é necessário explicação)\n\n(b) (1 ponto) Para os dias correspondentes à curva média, qual é a declinação solar nesses dias? Assuma que o comprimento do dia é pequeno comparado com o ano. (Não é necessário explicação)\n\nEle então percebeu que a curva média parecia ser uma reta e começou a pensar se isso é verdade. Primeiro, ele considerou um sistema mais simples: um bastão montado verticalmente em uma superfície plana, projetando sombra no chão.\n\n(c) (9 pontos) Considere o traço da ponta do bastão, que pode possivelmente descrever uma reta ao longo do dia. Explique por quê, se isso acontecer, só é possível em um dia cuja declinação solar seja a determinada acima.\n\nEste parte pode ser resolvida independentemente ou como parte da solução para o próximo item. Se sua solução para o próximo item também provasse isso, anote no seu caderno e prossiga diretamente para o próximo item.\n\n(d) (24 pontos) Prove que, para a declinação solar determinada acima, a sombra da ponta do bastão descreve uma reta ao longo do dia.\n\nQualquer método é aceitável, desde que seja apresentado claramente e rigorosamente. Por exemplo, um possível método envolve os seguintes passos:\n\ni) Determinar a orientação da linha e explicar por quê ela deve estar nessa orientação;\n\nii) Determinar o comprimento da sombra para uma posição específica do Sol em coordenadas alt-az;\n\niii) Derivar uma relação entre altitude e azimute dado que a ponta da sombra está na linha;\n\niv) Determinar uma quantidade constante e mostrar que ela é constante ao longo de todas as posições do Sol nesse dia.\n\nSe você pulou o item anterior, certifique-se de que sua prova também mostre o inverso: para uma declinação solar diferente, a ponta da sombra não descreve uma reta.\n\nVocê não precisa seguir necessariamente esses passos. Métodos mais simples e/ou rápidos podem ser possíveis, incluindo aqueles que não precisam de equações. Qualquer explicação totalmente formada e válida dá crédito completo.\n\nApós descobrir o caso mais simples, Leo percebeu que ele poderia generalizar facilmente para o relógio de sol montado na parede. Então começou a pensar sobre outras formas como o modelo e o relógio de sol na parede diferiam, notando a orientação da linha central, que não estava perfeitamente horizontal, mas sim inclinada.\n\n(e) (8 pontos) Com base na foto e na orientação da linha central, a parede corre perfeitamente leste-oeste ou nordeste-sudoeste ou sudeste-nordeste? Explicação necessária para crédito.",
+      "enunciado": "2. (45 pontos) O Relógio de Sol I\n\nEnquanto caminhava na Universidade de Princeton, Leo encontrou o seguinte relógio de sol montado na parede sul de um edifício:\n\n![](/questoes/imagens/astronomia/internacionais/usaaao_2022_usaaaose_b09_q02_fig1.png) (Figura 1: Foto tirada por Leo Yao, dezembro de 2020)\n\nEle estava familiarizado com as linhas que indicam o tempo do dia a partir do centro. No entanto, também notou três curvas cruzando essas linhas. Após um pouco de reflexão, ele percebeu que essas curvas marcavam o caminho da sombra nos equinócios e solstícios.\n\n(a) (3 pontos) Para cada um dos dois equinócios e solstícios, associe o dia à curva (superior, média, inferior) indicando o caminho da sombra nesse dia. (Não é necessário explicação)\n\n(b) (1 ponto) Para os dias correspondentes à curva média, qual é a declinação solar nesses dias? Assuma que o comprimento do dia é pequeno comparado com o ano. (Não é necessário explicação)\n\nEle então percebeu que a curva média parecia ser uma reta e começou a pensar se isso é verdade. Primeiro, ele considerou um sistema mais simples: um bastão montado verticalmente em uma superfície plana, projetando sombra no chão.\n\n(c) (9 pontos) Considere o traço da ponta do bastão, que pode possivelmente descrever uma reta ao longo do dia. Explique por quê, se isso acontecer, só é possível em um dia cuja declinação solar seja a determinada acima.\n\nEste parte pode ser resolvida independentemente ou como parte da solução para o próximo item. Se sua solução para o próximo item também provasse isso, anote no seu caderno e prossiga diretamente para o próximo item.\n\n(d) (24 pontos) Prove que, para a declinação solar determinada acima, a sombra da ponta do bastão descreve uma reta ao longo do dia.\n\nQualquer método é aceitável, desde que seja apresentado claramente e rigorosamente. Por exemplo, um possível método envolve os seguintes passos:\n\ni) Determinar a orientação da linha e explicar por quê ela deve estar nessa orientação;\n\nii) Determinar o comprimento da sombra para uma posição específica do Sol em coordenadas alt-az;\n\niii) Derivar uma relação entre altitude e azimute dado que a ponta da sombra está na linha;\n\niv) Determinar uma quantidade constante e mostrar que ela é constante ao longo de todas as posições do Sol nesse dia.\n\nSe você pulou o item anterior, certifique-se de que sua prova também mostre o inverso: para uma declinação solar diferente, a ponta da sombra não descreve uma reta.\n\nVocê não precisa seguir necessariamente esses passos. Métodos mais simples e/ou rápidos podem ser possíveis, incluindo aqueles que não precisam de equações. Qualquer explicação totalmente formada e válida dá crédito completo.\n\nApós descobrir o caso mais simples, Leo percebeu que ele poderia generalizar facilmente para o relógio de sol montado na parede. Então começou a pensar sobre outras formas como o modelo e o relógio de sol na parede diferiam, notando a orientação da linha central, que não estava perfeitamente horizontal, mas sim inclinada.\n\n(e) (8 pontos) Com base na foto e na orientação da linha central, a parede corre perfeitamente leste-oeste ou nordeste-sudoeste ou sudeste-nordeste? Explicação necessária para crédito.",
       "dicas": [
         "Lembre-se que o Sol está mais alto no solstício de verão e mais baixo no solstício de inverno, mas a orientação do relógio de sol em uma parede vertical inverte essa tendência.",
         "A curva média corresponde aos equinócios, onde a declinação solar é zero."
@@ -382,7 +382,7 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
     }
   ]
 }

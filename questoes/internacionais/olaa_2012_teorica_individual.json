@@ -11,7 +11,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "Um observador no solstício de junho mede a altura de um poste e sua sombra durante o passo do centro do disco solar pelo meridiano local. Determine:\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2012_ind_q01_fig1.png)",
+      "enunciado": "Um observador no solstício de junho mede a altura de um poste e sua sombra durante o passo do centro do disco solar pelo meridiano local. Determine:\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2012_ind_q01_fig1.png)",
       "alternativas": [
         {
           "letra": "A",
@@ -105,7 +105,7 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "3. Sistema Sol-Júpiter. Sabiendo que a massa do Sol é aproximadamente 1000 vezes a massa de Júpiter e que a distância entre o Sol e Júpiter é aproximadamente $8 \\times 10^{11}$ metros:\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2012_ind_q03_fig1.png)",
+      "enunciado": "3. Sistema Sol-Júpiter. Sabiendo que a massa do Sol é aproximadamente 1000 vezes a massa de Júpiter e que a distância entre o Sol e Júpiter é aproximadamente $8 \\times 10^{11}$ metros:\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2012_ind_q03_fig1.png)",
       "dicas": [
         "Use a fórmula do centro de massa para sistemas binários.",
         "Para o período, utilize a lei dos períodos de Kepler aplicada ao sistema Sol-Júpiter."
@@ -191,7 +191,7 @@
       "subtopico": "Carta Celeste & Observação",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "5. Análisis de fotografías astronómicas.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2012_ind_q05_fig1.png)",
+      "enunciado": "5. Análisis de fotografías astronómicas.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2012_ind_q05_fig1.png)",
       "alternativas": [
         {
           "letra": "A",

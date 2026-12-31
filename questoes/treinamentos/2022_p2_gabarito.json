@@ -11,7 +11,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "1. (Cristo Redentor - 10 pontos) O Cristo Redentor, localizado no Rio de Janeiro ($\\phi = 22^\\circ54'12''32$ S, $\\lambda = 43^\\circ10'12''12$ O, UTC-3), é uma das sete maravilhas do mundo moderno, sendo o mais célebre monumento brasileiro. A estátua encontra-se no topo do morro do Corcovado, o qual possui uma altitude de 710 m acima do nível do mar. A fotografia abaixo - capturada no dia 1 de fevereiro de 2019, às 18h 51min 04s - mostra um momento singular, no qual o Sol passa exatamente por trás do Cristo. Para simplificar, considere que no momento da foto, a borda superior do Sol aparentava \"tocar\" a ponta da cabeça do Cristo Redentor, enquanto a borda inferior do Sol aparentava \"tocar\" a base da estátua. No momento da foto em questão, a declinação do sol valia $-16^\\circ59'14''92$, e o horário de verão estava em vigência na cidade. A partir dessas informações, calcule, em metros, a altura do Cristo Redentor em relação ao topo do morro do Corcovado - isto é, da base da estátua até sua extremidade superior.\n\nObservações:\n\n• Despreze efeitos de refração atmosférica e da curvatura terrestre.\n\n• Considere que o observador encontrava-se ao nível do mar, e despreze a altura da câmera em relação ao solo.\n\n• A figura abaixo é meramente ilustrativa. Você não precisa realizar nenhuma medição a partir dela.\n\n![Legenda](/questoes/imagens/astronomia/treinamentos/trein_2022_2022p2ga_q01_fig1.png) (Figura 1: Fotografia do Sol passando por trás do Cristo Redentor. Fonte: Wikimedia)",
+      "enunciado": "1. (Cristo Redentor - 10 pontos) O Cristo Redentor, localizado no Rio de Janeiro ($\\phi = 22^\\circ54'12''32$ S, $\\lambda = 43^\\circ10'12''12$ O, UTC-3), é uma das sete maravilhas do mundo moderno, sendo o mais célebre monumento brasileiro. A estátua encontra-se no topo do morro do Corcovado, o qual possui uma altitude de 710 m acima do nível do mar. A fotografia abaixo - capturada no dia 1 de fevereiro de 2019, às 18h 51min 04s - mostra um momento singular, no qual o Sol passa exatamente por trás do Cristo. Para simplificar, considere que no momento da foto, a borda superior do Sol aparentava \"tocar\" a ponta da cabeça do Cristo Redentor, enquanto a borda inferior do Sol aparentava \"tocar\" a base da estátua. No momento da foto em questão, a declinação do sol valia $-16^\\circ59'14''92$, e o horário de verão estava em vigência na cidade. A partir dessas informações, calcule, em metros, a altura do Cristo Redentor em relação ao topo do morro do Corcovado - isto é, da base da estátua até sua extremidade superior.\n\nObservações:\n\n• Despreze efeitos de refração atmosférica e da curvatura terrestre.\n\n• Considere que o observador encontrava-se ao nível do mar, e despreze a altura da câmera em relação ao solo.\n\n• A figura abaixo é meramente ilustrativa. Você não precisa realizar nenhuma medição a partir dela.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2022_2022p2ga_q01_fig1.png) (Figura 1: Fotografia do Sol passando por trás do Cristo Redentor. Fonte: Wikimedia)",
       "dicas": [
         "Use o triângulo de posição para calcular a altitude do Sol",
         "Calcule o ângulo horário (Hd) usando a conversão entre hora legal e hora solar verdadeira"
@@ -46,7 +46,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2022,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -90,9 +90,9 @@
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -133,7 +133,7 @@
           "peso": 10
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
     },
     {
       "id": "TREIN-2022-2022P2GA-Q04",
@@ -141,7 +141,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2022,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -186,7 +186,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2022,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",

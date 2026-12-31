@@ -127,7 +127,7 @@
           "legenda": "Figura 2 (Página 6)"
         }
       ],
-      "enunciado": "A figura abaixo representa um triângulo esférico usado para calcular a relação entre as velocidades de dois corpos celestes.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q03_fig1.png)\n\nDadas as relações:\n\n$\\beta = \\phi k$, $\\alpha = -\\phi p$, $\\theta = 90^\\circ - (l_k - l_p)$, $\\psi = 90^\\circ - \\theta = l_k - l_p$,\n\n$\\cos \\alpha \\cos \\psi = \\sin \\psi$,\n\n$\\tan \\gamma - \\sin \\alpha / \\tan \\beta \\rightarrow \\gamma = \\tan^{-1}\\left( \\frac{\\sin \\psi}{\\cos \\alpha \\cos \\psi + \\sin \\alpha \\tan \\beta} \\right) \\rightarrow \\gamma = 25.705^\\circ$,\n\n$\\cos \\beta \\cos \\psi = \\sin \\psi$,\n\n$\\tan \\zeta - \\sin \\beta / \\tan \\alpha \\rightarrow \\zeta = \\tan^{-1}\\left( \\frac{\\sin \\psi}{\\cos \\beta \\cos \\psi + \\sin \\beta \\tan \\alpha} \\right) \\rightarrow \\zeta = 14.502^\\circ$,\n\n$\\frac{v_k}{v_p} = \\frac{R(\\pi/2 - \\zeta_{rad})}{t_k} / \\frac{R(\\pi/2 + \\gamma_{rad})}{t_p}$,\n\n$\\frac{v_k}{v_p} = \\frac{90^\\circ - \\zeta}{90^\\circ + \\gamma} \\rightarrow \\frac{v_k}{v_p} = 0.652$.\n\n* Este problema pode ser resolvido usando outros triângulos esféricos, e também recebe nota máxima se resolver de outra forma.",
+      "enunciado": "A figura abaixo representa um triângulo esférico usado para calcular a relação entre as velocidades de dois corpos celestes.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q03_fig1.png)\n\nDadas as relações:\n\n$\\beta = \\phi k$, $\\alpha = -\\phi p$, $\\theta = 90^\\circ - (l_k - l_p)$, $\\psi = 90^\\circ - \\theta = l_k - l_p$,\n\n$\\cos \\alpha \\cos \\psi = \\sin \\psi$,\n\n$\\tan \\gamma - \\sin \\alpha / \\tan \\beta \\rightarrow \\gamma = \\tan^{-1}\\left( \\frac{\\sin \\psi}{\\cos \\alpha \\cos \\psi + \\sin \\alpha \\tan \\beta} \\right) \\rightarrow \\gamma = 25.705^\\circ$,\n\n$\\cos \\beta \\cos \\psi = \\sin \\psi$,\n\n$\\tan \\zeta - \\sin \\beta / \\tan \\alpha \\rightarrow \\zeta = \\tan^{-1}\\left( \\frac{\\sin \\psi}{\\cos \\beta \\cos \\psi + \\sin \\beta \\tan \\alpha} \\right) \\rightarrow \\zeta = 14.502^\\circ$,\n\n$\\frac{v_k}{v_p} = \\frac{R(\\pi/2 - \\zeta_{rad})}{t_k} / \\frac{R(\\pi/2 + \\gamma_{rad})}{t_p}$,\n\n$\\frac{v_k}{v_p} = \\frac{90^\\circ - \\zeta}{90^\\circ + \\gamma} \\rightarrow \\frac{v_k}{v_p} = 0.652$.\n\n* Este problema pode ser resolvido usando outros triângulos esféricos, e também recebe nota máxima se resolver de outra forma.",
       "dicas": [
         "Use triângulos esféricos para calcular as relações angulares.",
         "Verifique a relação entre os ângulos $\\gamma$ e $\\zeta$."
@@ -212,7 +212,7 @@
       "subtopico": "Mecânica Celeste",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "A figura abaixo representa um sistema estelar com uma estrela central de massa $M$ e objetos orbitando em torno dela. O movimento dos corpos externos é descrito por:\n\n$$\\theta_E = \\pm \\beta \\sqrt{\\frac{c^2}{4GM} \\cdot \\frac{DS}{DL}}$$\n\nOnde $DS$ e $DL$ são os comprimentos de arco do movimento orbital dos corpos externos, respectivamente. A relação final para a massa central é:\n\n$$M = \\frac{c^2 \\beta^2}{16GM} \\cdot \\frac{DS \\cdot DL}{(DS - DL)}\\left(\\sqrt{R}-1\\right)^4$$\n\nOnde $R$ é um parâmetro adimensional relacionado à distância orbital.\n\nA equação acima foi derivada para determinar a massa central de um sistema estelar em que os corpos externos orbitam com movimento harmônico simples. A partir da análise do modelo, qual é o valor correto da expressão $\\left(\\sqrt{R}-1\\right)^4$?\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q05_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q05_fig2.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q05_fig3.png)",
+      "enunciado": "A figura abaixo representa um sistema estelar com uma estrela central de massa $M$ e objetos orbitando em torno dela. O movimento dos corpos externos é descrito por:\n\n$$\\theta_E = \\pm \\beta \\sqrt{\\frac{c^2}{4GM} \\cdot \\frac{DS}{DL}}$$\n\nOnde $DS$ e $DL$ são os comprimentos de arco do movimento orbital dos corpos externos, respectivamente. A relação final para a massa central é:\n\n$$M = \\frac{c^2 \\beta^2}{16GM} \\cdot \\frac{DS \\cdot DL}{(DS - DL)}\\left(\\sqrt{R}-1\\right)^4$$\n\nOnde $R$ é um parâmetro adimensional relacionado à distância orbital.\n\nA equação acima foi derivada para determinar a massa central de um sistema estelar em que os corpos externos orbitam com movimento harmônico simples. A partir da análise do modelo, qual é o valor correto da expressão $\\left(\\sqrt{R}-1\\right)^4$?\n\n![](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q05_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q05_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q05_fig3.png)",
       "alternativas": [
         {
           "letra": "A",
@@ -255,7 +255,7 @@
       "subtopico": "Mecânica Celeste",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "Considere um sistema de dois corpos em órbita ao redor do Sol. Sejam $R$ o raio da órbita terrestre e $\\frac{4}{3} R$ o raio médio da órbita do planeta $P$, com $r_p = \\frac{4}{3} R$ e $r_a = R$. Determine a diferença de tempo entre os dois corpos que passam pelo mesmo ponto na órbita, considerando que o movimento é uniforme.\n\nFigura 1: Esquema do sistema com as órbitas dos planetas $P$ e $A$ (com $r_p = \\frac{4}{3} R$, $r_a = R$).\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q06_fig1.png)",
+      "enunciado": "Considere um sistema de dois corpos em órbita ao redor do Sol. Sejam $R$ o raio da órbita terrestre e $\\frac{4}{3} R$ o raio médio da órbita do planeta $P$, com $r_p = \\frac{4}{3} R$ e $r_a = R$. Determine a diferença de tempo entre os dois corpos que passam pelo mesmo ponto na órbita, considerando que o movimento é uniforme.\n\nFigura 1: Esquema do sistema com as órbitas dos planetas $P$ e $A$ (com $r_p = \\frac{4}{3} R$, $r_a = R$).\n\n![](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q06_fig1.png)",
       "dicas": [
         "Use a relação de Kepler para calcular as velocidades angulares dos corpos.",
         "A diferença de tempo é determinada pela diferença angular entre os dois corpos no momento em que passam pelo mesmo ponto."
@@ -598,7 +598,7 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "Determine o valor de $e$ para um satélite em órbita ao redor da Terra, considerando que a latitude do ponto de impacto é $\\alpha = 60^\\circ$. Utilize as equações:\n\n$$R_\\oplus - R_\\oplus e \\cos \\theta = \\frac{R_\\oplus \\cos^2 \\alpha}{e \\cos (\\theta/2} - 1 + 2 \\cos^2 \\alpha$$\n\n$$(I V) \\quad e^2 (\\cos^2 \\alpha - \\cos^2 (\\theta/2)) + 2e \\cos (\\theta/2) \\sin^2 \\alpha - \\sin^2 \\alpha = 0$$\n\nO valor de $\\theta$ é calculado como $\\theta = 7.341^\\circ$. O resultado final deve ter um erro inferior a $5\\%$.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q13_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q13_fig2.png)",
+      "enunciado": "Determine o valor de $e$ para um satélite em órbita ao redor da Terra, considerando que a latitude do ponto de impacto é $\\alpha = 60^\\circ$. Utilize as equações:\n\n$$R_\\oplus - R_\\oplus e \\cos \\theta = \\frac{R_\\oplus \\cos^2 \\alpha}{e \\cos (\\theta/2} - 1 + 2 \\cos^2 \\alpha$$\n\n$$(I V) \\quad e^2 (\\cos^2 \\alpha - \\cos^2 (\\theta/2)) + 2e \\cos (\\theta/2) \\sin^2 \\alpha - \\sin^2 \\alpha = 0$$\n\nO valor de $\\theta$ é calculado como $\\theta = 7.341^\\circ$. O resultado final deve ter um erro inferior a $5\\%$.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q13_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2023_barra202_q13_fig2.png)",
       "dicas": [
         "Revise os conceitos de Sistema Solar.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
@@ -631,9 +631,9 @@
       "disciplina": "Astronomia",
       "fonte": "IOAA",
       "ano": 2023,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m3-cap02",
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -653,7 +653,7 @@
         "Relação quadrática para cálculo da longitude",
         "Equações de Kepler para determinar o tempo de voo"
       ],
-      "capituloRelacionado": "M3 · Cap. 02 — Extinção e Módulo de Distância",
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
       "criteriosPontuacao": [
         {
           "id": "c1",

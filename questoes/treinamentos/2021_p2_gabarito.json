@@ -11,7 +11,7 @@
       "subtopico": "Radiação & Fotometria",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "2. Estrela Polar (10 pontos) Em suas férIAS, Shell decide viajar para Roma ($\\phi \\approx 41^\\circ 9' N$ e $\\lambda \\approx 12^\\circ 5'$ L). Certo dia, ele decide observar uma estrela perto do polo que possui magnitude 6 quando no zênite de um observador qualquer. Qual a magnitude com a qual ele enxerga a estrela, sabendo que a maior magnitude com a qual ele enxerga a estrela Alkaid ($\\alpha \\approx 13h 48m$, $\\delta \\approx 49^\\circ 19'1''$, $L \\approx 594$ Ld e $p \\approx 31, 4$ pc) é 4,81?",
+      "enunciado": "2. Estrela Polar (10 pontos) Em suas férIAS, Shell decide viajar para Roma ($\\phi \\approx 41^\\circ 9' N$ e $\\lambda \\approx 12^\\circ 5'$ L). Certo dia, ele decide observar uma estrela perto do polo que possui magnitude 6 quando no zênite de um observador qualquer. Qual a magnitude com a qual ele enxerga a estrela, sabendo que a maior magnitude com a qual ele enxerga a estrela Alkaid ($\\alpha \\approx 13h 48m$, $\\delta \\approx 49^\\circ 19'1''$, $L \\approx 594$ $L_\\odot$ e $p \\approx 31, 4$ pc) é 4,81?",
       "dicas": [
         "Lembre-se que a magnitude aparente é afetada pela extinção atmosférica, especialmente em regiões próximas ao zênite.",
         "A culminação inferior corresponde à menor altura da estrela no céu para um observador fixo."
@@ -51,7 +51,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2021,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -85,52 +85,12 @@
       "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
     },
     {
-      "id": "TREIN-2021-2021P2GA-Q04",
-      "disciplina": "Astronomia",
-      "fonte": "Vinhedo Teórica",
-      "ano": 2021,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "Laser de Raul (12 pontos) Raul IX é o comandante de um império intergaláctico num superaglomerado muito, muito distante. Como imperador, ele quer controlar os nascimentos de estrelas em certas regiões sob seu reinado. Para esse fim, um time de físicos desenvolveu uma poderosa fonte laser de 10^35 W (quase uma galáxia!) que energiza nuvens de gás a ponto de não colapsarem em estrelas.\n\nO teste inicial será em uma nuvem composta por hidrogênio molecular com densidade numérica n = 10^4 partículas por cm³, massa M = 5 × 10^2 M_d e temperatura inicial T_0 = 10 K. Tudo estava correndo bem no dia do teste, até que um astrônomo desatento até então percebeu os efeitos da extinção interestelar, e calculou a profundidade óptica da fonte laser até a nuvem: τ = 0,82.\n\nQual o tempo mínimo t que os cientistas devem aplicar o laser na nuvem para terem sucesso no experimento?\n\nConsidere em primeira aproximação que a nuvem não muda de tamanho, absorve toda a luminosidade incidente e esquenta uniformemente. Use também as seguintes expressões para a massa de Jeans e o calor específico molar a volume constante para moléculas diatômicas:\n\nM_J $= \\left(\\frac{5k_B T}{G\\mu}\\right)$^{3/2} $\\cdot \\sqrt{\\frac{3}{4\\pi\\rho}}$\n\nc_V $= \\frac{5}{2}R$\n\nonde μ é a massa de uma molécula.",
-      "dicas": [
-        "Use a relação entre massa de Jeans e temperatura para determinar a temperatura crítica da nuvem.",
-        "Calcule a capacidade térmica da nuvem considerando o número de mols do hidrogênio molecular."
-      ],
-      "resolucao": "Solução:\n\nPrimeiro encontraremos a temperatura que a nuvem precisa ter para que ela não colapse em uma estrela. Para isso, a sua massa da nuvem deverá ser menor que a de Jeans:\n\nM_J $= \\left(\\frac{5k_B T}{G\\mu}\\right)$^{3/2} $\\cdot \\sqrt{\\frac{3}{4\\pi\\rho}}$\n\nT $= \\left(\\frac{G\\mu}{5k_B}\\right) \\cdot \\left(\\frac{4\\pi\\rho}{3}\\right)$^{1/3} $M^{2/3}$\n\nA densidade da nuvem é dada por ρ = μn = 3,34 × 10^{-17} kg/m³. Substituindo valores, obtemos T = 167 K.\n\nEm seguida, calcularemos o tempo que a potência do laser leva para esquentar a nuvem até essa temperatura. A capacidade térmica da nuvem é C = c_V N, onde N é o número de mols da nuvem. N é dado pela divisão entre a massa da nuvem e a massa molar do hidrogênio molecular (H_2), 2 g/mol.\n\nC = c_V N \\$n= \\frac{5}{2}R \\cdot \\frac{M}{2 \\text{ g/mol}}$ \\n= 1,03 × 10^{37} J/K$A potência que chega na nuvem é P = P_0 e^{}$$-\\tau$$}, onde P_0 = 10^{35} W. Usando a equação do calor, a nuvem é esquentada até a temperatura T em um tempo Δt:$$P \\Delta t = c_V (T - T_0)$$P_0 e^{}$$-\\tau \\Delta t$$} = c_V (T - T_0) P_0 e^{$$-\\tau$$$$\\Delta t = c_V (T - T_0)$$\n\nSubstituindo valores, temos finalmente Δt = 10 h .",
-      "ferramentas": [
-        "Massa de Jeans (M_J)",
-        "Calor específico molar a volume constante para moléculas diatômicas (c_V)"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Determinar a temperatura crítica da nuvem usando a massa de Jeans",
-          "peso": 32
-        },
-        {
-          "id": "c2",
-          "etapa": "Calcular a capacidade térmica da nuvem com base na massa e no número de mols",
-          "peso": 26
-        },
-        {
-          "id": "c3",
-          "etapa": "Aplicar a equação do calor para encontrar o tempo mínimo de aplicação do laser",
-          "peso": 42
-        }
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
-    },
-    {
       "id": "TREIN-2021-2021P2GA-Q05",
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2021,
       "macroArea": "Mecânica Celeste",
-      "moduloId": "m1",
+      "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
       "nivel": "Seletivas / Barra",
@@ -165,51 +125,6 @@
           "id": "c4",
           "etapa": "4",
           "peso": 25
-        }
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
-    },
-    {
-      "id": "TREIN-2021-2021P2GA-Q06",
-      "disciplina": "Astronomia",
-      "fonte": "Vinhedo Teórica",
-      "ano": 2021,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "6. Estrela de Barnard (20 pontos) Juvelino, em uma bela noite de observação estelar, tem em suas mãos um telescópio refletor f/4.7 com distância focal de 1200 mm. Ele deseja mensurar a magnitude da famosa Estrela de Barnard, na constelação de Ofiúco.\n\n(a) (4 pontos) Calcule a escala de placa do telescópio (em arcsec/mm), bem como o diâmetro de sua objetiva (em mm).\n\n(b) (6 pontos) Primeiro, Juvelino utiliza um método interessante, mas não muito eficiente, para estimar a magnitude da estrela de Barnard. Ele tampa, aos poucos, a objetiva do telescópio até o momento em que a visualização do objeto se torna impossível. Sabendo que a magnitude limite do olho de Juvelino é de 6 e que ele precisou tampar cerca de 98,65% da área da objetiva para que tal fenômeno ocorresse, calcule a magnitude de Barnard.\n\n(c) (10 pontos) Nosso herói astrônomo, muito curioso, agora deseja descobrir a menor magnitude que a estrela de Barnard atingirá vista a partir da Terra em um futuro distante. Ajude Juvelino e encontre essa magnitude. Desconsidere qualquer fonte de extinção.\n\nDados: A distância à estrela de Barnard é 1,827 pc, seu movimento próprio é de µ = 10393 mas/ano e sua velocidade radial é de -110,5 km/s.",
-      "dicas": [
-        "Lembre-se da relação entre distância focal e diâmetro para telescópios refletores.",
-        "Use a fórmula do movimento próprio para calcular o ângulo de aproximação."
-      ],
-      "resolucao": "Solução:\n\n(a) Calculando primeiro o diâmetro da objetiva\\n$$f \\over D = 4.7 \\Rightarrow D = {1200 \\over 4.7} \\approx 255 \\text{ mm}\n\nAgora, para a escala de placa $\\eta$:\\n$$$\\eta =$ {1 \\over f} = {1 \\over 1200} $\\text{ arcsec/mm}$\n\n![Figura 1 (Página 10)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p2ga_q06_fig1.png)",
-      "ferramentas": [
-        "Relação de foco (f/D)",
-        "Fórmula de Pogson"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Calcular o diâmetro da objetiva",
-          "peso": 19
-        },
-        {
-          "id": "c2",
-          "etapa": "Calcular a escala de placa do telescópio",
-          "peso": 19
-        },
-        {
-          "id": "c3",
-          "etapa": "Estimar a magnitude da estrela de Barnard usando o método descrito",
-          "peso": 23
-        },
-        {
-          "id": "c4",
-          "etapa": "Calcular a menor magnitude que a estrela de Barnard atingirá em um futuro distante",
-          "peso": 39
         }
       ],
       "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
@@ -272,7 +187,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2021,
       "macroArea": "Mecânica Celeste",
-      "moduloId": "m1",
+      "moduloId": "m2",
       "capituloId": "m1-cap02",
       "subtopico": "Mecânica Celeste",
       "nivel": "Seletivas / Barra",
@@ -311,7 +226,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2021,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",

@@ -5,9 +5,9 @@
       "disciplina": "Astronomia",
       "fonte": "USAAAO",
       "ano": 2024,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m3",
-      "capituloId": "m3-cap01",
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
@@ -44,7 +44,7 @@
         "Lei dos Cossenos Esférico",
         "Relação entre declinação solar e época do ano"
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
     },
     {
       "id": "USAAAO-2024-USAAAOFI-Q03",
@@ -52,7 +52,7 @@
       "fonte": "USAAAO",
       "ano": 2024,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap02",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",

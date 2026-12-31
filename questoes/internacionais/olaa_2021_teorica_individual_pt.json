@@ -5,9 +5,9 @@
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2021,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m3-cap01",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -38,16 +38,16 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
     },
     {
       "id": "OLAA-2021-IND-Q03",
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2021,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap01",
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -94,7 +94,7 @@
           "peso": 10
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia"
     },
     {
       "id": "OLAA-2021-IND-Q04",
@@ -107,7 +107,7 @@
       "subtopico": "Radiação & Fotometria",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "4. PROJETO BINGO: (10 pontos) \"BINGO\" ´e um acrˆonimo de \"Baryon Accoustic Oscillation In Neutral Gas Observations\", ´unico radiotelesc´opio projetado para fazer as primeiras detec¸c˜oes das Oscila¸c˜oes Ac´usticas de B´arions por meio de radio frequˆencia. O\n\nBINGO far´a suas detec¸c˜oes na banda de r´adio na faixa dos 960 MHz a 1260 MHz.\n\nEssa ´e a faixa de detec¸c˜ao do hidrogˆenio neutro com comprimento de onda localizado a um desvio para o vermelho (z) (redshift) entre 0,13 e 0,48.\n\nDessa forma, o Projeto BINGO tem como objetivo principal investigar as oscila¸c˜oes ac´usticas de b´arions por meio do elemento mais abundante do Universo, o hidrogˆenio atˆomico, no comprimento de onda de 21 cm (1,4 GHz).\n\nO radiotelesc´opio BINGO contar´a com duas antenas parab´olicas, uma delas medindo cerca de 40 m de diˆametro, apontada para o c´eu, e a outra, de 34 m de diˆametro, redireciona o sinal coletado para as cornetas. Al´em das antenas parab´olicas, o BINGO contar´a com aproximadamente 50 cornetas de 1,9 m de diˆametro e 4,5 m de comprimento. Toda a infraestrutura do Bingo caberia com pouca folga em um campo de futebol.\n\nCom as informa¸c˜oes acima, calcule qual ´e a menor separa¸c˜ao angular entre os dois objetos que o BINGO pode detectar, quando ajustado para trabalhar em 1,4 GHz, e qual ´e a menor separa¸c˜ao angular para detectar microondas de 3,2 cm de comprimento de onda.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2021_ind_q04_fig1.png)",
+      "enunciado": "4. PROJETO BINGO: (10 pontos) \"BINGO\" ´e um acrˆonimo de \"Baryon Accoustic Oscillation In Neutral Gas Observations\", ´unico radiotelesc´opio projetado para fazer as primeiras detec¸c˜oes das Oscila¸c˜oes Ac´usticas de B´arions por meio de radio frequˆencia. O\n\nBINGO far´a suas detec¸c˜oes na banda de r´adio na faixa dos 960 MHz a 1260 MHz.\n\nEssa ´e a faixa de detec¸c˜ao do hidrogˆenio neutro com comprimento de onda localizado a um desvio para o vermelho (z) (redshift) entre 0,13 e 0,48.\n\nDessa forma, o Projeto BINGO tem como objetivo principal investigar as oscila¸c˜oes ac´usticas de b´arions por meio do elemento mais abundante do Universo, o hidrogˆenio atˆomico, no comprimento de onda de 21 cm (1,4 GHz).\n\nO radiotelesc´opio BINGO contar´a com duas antenas parab´olicas, uma delas medindo cerca de 40 m de diˆametro, apontada para o c´eu, e a outra, de 34 m de diˆametro, redireciona o sinal coletado para as cornetas. Al´em das antenas parab´olicas, o BINGO contar´a com aproximadamente 50 cornetas de 1,9 m de diˆametro e 4,5 m de comprimento. Toda a infraestrutura do Bingo caberia com pouca folga em um campo de futebol.\n\nCom as informa¸c˜oes acima, calcule qual ´e a menor separa¸c˜ao angular entre os dois objetos que o BINGO pode detectar, quando ajustado para trabalhar em 1,4 GHz, e qual ´e a menor separa¸c˜ao angular para detectar microondas de 3,2 cm de comprimento de onda.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2021_ind_q04_fig1.png)",
       "dicas": [
         "Lembre-se que o diâmetro do telescópio é determinado pela antena maior (40 m) para garantir a menor separação angular.",
         "Use $c = 3 \\times 10^8 \\text{ m/s}$ para cálculos de comprimento de onda."
@@ -152,7 +152,7 @@
       "subtopico": "Astrofísica Estelar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "6. A ESTRELA BETELGEUSE: (10 pontos) Betelgeuse, uma estrela supergigante vermelha na constelação de Orion, é conhecida como uma estrela variável irregular. Sua magnitude varia entre 0,3 e 1,0 de tempos em tempos. No entanto, em 2019 a comunidade astronômica ficou bastante surpresa com o seu escurecimento inesperado. O evento teve início em 12 de outubro de 2019.\n\nO gráfico a seguir detalha a magnitude observada em função do tempo.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2021_ind_q06_fig1.png)\n\nUm dos modelos propostos para o escurecimento foi que a estrela começou a se expandir de repente e, portanto, esfriou. Supondo que a estrela se comporte como um corpo negro perfeito durante o processo de expansão, encontre a velocidade média de expansão do gás. Sabe-se que a faixa de temperatura ficou entre 3500 K e 2625 K.",
+      "enunciado": "6. A ESTRELA BETELGEUSE: (10 pontos) Betelgeuse, uma estrela supergigante vermelha na constelação de Orion, é conhecida como uma estrela variável irregular. Sua magnitude varia entre 0,3 e 1,0 de tempos em tempos. No entanto, em 2019 a comunidade astronômica ficou bastante surpresa com o seu escurecimento inesperado. O evento teve início em 12 de outubro de 2019.\n\nO gráfico a seguir detalha a magnitude observada em função do tempo.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2021_ind_q06_fig1.png)\n\nUm dos modelos propostos para o escurecimento foi que a estrela começou a se expandir de repente e, portanto, esfriou. Supondo que a estrela se comporte como um corpo negro perfeito durante o processo de expansão, encontre a velocidade média de expansão do gás. Sabe-se que a faixa de temperatura ficou entre 3500 K e 2625 K.",
       "dicas": [
         "Lembre-se da relação entre temperatura e energia emitida por um corpo negro ($E \\propto T^4$).",
         "A expansão da estrela aumenta sua área superficial, o que afeta a emissão de radiação."

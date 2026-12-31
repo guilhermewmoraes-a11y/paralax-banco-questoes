@@ -17,7 +17,7 @@
           "legenda": "Figura 2 (Página 8)"
         }
       ],
-      "enunciado": "A figura abaixo mostra um modelo do núcleo do Sol com temperatura central $T_c$ e densidade média $\\rho_c$. O objetivo é estimar o tempo típico que um próton precisa esperar para undergoer fusão, considerando a taxa de reação de fusão.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/baao_2022_baao2022_b02_q00_fig1.png)\n\n**Termos da figura:** Semi-eixo maior (Semimajor axis); Distância (Distance); ...",
+      "enunciado": "A figura abaixo mostra um modelo do núcleo do Sol com temperatura central $T_c$ e densidade média $\\rho_c$. O objetivo é estimar o tempo típico que um próton precisa esperar para undergoer fusão, considerando a taxa de reação de fusão.\n\n![](/questoes/imagens/astronomia/internacionais/baao_2022_baao2022_b02_q00_fig1.png)\n\n**Termos da figura:** Semi-eixo maior (Semimajor axis); Distância (Distance); ...",
       "dicas": [
         "Use a expressão para a densidade do núcleo $\\rho_c = \\frac{p c m_p}{k_B T (2X + \\frac{3}{4}Y)}$ com os valores fornecidos.",
         "Calcule o número de prótons por metro cúbico no centro do núcleo $n_p = \\frac{X \\rho_c}{m_p}$."

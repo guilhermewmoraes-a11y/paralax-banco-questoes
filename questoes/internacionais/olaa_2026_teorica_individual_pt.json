@@ -16,7 +16,7 @@
         "Lembre-se que a magnitude aparente m é uma medida logarítmica do fluxo estelar.",
         "O gráfico semilogarítmico deve ter o eixo horizontal em escala linear para distância d."
       ],
-      "resolucao": "Solução:\n\n(a) A partir da definição de magnitude absoluta a uma distância DX,\n\nm = $5 \\log_{10} \\left(\\frac{d}{DX}\\right)$ + M\n\n(b) Representação dos dados:\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2026_ind_q01_fig1.png)\n\n(c)\n\n• Utilizando o gráfico, os estudantes obtêm um valor de d ≈30,0 pc para uma estrela de magnitude m = 6,00. Valores no intervalo [28,0 : 32,0] pc são aceitos.\n\n• Isolando DX da expressão do item (a):\n\n$\\log_{10} \\left(\\frac{d}{DX}\\right) = \\frac{m - M}{5}$\n\n= $\\frac{6,00 - 4,50}{5}$\n\n= 0,30\n\n$DX = d \\times 10^{0.30} ≈ 30,0 \\text{ pc}$\n\nValores no intervalo [14,0 : 16,0] pc são aceitos.",
+      "resolucao": "Solução:\n\n(a) A partir da definição de magnitude absoluta a uma distância DX,\n\nm = $5 \\log_{10} \\left(\\frac{d}{DX}\\right)$ + M\n\n(b) Representação dos dados:\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2026_ind_q01_fig1.png)\n\n(c)\n\n• Utilizando o gráfico, os estudantes obtêm um valor de d ≈30,0 pc para uma estrela de magnitude m = 6,00. Valores no intervalo [28,0 : 32,0] pc são aceitos.\n\n• Isolando DX da expressão do item (a):\n\n$\\log_{10} \\left(\\frac{d}{DX}\\right) = \\frac{m - M}{5}$\n\n= $\\frac{6,00 - 4,50}{5}$\n\n= 0,30\n\n$DX = d \\times 10^{0.30} ≈ 30,0 \\text{ pc}$\n\nValores no intervalo [14,0 : 16,0] pc são aceitos.",
       "ferramentas": [
         "Relação entre magnitudes e fluxos",
         "Gráficos semilogarítimicos"
@@ -151,9 +151,9 @@
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2026,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -195,7 +195,7 @@
           "peso": 18
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
     }
   ]
 }

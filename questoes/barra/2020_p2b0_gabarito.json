@@ -6,12 +6,12 @@
       "fonte": "Barra Teórica",
       "ano": 2020,
       "macroArea": "Carta Celeste & Observação",
-      "moduloId": "m1",
+      "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "A duração da prova é de 4 (quatro) horas;\n\nEssa prova vale 10 pontos e tem peso 4 para a média final;\n\nA prova é individual e sem consultas;\n\nO uso de calculadoras é permitido, desde que não sejam programáveis/gráficas;\n\nNão é permitido o uso de celulares ou similares, nem calculadoras de celulares;\n\nUma tabela de constantes com informações relevantes para a Prova Teórica está disponibilizada. Não a rabisque, pois ela poderá ser reutilizada;\n\nTodo o desenvolvimento, cálculos e respostas das questões devem ser feitos nas folhas de resposta. Se necessário, use o verso da folha de resposta para o cáculo;\n\nFolhas de rascunho serão disponibilizadas e devem ser entregues junto com a prova e as folhas de resposta;\n\nOs cálculos na solução de cada questão são obrigatórios! Eles podem ser feitos a lápis, mas a resposta final deverá ser a caneta. Escreva suas respostas nos locais apropriados para cada questão nas folhas de resposta. Às respostas ainda que corretas, mas sem o desenvolvimento, serão associadas à nota zero.\n\nAo final da prova devolva o caderno de questões, as folhas de resposta e as folhas de rascunho.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2020_2020p2b0_b01_q01_fig1.png)\n\nFolha de respostas - Prova Presencial Teórica P2 – GABARITO - Seletiva para as Olimpíadas Internacionais 2020\n\nEstrela    Declinação   Ascensão Reta\n\n Vir (Spica)     -11°12’      13h26m\n\n Vir (Zavijava)  +01°48’      11h51m\n\n Vir (Porrima)   -01°36’      12h42m\n\n Vir (Syrma)    -06°00’      14h16m",
+      "enunciado": "A duração da prova é de 4 (quatro) horas;\n\nEssa prova vale 10 pontos e tem peso 4 para a média final;\n\nA prova é individual e sem consultas;\n\nO uso de calculadoras é permitido, desde que não sejam programáveis/gráficas;\n\nNão é permitido o uso de celulares ou similares, nem calculadoras de celulares;\n\nUma tabela de constantes com informações relevantes para a Prova Teórica está disponibilizada. Não a rabisque, pois ela poderá ser reutilizada;\n\nTodo o desenvolvimento, cálculos e respostas das questões devem ser feitos nas folhas de resposta. Se necessário, use o verso da folha de resposta para o cáculo;\n\nFolhas de rascunho serão disponibilizadas e devem ser entregues junto com a prova e as folhas de resposta;\n\nOs cálculos na solução de cada questão são obrigatórios! Eles podem ser feitos a lápis, mas a resposta final deverá ser a caneta. Escreva suas respostas nos locais apropriados para cada questão nas folhas de resposta. Às respostas ainda que corretas, mas sem o desenvolvimento, serão associadas à nota zero.\n\nAo final da prova devolva o caderno de questões, as folhas de resposta e as folhas de rascunho.\n\n![](/questoes/imagens/astronomia/barra/barra_2020_2020p2b0_b01_q01_fig1.png)\n\nFolha de respostas - Prova Presencial Teórica P2 – GABARITO - Seletiva para as Olimpíadas Internacionais 2020\n\nEstrela    Declinação   Ascensão Reta\n\n Vir (Spica)     -11°12’      13h26m\n\n Vir (Zavijava)  +01°48’      11h51m\n\n Vir (Porrima)   -01°36’      12h42m\n\n Vir (Syrma)    -06°00’      14h16m",
       "dicas": [
         "Lembre-se de que a ascensão reta é medida em horas, minutos e segundos (não em graus), enquanto a declinação é medida em graus, minutos e segundos.",
         "Para calcular distâncias angulares entre estrelas, use as coordenadas celestes e converta-as para unidades numéricas compatíveis."
@@ -55,9 +55,9 @@
       "disciplina": "Astronomia",
       "fonte": "Barra Teórica",
       "ano": 2020,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m3",
-      "capituloId": "m3-cap01",
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -101,7 +101,7 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
     }
   ]
 }

@@ -5,9 +5,9 @@
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m5-cap01",
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -58,47 +58,7 @@
           "peso": 20
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
-    },
-    {
-      "id": "OLAA-2022-GRUP-Q02",
-      "disciplina": "Astronomia",
-      "fonte": "OLAA",
-      "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "2. La estrella S2 se ha observado en su movimiento orbital desde 1992. Su periodo es similar al tiempo desde que los datos se han compilado y entonces permite los cálculos con gran precisión.\n\nLa velocidad orbital $v$ a cualquier posición $r$, en una órbita elíptica es:\n\n$$v = \\sqrt{\\frac{G M}{r^2} - \\frac{G M e^2}{(1-e^2}^2}$$ (Ecuación 1)\n\ndonde la posición de la estrella a uno de los focos de la elipse está dada por:\n\n$$r = \\frac{a(1-e^2)}{(1 + e\\cos\\theta)}$$ (Ecuación 2)\n\nde donde $e$ es la excentricidad y el ángulo $\\theta$ se mide desde el pericentro.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2022_grup_q02_fig1.png)\n\nALTERNATIVAS:\n\nA) La velocidad máxima fue medida como 7650 km/s. Utilice las ecuaciones 1 y 2 para el valor máximo de la velocidad y obtenga una relación que conecte la masa del objeto central con la distancia al centro galáctico.\n\nB) Combine las ecuaciones que obtuvo en los incisos 1g) y 2a) para calcular la masa $M_c$ del objeto central y la distancia $d_o$ al centro galáctico (será más sencillo si Usted utiliza ambas ecuaciones en las formas en que las cantidades aparezcan como logaritmos).\n\nC) El objeto en el centro de la galaxia debería quedar en la órbita de la estrella más cercana a él. agujero? (2 puntos)\n\ni) Si tuviera que observar este agujero negro con un radiotelescopio que opera a una longitud de onda de 1.5 mm, ¿cuál sería el diámetro del telescopio que podría resolverlo? ¿con qué se compara?\n\n**Nota:** As alternativas foram detectadas no PDF com as letras A..J (ex: A até J).",
-      "dicas": [
-        "Use as equações do movimento orbital para encontrar a velocidade máxima.",
-        "Relacione a massa central com a distância ao centro galáctico usando os resultados da velocidade."
-      ],
-      "resolucao": "Para resolver esta questão, precisamos analisar o movimento orbital da estrela S2 em torno do buraco negro supermassivo no centro da galaxia.\n\n**Passo 1: Encontrando a velocidade máxima**\n\nA velocidade orbital $v$ é dada por:\n\n$$v = \\sqrt{\\frac{G M}{r^2} - \\frac{G M e^2}{(1-e^2}^2}$$ (Ecuación 1)\n\nPara encontrar a velocidade máxima, devemos determinar o valor máximo de $v$ em função da posição orbital. A velocidade é máxima quando a estrela está no pericentro ($\\theta = 0$), onde $r$ é mínimo.\n\nSubstituindo $\\theta = 0$ na equação (2):\n\n$$r_{min} = \\frac{a(1-e^2)}{(1 + e\\cdot 0)} = a(1 - e^2)$$\n\nOnde $a$ é o semieje mayor da órbita elíptica.\n\n**Passo 2: Expressão para velocidade máxima**\n\nSubstituindo $r_{min}$ na equação (1):\n\n$$v_{max} = \\sqrt{\\frac{G M}{[a(1 - e^2)]^2} - \\frac{G M e^2}{(1-e^2}^2}$$\n\nSimplificando:\n\n$$v_{max} = \\sqrt{\\frac{G M [1 - e^2]}{[a(1 - e^2)]^2}} = \\sqrt{\\frac{G M}{a(1 - e^2)}}$$\n\n**Passo 3: Relação entre massa central e distância ao centro galáctico**\n\nA partir da expressão acima, temos:\n\n$$M_c = \\frac{v_{max}^2 a (1 - e^2)}{G}$$\n\nOnde $a$ é o semieje mayor da órbita elíptica. A distância ao centro galáctico ($d_o$) pode ser relacionada com $a$ usando as propriedades do sistema orbital.\n\n**Passo 4: Análise das alternativas**\n\nA alternativa A pede para usar as equações 1 e 2 para encontrar a relação entre massa central e distância ao centro galáctico. Isso é feito através da expressão acima, onde $M_c$ está relacionado com $a$, $v_{max}$ e $e$.",
-      "ferramentas": [
-        "Análise de órbitas elípticas",
-        "Relações entre velocidade orbital e massa central"
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia"
     }
   ]
 }

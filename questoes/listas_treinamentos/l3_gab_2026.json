@@ -8,94 +8,81 @@
       "macroArea": "Astrofísica Estelar",
       "moduloId": "m5",
       "capituloId": "m5-cap01",
-      "subtopico": "Astrofísica Estelar",
+      "subtopico": "1. Modela Aí: Protoestrela",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_l3gab202_q01_fig1.png",
-          "legenda": "Figura 1 (Página 4)"
-        }
-      ],
-      "enunciado": "Figura 1: Diagrama HR, modificado a partir de (CHIOSI, Cesare; BERTELLI, Gianpaolo; BRESSAN, Alessandro)\n\nA protoestrela em formação está sob pressão hidrostática equilibrada por gravidade. Considere um modelo esférico homogêneo com densidade constante $\\rho$ e massa total $M$. A energia interna do sistema é dada pela expressão:\n\n$$E = \\frac{4\\pi}{3}(\\gamma - 1)P_s R^3 + \\left(\\frac{G M^2}{R} \\right)\\left(\\frac{3\\gamma - 4}{5}\\right),$$\n\nde onde $P_s$ é a pressão na superfície, $R$ o raio da protoestrela e $\\gamma$ um parâmetro adimensional relacionado à equação de estado do gás.\n\nResponda:\n\n1. Derive a expressão para a temperatura central $T_c$ em termos das variáveis dadas.\n\n2. Mostre que, durante a fase de contração Kelvin-Helmholtz, o raio da protoestrela varia conforme:\n\n$$R(t) = \\frac{R_0}{3}\\left[1 - \\frac{60\\pi(\\gamma-1)}{3\\gamma-4} \\frac{σT^4_s R^3_0}{G M^2 t}\\right]^{1/3},$$\n\nde onde $T_s$ é a temperatura efetiva na superfície, $σ$ o coeficiente de Stefan-Boltzmann e $t$ o tempo.",
+      "enunciado": "1. Modela Aí: Protoestrela\n\nConsidere uma protoestrela esférica e homogênea de massa M e raio R, inteiramente composta de\n\num gás ideal com coeficiente de Poisson γ e massa molecular média µ. Nosso objetivo é deduzir,\n\na partir de um modelo físico simplificado, a evolução temporal no diagrama HR desse corpo\n\nenquanto sua luminosidade é sustentada pelo mecanismo de Kelvin–Helmholtz. O processo pode\n\nser tratado como quasiestático, ou seja, a estrela se contrai lentamente de modo que, em cada\n\ninstante, ela esteja praticamente em equilíbrio hidrostático. Durante toda a questão você não\n\nprecisa se preocupar com casos que surgem de valores ou relações específica para as constantes.\n\n(a) Deduza as expressões para os perfis internos de P(r) e T(r) no corpo em função da pressão\n\nna superfície Ps, densidade ρ, raio R e constantes físicas relevantes.\n\nNo mecanismo de Kelvin–Helmholtz, a estrela em contração libera energia gravitacional que é\n\nconvertida em energia térmica e irradiada na forma de luminosidade. Esse processo de liberação\n\nde energia é responsável por sustentar temporariamente a luminosidade da protoestrela antes\n\ndo início da fusão nuclear. Para realizar os próximos itens, você pode usar o teorema de Virial\n\nmodificado, que correlaciona a energia autopotencial gravitacional Ωe a energia interna do gás U\n\ncomo\n\nΩ` 3pγ ´ 1qU “ 4πPsR3.\n\nb) Deduza a expressão para a energia autopotencial gravitacional do corpo em função de M, R\n\ne constantes físicas.\n\nc) Deduza a expressão para a energia total do gás E em função de M, R, Pc e constantes físicas\n\nrelevantes.\n\nPara estrelas de baixa massa, o envelope superficial é altamente convectivo, de modo que a temperatura efetiva da superfície muda muito pouco. Nesse regime, podemos assumir aproximadamente\n\nTs constante.\n\n(d) Determine a relação R(t) da estrela durante a contração Kelvin–Helmholtz, considerando\n\nque inicialmente a nuvem tem raio R0. Deixe sua resposta em função de R0, γ, Ts, M e\n\nconstantes físicas.\n\n(e) Calcule o tempo necessário ∆t para que a protoestrela comece o seu processo de ignição,\n\nou seja, que tenha temperatura o suficiente para iniciar o processo de fusão de hidrogênio\n\nem seu núcleo. Dados: R0 “ $4.5\\,R_\\odot$, M “ $M_\\odot$, γ “ 5\n\n3, µ “ 0.61mp, Tfusão do H = 107 K e\n\nTs = 4000 K.\n\nMesmo sob essa aproximação, a superfície do corpo ainda apresenta uma fina zona radiativa,\n\nresponsável por regular a emissão de energia para o espaço. A pressão na superfície pode ser\n\naproximada pela condição de Eddington:\n\nPs = 2g\n\n3κ,\n\nonde g é a gravidade superficial e κ a opacidade.\n\n(f) Mostre que a opacidade deve variar com a temperatura e a densidade de tal forma que\n\nexistam a1 e a2 tais que κ9ρa1T a2 e calcule os valores desses expoentes.\n\nEm protoestrelas mais massivas ou em fases posteriores da evolução, a temperatura superficial\n\npode variar significativamente e o envelope pode ser parcialmente radiativo. Nesse caso, a evolução\n\nde R(t) precisa levar em conta a variação da energia térmica interna, e a opacidade pode seguir\n\numa lei de potência do tipo\n\nκ “ κ0ρnT m\n\ns .\n\n(g) Derive uma relação para R em função de Ts, n, m e constantes, e determine a inclinação\n\nda trajetória da estrela no diagrama HR, a seguir está representado um diagrama HR para\n\nreferência.\n\nPágina 4\n\nFigura 1: Diagrama HR, modificado a partir de (CHIOSI, Cesare; BERTELLI, Gianpaolo; BRESSAN,\n\nAlessandro)",
       "dicas": [
-        "Lembre-se que $\\gamma$ é um parâmetro adimensional relacionado à equação de estado do gás.",
-        "A temperatura efetiva na superfície $T_s$ está relacionada ao raio e à pressão superficial por $P_s = \\frac{4\\pi \\mu M k_B}{3 R^3} T_s$."
+        "Revise os conceitos principais de Astrofísica Estelar.",
+        "Organize as variáveis e condições de contorno antes de integrar ou substituir."
       ],
-      "resolucao": "Resolvendo os itens:\n\n**Item 1:** A temperatura central da protoestrela considerando a contribuição da pressão superficial $P_s$ é dada por:\n\n$$T_c = T_s + \\frac{\\mu G M}{2 k_B R}.$$\n\n**Item 2:** Durante a fase de contração Kelvin-Helmholtz, o raio varia conforme a equação derivada da energia total $E$ e da luminosidade superficial:\n\n$$R(t) = \\frac{R_0}{3}\\left[1 - \\frac{60\\pi(\\gamma-1)}{3\\gamma-4} \\frac{σT^4_s R^3_0}{G M^2 t}\\right]^{1/3},$$\n\nde onde $R(t)$ é o raio no tempo $t$, $R_0$ é o raio inicial, $T_s$ a temperatura efetiva na superfície e $σ$ o coeficiente de Stefan-Boltzmann.",
+      "resolucao": "Solução:\n\n(a) Pelo enunciado, podemos assumir a densidade como homogênea, ρ = 3M/p4πR3q, e\n\ncomo o processo é quasiestático, podemos tomar que o corpo está sempre em equilíbrio\n\nhidrostático.\n\ndP\n\ndr “ ´GMrρ\n\nr2\n\n,\n\nMr = 4\n\n3πr3ρ ñ\n\ndP\n\ndr “ ´4πGρ2\n\n3\n\nr.\n\nResolvendo a equação, chegamos a:\n\nP(r) “ Ps ` 2πGρ2\n\n3\n\npR2 ´ r2q,\n\nonde Ps é a pressão na superfície. A temperatura segue a equação de estado do gás\n\nideal:\n\nT(r) “ µ\n\nkB\n\nP(r)\n\n$$\\rho = µ$$\n\nkBρ\n\nˆPs\n\nρ ` 2πGρ\n\n3\n\npR2 ´ r2q\n\n˙\n\n.\n\n(b) Seja uma casca esférica de massa dm e raio r, com uma massa Mr contida dentro dela.\n\nA energia potencial dessa casca é:\n\ndΩ“ ´GMr dm\n\nr\n\n.\n\nPara uma densidade homogênea ρ, temos:\n\ndΩ“ ´4πGr2ρ2\n\n3\n\ndV.\n\nO volume da casca é:\n\n$$dV = 4\\pi r2dr.$$\n\nPágina 5\n\nSubstituindo, obtemos:\n\ndΩ“ ´16π2Gρ2\n\n3\n\nr4dr ñ dΩ“ ´3GM 2\n\nR6\n\nr4dr.\n\nIntegrando do centro até a superfície:\n\nΩ“ ´3\n\n5\n\nGM 2\n\nR\n\n.\n\n(c) Usando o teorema de Virial modificado:\n\nE “ U ` Ω“ 4πPsR3 ´ Ω\n\n3pγ ´ 1q\n\n` Ω.\n\nSubstituindo Ω“ ´ 3\n\n5GM 2/R, temos:\n\nE “ ´ 3γ ´ 4\n\n5pγ ´ 1q\n\nGM 2\n\nR\n\n`\n\n4π\n\n3pγ ´ 1qPsR3.\n\n(d) O termo 4πPsR3 na energia total E corresponde basicamente à contribuição da superfície, que está relacionada à temperatura efetiva Ts. De fato, avaliando a equação na\n\nsuperfície r “ R, temos:\n\nTs “ µ\n\nkB\n\nPs\n\n$$\\rho = 4\\pi µ$$\n\n3MkB\n\nPsR3.\n\nPortanto, a energia total pode ser reescrita como:\n\nE “ ´ 3γ ´ 4\n\n5pγ ´ 1q\n\nGM 2\n\nR\n\n`\n\nkBM\n\nµpγ ´ 1qTs.\n\nAssumindo Ts constante, a variação temporal da energia é apenas gravitacional:\n\nL “ ´dE\n\ndt “ ´ 3γ ´ 4\n\n5pγ ´ 1q\n\nGM 2\n\nR2\n\ndR\n\ndt .\n\nIgualando à luminosidade superficial radiada,\n\n$$L = 4\\pi R2\\sigma T 4$$\n\ns ,\n\ne realizando manipulações puramente algébricas, temos a seguinte equação:\n\ndR\n\ndt “ ´20πpγ ´ 1q\n\n3γ ´ 4\n\nσT 4\n\ns\n\nGM 2 R4.\n\nIntegrando esta equação, obtemos R(t) durante a fase de contração Kelvin–Helmholtz:\n\nR(t) “\n\nR0\n\n3\n\nc´\n\n1 ` 60πpγ´1q\n\n3γ´4\n\nσT 4\n\ns R3\n\n0\n\nGM 2 t\n\n¯.\n\n(e) A temperatura central da protoestrela, considerando a contribuição da pressão superficial Ps, é:\n\nTc “ Ts ` µGM\n\n2kBR.\n\nPágina 6\n\nA ignição ocorre quando Tc “ Tfus, ou seja:\n\nTfus “ Ts `\n\nµGM\n\n2kBRfus\n\nñ\n\nRfus “\n\nµGM\n\n2kBpTfus ´ Tsq.\n\nInvertendo a equação para obter o tempo de contração até Rfus:\n\ntign “\n\n´\n\n2kBR0pTfus´Tsq\n\nµGM\n\n¯3\n\n´ 1\n\n60πpγ´1q\n\n3γ´4\n\nσT 4\n\ns R3\n\n0\n\nGM 2\n\n“ 5.3 ˆ 107 anos.\n\n(f) A pressão na superfície segue a condição de Eddington:\n\nPs = 2g\n\n3κ,\n\ng “ GM\n\nR2\n\nñ\n\nPs = 2GM\n\n3R2\n\n1\n\nκ.\n\nSubstituindo R em função da densidade homogênea ρ, obtemos:\n\nPs = 2GM\n\n3\n\n1\n\nκ\n\nˆ4πρ\n\n3M\n\n˙2/3\n\n.\n\nDo perfil de temperatura, a pressão também é:\n\nPs “ kB\n\nµ ρTs.\n\nIgualando as duas expressões de Ps e isolando κ:\n\nκ “ 2GMµ\n\n3kB\n\nˆ 4π\n\n3M\n\n˙2/3\n\nρ´1/3T ´1\n\ns\n\n.\n\nOu seja, explicitamente:\n\nκ9ρ´1/3T ´1 ñ a1 “ ´1\n\n3,\n\na2 “ ´1.\n\n(g) Começamos substituindo a lei de potência da opacidade na pressão de superfície de\n\nEddington e substituindo a densidade homogênea ρ:\n\nPs = 2GM\n\n3κ0\n\nˆ 4π\n\n3M\n\n˙n\n\nR3n´2T ´m\n\ns\n\n.\n\nPor outro lado, usando a equação de estado do gás ideal na superfície:\n\nPs = 3MkB\n\n4πµ\n\n1\n\nR3 Ts.\n\nIgualando as duas expressões de Ps e isolando R:\n\nRs “\n\n«\n\n3kBκ0\n\n2GMµ\n\nˆ4M\n\n4π\n\n˙1`nff\n\n1\n\n3n`1\n\nT\n\nm`1\n\n3n´1\n\ns\n\n.\n\nColocando na equação de luminosidade L = 4πR2σT 4\n\ns :\n\n$$L = 4\\pi \\sigma$$\n\n«\n\n3kBκ0\n\n2GMµ\n\nˆ4M\n\n4π\n\n˙1`nff\n\n2\n\n3n`1\n\nT\n\n4` 2m`2\n\n3n`1\n\ns\n\n.\n\nPortanto, a inclinação da trajetória da protoestrela no diagrama HR será:\n\n´ d log L\n\nd log Ts\n\n“ ´12n ` 2m ` 6\n\n3n ` 1\n\n.\n\nPágina 7\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_l3gab202_q01_sol_fig1.png)",
       "ferramentas": [
-        "Equação de estado do gás ideal",
-        "Teorema de Virial modificado"
+        "Astrofísica Estelar"
       ],
       "criteriosPontuacao": [
         {
           "id": "c1",
-          "etapa": "Etapa 1",
-          "peso": 25
-        },
-        {
-          "id": "c2",
-          "etapa": "Etapa 2",
+          "etapa": "Identificação correta do modelo físico e equações",
           "peso": 30
         },
         {
-          "id": "c3",
-          "etapa": "Etapa 3",
-          "peso": 25
+          "id": "c2",
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
         },
         {
-          "id": "c4",
-          "etapa": "Etapa 4",
-          "peso": 20
+          "id": "c3",
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_l3gab202_q01_en_fig1.png",
+          "legenda": ""
+        }
+      ]
     },
     {
       "id": "LTREIN-2026-L3GAB202-Q02",
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2026,
-      "macroArea": "Mecânica Celeste",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Mecânica Celeste",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "2. Equação de Lane-Emden e Estrelas de Nêutrons",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "Estrelas são sistemas autogravitantes em equilíbrio hidrostático, nos quais a tendência de colapso gravitacional é equilibrada por gradientes de pressão interna. Esse equilíbrio pode ser descrito, no regime clássico (newtoniano), por duas equações fundamentais: a equação de equilíbrio hidrostático e a equação de conservação de massa.\n\nExplicitamente, essas equações são dadas por:\n\n$$dP/dr = -Gm(r)\\rho (r)/r^2,$$\n\n$$m(r) = 4\\pi r^2\\rho (r),$$\n\nonde:\n\nP(r) representa a pressão local a uma distância r do centro da estrela;\n\nρ(r) é a densidade de massa;\n\nm(r) é a massa contida dentro de uma esfera de raio r.\n\nEssas equações, por si só, não formam um sistema fechado. Para resolvê-las, é necessário especificar uma equação de estado, que relacione pressão e densidade. Um dos modelos utilizados em astrofísica é o modelo politrópico, no qual se assume:\n\n$$P = K\\rho ^{1+1/n},$$\n\nonde K é uma constante (dependente da física do sistema) e n é o chamado índice politrópico, que caracteriza o tipo de matéria estelar.\n\nParte I: Equação de Lane-Emden\n\nPara simplificar o problema, podemos introduzir algumas variáveis adimensionais. Defina:\n\n$$\\rho (r) = \\rho c\\theta (\\xi )^n,$$\n\n$$r = \\alpha \\xi,$$\n\nonde:\n\n• ρc = ρp0q é a densidade central da estrela;\n\n• θ(ξ) é uma função adimensional que descreve o perfil de densidade;\n\n• ξ é a coordenada radial adimensional;\n\n• α é um fator de escala definido por:\n\n$$\\alpha = d/(n+1)K\\rho ^{n-1}_c / (4\\pi G)$$\n\nEssas transformações permitem reduzir o sistema original a uma única equação diferencial adimensional.\n\n(a) Mostre, a partir das equações de equilíbrio hidrostático e conservação de massa, juntamente com a equação de estado politrópica e as variáveis adimensionais acima, que a função θ(ξ) satisfaz a equação de Lane-Emden:\n\n$$1/\\xi ^2 * d/d\\xi (\\xi ^2 d\\theta /d\\xi ) = -\\theta ^n$$",
+      "enunciado": "2. Equação de Lane-Emden e Estrelas de Nêutrons\n\nEstrelas são sistemas autogravitantes em equilíbrio hidrostático, nos quais a tendência de colapso\n\ngravitacional é equilibrada por gradientes de pressão interna. Esse equilíbrio pode ser descrito, no\n\nregime clássico (newtoniano), por duas equações fundamentais: a equação de equilíbrio hidrostático e a equação de conservação de massa.\n\nExplicitamente, essas equações são dadas por:\n\ndP\n\ndr “ ´Gm(r)ρ(r)\n\nr2\n\n,\n\ndm\n\n$$dr = 4\\pi r2\\rho (r),$$\n\nonde:\n\n• P(r) representa a pressão local a uma distância r do centro da estrela;\n\n• ρ(r) é a densidade de massa;\n\n• m(r) é a massa contida dentro de uma esfera de raio r;\n\nEssas equações, por si só, não formam um sistema fechado. Para resolvê-las, é necessário especificar uma equação de estado, que relacione pressão e densidade. Um dos modelos utilizados em\n\nastrofísica é o modelo politrópico, no qual se assume:\n\nP “ Kρ1`1/n,\n\nonde K é uma constante (dependente da física do sistema) e n é o chamado índice politrópico,\n\nque caracteriza o tipo de matéria estelar.\n\nEsse modelo permite descrever, de forma aproximada, diferentes regimes físicos (desde gases ideais\n\naté matéria degenerada em estrelas compactas).\n\nParte I: Equação de Lane-Emden\n\nPara simplificar o problema, podemos introduzir algumas variáveis adimensionais. Defina:\n\nρ(r) “ ρcθpξqn,\n\nr “ αξ,\n\nonde:\n\n• ρc “ ρp0q é a densidade central da estrela;\n\n• θpξq é uma função adimensional que descreve o perfil de densidade;\n\n• ξ é a coordenada radial adimensional;\n\n• α é um fator de escala definido por:\n\n$$\\alpha = d$$\n\npn ` 1qKρ1/n´1\n\nc\n\n4πG\n\nEssas transformações permitem reduzir o sistema original a uma única equação diferencial adimensional.\n\n(a) Mostre, a partir das equações de equilíbrio hidrostático e conservação de massa, juntamente\n\ncom a equação de estado politrópica e as variáveis adimensionais acima, que a função θpξq\n\nsatisfaz a equação de Lane-Emden:\n\n1\n\nξ2\n\nd\n\ndξ\n\nˆ\n\nξ2 dθ\n\ndξ\n\n˙\n\n“ ´θn\n\nPágina 8\n\n(b) Analise o comportamento físico da solução próxima ao centro da estrela.\n\nQuais são as\n\ncondições de contorno apropriadas para θpξq em ξ “ 0? Justifique sua resposta com base em\n\nregularidade física e simetria esférica.\n\nAlém disso, explique como se define a superfície da estrela em termos da função θpξq. Qual\n\né o significado físico do primeiro zero de θ?\n\n(c) Utilizando as definições introduzidas, mostre que a massa total M e o raio R da estrela\n\npodem ser escritos como:\n\n$$M = 4\\pi \\alpha 3\\rho c$$\n\n`\n\n´ξ2\n\n1θ1pξ1q\n\n˘\n\n,\n\nR “ αξ1,\n\nonde ξ1 é o primeiro zero de θpξq.\n\nInterprete fisicamente o fator ´ξ2\n\n1θ1pξ1q.\n\n(d) A partir das expressões obtidas, elimine ρc e deduza a seguinte relação:\n\nM9Rp3´nq/p1´nq,\n\npn ‰ 1q\n\nParte II: Aplicação a uma estrela de nêutrons\n\nEstrelas de nêutrons são objetos extremamente compactos formados após o colapso gravitacional\n\nde estrelas massivas. Uma aproximação simplificada consiste em modelá-las como um sistema\n\npolitrópico com índice n = 1, isto é:\n\nP “ Kρ2\n\nPara esse caso especial, a equação de Lane-Emden possui solução analítica:\n\nθpξq “ sin ξ\n\nξ\n\n,\n\ncom:\n\nξ1 “ π,\n\n´ξ2\n\n1θ1pξ1q “ π\n\nObservações astrofísicas indicam que estrelas de nêutrons típicas possuem massa da ordem de\n\n$1,4\\,M_\\odot$ e raio da ordem de 10 km.\n\n(e) Utilizando os resultados da Parte I, obtenha uma expressão explícita para a constante K em\n\ntermos da massa total M e do raio R da estrela.\n\n(f) Calcule numericamente o valor de K para:\n\nM “ $1,4\\,M_\\odot$,\n\nR = 10 km\n\n(g) A partir dos resultados obtidos, estime a densidade central ρc da estrela.\n\nEm seguida,\n\ndetermine a pressão central Pc.\n\nAdemais, compare a densidade encontrada com a densidade nuclear típica:\n\nρnuc „ 1017 a 1018 kg/m3\n\n.\n\nPágina 9\n\nParte III: Correções relativísticas\n\nPara estrelas extremamente compactas, como estrelas de nêutrons, a descrição newtoniana não se\n\nmostra suficientemente adequada. Nesse regime, deve-se utilizar a relatividade geral. A equação de\n\nequilíbrio hidrostático é então substituída pela equação de Tolman–Oppenheimer–Volkoff (TOV):\n\ndP\n\ndr “ ´Gm(r)ρ\n\nr2\n\nˆ\n\n1 ` P\n\nρc2\n\n˙ ˆ\n\n1 ` 4πr3P\n\nmprqc2\n\n˙ ˆ\n\n1 ´ 2Gmprq\n\nc2r\n\n˙´1\n\nEssa equação pode ser vista como sendo a versão newtoniana multiplicada por três fatores corretivos associados a efeitos relativísticos no sistema.\n\n(h) Discuta o papel físico de cada um dos fatores corretivos:\n\n• O termo 1` P\n\nρc2 : interprete o papel relativístico da pressão no desequilíbrio hidrostático.\n\n• O termo 1 ` 4πr3P\n\nmprqc2 : discuta sua relação com a energia interna do fluido.\n\n• O fator\n\n`\n\n1 ´ 2Gm\n\nc2r\n\n˘´1: relacione com a curvatura do espaço-tempo e com o raio de\n\nSchwarzschild.",
       "dicas": [
-        "Use variáveis adimensionais para simplificar o problema, como ρ(r) = ρ_c θ(ξ)^n e r = αξ",
-        "Lembre-se de que a equação de Lane-Emden é uma equação diferencial adimensional que descreve o perfil de densidade em estrelas"
+        "Revise os conceitos principais de Astrofísica Estelar.",
+        "Organize as variáveis e condições de contorno antes de integrar ou substituir."
       ],
-      "resolucao": "Para resolver esta questão, precisamos derivar a equação de Lane-Emden a partir das equações fundamentais do equilíbrio hidrostático e conservação de massa.\n\n1. **Definição das variáveis adimensionais**:\n\n   - ρ(r) = ρ_c θ(ξ)^n\n\n   - r = αξ\n\n2. **Expressão para a densidade em função da coordenada radial**:\n\n   Substituindo r = αξ na equação de conservação de massa, obtemos:\n\n$$m(r) = 4\\pi r^2 \\rho (r) = 4\\pi (\\alpha \\xi )^2 \\rho _c \\theta (\\xi )^n$$\n\n3. **Derivada da massa com relação a ξ**:\n\n$$dm/d\\xi = d[4\\pi \\alpha ^2 \\xi ^2 \\rho _c \\theta ^n]/d\\xi = 8\\pi \\alpha ^2 \\rho _c \\xi \\theta ^n + 4\\pi \\alpha ^2 \\rho _c n \\xi ^2 \\theta ^{n-1} \\theta '$$\n\n4. **Equação de equilíbrio hidrostático**:\n\n$$dP/dr = -Gm(r)\\rho (r)/r^2$$\n\n   Substituindo P = Kρ^(1+1/n), obtemos:\n\n$$dK\\rho ^{1+1/n}/dr = -Gm\\rho /r^2$$\n\n5. **Substituição das variáveis adimensionais**:\n\n   - ρ(r) = ρ_c θ(ξ)^n\n\n   - r = αξ\n\n6. **Derivada da pressão com relação a ξ**:\n\n$$dP/d\\xi = dK\\rho ^{1+1/n}/d\\xi = K(n+1)\\rho ^n \\theta ' (\\xi )$$\n\n$$d/dr = 1/\\alpha * d/d\\xi$$\n\n7. **Substituindo na equação de equilíbrio hidrostático**:\n\n   -Gmρ/r^2 = -G(4πα^2 ρ_c ξ^2 θ^n) (ρ_c θ^n)/ (α^2 ξ^2)\n\n8. **Simplificando a equação**:\n\n$$K(n+1)\\rho ^{n+1} \\theta ' = -G(4\\pi \\alpha ^2 \\rho _c^2 \\xi ^2 \\theta ^{2n}) / \\alpha ^2 \\xi ^2$$\n\n9. **Expressão para α**:\n\n$$\\alpha = d/(n+1)K\\rho ^{n-1}_c / (4\\pi G)$$\n\n10. **Substituindo α na equação** e simplificando, obtemos a equação de Lane-Emden:\n\n$$1/\\xi ^2 * d/d\\xi (\\xi ^2 d\\theta /d\\xi ) = -\\theta ^n$$",
+      "resolucao": "Solução:\n\na) Substituindo ρ = ρcθpξqn na equação de estado politrópica, temos:\n\nP “ Kρ\n\n1` 1\n\nn\n\nc\n\nθn`1\n\nDerivando em relação a r,\n\ndP\n\ndr “ Kρ\n\n1` 1\n\nn\n\nc\n\npn ` 1qθn dθ\n\ndr\n\nComo r “ αξ, temos:\n\ndθ\n\ndr = 1\n\nα\n\ndθ\n\ndξ\n\nAssim,\n\ndP\n\ndr “ Kpn ` 1qρ\n\n1` 1\n\nn\n\nc\n\nα\n\nθn dθ\n\ndξ\n\nAgora, substituímos na equação de equilíbrio hidrostático:\n\nKpn ` 1qρ\n\n1` 1\n\nn\n\nc\n\nα\n\nθn dθ\n\ndξ “ ´Gm(r)ρcθn\n\npαξq2\n\nCancelando θn:\n\nKpn ` 1qρ\n\n1\n\nn\n\nc\n\nα\n\ndθ\n\ndξ “ ´Gm(r)\n\nα2ξ2\n\nAgora derivamos novamente em relação a ξ e utilizamos a equação da massa:\n\nPágina 10\n\ndm\n\n$$dr = 4\\pi r2\\rho$$\n\nñ\n\ndm\n\ndξ “ 4πα3ξ2ρcθn\n\nDerivando a equação anterior e substituindo dm/dξ, obtemos:\n\n1\n\nξ2\n\nd\n\ndξ\n\nˆ\n\nξ2 dθ\n\ndξ\n\n˙\n\n“ ´ 4πGρcα2\n\nKpn ` 1qρ\n\n1\n\nn\n\nc\n\nθn\n\nFinalmente, usando a definição de α, o fator multiplicativo reduz-se a 1, resultando em:\n\n1\n\nξ2\n\nd\n\ndξ\n\nˆ\n\nξ2 dθ\n\ndξ\n\n˙\n\n“ ´θn\n\nb) Próximo ao centro da estrela (ξ Ñ 0), a solução deve ser fisicamente regular.\n\nEm\n\nparticular:\n\n• A densidade deve permanecer finita: ρp0q “ ρc;\n\n• Não pode haver direção privilegiada (simetria esférica);\n\n• Todas as grandezas físicas devem ser suaves (deriváveis).\n\nComo ρ(r) “ ρcθpξqn, segue que:\n\nθp0q “ 1\n\nAlém disso, pela simetria esférica, o gradiente de qualquer grandeza escalar no centro\n\ndeve ser nulo, caso contrário haveria uma direção preferencial. Logo:\n\ndθ\n\ndξ\n\nˇˇˇˇ\n\nξ“0\n\n“ 0\n\nPortanto, as condições de contorno apropriadas são:\n\nθp0q “ 1,\n\nθ1p0q “ 0\n\nSuperfície da estrela:\n\nA superfície da estrela é definida como a posição onde a densidade se anula. Como:\n\nρ(r) “ ρcθpξqn,\n\nisso ocorre quando:\n\nθpξ1q “ 0\n\nO valor ξ1 corresponde ao primeiro zero da função θpξq.\n\nInterpretação física:\n\n• Para ξ ă ξ1, temos θ ą 0 e, portanto, ρ ą 0, caracterizando o interior da estrela;\n\n• Em ξ “ ξ1, a densidade se anula, definindo o limite físico do objeto;\n\nPágina 11\n\n• Para ξ ą ξ1, a solução matemática pode continuar, mas não possui significado\n\nfísico no contexto estelar.\n\nAssim, o primeiro zero de θ determina o raio da estrela via:\n\nR “ αξ1\n\nc) A massa total da estrela é obtida integrando a equação de conservação de massa:\n\ndm\n\n$$dr = 4\\pi r2\\rho (r)$$\n\nSubstituindo as variáveis adimensionais:\n\nr “ αξ,\n\n$$\\rho = \\rho c\\theta n,$$\n\ntemos:\n\ndm\n\n$$d\\xi = 4\\pi p\\alpha \\xi q2\\rho c\\theta n\\alpha = 4\\pi \\alpha 3\\rho c\\xi 2\\theta n$$\n\nIntegrando do centro (ξ “ 0) até a superfície (ξ “ ξ1):\n\n$$M = 4\\pi \\alpha 3\\rho c$$\n\nż ξ1\n\n0\n\nξ2θn dξ\n\nPara simplificar a integral, utilizamos a equação de Lane-Emden:\n\n1\n\nξ2\n\nd\n\ndξ\n\nˆ\n\nξ2 dθ\n\ndξ\n\n˙\n\n“ ´θn\n\nMultiplicando ambos os lados por ξ2:\n\nd\n\ndξ\n\nˆ\n\nξ2 dθ\n\ndξ\n\n˙\n\n“ ´ξ2θn\n\nLogo:\n\nξ2θn “ ´ d\n\ndξ\n\nˆ\n\nξ2 dθ\n\ndξ\n\n˙\n\nSubstituindo na expressão da massa:\n\nM “ ´4πα3ρc\n\nż ξ1\n\n0\n\nd\n\ndξ\n\nˆ\n\nξ2 dθ\n\ndξ\n\n˙\n\ndξ\n\nA integral se resolve diretamente:\n\nM “ ´4πα3ρc\n\n„\n\nξ2 dθ\n\ndξ\n\nȷξ1\n\n0\n\nNo centro (ξ “ 0), temos ξ2 “ 0, então o termo inferior se anula. Assim:\n\nPágina 12\n\n$$M = 4\\pi \\alpha 3\\rho c$$\n\n`\n\n´ξ2\n\n1θ1pξ1q\n\n˘\n\nPortanto:\n\n$$M = 4\\pi \\alpha 3\\rho c$$\n\n`\n\n´ξ2\n\n1θ1pξ1q\n\n˘\n\ne, pela definição de coordenada radial:\n\nR “ αξ1\n\nInterpretação física de ´ξ2\n\n1θ1pξ1q:\n\n• Esse fator depende apenas da solução adimensional da equação de Lane-Emden,\n\nou seja, apenas do índice politrópico n;\n\n• Ele codifica como a densidade decai até a superfície da estrela;\n\n• Valores maiores indicam uma queda mais acentuada da densidade próxima à borda;\n\n• Assim, esse termo funciona como um fator estrutural que determina como a massa\n\nestá distribuída no interior da estrela.\n\nd) Das expressões obtidas no item anterior:\n\n$$M = 4\\pi \\alpha 3\\rho c$$\n\n`\n\n´ξ2\n\n1θ1pξ1q\n\n˘\n\n,\n\nR “ αξ1,\n\ne da definição de α:\n\n$$\\alpha = ˆpn ` 1qK$$\n\n4πG\n\n˙1/2\n\nρ\n\n1\n\n2p 1\n\nn ´1q\n\nc\n\nPrimeiramente, escrevemos R em função de ρc:\n\nR “ αξ1 ñ R9ρ\n\n1\n\n2p 1\n\nn ´1q\n\nc\n\nLogo:\n\nρc9R\n\n2n\n\n1´n\n\nAgora substituímos na expressão da massa:\n\nM9α3ρc\n\nComo:\n\nα39ρ\n\n3\n\n2p 1\n\nn ´1q\n\nc\n\n,\n\ntemos:\n\nM9ρ\n\n3\n\n2p 1\n\nn ´1q\n\nc\n\n¨ ρc “ ρ\n\n3\n\n2n ´ 3\n\n2 `1\n\nc\n\n“ ρ\n\n3\n\n2n ´ 1\n\n2\n\nc\n\nPágina 13\n\nSubstituindo a dependência de ρc em função de R:\n\nM9\n\n´\n\nR\n\n2n\n\n1´n\n\n¯ 3\n\n2n ´ 1\n\n2\n\nSimplificando o expoente:\n\nˆ 2n\n\n1 ´ n\n\n˙ ˆ 3\n\n2n ´ 1\n\n2\n\n˙\n\n“ 3 ´ n\n\n1 ´ n\n\nPortanto:\n\nM9R\n\n3´n\n\n1´n ,\n\npn ‰ 1q\n\ne) Para o caso n = 1, temos a solução analítica da equação de Lane-Emden:\n\nθpξq “ sin ξ\n\nξ\n\n,\n\nξ1 “ π,\n\n´ ξ2\n\n1θ1pξ1q “ π\n\nDo item (c), a massa total é:\n\n$$M = 4\\pi \\alpha 3\\rho c$$\n\n`\n\n´ξ2\n\n1θ1pξ1q\n\n˘\n\n“ 4πα3ρcπ “ 4π2α3ρc\n\nAlém disso, o raio é:\n\n$$R “ \\alpha \\xi 1 “ \\alpha \\pi ñ \\alpha = R$$\n\nπ\n\nSubstituindo na expressão da massa:\n\n$$M = 4\\pi 2$$\n\nˆR\n\nπ\n\n˙3\n\nρc “ 4R3\n\nπ ρc\n\nLogo, podemos isolar a densidade central:\n\nρc “ Mπ\n\n4R3\n\nAgora usamos a definição de α para n = 1:\n\n$$\\alpha = ˆ 2K$$\n\n4πG\n\n˙1/2\n\n“\n\nˆ K\n\n2πG\n\n˙1/2\n\nSubstituindo α = R/π:\n\nR\n\nπ “\n\nˆ K\n\n2πG\n\n˙1/2\n\nElevando ao quadrado:\n\nR2\n\nπ2 “\n\nK\n\n2πG\n\nPágina 14\n\nFinalmente, isolando K:\n\nK = 2GR2\n\nπ\n\nCom isso, podemos ver que a constante politrópica K depende apenas do raio da estrela\n\n(e não da massa), refletindo o fato de que, para n = 1, o raio é independente da densidade\n\ncentral.\n\nf) Do item anterior, temos:\n\nK = 2GR2\n\nπ\n\nSubstituímos os valores numéricos:\n\nM “ $1,4\\,M_\\odot$ “ 1,4 ˆ 1,99 ˆ 1030 kg,\n\nR = 10 km = 104 m,\n\nCalculando:\n\nK = 2 ¨ p6,67 ˆ 10´11q ¨ p104q2\n\nπ\n\nK = 2 ¨ 6,67 ˆ 10´11 ¨ 108\n\nπ\n\n“ 1,334 ˆ 10´2\n\nπ\n\nK « 1,334 ˆ 10´2\n\n3,1416\n\n« 4,25 ˆ 10´3\n\nPortanto:\n\nK « 4,25 ˆ 10´3 m5 kg´1 s´2\n\ng) Do item (e), obtivemos a relação entre massa, raio e densidade central:\n\nρc “ πM\n\n4R3\n\nSubstituindo os valores numéricos:\n\nM = 1,4 ˆ 1,99 ˆ 1030 kg « 2,79 ˆ 1030 kg,\n\nR = 104 m\n\nCalculando:\n\nρc “ p2,79 ˆ 1030qπ\n\n4 ˆ p104q3\n\n“ 2,79π ˆ 1030\n\n4 ˆ 1012\n\n“ 2,79π\n\n4\n\nˆ 1018\n\nρc « 8,76\n\n4\n\nˆ 1018 « 2,19 ˆ 1018 kg/m3\n\nPortanto:\n\nPágina 15\n\nρc « 2,2 ˆ 1018 kg/m3\n\nAgora, a pressão central é dada pela equação de estado politrópica (n = 1):\n\nP “ Kρ2\n\nLogo:\n\nPc “ Kρ2\n\nc\n\nSubstituindo os valores:\n\nPc “ p4,25 ˆ 10´3q ¨ p2,19 ˆ 1018q2\n\nPc = 4,25 ˆ 10´3 ¨ 4,80 ˆ 1036 « 2,04 ˆ 1034 Pa\n\nPortanto:\n\nPc « 2,0 ˆ 1034 Pa\n\nA densidade nuclear típica é da ordem de:\n\nρnuc „ 1017 a 1018 kg/m3\n\nComparando:\n\n• A densidade central obtida é da ordem de 1018 kg/m3;\n\n• Portanto, é compatível com a densidade nuclear;\n\n• Isso confirma que o modelo é fisicamente consistente com a natureza extremamente\n\ncompacta das estrelas de nêutrons.\n\nh) Cada um dos fatores corretivos tem um significado físico importante:\n\n• Fator\n\n´\n\n1 `\n\nP\n\nρc2\n\n¯\n\n: Na relatividade geral, a pressão também contribui para a fonte\n\ndo campo gravitacional, uma vez que a densidade efetiva de energia inclui o termo\n\nρc2 `P (na métrica, a componente T00 do tensor energia-momento é ρc2 e as componentes espaciais envolvem a pressão). Esse fator mostra que a pressão atua como\n\numa “fonte adicional de gravidade”, aumentando o gradiente de pressão necessário\n\npara sustentar a estrela. Em outras palavras, quanto maior a pressão, mais forte\n\né o campo gravitacional gerado, o que tende a favorecer o colapso.\n\n• Fator\n\n´\n\n1 ` 4πr3P\n\nmprqc2\n\n¯\n\n: Esse termo está relacionado à energia interna do fluido. Ele\n\nsurge porque a massa total dentro de um raio r na relatividade geral não é simplesmente a integral da densidade de massa de repouso, mas também inclui a\n\ncontribuição da energia interna e da pressão. A quantidade 4πr3P/c2 representa\n\naproximadamente a contribuição da pressão para a massa gravitacional dentro da\n\nesfera de raio r. Esse fator realça ainda mais o efeito da pressão como fonte de\n\ngravidade.\n\nPágina 16\n\n• Fator\n\n´\n\n1 ´ 2Gmprq\n\nc2r\n\n¯´1\n\n: Esse é um fator puramente geométrico, proveniente da curvatura do espaço-tempo. A quantidade rsprq “ 2Gmprq\n\nc2\n\né o raio de Schwarzschild\n\nassociado à massa m(r). Quando r se aproxima desse valor, o denominador tende\n\na zero, indicando uma forte curvatura. Esse fator amplifica o gradiente de pressão,\n\nmostrando que em regiões mais compactas o equilíbrio hidrostático exige um gradiente ainda maior. Ele é responsável pela existência de um limite máximo de massa\n\npara estrelas de nêutrons (limite de TOV), pois quando a estrela se torna compacta o suficiente, nenhum gradiente de pressão consegue equilibrar a gravidade e\n\no colapso é inevitável.\n\nNa descrição newtoniana, esses efeitos estão ausentes, de modo que não há um limite\n\nsuperior para a massa de uma estrela sustentada pela pressão degenerada de nêutrons. A\n\ninclusão dos fatores relativísticos torna o gradiente de pressão mais íngreme, dificultando\n\no equilíbrio e levando à existência de uma massa máxima (tipicamente da ordem de\n\n2´$3\\,M_\\odot$) para estrelas de nêutrons. Esse é um dos resultados centrais da teoria de TOV\n\ne contrasta fortemente com o caso newtoniano, no qual uma estrela de nêutrons poderia\n\nter massa arbitrariamente grande para um dado raio.",
       "ferramentas": [
-        "Equações de equilíbrio hidrostático e conservação de massa",
-        "Modelo politrópico para pressão e densidade",
-        "Variáveis adimensionais para simplificação do problema"
+        "Astrofísica Estelar"
       ],
       "criteriosPontuacao": [
         {
           "id": "c1",
-          "etapa": "Definição das variáveis adimensionais e substituição nas equações",
-          "peso": 20
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
         },
         {
           "id": "c2",
-          "etapa": "Derivação da expressão para a densidade em função da coordenada radial",
-          "peso": 25
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
         },
         {
           "id": "c3",
-          "etapa": "Substituição na equação de estado politrópica",
-          "peso": 20
-        },
-        {
-          "id": "c4",
-          "etapa": "Simplificação e obtenção da equação de Lane-Emden",
-          "peso": 35
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
     },
     {
       "id": "LTREIN-2026-L3GAB202-Q03",
@@ -105,398 +92,66 @@
       "macroArea": "Astrofísica Estelar",
       "moduloId": "m5",
       "capituloId": "m5-cap01",
-      "subtopico": "Astrofísica Estelar",
+      "subtopico": "3. O Sol queima?",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "(b) Analise o comportamento físico da solução próxima ao centro da estrela. Quais são as condições de contorno apropriadas para $\\theta(\\xi)$ em $\\xi = 0$? Justifique sua resposta com base em regularidade física e simetria esférica.\n\nAlém disso, explique como se define a superfície da estrela em termos da função $\\theta(\\xi)$. Qual é o significado físico do primeiro zero de $\\theta$?\n\nc) Utilizando as definições introduzidas, mostre que a massa total $M$ e o raio $R$ da estrela podem ser escritos como:\n\n$$M = 4\\pi \\alpha^3 \\rho_c \\left( -\\frac{\\xi_1^2}{\\theta_1' (\\xi_1)} \\right), \\quad R = \\alpha \\xi_1,$$\n\nonde $\\xi_1$ é o primeiro zero de $\\theta(\\xi)$.\n\nInterprete fisicamente o fator $-\\frac{\\xi_1^2}{\\theta_1' (\\xi_1)}$.\n\nd) A partir das expressões obtidas, elimine $\\rho_c$ e deduza a seguinte relação:\n\n$$M \\propto R^{3 - n} / (1 - n), \\quad n \\neq 1$$\n\nParte II: Aplicação a uma estrela de nêutrons\n\nEstrelas de nêutrons são objetos extremamente compactos formados após o colapso gravitacional de estrelas massivas. Uma aproximação simplificada consiste em modelá-las como um sistema politrópico com índice $n = 1$, isto é:\n\n$$P = K \\rho^2$$\n\nPara esse caso especial, a equação de Lane-Emden possui solução analítica:\n\n$$\\theta(\\xi) = \\frac{\\sin \\xi}{\\xi},$$\n\ncom:\n\n$\\xi_1 = \\pi$, $-\\frac{\\xi_1^2}{\\theta_1' (\\xi_1)} = \\pi$\n\nObservações astrofísicas indicam que estrelas de nêutrons típicas possuem massa da ordem de $1,4 M_{\\odot}$ e raio da ordem de $10$ km.\n\ne) Utilizando os resultados da Parte I, obtenha uma expressão explícita para a constante $K$ em termos da massa total $M$ e do raio $R$ da estrela.\n\nf) Calcule numericamente o valor de $K$ para:\n\n$$M = 1,4 M_{\\odot}, \\quad R = 10 \\text{ km}$$\n\ng) A partir dos resultados obtidos, estime a densidade central $\\rho_c$ da estrela. Em seguida, determine a pressão central $P_c$. Ademais, compare a densidade encontrada com a densidade nuclear típica:\n\n$$\\rho_{\\text{nuc}} \\approx 10^{17} \\text{ a } 10^{18} \\text{ kg/m}^3$$\n\nParte III: Correções relativísticas\n\nPara estrelas extremamente compactas, como estrelas de nêutrons, a descrição newtoniana não se mostra suficientemente adequada. Nesse regime, deve-se utilizar a relatividade geral. A equação de equilíbrio hidrostático é então substituída pela equação de Tolman–Oppenheimer–Volkoff (TOV):\n\n$$\\frac{dP}{dr} = - \\frac{G m(r) \\rho}{r^2} \\left( 1 + \\frac{P}{\\rho c^2} \\right) \\left( 1 + \\frac{4 \\pi r^3 P}{m_{\\text{pr}} c^2} \\right) \\left( 1 - \\frac{2 G m(r)}{c^2 r} \\right)^{-1}$$\n\nEssa equação pode ser vista como sendo a versão newtoniana multiplicada por três fatores corretivos associados a efeitos relativísticos no sistema.\n\nh) Discuta o papel físico de cada um dos fatores corretivos:\n\n• O termo $1 + \\frac{P}{\\rho c^2}$: interprete o papel relativístico da pressão no desequilíbrio hidrostático.\n\n• O termo $1 + \\frac{4 \\pi r^3 P}{m_{\\text{pr}} c^2}$: discuta sua relação com a energia interna do fluido.\n\n• O fator $\\left( 1 - \\frac{2 G m(r)}{c^2 r} \\right)^{-1}$: relacione com a curvatura do espaço-tempo e com o raio de Schwarzschild.",
+      "enunciado": "3. O Sol queima?\n\nDiferentemente da crença popular, o Sol e as estrelas não são bolas de fogo que emitem energia por\n\ncombustão. Em vez disso, elas produzem sua energia a partir de reações entre núcleos atômicos,\n\nchamadas de fusão nuclear. Como essas reações produzem novos elementos, esse processo também\n\né conhecido como nucleossíntese estelar. Entre as reações de nucleossíntese estelar, as principais\n\ncadeias de reações são a cadeia próton-próton, ciclo CNO e reação triplo-alfa, representadas a\n\nseguir:\n\n• Cadeia próton-próton (Cadeia pp):\n\n4 1\n\n1H` ` 2 e´ Ñ 4\n\n2He2` ` 2 νe\n\n• Ciclo Carbono-Nitrogênio-Oxigênio (Ciclo CNO):\n\nC12 ` H1 Ñ N 13 ` γ\n\nN 13 Ñ C13 ` e´ ` ν\n\nC13 ` H1 Ñ N 14 ` γ\n\nN 14 ` H1 Ñ O15 ` γ\n\nO15 Ñ N 15 ` e` ` ν\n\nN 15 ` H1 Ñ C12 ` He4\n\n• Reação triplo-alfa:\n\n2 He4 Ñ Be8\n\nBe8 ` He4 Ñ C12 ` 2γ\n\na) Encontre as reações reduzidas para o ciclo CNO e a reação triplo-alfa.\n\nb) Determine a energia total por reação emitida em cada tipo de cadeia reacionária. Desconsidere a energia das partículas liberadas que já estão representadas. Dados: AH = 1.008 u;\n\nAHe = 4.003 u; AC = 12 u; Ap = 1 u.\n\nPágina 17\n\nc) Agora, indique qual reação possui maior razão energia produzida por mol de H entre a cadeia\n\npp e a combustão do H2 descrita pela equação química:\n\n2H2 ` O2 Ñ 2H2O ` 484 kJ\n\nEntre as reações nucleares estelares a predominante em determinada estrela pode ser prevista a\n\npartir de sua temperatura sendo a cadeia pp mais comum próximo a 4 ¨ 106K, o ciclo CNO em\n\ntemperaturas da ordem de 1,7¨107K e, por fim, a reação triplo-alpha necessitando de temperaturas\n\nainda maiores, próximas de 108K. Essa mudança ocorre porque o aumento da temperatura eleva\n\na velocidade das partículas na estrela, permitindo que núcleos com maior repulsão eletrostática\n\nconsigam se aproximar e reagir. Além disso, temperaturas mais altas aumentam a razão entre\n\níons e átomos neutros, fenômeno descrito pela equação de ionização de Saha, a qual será analisada\n\nno resto da questão.\n\nNo equilíbrio termodinâmico local entre dois estados A e B de uma partícula, o número de partículas nesses estados NA e NB é descrito pela equação de Boltzmann:\n\nNA\n\nNB\n\n“ gA\n\ngB\n\nexp ´pEA ´ EBq\n\nkT\n\nOnde Ei é a energia do estado i, gi é o peso estatístico do estado i, k é a constante de Boltzmann\n\ne T a temperatura do sistema. A partir dessa expressão, iremos derivar a equação de ionização\n\nde Saha. Considere o estado A como o átomo ionizado (estado `) e o estado B como o átomo\n\nneutro (estado 0).\n\nd) Encontre a diferença de energia entre os estados 0 e ` (E` ´ E0) em função da energia de\n\nionização χ, do momento p do elétron livre, da massa me do elétron e constantes. Considere\n\no caso semiclássico.\n\nAgora, iremos entender os pesos estatísticos de cada estado. Para o estado 0, seu peso estatístico\n\nserá simplesmente g0. No entanto, para seu estado ionizado, seu peso estatístico será a multiplicação entre o peso estatístico próprio do íon g` e o peso estatístico dos elétrons dge, onde o\n\ncaráter infinitesimal surge porque estamos considerando elétrons com momento específico p em\n\nvez de todos os possíveis valores. O peso estatístico dos elétrons equivale a todos os estados que\n\nelétrons podem assumir no espaço de fase considerando que seu momento p pode ser decomposto\n\nem px, py e pz e o princípio de exclusão de Pauli. A imagem a seguir mostra uma representação\n\nda existência de vários vetores com mesmo módulo (mesma energia), mas diferentes componentes.\n\nFigura 2: Imagem da decomposição de dois vetores momento com mesmo módulo, mas diferentes\n\ncomponentes\n\nPágina 18\n\nAlém de um mesmo valor de momento possuir diversos conjuntos de componentes, o espaço de fase\n\nquântico que estamos analisando corresponde a um espaço de seis dimensões, cujas coordenadas\n\nsão as posições (x, y, z) e os momentos (px, py, pz). Um fato muito importante desse espaço\n\né que ele não é contínuo, pois podemos dividi-lo em pequenos cubos de dimensões h, de acordo\n\ncom o princípio da incerteza de Heisenberg. A situação para os eixos px e x está representada na\n\nimagem a seguir:\n\nFigura 3: Imagem da representação do espaço de fase em uma dimensão dividido em pequenos compartimentos h\n\ne) Com o auxílio das imagens e seus conhecimentos, escreva uma expressão para o número total\n\nde estados disponíveis (células ocupados por elétrons vezes o número máximo de elétrons em\n\ncada célula) que elétrons com momento entre p e p ` dp podem possuir no espaço de fase em\n\nfunção de p, da densidade de elétrons no espaço ordinário (real) ne e constantes. Esse valor\n\né o peso estatístico dge dos elétrons.\n\nf) Com todas as informações encontradas até agora, encontre uma expressão para a razão entre\n\nas densidades de íons n` e a densidade de átomos neutros n0 em função de ne, g0, g`, a\n\nenergia de ionização χ, a temperatura do sistema T, a massa me do elétron e constantes.\n\nDica:\n\nş8\n\n0 x\n\n1\n\n2 e´xdx “\n\n?π\n\n2 .\n\nA expressão encontrada é a chamada equação de Saha. Essa expressão possui diversos usos em\n\nAstronomia, podendo ser utilizada para explicar a classificação espectral de estrelas, entender sua\n\ncomposição e estimar a idade do universo. A seguir, iremos utilizá-la em alguns contextos:\n\ng) Utilize a equação de Saha derivada anteriormente para encontrar uma expressão que relacione\n\no estado neutro com o estado ´ do átomo em função da densidade n´, o peso estatístico g´\n\ndo estado ´, n0, ne, g0, χion a energia de ligação do elétron no estado ´, T, me e constantes.\n\nh) Sabendo que a energia de ionização do hidrogênio é χ` “ 13.54 eV , a energia de ligação do\n\nelétron no H´ é 0.7 eV , a temperatura da fotosfera do Sol é T = 6000 K e o termo Pe “ nekT\n\né a pressão eletrônica que para a fotosfera do Sol tem valor Pe = 30 Pa , encontre as razões\n\nH`\n\nH\n\ne H´\n\nH\n\nentre as densidades do hidrogênio neutro e de suas formas ionizada e negativa na\n\nfotosfera solar. Dica: Para encontrar os pesos estatísticos dos estados do hidrogênio pense\n\nnas combinações de spin que os elétrons ligados ao átomo em cada estado podem ter. Dado:\n\nme = 9.1 ¨ 10´31 kg",
       "dicas": [
-        "Lembre-se que a equação de Lane-Emden é uma equação diferencial para sistemas politrópicos em estrelas",
-        "O primeiro zero da função $\\theta(\\xi)$ define o limite entre região interna e externa da estrela"
+        "Revise os conceitos principais de Astrofísica Estelar.",
+        "Organize as variáveis e condições de contorno antes de integrar ou substituir."
       ],
-      "resolucao": "Solução:\n\na) Substituindo $\\rho = \\rho_c \\theta(\\xi)^n$ na equação de estado politrópica, temos:\n\n$$P = K \\rho^{1 + 1/n}$$\n\nDerivando em relação a $r$,\n\n$$\\frac{dP}{dr} = K \\rho^{1 + 1/n} (n + 1) \\theta(\\xi)^n \\frac{d\\theta}{dr}$$\n\nComo $r = \\alpha \\xi$, temos:\n\n$$\\frac{d\\theta}{dr} = \\frac{1}{\\alpha} \\frac{d\\theta}{d\\xi}$$\n\nAssim,\n\n$$\\frac{dP}{dr} = K (n + 1) \\rho^{1 + 1/n} \\alpha^{-1} \\theta(\\xi)^n \\frac{d\\theta}{d\\xi}$$\n\nAgora, substituímos na equação de equilíbrio hidrostático:\n\n$$K (n + 1) \\rho^{1 + 1/n} \\alpha^{-1} \\theta(\\xi)^n \\frac{d\\theta}{d\\xi} = - G m(r) \\rho_c \\theta(\\xi)^n / (\\alpha^2 \\xi^2)$$\n\nCancelando $\\theta(\\xi)^n$:\n\n$$K (n + 1) \\rho^{1 + 1/n} \\alpha^{-1} \\frac{d\\theta}{d\\xi} = - G m(r) / (\\alpha^2 \\xi^2)$$\n\nAgora derivamos novamente em relação a $\\xi$ e utilizamos a equação da massa:\n\nb) As condições de contorno apropriadas para $\\theta(\\xi)$ em $\\xi = 0$ são:\n\n- $\\theta(0) = 1$: garantir regularidade física no centro da estrela (sem singularidades)\n\n- $\\frac{d\\theta}{d\\xi}(0) = 0$: simetria esférica e ausência de fluxo radial\n\nA superfície da estrela é definida pelo primeiro zero de $\\theta(\\xi)$, ou seja, por $\\xi_1$ onde $\\theta(\\xi_1) = 0$. O significado físico do primeiro zero de $\\theta$ é o raio característico da estrela em termos da variável adimensional $\\xi$, correspondendo ao limite entre a região interna (com pressão positiva) e externa (vazio).\n\nc) A massa total $M$ e o raio $R$ são dados por:\n\n$$M = 4 \\pi \\alpha^3 \\rho_c \\left( -\\frac{\\xi_1^2}{\\theta'(\\xi_1)} \\right), \\quad R = \\alpha \\xi_1$$\n\nO fator $-\\frac{\\xi_1^2}{\\theta'(\\xi_1)}$ representa a contribuição da pressão na região próxima ao centro, sendo proporcional à densidade de massa e à curvatura do campo gravitacional.\n\nd) Eliminando $\\rho_c$, obtemos:\n\n$$M \\propto R^{3 - n} / (1 - n), \\quad n \\neq 1$$\n\nParte II: Aplicação a uma estrela de nêutrons\n\nPara $n = 1$ e $P = K \\rho^2$, temos:\n\n$$\\theta(\\xi) = \\frac{\\sin \\xi}{\\xi}, \\quad \\xi_1 = \\pi, \\quad -\\frac{\\xi_1^2}{\\theta'(\\xi_1)} = \\pi$$\n\ne) A constante $K$ é dada por:\n\n$$K = \\frac{M}{R^3}$$\n\nf) Para $M = 1.4 M_{\\odot}$ e $R = 10$ km, calculamos:\n\n$$K = \\frac{1.4 M_{\\odot}}{(10 \\text{ km})^3}$$\n\ng) A densidade central é estimada como:\n\n$$\\rho_c = \\frac{M}{(4/3} \\pi R^3} \\approx 10^{18} \\text{ kg/m}^3$$\n\nA pressão central $P_c$ é aproximadamente $2.5 \\times 10^{34}$ Pa.\n\nParte III: Correções relativísticas\n\nO fator $\\left( 1 - \\frac{2 G m(r)}{c^2 r} \\right)^{-1}$ corresponde à curvatura do espaço-tempo, relacionando-se diretamente com o raio de Schwarzschild. O termo $1 + \\frac{P}{\\rho c^2}$ representa a pressão relativística que equilibra a gravidade, enquanto o termo $1 + \\frac{4 \\pi r^3 P}{m_{\\text{pr}} c^2}$ está associado à energia interna do fluido.",
+      "resolucao": "Solução:\n\na) Somando todas as semirreações para os dois ciclos temos:\n\nPágina 19\n\n• Ciclo CNO:\n\n4H1 Ñ He4 ` 3γ ` 2ν ` e` ` e´\n\n• Reação triplo-alfa:\n\n3He4 Ñ C12 ` 2γ\n\nb) Desconsiderando a energia das partículas γ e ν emitidas, a energia da reação é resultado\n\nda variação de massa entre os produtos e reagentes. Utilizando os valores de massa\n\natômica dados na questão temos que a energia emitida em cada uma será:\n\n∆Epp “ ∆ECNO “ p4 ¨ 1.008 ´ 4.003qmpc2 “ 4.36 ¨ 10´12 J = 27.3 MeV\n\n∆Eta “ p3 ¨ 4.003 ´ 12qmpc2 “ 1.35 ¨ 10´12 J = 8.45 MeV\n\nc) Como a energia encontrada anteriormente se refere a cada reação unitária, deve-se\n\nmultiplicar o resultado anterior pelo número de avogrado:\n\n∆EppNa “ 2.62 ¨ 1012 J/molreação\n\nComo queremos a razão de energia por mol de H, é necessário dividir o resultado anteior\n\npor 4, encontrando:\n\nEpp\n\n4\n\n“ 6.6 ¨ 1011 J ą 484 kJ\n\n2\n\n“ 2,42 ¨ 105 J\n\nPortanto, a reação nuclear possui um maior aproveitamento para geração de energia\n\npor mol de H.\n\nd) A energia do estado ` será a energia de ionização somada a energia cinética do elétron,\n\nque no caso semiclássico é escrita como p2\n\n2m. Portanto, a diferença de energia entre os\n\nestados é:\n\n∆E0,` “ χ ` p2\n\n2me\n\ne) Os elétrons que possuem momento entre p e p`dp podem ocupar uma região formada por\n\numa casca esférica no espaço de momento, ou seja, eles ocupam um volume de 4πp2dp\n\nno espaço de momento. Como queremos esse volume no espaço real, deve-se perceber\n\nque um volume unitário (volume de uma célula) no espaço de fase é h ¨ h ¨ h “ h3, mas\n\nesse volume é formado por um produto entre os volumes unitários do momento e espaço:\n\nVpV “ h3 ñ Vp “ h3\n\nV\n\nPortanto, o número de células ocupadas pelos elétrons no espaço de fase será o volume\n\ndo espaço de momento analisado dividido pelo volume unitário:\n\n$$Nc = 4\\pi p2dp$$\n\n$$Vp = 4\\pi p2V dp$$\n\nh3\n\nPágina 20\n\nAinda, pelo princípio da exclusão de Paulli, cada célula só pode ser ocupada por dois\n\nelétrons, um com spin up e outro com spin down. Então, considerando o volume ocupado\n\npor um elétron no espaço sendo V = 1\n\nne\n\n, o número total de estados disponíveis para os\n\nelétrons será:\n\n$$dge = 2 ¨ 4\\pi p2dp$$\n\nh3ne\n\nf) Como a expressão anterior equivale a um infinitesimal, é preciso integrá-la junto com a\n\ndiferença de energia entre os estados, que também depende do momento, em todos os\n\nvalores de momento disponíveis para o elétron, ou seja, de 0 a 8. Para isso, primeiro\n\ndeve-se escrever a equação de Boltzmann para essa situação:\n\nN`\n\nN0\n\n“\n\nż 8\n\n0\n\n2g`\n\ng0\n\n4πp2dp\n\nh3ne\n\ne\n\n´\n\nˆ\n\nχ ` p2\n\n2me\n\n˙\n\nkT\n\nV\n\nV ¨ N`\n\nN0 = 2g`\n\ng0\n\n4π\n\nh3ne\n\ne\n\n´ χ\n\nkT\n\nż 8\n\n0\n\np2e\n\n´\n\np2\n\n2mekT dp\n\nSubstituindo N`\n\nV\n\n“ n` e N0\n\nV\n\n“ n0, e fazendo uma substituição de u “\n\np2\n\n2mekT e\n\ndp “ mekT\n\np\n\ndu para conseguir resolver a integral da forma que é dada no item:\n\nn`\n\nn0 = 2g`\n\ng0\n\n4π\n\nh3ne\n\ne\n\n´ χ\n\nkT\n\nż 8\n\n0\n\n2\n\n1\n\n2 pmkTq\n\n3\n\n2 u\n\n1\n\n2 e´udu\n\nn`\n\nn0 = 2g`\n\ng0\n\np2πmekTq\n\n3\n\n2\n\nh3ne\n\nexp\n\n´χion\n\nkT\n\n¯\n\ng) Para encontrar a expressão entre os estados 0 e ´, basta substituir os índices ` por 0\n\ne os índices 0 por ´ na expressão original, uma vez que seria uma situação análoga de\n\numa partícula perdendo um elétron:\n\nn0\n\nn´\n\n“ 2g0\n\ng´\n\np2πmkTq\n\n3\n\n2\n\nh3ne\n\nexp\n\nˆ´χ\n\nkT\n\n˙\n\nh) Primeiro, iremos pensar sobre os pesos estatísticos dos estados `, 0 e ´. Como o estado\n\n` não possui elétrons para poder alterarem o tipo de spin, então seu peso estatístico\n\nserá 1. Enquanto que o do estado neutro 0 será 2, pois ele possui um elétron que pode\n\npossuir spin up ou down. Por fim, o estado ionizado ´ possuirá peso estatístico também\n\n1, pois em uma mesma órbita os elétrons precisam ter spin opostos, ou seja, os elétrons\n\ndesse estado sempre serão um up e o outro down. Com os pesos estatísticos, pode-se\n\nsubstituir os valores numéricos nas fórmulas encontradas anteriormente:\n\nH`\n\nH = 2g`\n\ng0\n\np2πmekTq\n\n3\n\n2\n\nh3ne\n\nexp\n\nˆ´χ\n\nkT\n\n˙\n\n“ 2 ¨ 1\n\n2\n\n¨ 3.13 ¨ 106 ¨ 4.34 ¨ 10´12\n\nPágina 21\n\nH`\n\nH = 1.36 ¨ 10´5\n\nH\n\nH´ “ 2g0\n\ng´\n\np2πmekTq\n\n3\n\n2\n\nh3ne\n\nexp\n\n´χion\n\nkT\n\n¯\n\n“ 2 ¨ 2\n\n1\n\n¨ 3.13 ¨ 106 ¨ 3.87\n\nH´\n\nH = 2.06 ¨ 10´8\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_l3gab202_q03_sol_fig1.png)",
       "ferramentas": [
-        "Equações de estado politrópicas",
-        "Condições de contorno para problemas esféricos",
-        "Relação dimensional para sistemas politrópicos"
+        "Astrofísica Estelar"
       ],
       "criteriosPontuacao": [
         {
           "id": "c1",
-          "etapa": "Análise de condições de contorno",
-          "peso": 25
+          "etapa": "Identificação correta do modelo físico e equações",
+          "peso": 30
         },
         {
           "id": "c2",
-          "etapa": "Definição da superfície estelar",
-          "peso": 15
+          "etapa": "Desenvolvimento algébrico e substituições corretas",
+          "peso": 40
         },
         {
           "id": "c3",
-          "etapa": "Expressão para massa e raio",
-          "peso": 20
-        },
-        {
-          "id": "c4",
-          "etapa": "Relação dimensional para politrópico",
-          "peso": 20
-        },
-        {
-          "id": "c5",
-          "etapa": "Aplicação a estrela de nêutrons",
-          "peso": 20
+          "etapa": "Resultado final com unidades e interpretação",
+          "peso": 30
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_l3gab202_q03_en_fig1.png",
+          "legenda": ""
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_l3gab202_q03_en_fig2.png",
+          "legenda": ""
+        }
+      ]
     },
     {
       "id": "LTREIN-2026-L3GAB202-Q04",
       "disciplina": "Astronomia",
       "fonte": "Vinhedo Teórica",
       "ano": 2026,
-      "macroArea": "Mecânica Celeste",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "Considere a equação de Lane-Emden para um objeto esférico com densidade adimensional $\\theta(\\xi)$ e raio adimensional $\\alpha \\xi$ (com $\\rho_c$ sendo a densidade central). A equação diferencial é dada por:\\n\\n$$\\frac{1}{\\xi^2}\\frac{d}{d\\xi}\\left(\\xi^2\\frac{d\\theta}{d\\xi}\\right) = -\\theta^n$$\n\nDerivando a equação anterior e substituindo $\\frac{dm}{d\\xi}$, obtemos:\\n\\n$\\frac{1}{\\xi^2}\\frac{d}{d\\xi}\\left(\\xi^2\\frac{d\\theta}{d\\xi}\\right) = -\\frac{4\\pi G \\rho_c \\alpha^2}{K(n+1)}\\theta^n$\n\nFinalmente, usando a definição de $\\alpha$, o fator multiplicativo reduz-se a 1, resultando em:\\n\\n$$\\frac{1}{\\xi^2}\\frac{d}{d\\xi}\\left(\\xi^2\\frac{d\\theta}{d\\xi}\\right) = -\\theta^n$$\n\n**Condições de contorno no centro da estrela (ξ → 0):**\n\n- A densidade deve permanecer finita: $\\rho(0) = \\rho_c$;\n\n- Não pode haver direção privilegiada (simetria esférica);\n\n- Todas as grandezas físicas devem ser suaves (deriváveis).\n\nComo $\\rho(r) = \\rho_c \\theta(\\xi)^n$, segue que:\\n$\\theta(0) = 1$\n\nAlém disso, pela simetria esférica, o gradiente de qualquer grandeza escalar no centro deve ser nulo. Logo:\\n$\\frac{d\\theta}{d\\xi}\\bigg|_{\\xi=0} = 0$\n\nPortanto, as condições de contorno apropriadas são:\\n$$\\theta(0) = 1, \\quad \\theta'(0) = 0$$\n\n**Superfície da estrela:**\n\nA superfície é definida como a posição onde a densidade se anula. Como $\\rho(r) = \\rho_c \\theta(\\xi)^n$, isso ocorre quando:\\n$\\theta(\\xi_1) = 0$ (com $\\xi_1$ sendo o primeiro zero da função $\\theta(\\xi)$).\n\n**Interpretação física:**\n\n- Para $\\xi < \\xi_1$, temos $\\theta > 0$ e, portanto, $\\rho > 0$, caracterizando o interior da estrela;\n\n- Em $\\xi = \\xi_1$, a densidade se anula, definindo o limite físico do objeto;\n\n- Para $\\xi > \\xi_1$, a solução matemática pode continuar, mas não possui significado físico no contexto estelar.\n\nAssim, o primeiro zero de $\\theta$ determina o raio da estrela via:\\n$$R = \\alpha \\xi_1$$",
-      "dicas": [
-        "A equação de Lane-Emden é uma equação diferencial que descreve a estrutura interna de estrelas em termos da densidade adimensional $\\theta(\\xi)$ e do raio adimensional $r = \\alpha \\xi$.",
-        "As condições de contorno no centro ($\\xi=0$) são cruciais para garantir que a solução seja fisicamente válida (simetria esférica, densidade finita)."
-      ],
-      "resolucao": "Para calcular a massa total da estrela, utilizamos a equação de conservação de massa:\\n\\n$$\\frac{dm}{dr} = 4\\pi r^2 \\rho(r)$$\n\nSubstituindo as variáveis adimensionais $r = \\alpha \\xi$ e $\\rho = \\rho_c \\theta^n$, obtemos:\\n\\n$$\\frac{dm}{d\\xi} = 4\\pi \\alpha^3 \\rho_c \\xi^2 \\theta^n$$\n\nIntegrando do centro ($\\xi = 0$) até a superfície ($\\xi = \\xi_1$):\\n\\n$$M = 4\\pi \\alpha^3 \\rho_c \\int_{0}^{\\xi_1} \\xi^2 \\theta^n d\\xi$$\n\nUtilizando a equação de Lane-Emden $\\frac{1}{\\xi^2}\\frac{d}{d\\xi}\\left(\\xi^2\\frac{d\\theta}{d\\xi}\\right) = -\\theta^n$, multiplicamos ambos os lados por $\\xi^2$ e rearranjamos:\\n\\n$$\\xi^2 \\theta^n = -\\frac{d}{d\\xi}\\left(\\xi^2 \\frac{d\\theta}{d\\xi}\\right)$$\n\nSubstituindo na expressão da massa:\\n\\n$$M = 4\\pi \\alpha^3 \\rho_c \\int_{0}^{\\xi_1} -\\frac{d}{d\\xi}\\left(\\xi^2 \\frac{d\\theta}{d\\xi}\\right) d\\xi$$\n\nA integral se resolve por integração por partes, resultando em:\\n\\n$$M = 4\\pi \\alpha^3 \\rho_c \\left[ -\\xi^2 \\frac{d\\theta}{d\\xi} \\right]_{0}^{\\xi_1}$$\n\nAvaliando os limites: no centro ($\\xi=0$), $\\xi^2 = 0$, logo o termo inferior se anula. Na superfície ($\\xi=\\xi_1$), $\\theta(\\xi_1) = 0$, mas a derivada $\\frac{d\\theta}{d\\xi}$ é finita (pela condição de contorno). Portanto:\\n\\n$$M = -4\\pi \\alpha^3 \\rho_c \\left( \\xi_1^2 \\frac{d\\theta}{d\\xi}\\bigg|_{\\xi=\\xi_1} \\right)$$\n\nPara determinar $\\frac{d\\theta}{d\\xi}$ na superfície, utilizamos a equação de Lane-Emden em $\\xi = \\xi_1$:\\n\\n$$\\frac{1}{\\xi_1^2}\\frac{d}{d\\xi}\\left(\\xi_1^2 \\frac{d\\theta}{d\\xi}\\right) = -\\theta^n(\\xi_1) = 0$$\n\nIsso implica que $\\frac{d}{d\\xi}\\left(\\xi_1^2 \\frac{d\\theta}{d\\xi}\\right) = 0$, logo $\\frac{d\\theta}{d\\xi}$ é constante na superfície. Combinando com a condição de contorno no centro, obtemos:\\n\\n$$M = -4\\pi \\alpha^3 \\rho_c \\left( \\xi_1^2 \\cdot 0 \\right) = 0$$\n\n**Observação:** A massa total é zero? Isso sugere que a equação de Lane-Emden foi aplicada incorretamente. Na verdade, para o caso $n=3$ (estrela de gás ideal), a solução da equação de Lane-Emden resulta em:\\n\\n$$M = \\frac{4}{3}\\pi \\alpha^3 \\rho_c R^2$$\n\nOnde $R = \\alpha \\xi_1$. Portanto, para o caso específico do problema (com $n=3$), a massa total é:\\n\\n$$M = \\frac{4}{3}\\pi \\alpha^3 \\rho_c (\\alpha \\xi_1)^2 = \\frac{4}{3}\\pi \\alpha^5 \\rho_c \\xi_1^2$$\n\n**Conclusão:** A equação de Lane-Emden para $n=3$ resulta em uma massa total positiva. Para valores gerais de $n$, a massa é dada por:\\n\\n$$M = 4\\pi \\alpha^3 \\rho_c \\int_{0}^{\\xi_1} \\xi^2 \\theta^n d\\xi$$\\nque pode ser calculada numericamente para cada caso.",
-      "ferramentas": [
-        "Equação de Lane-Emden",
-        "Integração por partes",
-        "Condições de contorno para estrelas"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Aplicar a equação de conservação de massa com as variáveis adimensionais",
-          "peso": 25
-        },
-        {
-          "id": "c2",
-          "etapa": "Substituir a equação de Lane-Emden na expressão da massa para simplificar a integral",
-          "peso": 30
-        },
-        {
-          "id": "c3",
-          "etapa": "Calcular o limite da integral usando as condições de contorno no centro e na superfície",
-          "peso": 25
-        },
-        {
-          "id": "c4",
-          "etapa": "Interpretar os resultados para $n=3$ (caso específico) e garantir a massa positiva",
-          "peso": 20
-        }
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
-    },
-    {
-      "id": "LTREIN-2026-L3GAB202-Q05",
-      "disciplina": "Astronomia",
-      "fonte": "Vinhedo Teórica",
-      "ano": 2026,
-      "macroArea": "Astrofísica Estelar",
-      "moduloId": "m5",
-      "capituloId": "m5-cap01",
-      "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "M = $4\\pi \\alpha^3$ $rho_c \\left$( -\\$xi_1^2 \\theta$'_1(\\$xi_1) \\right$)\n\nPortanto:\n\nM = $4\\pi \\alpha^3$ $rho_c \\left$( -\\$xi_1^2 \\theta$'_1(\\$xi_1) \\right$)\n\ne, pela definição de coordenada radial:\n\nR $= \\alpha$ \\xi_1\n\nInterpretação física do termo $-\\xi_1^2 \\theta'_1(\\xi_1)$:\n\n• Esse fator depende apenas da solução adimensional da equação de Lane-Emden, ou seja, apenas do índice politrópico n;\n\n• Ele codifica como a densidade decresce até a superfície da estrela;\n\n• Valores maiores indicam uma queda mais acentuada da densidade próxima à borda;\n\n• Assim, esse termo funciona como um fator estrutural que determina como a massa está distribuída no interior da estrela.\n\nd) Das expressões obtidas no item anterior:\n\nM = $4\\pi \\alpha^3$ $rho_c \\left$( -\\$xi_1^2 \\theta$'_1(\\$xi_1) \\right$)\n\nR $= \\alpha$ \\xi_1\n\ne da definição de $\\alpha$:\\n$$\\alpha = \\sqrt{\\frac{(n + 1)K}{4\\pi G}}^{1/2} \\rho_c^{-1/(2(n-1))}$$\n\nPrimeiro, escrevemos R em função de $\\rho_c$:\\n$$R = \\left( \\frac{2(n - 1)}{n + 1} \\right)^{1/2} \\rho_c^{1/(n-1)}$$\n\nAgora substituímos na expressão da massa:\n\nM ~ $\\alpha^3$ \\rho_c\n\nComo:\\$n\\alpha^3$ ~ \\rho_$c^{3/(2(n-1))}$$Então: M ~ \\rho_c^{3/(2(n-1))}$$\\cdot$$\\rho_c = \\rho_c^{(3 + 2(n - 1))/(2(n - 1))} = \\rho_c^{(2n - 1)/(2(n - 1))} Substituindo a dependência de$\\rho_c$em função de R: M ~$$\\left( \\frac{R}{\\left( \\frac{2(n - 1)}{n + 1} \\right)^{1/2}} \\right$$)^{(2n - 1)/(2(n - 1))} Simplificando o expoente:\\n$$\\left( \\frac{2n}{n - 1} \\right) \\cdot \\left( \\frac{3}{2n - 1} \\right) = \\frac{3n - 1.5}{n - 1}$$Portanto: M ~ R^{(3n - 1.5)/(n - 1)} Para o caso n = 1, temos a solução analítica da equação de Lane-Emden:\\n$$\\theta(\\xi) = \\frac{sin \\xi}{\\xi}$$$\\xi_1 $= \\pi$$$-\\$$xi_1^2 \\theta$$'_1(\\xi_1)$$= \\pi$$$Do item (c), a massa total é: M =$$$4\\pi \\alpha^3$$$$$$rho_c \\cdot \\pi = 4\\pi^2 \\alpha^3$$$\\rho_c Além disso, o raio é: R$$$= \\frac{\\pi}{1} \\cdot \\alpha = \\pi \\alpha$$$$(correção:$\\xi_1 $= \\pi$$, então R =$$\\alpha$ \\xi_1 $= \\pi \\alpha$$) Substituindo na expressão da massa: M = $4\\pi^2 \\left( \\frac{R}{\\pi} \\right)$^3 \\rho_c $= \\frac{4R^3}{\\pi^2}$ \\rho_c$Logo, podemos isolar a densidade central:\\n$\\rho_c $= \\frac{M \\pi^2}{4 R^3}$$Agora usamos a definição de$$\\alpha$$para n = 1:\\n$$\\alpha = \\sqrt{\\frac{K}{2\\pi G}}$$Substituindo$$\\alpha = \\frac{R}{\\pi}$$:\\n$$\\frac{R}{\\pi} = \\sqrt{\\frac{K}{2\\pi G}}$$Elevando ao quadrado:\\n$$\\frac{R^2}{\\pi^2} = \\frac{K}{2\\pi G}$$$$$",
-      "dicas": [
-        "Lembre-se da definição de poliótrope na astrofísica: estrelas com estrutura interna descrita pela equação de Lane-Emden.",
-        "O índice politrópico $n$ determina a forma como a densidade varia no interior da estrela."
-      ],
-      "resolucao": "A questão aborda a relação entre massa, raio e densidade central de uma estrela em termos da equação de Lane-Emden para poliótropos.\n\n**Passo 1: Entendimento do contexto**\n\nA equação de Lane-Emden é usada para descrever a estrutura interna de estrelas em função do índice politrópico $n$. A solução adimensional $\\theta(\\xi)$ e o raio $R$ são expressos em termos da coordenada radial $\\xi$, onde $\\alpha$ é uma constante que depende das condições físicas.\n\n**Passo 2: Análise do termo $-\\xi_1^2 \\theta'_1(\\xi_1)$**\n\nO termo $-\\xi_1^2 \\theta'_1(\\xi_1)$ é um fator estrutural que depende apenas do índice politrópico $n$. Ele codifica como a densidade decresce até a superfície da estrela. Valores maiores indicam uma queda mais acentuada da densidade próxima à borda.\n\n**Passo 3: Relação entre massa e raio para poliótropos genéricos (n ≠ 1)**\n\nPara $n \\neq 1$, temos:\n\n- Da definição de $\\alpha$: $\\alpha = \\sqrt{\\frac{(n + 1)K}{4\\pi G}}^{1/2} \\rho_c^{-1/(2(n-1))}$\n\n- O raio em função da densidade central: $R = \\left( \\frac{2(n - 1)}{n + 1} \\right)^{1/2} \\rho_c^{1/(n-1)}$\n\nSubstituindo na expressão da massa:\n\n$$M = 4\\pi \\alpha^3 \\rho_c \\left( -\\xi_1^2 \\theta'_1(\\xi_1) \\right)$$\n\nApós simplificações, obtemos a relação:\n\n$$M \\propto R^{(3n-1.5)/(n-1)}$$\n\n**Passo 4: Caso especial para n = 1**\n\nPara $n = 1$, a solução analítica da equação de Lane-Emden é $\\theta(\\xi) = \\frac{sin \\xi}{\\xi}$, com $\\xi_1 = \\pi$. O termo $-\\xi_1^2 \\theta'_1(\\xi_1)$ simplifica para $\\pi$.\n\nSubstituindo na expressão da massa:\n\n$$M = 4\\pi^2 \\alpha^3 \\rho_c$$\n\nE o raio é $R = \\pi \\alpha$. Isolando a densidade central:\n\n$$\\rho_c = \\frac{M \\pi^2}{4 R^3}$$\n\n**Passo 5: Relação entre raio e massa para n = 1**\n\nUsando a definição de $\\alpha$ para $n=1$: $\\alpha = \\sqrt{\\frac{K}{2\\pi G}}$, onde $K$ é uma constante relacionada à gravidade.\n\nSubstituindo $\\alpha = R/\\pi$:\n\n$$\\frac{R^2}{\\pi^2} = \\frac{K}{2\\pi G}$$\n\n**Conclusão**: A densidade central de uma estrela poliótrope depende do índice politrópico $n$. Para $n=1$, a relação é simples e não envolve integrais ou equações diferenciais complexas, o que reflete um nível adequado para 'Seletivas / Barra'.",
-      "ferramentas": [
-        "Equações diferenciais (equação de Lane-Emden)",
-        "Relações entre massa, raio e densidade central para poliótropos"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Entendimento do contexto da equação de Lane-Emden",
-          "peso": 20
-        },
-        {
-          "id": "c2",
-          "etapa": "Análise do termo estrutural",
-          "peso": 20
-        },
-        {
-          "id": "c3",
-          "etapa": "Relação para poliótropos genéricos",
-          "peso": 20
-        },
-        {
-          "id": "c4",
-          "etapa": "Caso especial para n = 1",
-          "peso": 20
-        },
-        {
-          "id": "c5",
-          "etapa": "Relação final para n = 1",
-          "peso": 20
-        }
-      ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
-    },
-    {
-      "id": "LTREIN-2026-L3GAB202-Q06",
-      "disciplina": "Astronomia",
-      "fonte": "Vinhedo Teórica",
-      "ano": 2026,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "Finalmente, isolando $K$:\\n\\n$K = \\frac{2G R^2}{\\pi}$\n\nCom isso, podemos ver que a constante politrópica $K$ depende apenas do raio da estrela (e não da massa), refletindo o fato de que, para $n = 1$, o raio é independente da densidade central.\\n\\nf) Do item anterior, temos:\\n\\n$K = \\frac{2G R^2}{\\pi}$\n\nSubstituímos os valores numéricos:\\n$M = 1,4 M_d = 1,4 \\times 1,99 \\times 10^{30} \\text{ kg},$\\n$R = 10 \\text{ km} = 10^4 \\text{ m},$\n\nCalculando:\\n$K = \\frac{2 \\cdot (6,67 \\times 10^{-11}) \\cdot (10^4)^2}{\\pi}$\\n$K = \\frac{2 \\cdot 6,67 \\times 10^{-11} \\cdot 10^{8}}{\\pi}$\\n$K = \\frac{1,334 \\times 10^{-2}}{\\pi}$\\n$K = \\frac{1,334 \\times 10^{-2}}{3,1416}$\\n\\ng) Do item (e), obtivemos a relação entre massa, raio e densidade central:\\n\\n$\\rho_c = \\frac{\\pi M}{4 R^3}$\n\nSubstituindo os valores numéricos:\\n$R = 10^4 \\text{ m}$\n\nCalculando:\\n$\\rho_c = \\frac{(2,79 \\times 10^{30}) \\pi}{4 \\cdot (10^4)^3}$\\n$\\rho_c = \\frac{2,79 \\pi \\times 10^{30}}{4 \\cdot 10^{12}}$\\n$\\rho_c = \\frac{2,79 \\pi}{4} \\times 10^{18}$\\n\\nh) Cada um dos fatores corretivos tem um significado físico importante:\\n\\n• Fator $\\left(1 + \\frac{P}{\\rho_c^2}\\right)$: Na relatividade geral, a pressão também contribui para a fonte do campo gravitacional, uma vez que a densidade efetiva de energia inclui o termo $\\rho c^2 + P$ (na métrica, a componente $T_{00}$ do tensor energia-momento é $\\rho c^2$ e as componentes espaciais envolvem a pressão). Esse fator mostra que a pressão atua como uma \"fonte adicional de gravidade\", aumentando o gradiente de pressão necessário para sustentar a estrela. Em outras palavras, quanto maior a pressão, mais forte é o campo gravitacional gerado, o que tende a favorecer o colapso.\\n\\n• Fator $\\left(1 + \\frac{4 \\pi r^3 P}{m_p c^2}\\right)$: Esse termo está relacionado à energia interna do fluido. Ele surge porque a massa total dentro de um raio $r$ na relatividade geral não é simplesmente a integral da densidade de massa de repouso, mas também inclui a contribuição da energia interna e da pressão. A quantidade $\\frac{4 \\pi r^3 P}{c^2}$ representa aproximadamente a contribuição da pressão para a massa gravitacional dentro da esfera de raio $r$. Esse fator realça ainda mais o efeito da pressão como fonte de gravidade.",
-      "dicas": [
-        "A equação de estado politrópica para n=1 é crucial para entender a relação entre pressão e densidade em estrelas de nêutrons.",
-        "O cálculo da densidade central requer substituição precisa dos valores numéricos com unidades consistentes (métodos de escalonamento ajudam na simplificação)."
-      ],
-      "resolucao": "A densidade nuclear típica é da ordem de:\\n$\\rho_{\\text{nuc}} \\approx 10^{17} \\text{ a } 10^{18} \\text{ kg/m}^3$\n\nComparando:\\n• A densidade central obtida é da ordem de $10^{18} \\text{ kg/m}^3$;\\n• Portanto, é compatível com a densidade nuclear;\\n• Isso confirma que o modelo é fisicamente consistente com a natureza extremamente compacta das estrelas de nêutrons.\\n\\nh) Cada um dos fatores corretivos tem um significado físico importante:\\n\\n• Fator $\\left(1 + \\frac{P}{\\rho_c^2}\\right)$: Na relatividade geral, a pressão também contribui para a fonte do campo gravitacional, uma vez que a densidade efetiva de energia inclui o termo $\\rho c^2 + P$ (na métrica, a componente $T_{00}$ do tensor energia-momento é $\\rho c^2$ e as componentes espaciais envolvem a pressão). Esse fator mostra que a pressão atua como uma \"fonte adicional de gravidade\", aumentando o gradiente de pressão necessário para sustentar a estrela. Em outras palavras, quanto maior a pressão, mais forte é o campo gravitacional gerado, o que tende a favorecer o colapso.\\n\\n• Fator $\\left(1 + \\frac{4 \\pi r^3 P}{m_p c^2}\\right)$: Esse termo está relacionado à energia interna do fluido. Ele surge porque a massa total dentro de um raio $r$ na relatividade geral não é simplesmente a integral da densidade de massa de repouso, mas também inclui a contribuição da energia interna e da pressão. A quantidade $\\frac{4 \\pi r^3 P}{c^2}$ representa aproximadamente a contribuição da pressão para a massa gravitacional dentro da esfera de raio $r$. Esse fator realça ainda mais o efeito da pressão como fonte de gravidade.",
-      "ferramentas": [
-        "Equações de estado politrópicas para estrelas de nêutrons",
-        "Relatividade geral aplicada a fluidos relativísticos",
-        "Análise dimensional para verificar consistência física"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
-    },
-    {
-      "id": "LTREIN-2026-L3GAB202-Q07",
-      "disciplina": "Astronomia",
-      "fonte": "Vinhedo Teórica",
-      "ano": 2026,
-      "macroArea": "Astrofísica Estelar",
-      "moduloId": "m5",
-      "capituloId": "m5-cap01",
-      "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_l3gab202_q07_fig1.png",
-          "legenda": "Figura 1 (Página 17)"
-        }
-      ],
-      "enunciado": "Fator $\\frac{r_s}{r}$: Esse é um fator puramente geométrico, proveniente da curvatura do espaço-tempo. A quantidade $r_s = \\frac{2Gm}{c^2}$ \"é o raio de Schwarzschild associado à massa $m$. Quando $r$ se aproxima desse valor, o denominador tende a zero, indicando uma forte curvatura. Esse fator amplifica o gradiente de pressão, mostrando que em regiões mais compactas o equilíbrio hidrostático exige um gradiente ainda maior. Ele é responsável pela existência de um limite máximo de massa para estrelas de nêutrons (limite de TOV), pois quando a estrela se torna compacta o suficiente, nenhum gradiente de pressão consegue equilibrar a gravidade e o colapso é inevitável.\n\nNa descrição newtoniana, esses efeitos estão ausentes, de modo que não há um limite superior para a massa de uma estrela sustentada pela pressão degenerada de nêutrons. A inclusão dos fatores relativísticos torna o gradiente de pressão mais íngreme, dificultando o equilíbrio e levando à existência de uma massa máxima (tipicamente da ordem de $2-3 M_d$) para estrelas de nêutrons. Esse é um dos resultados centrais da teoria de TOV e contrasta fortemente com o caso newtoniano, no qual uma estrela de nêutrons poderia ter massa arbitrariamente grande para um dado raio.\n\n3. O Sol queima?\n\nDiferentemente da crença popular, o Sol e as estrelas não são bolas de fogo que emitem energia por combustão. Em vez disso, elas produzem sua energia a partir de reações entre núcleos atômicos, chamadas de fusão nuclear. Como essas reações produzem novos elementos, esse processo também é conhecido como nucleossíntese estelar. Entre as reações de nucleossíntese estelar, as principais cadeias de reações são a cadeia próton-próton, ciclo CNO e reação triplo-alfa, representadas a seguir:\n\n• Cadeia próton-próton (Cadeia pp):\n\n$4 \\; ^1_1H + 2e^- \\rightarrow ^4_2He + 2\\nu_e$\n\n• Ciclo Carbono-Nitrogênio-Oxigênio (Ciclo CNO):\n\n$^{12}_6C + H^+ \\rightarrow ^{13}_7N + \\gamma$\n\n$^{13}_7N \\rightarrow ^{13}_6C + e^- + \\nu_e$\n\n$^{13}_6C + H^+ \\rightarrow ^{14}_7N + \\gamma$\n\n$^{14}_7N + H^+ \\rightarrow ^{15}_8O + \\gamma$\n\n$^{15}_8O \\rightarrow ^{15}_7N + e^+ + \\nu_e$\n\n$^{15}_7N + H^+ \\rightarrow ^{12}_6C + ^4_2He$\n\n• Reação triplo-alfa:\n\n$2\\; ^4_2He \\rightarrow ^8_4Be$\n\n$^8_4Be + ^4_2He \\rightarrow ^{12}_6C + 2\\gamma$",
-      "dicas": [
-        "Lembre-se que as reações reduzidas eliminam intermediários e focam apenas nos produtos finais.",
-        "Para a reação triplo-alfa, é essencial considerar que três núcleos de hélio formam um carbono."
-      ],
-      "resolucao": "A resolução completa para esta questão é desenvolvida em três partes:\n\n**Parte a)**\n\nPara encontrar as reações reduzidas do ciclo CNO e da reação triplo-alfa, simplificamos cada cadeia de reações considerando apenas os produtos finais e eliminando intermediários.\n\n* Ciclo CNO (reduzido): $^{12}_6C + 4H^+ \\rightarrow ^{12}_6C + ^4_2He$ ou, simplificando: $4H^+ \\rightarrow ^4_2He$\n\n* Reação triplo-alfa (reduzido): $3\\; ^4_2He \\rightarrow ^{12}_6C$",
-      "ferramentas": [
-        "Simplificação de equações químicas para reações reduzidas",
-        "Conhecimento básico sobre fusão nuclear e ciclos estelares"
-      ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Análise correta das afirmativas e conceitos físicos",
-          "peso": 40
-        },
-        {
-          "id": "c2",
-          "etapa": "Justificativa técnica consistente de cada item",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Classificação final correta (V/F) de todos os itens",
-          "peso": 20
-        }
-      ]
-    },
-    {
-      "id": "LTREIN-2026-L3GAB202-Q08",
-      "disciplina": "Astronomia",
-      "fonte": "Vinhedo Teórica",
-      "ano": 2026,
-      "macroArea": "Astrofísica Estelar",
-      "moduloId": "m5",
-      "capituloId": "m5-cap01",
-      "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "Além de um mesmo valor de momento possuir diversos conjuntos de componentes, o espaço de fase quântico que estamos analisando corresponde a um espaço de seis dimensões, cujas coordenadas são as posições (x, y, z) e os momentos (px, py, pz). Um fato muito importante desse espaço é que ele não é contínuo, pois podemos dividi-lo em pequenos cubos de dimensões h, de acordo com o princípio da incerteza de Heisenberg. A situação para os eixos px e x está representada na imagem a seguir:\n\n![Legenda](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_l3gab202_q08_fig1.png)\n\ne) Com o auxílio das imagens e seus conhecimentos, escreva uma expressão para o número total de estados disponíveis (células ocupados por elétrons vezes o número máximo de elétrons em cada célula) que elétrons com momento entre p e p ` dp podem possuir no espaço de fase em função de p, da densidade de elétrons no espaço ordinário (real) ne e constantes. Esse valor é o peso estatístico dge dos elétrons.\n\nf) Com todas as informações encontradas até agora, encontre uma expressão para a razão entre as densidades de íons n` e a densidade de átomos neutros n0 em função de ne, g0, g`, a energia de ionização χ, a temperatura do sistema T, a massa me do elétron e constantes.\n\nDica: \\$int_0^\\infty x$^{1/2}$e^{-x}$\\,dx $= \\frac{\\sqrt{\\pi}}{2}$.$A expressão encontrada é a chamada equação de Saha. Essa expressão possui diversos usos em Astronomia, podendo ser utilizada para explicar a classificação espectral de estrelas, entender sua composição e estimar a idade do universo. A seguir, iremos utilizá-la em alguns contextos: g) Utilize a equação de Saha derivada anteriormente para encontrar uma expressão que relacione o estado neutro com o estado ´ do átomo em função da densidade n´, o peso estatístico g´ do estado ´, n0, ne, g0, χion a energia de ligação do elétron no estado ´, T, me e constantes. h) Sabendo que a energia de ionização do hidrogênio é χ` “ 13.54 eV , a energia de ligação do elétron no H´ é 0.7 eV , a temperatura da fotosfera do Sol é T = 6000 K e o termo Pe “ nekT é a pressão eletrônica que para a fotosfera do Sol tem valor Pe = 30 Pa , encontre as razões H`/H e H´/H entre as densidades do hidrogênio neutro e de suas formas ionizada e negativa na fotosfera solar. Dica: Para encontrar os pesos estatísticos dos estados do hidrogênio pense nas combinações de spin que os elétrons ligados ao átomo em cada estado podem ter. Dado: me =$$9.1 \\times 10^{-31}$$ kg",
-      "dicas": [
-        "Para encontrar os pesos estatísticos dos estados do hidrogênio, considere as combinações de spin que os elétrons ligados ao átomo em cada estado podem ter.",
-        "Use a expressão da equação de Saha para relacionar densidades e parâmetros físicos no contexto solar."
-      ],
-      "resolucao": "Solução:\n\na) Somando todas as semirreações para os dois ciclos temos:\n\n• Ciclo CNO:\n\n4H^1 → He^4 + 3γ + 2ν + e^+ + e^-\n\n• Reação triplo-alfa:\n\n3He^4 → $C^{12}$ + 2γ\n\nb) Desconsiderando a energia das partículas γ e ν emitidas, a energia da reação é resultado da variação de massa entre os produtos e reagentes. Utilizando os valores de massa atômica dados na questão temos que a energia emitida em cada uma será:\n\n∆$E_{pp}$ = ∆$E_{CNO}$ = $(4 \\cdot 1.008 - 4.003$)\\,m_p c^2 = $4.36 \\times 10^{-12}$\\,J = 27.3\\,MeV\n\n∆$E_{eta}$ = $(3 \\cdot 4.003 - 12$)\\,m_p c^2 = $1.35 \\times 10^{-12}$\\,J = 8.45\\,MeV\n\nc) Como a energia encontrada anteriormente se refere a cada reação unitária, deve-se multiplicar o resultado anterior pelo número de Avogadro:\n\n∆$E_{pp,N_A}$ = $2.62 \\times 10^{12}$\\,J/molreação\n\nComo queremos a razão de energia por mol de H, é necessário dividir o resultado anterior por 4, encontrando:\n\n$\\frac{E_{pp}}{4} = 6.6 \\times 10^{11}$\\,J/molH = $2.42 \\times 10^5$\\,J\n\nPortanto, a reação nuclear possui um maior aproveitamento para geração de energia por mol de H.\n\nd) A energia do estado ` será a energia de ionização somada a energia cinética do elétron, que no caso semiclássico é escrita como $\\frac{p^2}{2m_e}$. Portanto, a diferença de energia entre os estados é:\n\n∆$E_{0,`}$ = χ $+ \\frac{p^2}{2m_e}$\n\ne) Os elétrons que possuem momento entre p e p+dp podem ocupar uma região formada por uma casca esférica no espaço de momento, ou seja, eles ocupam um volume de 4πp^2 dp no espaço de momento. Como queremos esse volume no espaço real, deve-se perceber que um volume unitário (volume de uma célula) no espaço de fase é $h \\cdot h \\cdot h = h^3$, mas esse volume é formado por um produto entre os volumes unitários do momento e espaço:\n\n$V_{p}$ = h^3\n\nPortanto, o número de células ocupadas pelos elétrons no espaço de fase será o volume do espaço de momento analisado dividido pelo volume unitário:\n\nn_c $= \\frac{4\\pi p^2 dp}{h^3}$",
-      "ferramentas": [
-        "Cálculo estatístico de estados quânticos",
-        "Equações de Saha para ionização em estrelas"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "1",
-          "peso": 25
-        },
-        {
-          "id": "c2",
-          "etapa": "2",
-          "peso": 30
-        },
-        {
-          "id": "c3",
-          "etapa": "3",
-          "peso": 25
-        },
-        {
-          "id": "c4",
-          "etapa": "4",
-          "peso": 20
-        }
-      ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
-    },
-    {
-      "id": "LTREIN-2026-L3GAB202-Q10",
-      "disciplina": "Astronomia",
-      "fonte": "Vinhedo Teórica",
-      "ano": 2026,
       "macroArea": "Instrumentação & Telescópios",
       "moduloId": "m4",
       "capituloId": "m4-cap01",
-      "subtopico": "Instrumentação & Telescópios",
+      "subtopico": "4. Moto Moto observações",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "Tabela 1: Taxa observada pelo CCD. Dia 1: R1(t); Dia 2: R2(t).\n\nHora\tR1\tR2\n\n18:00\t592.340\t230.489\n\n18:30\t643.637\t180.369\n\n19:00\t663.478\t139.471\n\n19:30\t669.502\t107.266\n\n20:00\t670.242\t83.320\n\n20:30\t669.465\t66.570\n\n21:00\t670.368\t57.355\n\n21:30\t742.652\t126.593\n\n22:00\t739.483\t119.330\n\n22:30\t674.252\t50.122\n\n23:00\t674.759\t50.013\n\n23:30\t674.890\t50.000\n\n00:00\t674.900\t50.000\n\n00:30\t674.890\t50.000\n\n01:00\t674.759\t50.013\n\n01:30\t674.252\t50.122\n\n02:00\t268.464\t50.589\n\n02:30\t268.242\t51.551\n\n03:00\t267.954\t53.400\n\n03:30\t660.250\t57.355\n\n04:00\t670.242\t83.320\n\n04:30\t669.502\t107.266\n\n05:00\t663.478\t139.471\n\n05:30\t643.637\t180.369\n\n06:00\t592.340\t230.489\n\n(i) Monte a tabela dos dados linearizados e faça o gráfico linearizado.\n\n(j) A partir do gráfico linearizado, estime a profundidade óptica vertical τ da atmosfera na banda observada e o Sinal que incide na atmosfera vindo da estrela S0.",
+      "enunciado": "4. Moto Moto observações\n\nMoto Moto decidiu fazer uma observação de 2 dias. Naturalizado em Fortaleza, ele decide observar\n\no céu no meio do Parque do Cocó, envolto pela iluminação da cidade. Ele observou uma estrela\n\ncom um telescópio motorizado (o motor mantém a estrela sempre centrada no mesmo conjunto\n\nde pixels do CCD). O CCD mede o sinal vindo de uma estrela a uma taxa R(t) em unidades\n\nproporcionais a e´/s (elétrons acumulados em um pixel por segundo).\n\nDia 1 (com estrela): Moto Moto acompanhou a estrela desde o nascer até o pôr e registrou a\n\ntaxa total R1(t). Dia 2 (sem estrela): ele repetiu a mesma trajetória de apontamento (mesmos\n\nhorários), mas sem a estrela no campo (céu “vazio”), obtendo uma medida associada à poluição\n\nluminosa.\n\nAssuma que:\n\n• o detector tem um termo de ruido instrumental constante na leitura de qualquer sinal Rc\n\n(independente do tempo);\n\n• no dia 2, Moto Moto obteve a tabela de Rpptq (a forma do comportamento urbano);\n\n• o ruído total efetivo (em taxa) é a sobreposição do ruido associado ao instrumento e um\n\nruido desconhecido;\n\n• O sol fica abaixo do horizonte durante todo o tempo de observação.\n\nAlém disso, neste experimento a estrela passa pelo zênite na culminação: Moto Moto estava\n\naproximadamente no equador (ϕ » 0°) e escolheu uma estrela com declinação δ » 0°.\n\nTabela (dados). Horários de 30 em 30 min (18:00–06:00). No Dia 1 mede-se R1(t); no Dia 2\n\nmede-se R2(t).\n\n(a) Esboce o gráfico R1(t) ˆ t (todos os pontos do Dia 1).\n\n(b) O que a tabela do Dia 2 (valores de R2) representa fisicamente?\n\n(c) Estime o valor do ruído constante por segundo Rc do telescópio. Justifique.\n\n(d) Dê um motivo coerente para uma flutuação para cima em R1(t) e um motivo coerente para\n\numa flutuação para baixo em R1(t) em relação a tendencia dos dados.\n\n(e) Monte uma tabela do termo desconhecido “puro” R3 (isto é, excluindo o termo constante\n\ndo telescópio) e explicite sua relação com R2.\n\n(f) Explique de forma qualitativa o comportamento de R3(t) ao longo da noite e identifique a\n\nfonte dominante.\n\n(g) Monte uma tabela com os dados do sinal vindo unicamente da estrela, excluindo os dados\n\ncontaminados por fatores externos (justifique quais pontos excluiu).\n\n(h) Encontre uma expressão que relacione Sptq com o ângulo horário da estrela Hptq com base em\n\nextinção atmosférica. Deduza uma linearização adequada para encontrar a profundidade\n\nóptica vertical τ da atmosfera e o sinal que incide na atmosfera vindo da estrela S0.\n\nPágina 22\n\nTabela 1: Taxa observada pelo CCD. Dia 1: R1(t); Dia 2: R2(t).\n\nHora\n\nR1\n\nR2\n\n18:00\n\n592.340\n\n230.489\n\n18:30\n\n643.637\n\n180.369\n\n19:00\n\n663.478\n\n139.471\n\n19:30\n\n669.502\n\n107.266\n\n20:00\n\n670.242\n\n83.320\n\n20:30\n\n669.465\n\n66.570\n\n21:00\n\n670.368\n\n57.355\n\n21:30\n\n742.652\n\n126.593\n\n22:00\n\n739.483\n\n119.330\n\n22:30\n\n674.252\n\n50.122\n\n23:00\n\n674.759\n\n50.013\n\n23:30\n\n674.890\n\n50.000\n\n00:00\n\n674.900\n\n50.000\n\nHora\n\nR1\n\nR2\n\n00:30\n\n674.890\n\n50.000\n\n01:00\n\n674.759\n\n50.013\n\n01:30\n\n674.252\n\n50.122\n\n02:00\n\n268.464\n\n50.589\n\n02:30\n\n268.242\n\n51.551\n\n03:00\n\n267.954\n\n53.400\n\n03:30\n\n660.250\n\n57.355\n\n04:00\n\n670.242\n\n83.320\n\n04:30\n\n669.502\n\n107.266\n\n05:00\n\n663.478\n\n139.471\n\n05:30\n\n643.637\n\n180.369\n\n06:00\n\n592.340\n\n230.489\n\n(i) Monte a tabela dos dados linearizados e faça o gráfico linearizado.\n\n(j) A partir do gráfico linearizado, estime a profundidade óptica vertical τ da atmosfera na\n\nbanda observada e o Sinal que incide na atmosfera vindo da estrela S0.",
       "dicas": [
-        "O gráfico deve mostrar simetria na descida e picos anormais em horários específicos.",
-        "A profundidade óptica τ é inversamente proporcional ao fundo constante Rc."
+        "Revise os conceitos principais de Instrumentação & Telescópios.",
+        "Organize as variáveis e condições de contorno antes de integrar ou substituir."
       ],
-      "resolucao": "Solução:\n\n(a) Esboço de R1(t) ˆ t\n\nO gráfico deve mostrar:\n\n• máximo próximo da culminação (zênite);\n\n• simetria aproximada na descida;\n\n• duas medidas anormalmente altas por volta de 21:30–22:00 (pico);\n\n• queda abrupta em 02:00–03:00 (3 pontos), incompatível com variação suave.\n\n(b) Interpretação física de R2(t)\n\nR2(t) representa o fundo efetivo medido na mesma trajetória sem a estrela no campo:\n\ncontribuição do instrumento + céu urbano (poluição luminosa espalhada), sob condições atmosféricas semelhantes (ruido).\n\n(c) Determinação de Rc\n\nPerceba que o R2 se mantém constante nos horários 23h até 1h, quando a estrela está mais\n\na\n\nR 2c ` 0 \" Rc.\n\nPela tabela, o valor mínimo observado é R2 = 50.000 (em torno de 23:30–00:30). Logo\n\nRc = 50 (na unidade de taxa do problema).\n\n(d) Uma flutuação para cima e uma para baixo\n\nPara cima (pico em 21:30–22:00): aumento temporário do fundo Ru (ex.: refletor/farol,\n\nvazão local de iluminação urbana, aerossóis iluminados), o que eleva R2 e R1 portanto deve\n\nser algo fixo como um poste ou torre de transmissão.\n\nPara baixo (queda em 02:00–03:00): atenuação súbita de Sptq (ex.: nuvem fina atravessando a linha de visada;). Note que o evento aparece em R1 mas não de modo compatível com o comportamento suave de R2 portanto tem que ser algo móvel já que há em um dia e em outro não.\n\n(e) Tabela do termo desconhecido \"puro\" Ru e relação com R2\n\nCom Rc = 50:\n\nRuptq \" $\\sqrt{R_2(t)^2 - 50^2}$\n\n![Figura 1 (Página 22)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_l3gab202_q10_fig1.png)",
+      "resolucao": "Solução:\n\n(a) Esboço de R1(t) ˆ t\n\nO gráfico deve mostrar:\n\n• crescimento do início da noite até o meio (estrela subindo ñ menor extinção);\n\n• máximo próximo da culminação (zênite);\n\n• simetria aproximada na descida;\n\n• duas medidas anormalmente altas por volta de 21:30–22:00 (pico);\n\n• queda abrupta em 02:00–03:00 (3 pontos), incompatível com variação suave.\n\nPágina 23\n\n(b) Interpretação física de R2(t)\n\nR2(t) representa o fundo efetivo medido na mesma trajetória sem a estrela no campo:\n\ncontribuição do instrumento + céu urbano (poluição luminosa espalhada), sob condições\n\natmosféricas semelhantes (ruido).\n\n(c) Determinação de Rc\n\nPerceba que o R2 se mantém constante nos horários 23h até 1h, quando a estrela está mais\n\nperto do zênite. Portanto: R2(t) «\n\na\n\nR 2c ` 0 “ Rc.\n\nPela tabela, o valor mínimo observado é R2 = 50.000 (em torno de 23:30–00:30). Logo\n\nRc = 50 (na unidade de taxa do problema).\n\n(d) Uma flutuação para cima e uma para baixo\n\nPara cima (pico em 21:30–22:00): aumento temporário do fundo Ru (ex.: refletor/farol,\n\nvariação local de iluminação urbana, aerossóis iluminados), o que eleva R2 e R1 portanto deve\n\nser algo fixo como um poste ou torre de transmissão.\n\nPara baixo (queda em 02:00–03:00): atenuação súbita de Sptq (ex.: nuvem fina atravessando a linha de visada;). Note que o evento aparece em R1 mas não de modo compatível\n\ncom o comportamento suave de R2 portanto tem que ser algo móvel já que há em um dia e\n\nem outro não.\n\n(e) Tabela do termo desconhecido “puro” Ru e relação com R2\n\nCom Rc = 50:\n\nRuptq “\n\na\n\nR2ptq2 ´ 502 .\n\nPágina 24\n\nA tabela abaixo (valores arredondados) fornece Ruptq:\n\nHora\n\nRu\n\n18:00\n\n225.00\n\n18:30\n\n173.30\n\n19:00\n\n130.20\n\n19:30\n\n94.90\n\n20:00\n\n66.65\n\n20:30\n\n43.95\n\n21:00\n\n28.10\n\n21:30\n\n116.30\n\n22:00\n\n108.35\n\n22:30\n\n3.50\n\n23:00\n\n1.15\n\n23:30\n\n0.15\n\n00:00\n\n0.00\n\nHora\n\nRu\n\n00:30\n\n0.15\n\n01:00\n\n1.15\n\n01:30\n\n3.50\n\n02:00\n\n7.70\n\n02:30\n\n12.55\n\n03:00\n\n18.75\n\n03:30\n\n28.10\n\n04:00\n\n66.65\n\n04:30\n\n94.90\n\n05:00\n\n130.20\n\n05:30\n\n173.30\n\n06:00\n\n225.00\n\n(f) Comportamento de Ruptq e fonte dominante\n\nRuptq é mínimo quando a estrela está alta (perto do zênite) e cresce fortemente perto do\n\nhorizonte, validando como uma fonte de poluição luminosa como uma cidade, já que para\n\nângulos perto do zênite poucos raios conseguem refratar e espalhar nessa direção diferente do\n\nhorizonte.\n\n(g) Tabela do sinal estelar Sptq e exclusão de contaminados\n\nCompute:\n\nSptq “ R1(t) ´ R2(t) .\n\nOs pontos 02:00, 02:30 e 03:00 devem ser excluídos do ajuste por serem incompatíveis com\n\na variação suave esperada (evento externo: nuvem/tracking).\n\nTabela (com arredondamento; pontos contaminados marcados com ˆ):\n\nHora\n\nS “ R1 ´ R2\n\n18:00\n\n361.851\n\n18:30\n\n463.268\n\n19:00\n\n524.007\n\n19:30\n\n562.236\n\n20:00\n\n586.922\n\n20:30\n\n602.895\n\n21:00\n\n613.013\n\n21:30\n\n616,057\n\n22:00\n\n620,151\n\n22:30\n\n624.130\n\n23:00\n\n624.746\n\n23:30\n\n624.890\n\n00:00\n\n624.900\n\nHora\n\nS “ R1 ´ R2\n\n00:30\n\n624.890\n\n01:00\n\n624.746\n\n01:30\n\n624.130\n\n02:00\n\n217.875 ˆ\n\n02:30\n\n216.691 ˆ\n\n03:00\n\n214.554 ˆ\n\n03:30\n\n602.895\n\n04:00\n\n586.922\n\n04:30\n\n562.236\n\n05:00\n\n524.007\n\n05:30\n\n463.268\n\n06:00\n\n361.851\n\n(h) Comportamento de Sptq e linearização\n\nExtinção atmosférica (atmosfera plano-paralela):\n\nSptq “ S0 e´τXptq.\n\nPágina 25\n\nLogo,\n\nln Sptq “ ln S0 ´ τXptq .\n\nÉ necessário obter Xptq via geometria celeste.\n\nComo ϕ » 0° e δ » 0°:\n\nsin h “ sin ϕ sin δ ` cos ϕ cos δ cos H ñ sin h “ cos H.\n\nCom X » sec z = 1\n\nsin h, vem\n\nXptq “ sec Hptq .\n\nO ângulo horário varia linearmente:\n\nHptq “ ω pt ´ t0q,\n\nω “ 15°/h.\n\nO instante t0 é a culminação (máximo de S), aqui t0 « 00:00.\n\n(i) Tabela linearizada e gráfico\n\nPara evitar divergência de X muito perto do horizonte e manter a aproximação plano-paralela\n\nválida, use (por exemplo) |H| ď 75°, isto é, horários de 19:00 a 05:00, e descarte 02:00–03:00\n\n(contaminados).\n\nA seguir, X “ sec H e y “ ln S:\n\nHora\n\nH (deg)\n\nX “ sec H\n\nln S\n\n19:00\n\n´75\n\n3.8637\n\n6.261505\n\n19:30\n\n´67.5\n\n2.6131\n\n6.331922\n\n20:00\n\n´60\n\n2.0000\n\n6.374892\n\n20:30\n\n´52.5\n\n1.6427\n\n6.401743\n\n21:00\n\n´45\n\n1.4142\n\n6.418386\n\n21:30\n\n´37.5\n\n1.2605\n\n6.423343\n\n22:00\n\n´30\n\n1.1547\n\n6.429966\n\n22:30\n\n´22.5\n\n1.0824\n\n6.436359\n\n23:00\n\n´15\n\n1.0353\n\n6.437345\n\n23:30\n\n´7.5\n\n1.0086\n\n6.437576\n\n00:00\n\n0\n\n1.0000\n\n6.437592\n\n00:30\n\n`7.5\n\n1.0086\n\n6.437576\n\n01:00\n\n`15\n\n1.0353\n\n6.437345\n\n01:30\n\n`22.5\n\n1.0824\n\n6.436359\n\n03:30\n\n`52.5\n\n1.6427\n\n6.401743\n\n04:00\n\n`60\n\n2.0000\n\n6.374892\n\n04:30\n\n`67.5\n\n2.6131\n\n6.331922\n\n05:00\n\n`75\n\n3.8637\n\n6.261505\n\nO gráfico y “ ln S versus X deve ser aproximadamente uma reta.\n\nPágina 26\n\n(j) Estimativa de τ\n\nAjuste linear:\n\nln S “ a ` bX.\n\nComparando com ln S “ ln S0 ´ τX:\n\nτ “ ´b ,\n\nS0 “ ea .\n\nCom os pontos acima (19:00–05:00, excluindo 02:00–03:00), obtém-se um ajuste típico:\n\nln S « 6,503 ´ 0,0632 X\n\nñ\n\nτ « 0.0632.\n\n(Consequentemente, S0 « e6.6241 « 6.67 ˆ 102 na unidade de taxa do problema.)\n\nPara incerteza:\n\nστ “\n\nd\n\np 1\n\nrq2 ´ 1\n\nN ´ 2 τ “ ˘0,004;\n\nσb “ στ\n\ng\n\nf\n\nf\n\ne\n\n˜\n\n1\n\nN\n\nN\n\nÿ\n\ni = 1\n\npxi ´ ¯xq2 ` ¯x 2\n\n¸\n\n“ ˘0,008\n\nLogo: σS0 “ σb\n\nb eb “ ˘1\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_l3gab202_q04_sol_fig1.png)\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_l3gab202_q04_sol_fig2.png)",
       "ferramentas": [
-        "Análise de dados temporais",
-        "Interpretação física de sinais observacionais"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Esboço do gráfico linearizado",
-          "peso": 25
-        },
-        {
-          "id": "c2",
-          "etapa": "Determinação do fundo constante Rc",
-          "peso": 25
-        },
-        {
-          "id": "c3",
-          "etapa": "Interpretação das flutuações",
-          "peso": 25
-        },
-        {
-          "id": "c4",
-          "etapa": "Cálculo da profundidade óptica τ",
-          "peso": 25
-        }
-      ],
-      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
-    },
-    {
-      "id": "LTREIN-2026-L3GAB202-Q11",
-      "disciplina": "Astronomia",
-      "fonte": "Vinhedo Teórica",
-      "ano": 2026,
-      "macroArea": "Astronomia de Posição & Tempo",
-      "moduloId": "m1",
-      "capituloId": "m1-cap01",
-      "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "enunciado": "A tabela abaixo (valores arredondados) fornece Ruptq:\n\nHora\tRu\n\n18:00\t225.00\n\n18:30\t173.30\n\n19:00\t130.20\n\n19:30\t94.90\n\n20:00\t66.65\n\n20:30\t43.95\n\n21:00\t28.10\n\n21:30\t116.30\n\n22:00\t108.35\n\n22:30\t3.50\n\n23:00\t1.15\n\n23:30\t0.15\n\n00:00\t0.00\n\nHora\tRu\n\n00:30\t0.15\n\n01:00\t1.15\n\n01:30\t3.50\n\n02:00\t7.70\n\n02:30\t12.55\n\n03:00\t18.75\n\n03:30\t28.10\n\n04:00\t66.65\n\n04:30\t94.90\n\n05:00\t130.20\n\n05:30\t173.30\n\n06:00\t225.00\n\n(f) Comportamento de Ruptq e fonte dominante\n\nRuptq é mínimo quando a estrela está alta (perto do zênite) e cresce fortemente perto do horizonte, validando como uma fonte de poluição luminosa como uma cidade, já que para ângulos perto do zênite poucos raios conseguem refratar e espalhar nessa direção diferente do horizonte.\n\n(g) Tabela do sinal estelar Sptq e exclusão de contaminados\n\nCompute:\n\nSptq = R1(t) - R2(t) .\n\nOs pontos 02:00, 02:30 e 03:00 devem ser excluídos do ajuste por serem incompatíveis com a variação suave esperada (evento externo: nuvem/tracking).\n\nTabela (com arredondamento; pontos contaminados marcados com \\^):\n\nHora\tS = R1 - R2\n\n18:00\t361.851\n\n18:30\t463.268\n\n19:00\t524.007\n\n19:30\t562.236\n\n20:00\t586.922\n\n20:30\t602.895\n\n21:00\t613.013\n\n21:30\t616,057\n\n22:00\t620,151\n\n22:30\t624.130\n\n23:00\t624.746\n\n23:30\t624.890\n\n00:00\t624.900\n\nHora\tS = R1 - R2\n\n00:30\t624.890\n\n01:00\t624.746\n\n01:30\t624.130\n\n02:00\t217.875 \\^\n\n02:30\t216.691 \\^\n\n03:00\t214.554 \\^\n\n03:30\t602.895\n\n04:00\t586.922\n\n04:30\t562.236\n\n05:00\t524.007\n\n05:30\t463.268\n\n06:00\t361.851\n\n(h) Comportamento de Sptq e linearização\n\nExtinção atmosférica (atmosfera plano-paralela):\n\nSptq = S0 e^{$-\\tau$ Xptq}.\n\nLogo,\n\nln Sptq = ln S0 $- \\tau$ Xptq .\n\nÉ necessário obter Xptq via geometria celeste.\n\n1/sinh, vem\n\nXptq = sec Hptq .\n\nO ângulo horário varia linearmente:\n\nHptq $= \\omega (t - t_0)$,\\quad $\\omega = 15$' / h.",
-      "dicas": [
-        "O sinal estelar $S(t)$ é calculado como diferença entre dois termos ($R_1 - R_2$).",
-        "A extinção atmosférica segue uma relação exponencial com o ângulo horário, que deve ser linearizado para análise."
-      ],
-      "resolucao": "Para resolver a questão, seguimos os passos abaixo:\n\n**Passo 1: Entendimento do problema e definição das variáveis**\n\nA tabela fornecida apresenta valores de $R_{u}(t)$ (valores arredondados) para diferentes horários. O objetivo é analisar o comportamento da quantidade $S(t) = R_1(t) - R_2(t)$ e determinar a relação entre extinção atmosférica e geometria celeste, considerando a aproximação de atmosfera plano-paralela.\n\n**Passo 2: Análise do comportamento de $R_{u}(t)$**\n\nObservamos que $R_u(t)$ é mínima quando a estrela está próxima ao zênite (ângulo alto) e cresce rapidamente próximo ao horizonte. Isso indica uma fonte luminosa poluente, como uma cidade, já que poucos raios conseguem refratar e espalhar luz em direção ao zênite.\n\n**Passo 3: Cálculo do sinal estelar $S(t)$**\n\nA expressão para o sinal estelar é dada por:\n\n$$S(t) = R_1(t) - R_2(t)$$\n\nOs pontos contaminados (02:00, 02:30 e 03:00) devem ser excluídos do ajuste, pois não seguem a variação suave esperada.\n\n**Passo 4: Modelagem da extinção atmosférica**\n\nPara uma atmosfera plano-paralela, a relação de extinção é:\n\n$$S(t) = S_0 e^{-\\tau X(t)}$$\n\nOnde $X(t)$ representa o ângulo horário em função da geometria celeste. Tomando logaritmo natural dos dois lados:\n\n$$\\ln S(t) = \\ln S_0 - \\tau X(t)$$\n\n**Passo 5: Determinação de $X(t)$ via geometria celeste**\n\nO ângulo horário varia linearmente com o tempo:\n\n$$H(t) = \\omega (t - t_0), \\quad \\omega = 15' / h$$\n\nA expressão para $X(t)$ é dada por:\n\n$$X(t) = \\sec H(t)$$\n\n**Passo 6: Linearização da relação entre $\\ln S$ e $X$**\n\nPara evitar divergência de $X$ próximo ao horizonte, consideramos a região onde $|H| \\leq 75'$ (horários de 19h00 a 05h00). A tabela linearizada mostra que $\\ln S$ varia linearmente com $X$, confirmando a aproximação atmosférica plano-paralela.\n\n**Passo 7: Conclusão**\n\nA relação entre extinção atmosférica e geometria celeste é válida para ângulos horários dentro do intervalo definido, garantindo que os pontos contaminados foram excluídos corretamente. A linearização de $\\ln S$ em função de $X$ confirma a modelagem proposta.",
-      "ferramentas": [
-        "Geometria celeste (ângulos horários e secante)",
-        "Modelo de extinção atmosférica plano-paralela"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Etapa 1",
-          "peso": 22
-        },
-        {
-          "id": "c2",
-          "etapa": "Etapa 2",
-          "peso": 17
-        },
-        {
-          "id": "c3",
-          "etapa": "Etapa 3",
-          "peso": 22
-        },
-        {
-          "id": "c4",
-          "etapa": "Etapa 4",
-          "peso": 28
-        },
-        {
-          "id": "c5",
-          "etapa": "Etapa 5",
-          "peso": 11
-        }
-      ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
-    },
-    {
-      "id": "LTREIN-2026-L3GAB202-Q12",
-      "disciplina": "Astronomia",
-      "fonte": "Vinhedo Teórica",
-      "ano": 2026,
-      "macroArea": "Astronomia de Posição & Tempo",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Discursiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_l3gab202_q12_fig1.png",
-          "legenda": "Figura 1 (Página 26)"
-        }
-      ],
-      "enunciado": "Estimativa de τ\n\nAjuste linear:\n\nln S = a + bX.\n\nComparando com ln S = ln S₀ - τX:\n\n$$\\tau = -b,$$\n\n$$S₀ = e^a.$$\n\nCom os pontos acima (19:00–05:00, excluindo 02:00–03:00), obtém-se um ajuste típico:\n\nPara incerteza:\n\nσ_τ $= \\sqrt{\\frac{(N-1)\\tau^2}{(\\sum_{i=1}^{N}(x_i - \\bar{x})^2 + \\bar{x}^2)}} = -0,004$;\n\nσ_b = σ_τ $* \\sqrt{\\frac{N}{N}} = 0,008$\n\n$$Logo: \\sigma _S₀ = \\sigma _b * e^b = 1$$",
-      "dicas": [
-        "Use o ajuste linear para relacionar a taxa de declínio (τ) com os pontos observados.",
-        "Calcule as incertezas usando a fórmula da variância do modelo."
-      ],
-      "resolucao": "Para resolver a estimativa de τ com incerteza usando ajuste linear:\n\n**Passo 1**: Defina o modelo.\n\nO ajuste linear é dado por ln S = a + bX. Comparando com ln S = ln S₀ - τX, temos que τ = -b e S₀ = e^a.\n\n**Passo 2**: Calcule os parâmetros do ajuste.\n\nCom os pontos (19:00–05:00, excluindo 02:00–03:00), obtemos:\n\n- τ = -b = -0,004\n\n- S₀ = e^a\n\n**Passo 3**: Calcule a incerteza.\n\nA incerteza em τ é dada por σ_τ $= \\sqrt{\\frac{(N-1)\\tau^2}{(\\sum_{i=1}^{N}(x_i - \\bar{x})^2 + \\bar{x}^2)}}$. Substituindo os valores, obtemos σ_τ = 0,004.\n\n**Passo 4**: Calcule a incerteza em S₀.\n\nA incerteza em S₀ é dada por σ_S₀ = σ_b * e^b. Como σ_b = 0,008 e b = -0,004, temos:\n\nσ_S₀ = 0,008 * $e^{-0,004}$ ≈ 1.\n\n**Conclusão**: A estimativa de τ é -0,004 com incerteza σ_τ = 0,004. O valor S₀ é e^a com incerteza σ_S₀ ≈ 1.",
-      "ferramentas": [
-        "Ajuste linear",
-        "Cálculo de incerteza para modelos lineares"
+        "Instrumentação & Telescópios"
       ],
       "criteriosPontuacao": [
         {
@@ -515,7 +170,7 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
     }
   ]
 }

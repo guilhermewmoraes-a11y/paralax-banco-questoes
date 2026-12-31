@@ -56,12 +56,12 @@
       "fonte": "IOAA",
       "ano": 2025,
       "macroArea": "Sistema Solar",
-      "moduloId": "m1",
+      "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "4. Statement about two possible answers (latitudes) — 1 pt.\n\nSwing of the Spheres\n\nBecause of annual aberration, a G2V star (Sun-like) draws an ellipse on the celestial sphere with an eccentricity of 0.4. Its annual parallax is 1 % of the maximum aberrational shift.",
+      "enunciado": "Swing of the Spheres\n\nBecause of annual aberration, a G2V star (Sun-like) draws an ellipse on the celestial sphere with an eccentricity of 0.4. Its annual parallax is 1 % of the maximum aberrational shift.",
       "dicas": [
         "O deslocamento máximo de aberração anual é determinado pela velocidade orbital terrestre completa e corresponde a aproximadamente $10^{-4}$ rad (20,62 arcseconds).",
         "A paralaxe anual é definida como o inverso do deslocamento angular em arcosegundos."
@@ -95,18 +95,18 @@
       "disciplina": "Astronomia",
       "fonte": "IOAA",
       "ano": 2025,
-      "macroArea": "Sistema Solar",
+      "macroArea": "Mecânica Celeste",
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "1. Ecliptic latitude from ellipse eccentricity (recalling or deriving) — 2 pt.\n\n2. Range of possible declinations — 1 pt.\n\n3. Altitudes of upper culmination — 2 pt.\n\n4\n\nTides on a Rod\n\nUm satélite de gradiente experimental consiste em um fino, rígido e massa nulo de comprimento L = 40 m com pequenas massas m = 500 kg em seus extremos. Seu centro se move em uma órbita circular a uma altitude h = 400 km acima da superfície terrestre.\n\nEm equilíbrio, o cabo está orientado radialmente para o centro da Terra.\n\nAssuma que o campo gravitacional terrestre é equivalente ao de uma massa pontual:\n\ng(r) = -GM/r³.",
+      "enunciado": "4\n\nTides on a Rod\n\nUm satélite de gradiente experimental consiste em um fino, rígido e massa nulo de comprimento L = 40 m com pequenas massas m = 500 kg em seus extremos. Seu centro se move em uma órbita circular a uma altitude h = 400 km acima da superfície terrestre.\n\nEm equilíbrio, o cabo está orientado radialmente para o centro da Terra.\n\nAssuma que o campo gravitacional terrestre é equivalente ao de uma massa pontual:\n\n$$g(r) = -GM/r^3.$$",
       "dicas": [
         "Use a relação entre velocidade orbital e raio da órbita para resolver parte (a)",
         "Para pequenas correções, utilize expansão em série de Taylor"
       ],
-      "resolucao": "Solução:\n\na)\n\nO raio da órbita do satélite é r0 = R + h. Para uma órbita circular, a aceleração centrípeta é fornecida pela gravidade:\n\nv² / r0 = GM / r0²\n\nv0 = √(GM / r0)\n\n$$\\omega 0 = √(GM / r0³)$$\n\n$$T0 = 2\\pi √(r0³ / (GM))$$\n\n$$T0 = 2\\pi √((6.371 × 10⁶ m + 400 km)³ / (6.67 × 10⁻¹¹ m³/kg·s² × 5.97 × 10²⁴ kg))$$\n\n![Figura 1 (Página 16)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b03_q01_fig1.png)\n\n![Figura 2 (Página 20)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b03_q01_fig2.png)",
+      "resolucao": "Solução:\n\na)\n\nO raio da órbita do satélite é r0 = R + h. Para uma órbita circular, a aceleração centrípeta é fornecida pela gravidade:\n\n$$v^2 / r0 = GM / r0^2$$\n\nv0 = √(GM / r0)\n\n$$\\omega 0 = √(GM / r0³)$$\n\n$$T0 = 2\\pi √(r0³ / (GM))$$\n\n$$T0 = 2\\pi √((6.371 × 10⁶ m + 400 km)³ / (6.67 × 10⁻¹¹ m³/kg·s² × 5.97 × 10²⁴ kg))$$\n\n![Figura 1 (Página 16)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b03_q01_fig1.png)\n\n![Figura 2 (Página 20)](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b03_q01_fig2.png)",
       "ferramentas": [
         "Relação de Kepler",
         "Gravitação universal"
@@ -141,7 +141,7 @@
       "subtopico": "Carta Celeste & Observação",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "O gráfico abaixo mostra a curva de luz em banda 𝑉 de um sistema binário eclipsante. Os eclipses são centrais.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b04_q02_fig1.png)",
+      "enunciado": "O gráfico abaixo mostra a curva de luz em banda 𝑉 de um sistema binário eclipsante. Os eclipses são centrais.\n\n![](/questoes/imagens/astronomia/internacionais/owao_2025_owao2025_b04_q02_fig1.png)",
       "dicas": [
         "O sistema é um binário eclipsante central com duas estrelas de sequência principal.",
         "A componente A0 V tem temperatura efetiva de 9700 K e é a mais quente."
@@ -175,12 +175,12 @@
       "fonte": "IOAA",
       "ano": 2025,
       "macroArea": "Carta Celeste & Observação",
-      "moduloId": "m1",
+      "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "2. Semi-major axis of the relative orbit (correct method + answer) — 2 pt.\n\n• Question (c)\n\nWhat’s wrong\n\n1. Mention of stellar deformation — 1 pt.\n\n2. Mention of hot spots — 1 pt.\n\n3. Mention of limb darkening — 1 pt.\n\n• Question (d)\n\nSketch for p𝐵´ 𝑉q\n\n1. Quantitative analysis of p𝐵´ 𝑉q curve — 2 pt.\n\n2. Schematic drawing — 3 pt.\n\n• Criterion (x)\n\nConsideration of the case where the A0 V star is the cooler component\n\n3 pt., includes 1 pt. for mentioning this case",
+      "enunciado": "What’s wrong\n\nSketch for p𝐵´ 𝑉q\n\n• Criterion (x)\n\nConsideration of the case where the A0 V star is the cooler component\n\n3 pt., includes 1 pt. for mentioning this case",
       "dicas": [
         "Verifique se a estrela é mais quente ou mais fria para determinar o comportamento do espectro.",
         "Lembre-se de que o índice de cor B-V está relacionado à temperatura efetiva da estrela."

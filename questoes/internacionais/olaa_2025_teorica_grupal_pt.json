@@ -5,9 +5,9 @@
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2025,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -49,15 +49,15 @@
           "peso": 35
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia"
     },
     {
       "id": "OLAA-2025-GRUP-Q03",
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2025,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -102,7 +102,7 @@
       "subtopico": "Mecânica Celeste",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "Q4. Marés (20 pontos)\n\nA força de maré para um ponto na superfície de um corpo pode ser definida como a diferença entre a força gravitacional aplicada ao centro do corpo e a força gravitacional aplicada ao ponto em questão. Matematicamente, a expressão abaixo define a força de maré: $\\vec{F}_M = \\vec{F}_S - \\vec{F}_C$.\n\n$\\vec{F}_M$ corresponde à força de maré, $\\vec{F}_S$ é a força aplicada no ponto na superfície e $\\vec{F}_C$ é a força aplicada no centro do corpo.\n\nNo caso da Terra, a Lua é o principal corpo responsável pelas forças de maré. Um fato amplamente conhecido é que as forças de maré têm uma influência significativa nas ondas do mar. Essa questão explora a física e a geometria por trás desse efeito.\n\nAs respostas de todos os itens devem ser escritas em função da massa da Lua ($M$), da distância entre os centros da Terra e da Lua ($d$), do raio da Terra ($R$), da constante gravitacional universal ($G$) e de possíveis parâmetros adicionais mencionados em cada item.\n\nPara todos os itens dessa questão, utilize um sistema de coordenadas com a origem no centro da Terra, o eixo $x$ apontando para a Lua e o eixo $z$ apontando para o Polo Norte.\n\n(a) (3 pontos) Prove que a aceleração de maré para um observador no Equador com a Lua no seu zênite pode ser aproximada pelo seguinte vetor: $\\frac{2GM R}{d^3}, 0, 0$.\n\n(b) (3 pontos) Considere um observador em uma cidade litorânea com latitude $\\phi$. Determine as coordenadas cartesianas do observador em um horário civil $t$. Considere que para esse observador a Lua cruzou o meridiano local às meia-noite nesse dia e que a declinação da Lua é nula. A imagem abaixo ilustra a geometria da situação.\n\nPara simplificar as contas, considere que as coordenadas equatoriais da Lua são aproximadamente constantes ao longo do dia e ignore a diferença entre o dia solar médio, o dia sideral e o dia lunar. Com essas aproximações, o horário civil $t$ pode ser simplesmente convertido para uma escala de 0° a 360° e tratado como um ângulo.\n\n(c) (1 ponto) Determine uma expressão para a distância entre o centro da Lua e o observador ($d_{LO}$) no horário civil $t$.\n\nAs respostas de todos os itens a seguir podem ser escritas em função de $d_{LO}$, além das variáveis já citadas.\n\n(d) (3 pontos) Determine o vetor unitário que aponta para o centro da Lua partindo da posição do observador no horário civil $t$.\n\n(e) (5 pontos) Determine o vetor da aceleração de maré que age sobre o observador no horário civil $t$.\n\n(f) (5 pontos) Considere os seguintes horários civis: $t_1 = 0 \\, h$, $t_2 = 6 \\, h$, $t_3 = 12 \\, h$ e $t_4 = 18 \\, h$. Para um observador no Equador, quais desses horários correspondem a marés altas e quais correspondem a marés baixas? Justifique sua resposta com base na equação obtida no item anterior.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2025_grup_q04_fig1.png)",
+      "enunciado": "Q4. Marés (20 pontos)\n\nA força de maré para um ponto na superfície de um corpo pode ser definida como a diferença entre a força gravitacional aplicada ao centro do corpo e a força gravitacional aplicada ao ponto em questão. Matematicamente, a expressão abaixo define a força de maré: $\\vec{F}_M = \\vec{F}_S - \\vec{F}_C$.\n\n$\\vec{F}_M$ corresponde à força de maré, $\\vec{F}_S$ é a força aplicada no ponto na superfície e $\\vec{F}_C$ é a força aplicada no centro do corpo.\n\nNo caso da Terra, a Lua é o principal corpo responsável pelas forças de maré. Um fato amplamente conhecido é que as forças de maré têm uma influência significativa nas ondas do mar. Essa questão explora a física e a geometria por trás desse efeito.\n\nAs respostas de todos os itens devem ser escritas em função da massa da Lua ($M$), da distância entre os centros da Terra e da Lua ($d$), do raio da Terra ($R$), da constante gravitacional universal ($G$) e de possíveis parâmetros adicionais mencionados em cada item.\n\nPara todos os itens dessa questão, utilize um sistema de coordenadas com a origem no centro da Terra, o eixo $x$ apontando para a Lua e o eixo $z$ apontando para o Polo Norte.\n\n(a) (3 pontos) Prove que a aceleração de maré para um observador no Equador com a Lua no seu zênite pode ser aproximada pelo seguinte vetor: $\\frac{2GM R}{d^3}, 0, 0$.\n\n(b) (3 pontos) Considere um observador em uma cidade litorânea com latitude $\\phi$. Determine as coordenadas cartesianas do observador em um horário civil $t$. Considere que para esse observador a Lua cruzou o meridiano local às meia-noite nesse dia e que a declinação da Lua é nula. A imagem abaixo ilustra a geometria da situação.\n\nPara simplificar as contas, considere que as coordenadas equatoriais da Lua são aproximadamente constantes ao longo do dia e ignore a diferença entre o dia solar médio, o dia sideral e o dia lunar. Com essas aproximações, o horário civil $t$ pode ser simplesmente convertido para uma escala de 0° a 360° e tratado como um ângulo.\n\n(c) (1 ponto) Determine uma expressão para a distância entre o centro da Lua e o observador ($d_{LO}$) no horário civil $t$.\n\nAs respostas de todos os itens a seguir podem ser escritas em função de $d_{LO}$, além das variáveis já citadas.\n\n(d) (3 pontos) Determine o vetor unitário que aponta para o centro da Lua partindo da posição do observador no horário civil $t$.\n\n(e) (5 pontos) Determine o vetor da aceleração de maré que age sobre o observador no horário civil $t$.\n\n(f) (5 pontos) Considere os seguintes horários civis: $t_1 = 0 \\, h$, $t_2 = 6 \\, h$, $t_3 = 12 \\, h$ e $t_4 = 18 \\, h$. Para um observador no Equador, quais desses horários correspondem a marés altas e quais correspondem a marés baixas? Justifique sua resposta com base na equação obtida no item anterior.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2025_grup_q04_fig1.png)",
       "dicas": [
         "Revise os conceitos de Mecânica Celeste.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."

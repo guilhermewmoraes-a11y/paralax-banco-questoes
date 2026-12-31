@@ -67,9 +67,9 @@
       "disciplina": "Astronomia",
       "fonte": "Barra Teórica",
       "ano": 2020,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m3",
-      "capituloId": "m3-cap01",
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -99,7 +99,7 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
     }
   ]
 }

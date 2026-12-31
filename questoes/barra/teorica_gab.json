@@ -225,13 +225,13 @@
       "disciplina": "Astronomia",
       "fonte": "Barra Teórica",
       "ano": 2026,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "5. Só dial (Classe C1 - 9 pontos) Gigi e Jenjen são dois entusiastas de observações solares em Itapirapora - MG (φ ≈ 17°21′11″ S, λ ≈ 44°57′1 O). Na virada de ano, eles se planejaram para criar a famosa composição do analema ao longo do ano. Para isso, eles fixaram uma câmera voltada para o horizonte oeste, e se programaram para fotografar a mesma região sempre no mesmo horário civil, às 16h (desconsiderando horário de verão).\n\nPara ambientar o cenário da foto, cada um montou um relógio de Sol utilizando um disco com marcações regulares de ângulo e um gnômon perpendicular. Gigi optou por um relógio equatorial, apontando seu gnômon para o polo visível, enquanto Jenjen montou seu relógio deixando o mostrador sobre o chão e o gnômon vertical.\n\nA imagem a seguir representa a composição da foto.\n\nCom base nas informações e em seus conhecimentos, avalie cada uma das afirmativas:\n\nI- No relógio de Jenjen, a marcação de 18h pode ser utilizada ao longo do ano todo, pois, nesse horário em específico, o Sol está no ponto cardeal Oeste.\n\nII- Quando o Sol está no ponto A, o relógio de Jenjen está adiantado.\n\nIII- Quando o Sol está no ponto B, o relógio de Gigi está adiantado.\n\nIV- Quando o Sol está no ponto C, o horário de verão pode estar em vigor. Se estiver, Gigi deve somar uma hora à leitura de seu relógio de Sol para obter o horário civil.\n\nV- Para funcionar o ano todo, o relógio de Gigi deve ter marcações nos dois lados (frente e trás). Se ela morasse em Itapelotas - RS (φ ≈ 31°45′11″ S, λ ≈ 52°20′1 O), poderia ter construído um relógio equatorial com marcações em um só lado e ele já funcionaria o ano inteiro.\n\nVI- Se Gigi levasse seu relógio para Itapedéia - GO (φ ≈ 17°20′11″ S, λ ≈ 49°56′1 O), ela precisaria girar seu mostrador cerca de 5° no sentido anti-horário para o relógio se alinhar, em média, com o tempo civil.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q05_fig1.png)",
+      "enunciado": "5. Só dial (Classe C1 - 9 pontos) Gigi e Jenjen são dois entusiastas de observações solares em Itapirapora - MG (φ ≈ 17°21′11″ S, λ ≈ 44°57′1 O). Na virada de ano, eles se planejaram para criar a famosa composição do analema ao longo do ano. Para isso, eles fixaram uma câmera voltada para o horizonte oeste, e se programaram para fotografar a mesma região sempre no mesmo horário civil, às 16h (desconsiderando horário de verão).\n\nPara ambientar o cenário da foto, cada um montou um relógio de Sol utilizando um disco com marcações regulares de ângulo e um gnômon perpendicular. Gigi optou por um relógio equatorial, apontando seu gnômon para o polo visível, enquanto Jenjen montou seu relógio deixando o mostrador sobre o chão e o gnômon vertical.\n\nA imagem a seguir representa a composição da foto.\n\nCom base nas informações e em seus conhecimentos, avalie cada uma das afirmativas:\n\nI- No relógio de Jenjen, a marcação de 18h pode ser utilizada ao longo do ano todo, pois, nesse horário em específico, o Sol está no ponto cardeal Oeste.\n\nII- Quando o Sol está no ponto A, o relógio de Jenjen está adiantado.\n\nIII- Quando o Sol está no ponto B, o relógio de Gigi está adiantado.\n\nIV- Quando o Sol está no ponto C, o horário de verão pode estar em vigor. Se estiver, Gigi deve somar uma hora à leitura de seu relógio de Sol para obter o horário civil.\n\nV- Para funcionar o ano todo, o relógio de Gigi deve ter marcações nos dois lados (frente e trás). Se ela morasse em Itapelotas - RS (φ ≈ 31°45′11″ S, λ ≈ 52°20′1 O), poderia ter construído um relógio equatorial com marcações em um só lado e ele já funcionaria o ano inteiro.\n\nVI- Se Gigi levasse seu relógio para Itapedéia - GO (φ ≈ 17°20′11″ S, λ ≈ 49°56′1 O), ela precisaria girar seu mostrador cerca de 5° no sentido anti-horário para o relógio se alinhar, em média, com o tempo civil.\n\n![](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q05_fig1.png)",
       "dicas": [
         "O relógio de Sol equatorial (Gigi) mede o tempo solar verdadeiro, enquanto o relógio de Jenjen (azimute) mede a posição do Sol no horizonte.",
         "A diferença entre horário civil e tempo solar varia com a latitude e longitude, especialmente em regiões próximas aos meridianos."
@@ -269,16 +269,16 @@
           "peso": 10
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
     },
     {
       "id": "BARRA-2026-TEORICAG-Q06",
       "disciplina": "Astronomia",
       "fonte": "Barra Teórica",
       "ano": 2026,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -319,7 +319,7 @@
           "peso": 10
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
     },
     {
       "id": "BARRA-2026-TEORICAG-Q07",
@@ -441,7 +441,7 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "9. Gira-gira (Classe C2 - 14 pontos) O centro do sistema Terra-Lua orbita ao redor do Sol\n\nna forma de uma elipse de excentricidade baixa. Nos gráficos a seguir, temos a trajetória da Terra (tracejada) e da Lua (sólida) ao redor do Sol. As distâncias entre a Terra e a Lua foram escaladas por um fator de 10 para facilitar a visualização, mas sem alterar qualitativamente a órbita.\n\nDetermine qual dos gráficos representa mais fielmente o dinâmica do sistema, justificando sua resposta. Para cada uma das representações incorretas, sua justificativa deve citar ao menos um motivo que falseia essa representação.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q09_fig1.png)",
+      "enunciado": "9. Gira-gira (Classe C2 - 14 pontos) O centro do sistema Terra-Lua orbita ao redor do Sol\n\nna forma de uma elipse de excentricidade baixa. Nos gráficos a seguir, temos a trajetória da Terra (tracejada) e da Lua (sólida) ao redor do Sol. As distâncias entre a Terra e a Lua foram escaladas por um fator de 10 para facilitar a visualização, mas sem alterar qualitativamente a órbita.\n\nDetermine qual dos gráficos representa mais fielmente o dinâmica do sistema, justificando sua resposta. Para cada uma das representações incorretas, sua justificativa deve citar ao menos um motivo que falseia essa representação.\n\n![](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q09_fig1.png)",
       "dicas": [
         "A Lua orbita a Terra aproximadamente 12 vezes ao ano.",
         "O raio orbital lunar é cerca de 3% do raio orbital terrestre em relação ao Sol."
@@ -469,64 +469,6 @@
           "peso": 30
         }
       ]
-    },
-    {
-      "id": "BARRA-2026-TEORICAG-Q10",
-      "disciplina": "Astronomia",
-      "fonte": "Barra Teórica",
-      "ano": 2026,
-      "macroArea": "Instrumentação & Telescópios",
-      "moduloId": "m4",
-      "capituloId": "m4-cap01",
-      "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Objetiva",
-      "enunciado": "**Atenção:** As questões Q10, Q11 e Q12 dividem o mesmo contexto e devem ser resolvidas em ordem.\n\nConsidere que, no escuro, a pupila humana possui diâmetro dp ≈ 6,0 mm.\n\nO telescópio representado utiliza um espelho primário parabólico e um espelho secundário plano focalizando os raios no eixo do telescópio. Assinale a alternativa que apresenta corretamente o tipo de telescópio representado:\n\n**Figura 1:**\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q10_fig1.png)",
-      "alternativas": [
-        {
-          "letra": "A",
-          "texto": "refletor com foco coudé"
-        },
-        {
-          "letra": "B",
-          "texto": "refrator com foco coudé"
-        },
-        {
-          "letra": "C",
-          "texto": "refletor kleperiano"
-        },
-        {
-          "letra": "D",
-          "texto": "refrator kepleriano"
-        },
-        {
-          "letra": "E",
-          "texto": "refletor Cassegrain"
-        },
-        {
-          "letra": "F",
-          "texto": "refrator Cassegrain"
-        },
-        {
-          "letra": "G",
-          "texto": "refletor newtoniano"
-        },
-        {
-          "letra": "H",
-          "texto": "refrator galileano"
-        }
-      ],
-      "gabarito": "E",
-      "dicas": [
-        "O telescópio utiliza um espelho primário parabólico e um espelho secundário plano para focar os raios no eixo do telescópio.",
-        "Tipos de telescópios com base na configuração dos espelhos: Cassegrain (espelho primário parabólico + espelho secundário plano), Newtoniano (espelho primário parabólico + espelho secundário em um pequeno reflexor no lado do foco principal)."
-      ],
-      "resolucao": "O telescópio utiliza um espelho primário parabólico e um espelho secundário plano focalizando os raios no eixo do telescópio, formando a configuração Cassegrain. Portanto, o item correto é a alternativa (E).\n\n![Figura 1 (Página 19)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q12_fig1.png)",
-      "ferramentas": [
-        "Identificação de tipos de telescópios com base na geometria dos espelhos",
-        "Análise da configuração do foco primário e secundário"
-      ],
-      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
     },
     {
       "id": "BARRA-2026-TEORICAG-Q11",
@@ -603,7 +545,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "**Atenção:** As questões Q10, Q11 e Q12 dividem o mesmo contexto e devem ser resolvidas em ordem.\n\nGøbllig quer treinar apontamentos - Parte 3 (Classe C2 - 10 pontos) Assinale a alternativa que apresenta corretamente o aumento de magnitude limite (∆m)\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q10_fig1.png)",
+      "enunciado": "**Atenção:** As questões Q10, Q11 e Q12 dividem o mesmo contexto e devem ser resolvidas em ordem.\n\nGøbllig quer treinar apontamentos - Parte 3 (Classe C2 - 10 pontos) Assinale a alternativa que apresenta corretamente o aumento de magnitude limite (∆m)\n\n![](/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q10_fig1.png)",
       "alternativas": [
         {
           "letra": "A",
@@ -750,7 +692,7 @@
       "dicas": [
         "Qual será a condição de equilíbrio térmico dessa nave?"
       ],
-      "resolucao": "Solução:\n\nPara determinar a potência útil, iniciamos analisando a energia dissipada pela nave. Como a nave atinge o equilíbrio térmico na temperatura Tn, a potência dissipada na forma de calor é descrita pela Lei de Stefan-Boltzmann:\n\nPemitida = σ · Anave · T⁴\n\nn\n\nO sistema converte uma fração 3/4 da energia total em útil, implicando que a fração restante (1/4) é dissipada. Portanto, a potência útil é o triplo da potência dissipada:\n\nPútil = 3 · Pemitida = 3 · pσAnaveT⁴\n\nn\n\nUtilizando a relação de temperaturas fornecida Tn = Te $/ \\sqrt{2} - 4$?1 - p, temos que T⁴\n\nn = T⁴\n\ne / 4. Substituindo na equação:\n\n$$Pútil = 3 · \\sigma Anave · (T⁴$$\n\n$$e / 4) = 3/4\\sigma T⁴$$\n\ne Anave\n\nSendo a nave um cilindro de raio r = L/20 e altura h = 5r, a área total é a soma da lateral com as duas bases:\n\n$$Anave = 2\\pi rh + 2\\pi r² = 2\\pi r(5r) + 2\\pi r² = 12\\pi r²$$\n\nSubstituindo r = L/20:\n\n$$Anave = 12\\pi · (L/20)² = 12\\pi · L² / 400 = 3\\pi L² / 100$$\n\nFinalmente, substituindo a área na expressão da potência útil:\n\n$$Pútil = 3/4\\sigma T⁴$$\n\n$$e · (3\\pi L² / 100) = 9\\pi \\sigma L²T⁴$$\n\ne / 400\n\nResposta: (E)",
+      "resolucao": "Solução:\n\nPara determinar a potência útil, iniciamos analisando a energia dissipada pela nave. Como a nave atinge o equilíbrio térmico na temperatura Tn, a potência dissipada na forma de calor é descrita pela Lei de Stefan-Boltzmann:\n\nPemitida = σ · Anave · T⁴\n\nn\n\nO sistema converte uma fração 3/4 da energia total em útil, implicando que a fração restante (1/4) é dissipada. Portanto, a potência útil é o triplo da potência dissipada:\n\nPútil = 3 · Pemitida = 3 · pσAnaveT⁴\n\nn\n\nUtilizando a relação de temperaturas fornecida Tn = Te $/ \\sqrt{2} - 4$?1 - p, temos que T⁴\n\n$$n = T^4$$\n\ne / 4. Substituindo na equação:\n\n$$Pútil = 3 · \\sigma Anave · (T⁴$$\n\n$$e / 4) = 3/4\\sigma T⁴$$\n\ne Anave\n\nSendo a nave um cilindro de raio r = L/20 e altura h = 5r, a área total é a soma da lateral com as duas bases:\n\n$$Anave = 2\\pi rh + 2\\pi r² = 2\\pi r(5r) + 2\\pi r² = 12\\pi r²$$\n\nSubstituindo r = L/20:\n\n$$Anave = 12\\pi · (L/20)² = 12\\pi · L² / 400 = 3\\pi L² / 100$$\n\nFinalmente, substituindo a área na expressão da potência útil:\n\n$$Pútil = 3/4\\sigma T⁴$$\n\n$$e · (3\\pi L² / 100) = 9\\pi \\sigma L²T⁴$$\n\ne / 400\n\nResposta: (E)",
       "ferramentas": [
         "Lei de Stefan-Boltzmann",
         "Cálculo da área do cilindro"
@@ -768,7 +710,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "Pimentinha (Classe C2 - 16 pontos) gosta muito de fugir dos seus colegas do observatório Abrahão de Moraes (23°0’23\"S, 46°57’49\"W), realizando a maioria de seus trabalhos de telescópio acima das nuvens em um balão de ar quente. Em uma certa noite, Pimentinha montou seus equipamentos e subiu logo acima do observatório. No entanto, a Lua cheia dificultava qualquer observação, de modo que ele só poderia trabalhar enquanto a Lua permanecesse encoberta pelo envelope do balão.\n\nDetermine por quanto tempo a Lua ficará obstruída, supondo que o balão fique imóvel durante toda a obstrução. Assuma que nesse dia a declinação da Lua é de δ = 20\".\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q15_fig1.png)",
+      "enunciado": "Pimentinha (Classe C2 - 16 pontos) gosta muito de fugir dos seus colegas do observatório Abrahão de Moraes (23°0’23\"S, 46°57’49\"W), realizando a maioria de seus trabalhos de telescópio acima das nuvens em um balão de ar quente. Em uma certa noite, Pimentinha montou seus equipamentos e subiu logo acima do observatório. No entanto, a Lua cheia dificultava qualquer observação, de modo que ele só poderia trabalhar enquanto a Lua permanecesse encoberta pelo envelope do balão.\n\nDetermine por quanto tempo a Lua ficará obstruída, supondo que o balão fique imóvel durante toda a obstrução. Assuma que nesse dia a declinação da Lua é de δ = 20\".\n\n![](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q15_fig1.png)",
       "alternativas": [
         {
           "letra": "A",
@@ -826,7 +768,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "**Atenção:** As questões Q16 e Q17 dividem o mesmo contexto e devem ser resolvidas em ordem.\n\nDiagrama HR, modificado a partir de (CHIOSI, Cesare; BERTELLI, Gianpaolo; BRESSAN, Alessandro)\n\n16. Diagrama HR - Parte 1 (Classe C2 - 7 pontos) Determine a magnitude absoluta da referida estrela\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q16_fig1.png)",
+      "enunciado": "**Atenção:** As questões Q16 e Q17 dividem o mesmo contexto e devem ser resolvidas em ordem.\n\nDiagrama HR, modificado a partir de (CHIOSI, Cesare; BERTELLI, Gianpaolo; BRESSAN, Alessandro)\n\n16. Diagrama HR - Parte 1 (Classe C2 - 7 pontos) Determine a magnitude absoluta da referida estrela\n\n![](/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q16_fig1.png)",
       "alternativas": [
         {
           "letra": "A",
@@ -864,128 +806,12 @@
       "gabarito": "E",
       "dicas": [
         "Use o diagrama HR para encontrar pontos com raio fixo R=$200\\,R_\\odot$.",
-        "Calcule log(L/Ld) usando a relação de Stefan-Boltzmann e os valores fornecidos."
+        "Calcule log(L/$L_\\odot$) usando a relação de Stefan-Boltzmann e os valores fornecidos."
       ],
-      "resolucao": "Solução: Sabemos que em um diagrama HR, que tem seus eixos os logaritmos de L e T, os valores de mesmo raio formam retas. Dessa forma, basta achar dois pontos com R = $200\\,R_\\odot$, traçar uma reta entre eles e achar seu cruzamento com o caminho evolutivo de uma estrela de 5Md.\n\nPela lei de Stefan-Boltzman, L = 4πσR²T⁴. Dividindo pelos valores do Sol,\n\nL/Ld = (R/Rd)² (T/Td)⁴\n\nComo os eixos representam os valores tirados o logaritmo, podemos escrever de forma mais conveniente:\n\nlog(L/Ld) = 2 log(R/Rd) + 4 log(T) - 4 log(Td)\n\nDessa forma, fixando R = $200\\,R_\\odot$ e calculando log(L/Ld) para dois valores de log T, obtém-se:\n\n- Para log T = 3,2: log(L/Ld) = 2,3568\n\n- Para log T = 4,2: log(L/Ld) = 6,3526\n\nTraçando no gráfico e ligando os dois pontos, temos o local de intersecção com a trajetória evolutiva de uma estrela de M = 5Md.\n\nFigura 2: Diagrama HR com reta de R = $200\\,R_\\odot$ intersectando a trajetória evolutiva de uma estrela de M = 5Md\n\nMedindo então a posição desse ponto no diagrama, obtém-se:\n\n- log(L/Ld) = 3,9\n\n- log T = 3,57\n\nDessa forma, a magnitude absoluta será nessa situação:\n\nM = -2,5 log(L/Ld) + Md = -4,8\n\nAssim, a alternativa correta é a E enquanto que a temperatura será T = 10^(log T) = 3700 K.\n\n![Figura 1 (Página 27)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q17_fig1.png)\n\n![Figura 2 (Página 28)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q17_fig2.png)",
+      "resolucao": "Solução: Sabemos que em um diagrama HR, que tem seus eixos os logaritmos de L e T, os valores de mesmo raio formam retas. Dessa forma, basta achar dois pontos com R = $200\\,R_\\odot$, traçar uma reta entre eles e achar seu cruzamento com o caminho evolutivo de uma estrela de $5\\,M_\\odot$.\n\nPela lei de Stefan-Boltzman, L = 4πσR²T⁴. Dividindo pelos valores do Sol,\n\nL/$L_\\odot$ = (R/$R_\\odot$)² (T/Td)⁴\n\nComo os eixos representam os valores tirados o logaritmo, podemos escrever de forma mais conveniente:\n\nlog(L/$L_\\odot$) = 2 log(R/$R_\\odot$) + 4 log(T) - 4 log(Td)\n\nDessa forma, fixando R = $200\\,R_\\odot$ e calculando log(L/$L_\\odot$) para dois valores de log T, obtém-se:\n\n- Para log T = 3,2: log(L/$L_\\odot$) = 2,3568\n\n- Para log T = 4,2: log(L/$L_\\odot$) = 6,3526\n\nTraçando no gráfico e ligando os dois pontos, temos o local de intersecção com a trajetória evolutiva de uma estrela de M = $5\\,M_\\odot$.\n\nFigura 2: Diagrama HR com reta de R = $200\\,R_\\odot$ intersectando a trajetória evolutiva de uma estrela de M = $5\\,M_\\odot$\n\nMedindo então a posição desse ponto no diagrama, obtém-se:\n\n- log(L/$L_\\odot$) = 3,9\n\n- log T = 3,57\n\nDessa forma, a magnitude absoluta será nessa situação:\n\nM = -2,5 log(L/$L_\\odot$) + $M_\\odot$ = -4,8\n\nAssim, a alternativa correta é a E enquanto que a temperatura será T = 10^(log T) = 3700 K.\n\n![Figura 1 (Página 27)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q17_fig1.png)\n\n![Figura 2 (Página 28)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q17_fig2.png)",
       "ferramentas": [
         "Diagrama HR (Hertzsprung-Russell)",
         "Lei de Stefan-Boltzmann"
-      ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
-    },
-    {
-      "id": "BARRA-2026-TEORICAG-Q17",
-      "disciplina": "Astronomia",
-      "fonte": "Barra Teórica",
-      "ano": 2026,
-      "macroArea": "Astronomia de Posição & Tempo",
-      "moduloId": "m1",
-      "capituloId": "m5-cap01",
-      "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Objetiva",
-      "enunciado": "**Atenção:** As questões Q16 e Q17 dividem o mesmo contexto e devem ser resolvidas em ordem.\n\nDiagrama HR, modificado a partir de (CHIOSI, Cesare; BERTELLI, Gianpaolo; BRESSAN, Alessandro)\n\n17. Diagrama HR - Parte 2 (Classe C2 - 7 pontos) Determine a temperatura efetiva da referida estrela.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q16_fig1.png)",
-      "alternativas": [
-        {
-          "letra": "A",
-          "texto": "1900 K"
-        },
-        {
-          "letra": "B",
-          "texto": "2400 K"
-        },
-        {
-          "letra": "C",
-          "texto": "3700 K"
-        },
-        {
-          "letra": "D",
-          "texto": "4700 K"
-        },
-        {
-          "letra": "E",
-          "texto": "12 600 K"
-        },
-        {
-          "letra": "F",
-          "texto": "5900 K"
-        },
-        {
-          "letra": "G",
-          "texto": "7500 K"
-        },
-        {
-          "letra": "H",
-          "texto": "9400 K"
-        }
-      ],
-      "gabarito": "C",
-      "dicas": [
-        "O diagrama HR utiliza logaritmos para representar luminosidade e temperatura efetiva.",
-        "Para estrelas com mesmo raio, o diagrama HR apresenta retas que relacionam a luminosidade e temperatura."
-      ],
-      "resolucao": "Solução: Sabemos que em um diagrama HR, que tem seus eixos os logaritmos de L e T, os valores de mesmo raio formam retas. Dessa forma, basta achar dois pontos com R = $200\\,R_\\odot$, traçar uma reta entre eles e achar seu cruzamento com o caminho evolutivo de uma estrela de 5Md.\n\nPela lei de Stefan-Boltzman, L = 4πσR²T⁴. Dividindo pelos valores do Sol,\n\nL/Ld = (R/Rd)² * (T/Td)⁴\n\nComo os eixos representam os valores tirados o logaritmo, podemos escrever de forma mais conveniente:\n\nlog(L/Ld) = 2 log(R/Rd) + 4 log(T) - 4 log(Td)\n\nDessa forma, fixando R = $200\\,R_\\odot$ e calculando log(L/Ld) para dois valores de log T, obtém-se:\n\n- Para log T = 3.2: log(L/Ld) = 2.3568\n\n- Para log T = 4.2: log(L/Ld) = 6.3526\n\nTraçando no gráfico e ligando os dois pontos, temos o local de intersecção com a trajetória evolutiva de uma estrela de M = 5Md.\n\nFigura 1: Diagrama HR com reta de R = $200\\,R_\\odot$ intersectando a trajetória evolutiva de uma estrela de M = 5Md\n\nMedindo então a posição desse ponto no diagrama, obtém-se:\n\nlog(L/Ld) = 3.9\n\nlog T = 3.57\n\nDessa forma, a temperatura efetiva é T = 10^(log T) = 10^3.57 ≈ 3700 K.\n\nAssim, a alternativa correta é C (3700 K).\n\n![Figura 1 (Página 27)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q17_fig1.png)\n\n![Figura 2 (Página 28)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q17_fig2.png)",
-      "ferramentas": [
-        "Lei de Stefan-Boltzmann",
-        "Diagrama Hertzsprung-Russell"
-      ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
-    },
-    {
-      "id": "BARRA-2026-TEORICAG-Q18",
-      "disciplina": "Astronomia",
-      "fonte": "Barra Teórica",
-      "ano": 2026,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m5-cap01",
-      "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
-      "tipo": "Objetiva",
-      "enunciado": "**Atenção:** As questões Q18 e Q19 dividem o mesmo contexto e devem ser resolvidas em ordem.\n\nOGLE-TR-56b foi o primeiro exoplaneta descoberto pelo método de trânsito. A figura abaixo mostra uma curva de luz desse planeta na banda I (infravermelho). O eixo x corresponde à fase do trânsito e o eixo y corresponde à magnitude aparente em I.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q18_fig1.png)\n\nCurva de luz do OGLE-TR-56b na banda I. Fonte: https://arxiv.org/abs/astro-ph/0310114.\n\n18. OGLE-TR-56b - Parte 1 (Classe C2 - 14 pontos) Sabendo que o raio da estrela OGLE-TR-56 equivale a $1,1\\,R_\\odot$, estime o raio de OGLE-TR-56b. Considere que durante o trânsito, o disco do planeta chega a estar completamente na frente do disco da estrela.",
-      "alternativas": [
-        {
-          "letra": "A",
-          "texto": "$6,5 \\times 10^{6}$ m"
-        },
-        {
-          "letra": "B",
-          "texto": "$9,4 \\times 10^{6}$ m"
-        },
-        {
-          "letra": "C",
-          "texto": "$3,6 \\times 10^{7}$ m"
-        },
-        {
-          "letra": "D",
-          "texto": "$4,8 \\times 10^{7}$ m"
-        },
-        {
-          "letra": "E",
-          "texto": "$6,1 \\times 10^{7}$ m"
-        },
-        {
-          "letra": "F",
-          "texto": "$9,0 \\times 10^{7}$ m"
-        },
-        {
-          "letra": "G",
-          "texto": "$1,5 \\times 10^{8}$ m"
-        },
-        {
-          "letra": "H",
-          "texto": "$2,1 \\times 10^{8}$ m"
-        }
-      ],
-      "gabarito": "F",
-      "dicas": [
-        "Use a lei de Pogson para relacionar a diferença de magnitude com a fração do disco da estrela ocultada pelo planeta.",
-        "Considere que o raio da estrela é 1,1 vezes o raio terrestre (Rd = $6,96 \\times 10^{8}$ m)."
-      ],
-      "resolucao": "Solução:\n\n(Q 18) A diferença entre a magnitude máxima da estrela durante o trânsito e a magnitude da estrela antes ou após o trânsito ($\\Delta m$) corresponde a aproximadamente 0,015.\n\nA diferença de magnitude durante o trânsito é gerada pela ocultação de parte da área do disco da estrela pelo planeta. A razão entre o fluxo observado da estrela é diretamente proporcional à área não obstruída do disco da estrela.\n\nDessa forma, é possível utilizar a lei de Pogson para obter a razão entre os raios da estrela $R$ e do planeta $r$.\n\n$$\\Delta m = -2.5 \\log \\left( \\frac{\\pi R^2 - \\pi r^2}{\\pi R^2} \\right)$$\n\n0,015 = $-2.5 \\log \\left( \\frac{R^2 - r^2}{R^2} \\right)$\n\n$\\frac{R^2 - r^2}{R^2}$ = 10$^{-0.015/2.5}$\n\n$R^2 - r^2$ = 0,986 $R^2$\n\n$r^2$ = 0,0137 $R^2$\n\n$r$ = 0,117 $R$\n\n$r$ = 0,117 $\\times$ 1,1 $\\times$ $6,96 \\times 10^{8}$ m\n\n$r$ = $9,0 \\times 10^{7}$ m\n\nDessa forma, o raio de OGLE-TR-56b corresponde a aproximadamente $9,0 \\times 10^{7}$ m.\n\nPortanto, a resposta é alternativa F.\n\n![Figura 1 (Página 30)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q19_fig1.png)",
-      "ferramentas": [
-        "Lei de Pogson",
-        "Relação entre diferença de magnitude e fração do disco ocultada"
       ],
       "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
     },
@@ -994,8 +820,8 @@
       "disciplina": "Astronomia",
       "fonte": "Barra Teórica",
       "ano": 2026,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -1006,7 +832,7 @@
         "O raio de Júpiter é aproximadamente $6.96 \\times 10^7$ m, mas para este problema usamos $R_\\odot = 6.96 \\times 10^8$ m e $R_{\\oplus} = 6.38 \\times 10^6$ m.",
         "A inclinação da órbita próxima a 90$\\prime$ é essencial para observar o trânsito."
       ],
-      "resolucao": "Solução:\n\n(Q 18) A diferença entre a magnitude máxima da estrela durante o trânsito e a magnitude da estrela antes ou após o trânsito ($\\Delta m$) corresponde a aproximadamente 0,015.\n\nA diferença de magnitude durante o trânsito é gerada pela ocultação de parte da área do disco da estrela pelo planeta. A razão entre o fluxo observado da estrela é diretamente proporcional à área não obstruída do disco da estrela.\n\nDessa forma, é possível utilizar a lei de Pogson para obter a razão entre os raios da estrela $R$ e do planeta $r$.\n\n$$\\Delta m = -2.5 \\log \\left( \\frac{\\pi R^2 - \\pi r^2}{\\pi R^2} \\right)$$\n\n0,015 = $-2.5 \\log \\left( \\frac{R^2 - r^2}{R^2} \\right)$\n\n$\\frac{R^2 - r^2}{R^2}$ = $10^{-0.015/2.5}$\n\n$R^2 - r^2$ = $0.986 R^2$\n\n$r^2$ = $0.0137 R^2$\n\n$r$ = $0.117 R$\n\n$r$ = $0.117 \\times 1.1 \\times 6.96 \\times 10^{8}$ m\n\n$r$ = $9.0 \\times 10^{7}$ m\n\nDessa forma, o raio de OGLE-TR-56b corresponde a aproximadamente $9.0 \\times 10^{7}$ m.\n\nPortanto, a resposta é alternativa f.\n\n(Q 19) (I-) OGLE-TR-56b passa pelo centro do disco da estrela ou muito próximo ao centro do disco da estrela ao longo do trânsito.\n\nFalso. A imagem abaixo ilustra os quatro contatos de um trânsito, representados pelas variáveis $t_1$, $t_2$, $t_3$ e $t_4$.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q18_fig1.png)\n\nNo caso de um trânsito central, a distância percorrida pelo planeta entre o primeiro contato e o segundo contato do trânsito equivale ao diâmetro do planeta. Com base na curva de luz, é possível estimar uma diferença de fase de aproximadamente 0,01 para o intervalo entre o primeiro contato e o segundo contato. Já a distância entre o segundo contato e o terceiro contato equivale a $2( R - r)$ em um trânsito central. Com base na curva de luz, a diferença de fase entre segundo e o terceiro contato equivale a aproximadamente 0,04.\n\nPortanto, a expressão abaixo, em que $T$ corresponde ao período orbital do planeta, é válida para um trânsito central:\n\n$$\\frac{0.01 T}{0.04 T} = \\frac{2 r}{2( R - r)}$$\n\n$4r = R - r$\n\n$5r = R$\n\n$r = 0.2R$\n\nNo item (a), foi estabelecido que $r = 0.117R$. Dessa forma, como um trânsito central implicaria uma relação de $r = 0.2R$, é possível concluir que o planeta não passa pelo centro do disco da estrela ao longo do trânsito.\n\n(II-) OGLE-TR-56b é uma superterra.\n\nFalso.\n\nO raio do planeta é maior que o raio de Júpiter, o que inviabiliza a possibilidade de OGLE-TR-56b ser um planeta rochoso como uma superterra.\n\n(III-) OGLE-TR-56b é um planeta gasoso.\n\nVerdadeiro. OGLE-TR-56b possui um raio próximo ao raio de Júpiter, o que indica que o planeta é gasoso.\n\n(IV-) OGLE-TR-56 é uma estrela de sequência principal do tipo O.\n\nFalso. As estrelas do tipo O são as maiores da sequência principal e possuem raios maiores que $1.1 R_\\odot$.\n\n(V-) O período orbital de OGLE-TR-56b é consideravelmente mais curto que o da Terra.\n\nVerdadeiro. Em um trânsito central da Terra, a diferença de fase $\\Delta \\phi$ observada entre o segundo contato e o terceiro contato seria aproximadamente a seguinte:\n\n$$\\Delta \\phi = \\frac{2( R_\\odot - R_{\\oplus})}{v_{orb,\\oplus} T_{orb,\\oplus}}$$\n\n$= \\frac{2( R_\\odot - R_{\\oplus}) T_{orb,\\oplus}}{2 \\pi r_{orb,\\oplus} T_{orb,\\oplus}}$\n\n$= \\frac{(R_\\odot - R_{\\oplus})}{\\pi r_{orb,\\oplus}}$\n\n$= \\frac{(6.96 \\times 10^8 - 6.38 \\times 10^6)}{\\pi \\times 1.496 \\times 10^{11}}$\n\n$= 1.5 \\times 10^{-3}$\n\nEssa é uma variação de fase entre o segundo contato e o terceiro contato muito menor que a observada no trânsito de OGLE-TR-56b, que nem é um trânsito central. Isso indica que o período orbital de OGLE-TR-56b é muito mais curto que o da Terra.\n\nNote que o raio de OGLE-TR-56 é comparável ao do Sol. Dessa forma, uma discrepância tão grande entre as diferenças de fase só pode ser explicada por um período orbital muito menor que o da Terra.\n\n(VI-) A órbita de OGLE-TR-56 possui uma inclinação de aproximadamente 90$\\prime$ (edge-on). Ou seja, a órbita do planeta é aproximadamente paralela à linha de visada.\n\nVerdadeiro. Caso a inclinação da órbita de OGLE-TR-56b não fosse próxima a 90$\\prime$, não seria possível observar o seu trânsito.\n\n![Figura 1 (Página 30)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q19_fig1.png)",
+      "resolucao": "Solução:\n\n(Q 18) A diferença entre a magnitude máxima da estrela durante o trânsito e a magnitude da estrela antes ou após o trânsito ($\\Delta m$) corresponde a aproximadamente 0,015.\n\nA diferença de magnitude durante o trânsito é gerada pela ocultação de parte da área do disco da estrela pelo planeta. A razão entre o fluxo observado da estrela é diretamente proporcional à área não obstruída do disco da estrela.\n\nDessa forma, é possível utilizar a lei de Pogson para obter a razão entre os raios da estrela $R$ e do planeta $r$.\n\n$$\\Delta m = -2.5 \\log \\left( \\frac{\\pi R^2 - \\pi r^2}{\\pi R^2} \\right)$$\n\n0,015 = $-2.5 \\log \\left( \\frac{R^2 - r^2}{R^2} \\right)$\n\n$\\frac{R^2 - r^2}{R^2}$ = $10^{-0.015/2.5}$\n\n$R^2 - r^2$ = $0.986 R^2$\n\n$r^2$ = $0.0137 R^2$\n\n$r$ = $0.117 R$\n\n$r$ = $0.117 \\times 1.1 \\times 6.96 \\times 10^{8}$ m\n\n$r$ = $9.0 \\times 10^{7}$ m\n\nDessa forma, o raio de OGLE-TR-56b corresponde a aproximadamente $9.0 \\times 10^{7}$ m.\n\nPortanto, a resposta é alternativa f.\n\n(Q 19) (I-) OGLE-TR-56b passa pelo centro do disco da estrela ou muito próximo ao centro do disco da estrela ao longo do trânsito.\n\nFalso. A imagem abaixo ilustra os quatro contatos de um trânsito, representados pelas variáveis $t_1$, $t_2$, $t_3$ e $t_4$.\n\n![](/questoes/imagens/astronomia/barra/barra_2026_teoricag_ctx_q18_fig1.png)\n\nNo caso de um trânsito central, a distância percorrida pelo planeta entre o primeiro contato e o segundo contato do trânsito equivale ao diâmetro do planeta. Com base na curva de luz, é possível estimar uma diferença de fase de aproximadamente 0,01 para o intervalo entre o primeiro contato e o segundo contato. Já a distância entre o segundo contato e o terceiro contato equivale a $2( R - r)$ em um trânsito central. Com base na curva de luz, a diferença de fase entre segundo e o terceiro contato equivale a aproximadamente 0,04.\n\nPortanto, a expressão abaixo, em que $T$ corresponde ao período orbital do planeta, é válida para um trânsito central:\n\n$$\\frac{0.01 T}{0.04 T} = \\frac{2 r}{2( R - r)}$$\n\n$4r = R - r$\n\n$5r = R$\n\n$r = 0.2R$\n\nNo item (a), foi estabelecido que $r = 0.117R$. Dessa forma, como um trânsito central implicaria uma relação de $r = 0.2R$, é possível concluir que o planeta não passa pelo centro do disco da estrela ao longo do trânsito.\n\n(II-) OGLE-TR-56b é uma superterra.\n\nFalso.\n\nO raio do planeta é maior que o raio de Júpiter, o que inviabiliza a possibilidade de OGLE-TR-56b ser um planeta rochoso como uma superterra.\n\n(III-) OGLE-TR-56b é um planeta gasoso.\n\nVerdadeiro. OGLE-TR-56b possui um raio próximo ao raio de Júpiter, o que indica que o planeta é gasoso.\n\n(IV-) OGLE-TR-56 é uma estrela de sequência principal do tipo O.\n\nFalso. As estrelas do tipo O são as maiores da sequência principal e possuem raios maiores que $1.1 R_\\odot$.\n\n(V-) O período orbital de OGLE-TR-56b é consideravelmente mais curto que o da Terra.\n\nVerdadeiro. Em um trânsito central da Terra, a diferença de fase $\\Delta \\phi$ observada entre o segundo contato e o terceiro contato seria aproximadamente a seguinte:\n\n$$\\Delta \\phi = \\frac{2( R_\\odot - R_{\\oplus})}{v_{orb,\\oplus} T_{orb,\\oplus}}$$\n\n$= \\frac{2( R_\\odot - R_{\\oplus}) T_{orb,\\oplus}}{2 \\pi r_{orb,\\oplus} T_{orb,\\oplus}}$\n\n$= \\frac{(R_\\odot - R_{\\oplus})}{\\pi r_{orb,\\oplus}}$\n\n$= \\frac{(6.96 \\times 10^8 - 6.38 \\times 10^6)}{\\pi \\times 1.496 \\times 10^{11}}$\n\n$= 1.5 \\times 10^{-3}$\n\nEssa é uma variação de fase entre o segundo contato e o terceiro contato muito menor que a observada no trânsito de OGLE-TR-56b, que nem é um trânsito central. Isso indica que o período orbital de OGLE-TR-56b é muito mais curto que o da Terra.\n\nNote que o raio de OGLE-TR-56 é comparável ao do Sol. Dessa forma, uma discrepância tão grande entre as diferenças de fase só pode ser explicada por um período orbital muito menor que o da Terra.\n\n(VI-) A órbita de OGLE-TR-56 possui uma inclinação de aproximadamente 90$\\prime$ (edge-on). Ou seja, a órbita do planeta é aproximadamente paralela à linha de visada.\n\nVerdadeiro. Caso a inclinação da órbita de OGLE-TR-56b não fosse próxima a 90$\\prime$, não seria possível observar o seu trânsito.\n\n![Figura 1 (Página 30)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q19_fig1.png)",
       "ferramentas": [
         "Sistema Solar"
       ],
@@ -1113,7 +939,7 @@
         "Use a conservação de momento angular para relacionar as variações nas distâncias e movimentos próprios.",
         "Aproximação linear é essencial para simplificar o cálculo da distância mínima."
       ],
-      "resolucao": "Solução:\n\nA distância r inicial é encontrada pelo inverso da paralaxe, ou seja, 2 pc.\n\nVamos utilizar a conservação de momento angular. Sendo vt a velocidade tangencial do asteróide e r a sua distância em relação ao Sol, temos:\n\nL = mrvt\n\nSabendo que a velocidade tangencial relaciona-se com o movimento próprio na forma:\n\nvt = µr\n\nPodemos escrever que:\n\nL = mµr²\n\nµ = L/(m r⁻²)\n\nSe houver uma pequena variação ∆µ em µ, haverá uma variação ∆r em r, seguindo a expressão:\n\nµ + ∆µ = L/(m (r + ∆r)⁻²)\n\nµ + ∆µ = L/(m r⁻²) * [1 - 2∆r/r] (aproximação linear)\n\nUtilizando a aproximação, temos:\n\nµ + ∆µ = L/(m r²) - 2L∆r/(m r³)\n\nComo já sabemos que µ = L/(m r²), podemos inferir que:\n\n∆µ = -2L∆r/(m r³)\n\nDividindo ambos os lados por µ, e utilizando que µ = L/(m r²), obtemos:\n\n∆µ/µ = -2∆r/r\n\nDividindo por ∆t e passando tudo para um mesmo lado da equação, temos:\n\n(1/µ)(∆µ/∆t) + 2(r/vr) = 0\n\nvr = - r/(2µ)(∆µ/∆t)\n\nAgora, para concluirmos a resolução da questão, podemos seguir com algumas abordagens distintas.\n\nMétodo 1: Momento Angular\n\nA velocidade total é dada por:\n\nv = √[v²ₜ + v²ᵣ]\n\nNa situação de máxima aproximação, toda a velocidade será radial. Portanto, o momento angular L = mr²µ será igual a mvrmin, ou seja,\n\nv/r = √[(1) + (1/(4µ⁴))(∆µ/∆t)²]\n\nrmin = 1,62 pc\n\nMétodo 2: Geometria\n\nCalculando α:\n\ntan(α) = vt/|vr| = (µr)/(r vr) = µ/(vr)\n\nCom isso, temos:\n\n$$rmin = r sin(\\alpha )$$\n\nrmin = 1,62 pc\n\nResposta: d) 1,62 pc\n\n![Figura 1 (Página 36)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q21_fig1.png)",
+      "resolucao": "Solução:\n\nA distância r inicial é encontrada pelo inverso da paralaxe, ou seja, 2 pc.\n\nVamos utilizar a conservação de momento angular. Sendo vt a velocidade tangencial do asteróide e r a sua distância em relação ao Sol, temos:\n\nL = mrvt\n\nSabendo que a velocidade tangencial relaciona-se com o movimento próprio na forma:\n\nvt = µr\n\nPodemos escrever que:\n\n$$L = mµr^2$$\n\n$$µ = L/(m r⁻^2)$$\n\nSe houver uma pequena variação ∆µ em µ, haverá uma variação ∆r em r, seguindo a expressão:\n\n$$µ + ∆µ = L/(m (r + ∆r)⁻^2)$$\n\nµ + ∆µ = L/(m r⁻²) * [1 - 2∆r/r] (aproximação linear)\n\nUtilizando a aproximação, temos:\n\n$$µ + ∆µ = L/(m r^2) - 2L∆r/(m r^3)$$\n\nComo já sabemos que µ = L/(m r²), podemos inferir que:\n\n$$∆µ = -2L∆r/(m r^3)$$\n\nDividindo ambos os lados por µ, e utilizando que µ = L/(m r²), obtemos:\n\n∆µ/µ = -2∆r/r\n\nDividindo por ∆t e passando tudo para um mesmo lado da equação, temos:\n\n(1/µ)(∆µ/∆t) + 2(r/vr) = 0\n\nvr = - r/(2µ)(∆µ/∆t)\n\nAgora, para concluirmos a resolução da questão, podemos seguir com algumas abordagens distintas.\n\nMétodo 1: Momento Angular\n\nA velocidade total é dada por:\n\n$$v = √[v^2ₜ + v^2ᵣ]$$\n\nNa situação de máxima aproximação, toda a velocidade será radial. Portanto, o momento angular L = mr²µ será igual a mvrmin, ou seja,\n\n$$v/r = √[(1) + (1/(4µ^4))(∆µ/∆t)^2]$$\n\nrmin = 1,62 pc\n\nMétodo 2: Geometria\n\nCalculando α:\n\ntan(α) = vt/|vr| = (µr)/(r vr) = µ/(vr)\n\nCom isso, temos:\n\n$$rmin = r sin(\\alpha )$$\n\nrmin = 1,62 pc\n\nResposta: d) 1,62 pc\n\n![Figura 1 (Página 36)](/questoes/imagens/astronomia/barra/barra_2026_teoricag_q21_fig1.png)",
       "ferramentas": [
         "Conservação do momento angular",
         "Aproximação de Bernoulli (para pequenas variações)"

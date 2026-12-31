@@ -169,9 +169,9 @@
       "disciplina": "Astronomia",
       "fonte": "IOAA",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -185,7 +185,7 @@
         "Lei de Stefan-Boltzmann",
         "Análise de fluxo de energia"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
       "criteriosPontuacao": [
         {
           "id": "c1",

@@ -5,9 +5,9 @@
       "disciplina": "Astronomia",
       "fonte": "IOAA",
       "ano": 2024,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m2-cap02",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -27,7 +27,7 @@
         "Relações gravitacionais",
         "Cálculo integral para energia"
       ],
-      "capituloRelacionado": "M2 · Cap. 02 — Energia Orbital e Momento Angular",
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
       "criteriosPontuacao": [
         {
           "id": "c1",

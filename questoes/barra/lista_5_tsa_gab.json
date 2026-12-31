@@ -47,9 +47,9 @@
       "disciplina": "Astronomia",
       "fonte": "TSA",
       "ano": 2026,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -63,7 +63,7 @@
         "Lei de deslocamento de Wien",
         "Relação massa-luminosidade"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -93,7 +93,7 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "3. LL Aquari (Barra 2025) Um binário é chamado eclipsante quando, na perspectiva de um observador na Terra, as estrelas passam uma em frente da outra (eclipsando uma a outra), de modo a barrar parcial ou integralmente a luz da companheira por alguns instantes. A seguir, está representada a curva de luz do sistema binário eclipsante LL Aquarii.\n\nQuando não há eclipse, a magnitude aparente de LL Aqr é $m_0 = 9,23$ mag.\n\n![Legenda](/questoes/imagens/astronomia/barra/tsa_2026_lista5ts_q03_fig1.png)\n\nFigura 1: Curva de luz de LL Aqr nos momentos de eclipse (SOUTHWORTH, J. 2013)",
+      "enunciado": "3. LL Aquari (Barra 2025) Um binário é chamado eclipsante quando, na perspectiva de um observador na Terra, as estrelas passam uma em frente da outra (eclipsando uma a outra), de modo a barrar parcial ou integralmente a luz da companheira por alguns instantes. A seguir, está representada a curva de luz do sistema binário eclipsante LL Aquarii.\n\nQuando não há eclipse, a magnitude aparente de LL Aqr é $m_0 = 9,23$ mag.\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista5ts_q03_fig1.png)\n\nFigura 1: Curva de luz de LL Aqr nos momentos de eclipse (SOUTHWORTH, J. 2013)",
       "dicas": [
         "Use a equação de Pogson para relacionar magnitudes e fluxos.",
         "O eclipse ocorre quando uma estrela passa na frente da outra, variando a magnitude aparente do sistema."
@@ -133,7 +133,7 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "4. Velocidades Radiais (Barra 2021) Uma estudante de astronomia observa um sistema binário\n\ne tem em mãos o gráfico das velocidades radiais medidas de cada componente em função do\n\ntempo, como mostrado abaixo.\n\nEla fica maravilhada com a quantidade de informações que\n\npodemos obter de um único gráfico.\n\nAssuma que as órbitas das estrelas são circulares e que a inclinação dos planos de órbita em\n\nrelação ao plano do céu são de 90°. Analisando o gráfico, responda:\n\n![Legenda](/questoes/imagens/astronomia/barra/tsa_2026_lista5ts_q04_fig1.png)\n\n**(a)** Qual a velocidade radial do centro de massa do sistema, em km/s?\n\n**(b)** Quais as velocidades v1 e v2 das componentes em relação ao centro de massa do sistema, em km/s?\n\n**(c)** Determine os raios das órbitas das estrelas, r1 e r2, em unidades astronômicas.\n\n**(d)** Determine a massa de cada uma das componentes, m1 e m2, em massas solares.\n\n**(e)** Suponha que a estudante obtenha um gráfico da magnitude pelo tempo do sistema binário. Poderíamos obter as variáveis a seguir combinando o gráfico inicial com o dos eclipses? Responda com S se sim e N se não para cada item. Não é necessário justificar. I. A magnitude aparente de cada estrela; II. O raio de cada estrela; III. A classe espectral de cada estrela; IV. A composição química de cada estrela; V. A distância ao sistema.",
+      "enunciado": "4. Velocidades Radiais (Barra 2021) Uma estudante de astronomia observa um sistema binário\n\ne tem em mãos o gráfico das velocidades radiais medidas de cada componente em função do\n\ntempo, como mostrado abaixo.\n\nEla fica maravilhada com a quantidade de informações que\n\npodemos obter de um único gráfico.\n\nAssuma que as órbitas das estrelas são circulares e que a inclinação dos planos de órbita em\n\nrelação ao plano do céu são de 90°. Analisando o gráfico, responda:\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista5ts_q04_fig1.png)\n\n**(a)** Qual a velocidade radial do centro de massa do sistema, em km/s?\n\n**(b)** Quais as velocidades v1 e v2 das componentes em relação ao centro de massa do sistema, em km/s?\n\n**(c)** Determine os raios das órbitas das estrelas, r1 e r2, em unidades astronômicas.\n\n**(d)** Determine a massa de cada uma das componentes, m1 e m2, em massas solares.\n\n**(e)** Suponha que a estudante obtenha um gráfico da magnitude pelo tempo do sistema binário. Poderíamos obter as variáveis a seguir combinando o gráfico inicial com o dos eclipses? Responda com S se sim e N se não para cada item. Não é necessário justificar. I. A magnitude aparente de cada estrela; II. O raio de cada estrela; III. A classe espectral de cada estrela; IV. A composição química de cada estrela; V. A distância ao sistema.",
       "dicas": [
         "Lembre-se que para sistemas binários circulares, a velocidade radial do centro de massa é constante e igual à média das velocidades radiais das estrelas.",
         "A relação entre as massas e as velocidades em um sistema binário circular é dada pela equação $v_1 m_1 = v_2 m_2$."

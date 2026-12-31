@@ -124,8 +124,8 @@
       "disciplina": "Astronomia",
       "fonte": "USAAAO",
       "ano": 2021,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
@@ -210,7 +210,7 @@
       "subtopico": "Mecânica Celeste",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "1. (20 pontos) Para medir o tempo com precisão fora da Terra, os engenheiros construíram um relógio especial,\n\ncom o design a seguir: há uma fonte de luz que envia partículas de luz (fótons) diretamente para o espelho localizado à distância d da fonte. O espelho envia os fótons de volta ao ponto de partida, onde há um detector. Este pode medir o tempo com precisão porque a velocidade da luz c é constante em todos os pontos.\n\nEm seguida, um grupo de engenheiros construiu uma nave espacial com este relógio especial dentro. Esta nave espacial com um relógio começou a se mover muito rapidamente com velocidade u. Enquanto o observador na nave relatou que não há problemas com o relógio dentro da nave, o observador na Terra notou que o relógio está funcionando de forma diferente em uma nave espacial movendo-se rápido do que no solo.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/usaaao_2021_usaaaose_b06_q01_fig1.png)\n\n**(a)** Dado que o relógio está em repouso, qual é o tempo total (∆tE) de um fóton da fonte até o detector?\n\n**(b)** Qual é a distância total percorrida por um fóton dγ da fonte até o detector na nave espacial se movendo com velocidade u longe da Terra? (Aqui, denotamos que o tempo total de viagem do fóton é ∆tS)\n\n**(c)** Qual é o tempo total ∆tS de um fóton enquanto viaja da fonte até o detector na nave espacial movendo-se? Responda em termos de d, c e β \" v c.\n\n**(d)** Se relacionarmos ∆tE (referencial não-movimento) a ∆tS (referencial movimento), como segue: ∆tS = γ∆tE, qual é o valor de γ? O que é significativo sobre o intervalo de γ?\n\n**(e)** Até aqui, analisamos apenas o movimento da perspectiva de um observador na Terra. Da perspectiva de um observador na nave espacial movendo-se, como os tempos no espaço ∆tS 1 e no planeta ∆tE 1 se relacionam?\n\n**(f) Qual podemos concluir sobre o passo relativo do tempo em dois referenciais diferentes que estão relativamente em movimento um com relação ao outro?",
+      "enunciado": "1. (20 pontos) Para medir o tempo com precisão fora da Terra, os engenheiros construíram um relógio especial,\n\ncom o design a seguir: há uma fonte de luz que envia partículas de luz (fótons) diretamente para o espelho localizado à distância d da fonte. O espelho envia os fótons de volta ao ponto de partida, onde há um detector. Este pode medir o tempo com precisão porque a velocidade da luz c é constante em todos os pontos.\n\nEm seguida, um grupo de engenheiros construiu uma nave espacial com este relógio especial dentro. Esta nave espacial com um relógio começou a se mover muito rapidamente com velocidade u. Enquanto o observador na nave relatou que não há problemas com o relógio dentro da nave, o observador na Terra notou que o relógio está funcionando de forma diferente em uma nave espacial movendo-se rápido do que no solo.\n\n![](/questoes/imagens/astronomia/internacionais/usaaao_2021_usaaaose_b06_q01_fig1.png)\n\n**(a)** Dado que o relógio está em repouso, qual é o tempo total (∆tE) de um fóton da fonte até o detector?\n\n**(b)** Qual é a distância total percorrida por um fóton dγ da fonte até o detector na nave espacial se movendo com velocidade u longe da Terra? (Aqui, denotamos que o tempo total de viagem do fóton é ∆tS)\n\n**(c)** Qual é o tempo total ∆tS de um fóton enquanto viaja da fonte até o detector na nave espacial movendo-se? Responda em termos de d, c e β \" v c.\n\n**(d)** Se relacionarmos ∆tE (referencial não-movimento) a ∆tS (referencial movimento), como segue: ∆tS = γ∆tE, qual é o valor de γ? O que é significativo sobre o intervalo de γ?\n\n**(e)** Até aqui, analisamos apenas o movimento da perspectiva de um observador na Terra. Da perspectiva de um observador na nave espacial movendo-se, como os tempos no espaço ∆tS 1 e no planeta ∆tE 1 se relacionam?\n\n**(f) Qual podemos concluir sobre o passo relativo do tempo em dois referenciais diferentes que estão relativamente em movimento um com relação ao outro?",
       "dicas": [
         "Use um diagrama para visualizar o movimento do fóton e da nave espacial.",
         "Lembre-se que a velocidade da luz é constante em todos os referenciais."
@@ -250,7 +250,7 @@
       "subtopico": "Mecânica Celeste",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "2. (30 pontos) Você quer enviar um foguete com um instrumento para analisar a atmosfera de Júpiter. Para chegar lá, você decide usar uma órbita de transferência Hohmann.\n\n$r_E = 1 \\text{ AU}$ e $r_J = 5 \\text{ AU}$ representam os raios das órbitas circulares da Terra e Júpiter em torno do Sol, respectivamente. $m$, $M_E$, $M_J$ e $M_S$ representam as massas do seu foguete, da Terra, de Júpiter e do Sol, respectivamente. Ignore influências gravitacionais planetárias. Você pode usar quaisquer variáveis que desejar se definir claramente primeiro. Consulte as figuras no final desta questão.\n\nMostre seus cálculos para todas as derivações.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/usaaao_2021_usaaaose_b07_q02_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/usaaao_2021_usaaaose_b07_q02_fig2.png)\n\n**(a)** Explique quais dois (relevantes) quantidades físicas são conservadas durante essa órbita de transferência. Escreva suas afirmações matematicamente.\n\n**(b)** Quanto tempo levará para chegar a Júpiter?\n\n**(c)** Metade do caminho até Júpiter, um cometa irrealista passa próximo ao seu foguete e congelando o combustível. Qual é o máximo de tempo que você pode esperar antes de precisar descongelar o combustível novamente?\n\n**(d)** Sabendo que este cometa vai interferir, seu colega sugere uma órbita de transferência bi-elliptica com um máximo de distância de 12$r_E$. Escreva equações descrevendo quanto tempo levará para chegar a Júpiter. Este solução sempre evitará o cometa? Agora que você comparou os tempos orbitais, quer calcular a diferença na eficiência.\n\n**(e)** Derive o $\\delta v$ para cada transição orbital no Hohmann transfer e some-os para encontrar o total de $\\delta v$.\n\n**(f)** Derive o $\\delta v$ para cada transição orbital na bi-elliptica transfer e some-os para encontrar o total de $\\delta v$.\n\n**(g)** Considerando todos os resultados anteriores, qual órbita de transferência você gostaria usar? Por quê?",
+      "enunciado": "2. (30 pontos) Você quer enviar um foguete com um instrumento para analisar a atmosfera de Júpiter. Para chegar lá, você decide usar uma órbita de transferência Hohmann.\n\n$r_E = 1 \\text{ AU}$ e $r_J = 5 \\text{ AU}$ representam os raios das órbitas circulares da Terra e Júpiter em torno do Sol, respectivamente. $m$, $M_E$, $M_J$ e $M_S$ representam as massas do seu foguete, da Terra, de Júpiter e do Sol, respectivamente. Ignore influências gravitacionais planetárias. Você pode usar quaisquer variáveis que desejar se definir claramente primeiro. Consulte as figuras no final desta questão.\n\nMostre seus cálculos para todas as derivações.\n\n![](/questoes/imagens/astronomia/internacionais/usaaao_2021_usaaaose_b07_q02_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/usaaao_2021_usaaaose_b07_q02_fig2.png)\n\n**(a)** Explique quais dois (relevantes) quantidades físicas são conservadas durante essa órbita de transferência. Escreva suas afirmações matematicamente.\n\n**(b)** Quanto tempo levará para chegar a Júpiter?\n\n**(c)** Metade do caminho até Júpiter, um cometa irrealista passa próximo ao seu foguete e congelando o combustível. Qual é o máximo de tempo que você pode esperar antes de precisar descongelar o combustível novamente?\n\n**(d)** Sabendo que este cometa vai interferir, seu colega sugere uma órbita de transferência bi-elliptica com um máximo de distância de 12$r_E$. Escreva equações descrevendo quanto tempo levará para chegar a Júpiter. Este solução sempre evitará o cometa? Agora que você comparou os tempos orbitais, quer calcular a diferença na eficiência.\n\n**(e)** Derive o $\\delta v$ para cada transição orbital no Hohmann transfer e some-os para encontrar o total de $\\delta v$.\n\n**(f)** Derive o $\\delta v$ para cada transição orbital na bi-elliptica transfer e some-os para encontrar o total de $\\delta v$.\n\n**(g)** Considerando todos os resultados anteriores, qual órbita de transferência você gostaria usar? Por quê?",
       "dicas": [
         "Use a terceira lei de Kepler para calcular o período orbital.",
         "A diferença entre as velocidades orbitais é crucial para determinar $\\delta v$."
@@ -362,9 +362,9 @@
       "disciplina": "Astronomia",
       "fonte": "USAAAO",
       "ano": 2021,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -377,7 +377,7 @@
       "ferramentas": [
         "Sistema Solar"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
       "criteriosPontuacao": [
         {
           "id": "c1",

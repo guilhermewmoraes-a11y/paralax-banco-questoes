@@ -5,9 +5,9 @@
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m3-cap01",
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -57,16 +57,16 @@
           "peso": 10
         }
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
     },
     {
       "id": "OLAA-2022-INDGRUPSOL-Q02",
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -86,7 +86,7 @@
         "Equações de movimento angular",
         "Relação entre velocidade escalar e angular"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -110,9 +110,9 @@
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -126,7 +126,7 @@
         "Lei das Órbitas de Kepler",
         "Cálculo de velocidade orbital em elipses"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -157,7 +157,7 @@
       "subtopico": "Galáxias & Cosmologia",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "XIV OLAA 2022 – Panamá\n\nGráfico: Velocidade radial versus distância\n\nA constante de Hubble pode ser estimada a partir da inclinação do gráfico da velocidade radial × distância.\n\n$H_0 = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{32 000 - 11 700}{340 - 120} \\implies H_0 = 92,3\\ \\mathrm{km/s/Mpc}$\n\nTabela 1: Aglomerado de galáxias\n\n| Número da galáxia | Diâmetro (D) (mm) | Distância (d) (Mpc) | Linha espectral | Deslocamento (Angstroms) | Redshift ($z$) | Velocidade radial ($\\mathrm{km/s}$) |\n|-------------------|--------------------|---------------------|-----------------|------------------------|------------------|----------------------------------|\n| Coma 1            | 43                  | 83.7                | CaII H          | 76                     | 0.019             | 5 700                            |\n| Coma 2            | 30                  | 120                 | CaII K          | 76                     | 0.019             | 5 700                            |\n| Coma 3            | 46                  | 78.2                | Banda-G         | 86                     | 0.019             | 5 700                            |\n| Bootes 1          | 12                  | 300                 | CaII H          | 511                    | 0.11              | 33 000                           |\n| Bootes 2          | 18                  | 200                 | CaII K          | 517                    | 0.11              | 33 000                           |\n| Bootes 3          | 18                  | 200                 | Banda-G         | Não se aplica          | -                | -                                |\n| Corona Borealis 1 | 18                  | 200                 | CaII H          | 276                    | 0.06              | 18 000                           |\n| Corona Borealis 2 | 19                  | 189.5               | CaII K          | 278                    | 0.06              | 18 000                           |\n| Corona Borealis 3 | 16                  | 225                 | Banda-G         | Não se aplica          | -                | -                                |\n| Osa Mayor I 1     | 33                  | 109.1               | CaII H          | 196                    | 0.04              | 12 000                           |\n| Osa Mayor I 2     | 23                  | 180                 | CaII K          | 189                    | 0.04              | 12 000                           |\n| Osa Mayor I 3     | 17                  | 211.8               | Banda-G         | Não se aplica          | -                | -                                |\n| Osa Mayor II 1    | 11                  | 327.3               | CaII H          | 551                    | 0.12              | 36 000                           |\n| Osa Mayor II 2    | 6                   | 600                 | CaII K          | Não se aplica          | -                | -                                |\n| Osa Mayor II 3    | 9                   | 400                 | Banda-G         | Não se aplica          | -                | -                                |\n\nXIV OLAA 2022 – Panamá\n\nFigura 1: Gráfico de velocidade radial versus distância (Página 8)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig1.png)\n\nFigura 2: Tabela de aglomerados de galáxias (Página 8)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig2.png)\n\nFigura 3: Gráfico detalhado da velocidade radial (Página 9)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig3.png)\n\nFigura 4: Tabela de aglomerados de galáxias com detalhes (Página 9)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig4.png)\n\nFigura 5: Gráfico da velocidade radial em diferentes escalas (Página 9)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig5.png)\n\nFigura 6: Tabela de aglomerados com detalhes adicionais (Página 9)\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig6.png)\n\n| **(a)** Analisando a Figura 1, temos que a velocidade radial da estrela HD49798, dada pelos pontos do gráfico, oscila entre +130 km/s (aproximação) e – 110 km/s (afastamento). Como as velocidades não coincidem em módulo, significa que o centro de massa do sistema está em movimento. Como o módulo da velocidade de aproximação é maior que a de afastamento, significa que o centro de massa do sistema está se aproximando do observador. Já o valor da velocidade do centro de massa será dado por: $|v_{CM} - v_{HD}| = 130$ $v_{CM} + v_{HD} = -110 \\implies 2v_{CM} = 20 \\implies v_{CM} = 10\\ \\mathrm{km/s}$ |\n\n**(b)** Considerando o raio $r$ da órbita da estrela HD49798 circular, temos: $v_{HD} = \\omega r$, $\\omega = \\frac{2\\pi}{T}$ $\\implies r = \\frac{v_{HD} T}{2\\pi} = \\frac{120 \\times 1,55 \\times 24 \\times 3600}{2\\pi} = 2,558 \\times 10^6\\ \\mathrm{km}\\implies r = 0,017\\ \\mathrm{UA}$\n\n**(c)** Quando a fonte de raios-X tiver o máximo afastamento, teremos o maior tempo de atraso dos raios-X e, consequentemente, o menor tempo de atraso será quando a fonte de raios-X estiver mais próxima do observador. Analisando a Figura 1 (linha contínua), temos que a amplitude estre estas duas situações é cerca de 20 segundos. Portanto, o raio $R$ da órbita da fonte de raios-X é: $c = \\frac{2R}{\\Delta t} \\implies R = \\frac{c \\Delta t}{2} = \\frac{3 \\times 10^5 \\times 20}{2} = 3 \\times 10^6\\ \\mathrm{km}\\implies R = 0,020\\ \\mathrm{UA}$\n\n**(d)** Da 3ª Lei de Kepler, para período em anos e distâncias em UA, temos que a soma das massas da estrela HD49798 $M_1$ e da fonte de raios-X $M_2$ (anã branca), em massas solares, valem: $\\frac{T^2}{(r + R}^3} = \\frac{1}{M_1 + M_2} \\implies M_1 + M_2 = \\left(0,017 + 0,020\\right)^3 \\times \\left(\\frac{365}{1,55}\\right)^2 \\Rightarrow M_1 + M_2 = 2,81$",
+      "enunciado": "XIV OLAA 2022 – Panamá\n\nGráfico: Velocidade radial versus distância\n\nA constante de Hubble pode ser estimada a partir da inclinação do gráfico da velocidade radial × distância.\n\n$H_0 = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{32 000 - 11 700}{340 - 120} \\implies H_0 = 92,3\\ \\mathrm{km/s/Mpc}$\n\nTabela 1: Aglomerado de galáxias\n\n| Número da galáxia | Diâmetro (D) (mm) | Distância (d) (Mpc) | Linha espectral | Deslocamento (Angstroms) | Redshift ($z$) | Velocidade radial ($\\mathrm{km/s}$) |\n|-------------------|--------------------|---------------------|-----------------|------------------------|------------------|----------------------------------|\n| Coma 1            | 43                  | 83.7                | CaII H          | 76                     | 0.019             | 5 700                            |\n| Coma 2            | 30                  | 120                 | CaII K          | 76                     | 0.019             | 5 700                            |\n| Coma 3            | 46                  | 78.2                | Banda-G         | 86                     | 0.019             | 5 700                            |\n| Bootes 1          | 12                  | 300                 | CaII H          | 511                    | 0.11              | 33 000                           |\n| Bootes 2          | 18                  | 200                 | CaII K          | 517                    | 0.11              | 33 000                           |\n| Bootes 3          | 18                  | 200                 | Banda-G         | Não se aplica          | -                | -                                |\n| Corona Borealis 1 | 18                  | 200                 | CaII H          | 276                    | 0.06              | 18 000                           |\n| Corona Borealis 2 | 19                  | 189.5               | CaII K          | 278                    | 0.06              | 18 000                           |\n| Corona Borealis 3 | 16                  | 225                 | Banda-G         | Não se aplica          | -                | -                                |\n| Osa Mayor I 1     | 33                  | 109.1               | CaII H          | 196                    | 0.04              | 12 000                           |\n| Osa Mayor I 2     | 23                  | 180                 | CaII K          | 189                    | 0.04              | 12 000                           |\n| Osa Mayor I 3     | 17                  | 211.8               | Banda-G         | Não se aplica          | -                | -                                |\n| Osa Mayor II 1    | 11                  | 327.3               | CaII H          | 551                    | 0.12              | 36 000                           |\n| Osa Mayor II 2    | 6                   | 600                 | CaII K          | Não se aplica          | -                | -                                |\n| Osa Mayor II 3    | 9                   | 400                 | Banda-G         | Não se aplica          | -                | -                                |\n\nXIV OLAA 2022 – Panamá\n\nFigura 1: Gráfico de velocidade radial versus distância (Página 8)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig1.png)\n\nFigura 2: Tabela de aglomerados de galáxias (Página 8)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig2.png)\n\nFigura 3: Gráfico detalhado da velocidade radial (Página 9)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig3.png)\n\nFigura 4: Tabela de aglomerados de galáxias com detalhes (Página 9)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig4.png)\n\nFigura 5: Gráfico da velocidade radial em diferentes escalas (Página 9)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig5.png)\n\nFigura 6: Tabela de aglomerados com detalhes adicionais (Página 9)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2022_indgrupsol_q04_fig6.png)\n\n| **(a)** Analisando a Figura 1, temos que a velocidade radial da estrela HD49798, dada pelos pontos do gráfico, oscila entre +130 km/s (aproximação) e – 110 km/s (afastamento). Como as velocidades não coincidem em módulo, significa que o centro de massa do sistema está em movimento. Como o módulo da velocidade de aproximação é maior que a de afastamento, significa que o centro de massa do sistema está se aproximando do observador. Já o valor da velocidade do centro de massa será dado por: $|v_{CM} - v_{HD}| = 130$ $v_{CM} + v_{HD} = -110 \\implies 2v_{CM} = 20 \\implies v_{CM} = 10\\ \\mathrm{km/s}$ |\n\n**(b)** Considerando o raio $r$ da órbita da estrela HD49798 circular, temos: $v_{HD} = \\omega r$, $\\omega = \\frac{2\\pi}{T}$ $\\implies r = \\frac{v_{HD} T}{2\\pi} = \\frac{120 \\times 1,55 \\times 24 \\times 3600}{2\\pi} = 2,558 \\times 10^6\\ \\mathrm{km}\\implies r = 0,017\\ \\mathrm{UA}$\n\n**(c)** Quando a fonte de raios-X tiver o máximo afastamento, teremos o maior tempo de atraso dos raios-X e, consequentemente, o menor tempo de atraso será quando a fonte de raios-X estiver mais próxima do observador. Analisando a Figura 1 (linha contínua), temos que a amplitude estre estas duas situações é cerca de 20 segundos. Portanto, o raio $R$ da órbita da fonte de raios-X é: $c = \\frac{2R}{\\Delta t} \\implies R = \\frac{c \\Delta t}{2} = \\frac{3 \\times 10^5 \\times 20}{2} = 3 \\times 10^6\\ \\mathrm{km}\\implies R = 0,020\\ \\mathrm{UA}$\n\n**(d)** Da 3ª Lei de Kepler, para período em anos e distâncias em UA, temos que a soma das massas da estrela HD49798 $M_1$ e da fonte de raios-X $M_2$ (anã branca), em massas solares, valem: $\\frac{T^2}{(r + R}^3} = \\frac{1}{M_1 + M_2} \\implies M_1 + M_2 = \\left(0,017 + 0,020\\right)^3 \\times \\left(\\frac{365}{1,55}\\right)^2 \\Rightarrow M_1 + M_2 = 2,81$",
       "dicas": [
         "Verifique se a velocidade do centro de massa está correta ao analisar as oscilações da estrela HD49798.",
         "Calcule o raio orbital usando a relação entre período e velocidade radial para sistemas binários."
@@ -240,9 +240,9 @@
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2022,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -256,7 +256,7 @@
         "Equações da órbita elíptica",
         "Relação entre velocidade orbital e parâmetros orbitais"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
       "criteriosPontuacao": [
         {
           "id": "c1",

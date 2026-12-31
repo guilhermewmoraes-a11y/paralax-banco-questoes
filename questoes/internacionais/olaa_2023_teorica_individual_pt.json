@@ -5,9 +5,9 @@
       "disciplina": "Astronomia",
       "fonte": "OLAA",
       "ano": 2023,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m5-cap01",
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -21,7 +21,7 @@
           "legenda": "Figura 3 (Página 3)"
         }
       ],
-      "enunciado": "Binárias Eclipsantes: distância e propriedades do sistema\n\n(32 pontos)\n\nEstrelas binárias cujo plano orbital se encontram ao longo da linha de visada (Lv) apresentam eclipses sempre que uma das estrelas passa na frente da outra. As informações obtidas a partir da curva de luz e das observações espectroscópicas revelam informações suficientes para nos permitir calcular a massa, o raio e a temperatura efetiva de cada estrela, bem como a distância até o sistema. Este é um dos métodos para determinar a distância a outras galáxias e, como tal, é importante na determinação da constante de Hubble.\n\nVocê usará dados de um sistema binário para obter os parâmetros mencionados (os sublinhados). Considere o sistema KIC 8736245 observado pelo telescópio espacial Kepler. A Figura 1 mostra a curva de luz do sistema KIC 8736245. O plano orbital é ao longo da linha de visada (visto lateralmente) e a órbita é circular.\n\n![Legenda](/questoes/imagens/astronomia/internacionais/olaa_2023_ind_b01_q01_fig1.png)\n\nFigura 1: Dados acessados de Fetherolf et al., AJ 158, 198 (2019)",
+      "enunciado": "Binárias Eclipsantes: distância e propriedades do sistema\n\n(32 pontos)\n\nEstrelas binárias cujo plano orbital se encontram ao longo da linha de visada (Lv) apresentam eclipses sempre que uma das estrelas passa na frente da outra. As informações obtidas a partir da curva de luz e das observações espectroscópicas revelam informações suficientes para nos permitir calcular a massa, o raio e a temperatura efetiva de cada estrela, bem como a distância até o sistema. Este é um dos métodos para determinar a distância a outras galáxias e, como tal, é importante na determinação da constante de Hubble.\n\nVocê usará dados de um sistema binário para obter os parâmetros mencionados (os sublinhados). Considere o sistema KIC 8736245 observado pelo telescópio espacial Kepler. A Figura 1 mostra a curva de luz do sistema KIC 8736245. O plano orbital é ao longo da linha de visada (visto lateralmente) e a órbita é circular.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2023_ind_b01_q01_fig1.png)\n\nFigura 1: Dados acessados de Fetherolf et al., AJ 158, 198 (2019)",
       "dicas": [
         "Use a curva de luz para medir o período orbital",
         "Relacione os raios das estrelas com a duração do eclipse"
@@ -58,7 +58,7 @@
           "peso": 20
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia"
     },
     {
       "id": "OLAA-2023-IND-B02-Q02",

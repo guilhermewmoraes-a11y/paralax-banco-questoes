@@ -5,9 +5,9 @@
       "disciplina": "Astronomia",
       "fonte": "TSA",
       "ano": 2026,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m3-cap01",
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -21,7 +21,7 @@
         "Relações de latitude e longitude",
         "Culminação superior"
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -91,9 +91,9 @@
       "disciplina": "Astronomia",
       "fonte": "TSA",
       "ano": 2026,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -107,7 +107,7 @@
         "Fórmula da velocidade angular",
         "Comparação de velocidades (Mach)"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -137,7 +137,7 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "4. Sol e Lua (OLAA 2011) A figura a seguir representa um segmento do céu, num dado instante,\n\nem que são mostrados o equador celeste, a eclíptica e a trajetória aparente da Lua no céu. A Lua e Sol definem, aproximadamente, a escala da figura. Observe com atenção todos os detalhes da figura.\n\n![Legenda](/questoes/imagens/astronomia/barra/tsa_2026_lista1ts_q04_fig1.png)\n\n**(a)** Desenhe a posição do Sol aproximadamente 24 h depois da posição Sol 1. Denomine-a Sol 2.\n\n**(b)** Quantos dias, aproximadamente, levará o Sol para atingir o equinócio? Respeite a escala da figura.\n\n**(c)** Desenhe a posição do Sol no equinócio e denomine-a Sol 3. Diga o nome da estação do ano que começa no hemisfério Sul quando o Sol está nesta posição.\n\n**(d)** Desenhe a posição da Lua, aproximadamente, 1 h depois da posição Lua 1. Denomine-a Lua 2.\n\n**(e)** Estime em quantas horas a Lua atingirá o nodo descendente de sua órbita em relação à eclíptica.",
+      "enunciado": "4. Sol e Lua (OLAA 2011) A figura a seguir representa um segmento do céu, num dado instante,\n\nem que são mostrados o equador celeste, a eclíptica e a trajetória aparente da Lua no céu. A Lua e Sol definem, aproximadamente, a escala da figura. Observe com atenção todos os detalhes da figura.\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista1ts_q04_fig1.png)\n\n**(a)** Desenhe a posição do Sol aproximadamente 24 h depois da posição Sol 1. Denomine-a Sol 2.\n\n**(b)** Quantos dias, aproximadamente, levará o Sol para atingir o equinócio? Respeite a escala da figura.\n\n**(c)** Desenhe a posição do Sol no equinócio e denomine-a Sol 3. Diga o nome da estação do ano que começa no hemisfério Sul quando o Sol está nesta posição.\n\n**(d)** Desenhe a posição da Lua, aproximadamente, 1 h depois da posição Lua 1. Denomine-a Lua 2.\n\n**(e)** Estime em quantas horas a Lua atingirá o nodo descendente de sua órbita em relação à eclíptica.",
       "dicas": [
         "O movimento aparente do Sol e Lua no céu é resultado da rotação terrestre e das órbitas relativas.",
         "Use a escala fornecida para estimar distâncias angulares."
@@ -177,7 +177,7 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "5. Tempo Solar (OLAA 2011 - Adaptado) Considere um barco situado em longitude de 32\" W.\n\nO marinheiro tem seu relógio quebrado, mas vê o Sol sobre o meridiano superior do lugar em 21 de dezembro.\n\n![Legenda](/questoes/imagens/astronomia/barra/tsa_2026_lista1ts_q05_fig1.png)",
+      "enunciado": "5. Tempo Solar (OLAA 2011 - Adaptado) Considere um barco situado em longitude de 32\" W.\n\nO marinheiro tem seu relógio quebrado, mas vê o Sol sobre o meridiano superior do lugar em 21 de dezembro.\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista1ts_q05_fig1.png)",
       "alternativas": [
         {
           "letra": "A",
@@ -201,7 +201,7 @@
         "O tempo sideral local é calculado pela ascensão reta solar no solstício de dezembro (18h).",
         "Um relógio de Sol indica meio-dia quando o Sol está em culminação superior."
       ],
-      "resolucao": "Solução:\n\n(a) No Equinócio Vernal (março), a ascensão reta solar é nula. Ao definir o sistema de ascensão reta, é intuitivo pensar que fazemos isso de forma que a ascensão reta solar aumente. No solstício de junho, ela é 6h, no equinócio de setembro, 12h, e no solstício de dezembro, 18h.\n\nO Tempo Sideral Local é o ângulo horário do ponto vernal. Da forma como definimos o ângulo horário e a ascensão reta, é sempre verdadeiro, para qualquer astro dado, que a soma de seu ângulo horário com sua ascensão reta seja o Tempo Sideral Local.\n\nNo caso dado, se o Sol passa pelo meridiano superior (ângulo horário nulo), então o tempo sideral é a ascensão reta do Sol, 18h.\n\n(b) Um relógio de Sol indicaria meio-dia (Sol em culminação superior).\n\n(c) Se o Sol está no meridiano 32\" W, o ângulo horário solar em Greenwich é 23\", isto é, 2h08m. O horário aparente é o ângulo horário solar acrescido de 12h (e corrigido para o intervalo 0 – 24h, se necessário), portanto, 14h 08min.\n\n(d) A trajetória do Sol é paralela ao Equador. Sendo assim, podemos traçar o polo visível na imagem. Sabendo que estamos observando o poente (a oeste), percebemos que o polo elevado aponta para norte, ou seja, trata-se do polo norte. Por fim, a altura se obtém pela altura do polo, i.e., 57\" N.\n\n![Legenda](/questoes/imagens/astronomia/barra/tsa_2026_lista1ts_q05_fig2.png)",
+      "resolucao": "Solução:\n\n(a) No Equinócio Vernal (março), a ascensão reta solar é nula. Ao definir o sistema de ascensão reta, é intuitivo pensar que fazemos isso de forma que a ascensão reta solar aumente. No solstício de junho, ela é 6h, no equinócio de setembro, 12h, e no solstício de dezembro, 18h.\n\nO Tempo Sideral Local é o ângulo horário do ponto vernal. Da forma como definimos o ângulo horário e a ascensão reta, é sempre verdadeiro, para qualquer astro dado, que a soma de seu ângulo horário com sua ascensão reta seja o Tempo Sideral Local.\n\nNo caso dado, se o Sol passa pelo meridiano superior (ângulo horário nulo), então o tempo sideral é a ascensão reta do Sol, 18h.\n\n(b) Um relógio de Sol indicaria meio-dia (Sol em culminação superior).\n\n(c) Se o Sol está no meridiano 32\" W, o ângulo horário solar em Greenwich é 23\", isto é, 2h08m. O horário aparente é o ângulo horário solar acrescido de 12h (e corrigido para o intervalo 0 – 24h, se necessário), portanto, 14h 08min.\n\n(d) A trajetória do Sol é paralela ao Equador. Sendo assim, podemos traçar o polo visível na imagem. Sabendo que estamos observando o poente (a oeste), percebemos que o polo elevado aponta para norte, ou seja, trata-se do polo norte. Por fim, a altura se obtém pela altura do polo, i.e., 57\" N.\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista1ts_q05_fig2.png)",
       "ferramentas": [
         "Ascensão reta solar",
         "Tempo sideral local"
@@ -279,7 +279,7 @@
       "subtopico": "Carta Celeste & Observação",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "7. Fotografias Astronômicas (OLAA 2012 - Adaptado) Sobre a imagem abaixo, responda:\n\n![Legenda](/questoes/imagens/astronomia/barra/tsa_2026_lista1ts_q07_fig1.png)",
+      "enunciado": "7. Fotografias Astronômicas (OLAA 2012 - Adaptado) Sobre a imagem abaixo, responda:\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista1ts_q07_fig1.png)",
       "dicas": [
         "O polo celeste Norte indica que o observador está no hemisfério norte.",
         "A velocidade angular das estrelas é de $360^\\circ$ em 24 horas, ou seja, $15^\\circ$ por hora."
@@ -445,7 +445,7 @@
         "Use a fórmula da diferença de altura entre horizontes (DIP) para calcular o ângulo θ.",
         "Aplicar a relação geométrica w = d · tanθ · (1/cos60° - 1)."
       ],
-      "resolucao": "Solução:\n\nA elevação de um observador em relação ao solo expande seu horizonte sensível, que passa a ser uma circunferência paralela ao horizonte racional. Assumindo a Terra esférica, a diferença de altura entre os horizontes (DIP), pode ser calculada por:\n\nθ = arccos(R / (R + h))\n\nGeometricamente, temos:\n\n![Figura 3 (Página 17)](/questoes/imagens/astronomia/barra/tsa_2026_lista1ts_q11_fig3.png)\n\n$$w = d · tan \\theta · (1/cos 60° - 1)$$\n\ny = 2 · d · tan 45°\n\nAssim:\n\n$$w/y = [tan \\theta · (1/cos 60° - 1)] / [2 · tan 45°]$$\n\nSubstituindo os valores conhecidos e simplificando, obtemos:\n\nw/y = 6 × 10⁻³\n\n![Figura 2 (Página 16)](/questoes/imagens/astronomia/barra/tsa_2026_lista1ts_q11_fig2.png)",
+      "resolucao": "Solução:\n\nA elevação de um observador em relação ao solo expande seu horizonte sensível, que passa a ser uma circunferência paralela ao horizonte racional. Assumindo a Terra esférica, a diferença de altura entre os horizontes (DIP), pode ser calculada por:\n\nθ = arccos(R / (R + h))\n\nGeometricamente, temos:\n\n![Figura 3 (Página 17)](/questoes/imagens/astronomia/barra/tsa_2026_lista1ts_q11_fig3.png)\n\n$$w = d · tan \\theta · (1/cos 60° - 1)$$\n\ny = 2 · d · tan 45°\n\nAssim:\n\n$$w/y = [tan \\theta · (1/cos 60° - 1)] / [2 · tan 45°]$$\n\nSubstituindo os valores conhecidos e simplificando, obtemos:\n\n$$w/y = 6 × 10⁻^3$$\n\n![Figura 2 (Página 16)](/questoes/imagens/astronomia/barra/tsa_2026_lista1ts_q11_fig2.png)",
       "ferramentas": [
         "Geometria esférica",
         "Relações trigonométricas"

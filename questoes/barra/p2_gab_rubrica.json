@@ -180,7 +180,7 @@
           "legenda": "Figura 1 (Página 9)"
         }
       ],
-      "enunciado": "5. LL Aqr (30 pontos) Um binário é chamado eclipsante quando, na perspectiva de um observador na Terra, as estrelas passam uma em frente da outra (eclipsando uma a outra), de modo a barrar parcial ou integralmente a luz da companheira por alguns instantes. A seguir, está representada a curva de luz do sistema binário eclipsante LL Aquarii. Quando não há eclipse, a magnitude aparente de LL Aqr é $m_0 = 9,23$ mag.\n\n![Legenda](https://astronomiaolimpica.paralax.io/barra/2025/p2gabrub_q05_fig1.png)\n\n**Termos da figura:** Curva de luz (Light curve); LL Aqr (LL Aquarii); SOUTHWORTH, J. 2013\n\n**(a)** (10 pontos) Seja $m_1$ a magnitude de uma das componentes do binário, determine a magnitude $m_2$ da outra componente em função de $m_1$ e $m_0$. Determine a magnitude de cada componente do binário para cada uma das hipóteses:\n\n**(b)** (10 pontos) A estrela de menor temperatura também é a de menor raio.\n\n**(c)** (10 pontos) A estrela de maior temperatura é a de menor raio.",
+      "enunciado": "5. LL Aqr (30 pontos) Um binário é chamado eclipsante quando, na perspectiva de um observador na Terra, as estrelas passam uma em frente da outra (eclipsando uma a outra), de modo a barrar parcial ou integralmente a luz da companheira por alguns instantes. A seguir, está representada a curva de luz do sistema binário eclipsante LL Aquarii. Quando não há eclipse, a magnitude aparente de LL Aqr é $m_0 = 9,23$ mag.\n\n![](https://astronomiaolimpica.paralax.io/barra/2025/p2gabrub_q05_fig1.png)\n\n**Termos da figura:** Curva de luz (Light curve); LL Aqr (LL Aquarii); SOUTHWORTH, J. 2013\n\n**(a)** (10 pontos) Seja $m_1$ a magnitude de uma das componentes do binário, determine a magnitude $m_2$ da outra componente em função de $m_1$ e $m_0$. Determine a magnitude de cada componente do binário para cada uma das hipóteses:\n\n**(b)** (10 pontos) A estrela de menor temperatura também é a de menor raio.\n\n**(c)** (10 pontos) A estrela de maior temperatura é a de menor raio.",
       "dicas": [
         "Use a equação de Pogson para relacionar magnitudes e fluxos.",
         "O eclipse ocorre quando uma estrela oculta a outra, alterando temporariamente a magnitude aparente."
@@ -226,7 +226,7 @@
           "legenda": "Figura 1 (Página 13)"
         }
       ],
-      "enunciado": "6. Elon Mosca e sua Lua (30 pontos) Preocupado com a chegada alheia na Lua, Elon Mosca decide ejetá-la radialmente de sua órbita em torno da Terra, o que será feito por meio de uma colisão com um projétil com o menor momento linear $\\p$ possível, desde que atendendo às condições propostas. Qual será o módulo de $\\vec{p}$ (em kg m s$^{-1}$) e o valor absoluto (em graus) do ângulo $\\theta$ entre a direção radial terrestre e o vetor velocidade do projétil? Considere que a colisão é perfeitamente inelástica e que as únicas interações gravitacionais ocorrem entre a Terra e a Lua, cuja órbita é suposta circular.\n\n![Legenda](astronomia/barra/barra_2025_p2gabrub_q06_fig1.png)\n\n**Termos da figura:** Semi-eixo maior (Semimajor axis); Distância (Distance); ...",
+      "enunciado": "6. Elon Mosca e sua Lua (30 pontos) Preocupado com a chegada alheia na Lua, Elon Mosca decide ejetá-la radialmente de sua órbita em torno da Terra, o que será feito por meio de uma colisão com um projétil com o menor momento linear $\\p$ possível, desde que atendendo às condições propostas. Qual será o módulo de $\\vec{p}$ (em kg m s$^{-1}$) e o valor absoluto (em graus) do ângulo $\\theta$ entre a direção radial terrestre e o vetor velocidade do projétil? Considere que a colisão é perfeitamente inelástica e que as únicas interações gravitacionais ocorrem entre a Terra e a Lua, cuja órbita é suposta circular.\n\n![](astronomia/barra/barra_2025_p2gabrub_q06_fig1.png)\n\n**Termos da figura:** Semi-eixo maior (Semimajor axis); Distância (Distance); ...",
       "alternativas": [
         {
           "letra": "A",
@@ -262,13 +262,13 @@
       "disciplina": "Astronomia",
       "fonte": "Barra Teórica",
       "ano": 2025,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "7. Supernovas Super-luminosas (40 pontos) Em 2019, uma pesquisa detectou e estudou uma amostra de Supernovas Super-luminosas, em especial as de tipo I (SLSNe I), com dados da missão Dark Energy Survey (DES). Como os valores de redshift são consideráveis, a lei de Hubble já não é uma boa aproximação para as distâncias luminosas. Para três dos eventos estudados, as distâncias, calculadas pelo modelo ΛCDM, são entregues na tabela a seguir.\n\nÍndice | Nome | z | Distância Luminosa (Gpc)\n\n1 | DES15C3hav | 0,390 | 2,11\n\n2 | DES16C3dmp | 0,565 | 3,28\n\n3 | DES14C1rhg | 0,481 | 2,73\n\nPara esses mesmos três eventos, seguem (na próxima página) as curvas de luz na banda r, i.e., a magnitude aparente em função do tempo (em dias) nesse filtro. A linha tracejada só indica quando o evento foi classificado como SLSN I.\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2025_p2gabrub_q07_fig1.png)\n\n![Legenda](/questoes/imagens/astronomia/barra/barra_2025_p2gabrub_q07_fig2.png)\n\n**(a)** (10 pontos) Determine a magnitude absoluta de pico para as SLSNe I em questão.\n\n**(b)** (10 pontos) A título de comparação, estime a magnitude absoluta bolométrica da Via Láctea, supondo que ela abrigue 500 bilhões de estrelas, e que a estrela média tenha um décimo da luminosidade solar.\n\n**(c)** (10 pontos) Os histogramas a seguir (na próxima página) comparam a quantidade de SLSNe I em função da magnitude absoluta do pico, utilizando dessa vez a banda 4000. À esquerda, estão representados os eventos encontrados com os dados do DES; à direita, os eventos que já estavam presentes na literatura antes do estudo. Estime a magnitude absoluta média das SLNe I para cada uma das amostras, ou seja, as encontradas com dados do DES e as pré-existentes na literatura. Dado: Uma das formas de estimar o valor médio de um histograma é encontrando a linha vertical que divide o gráfico em duas figuras de áreas iguais.\n\n**(d)** (10 pontos) Tanto visualmente quanto pelo resultado do item anterior, observamos que as amostras têm distribuições distintas. Contudo, magnitudes absolutas são características intrínsecas dos eventos (ou seja, independem do instrumento óptico). Sendo assim, elenque um motivo que poderia explicar por que as amostras coletadas com o DES se distinguem daquelas na literatura anterior. Justificativas por ruídos estatísticos não serão pontuadas.",
+      "enunciado": "7. Supernovas Super-luminosas (40 pontos) Em 2019, uma pesquisa detectou e estudou uma amostra de Supernovas Super-luminosas, em especial as de tipo I (SLSNe I), com dados da missão Dark Energy Survey (DES). Como os valores de redshift são consideráveis, a lei de Hubble já não é uma boa aproximação para as distâncias luminosas. Para três dos eventos estudados, as distâncias, calculadas pelo modelo ΛCDM, são entregues na tabela a seguir.\n\nÍndice | Nome | z | Distância Luminosa (Gpc)\n\n1 | DES15C3hav | 0,390 | 2,11\n\n2 | DES16C3dmp | 0,565 | 3,28\n\n3 | DES14C1rhg | 0,481 | 2,73\n\nPara esses mesmos três eventos, seguem (na próxima página) as curvas de luz na banda r, i.e., a magnitude aparente em função do tempo (em dias) nesse filtro. A linha tracejada só indica quando o evento foi classificado como SLSN I.\n\n![](/questoes/imagens/astronomia/barra/barra_2025_p2gabrub_q07_fig1.png)\n\n![](/questoes/imagens/astronomia/barra/barra_2025_p2gabrub_q07_fig2.png)\n\n**(a)** (10 pontos) Determine a magnitude absoluta de pico para as SLSNe I em questão.\n\n**(b)** (10 pontos) A título de comparação, estime a magnitude absoluta bolométrica da Via Láctea, supondo que ela abrigue 500 bilhões de estrelas, e que a estrela média tenha um décimo da luminosidade solar.\n\n**(c)** (10 pontos) Os histogramas a seguir (na próxima página) comparam a quantidade de SLSNe I em função da magnitude absoluta do pico, utilizando dessa vez a banda 4000. À esquerda, estão representados os eventos encontrados com os dados do DES; à direita, os eventos que já estavam presentes na literatura antes do estudo. Estime a magnitude absoluta média das SLNe I para cada uma das amostras, ou seja, as encontradas com dados do DES e as pré-existentes na literatura. Dado: Uma das formas de estimar o valor médio de um histograma é encontrando a linha vertical que divide o gráfico em duas figuras de áreas iguais.\n\n**(d)** (10 pontos) Tanto visualmente quanto pelo resultado do item anterior, observamos que as amostras têm distribuições distintas. Contudo, magnitudes absolutas são características intrínsecas dos eventos (ou seja, independem do instrumento óptico). Sendo assim, elenque um motivo que poderia explicar por que as amostras coletadas com o DES se distinguem daquelas na literatura anterior. Justificativas por ruídos estatísticos não serão pontuadas.",
       "dicas": [
         "Use a equação do módulo de distância para converter magnitudes aparentes em absolutas.",
         "Compare com a luminosidade solar e use a relação de Pogson para estimar a magnitude bolométrica da Via Láctea."
@@ -278,7 +278,7 @@
         "Equação do módulo de distância",
         "Relação de Pogson para magnitudes"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
       "criteriosPontuacao": [
         {
           "id": "c1",
@@ -348,9 +348,9 @@
       "disciplina": "Astronomia",
       "fonte": "Barra Teórica",
       "ano": 2025,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m1-cap03",
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
@@ -368,7 +368,7 @@
       "ferramentas": [
         "Sistema Solar"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
       "criteriosPontuacao": [
         {
           "id": "c1",
