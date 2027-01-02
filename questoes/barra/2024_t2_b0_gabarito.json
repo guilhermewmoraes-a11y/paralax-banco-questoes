@@ -22,23 +22,8 @@
         "Cálculo de área do telescópio"
       ],
       "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "BARRA-2024-2024T2B0-Q02",
@@ -64,23 +49,8 @@
         "Lei dos cossenos"
       ],
       "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "BARRA-2024-2024T2B0-Q03",
@@ -103,23 +73,8 @@
         "Sistema Solar"
       ],
       "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "BARRA-2024-2024T2B0-Q04",

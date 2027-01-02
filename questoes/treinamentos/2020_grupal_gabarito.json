@@ -38,7 +38,8 @@
           "peso": 41
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2020-2020GRUP-Q02",
@@ -68,7 +69,9 @@
         "Evolução Estelar"
       ],
       "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
-      "semGabarito": true
+      "semGabarito": true,
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "TREIN-2020-2020GRUP-Q03",
@@ -114,7 +117,8 @@
           "peso": 50
         }
       ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "temRubricaOficial": true
     }
   ]
 }

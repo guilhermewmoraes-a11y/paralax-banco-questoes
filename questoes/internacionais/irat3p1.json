@@ -28,23 +28,8 @@
         "Cálculo integral para energia"
       ],
       "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "IRA-2024-IRAT3P1-Q02",
@@ -73,24 +58,9 @@
         "Cálculo de energia nuclear por processo",
         "Relação entre fluxo, número de partículas e seção de choque"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
     },
     {
       "id": "IRA-2024-IRAT3P1-Q03",
@@ -124,23 +94,8 @@
         "Conversão entre sistemas equatorial e eclíptico"
       ],
       "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     }
   ]
 }

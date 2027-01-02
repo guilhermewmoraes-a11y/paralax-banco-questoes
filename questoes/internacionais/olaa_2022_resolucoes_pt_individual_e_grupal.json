@@ -57,7 +57,8 @@
           "peso": 10
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2022-INDGRUPSOL-Q02",
@@ -87,23 +88,8 @@
         "Relação entre velocidade escalar e angular"
       ],
       "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "OLAA-2022-INDGRUPSOL-Q03",
@@ -127,24 +113,9 @@
         "Cálculo de velocidade orbital em elipses"
       ],
       "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "semGabarito": true
+      "criteriosPontuacao": [],
+      "semGabarito": true,
+      "temRubricaOficial": false
     },
     {
       "id": "OLAA-2022-INDGRUPSOL-Q04",
@@ -167,23 +138,8 @@
         "Galáxias & Cosmologia"
       ],
       "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "OLAA-2022-INDGRUPSOL-Q05",
@@ -217,23 +173,8 @@
         "Regressão linear"
       ],
       "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "OLAA-2022-INDGRUPSOL-Q06",
@@ -257,24 +198,9 @@
         "Relação entre velocidade orbital e parâmetros orbitais"
       ],
       "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "semGabarito": true
+      "criteriosPontuacao": [],
+      "semGabarito": true,
+      "temRubricaOficial": false
     }
   ]
 }

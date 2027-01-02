@@ -49,7 +49,8 @@
           "peso": 35
         }
       ],
-      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia"
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2025-GRUP-Q03",
@@ -68,28 +69,13 @@
         "Para cálculos numéricos, utilize G = 6.674e-11 m^3 kg^-1 s^-2 e M_Terra = 5.972e24 kg.",
         "A órbita de transferência de Hohmann é um caso especial onde os dois impulsos são calculados com base no semi-eixo maior da órbita elíptica."
       ],
-      "resolucao": "Solução:\n\n(a) Uma vez que o satélite orbita a Terra a uma altura $h = 400\\text{ km}$, sua velocidade orbital é dada por\n\n$$v = \\sqrt{\\frac{G M_\\text{Terra}}{R_\\text{Terra} + h}}$$\n\nUsando a equação fornecida para a força de arrasto $D$:\n\n$$D = \\frac{1}{2} \\cdot \\rho \\cdot v^2 \\cdot C_D \\cdot A$$\n\nSubstituindo os valores dados:\n\n$$\\begin{aligned}\nD &= \\frac{1}{2} \\cdot 5,00 \\times 10^{-11} \\cdot \\left( \\sqrt{\\frac{G M_\\text{Terra}}{R_\\text{Terra} + h}} \\right)^2 \\cdot 2,07 \\cdot 1,00 \\\\\n&= \\frac{1}{2} \\cdot 5,00 \\times 10^{-11} \\cdot \\frac{G M_\\text{Terra}}{R_\\text{Terra} + h} \\cdot 2,07 \\cdot 1,00 \\\\\n&= (5,00 \\times 10^{-11}) \\cdot \\frac{G M_\\text{Terra}}{R_\\text{Terra} + h} \\cdot 1,035\n\\end{aligned}$$\n\nPara calcular numericamente, use os valores padrão: $G = 6,674 \\times 10^{-11}\\text{ m}^3\\text{ kg}^{-1}\\text{ s}^{-2}$, $M_\\text{Terra} = 5,972 \\times 10^{24}\\text{ kg}$, $R_\\text{Terra} = 6,371 \\times 10^6\\text{ m}$.\n\nRearranging for numerical value:\n\n$$D = (5,00 \\times 10^{-11}) \\cdot \\frac{(6,674 \\times 10^{-11})(5,972 \\times 10^{24})}{(6,371 \\times 10^6 + 400 \\times 10^3)} \\cdot 1,035$$\n\n$$D = (5,00 \\times 10^{-11}) \\cdot \\frac{3.986 \\times 10^{14}}{6,771 \\times 10^6} \\cdot 1,035$$\n\n$$D = (5,00 \\times 10^{-11}) \\cdot 5.882 \\times 10^7 \\cdot 1,035$$\n\n$$D = 3,04 \\times 10^{-3}\\text{ N}$$\n\n(b) A variação da energia do satélite é igual ao trabalho feito pela força de arrasto. Após o satélite percorrer uma distância $\\Delta x$ ao longo de sua órbita, a variação de energia e portanto sua taxa de variação temporal será:\n\n$$\\frac{dE}{dt} = -D \\cdot v$$\n\nAdicionalmente, pela expressão fornecida, temos:\n\n$$\\frac{dE}{dt} = -\\frac{G M_\\text{Terra}}{2r^2} \\cdot \\frac{dr}{dt}$$\n\nIgualando as duas expressões para $dE/dt$:\n\n$$-D \\cdot v = -\\frac{G M_\\text{Terra}}{2r^2} \\cdot \\frac{dr}{dt}$$\n\nLogo,\n\n$$\\frac{dr}{dt} = \\frac{2D r^2}{G M_\\text{Terra}} \\cdot v$$\n\nSubstituindo $v = \\sqrt{\\frac{G M_\\text{Terra}}{r}}$,\n\n$$\\frac{dr}{dt} = \\frac{2D r^2}{G M_\\text{Terra}} \\cdot \\sqrt{\\frac{G M_\\text{Terra}}{r}} = \\frac{2D r^{3/2}}{\\sqrt{G M_\\text{Terra}}}$$\n\nPara $h = 400\\text{ km}$, $r = R_\\text{Terra} + h = 6.771 \\times 10^6\\text{ m}$.\n\n(c) Após 90 dias com uma taxa de descida constante de $\\frac{dr}{dt}$, a nova altitude será:\n\n$$h_{90} = h - \\left|\\frac{dr}{dt}\\right| \\cdot t$$\n\nCom isso, a nova altitude após 90 dias será:\n\n$$h_{90} = 400\\text{ km} - (1 \\times 10^{-3}\\text{ m/s}) \\cdot (90 \\times 86400\\text{ s}) = 392.2\\text{ km}$$\n\n(d) As órbitas circulares inicial e final terão velocidades $v_{90}$ e $v$, respectivamente, dadas por:\n\n$$v_{90} = \\sqrt{\\frac{G M_\\text{Terra}}{r_{90}}}$$\n\n$$v = \\sqrt{\\frac{G M_\\text{Terra}}{r}}$$\n\nOnde $r_{90} = R_\\text{Terra} + h_{90}$ e $r = R_\\text{Terra} + h$. A órbita elíptica de transferência terá semi-eixo maior $a$ e velocidades $v_{\\text{perigeu}}$ e $v_{\\text{apogeu}}$:\n\n$$a = \\frac{r_{90} + r}{2}$$\n\n$$v_{\\text{perigeu}} = \\sqrt{\\frac{G M_\\text{Terra}}{a}} \\cdot \\sqrt{1 - \\frac{e^2}{a}}$$\n\n(simplificado para o caso de transferência de Hohmann)\n\n$$v_{\\text{apogeu}} = \\sqrt{\\frac{G M_\\text{Terra}}{a}} \\cdot \\sqrt{1 + \\frac{e^2}{a}}$$\n\nPara simplificar, no caso de transferência de Hohmann:\n\n$$\\Delta v_1 = v_{\\text{perigeu}} - v_{90}$$\n\n$$\\Delta v_2 = v - v_{\\text{apogeu}}$$\n\nSubstituindo os valores numéricos para $h = 400\\text{ km}$ e $h_{90} = 379.1\\text{ km}$, obtemos:\n\n$$\\Delta v_{\\text{total}} = |\\Delta v_1| + |\\Delta v_2| = 586\\text{ m/s}$$",
+      "resolucao": "Solução:\n\n(a) Uma vez que o satélite orbita a Terra a uma altura $h = 400\\text{ km}$, sua velocidade orbital é dada por\n\n$$v = \\sqrt{\\frac{G M_\\text{Terra}}{R_\\text{Terra} + h}}$$\n\nUsando a equação fornecida para a força de arrasto $D$:\n\n$$D = \\frac{1}{2} \\cdot \\rho \\cdot v^2 \\cdot C_D \\cdot A$$\n\nSubstituindo os valores dados:\n\n$$\\begin{aligned}\n\nD &= \\frac{1}{2} \\cdot 5,00 \\times 10^{-11} \\cdot \\left( \\sqrt{\\frac{G M_\\text{Terra}}{R_\\text{Terra} + h}} \\right)^2 \\cdot 2,07 \\cdot 1,00 \\\\\n\n$$&= \\frac{1}{2} \\cdot 5,00 \\times 10^{-11} \\cdot \\frac{G M_\\text{Terra}}{R_\\text{Terra} + h} \\cdot 2,07 \\cdot 1,00 \\\\$$\n\n$$&= (5,00 \\times 10^{-11}) \\cdot \\frac{G M_\\text{Terra}}{R_\\text{Terra} + h} \\cdot 1,035$$\n\n\\end{aligned}$$\n\nPara calcular numericamente, use os valores padrão: $G = 6,674 \\times 10^{-11}\\text{ m}^3\\text{ kg}^{-1}\\text{ s}^{-2}$, $M_\\text{Terra} = 5,972 \\times 10^{24}\\text{ kg}$, $R_\\text{Terra} = 6,371 \\times 10^6\\text{ m}$.\n\nRearranging for numerical value:\n\n$$D = (5,00 \\times 10^{-11}) \\cdot \\frac{(6,674 \\times 10^{-11})(5,972 \\times 10^{24})}{(6,371 \\times 10^6 + 400 \\times 10^3)} \\cdot 1,035$$\n\n$$D = (5,00 \\times 10^{-11}) \\cdot \\frac{3.986 \\times 10^{14}}{6,771 \\times 10^6} \\cdot 1,035$$\n\n$$D = (5,00 \\times 10^{-11}) \\cdot 5.882 \\times 10^7 \\cdot 1,035$$\n\n$$D = 3,04 \\times 10^{-3}\\text{ N}$$\n\n(b) A variação da energia do satélite é igual ao trabalho feito pela força de arrasto. Após o satélite percorrer uma distância $\\Delta x$ ao longo de sua órbita, a variação de energia e portanto sua taxa de variação temporal será:\n\n$$\\frac{dE}{dt} = -D \\cdot v$$\n\nAdicionalmente, pela expressão fornecida, temos:\n\n$$\\frac{dE}{dt} = -\\frac{G M_\\text{Terra}}{2r^2} \\cdot \\frac{dr}{dt}$$\n\nIgualando as duas expressões para $dE/dt$:\n\n$$-D \\cdot v = -\\frac{G M_\\text{Terra}}{2r^2} \\cdot \\frac{dr}{dt}$$\n\nLogo,\n\n$$\\frac{dr}{dt} = \\frac{2D r^2}{G M_\\text{Terra}} \\cdot v$$\n\nSubstituindo $v = \\sqrt{\\frac{G M_\\text{Terra}}{r}}$,\n\n$$\\frac{dr}{dt} = \\frac{2D r^2}{G M_\\text{Terra}} \\cdot \\sqrt{\\frac{G M_\\text{Terra}}{r}} = \\frac{2D r^{3/2}}{\\sqrt{G M_\\text{Terra}}}$$\n\nPara $h = 400\\text{ km}$, $r = R_\\text{Terra} + h = 6.771 \\times 10^6\\text{ m}$.\n\n(c) Após 90 dias com uma taxa de descida constante de $\\frac{dr}{dt}$, a nova altitude será:\n\n$$h_{90} = h - \\left|\\frac{dr}{dt}\\right| \\cdot t$$\n\nCom isso, a nova altitude após 90 dias será:\n\n$$h_{90} = 400\\text{ km} - (1 \\times 10^{-3}\\text{ m/s}) \\cdot (90 \\times 86400\\text{ s}) = 392.2\\text{ km}$$\n\n(d) As órbitas circulares inicial e final terão velocidades $v_{90}$ e $v$, respectivamente, dadas por:\n\n$$v_{90} = \\sqrt{\\frac{G M_\\text{Terra}}{r_{90}}}$$\n\n$$v = \\sqrt{\\frac{G M_\\text{Terra}}{r}}$$\n\nOnde $r_{90} = R_\\text{Terra} + h_{90}$ e $r = R_\\text{Terra} + h$. A órbita elíptica de transferência terá semi-eixo maior $a$ e velocidades $v_{\\text{perigeu}}$ e $v_{\\text{apogeu}}$:\n\n$$a = \\frac{r_{90} + r}{2}$$\n\n$$v_{\\text{perigeu}} = \\sqrt{\\frac{G M_\\text{Terra}}{a}} \\cdot \\sqrt{1 - \\frac{e^2}{a}}$$\n\n(simplificado para o caso de transferência de Hohmann)\n\n$$v_{\\text{apogeu}} = \\sqrt{\\frac{G M_\\text{Terra}}{a}} \\cdot \\sqrt{1 + \\frac{e^2}{a}}$$\n\nPara simplificar, no caso de transferência de Hohmann:\n\n$$\\Delta v_1 = v_{\\text{perigeu}} - v_{90}$$\n\n$$\\Delta v_2 = v - v_{\\text{apogeu}}$$\n\nSubstituindo os valores numéricos para $h = 400\\text{ km}$ e $h_{90} = 379.1\\text{ km}$, obtemos:\n\n$$\\Delta v_{\\text{total}} = |\\Delta v_1| + |\\Delta v_2| = 586\\text{ m/s}$$",
       "ferramentas": [
         "Sistema Solar"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "temRubricaOficial": false
     },
     {
       "id": "OLAA-2025-GRUP-Q04",
@@ -111,24 +97,9 @@
       "ferramentas": [
         "Mecânica Celeste"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
     }
   ]
 }

@@ -21,23 +21,8 @@
         "Galáxias & Cosmologia"
       ],
       "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "IRA-2024-IRAT3P2-Q03",
@@ -55,28 +40,13 @@
         "Use expansão em série de Taylor para pequenas variações de η.",
         "Lembre-se da relação entre a densidade crítica e o tempo de colapso do universo fechado."
       ],
-      "resolucao": "Para resolver esta questão, seguimos os passos abaixo:\n\n1. **Expansão em série para pequenas variações**:\n\n   - Expandindo $(1 - \\cos\\eta)$ e $(\\eta - \\sin\\eta)$ até os dois primeiros termos não nulos para $\\eta \\to 0$ usando a expansão de Taylor, obtemos:\n\n$$\\begin{aligned}\n1 - \\cos\\eta &\\approx \\frac{\\eta^2}{2} \\\\\n\\eta - \\sin\\eta &\\approx \\frac{\\eta^3}{6}\n\\end{aligned}$$\n\n2. **Resolução iterativa da equação**:\n\n   - Substituindo as expansões acima na equação diferencial, obtemos uma expressão para $\\eta(t)$ até o segundo termo não nulo:\n\n     $\\eta(t) \\approx \\frac{9}{4C} t^{2/3}$\n\n3. **Fator de escala $a(t)$**:\n\n   - Substituindo $\\eta(t)$ na equação do fator de escala, obtemos:\n\n     $a(t) = \\left( \\frac{a_0^3}{t} \\right)^{2/3} \\approx C t^{-4/3}$\n\n4. **Relação entre densidades**:\n\n   - Para universos com curvatura positiva e plano, a razão de densidades é dada por:\n\n     $\\frac{\\rho(t)}{\\rho(t)} = 1 + \\frac{3}{20} \\left( \\frac{6\\pi t}{t_m} \\right)^{2/3}$\n\n5. **Contraste de densidade**:\n\n   - O contraste de densidade $\\delta$ cresce linearmente com o fator de escala $a(t)$, resultando em:\n\n     $\\delta_c = 1.68 \\quad \\text{(no tempo de colapso } t = 2t_m\\text{)}$\n\nEste processo mostra que, na aproximação linear, o universo fechado colapsa quando o contraste de densidade atinge aproximadamente 1.68.",
+      "resolucao": "Para resolver esta questão, seguimos os passos abaixo:\n\n1. **Expansão em série para pequenas variações**:\n\n   - Expandindo $(1 - \\cos\\eta)$ e $(\\eta - \\sin\\eta)$ até os dois primeiros termos não nulos para $\\eta \\to 0$ usando a expansão de Taylor, obtemos:\n\n$$\\begin{aligned}\n\n1 - \\cos\\eta &\\approx \\frac{\\eta^2}{2} \\\\\n\n\\eta - \\sin\\eta &\\approx \\frac{\\eta^3}{6}\n\n\\end{aligned}$$\n\n2. **Resolução iterativa da equação**:\n\n   - Substituindo as expansões acima na equação diferencial, obtemos uma expressão para $\\eta(t)$ até o segundo termo não nulo:\n\n     $\\eta(t) \\approx \\frac{9}{4C} t^{2/3}$\n\n3. **Fator de escala $a(t)$**:\n\n   - Substituindo $\\eta(t)$ na equação do fator de escala, obtemos:\n\n     $a(t) = \\left( \\frac{a_0^3}{t} \\right)^{2/3} \\approx C t^{-4/3}$\n\n4. **Relação entre densidades**:\n\n   - Para universos com curvatura positiva e plano, a razão de densidades é dada por:\n\n     $\\frac{\\rho(t)}{\\rho(t)} = 1 + \\frac{3}{20} \\left( \\frac{6\\pi t}{t_m} \\right)^{2/3}$\n\n5. **Contraste de densidade**:\n\n   - O contraste de densidade $\\delta$ cresce linearmente com o fator de escala $a(t)$, resultando em:\n\n     $\\delta_c = 1.68 \\quad \\text{(no tempo de colapso } t = 2t_m\\text{)}$\n\nEste processo mostra que, na aproximação linear, o universo fechado colapsa quando o contraste de densidade atinge aproximadamente 1.68.",
       "ferramentas": [
         "Astronomia de Posição & Tempo"
       ],
       "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     }
   ]
 }

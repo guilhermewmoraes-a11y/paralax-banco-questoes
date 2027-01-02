@@ -23,7 +23,9 @@
         "Desvio percentual"
       ],
       "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
-      "semGabarito": true
+      "semGabarito": true,
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2020-2020L5GA-Q02",
@@ -69,7 +71,8 @@
           "peso": 45
         }
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": true
     },
     {
       "id": "LTREIN-2020-2020L5GA-Q03",
@@ -96,12 +99,12 @@
           "legenda": "Figura 3 (Página 16)"
         }
       ],
-      "enunciado": "O enunciado diz que o Sol está no ponto mais alto do céu de junho, isso significa que podemos considerar que ele está sobre o meridiano superior do lugar e que sua declinação é igual à declinação alcança no solstício de inverno no Hemisfério Sul, ou seja, $\\delta = 23^\\circ 26',41$. Considere também que a distância zenital dada é a distância entre o zênite e o centro do Sol.\n\nTemos o esquema:\n\nA partir dos ângulos:\n\n$$\\phi = Z_R + \\varepsilon$$\n\n$$\\phi = Z_m + R + \\varepsilon$$\n\nComo $Z_m < Z_F$, calcula-se $R$ pela fórmula e $\\phi$:\n\n$$\\begin{cases}\nR = 17^\\circ 3' \\\\\n\\phi = 160^\\circ 34',4\\text{ (mas isso não faz sentido, provavelmente é } 16\\text{h}34',4\\text{)} \\\\\n\\phi = 40^\\circ 01',1\n\\end{cases}$$",
+      "enunciado": "O enunciado diz que o Sol está no ponto mais alto do céu de junho, isso significa que podemos considerar que ele está sobre o meridiano superior do lugar e que sua declinação é igual à declinação alcança no solstício de inverno no Hemisfério Sul, ou seja, $\\delta = 23^\\circ 26',41$. Considere também que a distância zenital dada é a distância entre o zênite e o centro do Sol.\n\nTemos o esquema:\n\nA partir dos ângulos:\n\n$$\\phi = Z_R + \\varepsilon$$\n\n$$\\phi = Z_m + R + \\varepsilon$$\n\nComo $Z_m < Z_F$, calcula-se $R$ pela fórmula e $\\phi$:\n\n$$\\begin{cases}\n\n$$R = 17^\\circ 3' \\\\$$\n\n\\phi = 160^\\circ 34',4\\text{ (mas isso não faz sentido, provavelmente é } 16\\text{h}34',4\\text{)} \\\\\n\n$$\\phi = 40^\\circ 01',1$$\n\n\\end{cases}$$",
       "dicas": [
         "Revise os conceitos de Astronomia de Posição & Tempo.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
       ],
-      "resolucao": "No caso do pôr do Sol, a distância zenital medida $Z_m$ da borda superior do Sol é $90^\\circ$, de modo que a distância zenital real será $Z_R = 90^\\circ + 21'23'' \\approx 90^\\circ 35',41$.\n\nContudo, a distância zenital real seria a medida do centro, de modo que o valor pedido é:\n\n$$Z_R = 90^\\circ 35',41 + 16'1'' = 90^\\circ 51',41$$\n\nA figura será feita a partir de 5 pontos: o centro do Sol, a borda superior, borda inferior e laterais.\n\nPrimeiramente, para a borda inferior, sabemos que $Z_m = 90^\\circ$.\n\nAssim, do item anterior, obtemos os valores reais:\n\n$$\\begin{cases}\nZ_{R\\text{inf}} = 90^\\circ 35',41 \\\\\nZ_{R\\text{centro}} = Z_{R\\text{plata}} = 90^\\circ 19',41 \\\\\nZ_{R\\text{sup}} = 90^\\circ 3',41\n\\end{cases}$$\n\nPlotando-se um gráfico de $Z_R$ vs. $Z_m$, com os valores maiores que $88^\\circ$ (próximos aos valores do Sol em seu ocaso):\n\nPode-se usar a função de regressão linear da calculadora, cuja equação está na figura. Há também a possibilidade de se obter diretamente do gráfico.\n\nAgora, temos uma equação do tipo:\n\n$$Z_R = a \\cdot Z_m + b$$\n\nPodemos escrever, então:\n\n$$\\begin{cases}\nZ_{m\\text{inf}} = 90^\\circ \\\\\nZ_{m\\text{centro}} = Z_{m\\text{plata}} = 89^\\circ 47',11 \\\\\nZ_{m\\text{sup}} = 89^\\circ 33',01\n\\end{cases}$$\n\nA imagem fica, portanto:",
+      "resolucao": "No caso do pôr do Sol, a distância zenital medida $Z_m$ da borda superior do Sol é $90^\\circ$, de modo que a distância zenital real será $Z_R = 90^\\circ + 21'23'' \\approx 90^\\circ 35',41$.\n\nContudo, a distância zenital real seria a medida do centro, de modo que o valor pedido é:\n\n$$Z_R = 90^\\circ 35',41 + 16'1'' = 90^\\circ 51',41$$\n\nA figura será feita a partir de 5 pontos: o centro do Sol, a borda superior, borda inferior e laterais.\n\nPrimeiramente, para a borda inferior, sabemos que $Z_m = 90^\\circ$.\n\nAssim, do item anterior, obtemos os valores reais:\n\n$$\\begin{cases}\n\n$$Z_{R\\text{inf}} = 90^\\circ 35',41 \\\\$$\n\nZ_{R\\text{centro}} = Z_{R\\text{plata}} = 90^\\circ 19',41 \\\\\n\n$$Z_{R\\text{sup}} = 90^\\circ 3',41$$\n\n\\end{cases}$$\n\nPlotando-se um gráfico de $Z_R$ vs. $Z_m$, com os valores maiores que $88^\\circ$ (próximos aos valores do Sol em seu ocaso):\n\nPode-se usar a função de regressão linear da calculadora, cuja equação está na figura. Há também a possibilidade de se obter diretamente do gráfico.\n\nAgora, temos uma equação do tipo:\n\n$$Z_R = a \\cdot Z_m + b$$\n\nPodemos escrever, então:\n\n$$\\begin{cases}\n\n$$Z_{m\\text{inf}} = 90^\\circ \\\\$$\n\nZ_{m\\text{centro}} = Z_{m\\text{plata}} = 89^\\circ 47',11 \\\\\n\n$$Z_{m\\text{sup}} = 89^\\circ 33',01$$\n\n\\end{cases}$$\n\nA imagem fica, portanto:",
       "ferramentas": [
         "Fórmulas de posição solar",
         "Gráficos de regressão linear"
@@ -133,7 +136,8 @@
           "peso": 20
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
     }
   ]
 }

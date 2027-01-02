@@ -22,23 +22,8 @@
         "Integração da equação diferencial do modelo Big Bounce"
       ],
       "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2026-LISTA4GA-Q03",
@@ -61,23 +46,8 @@
         "Astronomia de Posição & Tempo"
       ],
       "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2026-LISTA4GA-Q04",
@@ -100,23 +70,8 @@
         "Astrofísica Estelar"
       ],
       "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2026-LISTA4GA-Q05",
@@ -154,24 +109,9 @@
         "Astronomia de Posição & Tempo"
       ],
       "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "semGabarito": true
+      "criteriosPontuacao": [],
+      "semGabarito": true,
+      "temRubricaOficial": false
     }
   ]
 }

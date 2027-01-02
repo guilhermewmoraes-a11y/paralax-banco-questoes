@@ -60,7 +60,8 @@
           "etapa": "Classificação final correta (V/F) de todos os itens",
           "peso": 20
         }
-      ]
+      ],
+      "temRubricaOficial": true
     }
   ]
 }

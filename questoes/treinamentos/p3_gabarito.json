@@ -43,7 +43,8 @@
           "peso": 25
         }
       ],
-      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2025-P3GABARI-Q02",
@@ -67,23 +68,8 @@
         "Cálculo do desvio anual em relação às estações"
       ],
       "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "TREIN-2025-P3GABARI-Q03",
@@ -113,23 +99,8 @@
         "Integração por substituição"
       ],
       "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "TREIN-2025-P3GABARI-Q04",
@@ -147,7 +118,7 @@
         "Use a lei de Stefan-Boltzmann para calcular a luminosidade total da estrela.",
         "Aproxime a integral na banda B usando a expressão fornecida pelo passarinho (integrando por partes)."
       ],
-      "resolucao": "Solução:\n\n(a) Podemos escrever as magnitudes como:\n\n$$m_{\\text{bol}} = -2.5\\log\\left(\\frac{F_\\text{t}(T)}{F_{0,\\text{bol}}}\\right)$$\n\n$$m_B = -2.5\\log\\left(\\frac{F_B(T)}{F_{0,B}}\\right)$$\n\nCalcular a luminosidade total em função da temperatura é facilmente feito pela lei de Stefan-Boltzman, sendo $A$ a área da estrela:\n\n$$L_\\text{t}(T) = A\\sigma T^4$$\n\nPara calcular a luminosidade na banda B, precisamos integrar a densidade de fluxo ao longo do intervalo em que o filtro atua. Dessa forma:\n\n$$L_B(T) = A \\int_{\\lambda_B - \\Delta\\lambda_B/2}^{\\lambda_B + \\Delta\\lambda_B/2} B_\\lambda(T, \\lambda)\\,d\\lambda$$\n\nSeria muito difícil resolver essa integral utilizando a expressão exata da lei de Planck, porém usando a aproximação de Wien, isso fica mais fácil:\n\n$$L_B(T) = \\frac{2hc^2 A}{\\int_{\\lambda_B - \\Delta\\lambda_B/2}^{\\lambda_B + \\Delta\\lambda_B/2} \\lambda^{-5} e^{-\\frac{hc}{\\lambda kT}}\\,d\\lambda}$$\n\nUtilizando a dica do passarinho tomando $a = \\frac{hc}{kT}$, obtemos:\n\n$$L_B(T) = 2hc^2 A\\,e^{-\\frac{hc}{\\lambda kT}}\\left(\\frac{(hc)^3}{(kT)^3} + \\frac{3(hc)^2}{(kT)^2} + \\frac{6hc}{kT}\\right)$$\n\nPor fim, sabemos que $m_{\\text{bol}} = m_B$ para $T = 6550\\text{ K}$. Assim:\n\n$$\\frac{F_\\text{t}(T)}{F_{0,\\text{bol}}} = \\frac{F_B(T)}{F_{0,B}}$$\n\n$$\\frac{F_{0,\\text{bol}}}{F_{0,B}} = \\frac{L_\\text{t}(T)}{L_B(T)}$$\n\nCalculando os valores para $T = 6550\\text{ K}$, obtemos $L_B(6550\\text{ K}) = A \\cdot 4.532 \\times 10^6\\text{ W m}^{-3}\\text{ s}^{-1}$ e $L_\\text{t}(6550\\text{ K}) = A \\cdot 1.044 \\times 10^8\\text{ W m}^{-3}\\text{ s}^{-1}$. Dessa forma:\n\n$$\\frac{F_{0,\\text{bol}}}{F_{0,B}} = 23.0$$\n\n(b) Para calcular $BC_B$ para $T = 4000\\text{ K}$, realizamos um procedimento análogo:\n\n$$BC_B = m_B - m_{\\text{bol}} = -2.5\\log\\left(\\frac{F_B(T)}{F_\\text{t}(T)} \\cdot \\frac{F_{0,\\text{bol}}}{F_{0,B}}\\right)$$\n\nPara $T = 4000\\text{ K}$, obtemos $L_B(4000\\text{ K}) = A \\cdot 1.831 \\times 10^5\\text{ W m}^{-3}\\text{ s}^{-1}$ e $L_\\text{t}(4000\\text{ K}) = A \\cdot 1.452 \\times 10^7\\text{ W m}^{-3}\\text{ s}^{-1}$. Sabendo a razão $F_{0,\\text{bol}} / F_{0,B}$ do item anterior, chegamos então em:\n\n$$BC_B = 1.34$$",
+      "resolucao": "Solução:\n\n(a) Podemos escrever as magnitudes como:\n\n$$m_{\\text{bol}} = -2.5\\log\\left(\\frac{F_\\text{t}(T)}{F_{0,\\text{bol}}}\\right)$$\n\n$$m_B = -2.5\\log\\left(\\frac{F_B(T)}{F_{0,B}}\\right)$$\n\nCalcular a luminosidade total em função da temperatura é facilmente feito pela lei de Stefan-Boltzman, sendo $A$ a área da estrela:\n\n$$L_\\text{t}(T) = A\\sigma T^4$$\n\nPara calcular a luminosidade na banda B, precisamos integrar a densidade de fluxo ao longo do intervalo em que o filtro atua. Dessa forma:\n\n$$L_B(T) = A \\int_{\\lambda_B - \\Delta\\lambda_B/2}^{\\lambda_B + \\Delta\\lambda_B/2} B_\\lambda(T, \\lambda)\\,d\\lambda$$\n\nSeria muito difícil resolver essa integral utilizando a expressão exata da lei de Planck, porém usando a aproximação de Wien, isso fica mais fácil:\n\n$$L_B(T) = \\frac{2hc^2 A}{\\int_{\\lambda_B - \\Delta\\lambda_B/2}^{\\lambda_B + \\Delta\\lambda_B/2} \\lambda^{-5} e^{-\\frac{hc}{\\lambda kT}}\\,d\\lambda}$$\n\nUtilizando a dica do passarinho tomando $a = \\frac{hc}{kT}$, obtemos:\n\n$$L_B(T) = 2hc^2 A\\,e^{-\\frac{hc}{\\lambda kT}}\\left(\\frac{(hc)^3}{(kT}^3} + \\frac{3(hc)^2}{(kT}^2} + \\frac{6hc}{kT}\\right)$$\n\nPor fim, sabemos que $m_{\\text{bol}} = m_B$ para $T = 6550\\text{ K}$. Assim:\n\n$$\\frac{F_\\text{t}(T)}{F_{0,\\text{bol}}} = \\frac{F_B(T)}{F_{0,B}}$$\n\n$$\\frac{F_{0,\\text{bol}}}{F_{0,B}} = \\frac{L_\\text{t}(T)}{L_B(T)}$$\n\nCalculando os valores para $T = 6550\\text{ K}$, obtemos $L_B(6550\\text{ K}) = A \\cdot 4.532 \\times 10^6\\text{ W m}^{-3}\\text{ s}^{-1}$ e $L_\\text{t}(6550\\text{ K}) = A \\cdot 1.044 \\times 10^8\\text{ W m}^{-3}\\text{ s}^{-1}$. Dessa forma:\n\n$$\\frac{F_{0,\\text{bol}}}{F_{0,B}} = 23.0$$\n\n(b) Para calcular $BC_B$ para $T = 4000\\text{ K}$, realizamos um procedimento análogo:\n\n$$BC_B = m_B - m_{\\text{bol}} = -2.5\\log\\left(\\frac{F_B(T)}{F_\\text{t}(T)} \\cdot \\frac{F_{0,\\text{bol}}}{F_{0,B}}\\right)$$\n\nPara $T = 4000\\text{ K}$, obtemos $L_B(4000\\text{ K}) = A \\cdot 1.831 \\times 10^5\\text{ W m}^{-3}\\text{ s}^{-1}$ e $L_\\text{t}(4000\\text{ K}) = A \\cdot 1.452 \\times 10^7\\text{ W m}^{-3}\\text{ s}^{-1}$. Sabendo a razão $F_{0,\\text{bol}} / F_{0,B}$ do item anterior, chegamos então em:\n\n$$BC_B = 1.34$$",
       "ferramentas": [
         "Lei de Planck",
         "Integral por partes"
@@ -169,7 +140,8 @@
           "peso": 23
         }
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2025-P3GABARI-Q05",
@@ -198,23 +170,8 @@
         "Sistema Solar"
       ],
       "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "TREIN-2025-P3GABARI-Q06",
@@ -238,23 +195,8 @@
         "Fórmula das quatro partes"
       ],
       "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "TREIN-2025-P3GABARI-Q07",
@@ -278,23 +220,8 @@
         "Análise da expansão acelerada"
       ],
       "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "TREIN-2025-P3GABARI-Q08",
@@ -318,23 +245,8 @@
         "Relações entre massa, raio e densidade para estrelas de nêutrons"
       ],
       "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "TREIN-2025-P3GABARI-Q10",
@@ -357,23 +269,8 @@
         "Sistema Solar"
       ],
       "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     }
   ]
 }

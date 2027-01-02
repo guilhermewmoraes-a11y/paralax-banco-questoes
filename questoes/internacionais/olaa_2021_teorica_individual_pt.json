@@ -21,24 +21,9 @@
         "Relação entre declinação e latitude para calcular a altitude angular",
         "Função tangente no triângulo retângulo"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": false
     },
     {
       "id": "OLAA-2021-IND-Q03",
@@ -94,7 +79,8 @@
           "peso": 10
         }
       ],
-      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia"
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2021-IND-Q04",
@@ -139,7 +125,8 @@
           "peso": 15
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia"
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2021-IND-Q06",
@@ -162,24 +149,9 @@
         "Princípio da radiação de corpo negro (Lei de Stefan-Boltzmann)",
         "Relação entre raio e área superficial"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
     }
   ]
 }

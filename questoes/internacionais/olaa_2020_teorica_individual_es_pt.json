@@ -32,23 +32,8 @@
         "Relação de período sinódico para planetas"
       ],
       "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "OLAA-2020-IND-B02-Q02",
@@ -72,24 +57,9 @@
         "Cálculo de massa residual após combustão"
       ],
       "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "semGabarito": true
+      "criteriosPontuacao": [],
+      "semGabarito": true,
+      "temRubricaOficial": false
     },
     {
       "id": "OLAA-2020-IND-B03-Q04",
@@ -135,7 +105,8 @@
           "peso": 40
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2020-IND-B04-Q04",
@@ -181,7 +152,8 @@
           "etapa": "Classificação final correta (V/F) de todos os itens",
           "peso": 20
         }
-      ]
+      ],
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2020-IND-B05-Q06",
@@ -226,7 +198,8 @@
           "peso": 25
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2020-IND-B06-Q06",
@@ -271,7 +244,8 @@
           "peso": 15
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
     }
   ]
 }

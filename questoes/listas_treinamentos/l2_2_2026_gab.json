@@ -16,28 +16,13 @@
         "Use a relação entre resolução angular mínima e diâmetro do telescópio para calcular l.",
         "O Sol não está inteiro no CCD, portanto calcule apenas a área visível."
       ],
-      "resolucao": "Solução:\n\n(a) A escala de placa relaciona ângulo no céu e a quantidade de pixels $N$ que corresponde no CCD:\n\n$$p = \\frac{l}{f} = \\frac{\\theta}{N}$$\n\nLogo, um pixel de lado $l$ subtende o ângulo $\\frac{f}{l}$.\n\nImpondo $\\theta_{\\text{pix}} = \\theta_{\\text{res}}$, usando a razão focal $f/16$ e usando o comprimento de onda do visível $\\lambda_{\\text{H}\\alpha}$:\n\n$$l = f \\cdot \\theta_{\\text{res}} = (16 \\cdot D) \\cdot (1,22 \\cdot \\lambda / D) = 19,52 \\cdot \\lambda = 12,8\\,\\mu\\text{m}.$$\n\n$l = 12,8\\,\\mu\\text{m}$\n\nComo o CCD deve conter todo o feixe, temos o número de pixels do diâmetro:\n\n$$n = \\frac{D_p}{l} = 469\\text{ pixels}$$\n\nÁrea total em $\\text{pixels}^2$:\n\n$$A_{\\text{CCD}} = \\pi \\cdot (n/2)^2$$\n\n(b) Como $\\theta_{\\text{pix}} = \\theta_{\\text{res}}$, o diâmetro do Sol em pixels é\n\n$$d_n = \\frac{\\theta_\\odot}{\\theta_{\\text{res}}} = \\frac{32'}{1,22 \\cdot (656 / 15) \\times 10^{-7}\\text{ rad}} = 1740\\text{ pixels}.$$\n\nA imagem é um disco:\n\n$$A_{1,\\odot} = A_{\\text{CCD}} = 1,73 \\times 10^5\\text{ pixels}^2$$\n\n(c) Com $N = 2$ reflexões:\n\n$$\\Delta m = -2,5 \\cdot \\log_{10}(F_e / F_i) = -5 \\cdot \\log_{10}(\\varepsilon \\cdot D / D_p)$$\n\nLogo\n\n$$\\Delta m = -5 \\cdot \\log_{10}(0,90150)$$\n\n(d) Fluxo em um pixel (brilho superficial uniforme) incluindo perdas do telescópio:\n\n$$F_{\\text{pix}} = F_\\odot \\cdot \\left(\\frac{A_{\\text{pix}}}{A_\\odot}\\right) \\cdot \\left(\\frac{D}{D_p}\\right)^2 \\cdot \\varepsilon^N.$$\n\nEm magnitudes:\n\n$$m_{\\text{pix},\\odot} = m_\\odot + \\Delta m + 2,5 \\cdot \\log_{10}\\left(\\frac{A_\\odot}{A_{\\text{pix}}}\\right)$$\n\nlogo:\n\n$$m_{\\text{pix},\\odot} = m_\\odot + \\Delta m + 2,5 \\cdot \\log_{10}(A_\\odot)$$\n\nNumericamente: [Valor numérico]\n\n(e) Cada fóton incidente detectado gera um elétron, logo temos para o número de fótons máximo capitados durante a exposição:\n\n$$n = \\frac{q_{\\text{sat}}}{e}$$\n\nPelo fluxo incidente temos para $A$ sendo a área do pixel:\n\n$$F_1 = \\frac{hf \\cdot \\Delta N}{\\Delta t \\cdot A} \\Rightarrow \\Delta N = \\frac{\\Delta t \\cdot F \\cdot A}{hf}$$\n\nLogo para o fluxo que pode incidir no pixel do CCD:\n\n$$\\frac{\\Delta t \\cdot F_1 \\cdot A}{hf} = \\frac{q_{\\text{sat}}}{e}$$\n\n$$\\Rightarrow F_1 = \\frac{q_{\\text{sat}} \\cdot hf}{e \\cdot \\Delta t \\cdot A} = 4,5 \\times 10^{-5}\\text{ W/m}^2$$\n\nPara o fluxo inicial que incide no pixel sem filtro:\n\n$$F_0 = F_{\\odot,10\\text{ pc}} \\cdot 10^{(M_\\odot - m_{\\text{pix},\\odot})/2,5} = 0,266\\text{ W/m}^2$$\n\nPara a transmitância do filtro temos:\n\n$$T = \\frac{F_1}{F_0} = 1,7 \\times 10^{-4}$$\n\n(f) Ao apontar para o Sol, o filtro recebe a irradiância solar na Terra.\n\nSe o filtro tem transmitância $T$ (do item e), então a fração não transmitida é $(1 - T)$.\n\nNo pior caso (tudo que não transmite é absorvido), o fluxo absorvido por unidade de área é\n\nEm equilíbrio térmico, com duas faces radiando como corpo negro:\n\n$$\\Phi_{\\text{abs}} = 2\\sigma (T_{\\text{eq}}^4 - T_0^4)$$\n\n$$\\sigma = 5,67 \\times 10^{-8}\\text{ W m}^{-2}\\text{K}^{-4},$$\n\n$T_0 = 25^\\circ\\text{C} = 298\\text{ K}$.\n\nLogo,\n\n$$T_{\\text{eq}} = \\left[ T_0^4 + \\frac{\\Phi_{\\text{abs}}}{2\\sigma} \\right]^{1/4}$$\n\nObservação: este é um valor máximo, pois na prática há convecção com o ar e muitos filtros solares reais são majoritariamente reflexivos (logo absorvem bem menos que $(1 - T)$), o que reduz bastante a temperatura.\n\n(g) Temos para a sensibilidade fotométrica do CCD $\\Delta F_{\\text{sens}}$:\n\n$$\\Delta F \\cdot A \\cdot \\Delta t = N \\cdot hf = N \\cdot \\frac{hc}{\\lambda} = \\frac{hc \\cdot \\Delta q}{\\lambda \\cdot e}$$\n\nPara a quantidade de tons distintos mapeado pelo CCD (considerando o escuro da parte de fora do sol):\n\n$$n = \\frac{\\Delta F_\\odot}{\\Delta F} + 1$$\n\nAo passar pelo filtro e emergir no CCD temos para a variação de fluxo entre o centro e a borda do sol no CCD:\n\n$$\\Delta F_\\odot = \\Delta F_{\\odot,0} \\cdot T \\cdot \\left(\\frac{D}{D_p}\\right)^2$$\n\nComo $\\Delta F_{\\odot,0} = F_0 \\cdot k \\cdot \\theta_\\odot / 2$ temos para a quantidade de diferentes níveis:\n\n$$n = \\frac{\\lambda \\cdot e \\cdot \\Delta t \\cdot A \\cdot F_0 \\cdot k \\cdot (\\theta_\\odot / 2) \\cdot T \\cdot (D / D_p)^2}{hc \\cdot \\Delta q} + 1 = 6,9 \\times 10^{13}$$\n\nComo o raio do sol ocupa apenas 1740 pixels no CCD perceba que cada pixel vai ter um nível diferente, Logo temos 235 níveis (já que o sol não aparece todo no CCD).",
+      "resolucao": "Solução:\n\n(a) A escala de placa relaciona ângulo no céu e a quantidade de pixels $N$ que corresponde no CCD:\n\n$$p = \\frac{l}{f} = \\frac{\\theta}{N}$$\n\nLogo, um pixel de lado $l$ subtende o ângulo $\\frac{f}{l}$.\n\nImpondo $\\theta_{\\text{pix}} = \\theta_{\\text{res}}$, usando a razão focal $f/16$ e usando o comprimento de onda do visível $\\lambda_{\\text{H}\\alpha}$:\n\n$$l = f \\cdot \\theta_{\\text{res}} = (16 \\cdot D) \\cdot (1,22 \\cdot \\lambda / D) = 19,52 \\cdot \\lambda = 12,8\\,\\mu\\text{m}.$$\n\n$l = 12,8\\,\\mu\\text{m}$\n\nComo o CCD deve conter todo o feixe, temos o número de pixels do diâmetro:\n\n$$n = \\frac{D_p}{l} = 469\\text{ pixels}$$\n\nÁrea total em $\\text{pixels}^2$:\n\n$$A_{\\text{CCD}} = \\pi \\cdot (n/2)^2$$\n\n(b) Como $\\theta_{\\text{pix}} = \\theta_{\\text{res}}$, o diâmetro do Sol em pixels é\n\n$$d_n = \\frac{\\theta_\\odot}{\\theta_{\\text{res}}} = \\frac{32'}{1,22 \\cdot (656 / 15} \\times 10^{-7}\\text{ rad}} = 1740\\text{ pixels}.$$\n\nA imagem é um disco:\n\n$$A_{1,\\odot} = A_{\\text{CCD}} = 1,73 \\times 10^5\\text{ pixels}^2$$\n\n(c) Com $N = 2$ reflexões:\n\n$$\\Delta m = -2,5 \\cdot \\log_{10}(F_e / F_i) = -5 \\cdot \\log_{10}(\\varepsilon \\cdot D / D_p)$$\n\nLogo\n\n$$\\Delta m = -5 \\cdot \\log_{10}(0,90150)$$\n\n(d) Fluxo em um pixel (brilho superficial uniforme) incluindo perdas do telescópio:\n\n$$F_{\\text{pix}} = F_\\odot \\cdot \\left(\\frac{A_{\\text{pix}}}{A_\\odot}\\right) \\cdot \\left(\\frac{D}{D_p}\\right)^2 \\cdot \\varepsilon^N.$$\n\nEm magnitudes:\n\n$$m_{\\text{pix},\\odot} = m_\\odot + \\Delta m + 2,5 \\cdot \\log_{10}\\left(\\frac{A_\\odot}{A_{\\text{pix}}}\\right)$$\n\nlogo:\n\n$$m_{\\text{pix},\\odot} = m_\\odot + \\Delta m + 2,5 \\cdot \\log_{10}(A_\\odot)$$\n\nNumericamente: [Valor numérico]\n\n(e) Cada fóton incidente detectado gera um elétron, logo temos para o número de fótons máximo capitados durante a exposição:\n\n$$n = \\frac{q_{\\text{sat}}}{e}$$\n\nPelo fluxo incidente temos para $A$ sendo a área do pixel:\n\n$$F_1 = \\frac{hf \\cdot \\Delta N}{\\Delta t \\cdot A} \\Rightarrow \\Delta N = \\frac{\\Delta t \\cdot F \\cdot A}{hf}$$\n\nLogo para o fluxo que pode incidir no pixel do CCD:\n\n$$\\frac{\\Delta t \\cdot F_1 \\cdot A}{hf} = \\frac{q_{\\text{sat}}}{e}$$\n\n$$\\Rightarrow F_1 = \\frac{q_{\\text{sat}} \\cdot hf}{e \\cdot \\Delta t \\cdot A} = 4,5 \\times 10^{-5}\\text{ W/m}^2$$\n\nPara o fluxo inicial que incide no pixel sem filtro:\n\n$$F_0 = F_{\\odot,10\\text{ pc}} \\cdot 10^{(M_\\odot - m_{\\text{pix},\\odot})/2,5} = 0,266\\text{ W/m}^2$$\n\nPara a transmitância do filtro temos:\n\n$$T = \\frac{F_1}{F_0} = 1,7 \\times 10^{-4}$$\n\n(f) Ao apontar para o Sol, o filtro recebe a irradiância solar na Terra.\n\nSe o filtro tem transmitância $T$ (do item e), então a fração não transmitida é $(1 - T)$.\n\nNo pior caso (tudo que não transmite é absorvido), o fluxo absorvido por unidade de área é\n\nEm equilíbrio térmico, com duas faces radiando como corpo negro:\n\n$$\\Phi_{\\text{abs}} = 2\\sigma (T_{\\text{eq}}^4 - T_0^4)$$\n\n$$\\sigma = 5,67 \\times 10^{-8}\\text{ W m}^{-2}\\text{K}^{-4},$$\n\n$T_0 = 25^\\circ\\text{C} = 298\\text{ K}$.\n\nLogo,\n\n$$T_{\\text{eq}} = \\left[ T_0^4 + \\frac{\\Phi_{\\text{abs}}}{2\\sigma} \\right]^{1/4}$$\n\nObservação: este é um valor máximo, pois na prática há convecção com o ar e muitos filtros solares reais são majoritariamente reflexivos (logo absorvem bem menos que $(1 - T)$), o que reduz bastante a temperatura.\n\n(g) Temos para a sensibilidade fotométrica do CCD $\\Delta F_{\\text{sens}}$:\n\n$$\\Delta F \\cdot A \\cdot \\Delta t = N \\cdot hf = N \\cdot \\frac{hc}{\\lambda} = \\frac{hc \\cdot \\Delta q}{\\lambda \\cdot e}$$\n\nPara a quantidade de tons distintos mapeado pelo CCD (considerando o escuro da parte de fora do sol):\n\n$$n = \\frac{\\Delta F_\\odot}{\\Delta F} + 1$$\n\nAo passar pelo filtro e emergir no CCD temos para a variação de fluxo entre o centro e a borda do sol no CCD:\n\n$$\\Delta F_\\odot = \\Delta F_{\\odot,0} \\cdot T \\cdot \\left(\\frac{D}{D_p}\\right)^2$$\n\nComo $\\Delta F_{\\odot,0} = F_0 \\cdot k \\cdot \\theta_\\odot / 2$ temos para a quantidade de diferentes níveis:\n\n$$n = \\frac{\\lambda \\cdot e \\cdot \\Delta t \\cdot A \\cdot F_0 \\cdot k \\cdot (\\theta_\\odot / 2) \\cdot T \\cdot (D / D_p)^2}{hc \\cdot \\Delta q} + 1 = 6,9 \\times 10^{13}$$\n\nComo o raio do sol ocupa apenas 1740 pixels no CCD perceba que cada pixel vai ter um nível diferente, Logo temos 235 níveis (já que o sol não aparece todo no CCD).",
       "ferramentas": [
         "Cálculo de resolução angular mínima do telescópio"
       ],
       "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2026-L222026G-Q02",
@@ -50,35 +35,20 @@
       "subtopico": "Radiação & Fotometria",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "2. Prisioneiro Espacial Davi estava realizando pesquisas sobre magnitude e luminosidade de estrelas e outros objetos estelares quando, subitamente, um vento extremamente veloz o envolveu.\n\nEm um piscar de olhos, ele se viu aprisionado na nave espacial do ET Palansaeg.\n\nO extraterrestre desejava determinar as propriedades físicas de uma estrela distante, bem como a distância necessária para alcançá-la e colonizar seus planetas. Reconhecendo a grande habilidade e o vasto conhecimento de Davi em Astronomia, Palansaeg o sequestrou para que atuasse como seu cientista pessoal.\n\nUtilizando os equipamentos disponíveis na nave, Davi obteve as seguintes informações sobre a estrela:\n\n• A razão entre as luminosidades nas bandas do azul ($B$) e do visível ($V$) é $3/2$;\n\n• A estrela emite radiação apenas nessas duas bandas;\n\n• A magnitude aparente na banda do azul é $9\\text{ mag}$;\n\n• O raio da estrela é $1,4\\,R_\\odot$;\n\n• O avermelhamento na banda do visível é $A_V \\approx 2,6\\text{ mag}$.\n\nAlém disso, Davi recordava-se da última fórmula que havia estudado: a fórmula de Ballesteros, que relaciona a temperatura efetiva de uma estrela ao seu índice de cor $(B - V)$, dada por\n\n$$T = 4600 \\left( \\frac{1}{0.92(B - V) + 1.7} + \\frac{1}{0.92(B - V) + 0.62} \\right)$$\n\nAjude Davi a determinar as propriedades da estrela para que ele consiga sobreviver ao cativeiro do ET Palansaeg.\n\n**(a)** Determine o índice de cor $(B - V)$ da estrela e a extinção na banda do azul $A_B$, sabendo que a razão entre o avermelhamento do visível e a extinção é $R = A_V / E_{B-V} = 3,2$.\n\n**(b)** Utilizando a equação de Ballesteros, calcule a temperatura efetiva da estrela e sua luminosidade total.\n\n**(c)** Sabendo que a magnitude absoluta na banda do azul e a luminosidade na banda do azul de Vega são, respectivamente, $B_{\\text{Vega}} = 0,58\\text{ mag}$ e $L_{B,\\text{Vega}} = 3,0 \\times 10^{27}\\text{ W}$, determine a distância da estrela até a nave.",
+      "enunciado": "2. Prisioneiro Espacial Davi estava realizando pesquisas sobre magnitude e luminosidade de estrelas e outros objetos estelares quando, subitamente, um vento extremamente veloz o envolveu.\n\nEm um piscar de olhos, ele se viu aprisionado na nave espacial do ET Palansaeg.\n\nO extraterrestre desejava determinar as propriedades físicas de uma estrela distante, bem como a distância necessária para alcançá-la e colonizar seus planetas. Reconhecendo a grande habilidade e o vasto conhecimento de Davi em Astronomia, Palansaeg o sequestrou para que atuasse como seu cientista pessoal.\n\nUtilizando os equipamentos disponíveis na nave, Davi obteve as seguintes informações sobre a estrela:\n\n• A razão entre as luminosidades nas bandas do azul ($B$) e do visível ($V$) é $3/2$;\n\n• A estrela emite radiação apenas nessas duas bandas;\n\n• A magnitude aparente na banda do azul é $9\\text{ mag}$;\n\n• O raio da estrela é $1,4\\,R_\\odot$;\n\n• O avermelhamento na banda do visível é $A_V \\approx 2,6\\text{ mag}$.\n\nAlém disso, Davi recordava-se da última fórmula que havia estudado: a fórmula de Ballesteros, que relaciona a temperatura efetiva de uma estrela ao seu índice de cor $(B - V)$, dada por\n\n$$T = 4600 \\left( \\frac{1}{0.92(B - V} + 1.7} + \\frac{1}{0.92(B - V} + 0.62} \\right)$$\n\nAjude Davi a determinar as propriedades da estrela para que ele consiga sobreviver ao cativeiro do ET Palansaeg.\n\n**(a)** Determine o índice de cor $(B - V)$ da estrela e a extinção na banda do azul $A_B$, sabendo que a razão entre o avermelhamento do visível e a extinção é $R = A_V / E_{B-V} = 3,2$.\n\n**(b)** Utilizando a equação de Ballesteros, calcule a temperatura efetiva da estrela e sua luminosidade total.\n\n**(c)** Sabendo que a magnitude absoluta na banda do azul e a luminosidade na banda do azul de Vega são, respectivamente, $B_{\\text{Vega}} = 0,58\\text{ mag}$ e $L_{B,\\text{Vega}} = 3,0 \\times 10^{27}\\text{ W}$, determine a distância da estrela até a nave.",
       "dicas": [
         "Use a relação entre índice de cor absoluto e razão de luminosidades para encontrar (B - V)0.",
         "Aplicação direta da fórmula de Ballesteros com o valor encontrado para (B - V)."
       ],
-      "resolucao": "Solução:\n\n(a) A extinção pode ser escrita como:\n\n$$E_{B-V} = (B - V) - (B - V)_0 = A_B - A_V$$\n\nDessa expressão e da razão entre avermelhamento e extinção, encontra-se diretamente o avermelhamento no azul:\n\n$$A_B = A_V + \\frac{A_V}{3,2}$$\n\n$$A_B = 3,4\\text{ mag}$$\n\nAgora, para o índice de cor da estrelas, deve-se encontrar o índice de cor absoluto a partir da razão entre as luminosidades:\n\n$$(B - V)_0 = -2,5 \\log\\left(\\frac{L_B}{L_V}\\right)$$\n\n$$(B - V)_0 = -0,44$$\n\nSubstituindo na primeira expressão, encontra-se: $(B - V) = 0,37\\text{ mag}$\n\n(b) Substituindo o valor encontrado anteriormente na fórmula de Ballesteros, encontra-se:\n\n$$T = 4600 \\left( \\frac{1}{0.92 \\cdot (0.37) + 1.7} + \\frac{1}{0.92 \\cdot (0.37) + 0.62} \\right)$$\n\n$$T = 7045\\text{ K}$$\n\nSubstituindo a temperatura na fórmula da luminosidade:\n\n$$L = 4\\pi R^2\\sigma T^4$$\n\n(c) Para encontrar a distância da estrela até a nave, pode-se utilizar a expressão do módulo da distância com a correção pelo avermelhamento:\n\n$$B - B_0 = 5 \\log d - 5 + A_B$$\n\nPara isso, faz-se necessário encontrar a magnitude absoluta da estrela na banda do azul, o que pode ser feito comparando-a com Vega:\n\n$$B_0 - B_{\\text{Vega}} = -2,5 \\log\\left(\\frac{L_B}{L_{B,\\text{Vega}}}\\right)$$\n\nOnde o $3/5$ vem da luminosidade total ser a soma das luminosidades na banda do azul e visível. A expressão anterior resulta em: $d = 84\\text{ pc}$",
+      "resolucao": "Solução:\n\n(a) A extinção pode ser escrita como:\n\n$$E_{B-V} = (B - V) - (B - V)_0 = A_B - A_V$$\n\nDessa expressão e da razão entre avermelhamento e extinção, encontra-se diretamente o avermelhamento no azul:\n\n$$A_B = A_V + \\frac{A_V}{3,2}$$\n\n$$A_B = 3,4\\text{ mag}$$\n\nAgora, para o índice de cor da estrelas, deve-se encontrar o índice de cor absoluto a partir da razão entre as luminosidades:\n\n$$(B - V)_0 = -2,5 \\log\\left(\\frac{L_B}{L_V}\\right)$$\n\n$$(B - V)_0 = -0,44$$\n\nSubstituindo na primeira expressão, encontra-se: $(B - V) = 0,37\\text{ mag}$\n\n(b) Substituindo o valor encontrado anteriormente na fórmula de Ballesteros, encontra-se:\n\n$$T = 4600 \\left( \\frac{1}{0.92 \\cdot (0.37} + 1.7} + \\frac{1}{0.92 \\cdot (0.37} + 0.62} \\right)$$\n\n$$T = 7045\\text{ K}$$\n\nSubstituindo a temperatura na fórmula da luminosidade:\n\n$$L = 4\\pi R^2\\sigma T^4$$\n\n(c) Para encontrar a distância da estrela até a nave, pode-se utilizar a expressão do módulo da distância com a correção pelo avermelhamento:\n\n$$B - B_0 = 5 \\log d - 5 + A_B$$\n\nPara isso, faz-se necessário encontrar a magnitude absoluta da estrela na banda do azul, o que pode ser feito comparando-a com Vega:\n\n$$B_0 - B_{\\text{Vega}} = -2,5 \\log\\left(\\frac{L_B}{L_{B,\\text{Vega}}}\\right)$$\n\nOnde o $3/5$ vem da luminosidade total ser a soma das luminosidades na banda do azul e visível. A expressão anterior resulta em: $d = 84\\text{ pc}$",
       "ferramentas": [
         "Relação entre índice de cor absoluto e razão de luminosidades (B - V)0 = -2,5 log(LB/LV)",
         "Fórmula de Ballesteros para temperatura efetiva T = 4600 / [0.92*(B-V) + 1.7] * [0.92*(B-V) + 0.62]",
         "Módulo da distância com correção pelo avermelhamento: B - B0 = 5 log d - 5 + AB"
       ],
       "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2026-L222026G-Q03",
@@ -102,23 +72,8 @@
         "Instrumentação & Telescópios"
       ],
       "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2026-L222026G-Q04",
@@ -141,23 +96,8 @@
         "Instrumentação & Telescópios"
       ],
       "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2026-L222026G-Q05",
@@ -180,24 +120,9 @@
         "Carta Celeste & Observação"
       ],
       "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "origemCartaNaTeorica": true
+      "criteriosPontuacao": [],
+      "origemCartaNaTeorica": true,
+      "temRubricaOficial": false
     }
   ]
 }

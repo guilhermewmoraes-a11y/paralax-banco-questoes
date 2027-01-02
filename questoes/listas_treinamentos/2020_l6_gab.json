@@ -22,7 +22,9 @@
         "Hipótese de Ergodicidade"
       ],
       "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
-      "semGabarito": true
+      "semGabarito": true,
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2020-2020L6GA-Q03",
@@ -72,7 +74,8 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia"
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
+      "temRubricaOficial": true
     },
     {
       "id": "LTREIN-2020-2020L6GA-Q04",
@@ -113,24 +116,9 @@
         "Contagem de letras em nomes",
         "Conhecimento básico sobre constelações e luas dos planetas"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2020-2020L6GA-Q05",
@@ -188,7 +176,8 @@
           "peso": 45
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
     },
     {
       "id": "LTREIN-2020-2020L6GA-Q06",
@@ -247,7 +236,8 @@
           "peso": 25
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
     }
   ]
 }

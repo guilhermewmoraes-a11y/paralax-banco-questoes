@@ -21,24 +21,9 @@
         "Equações diferenciais do movimento em campo gravitacional",
         "Conversão de unidades (UA, massa solar)"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "temRubricaOficial": false
     },
     {
       "id": "OLAA-2022-IND-Q02",
@@ -61,24 +46,9 @@
         "Relação trigonométrica: $\\cot(\\theta) = \\frac{1}{\\tan(\\theta)}$",
         "Função arctangente para encontrar ângulos específicos"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
     },
     {
       "id": "OLAA-2022-IND-Q03",
@@ -101,23 +71,8 @@
         "Sistema Solar"
       ],
       "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "OLAA-2022-IND-Q04",
@@ -157,7 +112,8 @@
           "etapa": "Classificação final correta (V/F) de todos os itens",
           "peso": 20
         }
-      ]
+      ],
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2022-IND-Q05",
@@ -198,7 +154,8 @@
           "etapa": "Classificação final correta (V/F) de todos os itens",
           "peso": 20
         }
-      ]
+      ],
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2022-IND-Q06",
@@ -238,7 +195,8 @@
           "peso": 45
         }
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": true
     }
   ]
 }

@@ -20,23 +20,7 @@
       "ferramentas": [
         "Sistema Solar"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
+      "criteriosPontuacao": [],
       "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
       "imagens": [
         {
@@ -47,7 +31,8 @@
           "src": "/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q01_en_fig2.png",
           "legenda": ""
         }
-      ]
+      ],
+      "temRubricaOficial": false
     },
     {
       "id": "BAAO-2022-BAAO_202-Q02",
@@ -69,23 +54,7 @@
       "ferramentas": [
         "Astrofísica Estelar"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
+      "criteriosPontuacao": [],
       "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
       "imagens": [
         {
@@ -96,7 +65,8 @@
           "src": "/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q02_en_fig2.png",
           "legenda": ""
         }
-      ]
+      ],
+      "temRubricaOficial": false
     },
     {
       "id": "BAAO-2022-BAAO_202-Q03",
@@ -118,23 +88,7 @@
       "ferramentas": [
         "Galáxias & Cosmologia"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
+      "criteriosPontuacao": [],
       "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
       "imagens": [
         {
@@ -169,7 +123,8 @@
           "src": "/questoes/imagens/astronomia/internacionais/baao_2022_solutions_q03_en_fig8.png",
           "legenda": ""
         }
-      ]
+      ],
+      "temRubricaOficial": false
     }
   ]
 }

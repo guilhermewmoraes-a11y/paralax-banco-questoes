@@ -43,7 +43,8 @@
           "peso": 20
         }
       ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2020-INDSOL-Q03",
@@ -94,7 +95,8 @@
           "peso": 19
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2020-INDSOL-Q04",
@@ -150,7 +152,8 @@
         }
       ],
       "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
-      "origemCartaNaTeorica": true
+      "origemCartaNaTeorica": true,
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2020-INDSOL-Q05",
@@ -195,7 +198,8 @@
           "peso": 28
         }
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2020-INDSOL-Q06",
@@ -240,7 +244,8 @@
           "peso": 15
         }
       ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "temRubricaOficial": true
     }
   ]
 }

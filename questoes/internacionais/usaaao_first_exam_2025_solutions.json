@@ -498,7 +498,7 @@
         "Lembre-se que para estrelas com massa fixa, a relação entre período e semi-eixo maior segue a 3ª Lei de Kepler.",
         "Use logaritmos para transformar a equação cúbica em linear."
       ],
-      "resolucao": "Para resolver, utilizamos a 3ª Lei de Kepler com unidades em anos (T), AU (a) e $M_d$ (massa estelar). A lei pode ser escrita como:\\n\n\n$$T^2 = \\frac{a^3}{M}$$\n\nRearrangeando a equação e aplicando logaritmo de base 10 em ambos os lados:\\n\n\n$$2 \\log T = 3 \\log a - \\log M$$\n\nDividindo por 2:\\n\n\n$$\\log T = \\frac{3}{2} \\log a - \\frac{1}{2} \\log M$$\n\nComo $M$ é constante para estrelas com massa fixa, o termo $-\\frac{1}{2}\\log M$ não influencia na inclinação da reta. Portanto, a equação logarítmica simplificada é:\\n\n\n$$\\log T = \\frac{3}{2} \\log a + C$$\n\nOnde $C$ é uma constante. Assim, a inclinação da reta de melhor ajuste é $\\frac{3}{2}$.",
+      "resolucao": "Para resolver, utilizamos a 3ª Lei de Kepler com unidades em anos (T), AU (a) e $M_d$ (massa estelar). A lei pode ser escrita como:\n\n$$T^2 = \\frac{a^3}{M}$$\n\nRearrangeando a equação e aplicando logaritmo de base 10 em ambos os lados:\n\n$$2 \\log T = 3 \\log a - \\log M$$\n\nDividindo por 2:\n\n$$\\log T = \\frac{3}{2} \\log a - \\frac{1}{2} \\log M$$\n\nComo $M$ é constante para estrelas com massa fixa, o termo $-\\frac{1}{2}\\log M$ não influencia na inclinação da reta. Portanto, a equação logarítmica simplificada é:\n\n$$\\log T = \\frac{3}{2} \\log a + C$$\n\nOnde $C$ é uma constante. Assim, a inclinação da reta de melhor ajuste é $\\frac{3}{2}$.",
       "ferramentas": [
         "Lei de Kepler (3ª lei)",
         "Logaritmo de base 10"
@@ -1234,7 +1234,7 @@
         "Lembre-se de que a densidade da matéria é inversamente proporcional ao cubo do tamanho do universo",
         "Use a equação de Friedmann para relacionar o tempo e o tamanho do universo"
       ],
-      "resolucao": "O parâmetro de Hubble relaciona a distância propria com a velocidade recessiva; equivalentemente, pode-se vê-lo como relacionando o tamanho do universo $R$ à variação desse tamanho $\\frac{dR}{dt}$. Outra observação importante é que, já que a quantidade de matéria no universo não muda, sua densidade é $\\rho \\propto R^{-3}$. Assim, podemos escrever a equação de Friedmann como:\\n\n\n$$\\frac{9R}{R^2} = \\frac{1}{R^{3/2}}$$\n\nObservamos que estamos sendo generosos com constantes aqui, pois só nos interessamos pelo comportamento assintótico de $R(t)$. Portanto:\\n\n\n$$\\frac{dR}{dt} = \\frac{1}{R^{3/2}}$$\n\nReorganizando para obter:\\n\n\n$$\\int R^{-1/2} dR = \\int dt$$\n\nO que resulta em $R(t) \\propto t^{2/3}$.",
+      "resolucao": "O parâmetro de Hubble relaciona a distância propria com a velocidade recessiva; equivalentemente, pode-se vê-lo como relacionando o tamanho do universo $R$ à variação desse tamanho $\\frac{dR}{dt}$. Outra observação importante é que, já que a quantidade de matéria no universo não muda, sua densidade é $\\rho \\propto R^{-3}$. Assim, podemos escrever a equação de Friedmann como:\n\n$$\\frac{9R}{R^2} = \\frac{1}{R^{3/2}}$$\n\nObservamos que estamos sendo generosos com constantes aqui, pois só nos interessamos pelo comportamento assintótico de $R(t)$. Portanto:\n\n$$\\frac{dR}{dt} = \\frac{1}{R^{3/2}}$$\n\nReorganizando para obter:\n\n$$\\int R^{-1/2} dR = \\int dt$$\n\nO que resulta em $R(t) \\propto t^{2/3}$.",
       "ferramentas": [
         "Relações entre densidade, tamanho e tempo no universo",
         "Equação de Friedmann simplificada para universos dominados por matéria"

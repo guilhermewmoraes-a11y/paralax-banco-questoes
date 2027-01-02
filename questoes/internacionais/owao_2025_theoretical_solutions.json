@@ -47,7 +47,8 @@
           "peso": 10
         }
       ],
-      "capituloRelacionado": "M6 · Cap. 01 — Sistema Solar, Planetas e Exoplanetas"
+      "capituloRelacionado": "M6 · Cap. 01 — Sistema Solar, Planetas e Exoplanetas",
+      "temRubricaOficial": true
     },
     {
       "id": "OWAO-2025-OWAO_202-Q02",
@@ -107,7 +108,8 @@
           "src": "/questoes/imagens/astronomia/internacionais/owao_2025_theoretical_solutions_q02_en_fig1.png",
           "legenda": ""
         }
-      ]
+      ],
+      "temRubricaOficial": true
     },
     {
       "id": "OWAO-2025-OWAO_202-Q03",
@@ -161,7 +163,8 @@
           "peso": 12
         }
       ],
-      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": true
     },
     {
       "id": "OWAO-2025-OWAO_202-Q04",
@@ -215,7 +218,8 @@
           "peso": 15
         }
       ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "temRubricaOficial": true
     },
     {
       "id": "OWAO-2025-OWAO_202-Q05",
@@ -249,7 +253,8 @@
           "peso": 50
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
     },
     {
       "id": "OWAO-2025-OWAO_202-Q06",
@@ -303,7 +308,8 @@
           "peso": 28
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
     },
     {
       "id": "OWAO-2025-OWAO_202-Q07",
@@ -363,7 +369,8 @@
           "src": "/questoes/imagens/astronomia/internacionais/owao_2025_theoretical_solutions_q07_en_fig1.png",
           "legenda": ""
         }
-      ]
+      ],
+      "temRubricaOficial": true
     },
     {
       "id": "OWAO-2025-OWAO_202-Q08",
@@ -423,7 +430,8 @@
           "src": "/questoes/imagens/astronomia/internacionais/owao_2025_theoretical_solutions_q08_en_fig1.png",
           "legenda": ""
         }
-      ]
+      ],
+      "temRubricaOficial": true
     }
   ]
 }

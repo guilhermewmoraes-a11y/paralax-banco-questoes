@@ -43,7 +43,8 @@
           "peso": 10
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2022-2022P3GA-Q02",
@@ -88,7 +89,8 @@
           "peso": 15
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2022-2022P3GA-Q03",
@@ -106,7 +108,7 @@
         "Lembre-se que a Relação Bariônica de Tully-Fisher (BTFR) descreve uma correlação entre massa bariônica e velocidade terminal da galáxia.",
         "A Dinâmica Newtoniana Modificada (MOND) propõe um modelo alternativo para a gravidade em escalas grandes, sem necessidade de matéria escura."
       ],
-      "resolucao": "Solução:\n\nPrimeiramente, estimaremos os coeficientes da reta que se ajusta ao plot logarítmico:\\n\n\n$$\\log \\left( \\frac{\\hat{M}_b}{M_d} \\right) = 4 \\cdot \\log \\left( \\frac{V_f}{V_0} \\right) + 1.8$$\n\nEm que $V_0 = 1$ km/s. Sendo assim:\\n\n\n$$\\frac{M_b}{M_d} = 60 \\cdot \\left( \\frac{V_f}{V_0} \\right)^4$$\n\nObservamos que os dados fornecidos estabelecem uma relação:\\n\n\n$M_b \\propto V_f^4$\n\nEm segundo lugar, analisaremos a previsão da MOND. Sabemos que a aceleração centrípeta é igual à aceleração gravitacional:\\n\n\n$$a_{cp} = g_{\\text{MOND}} = \\sqrt{g_N \\cdot a_0}$$\n\n$\\frac{V_f^2}{r} = \\sqrt{g_N \\cdot a_0}$\n\n$\\Rightarrow \\quad \\frac{V_f^4}{r^2} = g_N \\cdot a_0$\n\n$\\Rightarrow \\quad M_b = \\frac{G \\cdot a_0}{a_0} \\cdot V_f^4$\n\n$\\Rightarrow \\quad M_b \\propto V_f^4$\n\nComo podemos observar, a MOND é consistente com a BTFR.",
+      "resolucao": "Solução:\n\nPrimeiramente, estimaremos os coeficientes da reta que se ajusta ao plot logarítmico:\n\n$$\\log \\left( \\frac{\\hat{M}_b}{M_d} \\right) = 4 \\cdot \\log \\left( \\frac{V_f}{V_0} \\right) + 1.8$$\n\nEm que $V_0 = 1$ km/s. Sendo assim:\n\n$$\\frac{M_b}{M_d} = 60 \\cdot \\left( \\frac{V_f}{V_0} \\right)^4$$\n\nObservamos que os dados fornecidos estabelecem uma relação:\n\n$M_b \\propto V_f^4$\n\nEm segundo lugar, analisaremos a previsão da MOND. Sabemos que a aceleração centrípeta é igual à aceleração gravitacional:\n\n$$a_{cp} = g_{\\text{MOND}} = \\sqrt{g_N \\cdot a_0}$$\n\n$\\frac{V_f^2}{r} = \\sqrt{g_N \\cdot a_0}$\n\n$\\Rightarrow \\quad \\frac{V_f^4}{r^2} = g_N \\cdot a_0$\n\n$\\Rightarrow \\quad M_b = \\frac{G \\cdot a_0}{a_0} \\cdot V_f^4$\n\n$\\Rightarrow \\quad M_b \\propto V_f^4$\n\nComo podemos observar, a MOND é consistente com a BTFR.",
       "ferramentas": [
         "Análise logarítmica de correlações",
         "Relação entre aceleração centrípeta e gravidade efetiva na MOND"
@@ -128,7 +130,8 @@
           "peso": 34
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 02 — Espectroscopia e Evolução Estelar"
+      "capituloRelacionado": "M5 · Cap. 02 — Espectroscopia e Evolução Estelar",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2022-2022P3GA-Q04",
@@ -173,7 +176,8 @@
           "peso": 25
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2022-2022P3GA-Q05",
@@ -218,7 +222,8 @@
           "peso": 10
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2022-2022P3GA-Q06",
@@ -241,24 +246,9 @@
         "Equações de Friedmann",
         "Dilatação temporal na cosmologia"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M5 · Cap. 02 — Espectroscopia e Evolução Estelar"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 02 — Espectroscopia e Evolução Estelar",
+      "temRubricaOficial": false
     },
     {
       "id": "TREIN-2022-2022P3GA-Q07",
@@ -304,7 +294,8 @@
           "peso": 15
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2022-2022P3GA-Q08",
@@ -325,24 +316,9 @@
       "ferramentas": [
         "Astronomia de Posição & Tempo"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
     },
     {
       "id": "TREIN-2022-2022P3GA-Q10",
@@ -360,28 +336,13 @@
         "Revise os conceitos de Astronomia de Posição & Tempo.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
       ],
-      "resolucao": "Solução:\n\n(a) Por conservação de energia, temos:\n\n$$4m_p c^2 = m_{\\text{He}} c^2 + 2m_e c^2 + W_0$$\n\nLogo,\n\n$$W_0 = 4m_p c^2 - m_{\\text{He}} c^2 - 2m_e c^2$$\n\n(b) A fusão de quatro prótons origina dois pósitrons que, por sua vez, aniquilam dois elétrons. Assim, um energia adicional $W_1 = 4m_e c^2 = 2,0\\text{ MeV}$ é liberada, portanto, a energia total liberada na fusão de 4 prótons é dada por:\n\n$$W_1 = 27\\text{ MeV}$$\n\n(c) Durante o tempo de vida do Sol, inúmeras fusões ocorrerão em suas partes centrais resultando em liberação de energia. O número total de reações que ocorrerão é:\n\n$$N = \\frac{M/8}{4m_p}$$\n\nDessa forma, a energia total liberada é:\n\n$$E = N(W_0 + W_1) = \\frac{1}{8(M/4m_p)}(W_0 + W_1) = 1.61 \\times 10^{44}\\text{ J}$$\n\nFinalmente, podemos aproximar o tempo de vida do Sol como:\n\n$$\\tau = E/P = 1.3 \\times 10^{10}\\text{ anos}.$$\n\nA idade atual do Sol $\\tau_d = 5 \\times 10^9$ anos é aproximadamente duas vezes menor que a idade teórica que calculamos.\n\n(d) Já que toda massa estrela está contida \"embaixo\" do ponto Q, a aceleração da gravidade é a mesma que de uma massa $M$ pontual (Lei de Gauss). Portanto,\n\n$$a_Q = \\frac{GM}{(R_0/2)^2} = \\frac{4GM}{R_0^2}$$\n\n(e) Da mesma forma, dentro de uma distribuição de massa com simetria esférica (depende apenas da distância ao centro), o campo gravitacional depende apenas da massa que está contida na esfera de raio $r_P$. logo:\n\n$$a_P = \\frac{G(M/8)}{(R_0/2)^2} = \\frac{9GM}{4R_0^2}$$\n\n(f) Devido à distribuição homogênea de massa na casca esférica, a aceleração da gravidade decresce linearmente com o raio quando atravessamos. Assim, na média, o campo gravitacional na fina camada esférica é $a_m = (a_P + a_Q)/2 = 9GM/(4R_0^2)$. Além disso, uma porção de área $A$ da camada esférica possui massa:\n\n$$m = \\frac{(7M/8)(A)}{4\\pi (R_0/2)^2} = \\frac{7MA}{8\\pi R_0^2}$$\n\nEntão, a força atuando nessa porção de área $A$ é:\n\n$$F = m \\cdot a_m = \\frac{63GM^2 A}{32\\pi R_0^4}$$\n\n(g) Basta aplicarmos a definição mais básica de pressão:\n\n$$p = F/A = \\frac{63GM^2}{32\\pi R_0^4}$$\n\n(h) Pela lei dos gases ideais:\n\n$$P\\left(\\frac{4\\pi}{3}\\right)\\left(\\frac{R_0}{2}\\right)^3 = N k_B T_c,$$\n\nonde $N$ é o número de prótons e elétrons dentro do núcleo da estrela. Já que a massa de um elétron é muito menor que a de um próton, podemos dizer que:\n\n$$n = \\frac{M}{8m_p}$$\n\nLogo, encontramos a pressão como:\n\n$$p_c = \\frac{3 M k_B T_c}{2\\pi R_0^3 m_p}$$\n\n(i) Temos apenas que igualar nossos dois resultados encontrados nos itens anteriores:\n\n$$\\frac{63GM^2}{32\\pi R_0^4} = \\frac{3 M k_B T_c}{2\\pi R_0^3 m_p}$$\n\nLogo,\n\n$$R_0 = \\frac{16GMm_p}{(k_B T_c)^{1/3}}$$\n\n(j) Em uma casca esférica de raio $r$, temos energia chegando pela condução do calor e saindo por irradiação. Pelo enunciado, a densidade de fluxo de calor $J$ pode ser encontrada como $J = -\\kappa\\,dT/dr$ e a potência associada ao $J$ como $\\phi(r) = 4\\pi r^2 J$. Assim, o balanço de energia na casca esférica fica:\n\n$$L = \\frac{16\\pi \\kappa R_0^3}{(k_B T_c)^{2/3}} \\cdot M^\\gamma$$\n\nOnde $\\gamma$ é um expoente que deve ser determinado para que a equação seja consistente com as unidades.",
+      "resolucao": "Solução:\n\n(a) Por conservação de energia, temos:\n\n$$4m_p c^2 = m_{\\text{He}} c^2 + 2m_e c^2 + W_0$$\n\nLogo,\n\n$$W_0 = 4m_p c^2 - m_{\\text{He}} c^2 - 2m_e c^2$$\n\n(b) A fusão de quatro prótons origina dois pósitrons que, por sua vez, aniquilam dois elétrons. Assim, um energia adicional $W_1 = 4m_e c^2 = 2,0\\text{ MeV}$ é liberada, portanto, a energia total liberada na fusão de 4 prótons é dada por:\n\n$$W_1 = 27\\text{ MeV}$$\n\n(c) Durante o tempo de vida do Sol, inúmeras fusões ocorrerão em suas partes centrais resultando em liberação de energia. O número total de reações que ocorrerão é:\n\n$$N = \\frac{M/8}{4m_p}$$\n\nDessa forma, a energia total liberada é:\n\n$$E = N(W_0 + W_1) = \\frac{1}{8(M/4m_p)}(W_0 + W_1) = 1.61 \\times 10^{44}\\text{ J}$$\n\nFinalmente, podemos aproximar o tempo de vida do Sol como:\n\n$$\\tau = E/P = 1.3 \\times 10^{10}\\text{ anos}.$$\n\nA idade atual do Sol $\\tau_d = 5 \\times 10^9$ anos é aproximadamente duas vezes menor que a idade teórica que calculamos.\n\n(d) Já que toda massa estrela está contida \"embaixo\" do ponto Q, a aceleração da gravidade é a mesma que de uma massa $M$ pontual (Lei de Gauss). Portanto,\n\n$$a_Q = \\frac{GM}{(R_0/2}^2} = \\frac{4GM}{R_0^2$$\n\n(e) Da mesma forma, dentro de uma distribuição de massa com simetria esférica (depende apenas da distância ao centro), o campo gravitacional depende apenas da massa que está contida na esfera de raio $r_P$. logo:\n\n$$a_P = \\frac{G(M/8)}{(R_0/2}^2} = \\frac{9GM}{4R_0^2$$\n\n(f) Devido à distribuição homogênea de massa na casca esférica, a aceleração da gravidade decresce linearmente com o raio quando atravessamos. Assim, na média, o campo gravitacional na fina camada esférica é $a_m = (a_P + a_Q)/2 = 9GM/(4R_0^2)$. Além disso, uma porção de área $A$ da camada esférica possui massa:\n\n$$m = \\frac{(7M/8)(A)}{4\\pi (R_0/2}^2} = \\frac{7MA}{8\\pi R_0^2$$\n\nEntão, a força atuando nessa porção de área $A$ é:\n\n$$F = m \\cdot a_m = \\frac{63GM^2 A}{32\\pi R_0^4}$$\n\n(g) Basta aplicarmos a definição mais básica de pressão:\n\n$$p = F/A = \\frac{63GM^2}{32\\pi R_0^4}$$\n\n(h) Pela lei dos gases ideais:\n\n$$P\\left(\\frac{4\\pi}{3}\\right)\\left(\\frac{R_0}{2}\\right)^3 = N k_B T_c,$$\n\nonde $N$ é o número de prótons e elétrons dentro do núcleo da estrela. Já que a massa de um elétron é muito menor que a de um próton, podemos dizer que:\n\n$$n = \\frac{M}{8m_p}$$\n\nLogo, encontramos a pressão como:\n\n$$p_c = \\frac{3 M k_B T_c}{2\\pi R_0^3 m_p}$$\n\n(i) Temos apenas que igualar nossos dois resultados encontrados nos itens anteriores:\n\n$$\\frac{63GM^2}{32\\pi R_0^4} = \\frac{3 M k_B T_c}{2\\pi R_0^3 m_p}$$\n\nLogo,\n\n$$R_0 = \\frac{16GMm_p}{(k_B T_c}^{1/3}$$\n\n(j) Em uma casca esférica de raio $r$, temos energia chegando pela condução do calor e saindo por irradiação. Pelo enunciado, a densidade de fluxo de calor $J$ pode ser encontrada como $J = -\\kappa\\,dT/dr$ e a potência associada ao $J$ como $\\phi(r) = 4\\pi r^2 J$. Assim, o balanço de energia na casca esférica fica:\n\n$$L = \\frac{16\\pi \\kappa R_0^3}{(k_B T_c}^{2/3}} \\cdot M^\\gamma$$\n\nOnde $\\gamma$ é um expoente que deve ser determinado para que a equação seja consistente com as unidades.",
       "ferramentas": [
         "Astronomia de Posição & Tempo"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
     }
   ]
 }

@@ -20,30 +20,15 @@
       "ferramentas": [
         "Sistema Solar"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
+      "criteriosPontuacao": [],
       "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
       "imagens": [
         {
           "src": "/questoes/imagens/astronomia/internacionais/baao_r2_2024_solutions_q01_en_fig1.png",
           "legenda": ""
         }
-      ]
+      ],
+      "temRubricaOficial": false
     },
     {
       "id": "BAAO-2024-BAAO_R2_-Q02",
@@ -65,23 +50,7 @@
       "ferramentas": [
         "Sistema Solar"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
+      "criteriosPontuacao": [],
       "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
       "imagens": [
         {
@@ -92,7 +61,8 @@
           "src": "/questoes/imagens/astronomia/internacionais/baao_r2_2024_solutions_q02_en_fig2.png",
           "legenda": ""
         }
-      ]
+      ],
+      "temRubricaOficial": false
     },
     {
       "id": "BAAO-2024-BAAO_R2_-Q03",
@@ -114,23 +84,7 @@
       "ferramentas": [
         "Astrofísica Estelar"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
+      "criteriosPontuacao": [],
       "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
       "imagens": [
         {
@@ -141,7 +95,8 @@
           "src": "/questoes/imagens/astronomia/internacionais/baao_r2_2024_solutions_q03_en_fig2.png",
           "legenda": ""
         }
-      ]
+      ],
+      "temRubricaOficial": false
     }
   ]
 }

@@ -43,7 +43,8 @@
           "peso": 20
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2024-GRUP-Q02",
@@ -83,7 +84,8 @@
           "etapa": "Classificação final correta (V/F) de todos os itens",
           "peso": 20
         }
-      ]
+      ],
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2024-GRUP-Q03",
@@ -113,23 +115,8 @@
         "Modelo leptônico para remanescentes de supernovas"
       ],
       "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "OLAA-2024-GRUP-Q04",
@@ -184,7 +171,8 @@
           "peso": 40
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
     }
   ]
 }

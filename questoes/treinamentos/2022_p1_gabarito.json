@@ -53,7 +53,8 @@
           "peso": 25
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2022-2022P1GA-Q02",
@@ -71,7 +72,7 @@
         "Use a conservação do momento angular para relacionar o período orbital da Terra com seu semieixo maior no passado.",
         "A perda de massa solar é modelada por $\\dot{M} = \\frac{L_{bol}}{c^2}$, onde $L_{bol}$ é a luminosidade bolométrica do Sol."
       ],
-      "resolucao": "Solução:\n\nA força gravitacional é radial, então não há torque sobre a Terra e o momentum angular é conservado. Sendo $a_1$ o semieixo maior terrestre do passado e $P_1$ o antigo período de translação da Terra, conservamos momentum angular:\\n\n\n$$\\frac{P_1}{2\\pi a} = \\frac{L}{M}$$\n\nSegundo a terceira lei de Kepler:\\n\n\n$$P^2 = \\frac{4\\pi^2 a^3}{GM}$$\n\nApós um intervalo de tempo $\\Delta t$, a massa do Sol será:\\n\n\n$$M = M_1 - 9M \\Delta t$$\n\nEm que $\\dot{M}$ é o módulo da taxa de variação de massa do Sol com o tempo e $M_1$ é a massa do Sol em 1838.\n\nSubstituindo tudo:\\n\n\n$$\\left( \\frac{a_1}{a} \\right)^4 = \\left( \\frac{a_1}{a} \\right)^3 \\cdot \\frac{M}{M + 9M \\Delta t}$$\n\nAplicando a aproximação dada:\\n\n\n$$a_1 = \\left( 1 - \\frac{9M \\Delta t}{M} \\right) a$$\n\nSeja um astro a uma distância $d$, sua paralaxe alterada, $p_1$, é:\\n\n\n$$p_1 = \\frac{a_1}{d} = \\frac{a}{d} \\left( 1 - \\frac{9M \\Delta t}{M} \\right) = \\left( 1 - \\frac{9M \\Delta t}{M} \\right) p$$\n\nA razão entre a variação de paralaxe e a paralaxe atual é:\\n\n\n$$\\frac{p - p_1}{p} = 1 - \\frac{p_1}{p} = \\frac{9M \\Delta t}{M}$$\n\nA todo momento, o Sol perde massa por irradiação, produzindo sua luminosidade, logo:\\n\n\n$$\\dot{M} = \\frac{L_{bol}}{c^2}$$\n\nPor fim, temos:\\n\n\n$$\\frac{\\Delta p}{p} = \\frac{L_{bol} \\Delta t}{Mc^2}$$\n\nSubstituindo os valores, encontramos:\\n\n\n$$\\frac{\\Delta p}{p} = 1,24 \\times 10^{-11}$$\n\nPortanto, a paralaxe entre aquela época e agora não mudou muito devido a esse efeito.",
+      "resolucao": "Solução:\n\nA força gravitacional é radial, então não há torque sobre a Terra e o momentum angular é conservado. Sendo $a_1$ o semieixo maior terrestre do passado e $P_1$ o antigo período de translação da Terra, conservamos momentum angular:\n\n$$\\frac{P_1}{2\\pi a} = \\frac{L}{M}$$\n\nSegundo a terceira lei de Kepler:\n\n$$P^2 = \\frac{4\\pi^2 a^3}{GM}$$\n\nApós um intervalo de tempo $\\Delta t$, a massa do Sol será:\n\n$$M = M_1 - 9M \\Delta t$$\n\nEm que $\\dot{M}$ é o módulo da taxa de variação de massa do Sol com o tempo e $M_1$ é a massa do Sol em 1838.\n\nSubstituindo tudo:\n\n$$\\left( \\frac{a_1}{a} \\right)^4 = \\left( \\frac{a_1}{a} \\right)^3 \\cdot \\frac{M}{M + 9M \\Delta t}$$\n\nAplicando a aproximação dada:\n\n$$a_1 = \\left( 1 - \\frac{9M \\Delta t}{M} \\right) a$$\n\nSeja um astro a uma distância $d$, sua paralaxe alterada, $p_1$, é:\n\n$$p_1 = \\frac{a_1}{d} = \\frac{a}{d} \\left( 1 - \\frac{9M \\Delta t}{M} \\right) = \\left( 1 - \\frac{9M \\Delta t}{M} \\right) p$$\n\nA razão entre a variação de paralaxe e a paralaxe atual é:\n\n$$\\frac{p - p_1}{p} = 1 - \\frac{p_1}{p} = \\frac{9M \\Delta t}{M}$$\n\nA todo momento, o Sol perde massa por irradiação, produzindo sua luminosidade, logo:\n\n$$\\dot{M} = \\frac{L_{bol}}{c^2}$$\n\nPor fim, temos:\n\n$$\\frac{\\Delta p}{p} = \\frac{L_{bol} \\Delta t}{Mc^2}$$\n\nSubstituindo os valores, encontramos:\n\n$$\\frac{\\Delta p}{p} = 1,24 \\times 10^{-11}$$\n\nPortanto, a paralaxe entre aquela época e agora não mudou muito devido a esse efeito.",
       "ferramentas": [
         "Terceira Lei de Kepler",
         "Conservação do momento angular"
@@ -98,7 +99,8 @@
           "peso": 10
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2022-2022P1GA-Q03",
@@ -143,7 +145,8 @@
           "peso": 26
         }
       ],
-      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2022-2022P1GA-Q04",
@@ -166,24 +169,9 @@
         "Terceira Lei de Kepler",
         "Relação entre excentricidade e semi-eixo maior"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
     },
     {
       "id": "TREIN-2022-2022P1GA-Q05",
@@ -228,7 +216,8 @@
           "peso": 14
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2022-2022P1GA-Q06",
@@ -272,7 +261,8 @@
           "peso": 29
         }
       ],
-      "capituloRelacionado": "M3 · Cap. 02 — Extinção e Módulo de Distância"
+      "capituloRelacionado": "M3 · Cap. 02 — Extinção e Módulo de Distância",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2022-2022P1GA-Q08",
@@ -290,7 +280,7 @@
         "Lembre-se que o limite de Eddington é um equilíbrio entre pressão radiativa e gravitacional para discos de acreção.",
         "Para cálculos envolvendo buracos negros, utilize as aproximações keplerianas para órbitas circulares quando necessário."
       ],
-      "resolucao": "Solução:\n\n(a) Calculando o tamanho angular do disco de acreção\n\n$$\\theta = 2R/D$$\n\nIgualando o tamanho angular com o diâmetro angular minimo que um telescópio é capaz de resolver:\n\n$$\\theta = 1,22\\lambda / d$$\n\n$$d = \\frac{1.22\\lambda}{2R/D} = \\frac{1,22\\lambda D}{2R}$$\n\nlogo\n\n$$d = \\frac{0,61\\lambda D}{R}$$\n\n(b) Como a massa vêm do infinito, temos que a energia liberada vale:\n\n$$\\Delta E = \\frac{G M_0 m}{d_f} \\implies L = \\frac{G M_0}{3 r_s} \\cdot \\frac{dm}{dt}$$\n\nComo $r_s = 2GM_0/c^2$:\n\n$$L = \\frac{G M_0 c^2}{6 G M_0} \\cdot \\frac{dm}{dt} = \\frac{dm}{dt} \\cdot \\frac{c^2}{6}$$\n\nSabemos que $dE/dt = (dm/dt) \\cdot c^2$, logo:\n\n$$\\eta = 1/6$$\n\n(c) Primeiro, para uma dada luminosidade $L$ e distância $r$, temos que o fluxo vale:\n\n$$F = \\frac{L}{4\\pi r^2}$$\n\nAssim, a pressão de radiação será:\n\n$$P_{\\text{rad}} = \\frac{L}{4\\pi r^2 c}$$\n\nSendo $\\sigma_t$ a área que recebe fótons:\n\n$$F_{\\text{rad}} = \\frac{L\\sigma_t}{4\\pi r^2 c}$$\n\nA força gravitacional à uma distância $r$ vale:\n\n$$F_{\\text{grav}} = \\frac{G M m}{r^2}$$\n\nComo no limite de Eddington as forças se equilibram e massa do próton é muito maior que a massa do elétron:\n\n$$F_{\\text{rad}} = F_{\\text{grav}}$$\n\n$$\\frac{L\\sigma_t}{4\\pi r^2 c} = \\frac{G M m_p}{r^2}$$\n\n$$L_{\\text{edd}} = \\frac{4\\pi G M m_p c}{\\sigma_t}$$\n\n(d) Utilizando a fórmula para o limite de Eddington e igualando com a expressão encontrada no item B, temos:\n\n$$\\eta \\cdot \\frac{dm}{dt} \\cdot c^2 = \\frac{4\\pi G M m_p c}{\\sigma_t}$$\n\n$$\\frac{dm}{dt} = kM \\quad \\text{onde} \\quad k = \\frac{4\\pi G m_p}{\\eta c \\sigma_t}$$\n\nRearranjando os termos, chegamos na seguinte equação:\n\n$$\\int_{M_0}^{M} \\frac{dM}{M} = \\int_{0}^{t} k\\,dt$$\n\n$$\\ln(M/M_0) = kt$$\n\n$$M = M_0 e^{t/\\tau}$$\n\n$$\\tau = \\frac{1}{k} = \\frac{\\eta c \\sigma_t}{4\\pi G m_p} = 7,53 \\times 10^7\\text{ anos}$$\n\n(e) (ITEM PARCIALMENTE ANULADO) Por análise dimensional, podemos inferir que a fórmula para a luminosidade é da forma:\n\n$$L = B^\\alpha G^\\beta M_0^\\gamma c^\\delta \\mu_0^\\epsilon$$\n\nListando as unidades para as variáveis relevantes:\n\n• $[L] = \\text{J/s} = \\text{kg m}^2\\text{ s}^{-3}$\n\n• $[B] = \\text{T} = \\text{N/(A m)} = \\text{kg A}^{-1}\\text{ s}^{-2}$ (pense em $F = B I l$)\n\n• $[G] = \\text{m}^3\\text{ kg}^{-1}\\text{ s}^{-2}$\n\n• $[M_0] = \\text{kg}$\n\n• $[c] = \\text{m/s}$\n\n• $[\\mu_0] = \\text{T m/A} = \\text{kg m A}^{-2}\\text{ s}^{-2}$ (pense $B = \\mu_0 I/(2r)$)\n\nAgora, montando o sistema de equações:\n\n$$\\begin{cases}\n\\text{kg: } 1 = \\alpha - \\beta + \\gamma + \\epsilon \\\\\n\\text{m: } 2 = 3\\beta + \\delta + \\epsilon \\\\\n\\text{s: } -3 = -2\\alpha - 2\\beta - \\delta - 2\\epsilon \\\\\n\\text{A: } 0 = -\\alpha - 2\\epsilon\n\\end{cases}$$\n\nAqui, percebemos que há 4 equações para 5 variáveis. Portanto, esse sistema não é determinado. Isso foi um erro na escrita do problema e o item foi anulado a partir aqui.\n\n(f) A massa acretada vem da parte mais interna do disco, $r_{\\text{in}} = 3r_{\\text{sch}}$. O momento angular por massa nessa parte é:\n\n$$l = r v = r (c / \\sqrt{GM/r}) = \\sqrt{GMr}$$\n\nOnde assumimos órbitas circulares keplerianas pela simplicidade da estimativa.\n\nCom $r = 3r_{\\text{sch}}$:\n\n$$l = \\sqrt{6GM/c}$$\n\nO torque será:\n\n$$\\tau = l \\cdot \\frac{dm}{dt}$$\n\nSubstituindo valores, obtemos $\\tau = 4.38 \\times 10^{43}\\text{ N}\\cdot\\text{m}$.",
+      "resolucao": "Solução:\n\n(a) Calculando o tamanho angular do disco de acreção\n\n$$\\theta = 2R/D$$\n\nIgualando o tamanho angular com o diâmetro angular minimo que um telescópio é capaz de resolver:\n\n$$\\theta = 1,22\\lambda / d$$\n\n$$d = \\frac{1.22\\lambda}{2R/D} = \\frac{1,22\\lambda D}{2R}$$\n\nlogo\n\n$$d = \\frac{0,61\\lambda D}{R}$$\n\n(b) Como a massa vêm do infinito, temos que a energia liberada vale:\n\n$$\\Delta E = \\frac{G M_0 m}{d_f} \\implies L = \\frac{G M_0}{3 r_s} \\cdot \\frac{dm}{dt}$$\n\nComo $r_s = 2GM_0/c^2$:\n\n$$L = \\frac{G M_0 c^2}{6 G M_0} \\cdot \\frac{dm}{dt} = \\frac{dm}{dt} \\cdot \\frac{c^2}{6}$$\n\nSabemos que $dE/dt = (dm/dt) \\cdot c^2$, logo:\n\n$$\\eta = 1/6$$\n\n(c) Primeiro, para uma dada luminosidade $L$ e distância $r$, temos que o fluxo vale:\n\n$$F = \\frac{L}{4\\pi r^2}$$\n\nAssim, a pressão de radiação será:\n\n$$P_{\\text{rad}} = \\frac{L}{4\\pi r^2 c}$$\n\nSendo $\\sigma_t$ a área que recebe fótons:\n\n$$F_{\\text{rad}} = \\frac{L\\sigma_t}{4\\pi r^2 c}$$\n\nA força gravitacional à uma distância $r$ vale:\n\n$$F_{\\text{grav}} = \\frac{G M m}{r^2}$$\n\nComo no limite de Eddington as forças se equilibram e massa do próton é muito maior que a massa do elétron:\n\n$$F_{\\text{rad}} = F_{\\text{grav}}$$\n\n$$\\frac{L\\sigma_t}{4\\pi r^2 c} = \\frac{G M m_p}{r^2}$$\n\n$$L_{\\text{edd}} = \\frac{4\\pi G M m_p c}{\\sigma_t}$$\n\n(d) Utilizando a fórmula para o limite de Eddington e igualando com a expressão encontrada no item B, temos:\n\n$$\\eta \\cdot \\frac{dm}{dt} \\cdot c^2 = \\frac{4\\pi G M m_p c}{\\sigma_t}$$\n\n$$\\frac{dm}{dt} = kM \\quad \\text{onde} \\quad k = \\frac{4\\pi G m_p}{\\eta c \\sigma_t}$$\n\nRearranjando os termos, chegamos na seguinte equação:\n\n$$\\int_{M_0}^{M} \\frac{dM}{M} = \\int_{0}^{t} k\\,dt$$\n\n$$\\ln(M/M_0) = kt$$\n\n$$M = M_0 e^{t/\\tau}$$\n\n$$\\tau = \\frac{1}{k} = \\frac{\\eta c \\sigma_t}{4\\pi G m_p} = 7,53 \\times 10^7\\text{ anos}$$\n\n(e) (ITEM PARCIALMENTE ANULADO) Por análise dimensional, podemos inferir que a fórmula para a luminosidade é da forma:\n\n$$L = B^\\alpha G^\\beta M_0^\\gamma c^\\delta \\mu_0^\\epsilon$$\n\nListando as unidades para as variáveis relevantes:\n\n• $[L] = \\text{J/s} = \\text{kg m}^2\\text{ s}^{-3}$\n\n• $[B] = \\text{T} = \\text{N/(A m)} = \\text{kg A}^{-1}\\text{ s}^{-2}$ (pense em $F = B I l$)\n\n• $[G] = \\text{m}^3\\text{ kg}^{-1}\\text{ s}^{-2}$\n\n• $[M_0] = \\text{kg}$\n\n• $[c] = \\text{m/s}$\n\n• $[\\mu_0] = \\text{T m/A} = \\text{kg m A}^{-2}\\text{ s}^{-2}$ (pense $B = \\mu_0 I/(2r)$)\n\nAgora, montando o sistema de equações:\n\n$$\\begin{cases}\n\n\\text{kg: } 1 = \\alpha - \\beta + \\gamma + \\epsilon \\\\\n\n\\text{m: } 2 = 3\\beta + \\delta + \\epsilon \\\\\n\n\\text{s: } -3 = -2\\alpha - 2\\beta - \\delta - 2\\epsilon \\\\\n\n\\text{A: } 0 = -\\alpha - 2\\epsilon\n\n\\end{cases}$$\n\nAqui, percebemos que há 4 equações para 5 variáveis. Portanto, esse sistema não é determinado. Isso foi um erro na escrita do problema e o item foi anulado a partir aqui.\n\n(f) A massa acretada vem da parte mais interna do disco, $r_{\\text{in}} = 3r_{\\text{sch}}$. O momento angular por massa nessa parte é:\n\n$$l = r v = r (c / \\sqrt{GM/r}) = \\sqrt{GMr}$$\n\nOnde assumimos órbitas circulares keplerianas pela simplicidade da estimativa.\n\nCom $r = 3r_{\\text{sch}}$:\n\n$$l = \\sqrt{6GM/c}$$\n\nO torque será:\n\n$$\\tau = l \\cdot \\frac{dm}{dt}$$\n\nSubstituindo valores, obtemos $\\tau = 4.38 \\times 10^{43}\\text{ N}\\cdot\\text{m}$.",
       "ferramentas": [
         "Mecânica Celeste"
       ],
@@ -321,7 +311,8 @@
           "peso": 18
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
     }
   ]
 }

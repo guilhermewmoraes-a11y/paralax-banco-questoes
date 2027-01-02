@@ -48,7 +48,8 @@
           "peso": 19
         }
       ],
-      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia"
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2022-GRUPSOL-Q02",
@@ -93,7 +94,8 @@
           "peso": 25
         }
       ],
-      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia"
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
+      "temRubricaOficial": true
     }
   ]
 }

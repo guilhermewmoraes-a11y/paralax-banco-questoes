@@ -21,24 +21,9 @@
         "Integração de funções de densidade",
         "Relação massa-luminosidade para estrelas"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2025-LISTA2GA-Q03",
@@ -66,23 +51,8 @@
         "Mecânica Celeste"
       ],
       "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2025-LISTA2GA-Q04",
@@ -105,23 +75,8 @@
         "Instrumentação & Telescópios"
       ],
       "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2025-LISTA2GA-Q05",
@@ -134,7 +89,7 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "5. As Estrelas do Maui (20 pontos) Maui se cansou de se transformar em vários animais usando seu anzol depois de milênios protegendo os povos da Oceania. Repentinamente, ele decidiu se tornar um astrônomo em Harvard University enquanto a humanidade não precisa da sua ajuda para não se destruir. No momento, está fazendo seu pós-pós-pós-doutorado, onde tem explorado sua paixão por sistemas binários.\n\nNas últimas décadas, Maui ficou fascinado pelo sistema edge-on HLu-Ug-CoAS-1232, fazendo diversas medições para entender a dinâmica e o futuro de suas estrelas: a anã branca pLO-28 e a jovem LRSA-29, que está na sequência principal, mas é estranhamente quente. HLu-Ug-CoAS-1232 tem período orbital $P \\approx$ 25,08 anos e as estrelas têm órbitas de excentricidade $e \\approx$ 0,83.\n\nNesta questão, considere:\n\n• O modelo atômico de Dalton é verdadeiro;\n\n• LRSA-29 é praticamente feita apenas de hidrogênio;\n\n• A velocidade angular de LRSA-29 em torno de seu eixo é muito pequena para ser considerada de qualquer forma.\n\nParte A - Entendendo o Presente\n\n**(a)** (3 pontos) Maui fez uma tabela com a velocidade radial de pLO-28 e LRSA-29 em alguns momentos, além do tempo medido a partir do momento em que pLO-28 estava em seu apoastro em anos terrestres. Veja um segmento da tabela: \n\n$$\\begin{array}{c|c|c} v_{r,p}\\text{ (m/s)} & v_{r,L}\\text{ (m/s)} & t\\text{ (anos)} \\\\ \\hline -8.921 & 4.110 & 12,40 \\\\ -10.893 & 4.556 & 12,44 \\\\ -13.167 & 5.391 & 12,49 \\\\ -17.200 & 6.103 & 12,52 \\\\ -13.037 & 5.112 & 12,60 \\end{array}$$\n\n Encontre a razão entre as massas $k = \\frac{M_p}{M_L}$.\n\n**(b)** (3 pontos) Determine os semieixos das órbitas das estrelas em unidades astronômicas, bem como suas massas individuais em massas solares. Em outras palavras, determine $a_p$, $a_L$, $M_p$, e $M_L$.\n\n**(c)** (2 pontos) Maui está considerando, como boas aproximações para LSAR-29: $\\frac{dP}{dT} \\approx 0$. Prove que, então, a densidade da estrela é aproximadamente uniforme.\n\n**(d)** (2 pontos) Encontre o raio $R$ de LSAR-29 em raios solares.\n\n**(e)** (2 pontos) Determine a mínima luminosidade que LSAR-29 deve ter para que as camadas mais externas sejam ejetadas.\n\n**(f)** (3 pontos) Determine o fluxo $F$ na superfície de LSAR-29 e também a perda de massa por ano $\\dot{M}$ neste momento. Maui está considerando algumas pequenas coisas: • A mudança de raio de LRSA-29 é desprezível em um ano. • A massa é dita ejetada apenas quando recebe energia suficiente para se locomover ao infinito, caso não houvesse influência gravitacional de outros corpos. • Apenas a camada mais externa, por estar em contato com o quase-vácuo, recebe trabalho não nulo • A camada mais externa tem refletividade nula e transmissividade $\\tau = 0.9999999999$ igual para todos os comprimentos de onda.\n\n**(g)** (5 pontos) Considerando que $T_{pr}$ não varia com o tempo, diga em quanto tempo LSAR-29 será completamente desintegrada. Em seguida, justifique o porquê do modelo de Maui ser (ou não ser) aceitável.",
+      "enunciado": "5. As Estrelas do Maui (20 pontos) Maui se cansou de se transformar em vários animais usando seu anzol depois de milênios protegendo os povos da Oceania. Repentinamente, ele decidiu se tornar um astrônomo em Harvard University enquanto a humanidade não precisa da sua ajuda para não se destruir. No momento, está fazendo seu pós-pós-pós-doutorado, onde tem explorado sua paixão por sistemas binários.\n\nNas últimas décadas, Maui ficou fascinado pelo sistema edge-on HLu-Ug-CoAS-1232, fazendo diversas medições para entender a dinâmica e o futuro de suas estrelas: a anã branca pLO-28 e a jovem LRSA-29, que está na sequência principal, mas é estranhamente quente. HLu-Ug-CoAS-1232 tem período orbital $P \\approx$ 25,08 anos e as estrelas têm órbitas de excentricidade $e \\approx$ 0,83.\n\nNesta questão, considere:\n\n• O modelo atômico de Dalton é verdadeiro;\n\n• LRSA-29 é praticamente feita apenas de hidrogênio;\n\n• A velocidade angular de LRSA-29 em torno de seu eixo é muito pequena para ser considerada de qualquer forma.\n\nParte A - Entendendo o Presente\n\n**(a)** (3 pontos) Maui fez uma tabela com a velocidade radial de pLO-28 e LRSA-29 em alguns momentos, além do tempo medido a partir do momento em que pLO-28 estava em seu apoastro em anos terrestres. Veja um segmento da tabela:\n\n$$\\begin{array}{c|c|c} v_{r,p}\\text{ (m/s)} & v_{r,L}\\text{ (m/s)} & t\\text{ (anos)} \\\\ \\hline -8.921 & 4.110 & 12,40 \\\\ -10.893 & 4.556 & 12,44 \\\\ -13.167 & 5.391 & 12,49 \\\\ -17.200 & 6.103 & 12,52 \\\\ -13.037 & 5.112 & 12,60 \\end{array}$$\n\n Encontre a razão entre as massas $k = \\frac{M_p}{M_L}$.\n\n**(b)** (3 pontos) Determine os semieixos das órbitas das estrelas em unidades astronômicas, bem como suas massas individuais em massas solares. Em outras palavras, determine $a_p$, $a_L$, $M_p$, e $M_L$.\n\n**(c)** (2 pontos) Maui está considerando, como boas aproximações para LSAR-29: $\\frac{dP}{dT} \\approx 0$. Prove que, então, a densidade da estrela é aproximadamente uniforme.\n\n**(d)** (2 pontos) Encontre o raio $R$ de LSAR-29 em raios solares.\n\n**(e)** (2 pontos) Determine a mínima luminosidade que LSAR-29 deve ter para que as camadas mais externas sejam ejetadas.\n\n**(f)** (3 pontos) Determine o fluxo $F$ na superfície de LSAR-29 e também a perda de massa por ano $\\dot{M}$ neste momento. Maui está considerando algumas pequenas coisas: • A mudança de raio de LRSA-29 é desprezível em um ano. • A massa é dita ejetada apenas quando recebe energia suficiente para se locomover ao infinito, caso não houvesse influência gravitacional de outros corpos. • Apenas a camada mais externa, por estar em contato com o quase-vácuo, recebe trabalho não nulo • A camada mais externa tem refletividade nula e transmissividade $\\tau = 0.9999999999$ igual para todos os comprimentos de onda.\n\n**(g)** (5 pontos) Considerando que $T_{pr}$ não varia com o tempo, diga em quanto tempo LSAR-29 será completamente desintegrada. Em seguida, justifique o porquê do modelo de Maui ser (ou não ser) aceitável.",
       "dicas": [
         "Use a relação de Kepler para sistemas binários com excentricidade alta (e ≈ 0,83)",
         "A velocidade radial pode ser convertida em massa usando o centro de massa"
@@ -145,23 +100,8 @@
         "Cálculo da velocidade do centro de massa"
       ],
       "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ]
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     }
   ]
 }

@@ -38,7 +38,8 @@
           "peso": 35
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
     },
     {
       "id": "LTREIN-2023-2023L0GA-Q02",
@@ -83,7 +84,8 @@
           "peso": 20
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
     },
     {
       "id": "LTREIN-2023-2023L0GA-Q03",
@@ -101,7 +103,7 @@
         "Lembre-se que a extinção monocromática é proporcional ao comprimento de onda elevado a um expoente específico.",
         "Use as relações entre os índices de cor e magnitudes para calcular as extinções causadas pela nuvem."
       ],
-      "resolucao": "Solução:\n\n(a) Do enunciado, sabemos que a relação entre as extinções é proporcional a -1,33:\\n\n\n$$\\frac{A_B}{A_V} = \\left( \\frac{\\lambda_B}{\\lambda_V} \\right)^{-1.33} = 1,305$$\n\n(b) Antes de Sirius adentrar a nuvem, temos:\\n\n\n$$(B - V) = (B - V)_0 + A_{B0} - A_{V0}$$\n\nEm que o termo $A_{B0} - A_{V0}$ refere-se à extinção interestelar.\n\nApós entrar na nuvem:\\n\n\n$$(B - V)_f = (B - V)_0 + A_{B0} - A_{V0} + A_B - A_V$$\n\nNa qual os termos $A_B - A_V$ referem-se à extinção causada pela nuvem. Subtraindo-se as equações, temos:\\n\n\n$$(B - V)_f = (B - V) + (A_B - A_V)$$\n\nAqui, já usamos o fato de que $(B-V)$ é 0,00m. Sabemos também que $(B-V)_f = 1,23$ m, índice de cor de Arcturus. No item a), calculamos a razão $\\frac{A_B}{A_V}$, da qual obtemos que $A_B = 1,305 A_V$. Isso leva a:\\n\n\n$$A_V = \\frac{1,23}{0,305} = 4,03 \\text{m}$$\n\n$m_V = m_{V0} + A_V = -1,46 + 4,03 = 2,57$ m\n\n(c) Do item anterior, $A_B = 1,305 A_V = 5,26$ m. Do enunciado, $m_{B0} = -1,46$ m. Logo:\\n\n\n$$m_B = m_{B0} + A_B = -1,46 + 5,26 = 3,80 \\text{m}$$",
+      "resolucao": "Solução:\n\n(a) Do enunciado, sabemos que a relação entre as extinções é proporcional a -1,33:\n\n$$\\frac{A_B}{A_V} = \\left( \\frac{\\lambda_B}{\\lambda_V} \\right)^{-1.33} = 1,305$$\n\n(b) Antes de Sirius adentrar a nuvem, temos:\n\n$$(B - V) = (B - V)_0 + A_{B0} - A_{V0}$$\n\nEm que o termo $A_{B0} - A_{V0}$ refere-se à extinção interestelar.\n\nApós entrar na nuvem:\n\n$$(B - V)_f = (B - V)_0 + A_{B0} - A_{V0} + A_B - A_V$$\n\nNa qual os termos $A_B - A_V$ referem-se à extinção causada pela nuvem. Subtraindo-se as equações, temos:\n\n$$(B - V)_f = (B - V) + (A_B - A_V)$$\n\nAqui, já usamos o fato de que $(B-V)$ é 0,00m. Sabemos também que $(B-V)_f = 1,23$ m, índice de cor de Arcturus. No item a), calculamos a razão $\\frac{A_B}{A_V}$, da qual obtemos que $A_B = 1,305 A_V$. Isso leva a:\n\n$$A_V = \\frac{1,23}{0,305} = 4,03 \\text{m}$$\n\n$m_V = m_{V0} + A_V = -1,46 + 4,03 = 2,57$ m\n\n(c) Do item anterior, $A_B = 1,305 A_V = 5,26$ m. Do enunciado, $m_{B0} = -1,46$ m. Logo:\n\n$$m_B = m_{B0} + A_B = -1,46 + 5,26 = 3,80 \\text{m}$$",
       "ferramentas": [
         "Relação da extinção monocromática com o comprimento de onda",
         "Cálculo de magnitude aparente após extinção"
@@ -123,7 +125,8 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
     },
     {
       "id": "LTREIN-2023-2023L0GA-Q04",
@@ -141,7 +144,7 @@
         "Use a relação calibrada de período-luminosidade para cefeidas: $M_V = -2.81 \\log P_{\\text{dias}} - 1.43$",
         "O módulo de distância de magnitudes é dado por $m - M = 5(\\log d (pc) - 1)$"
       ],
-      "resolucao": "Solução:\n\na) Conhecendo o período de pulsação da estrela variável e sabendo que é uma cefeida, podemos encontrar sua magnitude absoluta por meio da relação período-luminosidade na banda V:\\n\n\n$M_V = -2.81 \\log P_{\\text{dias}} - 1.43$\n\nUsando o módulo de distância de magnitudes, encontramos a distância:\\n\n\n$m - M = 5(\\log d (pc) - 1)$ $\\Rightarrow$ $d = 10^{(m-M+5)/5}$ \\n\n\n$d = 10^{(8.929-(-2.347004)+5)/5}$\n\n$d = 1,8 \\text{ kpc}$\n\nb) Seja $M_{bol,T}$ a magnitude bolométrica aparente total do conjunto.\\n\n\n$M_{bol,T} - M_{bol,d} = -2.5 \\log (F_T / F_d)$ $\\Rightarrow$ $F_T / F_d = 10^{(M_{bol,d}-M_{bol,T})/2.5}$\n\nComo $F = L/(4\\pi d^2)$, temos:\\n\n\n$L_T / L_d = (d/10 \\text{ pc})^2 \\cdot 10^{(M_{bol,d}-M_{bol,T})/2.5}$\n\nA luminosidade total do conjunto é $L_T = 17L_d + L_C + L_E$, sendo $L_C$ a luminosidade da cefeida e $L_E$ a luminosidade da estrela exótica. Com isso, temos:\\n\n\n$(17L_d + L_C + L_E)/L_d = (d/10 \\text{ pc})^2 \\cdot 10^{(M_{bol,d}-M_{bol,T})/2.5}$\\n\n\n$L_E / L_d = (d/10 \\text{ pc})^2 \\cdot 10^{(M_{bol,d}-M_{bol,T})/2.5} - 17$\n\nRelembrando relação de magnitudes absolutas:\\n\n\n$M - M_d = -2.5 \\log (L / L_d)$ $\\Rightarrow$ $L / L_d = 10^{(M_d-M)/2.5}$\n\nAplicamos na última expressão com as luminosidades:\\n\n\n$10^{(M_{bol,d}-M_{bol,E})/2.5} + 10^{(M_{bol,d}-M_{bol,C})/2.5} = (d/10 \\text{ pc})^2 \\cdot 10^{(M_{bol,d}-M_{bol,T})/2.5} - 17$\n\nIsolando a magnitude absoluta da estrela exótica:\\n\n\n$M_{bol,E} = M_{bol,d} - 2.5 \\log \\left[ (d/10 \\text{ pc})^2 \\cdot 10^{(M_{bol,d}-M_{bol,T})/2.5} - 10^{(M_{bol,d}-M_{bol,C})/2.5} - 17 \\right]$\n\nSubstituindo $M_{bol,T} = -1.374$, $M_{bol,d} = 4.72$, $M_{bol,C} = -2.347004$ (já que assumiu-se correção bolométrica nula, logo $M_{bol,C} = M_V,C$) e $d = 1.8 \\text{ kpc}$, obtemos:\\n\n\n$M_{bol,E} = 4.72 - 2.5 \\log \\left[ (1800/10)^2 \\cdot 10^{(4.72-(-1.374))/2.5} - 10^{(4.72-(-2.347004))/2.5} - 17 \\right]$",
+      "resolucao": "Solução:\n\na) Conhecendo o período de pulsação da estrela variável e sabendo que é uma cefeida, podemos encontrar sua magnitude absoluta por meio da relação período-luminosidade na banda V:\n\n$M_V = -2.81 \\log P_{\\text{dias}} - 1.43$\n\nUsando o módulo de distância de magnitudes, encontramos a distância:\n\n$m - M = 5(\\log d (pc) - 1)$ $\\Rightarrow$ $d = 10^{(m-M+5)/5}$\n\n$d = 10^{(8.929-(-2.347004)+5)/5}$\n\n$d = 1,8 \\text{ kpc}$\n\nb) Seja $M_{bol,T}$ a magnitude bolométrica aparente total do conjunto.\n\n$M_{bol,T} - M_{bol,d} = -2.5 \\log (F_T / F_d)$ $\\Rightarrow$ $F_T / F_d = 10^{(M_{bol,d}-M_{bol,T})/2.5}$\n\nComo $F = L/(4\\pi d^2)$, temos:\n\n$L_T / L_d = (d/10 \\text{ pc})^2 \\cdot 10^{(M_{bol,d}-M_{bol,T})/2.5}$\n\nA luminosidade total do conjunto é $L_T = 17L_d + L_C + L_E$, sendo $L_C$ a luminosidade da cefeida e $L_E$ a luminosidade da estrela exótica. Com isso, temos:\n\n$(17L_d + L_C + L_E)/L_d = (d/10 \\text{ pc})^2 \\cdot 10^{(M_{bol,d}-M_{bol,T})/2.5}$\n\n$L_E / L_d = (d/10 \\text{ pc})^2 \\cdot 10^{(M_{bol,d}-M_{bol,T})/2.5} - 17$\n\nRelembrando relação de magnitudes absolutas:\n\n$M - M_d = -2.5 \\log (L / L_d)$ $\\Rightarrow$ $L / L_d = 10^{(M_d-M)/2.5}$\n\nAplicamos na última expressão com as luminosidades:\n\n$10^{(M_{bol,d}-M_{bol,E})/2.5} + 10^{(M_{bol,d}-M_{bol,C})/2.5} = (d/10 \\text{ pc})^2 \\cdot 10^{(M_{bol,d}-M_{bol,T})/2.5} - 17$\n\nIsolando a magnitude absoluta da estrela exótica:\n\n$M_{bol,E} = M_{bol,d} - 2.5 \\log \\left[ (d/10 \\text{ pc})^2 \\cdot 10^{(M_{bol,d}-M_{bol,T})/2.5} - 10^{(M_{bol,d}-M_{bol,C})/2.5} - 17 \\right]$\n\nSubstituindo $M_{bol,T} = -1.374$, $M_{bol,d} = 4.72$, $M_{bol,C} = -2.347004$ (já que assumiu-se correção bolométrica nula, logo $M_{bol,C} = M_V,C$) e $d = 1.8 \\text{ kpc}$, obtemos:\n\n$M_{bol,E} = 4.72 - 2.5 \\log \\left[ (1800/10)^2 \\cdot 10^{(4.72-(-1.374))/2.5} - 10^{(4.72-(-2.347004))/2.5} - 17 \\right]$",
       "ferramentas": [
         "Relação período-luminosidade para cefeidas",
         "Módulo de distância de magnitudes"
@@ -163,7 +166,8 @@
           "peso": 34
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
     },
     {
       "id": "LTREIN-2023-2023L0GA-Q05",
@@ -185,24 +189,9 @@
       "ferramentas": [
         "Mecânica Celeste"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2023-2023L0GA-Q07",
@@ -220,7 +209,7 @@
         "Use a relação entre magnitude e fluxo para calcular as magnitudes dos objetos.",
         "Considere o campo de visão do telescópio para determinar se as imagens cabem no CCD."
       ],
-      "resolucao": "Solução:\n\n(a) Para descobrirmos a magnitude limite basta notarmos que a energia mínima captada pelo telescópio deve ser igual à captada pelo olho humano no caso de sua magnitude limite. Logo:\\n\n\n$$F_{tel} \\pi \\frac{D^2}{2} = F_{olho} \\pi \\frac{D_{olho}^2}{2}$$\n\nPodemos descobrir $F_{olho}$ ao comparar tal fluxo com o fluxo do Sol:\\n\n\n$6 - m_d = -2,5 \\log \\left( \\frac{F_{olho}}{F_{sol}} \\right)$\\n\n\n$F_{olho} = 1,13 \\times 10^{-10} \\text{W/m}^2$\n\nDisso:\\n\n\n$$F_{tel} = 5,42 \\times 10^{-14} \\text{W/m}^2$$\n\nPodemos comparar então este fluxo ao do Sol para descobrir a magnitude limite do telescópio:\\n\n\n$m_{lim} - m_d = -2,5 \\log \\left( \\frac{F_{tel}}{F_d} \\right)$\\n\n\n$m_{lim} = 14,3$\n\nAgora calculemos as magnitudes dos 2 objetos, também comparando-os ao Sol. Lembre-se que a extinção é um efeito intragláctico, assim ela só ocorre quando a luz da outra galáxia chega à Via Láctea.\\n\n\n$m_{gal} - m_d = -2,5 \\log \\left( \\frac{L_{gal}}{d_{gal}^2} \\right) + a_V (R_V L - d_{centro})$\\n\n\n$m_{gal} = 12,1$\\n\n\n$m_{glo} - m_d = -2,5 \\log \\left( \\frac{L_{glo}}{d_{glo}^2} \\right) + a_V (R_V L - d_{centro})$\\n\n\n$m_{glo} = 9,10$\n\nLogo é possível ver os 2 objetos.\n\n(b) Primeiramente calculemos a escala de placa desse telescópio:\\n\n\n$$\\theta = \\frac{\\text{lado pixel}}{f_{obj}}$$\\n\n\n$\\theta = 4,00 \\times 10^{-4} \\text{rad/pixel}$\n\nComo a galáxia é edge-on, podemos considerar sua imagem no CCD como unidimensional. Assim, o número $n_{gal}$ de pixels ocupados por ela é:\\n\n\n$$\\theta_{gal} = 2 \\frac{R_{gal}}{d_{gal}}$$\\n\n\n$\\theta_{gal} = 1,57 \\times 10^{-3} \\text{rad}$\\n\n\n$n_{gal} = \\frac{\\theta_{gal}}{\\theta} = 3,92 \\approx 4 \\text{ pixels}$\n\nPara o aglomerado é necessário analisar a disposição da imagem nos pixels, já que esta é circular. Primeiramente, analisemos quantos pixels o diâmetro do aglomerado ocupa ($n_D$):\\n\n\n$$\\theta_D = 2 \\frac{R_{glo}}{d_{glo}}$$\\n\n\n$\\theta_D = 1,89 \\times 10^{-3} \\text{rad}$\\n\n\n$n_D = \\frac{\\theta_D}{\\theta} = 4,73 \\approx 5 \\text{ pixels}$\n\nAssim, como o CCD tem lado de 8 pixels, ambas as imagens são menores que ele.\n\n(c) Primeiramente devemos calcular o campo de visão da lente ocular (FOV_{ocu}):\\n\n\n$\\text{FOV}_{ocu} = \\frac{\\text{FOV}_{focu}}{f_{obj}}$\\n\n\n$\\text{FOV}_{ocu} = 1,54\\text{\\textquotedblleft}$\n\nComo a lente Barlow gera uma ampliação de 2 vezes, o campo de visão deve cair pela metade, assim, seja FOV' tal campo, temos:\\n\n\n$\\text{FOV}' = \\frac{\\text{FOV}_{ocu}}{2}$\\n\n\n$\\text{FOV}' = 0,77\\text{\\textquotedblleft}$",
+      "resolucao": "Solução:\n\n(a) Para descobrirmos a magnitude limite basta notarmos que a energia mínima captada pelo telescópio deve ser igual à captada pelo olho humano no caso de sua magnitude limite. Logo:\n\n$$F_{tel} \\pi \\frac{D^2}{2} = F_{olho} \\pi \\frac{D_{olho}^2}{2}$$\n\nPodemos descobrir $F_{olho}$ ao comparar tal fluxo com o fluxo do Sol:\n\n$6 - m_d = -2,5 \\log \\left( \\frac{F_{olho}}{F_{sol}} \\right)$\n\n$F_{olho} = 1,13 \\times 10^{-10} \\text{W/m}^2$\n\nDisso:\n\n$$F_{tel} = 5,42 \\times 10^{-14} \\text{W/m}^2$$\n\nPodemos comparar então este fluxo ao do Sol para descobrir a magnitude limite do telescópio:\n\n$m_{lim} - m_d = -2,5 \\log \\left( \\frac{F_{tel}}{F_d} \\right)$\n\n$m_{lim} = 14,3$\n\nAgora calculemos as magnitudes dos 2 objetos, também comparando-os ao Sol. Lembre-se que a extinção é um efeito intragláctico, assim ela só ocorre quando a luz da outra galáxia chega à Via Láctea.\n\n$m_{gal} - m_d = -2,5 \\log \\left( \\frac{L_{gal}}{d_{gal}^2} \\right) + a_V (R_V L - d_{centro})$\n\n$m_{gal} = 12,1$\n\n$m_{glo} - m_d = -2,5 \\log \\left( \\frac{L_{glo}}{d_{glo}^2} \\right) + a_V (R_V L - d_{centro})$\n\n$m_{glo} = 9,10$\n\nLogo é possível ver os 2 objetos.\n\n(b) Primeiramente calculemos a escala de placa desse telescópio:\n\n$$\\theta = \\frac{\\text{lado pixel}}{f_{obj}}$$\n\n$\\theta = 4,00 \\times 10^{-4} \\text{rad/pixel}$\n\nComo a galáxia é edge-on, podemos considerar sua imagem no CCD como unidimensional. Assim, o número $n_{gal}$ de pixels ocupados por ela é:\n\n$$\\theta_{gal} = 2 \\frac{R_{gal}}{d_{gal}}$$\n\n$\\theta_{gal} = 1,57 \\times 10^{-3} \\text{rad}$\n\n$n_{gal} = \\frac{\\theta_{gal}}{\\theta} = 3,92 \\approx 4 \\text{ pixels}$\n\nPara o aglomerado é necessário analisar a disposição da imagem nos pixels, já que esta é circular. Primeiramente, analisemos quantos pixels o diâmetro do aglomerado ocupa ($n_D$):\n\n$$\\theta_D = 2 \\frac{R_{glo}}{d_{glo}}$$\n\n$\\theta_D = 1,89 \\times 10^{-3} \\text{rad}$\n\n$n_D = \\frac{\\theta_D}{\\theta} = 4,73 \\approx 5 \\text{ pixels}$\n\nAssim, como o CCD tem lado de 8 pixels, ambas as imagens são menores que ele.\n\n(c) Primeiramente devemos calcular o campo de visão da lente ocular (FOV_{ocu}):\n\n$\\text{FOV}_{ocu} = \\frac{\\text{FOV}_{focu}}{f_{obj}}$\n\n$\\text{FOV}_{ocu} = 1,54\\text{\\textquotedblleft}$\n\nComo a lente Barlow gera uma ampliação de 2 vezes, o campo de visão deve cair pela metade, assim, seja FOV' tal campo, temos:\n\n$\\text{FOV}' = \\frac{\\text{FOV}_{ocu}}{2}$\n\n$\\text{FOV}' = 0,77\\text{\\textquotedblleft}$",
       "ferramentas": [
         "Cálculo da escala angular (theta) em termos de pixels",
         "Relação entre magnitude e fluxo (m = m_d - 2,5 log(F/F_sol))"
@@ -242,7 +231,8 @@
           "peso": 23
         }
       ],
-      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": true
     },
     {
       "id": "LTREIN-2023-2023L0GA-Q08",
@@ -292,7 +282,8 @@
           "etapa": "Classificação final correta (V/F) de todos os itens",
           "peso": 20
         }
-      ]
+      ],
+      "temRubricaOficial": true
     }
   ]
 }

@@ -48,7 +48,8 @@
           "peso": 20
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2020-GRUPSOL-Q02",
@@ -99,7 +100,8 @@
           "peso": 17
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2020-GRUPSOL-Q03",
@@ -156,7 +158,8 @@
           "peso": 30
         }
       ],
-      "capituloRelacionado": "M2 · Cap. 03 — Equação Vis-Viva e Transferência de Hohmann"
+      "capituloRelacionado": "M2 · Cap. 03 — Equação Vis-Viva e Transferência de Hohmann",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2020-GRUPSOL-Q04",
@@ -207,7 +210,8 @@
           "peso": 11
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
     }
   ]
 }

@@ -20,30 +20,15 @@
       "ferramentas": [
         "Astrofísica Estelar"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
+      "criteriosPontuacao": [],
       "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
       "imagens": [
         {
           "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_l3gab202_q01_en_fig1.png",
           "legenda": ""
         }
-      ]
+      ],
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2026-L3GAB202-Q02",
@@ -65,24 +50,9 @@
       "ferramentas": [
         "Astrofísica Estelar"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2026-L3GAB202-Q03",
@@ -104,23 +74,7 @@
       "ferramentas": [
         "Astrofísica Estelar"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
+      "criteriosPontuacao": [],
       "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
       "imagens": [
         {
@@ -131,7 +85,8 @@
           "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_l3gab202_q03_en_fig2.png",
           "legenda": ""
         }
-      ]
+      ],
+      "temRubricaOficial": false
     },
     {
       "id": "LTREIN-2026-L3GAB202-Q04",
@@ -153,24 +108,9 @@
       "ferramentas": [
         "Instrumentação & Telescópios"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": false
     }
   ]
 }

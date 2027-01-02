@@ -11,7 +11,7 @@
       "subtopico": "Radiação & Fotometria",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "O problema 1 da OLAA 2012 Grupal envolve a análise do fluxo de luz e brilho de Betelgeuse.\n\n**Figura 1**: Fluxograma do processo de cálculo (ver imagem).\n\nResponda:\na) Calcule o fluxo de Betelgeuse sabendo que sua distância é $d = 250\\text{ pc}$ e seu brilho aparente é $m = 1,9$.\nb) Explique por que o fluxo não depende da distância, mas o brilho ou densidade de flujo sim.\nc) Calcule a magnitude absoluta de Betelgeuse usando a relação de Pogson e os dados fornecidos.\nd) Determine qual seria o primeiro planeta que sobreviveria se Betelgeuse fosse um corpo celeste com massa $M = 10^4 M_{\\odot}$, ignorando sua gravidade e corona.",
+      "enunciado": "O problema 1 da OLAA 2012 Grupal envolve a análise do fluxo de luz e brilho de Betelgeuse.\n\n**Figura 1**: Fluxograma do processo de cálculo (ver imagem).\n\nResponda:\n\na) Calcule o fluxo de Betelgeuse sabendo que sua distância é $d = 250\\text{ pc}$ e seu brilho aparente é $m = 1,9$.\n\nb) Explique por que o fluxo não depende da distância, mas o brilho ou densidade de flujo sim.\n\nc) Calcule a magnitude absoluta de Betelgeuse usando a relação de Pogson e os dados fornecidos.\n\nd) Determine qual seria o primeiro planeta que sobreviveria se Betelgeuse fosse um corpo celeste com massa $M = 10^4 M_{\\odot}$, ignorando sua gravidade e corona.",
       "dicas": [
         "Lembre-se da relação entre magnitude aparente e magnitude absoluta para objetos estelares.",
         "O fluxo não depende da distância, mas o brilho ou densidade de flujo sim."
@@ -21,24 +21,9 @@
         "Relação de Pogson: $m = m_0 + 5 \\log_{10}(d) - 5$",
         "Cálculo do fluxo estelar usando magnitudes"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": false
     },
     {
       "id": "OLAA-2012-GRUPSOL-Q02",
@@ -61,24 +46,9 @@
         "Conservação de momento angular",
         "Equações de energia gravitacional"
       ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
-        },
-        {
-          "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
-        },
-        {
-          "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
-        }
-      ],
-      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia"
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
+      "temRubricaOficial": false
     }
   ]
 }

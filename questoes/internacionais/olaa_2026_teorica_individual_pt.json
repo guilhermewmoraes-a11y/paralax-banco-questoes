@@ -43,7 +43,8 @@
           "peso": 25
         }
       ],
-      "capituloRelacionado": "M3 · Cap. 02 — Extinção e Módulo de Distância"
+      "capituloRelacionado": "M3 · Cap. 02 — Extinção e Módulo de Distância",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2026-IND-Q02",
@@ -99,7 +100,8 @@
           "peso": 20
         }
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2026-IND-Q04",
@@ -144,7 +146,8 @@
           "peso": 17
         }
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": true
     },
     {
       "id": "OLAA-2026-IND-Q05",
@@ -195,7 +198,8 @@
           "peso": 18
         }
       ],
-      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
     }
   ]
 }

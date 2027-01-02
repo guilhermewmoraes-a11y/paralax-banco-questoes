@@ -43,7 +43,8 @@
           "peso": 17
         }
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2020-2020ST3T-Q02",
@@ -99,7 +100,8 @@
           "peso": 10
         }
       ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2020-2020ST3T-Q03",
@@ -150,7 +152,8 @@
           "peso": 25
         }
       ],
-      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2020-2020ST3T-Q04",
@@ -210,7 +213,8 @@
           "peso": 10
         }
       ],
-      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": true
     },
     {
       "id": "TREIN-2020-2020ST3T-Q06",
@@ -279,7 +283,9 @@
         "Astrofísica Estelar"
       ],
       "capituloRelacionado": "M5 · Cap. 02 — Espectroscopia e Evolução Estelar",
-      "semGabarito": true
+      "semGabarito": true,
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
     }
   ]
 }
