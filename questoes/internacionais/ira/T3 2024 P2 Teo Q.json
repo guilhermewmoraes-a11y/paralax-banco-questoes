@@ -1,57 +1,6 @@
 {
   "questoes": [
     {
-      "id": "IRA-2024-T32024P2-Q01",
-      "disciplina": "Astronomia",
-      "fonte": "IOAA",
-      "ano": 2024,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m2-cap01",
-      "subtopico": "Sistema Solar",
-      "nivel": "Vinhedo / IOAA",
-      "tipo": "Objetiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_t32024p2_q01_fig1.png",
-          "legenda": "Figura 1 (Página 1)"
-        },
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_t32024p2_q01_fig2.png",
-          "legenda": "Figura 2 (Página 2)"
-        }
-      ],
-      "enunciado": "مبارزة\n\nعلمی برای جوانان، زنده\n\nكردن روح جست\n\nو\n\nآزمون انتخابی تیم\n\nآزمون تئوری نجوم2\n\nتاریخ  :\n\n3/2/1403\n\n: زمان آزمون210 دقیقه\n\nساعت شروع آزمون  : 14:00\n\n:توضیحات\n\n• پاسخ سواالت را در کادرهای پاسخ نامه.بنویسید\n\n• توصیه می شود در ابتدا تمامی سواالت را خوانده سپس اقدام به پاسخ دادن کنید\n\n• این آزمون دارای6 سؤال است\n\n• پاسخ هر سؤال را تنها در بخش مربوط به همان سوال بنویسید\n\n• استفاده  از ماشین حساب مجاز است\n\nجدول ثوابت\n\nنماد کمیت مقدار\n\n𝐺 ثابت جهانی گرانش\n\n6.67 × 10−11 $m^3/s^2kg$\n\n$\\h$ ثابت پالنک\n\n6.63 × 10−34 $Js$\n\n$c$ سرعت نور\n\n3 × 108 $m/s$\n\n$k_B$ ثابت بولتزمن\n\n1.38 × 10−23 $J/K$\n\n$m_p$ جرم پروتون\n\n1.67 × 10−27 $kg$\n\n$m_e$ جرم الکترون\n\n9.11 × 10−31 $kg$\n\n$e$ بار الکترون\n\n1.6 × 10−19 $J$\n\nقطر اتم هیدورژن\n\n106 $pm$\n\n$M_\\odot$ جرم خورشید\n\n1.99 × 1030 $kg$\n\n$L_\\odot$ درخشندگی خورشید\n\n3.85 × 1026 $W$\n\n$R_\\odot$ شعاع خورشید\n\n6.96 × 108 $m$\n\n$B_C_\\odot$ تصحیح بولومتریک خورشید\n\n−0.14\n\n$R_\\oplus$ شعاع زمین\n\n6371 $km$\n\nدوره تناوب نجومی زمین\n\n23 $h 56m$",
-      "alternativas": [
-        {
-          "letra": "A",
-          "texto": "O tempo sideral médio do Sol é igual ao tempo solar médio da Terra."
-        },
-        {
-          "letra": "B",
-          "texto": "O período de rotação terrestre em torno do seu próprio eixo é maior que o período orbital da Terra em torno do Sol."
-        },
-        {
-          "letra": "C",
-          "texto": "A velocidade média do Sol em relação à Terra é igual a 30 km/s."
-        },
-        {
-          "letra": "D",
-          "texto": "O período de rotação terrestre em torno do seu próprio eixo é menor que o período orbital da Terra em torno do Sol."
-        }
-      ],
-      "gabarito": "B",
-      "dicas": [
-        "Revise os conceitos de Sistema Solar.",
-        "Organize os dados fornecidos e verifique as unidades antes de calcular."
-      ],
-      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
-      "ferramentas": [
-        "Sistema Solar"
-      ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
-    },
-    {
       "id": "IRA-2024-T32024P2-Q02",
       "disciplina": "Astronomia",
       "fonte": "IOAA",
@@ -76,19 +25,20 @@
           "legenda": "Figura 3 (Página 4)"
         }
       ],
-      "enunciado": "1\n\n- (40) نمره نمودار قدر مطلق - رنگ یک خوشه ی باز که در فاصله ی $43$ پارسک از ما قرار دارد در شکل (الف) داده شده است. شکل های (ب) و (ج) نمودار قدرظاهری - رنگ دو خوشه ی ستاره ای دیگر را نشان می دهد.\n\nبهترین تخمین خود برای فواصل خوشه های (ب) و (ج) از ما را به همراه خطا برای این فواصل گزارش کنید. برای راه حل خود الزم است استدالل ارائه کنید.\n\n(ب) بهترین تخمین خود برای سن خوشه های (ب) و (ج) برحسب میلیون سال را به همراه خطا به دست آورید. برای راه حل خود الزم است استدالl ارائه کنید.",
+      "enunciado": "1 – (40 pontos) O diagrama magnitude absoluta–cor ($M_V$ vs. $B - V$) de um aglomerado aberto situado a uma distância de $43\\text{ pc}$ de nós é fornecido na Figura (a). As Figuras (b) e (c) mostram os diagramas magnitude aparente–cor ($V$ vs. $B - V$) de outros dois aglomerados estelares.\n\n*(Nota: As figuras (a), (b) e (c) referem-se aos diagramas cor-magnitude apresentados no caderno de prova original.)*\n\n**(a)** Relate a sua melhor estimativa para as distâncias dos aglomerados (b) e (c) até nós, juntamente com a incerteza dessas distâncias. É necessário apresentar uma argumentação para sua solução.\n\n**(b)** Obtenha a sua melhor estimativa para a idade dos aglomerados (b) e (c), em milhões de anos, juntamente com a incerteza. É necessário apresentar uma argumentação para sua solução.",
       "dicas": [
         "Use a relação entre magnitude absoluta, magnitude aparente e distância para calcular as distâncias.",
         "Aplicar a lei do movimento estelar para estimar a idade dos grupos de estrelas."
       ],
-      "resolucao": "SOLUÇÃO DO PDF\n\n(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "resolucao": "Sem gabarito oficial disponível no PDF original.",
       "ferramentas": [
         "Relação de Hubble",
         "Lei da conservação de energia"
       ],
       "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
       "criteriosPontuacao": [],
-      "temRubricaOficial": false
+      "temRubricaOficial": false,
+      "semGabaritoOficial": true
     },
     {
       "id": "IRA-2024-T32024P2-Q03",
@@ -101,18 +51,19 @@
       "subtopico": "Astrofísica Estelar",
       "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
-      "enunciado": "6\n\n- (80)\n\nنمره در این سؤال به بررسی یک مدل ساده خطی از ناپایداری گرانشی می پردازیم. می دانیم جهان اولیه کامالً همگن نیست و ناهمگنی های اولیه کوچکی در توزیع ماده اولیه وجود دارد. این اختالالت اولیه بذر ساختارهایی است که امروز در عالم مشاهده می شود. می توانیم یک ناحیه فراچگال (یعنی دارای چگالی موضعی بیش از چگالی متوسط کیهان) را به صورت یک جهان فریدمان همگن دارای انحنای مثبت تقریب بزنیم. در این سؤال تالش می کنیم زمان رمبش افت و خیز های اولیه ی ساختارهای بزرگ مقیاس، همانند هاله های ماده تاریک میزبان کهکشان ها و یا خوشه های کهکشانی، را تخمین بزنیم\n\nرابطه بین $a$ و $t$ در جهان فریدمانی بسته $K=+1$ و ماده غالب به صورت زیر به دست می آید:\n\n$$a(\\eta) = \\frac{1}{2} C (1 - cos \\eta), \\quad t(\\eta) = \\frac{1}{2} C (\\eta - sin \\eta)$$\n\nde onde $\\eta$ : زمان همدیس با تعریف زیر است:\n\n$$\\eta= \\int_{0}^{t} \\frac{dt'}{a}$$\n\ndonde en $t= 0$ داریم $\\eta= 0$ و $\\frac{da}{d\\eta}= 0$.\n\nدر دو رابطه بالا $C$ برابر است با $\\frac{8 \\pi G \\rho_0 a_0^{3/2}}{3}$.",
+      "enunciado": "**Questão 6 (80 pontos)**\n\nNesta questão, analisamos um modelo linear simples para instabilidades gravitacionais. Sabemos que o Universo primitivo não era completamente homogêneo e que existiam pequenas irregularidades iniciais na distribuição de matéria. Essas perturbações iniciais são as sementes das estruturas que observamos hoje no Universo. Podemos aproximar uma região superdensa (com densidade local maior que a densidade média do Universo) como um universo de Friedmann homogêneo com curvatura positiva. Aqui, buscamos estimar o tempo de colapso dessas flutuações iniciais em estruturas de grande escala, como halos de matéria escura que hospedam galáxias ou aglomerados de galáxias.\n\nA relação entre o fator de escala $a$ e o tempo $t$ em um universo de Friedmann fechado ($K = +1$) dominado por matéria é dada por:\n\n$$a(\\eta) = \\frac{1}{2} C (1 - \\cos \\eta), \\qquad t(\\eta) = \\frac{1}{2} C (\\eta - \\sin \\eta)$$\n\nem que $\\eta$ é o tempo conforme, definido por:\n\n$$\\eta = \\int_0^t \\frac{dt'}{a}$$\n\nde modo que em $t = 0$ temos $\\eta = 0$, $a = 0$ e $\\frac{da}{d\\eta} = 0$. Nas duas relações acima, a constante $C$ é igual a $\\frac{8\\pi G \\rho_0 a_0^3}{3}$.\n\n**(a)** Expanda as funções $(1 - \\cos\\eta)$ e $(\\eta - \\sin\\eta)$ até os dois primeiros termos não nulos no limite $\\eta \\to 0$. Resolva essa equação iterativamente para obter $\\eta(t)$ até o segundo termo não nulo. Substituindo a expressão obtida para $\\eta(t)$ na equação de $a(\\eta)$, determine o fator de escala $a(t)$ em função do tempo até a ordem $t^{4/3}$. *(Observação: o primeiro termo dessa expansão deve ser $\\left(\\frac{9}{4} C\\right)^{1/3} t^{2/3}$, ou seja, para tempos muito pequenos a solução do universo fechado coincide com a do universo plano.)*\n\n**(b)** Agora suponha que temos dois universos com condições iniciais idênticas $\\rho_0$ e $a_0$, um com curvatura nula (plano) e outro com curvatura positiva (fechado). Mostre que, nessa aproximação, a razão entre a densidade do universo com curvatura positiva $\\rho(t)$ e a densidade de matéria no universo plano $\\bar{\\rho}(t)$ varia da seguinte forma:\n\n$$\\frac{\\rho(t)}{\\bar{\\rho}(t)} = 1 + \\frac{3}{20} \\left(\\frac{6\\pi t}{t_m}\\right)^{2/3}$$\n\nem que $t_m = \\pi C$.\n\n**(c)** Usando a relação acima, mostre que o contraste de densidade, definido como:\n\n$$\\delta = \\frac{\\rho(t) - \\bar{\\rho}(t)}{\\bar{\\rho}(t)}$$\n\ncresce linearmente com o fator de escala nessa aproximação, isto é, $\\delta(t) \\propto a(t)$.\n\n**(d)** Mostre que, nessa aproximação — conhecida como aproximação linear —, no instante de colapso do universo fechado, isto é, quando $t = 2t_m$, o contraste de densidade vale:\n\n$$\\delta_c = \\frac{\\rho(2t_m) - \\bar{\\rho}(2t_m)}{\\bar{\\rho}(2t_m)} \\approx 1{,}68$$\n\nEvidentemente, se não utilizássemos essa aproximação, em $t = 2t_m$ a densidade do universo fechado seria infinita e a razão acima também tenderia ao infinito. Esse número calculado acima é chamado de contraste de densidade crítico e possui ampla aplicação na teoria de formação de estruturas cósmicas. Nessa teoria, quando o contraste de densidade de uma região superdensa atinge esse valor na teoria linear, dizemos que essa distribuição de matéria colapsará para formar uma estrutura.",
       "dicas": [
         "Revise os conceitos de Astrofísica Estelar.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
       ],
-      "resolucao": "Solução completa desenvolvida conforme os passos do enunciado. (A solução detalhada é fornecida no contexto da prova, mas deve ser redigida em português brasileiro técnico.)",
+      "resolucao": "",
       "ferramentas": [
         "Astrofísica Estelar"
       ],
       "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
       "criteriosPontuacao": [],
-      "temRubricaOficial": false
+      "temRubricaOficial": false,
+      "semGabaritoOficial": true
     }
   ]
 }

@@ -1,42 +1,6 @@
 {
   "questoes": [
     {
-      "id": "IRA-2024-VINHEDO2-Q01",
-      "disciplina": "Astronomia",
-      "fonte": "IOAA",
-      "ano": 2024,
-      "macroArea": "Carta Celeste & Observação",
-      "moduloId": "m8",
-      "capituloId": "m1-cap01",
-      "subtopico": "Carta Celeste & Observação",
-      "nivel": "Vinhedo / IOAA",
-      "tipo": "Discursiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q01_fig1.png",
-          "legenda": "Figura 1 (Página 1)"
-        },
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q01_fig2.png",
-          "legenda": "Figura 2 (Página 1)"
-        }
-      ],
-      "enunciado": "وشرورپ و شزومآ تراز\n\nشناد و ناشخرد یاهدادعتسا شرورپ ی ّلم زکرمپناوج ناهوژ\n\nz ون\n\nنیمهد هرود\n\nی هناتسبات\n\nی\n\nاکیزیفرتخا و موجن دایپمل\n\nخساپ\n\n۱\n\nاین صفحه عمداً خالی تسا هدش هتشاذگ",
-      "dicas": [
-        "Verifique se há padrões de texto ou símbolos em perspectiva.",
-        "Analise os espaços vazios e as anotações para identificar possíveis referências."
-      ],
-      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
-      "ferramentas": [
-        "Análise de textos com caracteres especiais",
-        "Identificação de padrões visuais em documentos"
-      ],
-      "criteriosPontuacao": [],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
-      "origemCartaNaTeorica": true,
-      "temRubricaOficial": false
-    },
-    {
       "id": "IRA-2024-VINHEDO2-Q03",
       "disciplina": "Astronomia",
       "fonte": "IOAA",
@@ -109,18 +73,19 @@
           "legenda": "Figura 1 (Página 12)"
         }
       ],
-      "enunciado": "این صفحه عمداً خالی تسا هدش هتشاذگ\n\nپاسخنامه تئوری۲  -\n\n1\n\n:هراتس شیپ هلحرم ای،( .هراتس کی لیکشت رد 50\n\nنمره)\n\nهرک رد هیلوا ربا رد دوجوم زاگ ،هراتس شیپ کی لوحت هیلوا لحارم رداعاعش هب ی𝑅𝑖\n\nهرک ،ربا زکرم رد یشنارگاعاعش هب زاگ زا ی𝑅𝑠\n\n𝑅𝑖≅100𝑅𝑠\n\nیم لکش )تسا\n\nنیولک لداعت تلاح رد هک دریگ-\n\nهل .دراد رارق زتلوهم\n\nگنورپستره رادومن تسار تمس رد هراتس ماگنه نیا رد-راس( ل𝐻𝑅یم لوحتم پچ ِتمس هب نامز تشذگ اب و دراد رارق )شود؛ تا هنگامی که\n\nدشنکاو هک دبای شیازفا ردقنآ هراتس زکرم یام\n\nه هتسه یاه\n\ndosh یلصا هتشر هلحرم دراو هراتس و دنوش عورش هراتس زکرم رد یا.\n\nالف) درخشندگی ستاره در این مرحله را برحسب جرم، شعاع  و چگالی ستاره و ثوابت فیزیک به دست آورید.\n\nگنورپستره رادومن یور رب هراتس هک یریسم دیهد ناشن )ب-یم یط پچ هب تسار زا لسارکند تقریباً خطی است.\n\nضریب زاویه خط را حساب کنید.",
+      "enunciado": "Questão 1: Estágio pré-estelar na formação de uma estrela (50 pontos)\n\nNos estágios iniciais da evolução de uma protoestrela, o gás presente na nuvem inicial está contido em uma esfera de raio $R_i$, sendo rarefeito, relativamente transparente e frio. Com a contração gravitacional no centro da nuvem, forma-se uma esfera de gás de raio $R_s$ (onde $R_i \\cong 100 R_s$) que se encontra em equilíbrio de Kelvin-Helmholtz. Nesse momento, a estrela situa-se à direita no diagrama de Hertzsprung-Russell (HR) e, com o passar do tempo, evolui para a esquerda até que a temperatura central aumente o suficiente para que as reações nucleares comecem no núcleo e a estrela ingresse na sequência principal.\n\n**(a)** Obtenha a luminosidade da estrela nessa fase em termos da massa, do raio e da densidade da estrela, além das constantes físicas.\n\n**(b)** Mostre que a trajetória percorrida pela estrela no diagrama HR, da direita para a esquerda, é aproximadamente linear. Calcule o coeficiente angular (inclinação) dessa reta.",
       "dicas": [
         "Revise os conceitos de Mecânica Celeste.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
       ],
-      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "resolucao": "**Resposta da Questão 1:**\n\n**(a) [20 pontos]**\n\nO gás está frio e rarefeito, portanto não há radiação interna significativa e, sob equilíbrio de Kelvin-Helmholtz, sofre queda livre. A energia gravitacional liberada é da ordem de:\n\n$$W = \\Omega_s - \\Omega_i = -\\frac{GM^2}{R_s}\\left(1 - \\frac{R_s}{R_i}\\right) \\approx -\\frac{GM^2}{R_s}$$\n\nEm seguida, considerando que o tempo de queda livre é da ordem de $1/\\sqrt{G\\rho}$, a luminosidade média vale:\n\n$$L = -\\frac{W}{t_{ff}} = \\frac{GM^2}{R_s}\\sqrt{G\\rho}$$\n\nMétodos mais elaborados diferem desta relação apenas por um fator numérico. Por exemplo, uma abordagem mais precisa utiliza o teorema do virial e a equação de transferência de energia estelar. De acordo com esse método e com o equilíbrio de Kelvin-Helmholtz (em que a taxa de contração é aproximadamente constante), temos:\n\n$$L_{\\text{nuc}} - L = \\dot{\\Omega} + \\dot{U}$$\n\nonde $L_{\\text{nuc}}$ é a potência produzida pelos processos nucleares na estrela. Como esse valor é nulo para uma nuvem gasosa pré-estelar, tem-se:\n\n$$L = -\\dot{\\Omega} - \\dot{U}$$\n\nPelo teorema do virial, obtemos também:\n\n$$L = -\\frac{\\dot{\\Omega}}{2} \\approx \\frac{3}{10}\\frac{GM^2}{R_s}\\frac{1}{t_{ff}}$$\n\nE o tempo de queda livre exato é:\n\n$$t_{ff} = \\sqrt{\\frac{3\\pi}{32 G \\rho}}$$\n\nPortanto, a luminosidade é:\n\n$$L = \\frac{3}{10}\\sqrt{\\frac{32}{3\\pi}}\\,\\frac{GM^2}{R_s}\\sqrt{G\\rho}$$\n\n**(b) [30 pontos]**\n\nNa segunda parte, reescrevemos a luminosidade em termos do raio e da massa, expressando a densidade em função de $R_s$ e $M$:\n\n$$L = \\alpha\\, G^{5/2} R_s^{-5/2} \\implies L \\propto R_s^{-5/2}$$\n\nPor outro lado, considerando a radiação de corpo negro dessa nuvem, a luminosidade pode ser escrita em função da temperatura efetiva e do raio:\n\n$$L = 4\\pi R_s^2 \\sigma T_{\\text{eff}}^4$$\n\nSubstituindo $R_s \\propto L^{-2/5}$:\n\n$$L \\propto L^{-4/5} T_{\\text{eff}}^4 \\implies L^{9/5} \\propto T_{\\text{eff}}^4 \\implies L \\propto T_{\\text{eff}}^{20/9}$$\n\nAssim, obtém-se uma relação linear entre os logaritmos da luminosidade e da temperatura. Note que o eixo horizontal do diagrama de Hertzsprung-Russell cresce para a esquerda, correspondendo a $-\\log(T)$:\n\n$$\\log(L) = \\frac{20}{9}\\log(T) + c$$\n\n$$\\log(L) = -\\frac{20}{9}\\bigl(-\\log(T)\\bigr) + c$$\n\nPortanto, o coeficiente angular (inclinação) da reta no diagrama HR é:\n\n$$-\\frac{20}{9} \\approx -2{,}2$$",
       "ferramentas": [
         "Mecânica Celeste"
       ],
       "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
       "criteriosPontuacao": [],
-      "temRubricaOficial": false
+      "temRubricaOficial": false,
+      "semGabaritoOficial": false
     },
     {
       "id": "IRA-2024-VINHEDO2-Q07",
@@ -1005,12 +970,12 @@
           "legenda": "Figura 3 (Página 70)"
         }
       ],
-      "enunciado": "ب) ا ستوای کهک شانی را روی نق شه ر سم کنید. این ا ستوا از کدام حفره\n\nها عبور می کند؟ آیا ا ستواهای سماوی و دایرة\n\nالبروجی نیز حفره ها را قطع می کنند؟ کدام حفره ها؟ (نوشتتتن نام حفره ها کافیستتت و نیازی به رستتم خطی جز استتتوای\n\n)کهکشانی نیست (۵)\n\nپ) در این نقشه، چهار نقطه اضافه وجود دارد که سه تا از آن ها، سیارات و یکی از آنها، ابرنواختر است. دور این چهار نقطه\n\nدایره بکشید و ابرنواختر را با عالمت×\n\nمشخص کنید. ابرنواختر در کدام صورت فلکی قرار دارد؟ (۲.۵)\n\nث) نام6\n\nستاره𝛼\n\nکه هم در نیمکره شمالی سماوی و هم در نیمکره شمالی دایرة\n\nالبروجی باشند را در جدول بنویسید و\n\nدر نقشه با عالمت\n\nمشخص کنید (9)\n\nردیف\n\nنام ستاره نام صورت فلکی\n\n۱\n\n$Polaris$ دب اصغر\n\n۲\n\n$Schedir$ ذات الکرسی\n\n3\n\n$Mirafak$ برساووش\n\n4\n\n$Capella$ ارابه ران\n\n5\n\n$Castor$ جوزا\n\n6\n\n$Hamal$ حمل\n\n7\n\n$Mothallah$ مثلث\n\n8\n\n$Alpheratz$ آندرومدا\n\n9\n\n$Markab$ فرس اعظم\n\n10\n\n$Kitalpha$ پاره اسب\n\nاستوای کهکشانی از حفره $A$ و $B$ عبور می کند. استوای سماوی از حفره $C$ و استوای دایره البروجی از حفره $A$ و $C$ عبور می کند.\n\nتئوری رصد و نقشه آسمان - صفحه ی۵\n\nنقشه۱",
+      "enunciado": "**1. A Inscrição Antiga (25 pontos)**\n\nUm arqueólogo encontrou, em um sítio arqueológico próximo à cidade de Petra, uma antiga inscrição parietal que mostra um mapa celeste. Ao lado dessa obra, há também uma inscrição que relata o súbito brilho de um objeto luminoso no céu da cidade. O arqueólogo suspeita que esse objeto luminoso seja uma supernova. Contudo, há dúvidas sobre esse mapa celeste, pois não é possível ajustá-lo diretamente ao céu noturno. O autor do mapa desenhou algumas constelações de sua própria civilização. Além disso, existem cavidades no relevo parietal que dificultam a identificação das constelações. O arqueólogo copiou cuidadosamente o relevo, cujo resultado é apresentado a seguir.\n\n**(a)** O arqueólogo marcou três grandes cavidades no mapa com as letras $A$, $B$ e $C$. Vários objetos Messier e uma constelação estão completamente cobertos por essas cavidades. Para $5$ objetos (e para a constelação), escreva nas tabelas abaixo o nome, o tipo e a cavidade que os encobre. *(8,5 pontos)*\n\n| Linha | Nome da constelação | Cavidade |\n| :---: | :---: | :---: |\n| 1 | | |\n\n| Linha | Nome do objeto | Tipo do objeto | Cavidade |\n| :---: | :---: | :---: | :---: |\n| 1 | | | |\n| 2 | | | |\n| 3 | | | |\n| 4 | | | |\n| 5 | | | |\n\n**(b)** Trace o equador galáctico no mapa. Por quais cavidades ele passa? O equador celeste e a eclíptica também cortam as cavidades? Quais cavidades? *(Basta escrever os nomes das cavidades; não é necessário desenhar outra linha além do equador galáctico.)* *(5 pontos)*\n\n**(c)** Neste mapa, existem quatro pontos extras, dos quais três são planetas e um é a supernova. Circule esses quatro pontos e marque a supernova com um símbolo $\\times$. Em qual constelação a supernova está localizada? *(2,5 pontos)*\n\n**(d)** Escreva na tabela os nomes de $6$ estrelas $\\alpha$ que estejam tanto no hemisfério norte celeste quanto no hemisfério norte eclíptico e marque-as no mapa com o símbolo $\\square$. *(9 pontos)*",
       "dicas": [
         "Verifique os nomes das estrelas e seus respectivos signos zodiacais",
         "Lembre-se que $Polaris$ está no hemisfério norte celeste e no hemisfério norte dos signos zodiacais"
       ],
-      "resolucao": "Para resolver esta questão, precisamos analisar as informações fornecidas no enunciado e identificar os termos corretos relacionados às estrelas e aos movimentos celestes.\n\n1. **Identificação das estrelas**: O enunciado menciona 6 estrelas com seus respectivos nomes em inglês e traduções para o português:\n\n   - $Polaris$ (دَب اصغر) → *Câncer*\n\n   - $Schedir$ (ذات الکرسی) → *Léxico*\n\n   - $Mirafak$ (برساووش) → *Escorpião*\n\n   - $Capella$ (ارابه ران) → *Áries*\n\n   - $Castor$ (جوزا) → *Câncer*\n\n   - $Hamal$ (حمل) → *Touro*\n\n   - $Mothallah$ (مثلث) → *Triângulo*\n\n   - $Alpheratz$ (آندرومدا) → *Andromeda*\n\n   - $Markab$ (fers اعظم) → *Cobra*\n\n   - $Kitalpha$ (پاره اسب) → *Sagitário*\n\n2. **Análise das estrelas em níveis específicos**:\n\n   - Estrela que está no hemisfério norte celeste e no hemisfério norte dos signos zodiacais: $Polaris$ (Câncer) é a única estrela que atende aos critérios.\n\n3. **Resposta final**:\n\n   - A resposta correta para esta questão é a opção **A**: *الکرسی*.",
+      "resolucao": "**Solução oficial (gabarito do caderno):**\n\n**(a)** Constelação e objetos Messier cobertos pelas cavidades:\n\n| Linha | Nome da constelação | Cavidade |\n| :---: | :---: | :---: |\n| 1 | Cisne | $B$ |\n\n| Linha | Nome do objeto | Tipo do objeto | Cavidade |\n| :---: | :---: | :---: | :---: |\n| 1 | $M1$ | $DN$ | $A$ |\n| 2 | $M36$ | $OC$ | $A$ |\n| 3 | $M37$ | $OC$ | $A$ |\n| 4 | $M38$ | $OC$ | $A$ |\n| 5 | $M52$ | $OC$ | $B$ |\n| 6 | $M74$ | $GLX$ | $C$ |\n| 7 | $M77$ | $GLX$ | $C$ |\n\n**(b)** O equador galáctico passa pelas cavidades $A$ e $B$. O equador celeste passa pela cavidade $C$, e a eclíptica passa pelas cavidades $A$ e $C$.\n\n**(c)** A supernova está localizada na constelação de **Pégaso**.\n\n**(d)** Estrelas $\\alpha$ presentes no mapa que pertencem simultaneamente ao hemisfério norte celeste e ao hemisfério norte eclíptico (exemplos listados na tabela oficial):\n\n| Linha | Nome da estrela | Nome da constelação |\n| :---: | :---: | :---: |\n| 1 | *Polaris* | Ursa Menor |\n| 2 | *Schedar* (*Schedir*) | Cassiopeia |\n| 3 | *Mirfak* | Perseu |\n| 4 | *Capella* | Cocheiro |\n| 5 | *Castor* | Gêmeos |\n| 6 | *Hamal* | Áries |\n| 7 | *Mothallah* | Triângulo |\n| 8 | *Alpheratz* | Andrômeda |\n| 9 | *Markab* | Pégaso |\n| 10 | *Kitalpha* | Cavalo Menor |",
       "ferramentas": [
         "Identificação de estrelas por nome latino",
         "Conhecimento sobre os hemisférios celestes e zodiacais"
@@ -1018,7 +983,8 @@
       "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
       "criteriosPontuacao": [],
       "origemCartaNaTeorica": true,
-      "temRubricaOficial": false
+      "temRubricaOficial": false,
+      "semGabaritoOficial": false
     },
     {
       "id": "IRA-2024-VINHEDO2-Q37",
@@ -1067,19 +1033,20 @@
           "legenda": "Figura 4 (Página 80)"
         }
       ],
-      "enunciado": "ستارگان، به سمت جنوب میدان دید حرکت کرده اند. با توجه به موقعیت ستارگان و شکل زیر، متوجه می شویم که نقطه $NCP$ (قطبی شده) سمت شرق است.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q40_fig1.png)\n\nستارگان، به سمت شما میدان دید حرکت کرده اند. با توجه به موقعیت ستارگان و شکل زیر، متوجه می شویم که نقطه $NCP$ (قطبی شده) بالایی قطب شمال سماوی است.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q40_fig2.png)\n\n$$\\omega_{star} \\quad \\omega_{FOV} \\quad \\omega_{rel}$$\n\n$EAST$\n\n$WES$T\n\n$Prime Meridian$",
+      "enunciado": "**5. Alinhamento por Deriva Polar (*Polar Drift Alignment*) (30 pontos)**\n\nEm fotometria e astrofotografia, para reduzir o ruído das imagens registradas, são necessárias longas exposições do alvo. Devido à rotação da Terra, ao fotografar o céu, as estrelas e os objetos no campo de visão se deslocam. Para corrigir esse efeito, a montagem do telescópio também é girada no sentido oposto ao da rotação da Terra e com a mesma velocidade angular. Telescópios equatoriais possuem um motor que gira com a velocidade angular de rotação da Terra na direção da ascensão reta. Caso o eixo de rotação do telescópio esteja alinhado com precisão ao polo, esse motor garante que o campo observado na ocular permaneça estático.\n\nPara alinhar telescópios equatoriais ao polo, é necessário um método sistemático e preciso para alinhar o eixo do telescópio ao eixo de rotação da Terra. Para realizar o alinhamento polar com altíssima precisão, utiliza-se o método de *Polar Drift Alignment*. Nesse método, o telescópio é inicialmente nivelado com precisão e, em seguida, seu eixo é alinhado aproximadamente ao polo. Na etapa seguinte, liga-se o motor do telescópio. Caso o eixo do telescópio não esteja exatamente apontado para o Polo Norte Celeste (PNC), as estrelas dentro da imagem começam a se deslocar (*drift*). O sentido do movimento das estrelas revela a posição do polo do telescópio em relação ao Polo Norte Celeste. Teoricamente, conhecendo a posição da estrela observada no céu do observador, essa correção pode ser calculada. Nesta questão, você deverá realizar o alinhamento polar de um telescópio por esse método.\n\nDispomos de um telescópio polar cuja latitude geográfica foi ajustada com precisão via GPS. A latitude do local de observação é $\\varphi = 34{,}0^\\circ\\ \\text{N}$. Para ajustar seu azimute, centralizamos na ocular uma estrela relativamente brilhante sobre o meridiano local. Desejamos alinhar aproximadamente o telescópio ao polo observando a direção do movimento dessa estrela.\n\n**(a)** Explique como é possível determinar as direções Norte, Sul, Leste e Oeste dentro do campo da ocular. **(4 pontos)**\n\n**(b)** Ligando o motor do telescópio durante a passagem dessa estrela, registramos sua trajetória de movimento (imagens 1 e 2). Com explicações suficientes, determine se o azimute do telescópio foi ajustado a Oeste ou a Leste do Norte verdadeiro. **(7 pontos)**\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q40_fig1.png)\n\nAo longo da noite, um dos observadores altera acidentalmente a altura do eixo do telescópio. Para reajustá-lo, registra-se a trajetória do movimento de uma estrela sobre o horizonte Leste do observador.\n\n**(c)** Utilizando as imagens registradas (imagens 1 e 2 com orientação inclinada), determine se o observador elevou ou abaixou acidentalmente a altura do eixo do telescópio. Assim como no item (a), justifique sua resposta. **(7 pontos)**\n\nOutro observador no mesmo local de observação alinhou seu telescópio $2^\\circ$ a Leste do Norte verdadeiro e $1^\\circ$ abaixo do Polo Norte Celeste. As condições de observação são ideais e o *seeing* astronômico foi medido como $1$ segundo de arco.\n\n**(d)** Esse observador não tem tempo suficiente para corrigir o eixo do seu telescópio! Ele pede que você calcule o tempo máximo de exposição de uma estrela não saturada com declinação nula ($\\delta = 0^\\circ$) no instante de sua culminação superior, de modo que o rastro do movimento das estrelas não fique registrado na imagem. Para exposições inferiores a esse valor, não se percebe diferença entre as imagens registradas por esse telescópio e por um telescópio perfeitamente alinhado ao polo. **(12 pontos)**",
       "dicas": [
         "O movimento aparente das estrelas no céu é de oeste para leste, mas a observação do telescopio indica que as estrelas se deslocam do sul para o norte.",
         "A posição do NCP (nó superior) deve ser analisada em relação ao eixo do telescópio."
       ],
-      "resolucao": "Para resolver esta questão, devemos analisar a orientação das estrelas no céu e como elas se movem em relação ao telescopio.\n\n1. **Movimento aparente das estrelas**: As estrelas parecem mover-se do oeste para leste devido à rotação da Terra (movimento diário). No entanto, no contexto desta questão, as estrelas estão se movendo do sul para o norte.\n\n2. **Análise do NCP**: O ponto $NCP$ (nó superior) é a posição do polo celeste nordico em relação ao telescopio. Se as estrelas estão se deslocando do sul para o norte, isso indica que o telescópio está orientado para baixo.\n\n3. **Conclusão**: Como as estrelas se movem do sul para o norte (no contexto da questão), o telescopio está posicionado com seu eixo de forma a observar o céu com um deslocamento para baixo, logo, a resposta correta é 'B' (pára baixo).",
+      "resolucao": "**(a)** Existem vários métodos para determinar essas direções:\n\n- **Método 1:** Movemos o telescópio em direção ao Polo Norte Celeste; as estrelas começam a sair do campo de visão pelo lado **Sul**. Em seguida, com o motor desligado por alguns instantes, observamos as estrelas na ocular: devido à rotação da Terra, elas se movem na imagem e o lado pelo qual saem do campo indica a direção **Oeste**. As direções **Norte** e **Leste** são opostas ao Sul e ao Oeste, respectivamente.\n- **Método 2:** Desfocamos o telescópio. Com isso, o espelho secundário entra em foco e, nos pontos brilhantes do campo (estrelas desfocadas), vê-se a silhueta do espelho secundário. Inserimos um objeto, como a mão, pela direção do Polo Norte Celeste na abertura do telescópio; ele aparecerá sobre as imagens das estrelas e indicará a direção **Norte**. A direção **Oeste** estará $90^\\circ$ no sentido horário em relação ao Norte (pois o observador olha para o céu de baixo para cima, invertendo Leste e Oeste).\n\n**(b)** As estrelas moveram-se em direção ao **Sul** do campo de visão. Considerando a posição das estrelas e o diagrama vetorial abaixo ($\\vec{\\omega}_{\\text{rel}} = \\vec{\\omega}_{\\text{star}} - \\vec{\\omega}_{\\text{FOV}}$), concluímos que o polo apontado pelo telescópio está a **Leste** do Polo Norte Celeste (portanto, o azimute do telescópio foi ajustado a Leste do Norte verdadeiro).\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q40_fig2.png)\n\n**(c)** As estrelas moveram-se em direção ao **Norte** do campo de visão. Considerando a posição das estrelas sobre o horizonte Leste e a composição das velocidades angulares $\\vec{\\omega}_{\\text{rel}}$, concluímos que o eixo do telescópio está apontado **acima** do Polo Norte Celeste (ou seja, o observador elevou acidentalmente a altura do eixo do telescópio).\n\n**(d)** Calculamos inicialmente a distância angular entre a estrela e o polo desalinhado do telescópio. Do triângulo esférico formado pelo Zênite ($Z$), o eixo do telescópio e a estrela (com declinação $\\delta = 0^\\circ$ no meridiano, de modo que sua distância zenital é $\\varphi$), sendo $\\varphi' = \\varphi - 1^\\circ = 33^\\circ$ a altura do eixo do telescópio e $\\Delta A = 2^\\circ$ o erro em azimute, a lei dos cossenos esférica fornece:\n\n$$\\sin(\\delta') = \\cos(\\varphi)\\sin(\\varphi') - \\sin(\\varphi)\\cos(\\varphi')\\cos(\\Delta A)$$\n\nPela lei dos senos e pela relação das quatro partes no mesmo triângulo esférico, o ângulo $\\theta$ entre a trajetória real da estrela e a direção de rastreamento do campo de visão satisfaz:\n\n$$-\\cos(\\varphi)\\cos(\\Delta A) = \\sin(\\varphi)\\tan(\\varphi') - \\sin(\\Delta A)\\cot(\\theta)$$\n\n$$\\tan(\\theta) = \\frac{\\sin(\\Delta A)}{\\cos(\\varphi)\\cos(\\Delta A) + \\sin(\\varphi)\\tan(\\varphi')}$$\n\nSubstituindo $\\varphi = 34^\\circ$, $\\varphi' = 33^\\circ$ e $\\Delta A = 2^\\circ$:\n\n$$\\delta' = -1^\\circ, \\qquad \\theta = 1{,}68^\\circ$$\n\nA velocidade angular relativa de deriva da estrela no campo é:\n\n$$\\omega_{\\text{rel}} = \\omega_\\oplus \\sqrt{1 + \\cos^2(\\delta') - 2\\cos(\\delta')\\cos(\\theta)} = 1{,}22 \\times 10^{-4}\\ \\text{graus/s}$$\n\nIgualando o deslocamento angular ao *seeing* ($\\theta_{\\text{seeing}} = 1'' = 1/3600^\\circ$), obtemos o tempo máximo de exposição:\n\n$$t = \\frac{\\theta_{\\text{seeing}}}{\\omega_{\\text{rel}}} = 2{,}23\\ \\text{s}$$",
       "ferramentas": [
         "Análise do movimento aparente das estrelas no céu",
         "Interpretação de coordenadas celestes"
       ],
       "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
       "criteriosPontuacao": [],
-      "temRubricaOficial": false
+      "temRubricaOficial": false,
+      "semGabaritoOficial": false
     },
     {
       "id": "IRA-2024-VINHEDO2-Q41",
@@ -1138,7 +1105,7 @@
           "legenda": "Figura 2 (Página 84)"
         }
       ],
-      "enunciado": "تئوری رصد و نقشه آسمان - صفحه ی۱۸\n\nج) کدام صور فلکی در آسمان رصدگاه ما هیچ وقت کامل غروب نمی کنند؟ (۱)\n\nچ) کدام صورت فلکی به قطب شمال دایره البروج نزدیکتر است؟\n\nچ )نزدیک ترین مسیه به قطب جنوب کهکشانی برای کدام صورت فلکی است؟ (۱)\n\nذ) سه ستاره پر نور داخل نقشه به ترتیب در نزدیکی کدام صور فلکی قرار دارند؟\n\nح )نزدیک ترین مسیه به قطب شمال دایره البروج برای کدام صورت فلکی است？ (۰.۵)\n\nذ) سه ستاره پر نور داخل نقشه به ترتیب در نزدیکی کدام صور فلکی قرار خ )در رصدگاه ما در طول یک شبانه روز نقطه سرسو از کدام صور فلکی رد می شود؟ (۱.۵)\n\n.ز) در هر کدام از صورت فلکی ها یکی از اجرام مسیه را به دلخواه بنویسید\n\nd.) در هر صورت فلکی نام/شماره یکی از اجرام مسیه را به دلخواه روی نقشه بنویسید (6)\n\nشاد و سربلند باشید–\n\ntabasjan1402\n\nگروه رصدی نو زدهمین دوره تابستانه الم پیاد نجوم و اخترفیزیک\n\nتئوری رصد و نقشه آسمان - صفحه ی۱۹\n\nنقشه ۱",
+      "enunciado": "**6. Constelações Messier (20 pontos)**\n\n*Samwise Gamgee* é sem dúvida um dos hobbits mais famosos e corajosos da Terra-média (Arda). Após muitas viagens e acontecimentos extraordinários, ele finalmente retorna à vila do Condado (*Shire*) para deixar para trás a vida tranquila e decide dedicar-se ao estudo das estrelas sob o belo céu do Condado. Como não havia nenhum outro astrônomo na vila do Condado, Samwise começa a criar suas próprias constelações para conhecer melhor o céu. O céu da Terra-média é totalmente idêntico ao nosso céu, mas as constelações que Samwise cria são completamente diferentes. Surpreendentemente, Samwise escolhe objetos Messier no lugar de estrelas para formar suas constelações e, ligando-os entre si, constrói várias constelações, das quais você vê 6 no mapa (Mapa 1).\n\nSamwise nomeia as constelações presentes no mapa de acordo com as aventuras pelas quais passou, conforme listado abaixo:\n\n1. Scadufax (Senhor de Todos os Cavalos)\n2. Cajado Branco\n3. Montanha da Perdição\n4. Navio dos Valinor\n5. Gêmeos (Merry e Pippin)\n6. Trombeta de Boromir\n\n**(a)** Quais constelações intersectam o equador celeste da Terra? Basta escrever o(s) número(s) da(s) constelação(ões). (0,5 ponto)\n\n**(b)** Quais constelações intersectam a eclíptica? (1,5 ponto)\n\n**(c)** Quais constelações intersectam o equador galáctico? (1,5 ponto)\n\n**(d)** Marque no mapa com o símbolo $\\bigcirc$ os pontos (na verdade, os próprios objetos Messier) que estão aproximadamente sobre o **equador celeste**. (1 ponto)\n\n**(e)** Circule no mapa com o símbolo $\\square$ os pontos (objetos Messier) que estão aproximadamente sobre a **eclíptica**. (2,5 pontos)\n\n**(f)** Circule no mapa com o símbolo $\\triangle$ os pontos (objetos Messier) que estão aproximadamente sobre o **equador galáctico**. (3 pontos)\n\n**(g)** Quais constelações no céu do nosso observatório nunca se põem completamente? (1 ponto)\n\n**(h)** A qual constelação pertence o objeto Messier mais próximo do polo sul galáctico? (1 ponto)\n\n**(i)** A qual constelação pertence o objeto Messier mais próximo do polo norte da eclíptica? (0,5 ponto)\n\n**(j)** No nosso observatório, ao longo de um dia completo, o ponto zenital passa por quais constelações? (1,5 ponto)\n\n**(k)** Em cada constelação, escreva o nome ou número de um objeto Messier à sua escolha diretamente no mapa. (6 pontos)",
       "alternativas": [
         {
           "letra": "A",
@@ -1178,67 +1145,14 @@
         "As estrelas fixas formam constelações que se movem lentamente no céu ao longo do tempo, mas não têm um movimento orbital completo em relação à Terra.",
         "O ponto de referência para a posição celeste é o Sol, e as estações do ano são definidas por sua posição relativa."
       ],
-      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "resolucao": "Gabarito oficial indicado nos campos de resposta da prova (*Vinhedo 2024 TeoDA QS*):\n\n- **(a)** $2$\n- **(b)** $2 - 4 - 5$\n- **(c)** $1 - 3 - 4$\n- **(d), (e), (f)** Marcações gráficas diretamente no Mapa 1.\n- **(g)** $1 - 6$\n- **(h)** $2$\n- **(i)** $6$\n- **(j)** $1 - 3 - 6$\n- **(k)** Identificação gráfica de um objeto Messier por constelação no Mapa 1.",
       "ferramentas": [
         "Coordenadas Celestes",
         "Movimento Aparente das Estrelas"
       ],
       "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
-      "origemCartaNaTeorica": true
-    },
-    {
-      "id": "IRA-2024-VINHEDO2-Q43",
-      "disciplina": "Astronomia",
-      "fonte": "IOAA",
-      "ano": 2024,
-      "macroArea": "Carta Celeste & Observação",
-      "moduloId": "m8",
-      "capituloId": "m1-cap01",
-      "subtopico": "Carta Celeste & Observação",
-      "nivel": "Vinhedo / IOAA",
-      "tipo": "Discursiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q43_fig2.png",
-          "legenda": "Figura 2 (Página 85)"
-        }
-      ],
-      "enunciado": "![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q43_fig1.png)\n\nوزارت آموزش و پرورش\n\nمرکز ملّی پرورش استعدادهای درخشان و دانش\n\nپژوهان جوان\n\nز نوز\n\nدهمین دوره\n\nی تابستانه\n\nی المپیاد نجوم و اخترفیزیک\n\nپاسخ نامه آزمون\n\nرصد غیرمسلح\n\n:زمان۱۵۰\n\nدقیقه\n\nاین صفحه عمداً خالی\n\nگذاشته شده است",
-      "dicas": [
-        "Verifique se há padrões visuais ou estruturas específicas no documento oficial da IOAA que possam indicar a natureza da questão.",
-        "Analise as imagens fornecidas (Figura 1 e Figura 2) para identificar elementos críticos como datas, horários ou requisitos de resposta."
-      ],
-      "resolucao": "(SOLUÇÃO EXPLÍCITA NÃO DISPONÍVEL NO TRECHO — DESVOLVE A RESOLUÇÃO COMPLETA)\n\n**Passo 1: Identificação da fonte e contexto do problema**\n\nO trecho em persiano indica que esta é a página de um concurso internacional de astronomia (IOAA) para jovens estudantes, com o tema 'Olimpíada Internacional de Astronomia e Astrofísica'. A descrição menciona que há uma página vazia intencionalmente deixada no documento.\n\n**Passo 2: Análise da figura associada**\n\nA Figura 1 (referenciada como 'Figura 1 (Página 85)') mostra um layout padrão de um concurso IOAA, com elementos como o nome do Ministério da Educação e a descrição do evento. A ausência de conteúdo na página indica que este é um trecho específico para questões subsequentes.\n\n**Passo 3: Conclusão sobre a questão discursiva**\n\nComo não há solução explícita no PDF fornecido, esta questão requer uma análise detalhada da estrutura do documento e das imagens associadas. A ausência de conteúdo na página sugere que o problema está relacionado à interpretação do formato do concurso IOAA e às regras de formatação dos documentos oficiais.\n\n**Dicas para resolução**:\n\n1. Verifique se há padrões visuais ou estruturas específicas no documento oficial da IOAA que possam indicar a natureza da questão.\n\n2. Analise as imagens fornecidas (Figura 1 e Figura 2) para identificar elementos críticos como datas, horários ou requisitos de resposta.",
-      "ferramentas": [
-        "Análise de documentos oficiais",
-        "Interpretação de layouts padrão de concursos"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Identificação do contexto da prova",
-          "peso": 25
-        },
-        {
-          "id": "c2",
-          "etapa": "Análise das imagens associadas",
-          "peso": 30
-        },
-        {
-          "id": "c3",
-          "etapa": "Conclusão sobre a natureza da questão",
-          "peso": 25
-        },
-        {
-          "id": "c4",
-          "etapa": "Apresentação clara das dicas",
-          "peso": 20
-        }
-      ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
       "origemCartaNaTeorica": true,
-      "semGabarito": true,
-      "temRubricaOficial": true
+      "semGabaritoOficial": false
     },
     {
       "id": "IRA-2024-VINHEDO2-Q44",

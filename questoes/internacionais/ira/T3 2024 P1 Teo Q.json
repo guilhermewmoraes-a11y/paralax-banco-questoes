@@ -1,61 +1,6 @@
 {
   "questoes": [
     {
-      "id": "IRA-2024-T32024P1-Q01",
-      "disciplina": "Astronomia",
-      "fonte": "IOAA",
-      "ano": 2024,
-      "macroArea": "Sistema Solar",
-      "moduloId": "m6",
-      "capituloId": "m2-cap01",
-      "subtopico": "Sistema Solar",
-      "nivel": "Vinhedo / IOAA",
-      "tipo": "Objetiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_t32024p1_q01_fig1.png",
-          "legenda": "Figura 1 (Página 1)"
-        },
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_t32024p1_q01_fig2.png",
-          "legenda": "Figura 2 (Página 2)"
-        }
-      ],
-      "enunciado": "مبارزة\n\nعلمی برای جوانان، زنده\n\nكردن روح جست\n\nو\n\nآزمون انتخابی تیم\n\nآزمون تئوری نجوم1\n\nتاریخ  :\n\n2/2/1403\n\n: زمان آزمون240\n\nدقیقه\n\nساعت شروع آزمون  : 14:00\n\n:توضیحات\n\n\n\npas\n\nsawalat ra dar kadrhaye pash\n\nkhane. بنویسید\n\n\n\nta'ṣīḥat mī shode dar abtaallāy sōwāl rā khānē sāpās āqdam bād\n\nkardid\n\n\n\nInā āzamun dārāy 5\n\n.سواالت است\n\n\n\npas\n\nharchi sōwal ra tanha dar bakhsh murbṭeh\n\nhomān sōwal\n\nbenoīsīd\n\n\n\nestfād\n\nmā sh\n\nchāl\n\nkār\n\nجدول ثوابت\n\nنماد کمیت مقدار\n\n𝐺 ثابت جهانی گرانش\n\n6.67 × 10−11 𝑚3\n\n𝑠2𝑘𝑔\n\nℎ ثابت پالنک\n\n6.63 × 10−34 𝐽𝑠\n\n𝑐 سرعت نور\n\n3 × 108 𝑚\n\n𝑠\n\n𝑘𝐵 ثابت بولتزمن\n\n1.38 × 10−23 𝐽\n\n𝐾\n\n𝑚𝑝 جرم پروتون\n\n1.67 × 10−27 𝑘𝑔\n\n𝑚𝑒 جرم الکترون\n\n9.11 × 10−31 𝑘𝑔\n\n𝑒 بار الکترون\n\n1.6 × 10−19 𝐽\n\n𝑀⨀ جرم خورشید\n\n1.99 × 1030 𝑘𝑔\n\n𝐿⨀ درخشندگی خورشید\n\n3.85 × 1026 𝑊\n\n𝑅⨀ شعاع خورشید\n\n6.96 × 108 𝑚",
-      "alternativas": [
-        {
-          "letra": "A",
-          "texto": "O tempo de um relógio de sol é sempre igual ao tempo solar médio."
-        },
-        {
-          "letra": "B",
-          "texto": "O tempo sideral é maior que o tempo solar médio em 4 minutos por dia."
-        },
-        {
-          "letra": "C",
-          "texto": "A diferença entre o tempo sideral e o tempo solar médio varia de 0 a 12 horas ao longo do ano."
-        },
-        {
-          "letra": "D",
-          "texto": "O tempo sideral é maior que o tempo solar médio em 4 minutos por hora."
-        },
-        {
-          "letra": "E",
-          "texto": "A diferença entre o tempo sideral e o tempo solar médio varia de 0 a 24 horas ao longo do ano."
-        }
-      ],
-      "gabarito": "C",
-      "dicas": [
-        "Revise os conceitos de Sistema Solar.",
-        "Organize os dados fornecidos e verifique as unidades antes de calcular."
-      ],
-      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
-      "ferramentas": [
-        "Sistema Solar"
-      ],
-      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
-    },
-    {
       "id": "IRA-2024-T32024P1-Q02",
       "disciplina": "Astronomia",
       "fonte": "IOAA",

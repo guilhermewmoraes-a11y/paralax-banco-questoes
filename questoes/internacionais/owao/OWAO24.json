@@ -1,57 +1,6 @@
 {
   "questoes": [
     {
-      "id": "OWAO-2024-OWAO24-Q01",
-      "disciplina": "Astronomia",
-      "fonte": "IOAA",
-      "ano": 2024,
-      "macroArea": "Mecânica Celeste",
-      "moduloId": "m2",
-      "capituloId": "m3-cap01",
-      "subtopico": "Mecânica Celeste",
-      "nivel": "Vinhedo / IOAA",
-      "tipo": "Discursiva",
-      "enunciado": "+ 1 pt. (formula + estimation)\n\n + 1 pt.\n\n + 1 pt.",
-      "dicas": [
-        "Lembre-se das fórmulas básicas de cinética molecular para gases ideais.",
-        "Use valores típicos de temperatura e pressão atmosférica na estimativa."
-      ],
-      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
-      "ferramentas": [
-        "Fórmula da concentração de moléculas em termos de densidade e volume",
-        "Relação entre comprimento médio de livre trajeto e velocidade característica"
-      ],
-      "criteriosPontuacao": [
-        {
-          "id": "c1",
-          "etapa": "Apresentar fórmula correta para concentração de moléculas",
-          "peso": 20
-        },
-        {
-          "id": "c2",
-          "etapa": "Realizar estimativa razoável da concentração com base em dados reais ou hipotéticos",
-          "peso": 20
-        },
-        {
-          "id": "c3",
-          "etapa": "Apresentar fórmula correta para comprimento médio de livre trajeto das moléculas",
-          "peso": 20
-        },
-        {
-          "id": "c4",
-          "etapa": "Realizar estimativa razoável do comprimento médio de livre trajeto com base em dados reais ou hipotéticos",
-          "peso": 20
-        },
-        {
-          "id": "c5",
-          "etapa": "Apresentar fórmula correta para velocidade característica das moléculas",
-          "peso": 20
-        }
-      ],
-      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
-      "temRubricaOficial": true
-    },
-    {
       "id": "OWAO-2024-OWAO24-Q04",
       "disciplina": "Astronomia",
       "fonte": "IOAA",

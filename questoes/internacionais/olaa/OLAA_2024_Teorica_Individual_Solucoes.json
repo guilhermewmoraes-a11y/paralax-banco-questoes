@@ -67,18 +67,19 @@
           "legenda": "Figura 1 (Página 1)"
         }
       ],
-      "enunciado": "Venus é um dos planetas interiores do Sistema Solar, o que significa que nunca se vê muito longe do Sol no céu.\n\nConsidere as distâncias médias dos planetas ao Sol, mostradas na Tabela 1.\n\nTabela 1: Distâncias médias dos planetas ao Sol.\n\nPlaneta\tDistância média (UA)\n\nMercurio\t0.4\n\nVenus\t0.7\n\nTierra\t1.0\n\nMarte\t1.5\n\nJúpiter\t5.2\n\nSaturno\t9.5\n\nUrano\t19.2\n\nNeptuno\t30.1\n\nDetermine:",
+      "enunciado": "Problema 1 (OLAA 2024)\n\nVênus é um dos planetas interiores do Sistema Solar, o que significa que nunca é visto muito longe do Sol no céu.\n\nConsidere as distâncias médias dos planetas ao Sol, mostradas na Tabela 1.\n\n**Tabela 1: Distâncias médias dos planetas ao Sol.**\n\n| Planeta | Distância média (UA) |\n| --- | --- |\n| Mercúrio | $0{,}4$ |\n| Vênus | $0{,}7$ |\n| Terra | $1{,}0$ |\n| Marte | $1{,}5$ |\n| Júpiter | $5{,}2$ |\n| Saturno | $9{,}5$ |\n| Urano | $19{,}2$ |\n| Netuno | $30{,}1$ |\n\nDetermine:\n\n**(a)** a máxima elongação oriental de Vênus;\n\n**(b)** o tempo que Vênus leva para voltar a estar na mesma elongação;\n\n**(c)** em que momento do dia ele é visível nessa elongação?",
       "dicas": [
         "Revise os conceitos de Astronomia de Posição & Tempo.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
       ],
-      "resolucao": "Solução Problema 1\n\n![Figura 3 (Página 2)](/questoes/imagens/astronomia/internacionais/olaa_2024_indsol_b03_q01_fig3.png)\n\n![Figura 2 (Página 2)](/questoes/imagens/astronomia/internacionais/olaa_2024_indsol_b03_q01_fig2.png)\n\na) Na elongação máxima, temos que $\\sin(\\epsilon_{max}) = \\frac{0.7}{1.0} = 0.7$, de onde $\\epsilon_{max} \\approx 44.43^\\circ$.\n\nb) O tempo para Venus voltar a estar na mesma elongação é seu período sinódico:\n\n$$S = \\frac{1}{\\frac{1}{T_{Venus}} - \\frac{1}{T_{Tierra}}}$$\n\nA partir da terceira lei de Kepler, estimamos que $T_{Venus} \\approx 0.62$ anos.\n\nc) Após a pôr do Sol.",
+      "resolucao": "**Solução Problema 1**\n\n![Figura 3 (Página 2)](/questoes/imagens/astronomia/internacionais/olaa_2024_indsol_b03_q01_fig3.png)\n\n![Figura 2 (Página 2)](/questoes/imagens/astronomia/internacionais/olaa_2024_indsol_b03_q01_fig2.png)\n\n**(a)** Na elongação máxima, cumpre-se que:\n\n$$\\sin(\\epsilon_{\\max}) = \\frac{0{,}7}{1{,}0} = 0{,}7$$\n\nde onde $\\epsilon_{\\max} \\approx 44{,}43^\\circ$.\n\n**(b)** O tempo necessário para Vênus voltar a estar na mesma elongação é o seu período sinódico:\n\n$$\\frac{1}{S} = \\left| \\frac{1}{T_{\\text{Vênus}}} - \\frac{1}{T_{\\text{Terra}}} \\right|$$\n\nA partir da terceira lei de Kepler, estimamos o período sideral de Vênus:\n\n$$T_{\\text{Vênus}} = \\sqrt{0{,}7^3} = 0{,}5857\\text{ anos} = 214\\text{ dias}$$\n\n*(Logo, $S = \\frac{1}{1/0{,}5857 - 1} \\approx 1{,}41\\text{ anos} \\approx 516\\text{ dias}$ — usando $0{,}7\\text{ UA}$.)*\n\n**(c)** Após o pôr do Sol.",
       "ferramentas": [
         "Astronomia de Posição & Tempo"
       ],
       "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
       "criteriosPontuacao": [],
-      "temRubricaOficial": false
+      "temRubricaOficial": false,
+      "semGabaritoOficial": false
     },
     {
       "id": "OLAA-2024-INDSOL-B04-Q02",
@@ -91,12 +92,12 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "Problema 2\n\nEl cúmulo de las Pléyades contiene $N = 230$ estrelas. Suponha que cada estrela tenha a massa do Sol e que a separação entre cada par de estrelas seja, em média, igual a dois parsecs.",
+      "enunciado": "**Problema 2**\n\nO aglomerado das Plêiades contém $N = 230$ estrelas. Suponha que cada estrela tenha a massa do Sol e que a separação entre cada par de estrelas seja, em média, igual a dois parsecs.\n\n**(a)** Calcule a energia potencial média do sistema, $\\langle U \\rangle$, considerando que há $N(N - 1)/2$ pares de estrelas.\n\n**(b)** O teorema do virial estabelece que a soma das energias cinéticas das estrelas é igual a $-0{,}5\\langle U \\rangle$ (isso é garantido em um sistema com certa estabilidade gravitacional). Estime a velocidade típica das estrelas dentro do aglomerado.\n\n**(c)** Calcule a velocidade de escape a uma distância de dois parsecs do centro do aglomerado. A estabilidade garantida pelo teorema do virial deve fornecer uma velocidade típica menor que a velocidade de escape.\n\n**Dados necessários:**\n\n- Massa do Sol: $1{,}989 \\times 10^{30}\\text{ kg}$\n- Constante gravitacional: $G = 6{,}67 \\times 10^{-11}\\text{ N}\\cdot\\text{m}^2/\\text{kg}^2$",
       "dicas": [
         "Use a fórmula da energia potencial gravitacional para pares de estrelas",
         "O teorema do virial relaciona energia cinética e energia potencial"
       ],
-      "resolucao": "Solução Problema 2\n\nSeja $M$ a massa do Sol.\n\na) Cada par de estrelas contribui para uma quantidade $-G M^2 / R$ na energia potencial promédia, com $R = 2 \\text{ pc}$. Somando as contribuições de cada par se obtém:\n\n$$\\langle U \\rangle = -\\frac{G M^2 N (N - 1)}{2 R}.$$\n\nb) A energia cinética total é\n\n$K = \\frac{1}{2} M v^2 N$, por isso usando o teorema do virial:\n\nv^2 $= \\frac{G M (N - 1)}{R} \\approx 496 \\text{ m/s}$.\n\nc) A velocidade de escape é\n\n$v_e = \\sqrt{\\frac{2 G M N}{R}} \\approx 995 \\text{ m/s}$.",
+      "resolucao": "**Solução do Problema 2:**\n\nSeja $M$ a massa do Sol.\n\n**(a)** Cada par de estrelas contribui com uma quantidade $-\\frac{G M^2}{R}$ para a energia potencial média, com $R = 2\\text{ pc}$. Somando as contribuições de cada par, obtém-se:\n\n$$\\langle U \\rangle = -\\frac{G M^2 N(N - 1)}{2R}$$\n\n**(b)** A energia cinética total é $K = \\frac{1}{2} M v^2 N$. Pelo teorema do virial ($K = -0{,}5\\langle U \\rangle$):\n\n$$v = \\sqrt{\\frac{G M (N - 1)}{2R}} \\approx 496\\text{ m/s}$$\n\n*(Nota: o gabarito impresso omite o radical na igualdade escrevendo $v^2 = \\frac{GM(N-1)}{2R} \\approx 496\\text{ m/s}$, sendo $496\\text{ m/s}$ o valor da velocidade $v$.)*\n\n**(c)** A velocidade de escape é:\n\n$$v_e = \\sqrt{\\frac{2 G M N}{R}} \\approx 995\\text{ m/s}$$",
       "ferramentas": [
         "Cálculo de energia potencial gravitacional",
         "Aplicação do teorema do virial"
@@ -119,7 +120,8 @@
           "peso": 20
         }
       ],
-      "temRubricaOficial": true
+      "temRubricaOficial": true,
+      "semGabaritoOficial": false
     },
     {
       "id": "OLAA-2024-INDSOL-B05-Q03",

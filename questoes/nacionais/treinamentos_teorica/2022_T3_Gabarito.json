@@ -21,20 +21,20 @@
           "legenda": "Figura 2 (Página 15)"
         }
       ],
-      "enunciado": "Considere uma galáxia cujo diâmetro angular é θ e cuja distância de ângulo-diâmetro é da. A magnitude da velocidade com que o raio da galáxia está aumentando é dada por v = cθ(√(1 + z) - 1), onde z é o desvio para o vermelho da galáxia. Suponha que a galáxia esteja em um universo plano com densidade de energia constante e que a constante de Hubble H0 seja conhecida. Determine a velocidade v da galáxia em termos de H0, z e θ.",
+      "enunciado": "**6. (Galáxia se expandindo – 25 pontos)**\n\nUalype, um grande cosmólogo, está observando a galáxia Andrômeda. Segundo seus cálculos, essa galáxia possui magnitude superficial de $23{,}7\\ \\text{mag/arcsec}^2$ e diâmetro de $5{,}1''$ quando vista a partir da Terra. Para os itens abaixo, considere um universo plano que contém apenas matéria não relativística:\n\n**(a) (7 pontos)** Caso fosse desconsiderado os efeitos de expansão cosmológica, Ualype sabe que a galáxia teria uma magnitude superficial de $19{,}4\\ \\text{mag/arcsec}^2$. Sendo assim, calcule o *redshift* da galáxia.\n\n**(b) (18 pontos)** Ualype descobriu uma estranha propriedade da galáxia: quando observada no presente tempo $t_0$, seu diâmetro angular se mantém inalterado, isto é, $\\frac{d\\theta}{dt_0} = 0$, onde $\\theta$ é o diâmetro angular da galáxia. Calcule a velocidade na qual o raio da galáxia $R$ cresce para que tal fenômeno ocorra.",
       "dicas": [
         "Use a relação entre a distância de ângulo-diâmetro e a distância de luminosidade.",
         "Considere a equação de Friedmann para determinar H(z).",
         "Utilize a relação entre o desvio para o vermelho e o fator de escala."
       ],
-      "resolucao": "Resolução a revisar.",
+      "resolucao": "**(a)** Da definição de magnitude superficial:\n\n$$\\mu = -2{,}5\\log\\left(\\frac{b}{\\Omega}\\right) + C$$\n\nonde $b = \\frac{L}{4\\pi d_L^2}$ é o fluxo observado e $\\Omega = \\frac{A}{d_a^2}$ é o ângulo sólido subentendido pela galáxia. Pelas definições das distâncias de diâmetro angular ($d_a$) e de luminosidade ($d_L$) em termos da distância comóvel $d_c$:\n\n$$d_a = \\frac{d_c}{1 + z}, \\qquad d_L = (1 + z)\\,d_c$$\n\nSubstituindo:\n\n$$\\frac{b}{\\Omega} = \\frac{L}{4\\pi A}\\frac{1}{(1 + z)^4}$$\n\nSem expansão cosmológica, $z = 0$ e $\\frac{b_0}{\\Omega_0} = \\frac{L}{4\\pi A}$. Comparando as magnitudes superficiais:\n\n$$\\mu - \\mu_0 = -2{,}5\\log\\left(\\frac{L}{4\\pi A}\\frac{1}{(1+z)^4}\\frac{4\\pi A}{L}\\right) = 10\\log(1 + z)$$\n\nSubstituindo $\\mu = 23{,}7$ e $\\mu_0 = 19{,}4$:\n\n$$23{,}7 - 19{,}4 = 10\\log(1 + z) \\implies z = 1{,}691$$\n\n**(b)** A taxa de mudança do tempo próprio $dt_0$ para o observador relaciona-se com o tempo de emissão $dt$ na galáxia por:\n\n$$c\\,dt \\propto a \\implies \\frac{dt}{dt_0} = a$$\n\nEscrevendo o diâmetro angular $\\theta = \\frac{D}{d_a}$ (onde $D = 2R$ e $d_a = a\\,d_c$):\n\n$$\\dot{\\theta} = \\frac{d\\theta}{dt_0} = \\frac{d\\theta}{dt}\\frac{dt}{dt_0} = a(t)\\left(\\frac{dD}{dt}\\frac{1}{d_a} - \\frac{D}{d_a^2}\\frac{d(a\\,d_c)}{dt}\\right)$$\n\nComo $\\frac{dD}{dt} = 2v$ (sendo $v = dR/dt$ a taxa de crescimento do raio) e $\\dot{\\theta} = 0$:\n\n$$\\dot{\\theta} = a\\left(\\frac{2v}{a\\,d_c} - \\frac{D}{a^2 d_c}\\dot{a}\\right) = 0 \\implies v = \\frac{\\dot{a}}{a}\\frac{D}{2} = H(z)\\frac{D}{2}$$\n\nPara um universo plano dominado por matéria, da Primeira Equação de Friedmann:\n\n$$H^2 = \\frac{8\\pi G}{3}\\rho = H_0^2 a^{-3} = H_0^2(1 + z)^3 \\implies H(z) = H_0(1 + z)^{3/2}$$\n\nA distância comóvel $d_c$ é:\n\n$$d_c = \\int_0^z \\frac{c\\,dz}{H(z)} = \\frac{2c}{H_0}\\left(1 - \\frac{1}{\\sqrt{1 + z}}\\right)$$\n\nSubstituindo $D = \\theta d_a = \\frac{\\theta d_c}{1 + z}$:\n\n$$D = \\frac{2c\\theta}{H_0(1 + z)}\\left(1 - \\frac{1}{\\sqrt{1 + z}}\\right)$$\n\nPortanto:\n\n$$v = H_0(1 + z)^{3/2} \\frac{c\\theta}{H_0(1 + z)}\\left(1 - \\frac{1}{\\sqrt{1 + z}}\\right) = c\\theta\\sqrt{1 + z}\\left(1 - \\frac{1}{\\sqrt{1 + z}}\\right) = c\\theta\\left(\\sqrt{1 + z} - 1\\right)$$\n\nSubstituindo $\\theta = 5{,}1'' = 2{,}47 \\times 10^{-5}\\ \\text{rad}$ e $z = 1{,}691$:\n\n$$v = 4{,}75\\ \\text{km/s}$$\n\n*(O gabarito oficial inclui também as demonstrações padrão a partir da métrica de Robertson–Walker para a dilatação temporal $\\frac{\\delta t_e}{\\delta t_0} = \\frac{a(t_e)}{a(t_0)}$, a distância de diâmetro angular $d_a = \\frac{r_1}{1+z}$ e a distância de luminosidade $d_L = (1+z)r_1$.)*",
       "ferramentas": [
         "Astronomia de Posição & Tempo"
       ],
       "criteriosPontuacao": [],
       "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
-      "semGabarito": true,
-      "temRubricaOficial": false
+      "temRubricaOficial": false,
+      "semGabaritoOficial": false
     }
   ]
 }

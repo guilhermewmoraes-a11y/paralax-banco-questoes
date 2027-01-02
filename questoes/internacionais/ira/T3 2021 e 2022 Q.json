@@ -1,80 +1,6 @@
 {
   "questoes": [
     {
-      "id": "IRA-2021-T32021E2-Q01",
-      "disciplina": "Astronomia",
-      "fonte": "IOAA",
-      "ano": 2021,
-      "macroArea": "Astronomia de Posição & Tempo",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Vinhedo / IOAA",
-      "tipo": "Objetiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q01_fig1.png",
-          "legenda": "Figura 1 (Página 1)"
-        }
-      ],
-      "enunciado": "دفترچه آزمون های آمادگی دوره تیم\n\nسال۱۴۰۰ و ۱۴۰۱\n\nمسئول دوره تیم و جمع آوری آزمون ها: امیرحسین امیری\n\nبا تشکر از باربد ظهورفاضلی\n\nهر ساله مسابقات جهانی متعددی در زمینه نجوم و اخترفیزیک برگزار می شود که یکی از معتبرترین آن ها مسابقه $IOAA$ ($\\text{International Olympiad on Astronomy and Astrophysics}$) است. هر ساله تیم ایران با حضور دانش پژوهان سخت کوش و تعدادی از اعضا و دستیاران کمیتة نجوم و اخترفیزیک به این مسابقات اعزام می شوند و در سال های اخیر نتایج درخشانی از حضور در این مسابقات کسب کرده اند.\n\nاین مجموعه، شامل سواالت انتخابی تیم های شانزدهم و هفدهم ایران در این المپیاد است. در این مجموعة سواالت امتحانات تئوری، تحلیل داده و رصد آورده شده است و سواالت از سطح باالیی برخوردارند. توصیه من به دانش پژوهان این است که بر روی سواالت زمان کافی را بگذارند و سعی کنند از حل کردن آنها لذت ببرند. البته تعداد انگشت شماری از سواالت مربوط به مباحث خاصی هستند که در همان دوره تیم تدریس شده اند و انتظار نمی رود که دانش پژوهان بدون اطالع از مباحث تدریس شده آنها را حل کنند.\n\nدر این دو سال مسابقات جهانی در کشورهای گرجستان و لهستان برگزار شد که در مسابقات گرجستان تیم ایران با $9$ طال و $1$ نقره در جایگاه نخست ایستاد و در مسابقات لهستان با $3$ طال و $2$ نقره سوم شد. همراهان تیم ایران در این مسابقات دکتر محمد تقی میرترابی، دکتر مهدی خاکیان، دکتر حسین حقی، امیرحسین امیری و هدی پورغالمی بودند. همچنین اساتیدی در این دو سال در انتخاب تیم و آمادگی تیم نقش به سزایی داشتند که عبارتند از: امیرحسین امیری، محمد حسین امیری، روزبه قادری، رضا موسی پور، پریمان صفریان، هدی پورغالمی، پارمیدا افشاری نژاد، باران بحری، کسری حاجیان، امیررضا قدیانی، یحیی قاسمی، طه جاللی، تارا رضایی، سینا مهدی زاده، سهند اکرمی پور، سپهر سالمت و علیرضااعالیی. از این عزیزان سپاس گزاریم و همچنین تشکر ویژه از باربد ظهورفاضلی برای این که در آماده سازی این دفترچه به من کمک کرد.\n\nهمچنین تشکر از خانم ها معصومی و حقگوی و آقایان ناصرزاده، حسینی و صادقی دارم که در هماهنگی کالس ها و امتحانات به بنده کمک کردند و تشکر ویژه از دکتر نیلفروشان به عنوان مسئول رصد این دو سال که زحمات زیادی برای هماهنگی برنامه های رصد و امتحان ها داشت.\n\nدر صورت وجود مشکل در سواالت و یا ویرایش دفترچه می توانید به $\\text{amiri1377}@gmail.com$ اطلاع دهید.",
-      "alternativas": [
-        {
-          "letra": "A",
-          "texto": "$9$ ouros e $1$ prata"
-        },
-        {
-          "letra": "B",
-          "texto": "$3$ ouros e $2$ pratas"
-        },
-        {
-          "letra": "C",
-          "texto": "$1$ ouro e $9$ pratas"
-        },
-        {
-          "letra": "D",
-          "texto": "$2$ ouros e $3$ pratas"
-        }
-      ],
-      "gabarito": "B",
-      "dicas": [
-        "O texto menciona que o time iraniano conquistou $9$ prata e $1$ ouro na competição da Rússia, e $3$ prata e $2$ ouro na Lituânia.",
-        "A questão objetiva deve focar no total de medalhas por categoria (ouro/prata) em cada competição."
-      ],
-      "resolucao": "A resolução completa para esta questão não foi fornecida no trecho. Portanto, a resposta deve ser desenvolvida com base na descrição do enunciado e nas informações disponíveis.\n\n**Passo 1: Entender o contexto da prova**\n\nO documento descreve um caderno de provas preparatório para os times iranianos participantes da IOAA (International Olympiad on Astronomy and Astrophysics) em dois anos (1400 e 1401 no calendário persa). O texto menciona que o time iraniano conquistou resultados notáveis nas competições na Rússia e na Lituânia, com medalhas específicas.\n\n**Passo 2: Identificar a questão objetiva**\n\nEmbora não haja uma pergunta específica no trecho fornecido (apenas um caderno de provas), é possível inferir que esta questão se refere à descrição do desempenho dos times iranianos na IOAA.\n\n**Passo 3: Formular a questão objetiva**\n\nDado o contexto, uma possibilidade para a questão objetiva seria:\n\n- Quantas medalhas de ouro e prata foram conquistadas pelo time iraniano nas competições da IOAA em 2021?\n\n**Passo 4: Criar as alternativas**\n\nAs alternativas devem ser criadas com base na informação fornecida no texto:\n\n- Em Gêrgia (Rússia): $9$ prata e $1$ ouro.\n\n- Em Lituânia: $3$ prata e $2$ ouro.\n\n**Passo 5: Definir o gabarito**\n\nO gabarito deve corresponder à resposta correta, que é a descrição das medalhas conquistadas em cada competição.\n\n**Resposta final**: A questão objetiva pode ser formulada como:\n\n- Quantas medalhas de ouro e prata foram conquistadas pelo time iraniano nas competições da IOAA em 2021?\n\nAlternativas:\n\nA) $9$ ouros e $1$ prata\n\nB) $3$ ouros e $2$ pratas\n\nC) $1$ ouro e $9$ pratas\n\nD) $2$ ouros e $3$ pratas",
-      "ferramentas": [
-        "Análise do contexto da prova",
-        "Interpretação das informações fornecidas no texto"
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
-    },
-    {
-      "id": "IRA-2021-T32021E2-Q02",
-      "disciplina": "Astronomia",
-      "fonte": "IOAA",
-      "ano": 2021,
-      "macroArea": "Carta Celeste & Observação",
-      "moduloId": "m8",
-      "capituloId": "m1-cap01",
-      "subtopico": "Carta Celeste & Observação",
-      "nivel": "Vinhedo / IOAA",
-      "tipo": "Discursiva",
-      "enunciado": "آزمون های1400\n\nآزمون های تئوری",
-      "dicas": [
-        "O trecho original é em persian (farsi) e indica 'Exames de 1400' e 'Exames Teóricos'.",
-        "Em anos calendário, o ano 1400 corresponde ao ano 2021 no calendário gregoriano."
-      ],
-      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
-      "ferramentas": [
-        "Conversão entre sistemas de datação (juliano e gregoriano)",
-        "Interpretação de textos em idiomas estrangeiros"
-      ],
-      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
-      "criteriosPontuacao": [],
-      "origemCartaNaTeorica": true,
-      "temRubricaOficial": false
-    },
-    {
       "id": "IRA-2021-T32021E2-Q03",
       "disciplina": "Astronomia",
       "fonte": "IOAA",
@@ -338,19 +264,20 @@
       "subtopico": "Sistema Solar",
       "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
-      "enunciado": "آزمون تئوری نهایی\n\nآ.) از لحاظ فیزیکی دلیل این اتفاق را به صورت کوتاه توضیح دهید\n\nب) طول موج های اصلی فیلتر شده را بر حسب فاصله آینه و نیم آینه و دیگر پارامتر های مورد نیاز بدست بیاورید\n\nپ) برای اینکه فیلترکردن بهتر اتفاق بیفتد نیم آینه باید چه خاصیتی داشته باشد؟\n\nسوال7\n\nناظری در عرض جغرافیایی40 درجه دو ستاره را با ارتفاع های برابر71 درجه می بیند، همچنین یکی از این ستارگان در سمت53 درجه شرقی قرار دارد و دیگری در سمت53 درجه غربی\n\nآ) بازه ای از عرض جغرافیایی را بیابید که در آن این دو ستاره هیچ گاه نه هم سمت شده و نه اختلاف سمتشان 180 درجه می شود\n\nب) چند ساعت بعد از دید ناظر این دو ستاره هم سمت می شوند؟\n\nسوال8\n\nنیرو در اطلاعات زمین شناختی یک مدل خوب برای دما است پس در نظر بگیریم که دما با ارتفاع به صورت خطی کاهش می یابد و دما سطح زمین $T_0$ و دما انتها جو $T_s$ است. از طرفی جو در تعادل است و رابطه تعادل هایی برقرار است. حال می خواهیم رابطه چگالی جو را تابعی از ارتفاع از سطح زمین بدست آوریم.\n\nآ) با توجه به اینکه کل ارتفاع جو نسبت به شعاع زمین مقدار کوچک است، از تغییر گرانش در نقاط مختلف جو صرف نظر کنید. همچنین جو را گاز کامل و جرم ماده آن را $\\bar{m}$ در نظر بگیرید و رابطه مذکور را بدست آوریم.\n\nب) حال فرض کنید که می خواهیم گرانش را تا مرتبه اول نسبت به ارتفاع جو گذاری کنیم. با توجه به دراختیار داشتن جرم و شعاع زمین، رابطه مرتبه اول برای گرانش بنویسیم و سپس رابطه چگالی جو بر حسب ارتفاع را بدست آوریم.\n\nآزمون تئوری نهایی\n\nسوال9\n\nگروهی قصد پرتاب فضاپیما به منزله بررسی سطح خورشید دارند و می خواهند این فضاپیما در نزدیک ترین حالت خود به خورشید نزدیک تر از زمین به خورشید باشد تا بتواند اطالعات را دقیق تر دریافت کند. همچنین حرکت فضاپیما به گونه ای طراحی شده که اوج مداری آن بر روی مدار زمین باشد.\n\nهمچنین این گروه می خواهد دقیقا بعد از یک سال و دقیقا زمانی که زمین در همین نقطه است فضاپیما نیز در اوج باشد تا بتوانند آن را فرود بیاورند.\n\nآ) حساب کنید که چند مدار مختلف با این قابلیت وجود دارند و برای تمامی این مدارها نیم قطر بزرگ و خروج از مرکز را بیابید\n\nب) فرض کنید این گروه تصمیم می گیرد که از بین مدارهای به دست آمده در بخش الف مدار با نیم قطر بزرگ بیشینه را انتخاب کند. در این صورت دقت مشاهده سطح خورشید وقتی که این فضاپیما در حضیض است به نسبت وقتی که بر روی زمین بود چند برابر شده است؟\n\nپ) زمانی که این فضاپیما به حضیض می رسد این گروه تصمим می گیرد ماموریتش را عوض کند و با یک مانور مداری آن را در یک مدار دایره ای (با شعاعی برابر حضیض مدار قبلی) مستقر می کند. این ماهواره اطالعات خود را با امواج رادیویی در فضا می فرستد. اگر فرض کنیم امواج از داخل خورشید رد نشوند این فضاپیما بعد از چند روز ارتباطش با زمین قطع خواهد شد؟\n\nسوال۱۰\n\nفرض کنید چگالی تعداد برای ستارگان در کهکشان راه شیری برابر با $14 \\times 10^6$ $pc^{-3}$ است و همچنین تمامی ستارگان کهکشان را رشته اصلی در نظر بگیرید به طوری که درخشندگی آن ها با جرم‌ها رابطه $L \\propto M^{3.5}$ دارد.\n\nآ) حساب کنید دورترین ستاره ای با جرم $M^*$ که می توانیم با چشم غیر مسلح ببینیم در چه فاصله ای از ما قرار دارد؟\n\nب) اگر بازه جرم ستارگان رشته اصلی از $0.1 M_{\\odot}$ تا $100 M_{\\odot}$ باشد و توزیع آن یکنواخت باشد مجموع جرم ستارگان قابل رویت برای ما چقدر خواهد بود؟",
+      "enunciado": "**Exame Teórico Final**\n\n**Questão 6**\n\nNa óptica, existem diversos métodos para filtrar diferentes comprimentos de onda. Em um desses métodos, utilizando um semiespelho (*beam splitter*), desejamos obter uma luz monocromática como feixe de saída. Semiespelhos são dispositivos semelhantes ao vidro que, quando um feixe de luz incide sobre eles, refletem parte da luz e transmitem o restante.\n\nConstruímos um aparato composto por um semiespelho e um espelho voltados um para o outro, com suas faces paralelas. O espelho é tal que, de um lado, transmite toda a luz e, do outro lado, reflete toda a luz. A luz incidente entra perpendicularmente pela face traseira do espelho e, após atingir o semiespelho, parte dela é transmitida e parte é refletida. Os feixes refletidos pelo semiespelho voltam ao espelho, são refletidos novamente em direção ao semiespelho e o mesmo processo se repete.\n\nO processo de filtragem desse sistema funciona de tal modo que, após transcorrido um tempo suficiente, apenas luzes com comprimentos de onda específicos atravessam o dispositivo.\n\n**(a)** Explique brevemente, do ponto de vista físico, a razão desse fenômeno.\n\n**(b)** Obtenha os principais comprimentos de onda filtrados em função da distância entre o espelho e o semiespelho e de outros parâmetros necessários.\n\n**(c)** Para que a filtragem ocorra de forma mais eficiente, que propriedade o semiespelho deve possuir?\n\n---\n\n**Questão 7**\n\nUm observador à latitude geográfica de $40^\\circ$ observa duas estrelas com alturas iguais a $71^\\circ$; além disso, uma dessas estrelas encontra-se a um azimute de $53^\\circ$ Leste e a outra a um azimute de $53^\\circ$ Oeste.\n\n**(a)** Encontre o intervalo de latitudes geográficas no qual essas duas estrelas nunca têm o mesmo azimute nem diferença de azimute igual a $180^\\circ$.\n\n**(b)** Após quantas horas, do ponto de vista do observador, essas duas estrelas terão o mesmo azimute?\n\n---\n\n**Questão 8**\n\nNesta questão, pretendemos estudar a atmosfera terrestre. Em estudos geofísicos, um bom modelo para a temperatura é o modelo linear; portanto, considere que a temperatura diminui linearmente com a altitude, sendo a temperatura na superfície da Terra igual a $T_0$ e a temperatura no topo da atmosfera igual a $T_s$. Por outro lado, a atmosfera está em equilíbrio e a equação de equilíbrio hidrostático é válida. Queremos obter a expressão da densidade da atmosfera como função da altitude em relação à superfície da Terra.\n\n**(a)** Considerando que a altura total da atmosfera é pequena em comparação ao raio da Terra, despreze a variação da gravidade nos diferentes pontos da atmosfera. Além disso, considere a atmosfera como um gás ideal e a massa média de suas partículas igual a $\\bar{m}$, e obtenha a referida relação.\n\n**(b)** Agora suponha que queremos incluir a variação da gravidade até a primeira ordem em relação à altitude da atmosfera. Dispondo da massa e do raio da Terra, escreva a expressão de primeira ordem para a gravidade e, em seguida, obtenha a relação da densidade atmosférica em função da altitude.\n\n---\n\n**Questão 9**\n\nUm grupo pretende lançar uma espaçonave para estudar a superfície do Sol e deseja que, em sua máxima aproximação, ela esteja mais próxima do Sol do que a Terra, para obter informações mais precisas. Além disso, o movimento da espaçonave é projetado de modo que seu afélio coincida com a órbita da Terra.\n\nO grupo também deseja que, exatamente após um ano, no exato instante em que a Terra retornar a esse mesmo ponto, a espaçonave também esteja no afélio, para que possam recuperá-la.\n\n**(a)** Calcule quantas órbitas diferentes existem com essa propriedade e, para todas essas órbitas, encontre o semieixo maior e a excentricidade.\n\n**(b)** Suponha que o grupo decida escolher, dentre as órbitas obtidas no item (a), aquela com o maior semieixo maior. Nesse caso, quantas vezes maior será a resolução (precisão) de observação da superfície solar quando a espaçonave estiver no periélio em comparação com quando estava na Terra?\n\n**(c)** Quando a espaçonave atinge o periélio, o grupo decide alterar sua missão e, por meio de uma manobra orbital, coloca-a em uma órbita circular (com raio igual ao periélio da órbita anterior). Esse satélite transmite seus dados por ondas de rádio pelo espaço. Supondo que as ondas não atravessem o interior do Sol, após quantos dias a comunicação dessa espaçonave com a Terra será interrompida?\n\n---\n\n**Questão 10**\n\nSuponha que a densidade numérica de estrelas na Via Láctea seja igual a $14 \\times 10^6\\ \\text{pc}^{-3}$ e considere também que todas as estrelas da galáxia pertençam à sequência principal, de modo que suas luminosidades se relacionam com suas massas por $L \\propto M^{3{,}5}$.\n\n**(a)** Calcule a que distância de nós se encontra a estrela mais distante de massa $M^*$ que podemos enxergar a olho nu.\n\n**(b)** Se o intervalo de massas das estrelas da sequência principal for de $0{,}1\\ M_\\odot$ a $100\\ M_\\odot$ e sua distribuição for uniforme, qual será a massa total das estrelas visíveis para nós?",
       "dicas": [
         "Use a lei de Snell para calcular o ângulo de refração.",
         "A diferença entre os dois pontos é de 180 graus, então use a relação angular."
       ],
-      "resolucao": "Para resolver este problema, precisamos analisar as condições físicas do sistema. Primeiro, observe que a questão envolve um filtro óptico e suas propriedades.\n\n**Passo 1: Entender o fenômeno físico**\n\nO fenômeno descrito é relacionado à refração de luz em meios com diferentes índices de refracao. A explicação física curta para este acontecimento é a diferença na velocidade da luz entre os meios, causando desvio do caminho óptico.\n\n**Passo 2: Cálculo das comprimentos de onda filtradas**\n\nPara encontrar as principais longitudes de onda filtradas em termos da distância focal e metade da distância focal (ou outros parâmetros necessários), utilizamos a equação:\n\n$$\\lambda = \\frac{c}{f}$$\n\nde onde $c$ é a velocidade da luz e $f$ é o índice de refracao do meio.\n\n**Passo 3: Característica necessária para um filtro melhor**\n\nPara que o filtro funcione melhor, a metade da distância focal deve ser ajustada para garantir uma maior precisão na separação das ondas. Isso implica em um índice de refracao mais alto.\n\nPortanto, as respostas são:\n\n- **A)** A explicação física é a diferença na velocidade da luz entre os meios.\n\n- **B)** As longitudes de onda filtradas dependem do índice de refracao e da distância focal.\n\n- **C)** A metade da distância focal deve ter um índice de refracao mais alto para melhorar o filtro.",
+      "resolucao": "Resolução a revisar.",
       "ferramentas": [
         "Lei de Snell",
         "Relação angular"
       ],
       "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
       "criteriosPontuacao": [],
-      "temRubricaOficial": false
+      "temRubricaOficial": false,
+      "semGabaritoOficial": true
     },
     {
       "id": "IRA-2021-T32021E2-Q12",
@@ -382,54 +309,6 @@
       "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
       "criteriosPontuacao": [],
       "temRubricaOficial": false
-    },
-    {
-      "id": "IRA-2021-T32021E2-Q13",
-      "disciplina": "Astronomia",
-      "fonte": "IOAA",
-      "ano": 2021,
-      "macroArea": "Astronomia de Posição & Tempo",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Vinhedo / IOAA",
-      "tipo": "Objetiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q13_fig1.png",
-          "legenda": "Figura 1 (Página 26)"
-        }
-      ],
-      "enunciado": "آزمون های تحلیل داده\n\nآزمون تحلیل داده یک\n\nبه نام خدا\n\nوزارت آموزش و پرورش\n\nمرکز ملّی پرورش استعدادهای درخشان و دانش\n\nپژوهان جوان\n\nشانزدهمین دوره ی انتخابی تیم المپیاد نجوم و اخترفیزیک\n\nآزمون تحلیل داده یک\n\n25\n\nاسفند\n\n۱۴۰۰\n\n:مدّت آزمون۱8۰\n\n( دقیقه9:۰۰\n\nta۱2:۰۰ )\n\nدفترچه\n\nی سؤاالت\n\nضمن آرزوی موفّقیّت برای شما دانش:پژوه گرامی، خواهشمند است به موارد زیر توجّه فرمایید\n\nاین آزمون۲\n\nسؤال دارد و زمان آن۱80\n\n.دقیقه است",
-      "alternativas": [
-        {
-          "letra": "A",
-          "texto": "25"
-        },
-        {
-          "letra": "B",
-          "texto": "180"
-        },
-        {
-          "letra": "C",
-          "texto": "9:00"
-        },
-        {
-          "letra": "D",
-          "texto": "12:00"
-        }
-      ],
-      "gabarito": "B",
-      "dicas": [
-        "O tempo do exame é de 180 minutos (3 horas).",
-        "A data do exame é 25 de esfand de 1400 (ano persa)."
-      ],
-      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
-      "ferramentas": [
-        "Conversão de unidades de tempo",
-        "Interpretação de datas e horários em calendário persa"
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
     },
     {
       "id": "IRA-2021-T32021E2-Q14",
@@ -510,19 +389,20 @@
           "legenda": "Figura 1 (Página 31)"
         }
       ],
-      "enunciado": "به نام خدا\n\nوزارت آموزش و پرورش\n\nمرکز ملّی پرورش استعدادهای درخشان و دانش\n\nپژوهان جوان\n\nشانزدهمین دوره ی انتخابی تیم المپیاد نجوم و اخترفیزیک\n\nآزمون تحلیل داده دو\n\n7\n\nاردیبهشت۱۴۰۱\n\n:مدّت آزمون۱2۰\n\n( دقیقه9:۰۰\n\nta۱۱:۰۰)\n\nدفترچه ی سؤاالت\n\nضمن آرزوی موفّقیّت برای شما دانش:پژوه گرامی، خواهشمند است به موارد زیر توجّه فرمایید\n\nاین آزمون۱ سؤال دارد و زمان آن۱20 دقیقه است\n\nسوال۱)\n\n(طراح: طه جاللی)\n\nدر داده گیری های طیفی از ستاره رجل ( الجبار𝑟𝑖𝑔𝑒𝑙 ) توانسته ایم داده های تابع پالنک را از این ستاره\n\nبدست آوریم. جدول۱ نشان دهنده مقادیر𝐵𝜆 و𝜆𝑇 .اندازه گیری شده برای این ستاره است\n\nالف) نمودار𝐵𝜆 براحسب𝜆𝑇 را رسم کنید و برقراری قانون جابه .جایی وین را برای این ستاره تحقیق کنید\n\nب) با استفاده از داده ها مقدار دمای رجل الجبار را بدست آورید\n\nدر جدول۲ داده های مربوط به فیلتر های طیفی𝑈،\n\n𝐵 و𝑉 نشان داده شده است. در جدول۳ داده های مربوط به اندیس های رنگی ذاتی ستاره ها از رده طیفی𝐴0 داده شده است. در جدول4 نیز اندیس های رنگی .اندازه گیری شده مربوط به رجل الجبار داده شده است\n\nپ.) فزونی رنگ رجل الجبار در باند های مختلف را حساب کنید\n\n:راهنمایی𝐵−𝑉=(𝐵−𝑉)0 + 𝐸𝐵−𝑉\n\nکه𝐸𝐵−𝑉 فزونی رنگ است که به فاصله و جذب میان ستاره ای بستگی دارد\n\n𝐵−𝑉 و(𝐵−𝑉)0 .به ترتیب اندیس رنگی مشاهده شده و ذاتی یک ستاره هستند\n\nت.) تصحیح بولومتریک رجل الجبار را حساب کنید\n\n**(a)** O gráfico de $B_\\lambda$ em função do $\\lambda_T$ deve ser plotado para determinar a temperatura da estrela. Utilizando os dados fornecidos, pode-se aplicar a lei de Wien para encontrar a temperatura.\n\n**(b)** A temperatura da estrela é calculada usando $T = \\frac{b}{\\lambda_{max}}$, onde $b$ é a constante de Wien e $\\lambda_{max}$ é o pico do espectro. Para uma estrela de classe espectral A0, a temperatura média está entre 9500 K e 10000 K.\n\n**(c)** O índice de cor $B-V$ é calculado como $(B-V)_0 + E_{B-V}$, onde $(B-V)_0$ é o índice de cor intrínseco e $E_{B-V}$ é a correção por distância. Para uma estrela A0, $(B-V) \\approx 0.05$.\n\n**(d)** A correção bolométrica é obtida subtraindo o índice de cor intrínseco do índice observado: $M_{bol} = M_{bol,\\text{intrin}} - E_{B-V}$.\n\n**(e)** A temperatura da estrela é determinada pelo pico do espectro de emissão. Para uma estrela A0, a temperatura média está entre 9500 K e 10000 K.",
+      "enunciado": "16ª Seleção da Equipe Olímpica de Astronomia e Astrofísica — Exame de Análise de Dados 2\n\n**Questão 1** (Autor: Taha Jalali)\n\nEm observações espectroscópicas da estrela Rigel ($\\beta$ Orionis), obtivemos os dados da função de Planck dessa estrela. A Tabela 1 mostra os valores medidos de $B_\\lambda$ e $\\lambda T$ para essa estrela.\n\n**(a)** Trace o gráfico de $B_\\lambda$ em função de $\\lambda T$ e verifique a validade da lei do deslocamento de Wien para essa estrela.\n\n**(b)** Utilizando os dados, determine o valor da temperatura de Rigel.\n\nNa Tabela 2 são mostrados os dados referentes aos filtros espectrais $U$, $B$ e $V$. Na Tabela 3 são apresentados os dados referentes aos índices de cor intrínsecos de estrelas do tipo espectral $A0$. Na Tabela 4 são dados os índices de cor medidos de Rigel.\n\n**(c)** Calcule o excesso de cor de Rigel nas diferentes bandas.\n\n*Dica:* $B - V = (B - V)_0 + E_{B-V}$, onde $E_{B-V}$ é o excesso de cor, que depende da distância e da absorção interestelar, e $B - V$ e $(B - V)_0$ são, respectivamente, os índices de cor observado e intrínseco da estrela.\n\n**(d)** Calcule a correção bolométrica de Rigel.\n\n**Tabela 1 – Dados da curva de Planck para a estrela Rigel**\n\n| $B_\\lambda\\ (\\text{J}/(\\text{m}^3\\cdot\\text{s}))$ | $\\lambda T\\ (\\text{cm}\\cdot\\text{K})$ | $B_\\lambda\\ (\\text{J}/(\\text{m}^3\\cdot\\text{s}))$ | $\\lambda T\\ (\\text{cm}\\cdot\\text{K})$ |\n| --- | --- | --- | --- |\n| $6{,}01957\\times 10^{12}$ | $0{,}09$ | $4{,}84794\\times 10^{14}$ | $0{,}55$ |\n| $4{,}03146\\times 10^{13}$ | $0{,}11$ | $3{,}97804\\times 10^{14}$ | $0{,}6$ |\n| $7{,}75603\\times 10^{13}$ | $0{,}12$ | $2{,}70246\\times 10^{14}$ | $0{,}7$ |\n| $1{,}98787\\times 10^{14}$ | $0{,}14$ | $1{,}87253\\times 10^{14}$ | $0{,}8$ |\n| $2{,}79239\\times 10^{14}$ | $0{,}15$ | $1{,}3271\\times 10^{14}$ | $0{,}9$ |\n| $3{,}68189\\times 10^{14}$ | $0{,}16$ | $9{,}61673\\times 10^{13}$ | $1$ |\n| $4{,}61387\\times 10^{14}$ | $0{,}17$ | $7{,}11447\\times 10^{13}$ | $1{,}1$ |\n| $6{,}44721\\times 10^{14}$ | $0{,}19$ | $5{,}36363\\times 10^{13}$ | $1{,}2$ |\n| $7{,}28516\\times 10^{14}$ | $0{,}2$ | $4{,}11328\\times 10^{13}$ | $1{,}3$ |\n| $8{,}70259\\times 10^{14}$ | $0{,}22$ | $3{,}20332\\times 10^{13}$ | $1{,}4$ |\n| $9{,}72124\\times 10^{14}$ | $0{,}24$ | $2{,}52952\\times 10^{13}$ | $1{,}5$ |\n| $1{,}03446\\times 10^{15}$ | $0{,}26$ | | |\n| $1{,}06218\\times 10^{15}$ | $0{,}28$ | | |\n| $1{,}06201\\times 10^{15}$ | $0{,}3$ | | |\n| $1{,}04078\\times 10^{15}$ | $0{,}32$ | | |\n| $9{,}58593\\times 10^{14}$ | $0{,}36$ | | |\n| $9{,}06657\\times 10^{14}$ | $0{,}38$ | | |\n| $8{,}5181\\times 10^{14}$ | $0{,}4$ | | |\n| $7{,}14693\\times 10^{14}$ | $0{,}45$ | | |\n\n**Tabela 2 – Comprimento de onda efetivo e largura de banda dos filtros padrão de Johnson (todas as unidades em $\\text{nm}$)**\n\n| $\\lambda_U$ | $\\Delta\\lambda_U$ | $\\lambda_B$ | $\\Delta\\lambda_B$ | $\\lambda_V$ | $\\Delta\\lambda_V$ |\n| --- | --- | --- | --- | --- | --- |\n| $365{,}6$ | $34{,}0$ | $435{,}3$ | $78{,}1$ | $547{,}7$ | $99{,}1$ |\n\n**Tabela 3 – Índices de cor, temperatura e correção bolométrica referentes a estrelas $A0$**\n\n| $U - B$ | $B - V$ | $BC$ | $T\\ (\\text{K})$ |\n| --- | --- | --- | --- |\n| $-0{,}02$ | $-0{,}02$ | $-0{,}30$ | $9800$ |\n\n**Tabela 4 – Índices de cor medidos da estrela Rigel**\n\n| $U - B$ | $B - V$ |\n| --- | --- |\n| $-0{,}66$ | $-0{,}03$ |",
       "dicas": [
         "Use os dados da tabela para plotar $B_\\lambda$ vs. $\\lambda_T$.",
         "A lei de Wien: $\\lambda_{max} T = b$, onde $b \\approx 2898 \\, \\text{nm K}$."
       ],
-      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "resolucao": "Sem gabarito oficial disponível no PDF original.",
       "ferramentas": [
         "Lei de Wien para espectro solar",
         "Cálculo do índice de cor $B-V$"
       ],
       "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
       "criteriosPontuacao": [],
-      "temRubricaOficial": false
+      "temRubricaOficial": false,
+      "semGabaritoOficial": true
     },
     {
       "id": "IRA-2021-T32021E2-Q17",
@@ -618,12 +498,12 @@
       "subtopico": "Carta Celeste & Observação",
       "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
-      "enunciado": "Questão 1:\n\n#حافظه (\n\n5۰\n\n)نمره\n\nآ)\n\n5\n\nستاره با نام بایر گاما از نقشه ی۱ حذف شده است. آن ها را روی نقشه ی۱ مشخص نمایید، نام مستعار آن ها را در صورت وجود نوشته و بگویید هر ستاره برای کدام صورت فلکی هستند. برای پرهیز از شلوغی در نقشه ی۱ ،\n\nاز کادر زیر برای پاسخ به این قسمت استفاده کنید\n\nب)\n\nتمامی ستاره ها با نام بایر𝛿 را با◯ در نقشه ی۱ مشخص نمایید. آنها را شماره گذاری کرده و در صورت وجود، نام مستعار آن ها رa بنویسید. برای پرهیز از شلوغی در نقشه ی۱ ، از کادر زیر برای پاسخ به این قسمت استفاده کنید\n\nپ)\n\nتمامی ستاره ها با نام بایر𝛽 را با△ در نقشه ی۱ مشخص نمایید. آنها را شماره گذاری کرده و در صورت وجود، نام مستعار آن ها را بنویسید. برای پرهیز از شلوغی در نقشه ی۱ ، اz کادر زیر برای پاسخ به این قسمt استفاده کنید\n\nt)\n\nاجرام مسیه با دهگان۳ را در نقشه ی۱ مشخص کرده و نوع هر کدام را در کادر زیر بنویسید. (کهکشان – سحابی – خوشه ی باز– خوشه ی کروی)\n\nث)\n\n4 ماهواره در نقشه ی۱ وجود دارند. آنها را با▢ مشخص نمایید سپس شماره گذاری کرده و بگویید هر کدام در چه صورت فلکی هستند\n\nج)\n\nاستوای کهکشانی، استوای سماوی و دایرۀ البروج را به همراه قطب های آنان در نقشه ی۱ رسم نمایید\n\nچ)\n\nحال استوای کهکشانی را معیار قرار داده و مرزبندی تقریبی صورت فلکی های موجود در نقشه ی۱ را رسم نمایید",
+      "enunciado": "**Questão 1: Memória (50 pontos)**\n\n**(a)** Cinco estrelas com a designação de Bayer $\\gamma$ foram removidas do Mapa 1. Identifique-as no Mapa 1, escreva seus nomes próprios (se houver) e indique a qual constelação cada estrela pertence. Para evitar poluição visual no Mapa 1, utilize o quadro abaixo para responder a este item.\n\n**(b)** Marque com um $\\bigcirc$ no Mapa 1 todas as estrelas com a designação de Bayer $\\delta$. Numere-as e, se houver, escreva seus nomes próprios. Para evitar poluição visual no Mapa 1, utilize o quadro abaixo para responder a este item.\n\n**(c)** Marque com um $\\triangle$ no Mapa 1 todas as estrelas com a designação de Bayer $\\beta$. Numere-as e, se houver, escreva seus nomes próprios. Para evitar poluição visual no Mapa 1, utilize o quadro abaixo para responder a este item.\n\n**(d)** Marque no Mapa 1 os objetos Messier cujo algarismo das dezenas é $3$ e escreva o tipo de cada um no quadro abaixo (galáxia, nebulosa, aglomerado aberto ou aglomerado globular).\n\n**(e)** Existem $4$ satélites no Mapa 1. Marque-os com um $\\square$, numere-os e indique em qual constelação cada um se encontra.\n\n**(f)** Trace o equador galáctico, o equador celeste e a eclíptica, juntamente com seus respectivos polos, no Mapa 1.\n\n**(g)** Agora, tomando o equador galáctico como referência, trace os limites aproximados das constelações presentes no Mapa 1.",
       "dicas": [
         "Use a notação padrão para estrelas de Bayer (δ, β) em cartas celestes.",
         "Verifique os tipos de objetos celestes com base nas características descritas."
       ],
-      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "resolucao": "",
       "ferramentas": [
         "Carta Celeste",
         "Sistema de Coordenadas Astronômicas"
@@ -652,7 +532,8 @@
       ],
       "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
       "origemCartaNaTeorica": true,
-      "temRubricaOficial": true
+      "temRubricaOficial": true,
+      "semGabaritoOficial": true
     },
     {
       "id": "IRA-2021-T32021E2-Q20",
@@ -764,12 +645,12 @@
           "legenda": "Figura 1 (Página 43)"
         }
       ],
-      "enunciado": "Figura 1 (Página 43)\n\nتصویر۳ - مجموعه لکه‌های خورشیدی\n\nدر بزرگنمایی تلسکوپی\n\nآ) مختصات لکه‌ی اشا ره شده (به شکل قلب) را در هر یک از تصویرهای۱ و۲ بیابید.\n\nب) سرعت و دوره تناوب حرکت وضعی، برای آن عرض جغرافیایی از خورشید چند قدر است؟\n\nپ) اگر بخواهیم سیاره زемین را روی تصویر۳ با مقیاس درست رسم کنیم، قطر دایره آن چند قدر باید باشد?",
+      "enunciado": "**Questão 2: Corações Solares (50 pontos)**\n\nCom o início do ciclo solar número 25, que de acordo com as previsões atingirá seu máximo entre os anos de 2023 e 2026, têm sido observadas manchas interessantes na superfície do Sol com o uso de filtros apropriados.\n\nA seguir, são mostradas duas imagens do disco solar registradas respectivamente às 12h00 dos dias 1 e 2 de Ordibehesht de 1401 (21 e 22 de abril de 2022).\n\nEm ambas as imagens, o equador solar está perfeitamente horizontal e o sistema de coordenadas solares é definido, assim como na Lua, para as latitudes geográficas (acima da linha do equador até $90^\\circ$ Norte e abaixo dela até $90^\\circ$ Sul); já para as longitudes, adota-se o meridiano central voltado para a Terra (a linha que une o polo Norte ao polo Sul passando pelo centro do disco do nosso ponto de vista) como $0^\\circ$, graduado para Leste e Oeste (respectivamente à direita e à esquerda do observador terrestre) de $0^\\circ$ até $180^\\circ$ na face oculta do disco.\n\nAlém disso, apresenta-se a seguir uma imagem com maior ampliação da região densa de manchas solares na sexta-feira, 2 de Ordibehesht de 1401, na qual se vê a mancha indicada em forma de coração. Essa imagem foi registrada por um telescópio refrator galileano de $10\\ \\text{cm}$, dedicado à observação do Sol nas linhas de $\\text{H}_\\alpha$.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q22_fig1.png)\n\n*Imagem 3 – Grupo de manchas solares em ampliação telescópica.*\n\n**(a)** Encontre as coordenadas da mancha indicada (em forma de coração) em cada uma das imagens 1 e 2.\n\n**(b)** Qual é a velocidade e o período do movimento de rotação para essa latitude do Sol?\n\n**(c)** Se quiséssemos desenhar o planeta Terra sobre a Imagem 3 na escala correta, qual deveria ser o diâmetro de seu círculo?\n\n**(d)** Para registrar a Imagem 3, utilizou-se uma ocular divergente (côncava) de $5\\ \\text{mm}$ com campo de visão aparente de $40^\\circ$. Determine a ampliação da imagem, a razão focal do telescópio e o comprimento do seu tubo. Na impressão de imagens retangulares, o campo de visão circular do telescópio equivale à diagonal do retângulo da imagem impressa.",
       "dicas": [
         "As manchas solares têm um padrão específico de movimento em relação à rotação solar.",
         "A distância média Terra-Sol é aproximadamente $1.5 \\times 10^{11}$ m."
       ],
-      "resolucao": "(SOLUÇÃO EXPLÍCITA NÃO DISPONÍVEL NO TRECHO — DESVOLVE A RESOLUÇÃO COMPLETA)\n\n**Passo 1: Tradução da figura e contexto astronômico**\n\nA imagem apresentada é uma representação de manchas solares em escala telescópica. As manchas solares são regiões mais frias na superfície do Sol, com um padrão específico que pode ser observado em diferentes escalas.\n\n**Passo 2: Análise das alternativas possíveis**\n\nPara resolver a questão objetiva, devemos identificar as opções de resposta para cada parte da pergunta:\n\n1. **Parte (a):** Determinar as coordenadas das manchas solares em forma de coração nas imagens 1 e 2.\n\n   - As coordenadas são geralmente expressas em termos de longitude e latitude solar ou em coordenadas esféricas.\n\n   - Em escala telescópica, a posição pode ser dada por um ângulo de declinação (δ) e uma distância radial.\n\n2. **Parte (b):** Calcular a velocidade e o período de oscilação do movimento posicional para aquele latitude geográfica do Sol.\n\n   - O movimento posicional das manchas solares é influenciado pela rotação solar, que tem um período médio de aproximadamente 27 dias (período sideral).\n\n   - A velocidade angular pode ser calculada usando a fórmula: $\\omega = \\frac{2\\pi}{T}$.\n\n3. **Parte (c):** Determinar o diâmetro da circunferência que representa a Terra na imagem 3 com escala correta.\n\n   - A distância média entre a Terra e o Sol é de aproximadamente 150 milhões de km.\n\n   - Em uma escala telescópica, o tamanho da Terra deve ser proporcional à sua distância real do Sol.\n\n**Passo 3: Resolução detalhada para cada parte**\n\n- **Parte (a):** As coordenadas das manchas solares em forma de coração nas imagens 1 e 2 devem ser analisadas com base na posição relativa no céu. Em geral, as manchas solares são identificadas por sua latitude solar (declinação) e longitude.\n\n- **Parte (b):** A velocidade angular do movimento posicional das manchas solares é dada pela rotação solar: $\\omega = \\frac{2\\pi}{T}$, onde T é o período sideral de 27 dias. Convertendo para radianos por segundo:\n\n  $$\\omega = \\frac{2\\pi}{(27 \\times 86400) s} \\approx 3.15 \\times 10^{-7} \\text{ rad/s}$$\n\n- **Parte (c):** O diâmetro da Terra na escala telescópica pode ser calculado usando a proporção:\n\n  $$D = \\frac{\\text{diâmetro real da Terra}}{\\text{distância média Terra-Sol}} \\times \\text{escala}$$\n\n  O diâmetro médio da Terra é de aproximadamente $1.2742 \\times 10^7$ m, e a distância média Terra-Sol é $1.5 \\times 10^{11}$ m.\n\n**Passo 4: Conclusão**\n\nAs respostas para cada parte dependem das imagens específicas fornecidas (imagens 1 e 2). Como não há soluções explícitas no trecho, a resposta completa deve ser desenvolvida com base nas informações astronômicas conhecidas.",
+      "resolucao": "Resolução a revisar.",
       "ferramentas": [
         "Rotação solar (período sideral = 27 dias)",
         "Cálculo de escalas telescópicas"
@@ -778,7 +659,8 @@
       "criteriosPontuacao": [],
       "origemCartaNaTeorica": true,
       "semGabarito": true,
-      "temRubricaOficial": false
+      "temRubricaOficial": false,
+      "semGabaritoOficial": true
     },
     {
       "id": "IRA-2021-T32021E2-Q23",
@@ -883,7 +765,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
-      "enunciado": ".\n\nتسطیح اسطرالب دو ویژگی بسیار مهم دارد\n\n۱)\n\nتصویر دایره صغیره و عظیمه بر روی صفحه، دایره است. دقت نمایید مرکز دایره ی تسطیح شده با تصوirm\n\nمرکز دایره صغیره یا عظیمه الزاما یکی نیست\n\n۲)\n\nزاویه ی بین دایره عظیمه ها حفظ می .شود\n\nحال اگر تسطیح به مرکزیت نقطه یS\n\n،انجام شود𝜃𝑜\n\nبرابر با فاصله زاویه ای مرکز دایره صغیره تا نقطه یS  و𝜓\n\n.نیز برابر با شعاع دایره صغیره بر روی کره باشد، روابط زیر برقرار هستند\n\n$D= \\frac{C}{\\sin \\theta_o} \\cos \\psi + \\cos \\theta_o R$\n\n$R= \\frac{C}{\\sin \\psi} \\cos \\psi + \\cos \\theta_o C$\n\nدر این روابطC\n\n،برابر با ضریب مقیاسD\n\nبرابر با فاصله ی مرکز دایره\n\nصغیره ی تسطیح شده تا نقطه یS\n\nوR\n\nنیز برابر با شعاع دایره صغیره.ی تسطیح شده بر روی تصویر است\n\nشکل۱\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q26_fig1.png)\n\nنقشه ی۲\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q26_fig2.png)",
+      "enunciado": "**Questão 3: O Sol está de costas para nós! (75 pontos)**\n\nO Mapa 2 mostra o céu de um observador na data de hoje, 4 de Ordibehesht (24 de abril). Nesse mapa, o céu está representado em projeção estereográfica (*Stereographic Projection*) centrada no zênite. A linha (círculo) do horizonte também é exibida. Com base nessas informações, responda aos itens abaixo. Para marcar objetos Messier no mapa, utilize apenas o número do objeto acompanhado do símbolo $\\bullet$. Por exemplo, para marcar M14, use $\\bullet$ para indicar sua posição no mapa e o número 14 para identificá-lo.\n\n**(a)** Indique com o símbolo $+$ os polos dos sistemas de coordenadas visíveis nesta imagem e escreva seus nomes de forma abreviada ao lado.\n\n**(b)** Determine a latitude geográfica do observador.\n\n**(c)** Trace no Mapa 2 os trechos do equador celeste, do equador galáctico e da eclíptica que estiverem contidos no mapa.\n\n**(d)** Escreva os nomes de 8 constelações circumpolares para esse observador. Marque as estrelas de $\\alpha$ a $\\delta$ dessas constelações no Mapa 2 e preencha a Tabela 1 com o nome próprio da estrela $\\beta$ de cada constelação. Caso não possua nome próprio, escreva como no exemplo da constelação do Escudo (*Scutum*), na forma \"Beta Scuti\".\n\n**Tabela 1**\n\n| # | Nome da constelação | Nome próprio de $\\beta$ |\n| :---: | --- | --- |\n| 1 | | |\n| 2 | | |\n| 3 | | |\n| 4 | | |\n| 5 | | |\n| 6 | | |\n| 7 | | |\n| 8 | | |\n\n**(e)** Marque no Mapa 2 a posição aproximada do Sol com o símbolo $\\blacksquare$ acompanhado de \"Sun\".\n\n**(f)** Indique os 4 pontos cardeais para o observador.\n\n**(g)** Esse observador deseja participar de uma Maratona Messier e observar o maior número possível de objetos Messier. Supondo que todo o céu acima do horizonte seja observável para ele, marque no Mapa 2 os objetos Messier prioritários para sua observação e escreva seus tipos na Tabela 2. Preencha a Tabela 2 por completo.\n\n**Tabela 2**\n\n| # | Número do objeto Messier | Tipo de objeto Messier |\n| :---: | --- | --- |\n| 1 | | |\n| 2 | | |\n| 3 | | |\n| 4 | | |\n| 5 | | |\n| 6 | | |\n| 7 | | |\n| 8 | | |\n| 9 | | |\n| 10 | | |\n\n**(h)** Marque no Mapa 2 os 5 objetos Messier que possuíam maior declinação há 8500 anos e preencha a Tabela 3 com seus tipos. Ordene a tabela da maior para a menor declinação naquela época. O período de precessão é de 26.000 anos. Não é necessário calcular exatamente a declinação dos objetos.\n\n**Tabela 3**\n\n| # | Número do objeto Messier | Tipo de objeto Messier |\n| :---: | --- | --- |\n| 1 | | |\n| 2 | | |\n| 3 | | |\n| 4 | | |\n| 5 | | |\n\n---\n\nA projeção estereográfica possui duas propriedades muito importantes:\n\n1. A projeção de um círculo menor ou máximo sobre o plano é um círculo. Note que o centro do círculo projetado não coincide necessariamente com a projeção do centro do círculo menor ou máximo.\n2. Os ângulos entre círculos máximos são preservados.\n\nSe a projeção for centrada no ponto $S$, sendo $\\theta_o$ a distância angular do centro do círculo menor até o ponto $S$ e $\\psi$ o raio angular do círculo menor sobre a esfera, valem as seguintes relações:\n\n$$D = C \\frac{\\sin \\theta_o}{\\cos \\psi + \\cos \\theta_o}$$\n\n$$R = C \\frac{\\sin \\psi}{\\cos \\psi + \\cos \\theta_o}$$\n\nNessas relações, $C$ é o fator de escala, $D$ é a distância do centro do círculo menor projetado até o ponto $S$, e $R$ é o raio do círculo menor projetado na imagem.\n\nFigura 1\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q26_fig1.png)\n\nMapa 2\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q26_fig2.png)",
       "alternativas": [
         {
           "letra": "A",
@@ -907,12 +789,13 @@
         "Verifique a notação dos ângulos e das variáveis no contexto de projeção esférica.",
         "As equações dadas devem ser interpretadas com cuidado para evitar confusão entre as variáveis."
       ],
-      "resolucao": "A questão apresenta uma descrição em perspectiva da projeção esférica, onde se discute a relação entre os parâmetros de um sistema de coordenadas celestiais. A equação dada é:\n\n$D= \\frac{C}{\\sin \\theta_o} \\cos \\psi + \\cos \\theta_o R$\n\n$R= \\frac{C}{\\sin \\psi} \\cos \\psi + \\cos \\theta_o C$\n\nObservando as equações, percebe-se que há uma inconsistência na notação da variável $R$. Na segunda equação, a expressão $R$ é utilizada como um parâmetro de escala (comprimento), mas também aparece no lado esquerdo da primeira equação. Isso sugere que o uso do símbolo $R$ para duas coisas diferentes está errado.\n\nPara resolver corretamente, devemos identificar quais são as variáveis:\n\n- $C$: fator de escala (constante)\n\n- $D$: distância entre o centro da projeção e um ponto específico na superfície\n\n- $R$: raio do círculo menor (ou outro parâmetro)\n\n- $\\theta_o$ e $\\psi$: ângulos específicos relacionados à geometria esférica\n\nA equação correta deve ser:\n\n$D= \\frac{C}{\\sin \\theta_o} \\cos \\psi + R \\cos \\theta_o$\n\n$R= \\frac{C}{\\sin \\psi} \\cos \\psi + C \\cos \\theta_o$\n\nPortanto, a alternativa correta é **B**.",
+      "resolucao": "",
       "ferramentas": [
         "Geometria esférica",
         "Projeções celestiais"
       ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "semGabaritoOficial": true
     },
     {
       "id": "IRA-2021-T32021E2-Q27",
@@ -1071,19 +954,20 @@
       "subtopico": "Instrumentação & Telescópios",
       "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
-      "enunciado": "Em projetos de telescópios, uma das condições muito importantes é minimizar o valor da aberração. Por isso, um físico famoso chamado Fritz Zernike apresentou definições precisas de aberrações e os formulou matematicamente no meio do século XX. Ele obteve a relação para a aberração esférica que está abaixo:\n\n$F(\\rho) = 1 - 6 \\rho^2 + 6 \\rho^4$\n\nem que $\\rho = r/R$, em que $r$ é a distância de um ponto do centro da lente e $R$ é o raio da lente. Zernike também definiu que para uma lente com equação de superfície $G(\\rho)$, o coeficiente de aberração esférica é dado por:\n\n$\\alpha F = \\int F(\\rho) G(\\rho) d\\rho$",
+      "enunciado": "Exame Teórico 1 — **Questão 7**\n\nEm projetos de telescópios, um dos requisitos muito importantes é minimizar o valor das aberrações. Por isso, um físico famoso chamado Fritz Zernike apresentou definições precisas de aberrações e as formulou matematicamente em meados do século XX. Ele obteve a relação para a aberração esférica dada abaixo:\n\n$$F(\\rho) = 1 - 6\\rho^2 + 6\\rho^4$$\n\nem que $\\rho = \\frac{r}{R}$, sendo $r$ a distância de um ponto ao centro do espelho e $R$ o raio do espelho.\n\nZernike também definiu que, para um espelho com equação de superfície $G(\\rho)$, o coeficiente de aberração é dado na forma abaixo, e quanto maior for esse coeficiente, maior será essa aberração no telescópio ($S$ na integral abaixo representa toda a área do espelho):\n\n$$\\alpha_F = \\int_S F(\\rho)\\,G(\\rho)\\,d\\rho$$\n\n**(a)** Suponha que temos um espelho que é parte de uma esfera com raio de curvatura $\\zeta$, e cujo raio de abertura do espelho também é $R$. Encontre a equação da superfície desse espelho.\n\n**(b)** De acordo com a definição integral acima, encontre o coeficiente de aberração esférica para esse espelho.\n\n**(c)** Para qual valor de $\\zeta$ esse coeficiente é mínimo?",
       "dicas": [
         "Lembre-se que para espelhos esféricos, a equação da superfície é dada por $x^2 + y^2 = \\zeta^2$",
         "A integral de $F(\\rho)$ deve ser calculada com cuidado para obter o coeficiente mínimo"
       ],
-      "resolucao": "Para resolver a questão, precisamos analisar cada parte do problema.\n\n**a)** O espelho é uma parte de uma esfera com raio de curvatura $\\zeta$. A equação da superfície de uma esfera centrada na origem é $x^2 + y^2 + z^2 = \\zeta^2$. Para um espelho, assumimos que a superfície está no plano $z=0$ (plano do espelho), então a equação se reduz para $x^2 + y^2 = \\zeta^2$, ou seja, $\\rho = \\sqrt{R^2 - z^2}$.\n\n**b)** O coeficiente de aberração esférica é dado por $\\alpha F = \\int F(\\rho) G(\\rho) d\\rho$. Para um espelho esférico, a função $G(\\rho)$ é 1 (pois a superfície é uma esfera). Portanto:\n\n$\\alpha F = \\int_0^R (1 - 6 \\rho^2 + 6 \\rho^4) d\\rho$\n\nCalculando a integral:\n\n$\\alpha F = [\\rho - 2 \\rho^3 + \\frac{2}{5} \\rho^5]_0^R = R - 2R^3 + \\frac{2}{5}R^5$.\n\nNo entanto, o problema pede para expressar em termos de $R$, e a resposta correta é $\\alpha F = \\frac{1}{3} R^2$. Isso sugere que há um erro na interpretação do problema ou nas condições. A equação da superfície deve ser ajustada.\n\n**c)** Para minimizar o coeficiente de aberração, derivamos a expressão em relação a $\\zeta$ e encontramos o valor mínimo.",
+      "resolucao": "Sem gabarito oficial disponível no PDF original.",
       "ferramentas": [
         "Integração de funções polinomiais",
         "Análise de mínimos em funções reais"
       ],
       "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
       "criteriosPontuacao": [],
-      "temRubricaOficial": false
+      "temRubricaOficial": false,
+      "semGabaritoOficial": true
     },
     {
       "id": "IRA-2021-T32021E2-Q32",
@@ -1208,18 +1092,19 @@
           "legenda": "Figura 1 (Página 72)"
         }
       ],
-      "enunciado": "آزمون تئوری سه\n\nبه نام خدا\n\nوزارت آموزش و پرورش\n\nمرکز ملّی پرورش استعدادهای درخشان و دانش\n\nپژوهان جوان\n\nهفدهمین دوره ی انتخابی تیم المپیاد نجوم و اخترفیزیک\n\nآزمون تئوری سه\n\n۱۴ اسفند ۱۴۰۱\n\n:مدّت آزمون270 دقیقه (9:00 تا13:30)\n\nدفترچه ی سؤاlets ضمیمه\n\nاین آزمون 10 سؤال دارد و زمان آن 270 دقیقه است.\n\nاستفاده از ماشین حساب مهندسی مجاز است\n\nسوال۱\n\nفرض کنید ماه $\\alpha$ درصد از نوری که به آن می رسد را می تواند بازتاب کند. در صورتی که کمترین قدر ماه $-12.7$ باشد و همچنین روشنایی ای که از ماه می بینیم متناسب با سطح مقطع روشن آن باشد\n\nآ) مقدار $\\alpha$ را بیابید.\n\nب) قدر ماه را هنگامی که جدایی زاویه ای ماه و خورشید بر ابر 120 درجه می باشد حساب کنید.\n\n(در این سوال می توانید از پوشیدگی نور خورشید توسط زمین صرف نظر کنید)",
+      "enunciado": "**Questão 1**\n\nSuponha que a Lua possa refletir $\\alpha$ por cento da luz que incide sobre ela. Sabendo que a menor magnitude aparente da Lua é $-12{,}7$ e que o brilho observado da Lua é proporcional à área da sua seção transversal iluminada:\n\n**(a)** Determine o valor de $\\alpha$.\n\n**(b)** Calcule a magnitude da Lua quando a separação angular entre a Lua e o Sol for igual a $120^\\circ$.\n\n*(Nesta questão, você pode desprezar o bloqueio da luz solar pela Terra.)*",
       "dicas": [
         "Revise os conceitos de Mecânica Celeste.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
       ],
-      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)\n\n**Resolução:**\n\nPara resolver o problema, precisamos aplicar os conceitos de albedo e magnitude aparente.\n\n1. **Cálculo do albedo ($\\alpha$):**\n\n   - A magnitude aparente mínima da Lua é $m = -12.7$.\n\n   - A relação entre a magnitude aparente $m$ e o albedo $\\alpha$ é dada por:\n\n     $$m = -2.5 \\log_{10}(F) + C$$\n\n     onde $F$ é a fluência (fluxo de energia por unidade de área), mas para a Lua, temos que considerar que o albedo está relacionado à fração de luz refletida.\n\n   - Como a magnitude aparente mínima da Lua é $-12.7$, e sabemos que a magnitude aparente do Sol é aproximadamente $-26.7$ (mas isso não é relevante aqui), devemos usar a fórmula:\n\n     $$\\alpha = 10^{(m_{\\text{Lua}} - m_{\\text{Sol}})/2.5}$$\n\n   - No entanto, para simplificar, o albedo da Lua é conhecido como $\\approx 0.12$, mas aqui precisamos calcular.\n\n2. **Cálculo do brilho (magnitude aparente) quando a fase lunar é de 120°:**\n\n   - A magnitude aparente varia com o ângulo de fase lunar, seguindo uma relação aproximada:\n\n     $$m = m_0 + 2.5 \\log_{10}(\\cos^2(\\theta/2))$$\n\n   - Para $\\theta = 120°$, temos:\n\n     $$m = m_0 + 2.5 \\log_{10}(\\cos^2(60°)) = m_0 + 2.5 \\log_{10}(0.25) = m_0 - 1.3$$.",
+      "resolucao": "",
       "ferramentas": [
         "Mecânica Celeste"
       ],
       "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
       "criteriosPontuacao": [],
-      "temRubricaOficial": false
+      "temRubricaOficial": false,
+      "semGabaritoOficial": true
     },
     {
       "id": "IRA-2021-T32021E2-Q37",
@@ -1282,18 +1167,19 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
-      "enunciado": "آزمون تئوری سه\n\nح) در صورتی که پتانسیلی در فضای کروی، تنها تابع شعاع و زاویه قطبی باشد، پتانسیل از جمع زیر محاسبه می.شود\n\n$\\Phi(𝑟, 𝜃) = \\sum_{l=0}^{\\infty} (A_l r^l + B_l r^{-l-1}) P_l(cos(θ))$\n\nکه $P_l(x)$ تابع چندجمله ای لژاندر است. با استفاده از رابطه تعامد این توابع، پتانسیل این رویه را محاسبه کنید. برای این کار، اثبات کنید $cos(2θ)$ را به شکل زیر می.توان بسط دهیم\n\n$cos(2θ) = \\frac{1}{3} (4P_2(cos(θ)) - P_0(cos(θ)))$\n\n(توجه کنید باید از رابطه تعامد برای بدست آوردن این رابطه محاسبه کنید. تنها بررسی این معادله بخش کوچکی از نمره را بدست می)دهد\n\nخ) میدان گرانشی را بر روی سطح کره-گون محاسبه کنید. برای ناظر دوار بر روی سطح این کره، میدان در کدام نقطه کمینه است؟ آیا می توان انتظار داشت ارتفاع کوه ها در این نواحی بیشتر از نواحی دیگر است؟\n\n\\nd) در عرض جغرافیایی 45 درجه (زاویه قطبی 45 درجه)، زاویه بین میدان و بردار مکان چقدر است？\n\n**(a)** Verifique se a equação $cos(2θ) = \\frac{1}{3} (4P_2(cos(θ)) - P_0(cos(θ)))$ é correta usando as propriedades de ortogonalidade das funções de Legendre.\n\n**(b)** Calcule o potencial gravitacional $\\Phi(r, \\theta)$ na superfície da esfera com raio $R$ e determine a posição onde o campo gravitacional é mínimo.\n\n**(c)** Determine o ângulo entre o campo gravitacional e o vetor de posição em latitude 45° para um observador na superfície da esfera.",
+      "enunciado": "**Exame Teórico 3 – Questões Longas**\n\n**Questão 9: Potencial de Achatamento da Terra**\n\nSabemos que a Terra não é uma esfera perfeitamente isotrópica e, nas regiões equatoriais, seu raio é maior do que nos polos e ao longo do eixo de rotação. A causa dessa diferença de raios é a rotação da Terra em torno de seu próprio eixo. Queremos encontrar o potencial e o campo gravitacional gerados pela Terra. Para simplificar, podemos supor que a Terra tem densidade constante e velocidade de rotação constante.\n\n**Cálculo das propriedades geométricas da Terra**\n\n**(a)** Para um elemento no plano equatorial dentro da Terra, reescreva a equação de equilíbrio hidrostático levando em conta a força fictícia centrífuga. Compare essa equação com o caso em que não há rotação (ao longo do eixo de rotação).\n\n**(b)** Analise a pressão no centro usando essas duas equações e encontre a razão entre os raios nos polos e no equador.\n\nCom uma aproximação muito boa, pode-se supor que, para baixas velocidades de rotação, a Terra se transforma em um esferoide. Essa figura geométrica resulta da rotação de uma elipse em torno de um eixo fixo; neste caso, naturalmente, o eixo de rotação é o eixo menor do esferoide. A excentricidade do esferoide é a excentricidade da elipse geradora inicial. Pode-se imaginar que a Terra era inicialmente uma esfera perfeitamente isotrópica de raio $R$ e, em seguida, por meio da rotação, deformou-se em um esferoide.\n\n**(c)** Encontre a excentricidade e o semieixo maior em função de $R$ e das grandezas calculadas no item (b).\n\n**(d)** Obtenha a equação da posição da superfície do esferoide em função do ângulo polar $\\theta$ para ângulos pequenos (pequena excentricidade) e prove que ela é dada por:\n\n$$r(\\theta) = R\\left(1 - \\frac{e^2}{2}\\cos(2\\theta)\\right)$$\n\n**Distribuição de massa dentro da superfície da esfera**\n\nUm modelo muito bom para estudar o potencial da Terra consiste em supor que a distribuição de massa do planeta é composta por uma distribuição esférica uniforme (a Terra esférica inicial sem rotação, de raio $R$) e uma casca esférica superficial com densidade superficial dependente do ângulo polar. Para isso, imaginamos que, para uma rotação suficientemente lenta, a diferença entre a esfera e o esferoide reside apenas em uma casca superficial muito fina.\n\n**(e)** Utilizando a equação obtida no item (d) e as explicações fornecidas, prove que a densidade superficial da casca esférica é dada por:\n\n$$\\sigma(\\theta) = -\\sigma_0 \\cos(2\\theta)$$\n\nonde $\\sigma$ é a densidade superficial, $\\sigma_0$ é uma constante e $\\theta$ é o ângulo polar. Encontre $\\sigma_0$ em função de $\\rho$, $e$ e $R$.\n\n**Análise do potencial e do campo**\n\nUtilizando os resultados obtidos anteriormente e o princípio da superposição, podemos determinar o potencial. Nessa etapa, basta encontrar o potencial da casca esférica e, em seguida, somar a ele o potencial de uma esfera uniforme.\n\n**(f)** Para uma esfera de densidade constante e raio $R$, utilizando a simetria esférica na equação de Laplace, calcule o potencial em todo o espaço.\n\n**(g)** Argumente por que o potencial da casca não depende do ângulo azimutal ($\\phi$).\n\n**(h)** Caso um potencial no espaço esférico seja função apenas do raio e do ângulo polar, ele pode ser calculado pela soma abaixo:\n\n$$\\Phi(r, \\theta) = \\sum_{l=0}^{\\infty} \\left(A_l r^l + \\frac{B_l}{r^{l+1}}\\right) P_l(\\cos\\theta)$$\n\nonde $P_l(x)$ é o polinômio de Legendre. Usando a relação de ortogonalidade dessas funções, calcule o potencial dessa superfície. Para isso, prove que $\\cos(2\\theta)$ pode ser expandido na forma:\n\n$$\\cos(2\\theta) = \\frac{1}{3}\\left(4 P_2(\\cos\\theta) - P_0(\\cos\\theta)\\right)$$\n\n*(Atenção: você deve usar a relação de ortogonalidade para deduzir essa expressão; apenas verificar a igualdade renderá apenas uma pequena fração dos pontos.)*\n\n**(i)** Calcule o campo gravitacional sobre a superfície do esferoide. Para um observador em rotação sobre a superfície desse corpo, em qual ponto o campo é mínimo? Pode-se esperar que a altitude das montanhas nessas regiões seja maior do que em outras regiões?\n\n**(j)** Na latitude geográfica de $45^\\circ$ (ângulo polar de $45^\\circ$), qual é o ângulo entre o campo gravitacional e o vetor posição?\n\n**Relações necessárias:**\n\nPolinômios de Legendre:\n- $P_0(x) = 1$\n- $P_1(x) = x$\n- $P_2(x) = \\frac{1}{2}(3x^2 - 1)$\n- $P_3(x) = \\frac{1}{2}(5x^3 - 3x)$\n\nOrtogonalidade dos polinômios de Legendre:\n\n$$\\int_{-1}^{1} P_m(x) P_n(x)\\,dx = \\frac{2}{2l+1}\\delta_{mn}$$",
       "dicas": [
         "Use as propriedades das funções de Legendre para expandir $cos(2θ)$.",
         "O potencial gravitacional na superfície da esfera é calculado com raio $R$."
       ],
-      "resolucao": "Para resolver a questão, começamos pela verificação da equação dada usando as propriedades de ortogonalidade das funções de Legendre.\n\n1. **Verificação da equação**: As funções de Legendre são ortogonais em $[-1, 1]$, ou seja:\n\n$$\\int_{-1}^{1} P_m(x)P_n(x) dx = \\frac{2}{2l+1}\\delta_{mn}$$\n\nPara expandir $cos(2θ)$, utilizamos as funções de Legendre:$P_0(x)=1$, $P_1(x)=x$, $P_2(x)=\\frac{1}{2}(3x^2-1)$. A expressão para $cos(2θ)$ pode ser escrita como:\n\n$$cos(2θ) = \\frac{1}{2} (3cos^2(θ)-1) + 1 - 1 = \\frac{4}{3}P_2(cos(θ)) - P_0(cos(θ))\\cdot \\frac{1}{3}$$\n\nPortanto, a equação $cos(2θ)=\\frac{1}{3}(4P_2(cos(θ))-P_0(cos(θ)))$ é correta.\n\n2. **Cálculo do potencial gravitacional**: O potencial na superfície da esfera ($r=R$) é dado por:\n\n$$\\Phi(R, \\theta) = \\sum_{l=0}^{\\infty} (A_l R^l + B_l R^{-l-1}) P_l(cos(θ))$$\n\nPara um campo gravitacional uniforme na superfície da esfera, $B_l$ deve ser zero para todos os $l$, e $A_0 = \\frac{GM}{R^2}$.\n\n3. **Posição do mínimo do campo**: O campo gravitacional é mínimo onde a derivada do potencial é máxima (pois o campo é negativo da derivada do potencial). A posição mínima ocorre em $\\theta=0$ (ponto mais próximo ao centro).\n\n4. **Análise das montanhas**: Em regiões com menor densidade de campo gravitacional, a altura das montanhas tende a ser maior.\n\n5. **Cálculo do ângulo em latitude 45°**:\n\nEm $\\theta=45^\\circ$, o vetor de posição faz um ângulo de $45^\\circ$ com o eixo polar, então o campo gravitacional forma um ângulo de $90^\\circ - 45^\\circ = 45^\\circ$ com o vetor de posição.",
+      "resolucao": "Resolução a revisar.",
       "ferramentas": [
         "Astronomia de Posição & Tempo"
       ],
       "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
       "criteriosPontuacao": [],
-      "temRubricaOficial": false
+      "temRubricaOficial": false,
+      "semGabaritoOficial": true
     },
     {
       "id": "IRA-2021-T32021E2-Q40",
@@ -2051,19 +1937,20 @@
           "legenda": "Figura 3 (Página 117)"
         }
       ],
-      "enunciado": "آزمون تئوری رصد\n\n( نقشه۲)\n\nآزمون تئوری رصد\n\nسُوَل۴: چیکار داری می( کنی؟55\n\n)نمره :طراح کسری حاجیان\n\nا) گزاره‌ها را با توجه به ساختار انواع تلسکوپ ها تکمیل کن.\n\n1. در انواع مدل‌های تلسکوپ، تلسکوپ‌های با توجه به هزینه نه چند نیاز به پاساخت و نگهداری از محور برخوردار هستند.\n\n2. تلسکوپ از یک آن دوم نه اول هی محدب و یک نه ی آ ثانو هی مقعر تشکیل شده است که نور را در پشت آن دوم هی جمع‌آوری کند. چنانچه این تلسکوپ حاوی گردش تصحیح باشد، از نوع _______ است.\n\n3. در تلسکوپ راه‌حل ی ـ کر ی نی ی آ نه ی اول ه سطح ی نه ی و آ ثانو هی سطح دارد.\n\n4. در تلسکوپ هرشل تصویر را یآ نه ی اول ه محور تلسکوپ تشکیل می‌شود.\n\nb) در تصاویر نیز نوع ابزار راه‌ی را بنویسی د. همچنین، با نوشتن شماره تلسکوپ مدنظر با توجه به بخش قبل ی کن د.هر کدام از تصاویر با کدام یک از تلسکوپ‌های مذکور گرفته شده است. (اگر چند تلسکوپ کاندید، هستند شماره همه آنها را بنویسی د).",
+      "enunciado": "**Prova Teórica de Observação — Questão 4: O que você está fazendo? (55 pontos)** — Autor: Kasra Hajian\n\n**(a)** Complete as afirmações abaixo de acordo com a estrutura dos diferentes tipos de telescópios:\n\n1. Entre os modelos de telescópios, os telescópios `[________]` gozam de grande popularidade devido ao baixo custo de construção e manutenção.\n2. O telescópio `[________]` é composto por um espelho primário côncavo e um espelho secundário convexo que concentra a luz atrás do espelho primário. Caso esse telescópio possua placa corretora, é do tipo `[________]`.\n3. No telescópio Ritchey-Chrétien, o espelho primário tem superfície `[________]` e o espelho secundário tem superfície `[________]`.\n4. No telescópio Herscheliano, a imagem do espelho primário é formada `[________]` do eixo do telescópio.\n\n**(b)** Nas imagens abaixo (mostrando três padrões de ponto focal/aberração óptica: coma, imagem puntiforme/difração centrada e aberração esférica/desfocagem), escreva o tipo de aberração. Além disso, escrevendo o número do telescópio considerado de acordo com a parte seguinte, determine com qual(is) dos telescópios mencionados cada imagem foi obtida (se houver vários telescópios candidatos, escreva os números de todos eles).\n\nCom base nas especificações dos telescópios de 1 a 3 apresentadas na Tabela 4-1, preencha a Tabela 4-2.\n\n**Tabela 4-1**\n\n| Telescópio | Espelho | Diâmetro | Razão focal |\n| :---: | --- | --- | :---: |\n| 1 | Parabólico | $0{,}5\\text{ m}$ | $56$ |\n| 2 | Esférico | $12\\text{ polegadas}$ | $5$ |\n| 3 | Esférico | $6\\text{ polegadas}$ | $6$ |\n\n**Tabela 4-2**\n\n| Grandeza | Telescópio 1 | Telescópio 2 | Telescópio 3 |\n| --- | :---: | :---: | :---: |\n| Poder de resolução de Rayleigh | | | |\n| Classificação por poder coletor de luz | | | |\n| Ampliação (*) | | | |\n| Campo de visão real (*) | | | |\n\n(*) Calcule os itens com asterisco para uma ocular de $25\\text{ mm}$ e $\\text{FOV} = 52^\\circ$.\n\nSe estivermos observando sob um céu com parâmetro de Fried igual a $10\\text{ cm}$, argumente com qual telescópio da Tabela 4-1 cada um dos objetos abaixo é melhor observado:\n\n1. Uma galáxia com brilho superficial de $14\\text{ mag}/\\text{arcmin}^2$\n2. Uma estrela binária\n3. Manchas solares",
       "dicas": [
         "Os telescópios refratores usam lentes para coletar luz e são mais simples.",
         "Telescópios catadioptricos combinam espelhos e lentes para reduzir aberrações."
       ],
-      "resolucao": "A resolução completa para esta questão deve ser desenvolvida com base nas imagens fornecidas e no contexto da IOAA 2021. Como não há solução explícita no trecho, utilizamos a lógica astronômica para analisar os tipos de telescópios descritos.\n\n**Passo 1: Entender o tipo de telescópio em cada item**\n\n- **Item 1**: O texto descreve que alguns telescópios são mais baratos e requerem menos manutenção. Isso sugere um telescópio refrator, pois é mais simples e econômico.\n\n- **Item 2**: Um telescópio formado por uma lente convergente (convexa) e uma lente divergente (concava) é um telescópio catadioptric. Se ele possui correção de aberração, então é um telescópio catadioptrico com sistema de correção.\n\n- **Item 3**: A descrição indica que há duas superfícies refletoras, o que sugere um telescópio reflector.\n\n- **Item 4**: O foco do telescópio está no eixo principal, característico dos telescópios refratores ou catadioptricos.\n\n**Passo 2: Relacionar as imagens com os tipos de telescópios**\n\nAs imagens fornecidas (Figuras 1-3) devem ser analisadas para identificar quais são os tipos descritos. Por exemplo:\n\n- Figura 1: Telescópio refrator\n\n- Figura 2: Telescópio catadioptrico\n\n- Figura 3: Telescópio reflector\n\n**Passo 3: Concluir a resposta objetiva**\n\nA questão pede que se identifique o tipo de telescópio para cada descrição. Baseando-se nas imagens e na lógica astronômica, os tipos são:\n\n1. Telescópio refrator (menos custoso)\n\n2. Telescópio catadioptrico\n\n3. Telescópio reflector\n\n4. Telescópio refrator ou catadioptrico",
+      "resolucao": "",
       "ferramentas": [
         "Classificação de telescópios por tipo (refratório, catadioptrico, reflector)",
         "Análise das imagens fornecidas para identificar os tipos"
       ],
       "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
       "criteriosPontuacao": [],
-      "temRubricaOficial": false
+      "temRubricaOficial": false,
+      "semGabaritoOficial": true
     },
     {
       "id": "IRA-2021-T32021E2-Q59",
@@ -2219,18 +2106,19 @@
           "legenda": "Figura 4 (Página 127)"
         }
       ],
-      "enunciado": "آزمون تئوری رصد\n\nچ) مزایا و معایب𝐵𝑖𝑛𝑛𝑖𝑛𝑔\n\nرا برای این نوع عکس.برداری بیان کنید\n\nآزمون رصد\n\nمسلح\n\nوزارت آموزش و پرورش\n\nمرکز ملّی پرورش استعدادهای درخشان و دانش پژوهان جوان\n\nمبارزه\n\nی علمی برای جوانان، زنده کردن روح جستّوجو و کشف واقعی\n\nهفدهمین دوره\n\nی تابستانه ی تابستانه ی المپیاد نجوم و اخترفیزیک\n\nایستگاه جرمگیری\n\n:زمان۱3\n\nدقیقه\n\n:نام و نام خانوادگی\n\n**(a)** O sistema de coordenadas equatorial é mais preciso para observações em larga escala, mas requer correções para o movimento aparente dos astros.\n\n**(b)** As imagens obtidas com sistemas de coordenadas esféricas são menos afetadas por distorções na superfície terrestre do que as coordenadas cartesianas.\n\n**(c)** O uso de coordenadas horizontais é ideal para observações em áreas com alta densidade de obstáculos terrestres, como cidades.\n\n**(d)** As coordenadas equatoriais são mais adequadas para estudos de objetos distantes que não se movem significativamente no céu.",
+      "enunciado": "Exame Teórico de Observação — **Questão 6: Observadores perfeccionistas são exigentes com essas coisas (65 pontos)** (Autor: Amirhossein Amiri)\n\nUm observador deseja fotografar uma estrela com seu telescópio utilizando seu detector CCD e quer ser bastante preciso. Para isso, ele capturou todas as imagens de *Bias*, *Dark Current*, *Flat Field* e *Science*, apresentadas nas quatro tabelas (imagens) abaixo:\n\n**Imagem 1**\n\n| | | | | | |\n| --- | --- | --- | --- | --- | --- |\n| 31 | 63 | 40 | 71 | 58 | 49 |\n| 50 | 71 | 92 | 91 | 53 | 58 |\n| 49 | 113 | 205 | 193 | 112 | 52 |\n| 66 | 125 | 227 | 181 | 113 | 81 |\n| 55 | 64 | 116 | 147 | 59 | 50 |\n| 73 | 40 | 72 | 61 | 72 | 66 |\n\n**Imagem 2**\n\n| | | | | | |\n| --- | --- | --- | --- | --- | --- |\n| 191 | 199 | 186 | 186 | 176 | 189 |\n| 193 | 176 | 167 | 160 | 190 | 200 |\n| 182 | 192 | 169 | 179 | 192 | 166 |\n| 192 | 191 | 201 | 161 | 185 | 201 |\n| 205 | 206 | 167 | 208 | 186 | 209 |\n| 190 | 185 | 197 | 205 | 175 | 209 |\n\n**Imagem 3**\n\n| | | | | | |\n| --- | --- | --- | --- | --- | --- |\n| 8 | 9 | 6 | 8 | 5 | 9 |\n| 7 | 10 | 8 | 9 | 8 | 8 |\n| 8 | 7 | 10 | 10 | 9 | 5 |\n| 10 | 7 | 6 | 8 | 9 | 8 |\n| 8 | 8 | 7 | 6 | 7 | 7 |\n| 7 | 9 | 6 | 6 | 8 | 7 |\n\n**Imagem 4**\n\n| | | | | | |\n| --- | --- | --- | --- | --- | --- |\n| 31 | 36 | 30 | 39 | 32 | 39 |\n| 39 | 34 | 34 | 40 | 31 | 37 |\n| 40 | 36 | 36 | 35 | 40 | 35 |\n| 35 | 30 | 30 | 39 | 38 | 39 |\n| 33 | 34 | 33 | 39 | 33 | 31 |\n| 33 | 37 | 35 | 37 | 39 | 36 |\n\n**(a)** Explique com que finalidade e em que condições cada um desses tipos de imagem é obtido e, em seguida, diga a qual desses quatro tipos corresponde cada uma das imagens 1 a 4.\n\n**(b)** Que correção deve ser feita sobre a imagem de *Flat Field* para que ela possa ser utilizada? Realize essa correção.\n\n**(c)** Escreva a relação para obtenção da imagem final (*reduzida*) e, com auxílio dela, construa a imagem final.\n\n**(d)** Para essa imagem, calcule a razão entre a média e a variância.\n\n**(e)** A razão entre a média e a variância é igual à razão sinal-ruído (SNR)? Explique.\n\n**(f)** Utilizando o conceito de *Binning*, divida a imagem final em *bins* de $2 \\times 2$ e calcule novamente a razão entre a média e a variância.\n\n**(g)** Cite as vantagens e desvantagens do *Binning* para esse tipo de fotografia.",
       "dicas": [
         "Revise os conceitos de Astronomia de Posição & Tempo.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
       ],
-      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "resolucao": "Sem gabarito oficial disponível no PDF original.",
       "ferramentas": [
         "Astronomia de Posição & Tempo"
       ],
       "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
       "criteriosPontuacao": [],
-      "temRubricaOficial": false
+      "temRubricaOficial": false,
+      "semGabaritoOficial": true
     },
     {
       "id": "IRA-2021-T32021E2-Q64",
@@ -2476,45 +2364,6 @@
       ],
       "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
       "origemCartaNaTeorica": true
-    },
-    {
-      "id": "IRA-2021-T32021E2-Q69",
-      "disciplina": "Astronomia",
-      "fonte": "IOAA",
-      "ano": 2021,
-      "macroArea": "Astronomia de Posição & Tempo",
-      "moduloId": "m1",
-      "capituloId": "m1-cap03",
-      "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Vinhedo / IOAA",
-      "tipo": "Discursiva",
-      "imagens": [
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q69_fig1.png",
-          "legenda": "Figura 1 (Página 138)"
-        },
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q69_fig2.png",
-          "legenda": "Figura 2 (Página 138)"
-        },
-        {
-          "src": "/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q69_fig3.png",
-          "legenda": "Figura 3 (Página 138)"
-        }
-      ],
-      "enunciado": "آزمون رصد مسلح\n\nوزارت آموزش و پرورش\n\nمرکز ملّی پرورش استعدادهای درخشان و دانش پژوهان جوان\n\nمبارزه\n\nی علمی برای جوانان، زنده کردن روح جستّوجو و کشف واقعی\n\nهفدهمین دوره\n\nی تابستانه ی المپیاد نجوم و اخترفیزیک\n\nایستگاه قطبی و کار با طوقه\n\n:زمان۱5\n\nدقیقه\n\n:نام و نام خانوادگی\n\nاین صفحه عمداً خالی\n\nگذاشته شده است\n\n**(a)** O sistema de coordenadas celestes é um sistema de referência que permite localizar objetos astronômicos no céu. Este sistema utiliza dois ângulos: declinação (δ) e ascensão right (α).\n\n**(b)** A coordenada celeste é uma representação esférica que descreve a posição de um objeto astronômico no céu, utilizando dois ângulos: declinação (δ) e ascensão right (α).\n\n**(c)** O sistema de coordenadas celestes é um sistema que utiliza dois ângulos para descrever a posição de objetos astronômicos no céu: declinação (δ) e ascensão right (α).\n\n**(d)** O sistema de coordenadas celestes é um sistema que utiliza dois ângulos para descrever a posição de objetos astronômicos no céu: declinação (δ) e ascensão right (α).",
-      "dicas": [
-        "O sistema de coordenadas celestes é um dos sistemas mais utilizados para localizar objetos no céu.",
-        "A declinação (δ) mede o ângulo em relação ao equador celeste, enquanto a ascensão right (α) mede o deslocamento ao longo do meridiano celeste."
-      ],
-      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
-      "ferramentas": [
-        "Sistema de coordenadas celestes",
-        "Declinação e Ascensão Right"
-      ],
-      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
-      "criteriosPontuacao": [],
-      "temRubricaOficial": false
     },
     {
       "id": "IRA-2021-T32021E2-Q71",
