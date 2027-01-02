@@ -9,7 +9,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap02",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "1. Interferômetros (10 pontos) Visando captar os sinais da estrela 3PYL-4U, Raul criou um receptor que coletava ondas eletromagnéticas emitidas por 3PYL-4U a partir de dois interferômetros distintos localizados sobre a superfície do equador terrestre. Devido à rotação da Terra e a separação entre as antenas, os sinais recebidos por Raul apresentavam uma diferença de fase, responsável pelo padrão de interferência que ele observava em seu laboratório.\n\nSabendo que todas as observações foram feitas no rádio, $\\lambda = 2$ km, e que o gráfico da intensidade dos sinais resultantes de 3PYL-4U, quando observados por Raul, em função do tempo, é dado por:\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t2ga_q01_fig1.png)\n\ncalcule a separação $L$ entre os dois interferômetros. Considere que a estrela se localiza no equador celeste, que sua posição é fixa e que a distância entre os interferômetros é muito menor que o raio da Terra.\n\nAlém disso, assuma que no instante inicial os interferômetros estavam equidistantes de 3PYL-4U.",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m1",
       "capituloId": "m5-cap02",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. Redshift Cosmológico como Efeito Doppler (10 pontos) Para objetos próximos com velocidade de recessão $Hr \\ll c$, a equação do efeito Doppler em primeira ordem nos dá $\\lambda_o/\\lambda_e = 1 + Hr/c$, onde $\\lambda_e$ é o comprimento de onda emitido pelo objeto, $\\lambda_o$ o comprimento de onda observado, $r$ a distância própria até o objeto e $H = \\dot{a}/a$ o parâmetro de Hubble. Neste problema, definimos o fator de redshift como sendo $R = \\lambda_o/\\lambda_e$. Para encontrar o seu valor para um objeto distante, podemos dividir o caminho da luz em muitos pedaços pequenos de forma que $H\\Delta r \\ll c$, onde $\\Delta r$ é o comprimento próprio de um segmento.\n\n(a) (4 pontos) Utilizando a equação do efeito Doppler em primeira ordem, mostre que para um segmento que é percorrido entre os tempos $t$ e $t + \\Delta t$, o fator de redshift entre seu ponto inicial e seu ponto final é aproximadamente $\\left(1 + \\frac{1}{a}\\frac{da}{dt} \\Delta t\\right)$.\n\n(b) (6 pontos) A partir do resultado anterior, obtenha a fórmula usual do redshift cosmológico: $R = \\lambda_o/\\lambda_e = a_0/a_e$. Onde normalmente definimos $a_0 = 1$.",
       "dicas": [
@@ -58,7 +58,7 @@
       "moduloId": "m7",
       "capituloId": "m5-cap02",
       "subtopico": "Galáxias & Cosmologia",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. Quantas galáxias? (10 pontos)\n\nWesley habita um universo curioso, que apesar de homogêneo e isotrópico, é muito diferente do nosso.\n\nNele, a densidade numérica (quantidade por volume) de galáxias com magnitude absoluta entre M e M ` ∆M, onde |∆M| ăă |M|, pode ser representada por:\n\n$$np(M, \\Delta M) = \\begin{cases}\n\na \\cdot 10^{\\frac{M}{5}} \\cdot \\Delta M | \\text{se } M_i \\leq M \\leq M_f\n\n0 & \\text{caso contrário}\n\n\\end{cases}$$\n\nSabendo que o universo de Wesley é infinito em espaço e em tempo, que não tem curvatura e que nunca se expande nem se contrai, encontre a quantidade de galáxias, $N(m, \\Delta m)$, com magnitude aparente entre $m$ e $m + \\Delta m$.",
       "dicas": [
@@ -83,7 +83,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. Náufrago (30 pontos) Eduardo estava em seu iate particular fazendo uma viagem de 50 dias sozinho\n\nem alto mar no hemisfério sul sem bússola, tentando se guiar apenas pelas estrelas, como modo de\n\ndescansar em suas férias do ITA. Com seu drone, gravou vídeos incríveis da natureza intocada de ilhas\n\nremotas. Em determinado momento, ele cochilou e acordou com o som de sua embarcação se quebrando\n\nna beira de uma praia estranha. Ele imediatamente vê uma cabana abandonada e percebe que está em\n\napuros.\n\n**(a)** Na cabana, Eduardo achou um velho almanaque astronômico em uma língua estranha. Tudo o que conseguiu perceber foi que estava escrita a variação do azimute do Sol naquela ilha ao longo de um ano (∆A = 80,1'). Qual é a latitude de Eduardo?\n\n**(b)** Como Eduardo é um homem excêntrico e que viaja bastante, o seu relógio de pulso marca o Tempo Sideral de Greenwich, que ele acha mais conveniente. Por sorte, quando TSG = 3h13min31s, ele conseguiu observar o nascer de Sirius, estrela esta que ele sabe as coordenadas de cabeça (α = 06h45m09s, δ = -16'42\"1582). Qual é a longitude de Eduardo?\n\n**(c)** Sabendo onde estava, Eduardo sabia que agora poderia, de alguma forma, pedir ajuda. Comendo alguns cocos e conversando com sua bola de vôlei, Eduardo teve uma ideia genial: mandar o seu drone com um pedido de ajuda para um ponto sobre a superfície terrestre onde ele tinha visto a guarda costeira (ϕ = -54'57\"1392, λ = -67'22\"1332). Considerando a direção norte com A = 0', para qual direção, em azimute, ele deve ser mandado?",
       "dicas": [
@@ -108,7 +108,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "6. A Terra é Oca!\n\n(40 pontos) Em um universo paralelo, a Terra é oca, de modo que sua massa superficial é $M = M'$, seu raio é $R = R'$ e sua velocidade angular de rotação é extremamente alta, com $\\omega = 30\\omega'$. Paulinho, residente desse universo que se situava no equador terrestre, decidiu um dia lançar um foguete de sua casa até a moradia de seu amigo Mychel, que também se localizava no equador terrestre. Sabe-se que, contando a partir do meridiano de Greenwich, a longitude de Paulinho é $\\lambda_P$ e a de Mychel $\\lambda_M$, e que o foguete é lançado com velocidade $v_0$ no referencial do centro da Terra.\n\nContudo, em seus cálculos, Paulinho esqueceu de considerar o movimento relativo de Mychel devido à rotação terrestre, que nesse universo, não era desprezível. Assim, seu modelo se tornou extremamente simplificado e falho.\n\nSabendo disso, responda:\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t2ga_q06_fig1.png)\n\n**(a)** (5 pontos) Determine o semi-eixo maior $a$ e a excentricidade $e$ da órbita do foguete lançado por Paulinho assumindo que ele atingiria Mychel e ignorando a rotação da Terra. Deixe sua resposta em função de $M'$, $R'$, $\\lambda_P$ e $\\lambda_M$ e assuma que $a \\gg R'$. Você pode deixar a expressão da excentricidade em função de $a$.\n\n**(b)** (5 pontos) Escreva uma expressão para o tempo $t_0$ que o foguete levaria para atingir Mychel, ignorando a rotação da Terra. Deixe sua resposta em função de $a$, $e$, $M'$, $R'$, $\\lambda_P$ e $\\lambda_M$. Devido a rotação terrestre, passado um intervalo de tempo $t = t_0$, Mychel terá se deslocado angularmente de $\\alpha = \\omega t_0$ em relação ao centro da Terra, de tal modo que ele não será atingindo pelo foguete de Paulinho. Consequentemente, o foguete irá continuar em sua trajetória e passará a se mover ao longo do interior da Terra oca. Devido a isso, a sua órbita será precessionada periodicamente. Felizmente, para Paulinho, também como resultado da precessão do foguete, passado certo intervalo de tempo $t = t_1$, a órbita do foguete irá inevitavelmente se intersectar com a localização geográfica de Mychel e, finalmente, o atingir. No item (c), você não precisa substituir os valores de $a$, $e$ e $t_0$ encontrados anteriormente.\n\n**(c)** (14 pontos) Escreva uma expressão para o ângulo $\\Delta \\phi$ em que a órbita do foguete é precessionada a cada período de translação.\n\n**(d)** (16 pontos) Considerando $v_0 = 8 \\text{ km/s}$, $\\lambda_P = 70^\\circ$ e $\\lambda_M = 160^\\circ$, determine o valor do tempo $t = t_1$, em horas, para que o foguete lançado por Paulinho atinja Mychel.",
       "dicas": [

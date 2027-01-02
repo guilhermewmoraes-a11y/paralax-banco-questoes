@@ -9,7 +9,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -38,7 +38,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. (Gravity Darkening - 10 pontos) Quando consideramos a rotação em estrelas, diversos efeitos aparecem nas suas evoluções. Em particular, durante a fase de queima de H e He, podemos considerar: 1. A mudança do equilíbrio hidrostático interno. 2. O transporte de momento angular e químico por circulação meridional e turbulência horizontal. 3. Os muitos efeitos na superfície da estrela, especialmente aqueles relacionados à taxa de perda de massa. Nessa questão, iremos abordar principalmente os efeitos 3.\n\n(a) (7 pontos) Assim, considerando a estrela um gás de fótons, ache a expressão do fluxo $F_{prq}$ em função da temperatura $T_{prq}$, da opacidade $\\kappa_{prq}$, da densidade $\\rho_{prq}$ e de constantes fundamentais.\n\n(b) (0,5 pontos) Considerando a equação do desequilíbrio térmico\n\n$$F = \\frac{1}{\\rho} \\dot{p}_{r}\\left(1 - \\frac{\\Phi^{2}}{2\\pi G \\rho_{m}}\\right)$$\n\nonde $\\Phi$ é a velocidade angular e $\\rho_m$ a densidade média na superfície considerada, calcule quanto vale $\\beta$ na relação a seguir, na qual $\\theta$ é uma dada colatitude na superfície da estrela:\n\n$$T_{eff}(\\theta) \\approx g \\beta^{eff}(\\theta)$$\n\nOu seja, a temperatura efetiva em uma estrela que rotaciona muda em cada latitude, efeito conhecido como Gravity Darkening.\n\n(c) (0,5 pontos) Agora, considerando $\\omega_0$ a máxima velocidade angular para uma estrela continuar existindo, calcule a razão da perda de massa no equador de duas estrelas semelhantes, mas uma possuindo velocidade de rotação nula e a outra tendo $\\omega = \\frac{\\omega_0}{2}$. Assuma que a massa delas vale $M$, o raio $R$ e desconsidere a perda de massa por ventos radioativos.\n\nPor fim, sabemos que o Fator de Eddington é dado pela razão entre a luminosidade da estrela e a Luminosidade de Eddington, definida como a máxima luminosidade que uma estrela pode ter e ainda permanecer em equilíbrio hidrostático.\n\n(d) (2 pontos) Portanto, calcule o módulo da Luminosidade e o fator de Eddington para uma estrela giratória em uma dada latitude $\\theta$, em função de valores já definidos na questão.",
       "dicas": [
@@ -79,7 +79,7 @@
       "moduloId": "m7",
       "capituloId": "m5-cap02",
       "subtopico": "Galáxias & Cosmologia",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. (Disco galáctico - 10 pontos) Considere que o disco de uma galáxia tenha uma espessura igual a $2H$, que é muito menor que o raio do disco. Sendo $h$ o módulo da altura de um ponto em relação ao plano central do disco galáctico, considere que a distribuição de massa do disco em qualquer instante é tal que a densidade $\\rho(h)$ nesse ponto com $h \\leq H$ é dada por:\n\n$$\\rho(h) = \\rho_0 \\left(1 - \\frac{h}{H}\\right)$$\n\nInicialmente, grandes nuvens de gás hidrogênio estão em uma altura $h_0 = 2,0 \\text{kpc}$. Em certo momento elas se colidem, dissipando energia, e começam a cair em direção ao plano central galáctico unicamente pela influência gravitacional do disco.\n\nConsiderando que a temperatura inicial do gás é desprezível, encontre a temperatura $T(h_0)$ do gás quando ele chegar no plano central galáctico em função de $h_0$, $\\rho_0$, $H$ e da massa $m_p$ das partículas do gás, além de constantes físicas. Após isso, substitua o valor de $h_0$ e encontre o valor numérico de $T$.",
       "dicas": [
@@ -125,7 +125,7 @@
       "moduloId": "m5",
       "capituloId": "m3-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -172,7 +172,7 @@
       "moduloId": "m7",
       "capituloId": "m5-cap02",
       "subtopico": "Galáxias & Cosmologia",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. (Uma Modesta Hipótese - 10 pontos) Suponha que você está hipoteticamente estudando duas galáxias pouco conhecidas e que deseja obter algumas informações a respeito delas.\n\nPrimeiramente, você tenta classificá-las: você observa que uma definitivamente faz parte da categoria \"Sa\" e, alternativamente, conclui que ambas as nomenclaturas \"E4\" e \"E5\" seriam razoáveis para a outra galáxia, dado que o método de classificação de Hubble indica que ela está exatamente entre essas duas categorias. Ao longo do processo, você também percebe que elas possuem o mesmo formato geométrico e que cada uma cobre $2.650\\text{ arcsec}^2$ do céu. Finalmente, suas pesquisas te levam a um site com vários dados sobre os objetos. Você se interessa principalmente por algumas informações a respeito da galáxia elíptica: a velocidade média de suas estrelas e sua distância à Terra, que são iguais a $164,5\\text{ km/s}$ e $32,70\\text{ Mpc}$, respectivamente.\n\nAdemais, lá você encontra um gráfico referente à galáxia espiral:\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q05_fig1.png)\n\nCom base nessas informações, calcule as temperaturas efetivas das galáxias, tomando como verdadeiras as hipóteses de que elas emitem como corpos negros ideais, de que elas têm espessuras desprezíveis em relação a seus raios, de que são formadas exclusivamente por estrelas idênticas ao Sol e de que a galáxia elíptica consiste em um sistema estacionário.",
       "dicas": [
@@ -196,7 +196,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "6. (Viagem ao Núcleo do Sol - 20 pontos) Cauan, um entusiasta do Sol, principalmente da ejeção de massa coronal de 28 de maio de 2021, decide estudar a estrutura interior da estrela, com o objetivo de determinar o raio de seu núcleo. Primeiramente, ele adotou a abordagem descrita abaixo.\n\n(a) (2,5 pontos) Considerando o Sol como uma esfera homogênea e isotrópica formada por gás ideal, determine o perﬁl de temperatura em função da distância ao centro, isto é, $T(r)$. Assuma que a composição do Sol consiste em 70% de Hidrogênio e 30% de Hélio.\n\nDados: Massa atômica do Hidrogênio: $1\\text{ u}$; Massa atômica do Hélio: $4\\text{ u}$.\n\n(b) (2,5 pontos) Após obter o perﬁl de temperatura $T(r)$, Cauan precisa determinar a tempeatura mínima para a qual a fusão de hidrogênio em hélio torna-se possível no interior do Sol, $T_f$. Para tanto, ele adota um modelo clássico no qual dois prótons inicialmente muito distantes entre si se movem em sentidos opostos, com velocidade quadrática média segundo a distribuição de Boltzmann. Para vencer a repulsão eletrostática, os prótons precisam se aproximar até distarem menos de $d = 10^{-15}\\text{ m}$ entre si, para que a força nuclear forte predomine e um deutério se forme. Determine, então, a temperatura mínima $T_f$, em K, para que a fusão torne-se possível.\n\n(c) (1 ponto) A partir do resultado anterior, encontre o raio do núcleo solar, $r_{\\text{nuc}}$, como uma fração do raio do sol. O seu valor possui sentido físico? Caso não, apresente de forma breve alguma(s) razão(ões) para isso.\n\nApós o resultado obtido, Cauan decide entrar em contato com a KAZA, que lhe recomenda contratar o extraterrestre habilidoso Koo Tam para ir até o Sol realizar algumas medições. O extraterrestre, ao retornar de sua viagem de trabalho, entrega para Cauan a tabela a seguir, que apresenta a temperatura do Sol em função da distância ao centro - ou melhor, da distância como uma fração do raio do Sol:\n\n$T\\ (10^6\\text{ K})$  $r/R_\\odot$\n\n15,7    0,00\n\n13,8    0,09\n\n12,8    0,12\n\n11,3    0,14\n\n10,1    0,19\n\n9,0     0,22\n\n8,1     0.24\n\n7,1     0,29\n\n3,9     0,46\n\n1,73   0,69\n\n0,66   0,89",
       "dicas": [

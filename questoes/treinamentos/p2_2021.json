@@ -9,7 +9,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "2. Estrela Polar (10 pontos) Em suas férias, Shell decide viajar para Roma (φ ≈ 41,9° N e λ ≈ 12,5° L). Certo dia, ele decide observar uma estrela perto do polo que possui magnitude 6 quando no zênite de um observador qualquer. Qual a magnitude com a qual ele enxerga a estrela, sabendo que a maior magnitude com a qual ele enxerga a estrela Alkaid (α = 13h 48m, δ = 49° 19′ 12″, L = $594\\,L_\\odot$ e p = 31,4 mas) é 4,81?\n\nObservação: A magnitude aparente de uma estrela depende da posição angular em relação ao observador. Para estrelas próximas do polo celeste (δ ≈ ±90°), a magnitude aparente m pode ser calculada por:\n\n$$m = m_0 + 2,5 log_{10}(cos(\\theta ))$$\n\nOnde: m_0 é a magnitude quando no zênite (θ = 0°), θ é o ângulo entre a estrela e o polo celeste.",
       "alternativas": [
@@ -51,7 +51,7 @@
       "moduloId": "m6",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. Ocultação de Regulus (10 pontos) O astrônomo Carrit presencia, de seu observatório em Marília (SP), um fenômeno raro: durante a oposição de Júpiter em relação ao Sol, o gigante gasoso oculta a estrela Regulus (αLeo). Considerando as órbitas de Júpiter e da Terra coplanares e circulares, determine qual a distância angular entre Júpiter e Regulus medida pelo astrônomo 600 dias após a configuração citada.\n\nDica: considere nula a latitude eclíptica da estrela (αLeo). Use, se necessário, que o raio da órbita de Júpiter é $R_J \\approx 5.2$ UA.",
       "dicas": [
@@ -76,7 +76,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap02",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Laser de Raul (12 pontos) Raul IX é o comandante de um império intergaláctico num superaglomerado muito, muito distante. Como imperador, ele quer controlar os nascimentos de estrelas em certas regiões sob seu reinado. Para esse fim, um time de físicos desenvolveu uma poderosa fonte laser de $10^{35}$ W (quase uma galáxia!) que energiza nuvens de gás a ponto de não colapsarem em estrelas.\n\nO teste inicial será em uma nuvem composta por hidrogênio molecular com densidade numérica $n \\approx 10^4$ partículas por cm³, massa $M \\approx 5 \\times 10^{2} M_d$ e temperatura inicial $T_0 = 10$ K. Tudo estava correndo bem no dia do teste, até que um astrônomo desatento até então percebeu os efeitos da extinção interestelar, e calculou a profundidade óptica da fonte laser até a nuvem: $\\tau = 0,82$.\n\nQual o tempo mínimo $t$ que os cientistas devem aplicar o laser na nuvem para terem sucesso no experimento?\n\nConsidere em primeira aproximação que a nuvem não muda de tamanho, absorve toda a luminosidade incidente e esquenta uniformemente. Use também as seguintes expressões para a massa de Jeans e o calor específico molar a volume constante para moléculas diatômicas:\n\n$M_J = \\left(\\frac{5k_B T}{G \\mu}\\right)^{3/2} \\times \\sqrt{\\frac{3}{4\\pi \\rho}}$\n\nc$_V$ $= \\frac{5}{2} R$",
       "dicas": [
@@ -101,7 +101,7 @@
       "moduloId": "m1",
       "capituloId": "m5-cap02",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Big Crunch (12 pontos) Juvelino, um astronauta entusiasta, vive em um universo composto apenas por matéria e curvatura não nula que obedece à métrica FLRW. Sabe-se que na atual idade do universo de Juvelino, sua constante de Hubble é dada por $H_0 = 55 \\text{ km/s/Mpc}$ e que, para o momento em que seu fator de escala era de $a = 0,5$, sua constante de Hubble era dada por $H = 165 \\text{ km/s/Mpc}$. Demonstre que o universo de Juvelino é fechado e calcule o maior fator de escala $a_{\\max}$ que seu universo atinge antes que comece a contrair.",
       "dicas": [
@@ -125,7 +125,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "6. Estrela de Barnard (20 pontos) Juvelino, em uma bela noite de observação estelar, tem em suas mãos um telescópio refletor f/4.7 com distância focal de 1200 mm. Ele deseja mensurar a magnitude da famosa Estrela de Barnard, na constelação de Ophiuco.\n\n**(a)** (4 pontos) Calcule a escala de placa do telescópio (em arcsec/mm), bem como o diâmetro de sua objetiva (em mm).\n\n**(b)** (6 pontos) Primeiro, Juvelino utiliza um método interessante, mas não muito eficiente, para estimar a magnitude da estrela de Barnard. Ele tampa, aos poucos, a objetiva do telescópio até o momento em que a visualização do objeto se torna impossível. Sabendo que a magnitude limite do olho de Juvelino é de 6 e que ele precisou tampar cerca de 98,65% da área da objetiva para que tal fenômeno ocorresse, calcule a magnitude de Barnard.\n\n**(c)** (10 pontos) Nosso herói astrônomo, muito curioso, agora deseja descobrir a menor magnitude que a estrela de Barnard atingirá vista a partir da Terra em um futuro distante. Ajude Juvelino e encontre essa magnitude. Desconsidere qualquer fonte de extinção. Dados: A distância à estrela de Barnard é 1,827 pc, seu movimento próprio é de µ = 10393 mas/ano e sua velocidade radial é de -110,5 km/s.",
       "dicas": [
@@ -150,7 +150,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "8. F´erias em Andrˆomeda - Parte 2 (55 pontos) Conforme mencionado na quest˜ao 1 da lista\n\n3, Bruno decidiu passar suas f´erias em um planeta desprovido de ´agua e com apenas uma lua\n\nem uma estrela na gal´axia de Andrˆomeda. Contudo, ao sentir muita falta do mar, ele come¸cou a\n\nimaginar como a lua desse planeta inﬂuenciaria as mar´es na superf´ıcie. Por isso, Bruno decidiu\n\ndeterminar uma express˜ao para calcular a for¸ca de mar´e em um ponto da superf´ıcie do planeta\n\nem fun¸c˜ao da anomalia verdadeira da ´orbita el´ıptica (Bruno sabia que uma express˜ao em fun¸c˜ao\n\ndo tempo seria muito complicada, por isso ele escolheu a anomalia verdadeira).\n\nPara simpliﬁcar os c´alculos, considere que no instante t = 0 a lua est´a no periastro, em sua\n\nm´axima declina¸c˜ao ao norte e exatamente acima do meridiano de longitude de Bruno.\n\nAl´em\n\ndisso, considere que a distˆancia entre a lua e o centro do planeta ´e sempre muito maior que o raio\n\ndo planeta.\n\nTodos os itens dessa quest˜ao devem ser resolvidos algebricamente em fun¸c˜ao de constantes f´ısicas\n\ne dos seguintes parˆametros:\n\n• Massa do planeta (MP )\n\n• Massa da lua (ML)\n\n• Massa de Bruno (m)\n\n• Raio do planeta (R)\n\n• Semieixo maior da ´orbita da lua\n\n**(a)** • Excentricidade da ´orbita da lua\n\n**(b)** (15 pontos) Deduza uma expressão para determinar a distância entre a Lua e o centro do planeta (r) em função da anomalia verdadeira. Dica: Uma boa estratégia seria escolher um ponto qualquer na elipse e montar um triângulo com esse ponto e dois outros pontos relevantes para a elipse. Dica: Lembre-se da definição matemática de uma elipse.\n\n**(c)** (15 pontos) Outro parâmetro importante é o ângulo α entre Bruno, o centro do planeta e a Lua, com vértice no centro do planeta. Determine uma expressão para o valor desse ângulo em função da anomalia verdadeira.\n\n**(d)** (20 pontos) Deduza uma expressão para calcular a força de maré sobre Bruno em função da anomalia verdadeira. Para simplificar a expressão final, você pode simplesmente utilizar as variáveis r(θ) e α(θ) sem substituir as expressões dos itens anteriores na sua resposta final. As seguintes aproximações podem ser úteis: Dica: Decomponha os vetores e trabalhe com cada eixo separadamente.\n\n**(e)** • Obliquidade da órbita da Lua em relação ao Equador do planeta (ε) • Latitude de Bruno (φ) • Anomalia verdadeira (θ) Importante: Considere a massa da Lua desprezível em relação à massa do planeta. Importante: A anomalia verdadeira corresponde ao ângulo entre o periastro e o foco com o planeta e a posição da Lua, com vértice no foco.",
       "dicas": [
@@ -175,7 +175,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

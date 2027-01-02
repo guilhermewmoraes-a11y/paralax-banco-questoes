@@ -9,7 +9,7 @@
       "moduloId": "m6",
       "capituloId": "m3-cap02",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "1. Brillo de estrellas. Betelgeuse, también conocida como α Orionis, es la novena estrella más brillante de todo el cielo nocturno vista desde la Tierra, y de unas mil veces el radio del Sol. Calcular para esta estrella:",
       "alternativas": [
@@ -52,7 +52,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. Gravitación.\n\nLa Tercera ley de Kepler se puede escribir de la forma $T^2 = C R^3 / M$, donde $C$ es una constante universal y $M$ es la masa del objeto central. La Luna orbita la Terra con un periodo $T=27.32$ dias a una distancia $R = 384 000$ km.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2012_grup_q02_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2012_grup_q02_fig2.png)\n\n**(a)** Calcular el valor de la constante $C$.\n\n**(b)** La masa de Saturno es 95 veces la masa de la Tierra. Si una de las lunas de Saturno gira alrededor del planeta con un periodo de 234.01 dias, encuentre el radio de su órbita.\n\n**(c)** Si la masa de la Tierra fuera el triple de su valor real, calcule cual seria el periodo de la Luna si se mantiene la distancia real Terra-Luna. (Datos: $M_{\\text{Tierra}} = 6 \\times 10^{24}$ kg)\n\n**(d)** Determine la magnitud absoluta de la Galaxia asumiendo que la magnitud aparente es de 4.36",
       "dicas": [

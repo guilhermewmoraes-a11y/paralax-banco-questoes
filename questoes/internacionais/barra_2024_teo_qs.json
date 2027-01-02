@@ -9,7 +9,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -57,7 +57,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -88,7 +88,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap02",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Um astronauta está a 100 km de distância do buraco negro central de uma galáxia. Seu peso é de $1000\\,\\text{N}$ quando ele se encontra em repouso no buraco negro. Qual deve ser o mínimo valor da massa do buraco negro para que o astronauta não seja atraído pelo buraco negro?\n\n$\\Delta F = \\left| -\\frac{G M m_2}{R^2} + \\frac{G M m_2}{(R+d}^2}\\right| \\leq 1000\\,\\text{N$\n\nOnde $M$ é a massa do buraco negro, $m_2$ é a massa do astronauta e $d$ é a distância entre os dois corpos. A equação acima pode ser simplificada para:\n\n$$\\Delta F = \\frac{G M m_2}{R^2} \\left( -\\frac{1}{(1 + \\frac{d}{R})^2} + 1 \\right) \\approx \\frac{G M m_2 d}{R^3}$$\n\nSubstituindo $R = \\frac{2 G M}{c^2}$, obtemos:\n\n$$\\Delta F = \\frac{G M m_2 d}{8 G^3 M^3 / c^6} = \\frac{c^6 m_2 d}{8 G^2 M^2}$$\n\nPara que o astronauta não seja atraído pelo buraco negro, devemos ter $\\Delta F \\leq 1000\\,\\text{N}$:\n\n$$\\frac{c^6 m_2 d}{8 G^2 M^2} \\leq 1000\\,\\text{N}$$\n\nResolvendo para $M$:\n\n$$M \\geq \\sqrt{\\frac{c^6 m_2 d}{8 G^2 \\times 1000}}$$\n\nSubstituindo os valores numéricos ($m_2 = 100\\,\\text{kg}$ e $d = 2\\,\\text{m}$), obtemos:\n\n$$M \\geq 3.20 \\times 10^2\\,M_{\\odot}$$\n\nOu seja, a massa mínima do buraco negro deve ser de pelo menos $320\\,M_{\\odot}$.",
       "dicas": [
@@ -114,7 +114,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -145,7 +145,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "Um satélite artificial de massa $m$ atinge a superfície da Terra com velocidade inicial $v_0$. Calcule o valor do raio orbital mínimo para que o satélite não colida com a superfície terrestre, considerando:\n\n- A aceleração gravitacional na superfície terrestre: $g = 9.8 \\text{m/s}^2$\n\n- O raio médio da Terra: $R_{\\text{Terra}} = 6371 \\text{km}$\n\n- A massa da Terra: $M_{\\text{Terra}} = 5.97 \\times 10^{24} \\text{kg}$",
       "alternativas": [
@@ -187,7 +187,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -217,7 +217,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -256,7 +256,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -312,7 +312,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -343,7 +343,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "Um satélite em órbita circular de raio $R$ gira com velocidade angular constante $\\Omega$. Seu movimento é descrito por:\n\n$$\\omega = \\frac{rE \\sin \\beta}{r + E \\cos \\beta}$$\n\nOnde $r$ é a distância do satélite ao centro da Terra, $E$ é uma constante de energia e $\\beta$ é um ângulo fixo. Determine o valor de $\\omega$ em função de $R$, $E$ e $\\beta$. (Figura 1)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_barra202_q10_fig1.png)",
       "alternativas": [

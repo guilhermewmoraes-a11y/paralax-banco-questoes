@@ -9,7 +9,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Olga está fotografando auroras boreais com sua câmera que consiste de um sensor fotoelétrico quadrado de lado $2h = 2,0 \\text{ cm}$ e uma lente convexa de distância focal $f_1 = 14,0 \\text{ cm}$. Entretanto, ela gostaria de utilizar uma câmera com comprimento menor que $L_m = 7,0 \\text{ cm}$. Para tal, ela troca a lente original por uma lente convexa de distância focal $f_2 = 3,0 \\text{ cm}$ a uma distância $L_m$ do sensor fotoelétrico. Qual deve ser a distância focal de uma lente côncava que deve ser adicionada ao sistema para que o campo de visão da câmera seja idêntico ao da câmera original? Encontre também a distância entre as lentes côncava e convexa da nova câmera, assim como o campo de visão $\\theta$ sem utilizar aproximações algébricas.",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. (Aglomerado Exótico - 10 pontos) Certo aglomerado aberto jovem possui 19 estrelas formadas da mesma nuvem interestelar. Analisando os espectros de cada uma e seus movimentos próprios em relação ao baricentro do sistema, notou-se que todas, com exceção de duas, são estrelas tipo solar. Uma das estrelas não tipo solar é uma variável pulsante do tipo cefeida, com período 2,12 dias e magnitude aparente, na banda do visual, sendo 8,929. Já a outra é bem exótica, com 300 massas solares. Além disso, observa-se a magnitude bolométrica aparente do conjunto sendo -1,374.\n\nA partir disso, encontre alguns parâmetros do sistema a seguir e desconsidere o brilho da nuvem ao redor do aglomerado, bem como quaisquer extinção atmosférica e interestelar na linha de visada do objeto celeste.",
       "dicas": [
@@ -59,7 +59,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -90,7 +90,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. (Temperatura de cor - 10 pontos) Juvelino, diretamente de seu observatório em Paris, França, monitora a estrela Polaris (αUMi). Ele tem como objetivo descobrir a temperatura de cor $T_c$ do astro. Alguns dos dados de que ele dispõe a respeito de seu alvo são:\n\n• Magnitude aparente na banda V: $V = 1,98$\n\n• Magnitude absoluta na banda V: $M_V = -3,60$\n\n• Magnitude absoluta na banda B: $M_B = -3,19$\n\nCom as informações fornecidas, ajude Juvelino!\n\n**(a)** (3 pontos) Realizando diversas observações, Juvelino determinou que a extinção interestelar na banda V na direção de Polaris é $A_V = 5,8 \\text{ mag/kpc}$. Determine a distância, em pc, de $\\alpha$UMi até a Terra.\n\n**(b)** (3 pontos) Usando a relação empírica $\\frac{A_V}{E_{B-V}} = 3,0$, sendo $A_V$ a extinção interestelar total na banda V e $E_{B-V}$ o excesso de cor $B - V$, determine o índice de cor $B - V$ da estrela observada.\n\n**(c)** (3 pontos) Demonstre a relação $T_c = \\frac{7009}{(B - V)} + 0,47$, na qual a temperatura de cor é dada em Kelvin. Para tanto, use o fato de que estrelas de classe espectral A0 possuem $(B - V) = 0$ e $T_c = 15000 \\text{ K}$. Use também que os comprimentos de onda das bandas B e V são, respectivamente, $\\lambda_B = 440 \\text{ nm}$ e $\\lambda_V = 548 \\text{ nm}$. Justifique quaisquer aproximações feitas.\n\n**(d)** (1 ponto) Determine a temperatura de cor de Polaris.",
       "dicas": [
@@ -114,7 +114,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. (Estudando a Lei de Planck - 10 pontos) Nos estudos sobre radiação eletromagnética, a Distribuição de Planck (ou Lei de Planck) para a radiação de corpo negro é uma das mais importantes relações matemáticas que existem. Ela relaciona a temperatura de um corpo com a energia que este emite na forma de radiação em uma determinada frequência, sendo usada para quantificar sua radiância espectral.\n\nEm termos da temperatura T do corpo (em Kelvin) e da frequência f (em Hz), a distribuição de Planck assume a forma:\n\nB_f $= \\frac{2h f^3}{c^2} \\cdot \\frac{1}{e^{\\frac{hf}{kT}} - 1}$\n\nOnde k é a constante de Boltzmann, h a constante de Planck e B_f mede a densidade de energia por unidade de frequência por unidade de esterradiano.\n\nAlém dessa expressão, é possível descrever a radiância espectral de um corpo utilizando o comprimento de onda no lugar da frequência, resultando em uma forma alternativa da lei de Planck denotada por $B_\\lambda$.\n\na) (1 ponto) Expresse a lei de Planck em termos da temperatura e do comprimento de onda $\\lambda$, explicitando cada passo da mudança de variáveis.\n\nAtravés da análise da lei de Planck, é possível descobrir inúmeras características de um corpo negro. Uma delas é a relação entre o comprimento de onda \\lambda_max do pico de emissão do corpo negro e sua temperatura:\n\n\\lambda_{max} T = b\n\nOnde b é uma constante. Esta relação é conhecida como Lei de Wien.\n\nb) (3 pontos) Demonstre a Lei de Wien, a partir da Lei de Planck, e avalie o valor de b. (Dica: tome a temperatura como sendo uma constante)\n\nOutra quantidade interessante que pode ser obtida a partir da análise da distribuição de Planck é a densidade média de energia contida na radiação, que pode ser utilizada na cosmologia, por exemplo.",
       "dicas": [
@@ -138,7 +138,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

@@ -9,7 +9,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -61,7 +61,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap02",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Estrelas em Extinção - Resolução\n\nLista 3\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l3ga_q02_fig1.png)\n\nA primeira equação necessária é: $m = m_0 + k \\sec z$. A segunda equação trata-se da equação de Pogson aplicada a uma estrela de magnitude 0 e à estrela observada: $m - 0 = -2,5 \\log (F/F_0)$. Igualando-se as expressões obtidas para $m$: $m_0 + k \\sec z = -2,5 \\log (F/F_0)$ ⇔ $2,5 \\log F + m_0 = 2,5 \\log F_0 - k \\sec z$. Quaisquer variações dessa equação são aceitas.\n\nA tabela abaixo contém os valores que deveriam ser utilizados para construção do gráfico, seguindo a ordem da tabela 1. As duas últimas colunas representam os dados a serem plotados:\n\nDistância zenital (°) | $m_0$ | $F$ | $\\sec z$ | $m_0 + 2,5 \\log F$\n45,75 | 0,03 | 5373 | 1,433 | 9,36\n23,86 | 1,25 | 1777 | 1,093 | 9,37\n55,94 | 0,08 | 4885 | 1,786 | 9,30\n49,89 | 0,03 | 4892 | 1,552 | 9,25\n28,04 | 1,25 | 1900 | 1,133 | 9,45\n52,33 | 0,08 | 4653 | 1,636 | 9,25\n68,98 | 0,85 | 1802 | 2,788 | 8,99\n36,43 | 1,25 | 1601 | 1,243 | 9,26\n44,67 | 0,08 | 5598 | 1,406 | 9,45\n60,65 | 0,85 | 2032 | 2,040 | 9,12\n44,57 | 1,25 | 1482 | 1,404 | 9,18\n36,60 | 0,08 | 5369 | 1,246 | 9,40\n52,82 | 0,85 | 2044 | 1,655 | 9,13\n\n**(a)** A primeira equação necessária é: $m = m_0 + k \\sec z$. A segunda equação trata-se da equação de Pogson aplicada a uma estrela de magnitude 0 e à estrela observada: $m - 0 = -2,5 \\log (F/F_0)$. Igualando-se as expressões obtidas para $m$: $m_0 + k \\sec z = -2,5 \\log (F/F_0)$ ⇔ $2,5 \\log F + m_0 = 2,5 \\log F_0 - k \\sec z$. Quaisquer variações dessa equação são aceitas.\n\n**(b)** A tabela abaixo contém os valores que deveriam ser utilizados para construção do gráfico, seguindo a ordem da tabela 1. As duas últimas colunas representam os dados a serem plotados: Distância zenital (°) | $m_0$ | $F$ | $\\sec z$ | $m_0 + 2,5 \\log F$ 45,75 | 0,03 | 5373 | 1,433 | 9,36 23,86 | 1,25 | 1777 | 1,093 | 9,37 55,94 | 0,08 | 4885 | 1,786 | 9,30 49,89 | 0,03 | 4892 | 1,552 | 9,25 28,04 | 1,25 | 1900 | 1,133 | 9,45 52,33 | 0,08 | 4653 | 1,636 | 9,25 68,98 | 0,85 | 1802 | 2,788 | 8,99 36,43 | 1,25 | 1601 | 1,243 | 9,26 44,67 | 0,08 | 5598 | 1,406 | 9,45 60,65 | 0,85 | 2032 | 2,040 | 9,12 44,57 | 1,25 | 1482 | 1,404 | 9,18 36,60 | 0,08 | 5369 | 1,246 | 9,40 52,82 | 0,85 | 2044 | 1,655 | 9,13\n\n**(c)** Para o coeficiente angular $a$, teremos: $a = \\frac{N P_{xy} - P_x P_y}{N P_x^2 - (P_x)^2}$. Sabendo que $N = 13$ (número de medições), realizamos os cálculos e chegamos em $a = -0,2482$. Agora, para o coeficiente linear $b$: $b = \\frac{P_x^2 P_y - P_x P_{xy}}{N P_x^2 - (P_x)^2}$. Realizando os cálculos novamente, chega-se em $b = 9,660$. Agora, calcularemos as incertezas desses coeficientes. Para isso, primeiramente precisamos calcular a incerteza relacionada às medições de $y$, que pode ser estimada pela seguinte equação: $\\sigma_y = \\sqrt{\\frac{1}{N-2} \\sum_{i=1}^{N} (y_i - \\bar{y})^2}$.",
       "dicas": [
@@ -86,7 +86,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "A equação da reta de regressão linear é dada por $\\sigma_y = \\sqrt{\\frac{1}{N-2} \\sum_{i=1}^{N} (y_i - b - a \\cdot x)^2}$, onde $a$ e $b$ são os coeficientes da reta. As incertezas para os coeficientes são calculadas como:\n\n$$\\sigma_a = \\frac{\\sigma_y}{\\sqrt{N}} \\approx 0,05$$\n\n$$\\sigma_b = \\frac{\\sigma_y}{\\sqrt{\\sum x_i^2}} \\approx 0,09$$\n\nPortanto, os coeficientes com incertezas são:\\na = -0,25 ± 0,05\\nb = 9,66 ± 0,09\n\nObs: as incertezas podem ser estimadas pelo método gráfico ou por outro método estatístico que seja condizente.\n\n(d) A partir do item a), obtemos $a = -k$, isto é, $k$ é o coeficiente angular:\\nk = (0,25 ± 0,05) magnitudes\n\n(e) Para calcularmos o valor da magnitude de Júpiter, basta que usemos a função encontrada no item c). Teremos então:\n\n$$2,5 \\cdot \\log F + m_0 = 2,5 \\cdot \\log F_0 - k \\sec z$$\n\n$$2,5 \\cdot \\log F + m_0 = 9,66 - 0,25 \\sec z$$\\nm_0 = 9,66 - 0,25 \\sec z - $2,5 \\cdot \\log F$\n\nDesse modo, podemos substituir os valores de $F$ e $\\sec z$ e encontrar a magnitude de Júpiter para cada observação. Esses resultados podem ser escritos na seguinte tabela:\n\nSérie | m_0\n\n1 | -2,44\n\n2 | -2,31\n\n3 | -2,24\n\n4 | -2,24\n\nPara encontrarmos um valor aproximado para a magnitude de Júpiter na ausência de atmosfera, basta que calculemos a média dos valores. Teremos então:\n\n$$m_0 = \\frac{1}{4} \\sum_{i=1}^{4} m_i$$\n\nRealizando o cálculo acima, encontramos:\\nm_0 ≈ -2,3",
       "dicas": [

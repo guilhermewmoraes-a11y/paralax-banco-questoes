@@ -9,7 +9,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "Entre Paredes (10 pontos)\n\nUm observador está localizado na latitude ϕ ≈ 40° N, no ponto A. Duas paredes perpendiculares entre si (com altura de 5 metros) estão à sua frente. A figura abaixo mostra a vista do observador a partir do zênite. A distância do observador até cada uma das paredes é de 10 metros.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t3ga_q01_fig1.png)\n\nEntre as estrelas que estão sempre visíveis ao observador, qual é a declinação mínima? (a flecha da figura aponta em direção ao norte, ao longo do eixo de simetria das paredes).",
       "alternativas": [
@@ -51,7 +51,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. Telescópio Kleperiano (10 pontos)\n\nA objetiva e a ocular de um telescópio são lentes simétricas duplamente convexas feitas de vidro com um índice de refração $n \\approx 1.5$. O telescópio é ajustado ao infinito quando a separação entre a objetiva e a ocular é $L_0 = 16$ cm. Determine a distância $L$ que separa a objetiva e a ocular do telescópio ajustado ao infinito quando há água no espaço entre a objetiva e a ocular $n_W \\approx 1.3$.",
       "dicas": [
@@ -76,7 +76,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. Trânsito Diferente (10 pontos)\n\nConsidere um planeta que realiza uma órbita elíptica de semi-eixo maior $a = 4 \\, \\text{UA}$ e excentricidade $e = 0.4$ ao redor de uma Super Gigante Vermelha de massa $M_s = 25 \\, M_d$. Observadores na Terra observam diminuições periódicas no fluxo da estrela devido aos trânsitos planetários que duram, em média, $\\Delta t = 167$ dias.\n\nSabe-se que os momentos de alinhamento central dos trânsitos ocorrem sempre no apoastro e que ocasionam uma variação de magnitude $\\Delta m = 0.000001$. Com base nisso:\n\n(a) (8 pontos) Encontre o raio $R_s$ da estrela em termos do raio do Sol.\n\n(b) (2 pontos) Encontre o raio $r_p$ do planeta em termos do raio de Júpiter.",
       "dicas": [
@@ -100,7 +100,7 @@
       "moduloId": "m5",
       "capituloId": "m1-cap03",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. Neutrinos Cósmicos (15 pontos)\n\nNeste problema, vamos calcular a relação entre a temperatura da radiação cósmica de fundo e a temperatura dos neutrinos cósmicos após a aniquilação de elétrons e pósitrons, usando a conservação de entropia.\n\nSabemos que quando a temperatura do universo era aproximadamente 10^10 K (≈ 1 MeV), os neutrinos cósmicos se desacoplaram. Após este evento, na temperatura de 5×10^9 K (≈ 0.5 MeV), os pares elétron-pósitron se aniquilaram e após isso, não interagiram mais com outras partículas.\n\nA aniquilação ocorre conforme a equação:\n\ne^- + e^+ → γ + γ\n\nresultando na produção de dois fótons.\n\nEsta produção de fótons retarda a taxa de resfriamento da radiação cósmica de fundo.\n\nA lei de conservação da entropia no universo é dada por:\n\ndS/dt = 0\n\nonde a é o fator de escala e S é a densidade de entropia, que é dada pela soma das densidades de entropia de cada partícula compondo o universo. Assuma a seguinte expressão para a densidade de entropia de um bóson:\n\ns_b $= \\frac{2\\pi^2}{45} g_b T^3$\n\nonde T_b é a temperatura da partícula e g_b é o grau de liberdade ou número de espécies da partícula. Para um férmion, a expressão é a mesma exceto por um fator multiplicativo adicional de 7/8.\n\nApós a aniquilação dos pares elétron-pósitron, calcule a razão entre a temperatura dos neutrinos cósmicos e a temperatura dos fótons da radiação cósmica de fundo. Sabemos que os elétrons e pósitrons têm dois estados de spin cada um. Você pode considerar que apenas fótons, elétrons e pósitrons contribuem para a entropia do universo de maneira significativa.",
       "dicas": [
@@ -124,7 +124,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap02",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. Parâmetros de Distância (30 pontos)\n\nA distância de luminosidade $d_L$ é definida em termos da relação entre a magnitude absoluta $M$ e a magnitude aparente $m$ de um objeto astronômico: $M = m + 5\\log_{10}(d_L) - 5$, e a distância de ângulo diâmetro $d_A$ é definida em termos do tamanho físico $x$ de um objeto e do tamanho angular $\\theta$ do objeto visto da Terra: $d_A = \\frac{x}{\\theta}$. A distância radial comóvel $d_C$ é semelhante à distância própria, mas leva em consideração a expansão do universo, resultando em uma distância que não muda no tempo; é igual para a distância própria $d_P$ no momento.\n\n**(a)** (10 pontos) Mostre que a distância de luminosidade é dada por $d_L = d_C(1 + z)$ e que a distância de ângulo diâmetro é dada por $d_A = \\frac{d_C}{1 + z}$.\n\n**(b)** (5 pontos) A intensidade luminosa de uma fonte distante depende do redshift da forma: $I \\propto (1 + z)^m$. Determine o valor do expoente $m$.\n\n**(c)** (15 pontos) Em um universo Einstein-de Sitter (plano e composto apenas por matéria não relativística), um objeto de magnitude absoluta $M = 2,80$ é medido como tendo redshift $z = 1$ e abrange 102 kly de diâmetro. Determine seu diâmetro angular $\\theta$ e magnitude aparente $m$ como visto da Terra.",
       "dicas": [
@@ -149,7 +149,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "6. Sinais de Rádio (35 pontos)\n\nConsidere um satélite em órbita heliocêntrica com semi-eixo maior $a = 3 \\, \\text{UA}$, excentricidade $e = 0.3$ e inclinação orbital em relação ao plano da eclíptica $i = 30^\\prime$. Utiliza-se o satélite para pesquisas científicas, de modo que são enviados sinais em frequência de rádio $f_0 = 100 \\, \\text{Hz}$ periodicamente à Terra. Sabendo que no instante inicial $t = 0$ o satélite está em seu periélio e está alinhado com a Terra, estando no nodo ascendente de sua órbita, responda:\n\n**(a)** (10 pontos) Calcule a anomalia verdadeira $\\theta$ do satélite passados 50 dias desde o instante inicial de alinhamento.\n\n**(b)** (10 pontos) Calcule as coordenadas eclípticas do satélite $(\\lambda_S, b_S)$ e da Terra $(\\lambda_\\prime, b_\\prime)$ passados 50 dias desde o instante inicial de alinhamento e suas respectivas variações temporais: $\\dot{\\lambda}_S$, $\\dot{b}_S$ e $\\dot{\\lambda}_\\prime$, $\\dot{b}_\\prime$.\n\n**(c)** (5 pontos) Encontre uma expressão literal para os vetores posição do satélite $\\vec{r}_S$ e da Terra $\\vec{r}_\\prime$ passados 50 dias desde o instante inicial de alinhamento em função dos parâmetros mencionados no enunciado e no item anterior. Obtenha também a expressão para o vetor da distância $\\vec{r}$ entre o satélite e a Terra.\n\n**(d)** (10 pontos) Determine, por fim, a frequência $f$ dos sinais do satélite recebidos pela Terra passados 50 dias desde o alinhamento.",
       "dicas": [
@@ -174,7 +174,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -204,7 +204,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "8. Abóbolua (35 pontos)\n\nA malvada bruxa Paula Henrica lançou um feitiço na noite de Halloween que transformou a Terra em um disco plano de densidade superficial de massa $\\sigma_0$ e raio $R$. Brabinela, que inicialmente estava dormindo, acorda exatamente no centro do disco. Assustada, ela corre desesperadamente para frente e acaba sendo presa, devido a sua ação precipitada, em pequenas oscilações radiais de amplitude $r_0 < R$.\n\nSabendo que a Terra mantém seu movimento de rotação em torno de um eixo perpendicular a sua superfície e passa pelo seu centro, porém com duração sincronizada ao do período de oscilação de Brabinela, responda:\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t3ga_q08_fig1.png)\n\n**(a)** (15 pontos) Mostre que o módulo do campo gravitacional radial atuante em Brabinela, quando a uma distância $r = \\eta R$ do centro do disco, pode ser calculada pela expressão:\n\n$$g = \\frac{2G\\sigma_0}{\\pi} \\int_{0}^{\\pi/2} \\ln\\left( \\frac{1 + \\eta\\cos\\theta}{1 - \\eta\\cos\\theta} \\right) \\cos\\theta\\,d\\theta$$\n\n**(b)** (5 pontos) Mostre que para pequenas oscilações, ou seja $\\eta \\to 0$, o módulo do campo radial atuante em Brabinela se reduz para: $g = \\frac{\\pi G \\sigma_0 r}{R}$ e encontre a equação de movimento e o período de oscilações radiais de Brabinela no referencial girante.\n\n**(c)** (10 pontos) Devido a rotação terrestre, em um referencial externo, Brabinela estará se movimentando tanto radialmente quanto longitudinalmente. Sabendo disso, mostre que a trajetória de Brabinela, em relação a um referencial externo, é uma elipse de curva: $r_p(\\theta) = \\frac{A}{1 + B\\cos\\theta}$ e encontre os valores das constantes $A$ e $B$.\n\n**(d)** (5 pontos) Por fim, no referencial de Brabinela, a Lua movimenta-se rapidamente no céu, de modo que seu movimento resulta na imagem aparente de uma abóbora (elipsoide). Encontre o ângulo sólido total $\\Phi$ ocupado pela apavorante Abóbolua no céu. Considere que a distância da Lua a Terra permaneça inalterada e igual a $d_{TL} > R$, que a Lua se localiza no eixo de rotação da Terra, e que seu raio é $R_L > r_0$.",
       "dicas": [
@@ -230,7 +230,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "9. Separação de Massa (60 pontos)\n\nA separação de massa em aglomerados estelares é um fenômeno que ocorre em aglomerados estelares quando, após muito tempo, as estrelas mais massivas se separam significativamente das mais leves. Isso significa que, em média, as estrelas mais massivas são encontradas mais próximas ao centro do aglomerado, enquanto as mais leves são encontradas em maiores distâncias e algumas até escapam do aglomerado.\n\nPara simplificar o problema, assumimos inicialmente que as estrelas do aglomerado são semelhantes em termos de massa e velocidade, e definimos a massa total do aglomerado $M$, a massa de uma estrela $m$, o raio do aglomerado $R$, a velocidade de uma estrela no aglomerado $v$, e o número de estrelas no aglomerado $N$.\n\n**(a)** (10 pontos) Usando o teorema do virial, obtenha a velocidade quadrática média de uma estrela no aglomerado em função dos parâmetros do aglomera do. Suponha que a densidade estelar no aglomerado seja uniforme.\n\n**(b)** (10 pontos) Derive o raio efetivo de colisão, $r_{\\text{eff}}$, que é a distância em que duas estrelas, em média, colidem. Suponha que a energia potencial de uma estrela a uma distância $r_{\\text{eff}}$ de outra seja igual à energia cinética de cada estrela. Para os cálculos, assuma duas estrelas idênticas de massa média. Deixe sua resposta em termos de $R$ e $N$.\n\n**(c)** (10 pontos) Calcule o tempo de relaxação de uma estrela, $t_{\\text{relax}}$, que é o tempo máximo que uma estrela pode se mover livremente no aglomerado sem colidir com outra estrela. Expresse este tempo apenas em termos de $N$, $R$, e $v$.\n\n**(d)** (20 pontos) Até agora consideramos que todas as estrelas possuem a mesma massa. De agora em diante, a i-ésima estrela possuirá massa $m_i$ e velocidade $v_i$. Considere uma colisão entre uma estrela massiva de massa $m_A$ e uma estrela leve de massa $m_B$, com $m_A \\gg m_B$. Calcule a razão entre os tempos de relaxação da estrela leve e da estrela massiva após a colisão.\n\n**(e)** (10 pontos) Como você explicaria a separação de massa se muito tempo tivesse passado desde a formação do aglomerado ($t \\gg t_{\\text{relax}}$)?",
       "dicas": [
@@ -256,7 +256,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Acreção (60 pontos)\n\nConsidere sistemas binários em que uma das estrelas é uma gigante vermelha e a outra é uma estrela de nêutrons. A estrela de nêutrons atrai matéria da gigante vermelha, formando um disco de acreção.\n\nParte dessa matéria pode passar pelo ponto de Lagrange L1 e formar um jato de acreção ao redor da estrela de nêutrons, como mostrado na figura abaixo.\n\nA gigante vermelha é definida como tendo massa igual ao do Sol e a estrela de nêutrons com massa igual a $1.4\\,M_\\odot$ e raio de 10 km. O disco de acreção resultante tem um raio de rmax medido do centro de massa da estrela de nêutrons. Finalmente, rmin é o raio da superfície da estrela de nêutrons.\n\nA taxa de acreção $\\dot{m}$ é constante e dada por $\\dot{m} = \\frac{\\Delta m}{\\Delta t}$.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t3ga_q10_fig1.png)\n\n**(a)** (5 pontos) Se uma massa $m$ se move com um raio $r$ em uma órbita circular em um disco de acreção de massa, mostre que a energia potencial gravitacional da massa é dada por $E = -\\frac{GMm}{2r}$.\n\n**(b)** (10 pontos) Prove que quando o raio orbital da massa $m$ muda de uma quantidade $\\Delta r \\ll r$, esse raio brilhará com luminosidade $L_{ring} = \\frac{GM \\dot{m}}{2r^2}\\Delta r$.\n\n**(c)** (8 pontos) Suponha que a energia de acreção seja dissipada como radiação térmica com temperatura $T$. Prove que a luminosidade total acima e abaixo do anel fino de espessura $\\Delta r$ no raio $r$ é obtida como $L_{ring} = 4\\pi r \\sigma T^4 \\Delta r$.\n\n**(d)** (6 pontos) Determine a temperatura da superfície na parte mais interna do disco de acreção, quando a taxa de acreção é de $1.2 \\times 10^{13} \\text{ kg/s}$.\n\n**(e)** (5 pontos) Calcule o comprimento da onda eletromagnética irradiada na parte mais interna do disco de acreção.\n\n**(f)** (5 pontos) Derive a relação entre a luminosidade $L$ do jato de acreção em termos da taxa de acreção $\\dot{m}$, da velocidade da luz $c$ e da eficiência de acreção $\\eta$.\n\n**(g)** (7 pontos) A potência luminosa total de todo o disco de acreção de massa pode ser estimada a partir da equação: $L = \\frac{GM \\dot{m}}{2} \\left(\\frac{1}{r_{min}} - \\frac{1}{r_{max}}\\right)$. Sabendo disso, encontre a eficiência de acreção $\\eta_{acc}$ quando a massa é transferida para o raio de uma estrela de nêutrons, neste caso, considerando $r_{max} > r_{min}$.\n\n**(h)** (12 pontos) Determine a eficiência de combustão das reações nucleares (eficiência de queima nuclear) $\\eta_{nuc}$. Compare-a com a eficiência de acreção $\\eta_{acc}$ encontrada anteriormente.\n\n**(i)** (2 pontos) Qual processo é mais eficiente na liberação de energia? Reações de fusão nuclear no Sol ou liberação de energia através do mecanismo de acreção?",
       "dicas": [

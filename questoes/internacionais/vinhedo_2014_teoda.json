@@ -9,7 +9,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "A figura abaixo mostra um corpo A em órbita elíptica ao redor de um buraco negro (B). Um astronauta está passando próximo a este sistema e observa o corpo A girando em torno do buraco negro, mas não vê o buraco negro. O astronauta posiciona-se em um ponto da superfície orbital dentro do orbita (exemplo: ponto C na figura) e começa a analisar o corpo. Em cada instante, ele mede a taxa de variação da área por A em relação ao próprio corpo e percebe que essa taxa não é constante (ou seja, se, após um intervalo de tempo $\\Delta t$, o corpo descreve áreas $A_1$ e $A_2$, então $A_1 \\neq A_2$).\n\n![](/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q01_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q01_fig2.png)",
       "alternativas": [
@@ -51,7 +51,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -86,7 +86,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -121,7 +121,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -155,7 +155,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -190,7 +190,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -225,7 +225,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -285,7 +285,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap02",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -320,7 +320,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -367,7 +367,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -402,7 +402,7 @@
       "moduloId": "m4",
       "capituloId": "m1-cap03",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -453,7 +453,7 @@
       "moduloId": "m6",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -525,7 +525,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "A figura abaixo apresenta dois gráficos relacionados a estrelas de sequência principal.\n\n![Figura 1](/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q14_fig1.png)\n\n![Figura 2](/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q14_fig2.png)\n\n![Figura 3](/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q14_fig3.png)",
       "alternativas": [

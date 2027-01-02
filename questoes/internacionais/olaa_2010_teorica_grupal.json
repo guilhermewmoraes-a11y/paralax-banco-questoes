@@ -9,7 +9,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Pregunta 1\n\nPergunta 1\n\n1.1 ¿Con qué velocidad debe avanzar un viajero y en qué dirección sobre la línea ecuatorial terrestre para tener siempre el Sol sobre su zenit?\n\n- Com que velocidade deve avançar um viajante e em que direção sobre a linha do equador terrestre para ter o sol sempre no seu zênite?\n\n1.2 Compare velocidad obtenida en 1.1 con la del sonido\n\n- Compare com a velocidade do som.\n\n1.3 ¿En qué vehículo debe realizar el viaje?\n\n- Que veículo é mais apropriado para obter essa velocidade?\n\n1.4 Si nos preguntamos por la misma situación pero en la Luna, ¿cuál debe ser ahora su velocidad?\n\nRepetindo a pergunta nas mesmas condições, mas estando a pessoa na Lua, qual deve ser, agora, sua velocidade.",
       "dicas": [
@@ -55,7 +55,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "- Estime a duração máxima de um eclipse total do Sol para um observador situado no equador da Terra.\n\nPergunta 2\n\nPregunta 2\n\nEstime la duración máxima de la fase de totalidad de un eclipse solar observado desde el ecuador terrestre",
       "dicas": [
@@ -80,7 +80,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Um planeta de raio $R$ e densidade $\\rho$ que possui uma cavidade esférica de raio $R/2$ preenchida com um material de densidade $2\\rho$, localizada como mostra a figura.\n\n2.1 Determine qualitativamente o ponto sobre o equador do planeta em dónde a velocidade de escape é mínima. Justifique.\n\n2.2 Se o centro da cavidade esférica coincidir com o centro do planeta, calcule a velocidade de escape.",
       "dicas": [
@@ -126,7 +126,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "As maiores manchas solares são da ordem de 10 vezes o diâmetro da Terra. Suponha que exista uma mancha solar com diâmetro $\\frac{1}{4}$ do diâmetro do Sol.\n\nQual seria a variação de sua magnitude quando a mancha solar (totalmente escura) está sobre o centro do disco solar visível, comparando ao caso em que o Sol não apresenta manchas?",
       "dicas": [
@@ -172,7 +172,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

@@ -9,7 +9,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "1. (5 pontos) Um estranho objeto parecido com uma bola de beisebol est´a rapidamente em queda livre em rota de colisão com a cabe¸ca do nosso cosmonauta favorito: Bismarck.\n\nEle admira desatento a paisagem do planeta sem atmosfera Jamn-19b sem notar o objeto não identificado.\n\nSeu amigo Bruno Pizza, atento, olha para cima e percebe o corpo estranho. Ent˜ao, prontamente, alerta Bismarck da amea¸ca e ambos d˜ao alguns passos e se safam.\n\nConsidere que o diˆametro de uma bola de beisebol ´e 7,4 cm, que no momento descrito a abertura da pupila de Bruno era de 6 mm, que ele enxerga apenas em 550 nm e que sua vis˜ao ´e saud´avel.\n\nQual foi a distˆancia entre os olhos de Bruno e a bola no momento em que ela tornou-se vis´ıvel como um corpo extenso?",
       "dicas": [
@@ -55,7 +55,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. (10 pontos) Considere um sistema binário a 20,0 pc da Terra em que as duas estrelas possuem órbitas circulares com diâmetros angulares aparentes de 1,50\" e 0,500\". Devido ao deslocamento Doppler, para um observador no plano orbital do sistema binário o comprimento de onda central da linha Hα da estrela de menor massa atinge um valor máximo de 656,330 nm. Considere que o comprimento de onda da linha Hα equivale a 656,281 nm quando medido em laboratório. Calcule o período orbital do sistema, em anos.",
       "dicas": [
@@ -80,7 +80,7 @@
       "moduloId": "m7",
       "capituloId": "m5-cap01",
       "subtopico": "Galáxias & Cosmologia",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. (10 pontos) A gal´axia RG - 118, quando vista por n´os da Terra, aparenta ter um formato el´ıptico com semieixo maior de $18\"$ e $b = 0,71$. Essa gal´axia tem brilho superficial de $20,2 \\text{ mag} \\cdot \\text{arcsec}^{-2}$ e magnitude absoluta $M_g = -19$.\n\n(a) (7 pontos) Calcule a distˆancia, em Mpc, at´e a gal´axia.\n\n(b) (3 pontos) A gal´axia na verdade tem formato de disco, mas n´os a vemos com formato el´ıptico devido a uma inclina¸c˜ao dela com rela¸c˜ao `a nossa linha de visada. Calcule o ˆangulo, em graus, entre o vetor normal `a superf´ıcie de RG - 118 e a nossa linha de visada.",
       "dicas": [
@@ -126,7 +126,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap02",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. (10 pontos) O exoplaneta C410 orbita a curiosa estrela 4LC1D75 em uma trajetória elíptica com parâmetro $\\lambda$ = $3 - \\sqrt{2}$, em que $\\lambda$ é a razão entre o periélio e o afélio desta órbita. No momento em que a anomalia verdadeira é $\\theta_0 = 45^\\circ$, a velocidade do exoplaneta é $v_0$. Com base no texto acima, resolva os itens a seguir.\n\n(a) (4 pontos) Qual a velocidade $v_1$ de C410 quando esse passar pelo semi-eixo menor de sua órbita, em função de $v_0$?\n\nA partir de estudos mais cuidadosos, percebeu-se que o vetor posição que liga a estrela ao exoplaneta percorre um ângulo $\\Delta \\theta_0$ em um intervalo de tempo $\\Delta t$ quando C410 está na posição $\\theta_0$. A fim de saber qual ângulo $\\alpha$ o vetor velocidade fazia com o vetor posição nesta configuração, o movimento de C410 foi também estudado no momento em que ele estava passando pelo eixo menor de sua órbita, descrito pela anomalia verdadeira $\\theta_1$.\n\n(b) (6 pontos) Sabendo que o vetor posição de C410 percorreu um ângulo $\\Delta \\theta_1$ na posição $\\theta_1$ em um mesmo intervalo de tempo $\\Delta t$, determine $\\alpha$.\n\nDados: $\\Delta \\theta_0 = 1121,5672$ e $\\Delta \\theta_1 = 019,05262$.",
       "dicas": [
@@ -167,7 +167,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. (15 pontos) Bruno habita um planeta que orbita a estrela Shojiro-42. Ele, sempre muito curioso,\n\ndecidiu plotar o analema de sua estrela, obtendo a seguinte imagem:\n\nBruno, contudo, se esqueceu de adotar uma escala para a abcissa de seu gráfico, responsível por representar a equação do tempo. Assim, ajude-o nessa tarefa e encontre o módulo do maior valor possível da equação do tempo, em minutos, no planeta de Bruno.\n\nConsidere que um dia estelar no planeta de Bruno possui 24h e note que a excentricidade de sua órbita é nula.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q05_fig1.png)",
       "dicas": [
@@ -213,7 +213,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "6. (30 pontos) O método mais comum para localizar o polo celeste Sul é prolongar o eixo maior do Cruzeiro do Sul (Crux) 4,5 vezes a partir de Gacrux (γ Cru).\n\n(a) (15 pontos) Para determinar a precisão desse método, calcule o ângulo entre o polo celeste Sul verdadeiro e o polo celeste determinado pelo Cruzeiro do Sul.\n\n(b) (10 pontos) O número 4,5 é uma aproximação que funciona suficientemente bem para determinar o polo celeste Sul. Contudo, essa não é a melhor aproximação possível. Calcule o valor pelo qual o eixo maior do Cruzeiro do Sul deve ser prolongado para obter a posição mais próxima do polo celeste Sul.\n\n(c) (5 pontos) Qual é o ângulo entre o polo celeste Sul verdadeiro e o polo celeste determinado pelo Cruzeiro do Sul para o valor obtido no item anterior?\n\nDados:\n\n$$Acrux (\\alpha Cru): \\delta = −63°13′, \\alpha = 12h27min48s$$\n\n$$Gacrux (\\gamma Cru): \\delta = −57°14′, \\alpha = 12h32min21s$$",
       "dicas": [
@@ -254,7 +254,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -284,7 +284,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -339,14 +339,14 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "10. (80 pontos) O uso de velas solares tem grande relevância em modelos teóricos de propulsão. Em meados da década de 1990 foi proposto um método que permite que uma nave espacial equipada com velas solares atinja velocidades de cruzeiro capazes de escapar do sistema solar a velocidades muito maiores do que as atingidas por outros métodos de propulsão avançados, como propulsão nuclear.\n\nNesse problema, analisaremos alguns modelos de propulsão com o objetivo final de escapar do sistema solar. Para isso, considere que em todas as situações de lançamento - a partir da Terra - é dia de solstício e que tais lançamentos ocorrem à meia noite.\n\n(a) (5 pontos) Qual a mínima velocidade, em km/s, de que uma nave espacial precisa (em relação à superfície do ponto de lançamento) para que se adquira uma órbita final heliocêntrica,\n\nlançada:\n\ni. do polo Norte?\n\nii. da linha do Equador?\n\nDesconsidere qualquer força exercida pela atmosfera na nave espacial.\n\n(b) (10 pontos) Calcule a velocidade mínima necessária, em km/s, que um satélite deve ter (em relação à superfície do ponto de lançamento) para que escape do campo gravitacional solar, sendo lançado a partir da linha do Equador.\n\n(c) (10 pontos) Uma nave espacial é lançada da Terra a partir do Equador de modo que adquira uma órbita heliocêntrica aproximadamente circular de raio R = 1 UA. A partir do momento em que passa por sua posição de periélio, o satélite gera um impulso responsável por aumentar sua velocidade em 10%, realizando isso a cada revolução. Após quantas dessas propulsões no periélio o satélite escapará do campo gravitacional solar e adquirirá uma órbita aberta?\n\n(d) (10 pontos) Calcule a razão q (0 < q < 1) entre a eficiência dos dois métodos acima (do item b e do item c). Considere que a eficiência é definida como sendo o somatório dos impulsos ∆v (variação de velocidade a cada propulsão) utilizados desde o lançamento da Terra até que se atinja o objetivo final - escapar do campo gravitacional solar.\n\nAgora, analisaremos um modelo de propulsão fazendo uso de uma vela solar. Considere que uma nave espacial foi lançada em uma órbita solar quase circular com um raio de 1 UA. Uma vela solar perfeitamente refletora foi implantada nela, de modo que ficasse constantemente voltada para o Sol, reduzindo a força central inicialmente exercida na nave espacial em 2%.\n\n(e) (10 pontos) Considerando o exposto acima e sabendo que a massa da superfície refletora corresponde a 5% da massa total do sistema que compõe a nave, calcule a densidade superficial (em g/m²) da vela.\n\nNo curso de seu movimento, esta vela se fechou instantaneamente assim que o aparelho atingiu o afélio de sua órbita, sendo reaberta no periélio, repetindo esse ciclo a cada revolução.\n\n(f) (30 pontos) Quantas revoluções completas ao redor do Sol - a partir do momento em que a vela foi fechada pela primeira vez - essa nave espacial fará antes que sua excentricidade fique maior ou igual a 1 e essa saia do sistema solar em uma órbita aberta? A interação do aparelho com todos os corpos, exceto o Sol e seus fótons, deve ser desprezada. Não é necessário considerar o efeito de Poynting-Robertson - isto é, desconsidere o torque exercido pela força da radiação.\n\n(g) (5 pontos) Calcule a distância da nave espacial até o centro do Sol (em UA) no momento da última vez em que a vela é reaberta.",
       "dicas": [
         "Revise os conceitos de Sistema Solar.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
       ],
-      "resolucao": "Solução:\n\n(a) Para que a nave espacial orbite o Sol ela deve ser capaz de escapar da atração gravitacional da Terra, possuindo velocidade mínima relativa à Terra igual à velocidade de escape para um corpo na superfície terrestre.\n\nVesc $= \\sqrt{\\frac{2GM_\\text{Terra}}{R_\\text{Terra}}}$ ≈ 11,2 km/s\n\nAssim, a velocidade para o primeiro caso é 11,2 km/s.\n\nPara o caso do Equador é necessário considerar a rotação da Terra, que fornecerá um incremento de velocidade à nave espacial. Como a Terra está em uma situação de solstício, à meia noite sua velocidade de rotação no Equador será paralela à sua velocidade de translação, conforme mostrado no esquema abaixo:\n\nA velocidade será então, nesta situação, a velocidade do primeiro caso menos a velocidade de rotação da Terra (V_R)\n\nV_R $= \\frac{2\\pi}{T_\\text{Terra}} R_\\text{Terra}$ ≈ 0,47 km/s\n\nOnde T_Terra é o período de rotação da Terra.\n\nAssim, a velocidade mínima deste caso é igual a 10,7 km/s\n\n(b) A velocidade de escape para uma órbita heliocêntrica de raio 1 UA é simplesmente:\n\nV_esc $= \\sqrt{\\frac{2GM_\\text{Sol}}{R}} = \\sqrt{2} V$_{$\\text{Terra}$} ≈ 42,1 km/s\n\nPrimeiramente, a nave precisa escapar do campo gravitacional terrestre, de modo que:\n\nV_f^2 = V_i^2 $- \\frac{GM_\\text{Terra}}{R_\\text{Terra}}$\n\nEm relação ao Sol, a velocidade do satélite deve ser $\\sqrt{2} V$_{$\\text{Terra}$}. Assim, em relação à Terra, teremos que V_f = $(\\sqrt{2}-1$) V_{$\\text{Terra}$}. Substituindo na equação acima, encontramos que V_1 = 16,7 km/s. Ainda, como o objeto é lançado no equador, precisamos entrar no referencial do ponto de lançamento, de modo que:\n\nV_lançamento = V_1 - V_R ≈ 16,2 km/s\n\n(c) A velocidade da órbita inicial é v_0 $= \\sqrt{\\frac{GM_{\\text{Sol}}}{R}}$. Note que mesmo após os impulsos, o periélio se manterá constante em R = 1 UA.\n\nA velocidade v_N após N impulsos é dada por:\n\n$$v_N = (1,1)^N v_0$$\n\nQuando isso chegar na velocidade de escape do sistema Solar, v_e $= \\sqrt{\\frac{2GM_{\\text{Sol}}}{R}}$, o satélite ficará com uma órbita aberta. Assim, nessa situação:\n\n(1,1)^N v_0 $= \\sqrt{\\frac{2GM_{\\text{Sol}}}{R}}$\n\nCom isso, obtemos N ≈ 3,63. Como N é inteiro, o resultado final é N = 4.\n\n(d) Para a segunda situação, usaremos quatro impulsos, como calculado no item anterior. Cada variação de velocidade será dada por:\\$n\\Delta v_N = (1,1)$^N - (1,1)^{N-1} $\\times v_0$$onde N ∈ {1, 2, 3, 4}. Precisamos também somar a velocidade de escape inicial da Terra, do item a, 10,7 km/s. Somando todas as variações de velocidade, vários termos serão cancelados, de forma que a variação total fica$$\\Delta v_2 = 10,7$$km/s + (1,1^4 - 1) v_0 ≈ 24,5 km/s. A variação para o primeiro método, como calculado no item b, é$$\\Delta v_1 = 16,2$$km/s. Com esses dois valores, q$$= \\frac{\\Delta v_1}{\\Delta v_2}$$≈ 0,661 (e) Para uma placa totalmente refletora e que fica constantemente voltada para o Sol, teremos uma pressão de radiação dada por: P_{rad}$$= \\frac{2F_d}{c}$$Assim, podemos escrever a seguinte equação para a força: F_{rad}$$= \\frac{2L_d}{4\\pi r^2 c} \\times A = 0,02 \\times \\frac{GM_{tot}}{r^2} = \\frac{GM_{sol} m_{vela}}{50 r^2}$$Temos que m_{vela} = 5%$$\\times m_{tot} = \\frac{m_{tot}}{20}$$. Assim:$$\\frac{L_d}{4\\pi r^2 c} \\times A = \\frac{GM_{sol} m_{vela}}{5 r^2}$$$$\\sigma = \\frac{m_{vela}}{A} = \\frac{5 L_d}{4 \\pi G M_{sol} c}$$Substituindo os valores acima, encontramos:\\$$n\\sigma$$≈ 3,8 g/m²$$\n\n![Figura 1 (Página 35)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q10_fig1.png)",
+      "resolucao": "Solução:\n\n(a) Para que a nave espacial orbite o Sol ela deve ser capaz de escapar da atração gravitacional da Terra, possuindo velocidade mínima relativa à Terra igual à velocidade de escape para um corpo na superfície terrestre.\n\nVesc $= \\sqrt{\\frac{2GM_\\text{Terra}}{R_\\text{Terra}}}$ ≈ 11,2 km/s\n\nAssim, a velocidade para o primeiro caso é 11,2 km/s.\n\nPara o caso do Equador é necessário considerar a rotação da Terra, que fornecerá um incremento de velocidade à nave espacial. Como a Terra está em uma situação de solstício, à meia noite sua velocidade de rotação no Equador será paralela à sua velocidade de translação, conforme mostrado no esquema abaixo:\n\nA velocidade será então, nesta situação, a velocidade do primeiro caso menos a velocidade de rotação da Terra (V_R)\n\nV_R $= \\frac{2\\pi}{T_\\text{Terra}} R_\\text{Terra}$ ≈ 0,47 km/s\n\nOnde T_Terra é o período de rotação da Terra.\n\nAssim, a velocidade mínima deste caso é igual a 10,7 km/s\n\n(b) A velocidade de escape para uma órbita heliocêntrica de raio 1 UA é simplesmente:\n\nV_esc $= \\sqrt{\\frac{2GM_\\text{Sol}}{R}} = \\sqrt{2} V$_{$\\text{Terra}$} ≈ 42,1 km/s\n\nPrimeiramente, a nave precisa escapar do campo gravitacional terrestre, de modo que:\n\nV_f^2 = V_i^2 $- \\frac{GM_\\text{Terra}}{R_\\text{Terra}}$\n\nEm relação ao Sol, a velocidade do satélite deve ser $\\sqrt{2} V$_{$\\text{Terra}$}. Assim, em relação à Terra, teremos que V_f = $(\\sqrt{2}-1$) V_{$\\text{Terra}$}. Substituindo na equação acima, encontramos que V_1 = 16,7 km/s. Ainda, como o objeto é lançado no equador, precisamos entrar no referencial do ponto de lançamento, de modo que:\n\nV_lançamento = V_1 - V_R ≈ 16,2 km/s\n\n(c) A velocidade da órbita inicial é v_0 $= \\sqrt{\\frac{GM_{\\text{Sol}}}{R}}$. Note que mesmo após os impulsos, o periélio se manterá constante em R = 1 UA.\n\nA velocidade v_N após N impulsos é dada por:\n\n$$v_N = (1,1)^N v_0$$\n\nQuando isso chegar na velocidade de escape do sistema Solar, v_e $= \\sqrt{\\frac{2GM_{\\text{Sol}}}{R}}$, o satélite ficará com uma órbita aberta. Assim, nessa situação:\n\n(1,1)^N v_0 $= \\sqrt{\\frac{2GM_{\\text{Sol}}}{R}}$\n\nCom isso, obtemos N ≈ 3,63. Como N é inteiro, o resultado final é N = 4.\n\n(d) Para a segunda situação, usaremos quatro impulsos, como calculado no item anterior. Cada variação de velocidade será dada por:\\$n\\Delta v_N = (1,1)$^N - (1,1)^{N-1} $\\times v_0$$onde N ∈ {1, 2, 3, 4}. Precisamos também somar a velocidade de escape inicial da Terra, do item a, 10,7 km/s. Somando todas as variações de velocidade, vários termos serão cancelados, de forma que a variação total fica$$\\Delta v_2 = 10,7$$km/s + (1,1^4 - 1) v_0 ≈ 24,5 km/s. A variação para o primeiro método, como calculado no item b, é$$\\Delta v_1 = 16,2$$km/s. Com esses dois valores, q$$= \\frac{\\Delta v_1}{\\Delta v_2}$$≈ 0,661 (e) Para uma placa totalmente refletora e que fica constantemente voltada para o Sol, teremos uma pressão de radiação dada por: P_{rad}$$= \\frac{2F_d}{c}$$Assim, podemos escrever a seguinte equação para a força: F_{rad}$$= \\frac{2L_d}{4\\pi r^2 c} \\times A = 0,02 \\times \\frac{GM_{tot}}{r^2} = \\frac{GM_{sol} m_{vela}}{50 r^2}$$Temos que m_{vela} = 5%$$\\times m_{tot} = \\frac{m_{tot}}{20}$$. Assim:$$\\frac{L_d}{4\\pi r^2 c} \\times A = \\frac{GM_{sol} m_{vela}}{5 r^2}$$\\sigma = \\frac{m_{vela}}{A} = \\frac{5 L_d}{4 \\pi G M_{sol} c}$$Substituindo os valores acima, encontramos:\\$$n\\sigma$$≈ 3,8 g/m²$$\n\n![Figura 1 (Página 35)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q10_fig1.png)",
       "ferramentas": [
         "Sistema Solar"
       ],

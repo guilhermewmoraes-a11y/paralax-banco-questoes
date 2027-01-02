@@ -9,7 +9,7 @@
       "moduloId": "m6",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -60,7 +60,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -99,7 +99,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "6\n\n- (80)\n\nنمره در این سؤال به بررسی یک مدل ساده خطی از ناپایداری گرانشی می پردازیم. می دانیم جهان اولیه کامالً همگن نیست و ناهمگنی های اولیه کوچکی در توزیع ماده اولیه وجود دارد. این اختالالت اولیه بذر ساختارهایی است که امروز در عالم مشاهده می شود. می توانیم یک ناحیه فراچگال (یعنی دارای چگالی موضعی بیش از چگالی متوسط کیهان) را به صورت یک جهان فریدمان همگن دارای انحنای مثبت تقریب بزنیم. در این سؤال تالش می کنیم زمان رمبش افت و خیز های اولیه ی ساختارهای بزرگ مقیاس، همانند هاله های ماده تاریک میزبان کهکشان ها و یا خوشه های کهکشانی، را تخمین بزنیم\n\nرابطه بین $a$ و $t$ در جهان فریدمانی بسته $K=+1$ و ماده غالب به صورت زیر به دست می آید:\n\n$$a(\\eta) = \\frac{1}{2} C (1 - cos \\eta), \\quad t(\\eta) = \\frac{1}{2} C (\\eta - sin \\eta)$$\n\nde onde $\\eta$ : زمان همدیس با تعریف زیر است:\n\n$$\\eta= \\int_{0}^{t} \\frac{dt'}{a}$$\n\ndonde en $t= 0$ داریم $\\eta= 0$ و $\\frac{da}{d\\eta}= 0$.\n\nدر دو رابطه بالا $C$ برابر است با $\\frac{8 \\pi G \\rho_0 a_0^{3/2}}{3}$.",
       "dicas": [

@@ -9,7 +9,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "1. (Evolução de sistemas binários com transferência de massa - 10 pontos)\n\nSistemas binários estelares possuem evoluções um pouco diferenciadas das de estrelas solitárias, devido as interações entre cada componente do sistema. Quando uma das estrelas do sistema binário inicia sua expansão natural ao sair da sequência principal, existe a chance de ela começar a despejar massa em sua companheira, pois sua superfície ultrapassa sua região de influência gravitacional. A esta região damos o nome de lóbulo Roche, e podemos aproximá-lo com uma esfera.\n\nEm sistemas binários de órbitas aproximadamente circulares, com apenas uma estrela preenchendo seu lóbulo de Roche $R_{\\text{L}}$, a taxa de transferência de massa (em kg/s) entre as componentes do sistema é dada por:\n\n$$9M_d = -A \\frac{dM_d}{P} \\left( \\frac{\\Delta R}{R_L} \\right)^3$$\n\nOnde $M_d$ é a massa da estrela doadora, $P$ o período do sistema,\n\n$\\frac{\\Delta R}{R_L} = \\frac{R_d - R_L}{R_L}$ o excesso fracionário de raio da estrela que está doando massa ($R_d$ é seu raio) e $A$ uma constante de ordem 10. Sabendo disso, responda as seguintes questões:\n\na) (6 pontos) Considere um sistema binário de semi-eixo maior $a$ e período orbital $P$ em que a transferência de massa é conservativa, ou seja, toda massa desprendida da estrela doadora é depositada na estrela receptora e que a órbita do sistema é perfeitamente circular. Considere que o binário é composto por uma estrela doadora de massa $M_d$ e raio $R_d$ e uma estrela receptora de massa $M_r$. Descreva a evolução orbital do sistema encontrando:\n\n• $\\frac{d a}{dt}$ em função do excesso fracionário da estrela doadora $\\frac{\\Delta R}{R_L} = \\frac{R_d - R_L}{R_L}$, do semi-eixo maior $a$, da razão $q = \\frac{M_d}{M_r}$, do período $P$ e da constante $A$;\n\n• $\\frac{d P}{dt}$ em função do excesso fracionário da estrela doadora, da razão $q = \\frac{M_d}{M_r}$ e da constante $A$.\n\nIsto é, encontre como o semi-eixo maior $a$ e o período $P$ do sistema variam no tempo. Considere que o momento angular de rotação de cada estrela é desprezível quando comparado com o momento angular total do sistema.",
       "dicas": [
@@ -33,7 +33,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -63,7 +63,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. (Supernova - 10 pontos) Duas estrelas de massas $M_1$ e $M_2$, que podem ser consideradas pontuais, realizam órbitas circulares ao redor do baricentro do sistema com um período $T_0$. A estrela $M_1$ subitamente explode e perde uma massa $\\Delta M$. Podemos assumir que a explosão ocorre instantaneamente e é isotrópica em relação à estrela $M_1$, de forma que a velocidade instantânea da estrela de massa $M_1' = M_1 - \\Delta M$ é igual à velocidade da estrela de massa $M_1$ imediatamente antes da explosão, e que a massa ejetada pela explosão não possui nenhum efeito na estrela de massa $M_2$. Desprezando efeitos relativísticos:\n\n(a) (1 ponto) Encontre a distância $r_0$ entre $M_1$ e $M_2$ antes da explosão, em termos de $M_1$, $M_2$ e $T_0$.\n\n(b) (2 pontos) Encontre a velocidade do centro de massa das estrelas $M_1'$ e $M_2$ após a explosão, em termos de $M_1$, $M_2$, $\\Delta M$ e $r_0$. Você não precisa substituir a expressão para $r_0$ encontrada anteriormente em sua resposta.\n\n(c) (7 pontos) Se $M_1'$ e $M_2$ ainda se orbitam após a explosão, encontre o período $T_1$ da órbita, em termos de $M_1$, $M_2$, $\\Delta M$ e $T_0$. Determine a perda de massa mínima $\\Delta M_{\\min}$ - em termos de $M_1$ e $M_2$ - para que o sistema seja gravitacionalmente desligado após a perda de massa.\n\n(Dica: você pode querer utilizar o resultado do item B1 da questão passada)",
       "dicas": [
@@ -88,7 +88,7 @@
       "moduloId": "m7",
       "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. (Contando Binários - 10 pontos)\n\nSuponha que, em nossa galáxia, exista uma classe especial de sistemas binários cujas componentes são idênticas ao Sol e estão separadas de $d = 1\\text{ UA}$ entre si. A concentração de tais sistemas é assumida constante no bojo/corpo galáctico e igual a $n = 0,001\\text{ pc}^{-3}$.\n\nExistem observatórios em ambos os hemisférios da Terra que possuem:\n\n- Um fotômetro que consegue identificar estrelas de até $15\\text{ mag}$ e possui uma acurácia de $0,001\\text{ mag}$;\n- Um espectrógrafo de resolução espectral $\\frac{\\Delta \\lambda}{\\lambda_0} = 10^{-5}$ e magnitude limite de $12\\text{ mag}$;\n- Um astrógrafo com uma resolução angular de $0,1''$ e magnitude limite de $20\\text{ mag}$.\n\nCom base nos dados acima, calcule a quantidade de sistemas binários dessa classe que serão identificados como visuais, eclipsantes e espectroscópicos, respectivamente. Explique quaisquer aproximações realizadas. Desconsidere quaisquer fontes de extinção.",
       "dicas": [
@@ -112,7 +112,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap02",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

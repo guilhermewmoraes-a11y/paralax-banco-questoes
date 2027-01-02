@@ -9,7 +9,7 @@
       "moduloId": "m6",
       "capituloId": "m3-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Relatividade um pouco mais geral... (10 pontos)\n\nGurjinho, após se formar em Engenharia Aeroespacial, decidiu criar um foguete para sair do sistema solar. Seu objetivo era chegar à estrela M1ch3l-W1LL14Ms, que distava $D$ da Terra. Sabe-se que Gurjinho move-se em linha reta e com aceleração constante $a$, medida em seu referencial. Com base nisso, determine o tempo $T$ que Gurjinho levará para alcançar M1ch3l-W1LL14Ms, conforme medido por um relógio dentro de seu foguete. Assuma que Gurjinho se move em velocidades relativísticas.",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m1",
       "capituloId": "m5-cap02",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. Medindo o Universo em Expansão (10 pontos)\n\n**(a)** Constante de Hubble? Suponha um universo homogêneo e isotrópico. A partir da parametrização da expansão com um fator de escala $a(t)$. Derive a lei de Hubble $H(t) = \\frac{\\dot{a}}{a}$. Definimos $H(t)$ como $\\frac{\\dot{a}}{a}$.\n\n**(b)** Módulo da distância cosmológico: Na fórmula acima, $d_L$ corresponde à distância de luminosidade. Demonstre a relação entre o módulo da distância ($\\mu = m - M$, onde $m$ e $M$ são magnitude aparente e absoluta, respectivamente) e a distância de luminosidade $d_L$ em Mpc.\n\n**(c)** Medindo $H_0$: Usando os dados da Tabela 1, determine $H_0$ e a incerteza na sua medida.\n\n**(d)** Medidas distintas? A medida que você encontrou no item anterior pode ser comparada com a medida que obtemos de medições da radiação cósmica de fundo, que prevêm uma constante de Hubble nos dias atuais em torno de $67.4 \\pm 0.5$ km s$^{-1}$ Mpc$^{-1}$. Compare o resultado obtido no item anterior com o resultado dado neste item. Liste pelo menos 3 motivos que justificariam a diferença observada.",
       "dicas": [

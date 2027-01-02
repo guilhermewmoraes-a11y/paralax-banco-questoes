@@ -9,7 +9,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Questão 1: Cálculo do coeficiente de tempo de fusão de dois núcleos\n\nde hidrogênio e formação de um núcleo de deutério (40 pontos)\n\nAnos para um próton no núcleo) produção de deutério, que é o processo mais lento na cadeia próton-próton (p-p Chain) no Sol, levando aproximadamente $10^{10}\\text{ anos}$ para colidir com outro próton e formar um deutério. Por isso, o ciclo CNO é mais rápido que o processo p-p.\n\nO próprio processo de produção de deutério se liberta (Proton-Proton $\\to$ Deutério-Neutrino).\n\nA fração de massa de hidrogênio no centro do Sol dentro de um núcleo de raio $X_c$ é de 24% da massa, com aproximadamente 32% do raio $R_e$ no centro e 7% no raio do núcleo. Para simplificar, considere o valor médio de $X_c$ no núcleo solar como $0.5$.\n\n**(a)** Calcule a densidade média do núcleo solar em unidades padrão do SI.\n\n**(b)** O tempo de colisão inelástica de um próton com outro próton (colisão que leva a uma reação nuclear) é considerado como $\\alpha \\times 10^{10}\\text{ anos}$, onde $\\alpha$ é uma constante. Calcule a probabilidade de tunelamento do próton e a formação de um núcleo de deutério em cada colisão em termos de $\\alpha$. Calcule também o coeficiente $\\alpha$ de luminosidade nuclear do Sol em termos de luminosidade solar.\n\n**(c)** 1·1 pontos: O número de átomos de hidrogênio que podem sofrer reações nucleares no centro do Sol é igual ao número de átomos de hidrogênio no núcleo solar.\n\n$$N_H = \\frac{X M_C}{m_H} = 2 \\times 10^{56}$$\n\nA luminosidade do Sol, em média, é igual à energia total armazenada nos átomos de hidrogênio dividida pelo tempo médio para ocorrer uma reação nuclear. Assim, a luminosidade do Sol é:\n\n$$L = N_H \\times \\left(\\frac{\\Delta E_{\\text{nucleo}}}{t_{\\text{noelstico}}}\\right) = 6.6\\,\\alpha \\times 10^{26}\\text{ W}$$\n\nPara calcular $\\alpha$, basta igualar esta luminosidade à luminosidade do Sol.\n\n$$L = 3.85 \\times 10^{26}\\text{ W} = 6.6\\,\\alpha \\times 10^{26}\\text{ W}$$\n\n$$\\alpha = 1.7$$",
       "dicas": [
@@ -33,7 +33,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap02",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Questão 2: Corpo em força central com velocidade radial específica\n\nSuponha que um corpo se move em uma força central de tal forma que sua velocidade radial sempre segue a relação:\n\n$\\dot{r} = A \\sin(\\theta)$\\qquad (A $e \\theta$ são constantes)\n\nOnde $A$ e $q$ são constantes e $q$ está entre 0 e 1.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_iravinnh_b02_q02_fig1.png)\n\n**(a)** Encontre uma relação para $r(\\theta)$.\n\n**(b)** Expresse a força total sobre esta partícula apenas em termos de $r$.\n\n**(c)** Calcule a energia total desta partícula.\n\n**(d)** Esta partícula pode ter uma órbita estável? Se não puder, prove. Se puder, encontre uma condição para a estabilidade da órbita. Resposta:",
       "dicas": [
@@ -58,7 +58,7 @@
       "moduloId": "m1",
       "capituloId": "m5-cap02",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Questão 4: Modelo cosmológico de estado estacionário (20 pontos)\n\nO modelo cosmológico de estado estacionário foi proposto por alguns cosmólogos como alternativa ao modelo do Big Bang para descrever a expansão do universo. Neste modelo, assume-se que na relação entre a velocidade de recessão das galáxias e sua distância até o observador, a constante de Hubble $H_0$ é um valor constante e independente do tempo. Além disso, não há um momento de início do universo ou Big Bang. Neste modelo, a matéria é produzida continuamente no universo de forma que a densidade total do cosmos permanece constante.\n\na) Dado que a densidade atual do universo é:\n\n$\\rho_0 \\sim 3 \\times 10^{-27} kg/m^3$\n\ne a constante de Hubble é:\n\n$H_0 = 70 km/s.Mpc$\n\nEncontre a taxa de produção de matéria no universo.\n\nb) Em um volume com raio igual ao da Via Láctea (diâmetro de 30 kpc), quantos quilogramas de massa devem ser produzidos por ano para manter o modelo de estado estacionário?",
       "dicas": [
@@ -83,7 +83,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Questão 2: Órbita de um planeta extrassolar desconhecido (50 pontos)\n\nAstrônomos recentemente notaram um sistema planetário distante, onde um planeta orbita uma estrela central. Eles começaram a registrar dados e conseguiram medir a velocidade radial e a posição orbital do planeta em muitas posições.\n\nO problema é que os astrônomos não conhecem a direção do periastro do planeta, nem a forma de sua órbita, e a própria Terra também está orbitando o Sol, de modo que a direção do periastro está girando.\n\nApós anos de observação, os astrônomos chegaram ao seguinte gráfico da velocidade radial em função da velocidade tangencial do planeta a partir da perspectiva terrestre:\n\n![Figura 1](/questoes/imagens/astronomia/internacionais/ira_2024_iravinnh_b05_q02_fig1.png)\n\n(Neste gráfico, as unidades de ambos os eixos são em termos da velocidade da Terra ao redor do Sol.)\n\n![Figura 2](/questoes/imagens/astronomia/internacionais/ira_2024_iravinnh_b05_q02_fig2.png)\n\n![Figura 3](/questoes/imagens/astronomia/internacionais/ira_2024_iravinnh_b05_q02_fig3.png)\n\n![Figura 4](/questoes/imagens/astronomia/internacionais/ira_2024_iravinnh_b05_q02_fig4.png)\n\n**(a)** Encontre a relação entre a velocidade radial e a velocidade tangencial para o planeta com um ângulo de periastro $\\beta$ arbitrário.\n\n**(b)** Justifique o gráfico acima considerando que $\\beta$ varia de 0 a $2\\pi$. Em seguida, determine qual órbita pode ser representada por este gráfico e encontre a excentricidade da órbita.\n\n**(c)** Calcule a energia por unidade de massa para este planeta.\n\n**(d)** Considere o ponto no gráfico onde $v_r = v_\\theta$. Em qual ângulo de periastro (ou ângulos) este ponto foi observado pelos astrônomos? Qual foi o ângulo de voo do planeta nesses momentos?",
       "dicas": [
@@ -109,7 +109,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Questão 3: Refração na atmosfera terrestre (55 pontos)\n\nConsidere a atmosfera da Terra como uma atmosfera plana com altura $H$, contendo camadas com diferentes coeficientes de absorção. O coeficiente de absorção fora da atmosfera é 1 e na superfície da Terra é $n$.\n\n**(a)** Se a luz de uma estrela entra na atmosfera terrestre com um ângulo zenital $z$ de fora da atmosfera, em qual ângulo zenital o observador na Terra verá a estrela?\n\n**(b)** Se dois raios coplanares com zenite e sem diferença de azimute entrarem na atmosfera terrestre com ângulos zenitais $z$ e $z + \\delta z$, qual será a diferença no ângulo zenital observado pelo observador terrestre em termos de $\\delta z$, $z$ e outras constantes?\n\n**(c)** Suponha que o Sol seja um círculo completo com um pequeno raio $r$ e esteja a uma altura arbitrária. Um observador na superfície da Terra está observando o Sol. Obtenha a equação da borda do Sol e determine para qual curva esta equação é válida.\n\n**(d)** Para um observador em Teerã, 4 horas após o meio-dia no dia 22 de Mordad (13 de agosto), calcule a máxima elevação que pode ser observada de um ponto do Sol para um observador fora da atmosfera e dentro da atmosfera, e reporte a diferença. (O índice de refração na superfície da Terra é 1.0003.) Resposta:",
       "dicas": [
@@ -134,7 +134,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Questão 4: Aglomerado estelar (45 pontos)\n\nSuponha que em um aglomerado estelar temos N estrelas, todas com massa igual a M. Neste aglomerado, o número de estrelas com velocidades entre v e v + dv segue a distribuição de probabilidade de Maxwell-Boltzmann:\n\n$$N(v) dv = \\frac{4}{\\sqrt{\\pi}} \\left( \\frac{M}{2k_B T} \\right)^{3/2} e^{-Mv^2/(2k_BT)} v^2 dv$$\n\nOnde $k_B$ é a constante de Boltzmann e $T$ é a temperatura do aglomerado, que pode ser considerada constante neste problema.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_iravinnh_b07_q04_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_iravinnh_b07_q04_fig2.png)\n\n**(a)** Escreva a função de distribuição do número de estrelas individuais por elemento de área para estrelas com velocidades entre v + dv e em um ângulo individual θ até θ + dθ na forma f(v, θ) dv dθ.\n\n**(b)** Escreva as condições para o número de estrelas passando por uma área φ em termos da densidade numérica de estrelas n e da velocidade média individual das estrelas ⟨v⟩. Em seguida, assumindo que o raio do aglomerado é R, escreva a taxa de variação do número de estrelas no aglomerado em termos de n e ⟨v⟩.\n\n**(c)** Encontre a função do número de estrelas no aglomerado em função do tempo.\n\n**(d)** Definindo o tempo característico do sistema como $N(e) / N(\\epsilon)$, encontre o tempo característico do sistema em termos da massa total do aglomerado e do raio total do aglomerado. Este tempo é chamado de tempo de evaporação do aglomerado.",
       "dicas": [
@@ -159,7 +159,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Questão 1: Estágio pré-estelar na formação de uma estrela (50 pontos)\n\nNos estágios iniciais da evolução de uma protoestrela, o gás da nuvem inicial está contido em uma esfera de raio $R_f$, que é rarefeita, relativamente transparente e fria. Com a contração gravitacional, forma-se uma esfera de gás de raio $R_s$ (onde $R_f \\sim= 100 R_s$) que está em equilíbrio de Kelvin-Helmholtz.\n\nNeste momento, a estrela está à direita no diagrama Hertzsprung-Russell (HR) e, com o tempo, evolui para a esquerda até que a temperatura central da estrela aumente o suficiente para iniciar reações nucleares no centro, entrando na sequência principal.\n\na) Obtenha a luminosidade da estrela nesta fase em termos de massa, raio e densidade da estrela e constantes físicas.\n\nb) Mostre que o caminho que a estrela percorre no diagrama HR da direita para a esquerda é aproximadamente linear. Calcule o coeficiente angular da linha.",
       "dicas": [
@@ -183,7 +183,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Questão 2: Sistema planetário extrassolar (PDS70) (50 pontos)\n\nRecentemente, cientistas descobriram dois planetas no sistema planetário extrassolar PDS70 que orbitam em uma única órbita circular em torno da estrela\n\ncentral, como mostrado na figura abaixo:\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_iravinnh_b09_q02_fig1.png)\n\nAgora queremos calcular a influência do movimento desses dois planetas um\n\nsobre o outro.\n\nSuponha que ambos os planetas têm massa igual $m$ e orbitam uma estrela\n\ncentral de massa $M$, onde $m < M$. Esses dois planetas, vistos da estrela central,\n\ninicialmente têm uma diferença de $\\theta_0$ graus e não têm velocidade angular relativa entre si.\n\n**(a)** Calcule o torque que esses dois planetas exercem um sobre o outro. Suponha que este torque seja tão pequeno que não afete o período orbital.\n\n**(b)** Encontre uma relação para a velocidade angular relativa desses dois planetas a partir da perspectiva da estrela central (ou seja, com que taxa os planetas se aproximam um do outro).\n\n**(c)** Suponha que esta taxa de aproximação dos planetas seja muito lenta. Neste caso, quando os dois planetas estão a 60 graus um do outro, quanto eles se aproximam durante um período orbital? Resposta:",
       "dicas": [
@@ -208,7 +208,7 @@
       "moduloId": "m1",
       "capituloId": "m5-cap02",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Questão 3: Era das Trevas (50 pontos)\n\nQuando a idade do universo era de cerca de 400 mil anos, devido à diminuição da temperatura e à recombinação de elétrons e fótons, os elétrons se combinaram com prótons para formar átomos de hidrogênio neutro. Desde este momento até a formação dos primeiros núcleos estelares, quase todo o gás de hidrogênio no universo estava na forma T neutra e não emitia luz. Este período é chamado de Era das Trevas. Mostre que durante a Era das Trevas, a temperatura do hidrogênio neutro está relacionada com o fator de escala como $T \\propto a^{\\beta}$. Encontre o valor de $\\beta$.\n\nResposta:",
       "dicas": [
@@ -249,7 +249,7 @@
       "moduloId": "m7",
       "capituloId": "m5-cap02",
       "subtopico": "Galáxias & Cosmologia",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Questão 4: Cálculo da constante de Hubble usando Cefeidas e supernovas tipo Ia (50 pontos)\n\nNeste problema, queremos calcular a constante de Hubble usando Cefeidas e\n\nsupernovas tipo Ia, incluindo sua incerteza. Observe que aqui assumimos que\n\nnão conhecemos a magnitude absoluta média das supernovas tipo Ia nem o valor\n\nda constante de Hubble.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_iravinnh_b11_q04_fig1.png)\n\n**(a)** Em cada uma das seis galáxias G1-G6, uma estrela variável Cefeida foi observada. O gráfico de magnitude aparente versus período para cada Cefeida pode ser visto na Figura 1. Com base nos gráficos, calcule as distâncias das galáxias, incluindo as incertezas, e insira os valores finais na tabela abaixo. A relação luminosidade-período para variáveis Cefeidas é: $M = -2.81 \\log_{10} P_{dia} - 1.43$ Galáxia G1 G2 G3 G4 G5 G6 dG\n\n**(b)** Dado que a densidade média da Cefeida localizada na galáxia G1 é $1\\,\\text{kg/m}^3$, calcule a densidade média de cada estrela Cefeida e insira os valores finais, incluendo as incertezas, na tabela abaixo. 26 Galáxia G1 G2 G3 G4 G5 G6 Densidade\n\n**(c)** Felizmente, em cada uma dessas galáxias, uma supernova tipo Ia também foi observada, e as magnitudes aparentes das supernovas observadas estão na tabela abaixo. Encontre o valor médio da magnitude absoluta da supernova tipo Ia, incluindo a incerteza. Galáxia G1 G2 G3 G4 G5 G6 $m_{SNIa}$ 11.9 12.3 13.9 13.7 10.8 13.5\n\n**(d)** Em outra observação, dentro da galáxia G7, uma supernova tipo Ia com magnitude aparente $m = 20$ e desvio para o vermelho $z = 15$ foi observada. Com base na parte (c), encontre o valor da constante de Hubble (incluindo a incerteza) resultante desta observação.",
       "dicas": [

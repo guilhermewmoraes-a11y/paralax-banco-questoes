@@ -9,7 +9,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Satélite (10 pontos)\n\n(a) Um satélite possui uma órbita circular, com altura $H$ em relação à superfície terrestre e ângulo de inclinação orbital $\\theta$. Um observador em uma latitude $\\phi_1$ nota a passagem do satélite por seu zênite no momento em que o objeto possui distância máxima ao Equador. Qual a altura que um segundo observador, na mesma longitude do primeiro, mas em uma latitude $\\phi_2$ vai ver o satélite? Dê sua resposta em função dos parâmetros fornecidos e de eventuais constantes. Não substitua valores!\n\n(b) Calcule a distância angular entre as estrelas $\\alpha$Bis, com ascensão reta e declinação $p\\alpha, \\deltaq$, e $\\beta$Bis, com longitude e latitude eclípticas $p\\lambda, \\betaq$. Dê sua resposta em função dos parâmetros fornecidos e de eventuais constantes. Não substitua valores!",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Manobras Diferentes (10 pontos)\n\nAlém das manobras clássicas normalmente vistas, como Transferência de Hohmann e Bi-Elíptica,\n\nexistem diversas outras que são vastamente utilizadas na vida real.\n\n(a) Considere um satélite que esteja em uma órbita equatorial circular de raio $r_0$ ao redor da Terra. Em um determinado momento, ele transfere a sua órbita para uma órbita polar, que possui uma excentricidade $e$ e o perigeu exatamente no Polo Norte. Sabendo que essa nova órbita permanece na mesma longitude na qual a manobra foi realizada, calcule o mínimo $\\Delta v$ necessário para a manobra ser realizada com sucesso. Deixe sua resposta final em função de $G$, $M_t$, $r_0$ e $e$.\n\n(b) Agora, considere que esse mesmo satélite, partindo da órbita inicial, deseje fazer outra mabobra realizando um impulso $\\Delta v$ na direção radial. Considerando que a órbita final seja elíptica, calcule quais vão ser as distâncias do apogeu e do perigeu em referência ao centro da Terra em função de $G$, $M_t$, $r_0$ e $\\Delta v$.",
       "dicas": [
@@ -58,7 +58,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "3. Semi-latus rectum (10 pontos)\n\nUm grupo de astrônomos de uma misteriosa e antiga seita detectaram uma estrela recém-apelidada 21UL. Ao seu redor, gira a estrela hospedeira 31L4U5CK, em uma órbita elíptica de excentricidade $e$ e semi-eixo maior $a$. A massa de 21UL é muito maior que a de 31L4U5CK. A órbita possui inclinação $i$ em relação à linha de visada, a qual é perpendicular ao latus rectum da órbita.\n\nOs astrônomos, ao analisarem o espectro de 31L4U5CK com o passar do tempo, notam que a linha espectral cujo comprimento de onda de repouso vale $\\lambda_0$ é deslocada até comprimentos de onda máximo e mínimo respectivamente iguais a $\\lambda_{max}$ e $\\lambda_{min}$. Eles medem também o menor tempo entre a detecção de um máximo e um mínimo no comprimento de onda deslocado dessa linha, obtendo $T$.\n\nExpresse a diferença $\\lambda_{max} - \\lambda_{min}$, em função de $a$, $i$, $e$, $\\lambda_0$, $T$ e constantes da natureza somente. Não é necessário considerar efeitos relativísticos.\n\nDica: Pode ser interessante utilizar a Equação de Kepler, que relaciona a anomalia média com a anomalia excêntrica.",
       "alternativas": [
@@ -101,7 +101,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. A Sombra do Coqueiro (15 pontos)\n\nJuventino decidiu celebrar o solstício de verão com uma caminhada pelas praias de Recife (ϕ = 8,05° S, λ = 34,90° O). Contudo, como o cérebro do nosso herói jamais descansa, Juventino ficou intrigado com a sombra de um coqueiro e decidiu determinar uma equação para descrever o formato da trajetória da sombra do topo da árvore ao longo do dia. Para isso, ele utilizou uma estimativa de 15,0 metros para a altura do coqueiro e tomou como referência um plano cartesiano com origem na base da árvore e com a parte positiva do eixo x indo em direção à posição da menor sombra do coqueiro ao longo do dia. Qual foi a equação obtida por Juventino, em coordenadas cartesianas (x,y)?\n\nOBS: É importante notar que a equação simplesmente descreve o formato da trajetória da sombra no plano cartesiano. Portanto, não é necessário determinar a posição da sombra a cada instante do dia.",
       "dicas": [

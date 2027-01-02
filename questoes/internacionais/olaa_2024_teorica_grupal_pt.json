@@ -9,7 +9,7 @@
       "moduloId": "m7",
       "capituloId": "m5-cap01",
       "subtopico": "Galáxias & Cosmologia",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Problema 1: 10 Pts\n\nO perfil de intensidade radial de uma galáxia, segundo Sérsic, é escrito:\n\n$$\\log_{10}\\left( \\frac{I(r)}{I_e} \\right) = -b_n \\left[ \\left( \\frac{r}{r_e} \\right)^{1/n} - 1 \\right]$$\n\nonde $I_e$ é a intensidade efetiva em um raio $r_e$, que envolve 50 % da luz e $b_n$ é um parâmetro relacionado à forma, $b_n = 1.999n - 0.3271$, $1 < n < 10$. No caso do disco de galáxias espirais, está bem descrito quando $n = 1$, enquanto no caso do bojo está bem descrito quando $n = 4$.\n\nSuponha que a área estudada e a área associada à área efetiva sejam iguais.\n\na) Encontre a expressão para a diferença entre a magnitude absoluta e a magnitude efetiva $M_e$ em função de $r$ e $r_e$ para o disco. 5 Pts\n\nb) Encontre a expressão para a diferença entre a magnitude absoluta e a magnitude efetiva $M_e$ em função de $r$ e $r_e$ para o bojo. 5 Pts",
       "dicas": [
@@ -55,7 +55,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Problema 2: 15 Pts\n\nUm grupo de jovens latino-americanos deseja observar a estrela Vega em uma noite clara a partir de uma cidade localizada na latitude de ϕ = +40°. Sabendo que Vega tem uma ascensão reta de 18 horas e uma declinação de δ = +38°, determine",
       "dicas": [
@@ -96,7 +96,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -127,7 +127,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

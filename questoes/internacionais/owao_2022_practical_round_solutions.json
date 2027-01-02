@@ -9,7 +9,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "Cluster Próximo\n\nOs dados descritos abaixo referem-se a um dos clusters galácticos próximos (Eftekhari et al., 2022):\n\n• $\\alpha, \\delta$ são as coordenadas equatoriais da galaxia,\n\n• $R_e$ é o raio efetivo da galaxia,\n\n• $M_{r,e}$ é a magnitude absoluta no banda $r$ dentro do raio efetivo,\n\n• $\\mu_{r,e}$ é a brilho médio superficial no banda $r$ dentro do raio efetivo medido em magnitudes por quadrado de arcosegundo,\n\n• $q$ é a razão de eixos da projeção da galaxia no plano do céu.\n\nDetermine os seguintes parâmetros do cluster galáctico:",
       "alternativas": [

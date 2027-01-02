@@ -9,7 +9,7 @@
       "moduloId": "m7",
       "capituloId": "m5-cap02",
       "subtopico": "Galáxias & Cosmologia",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "1. (Massa de Aglomerados de Gal´axias Observados em Raio-X - 12 pontos) Na prova do ano passado, calculamos a massa do aglomerado de Coma usando o teorema do virial para gal´axias do aglomerado. O teorema do virial relaciona a energia cin´etica `a energia potencial gravitacional do aglomere\n\ndo, assim o movimento das gal´axias reflete a massa total do aglomerado. Como o astrof´ısico Fritz Zwicky percebeu, essa massa total ´e muito maior do que a massa medida atrav´es da luminosidade das gal´axias que s˜ao membros do aglomerado, indicando que existe uma massa \"invis´ıvel\" ou faltante. Uma boa parte dessa massa faltante ´e, a agora famosa e ex´otica, mat´eria escura. Mas um outro bom bocado dessa massa faltante ´e feita de mat´eria bariˆonica, mas invis´ıvel `a fotometria tradicional no ´optico. Uma dessas componentes est´a em estrelas desgarradas que comp˜oem a luz difusa ou luz intra-aglomerados, cujo brilho superficial ´e t˜ao fraco – imagine um punhado de estrelas salpicado no volume de um aglomerado – que apenas mais recentemente come¸cou a ser observada de forma corriqueira. A outra componente bariˆonica invis´ıvel ´e o g´as quente dentro do aglomerado. Provavelmente produzido por explos˜oes de supernovas nas gal´axias e material ejetado pelo n´ucleos ativos de gal´axias. Esse g´as ´e t˜ao quente que emite no raio-X. Da mesma forma que o movimento de gal´axias \"pesa\"o aglomerado, o movimento dos el´etrons no g´as quente intra-aglomerado, sua energia cin´etica e brilho associado tamb´em pode \"pesar\"o aglomere\n\ndo.\n\nConsiderando que o aglomerado de gal´axias de Coma ´e uma esfera de hidrogˆenio ionizado de raio 3 Mpc, temperatura $8,8 \\times 10^7$ K, luminosidade de raio-X $L_X = 5 \\times 10^{44}$ erg s$^{-1}$ e dado que a densidade de luminosidade ´e dada por $L_{\\text{vol}} = 1,42 \\times 10^{-27} n_e^2 T^{1/2}$ erg s$^{-1}$ cm$^{-3}$, onde $n_e$ ´e a densidade num´erica de el´etrons livres e $T$ ´e a temperatura do g´as.\n\n(a) (3 pontos) Expresse a luminosidade de raio-X do g´as em termos da densidade de luminosidade.\n\n(b) (3 pontos) Calcule a densidade de el´etrons livre.\n\n(c) (3 pontos) Estime a massa do aglomerado em massas solares usando a massa do hidrogˆenio como referˆencia ($m_H = 1,673534 \\times 10^{-24}$ g; $M_{\\text{Sol}} = 1,989 \\times 10^{33}$ g; $1$ pc $= 3,0857 \\times 10^{18}$ cm).\n\n(d) (3 pontos) Compare a massa calculada acima com a massa estimada atrav´es da luminosidade das gal´axias ($1,5 \\times 10^{13} M_{\\text{d}}$), ela ´e maior ou menor?",
       "dicas": [
@@ -55,7 +55,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. (As Coordenadas - 12 pontos) No dia 21 de mar\\u00e7o `as 0:00 UTC Lais e Katarine decidiram fazer observa\\u00e7oes astron\\u00f3micas na regi\\u00e3o do polo geogr\\u00e1fico norte. Lais posicionou-se exatamente no polo e Katarine ficou em um local com latitude igual a 89\\u00b0N e longitude igual a 0\\u00b0. Uma estrela estava a uma altura de 89\\u00b0 tanto para Katarine quanto para Lais nesse momento. Quais s\\u00e3o as coordenadas equatoriais universais dessa estrela?\n\nImportante: Existem duas respostas poss\\u00edveis para essa quest\\u00e3o. O aluno deve apresentar as duas respostas para obter a pontua\\u00e7ao completa.",
       "dicas": [
@@ -101,7 +101,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. (Exoplaneta - 12 pontos) Um exoplaneta foi descoberto orbitando uma estrela E, da sequência principal, que encontra-se a 310 anos-luz de distância da Terra. Estudos anteriores sobre essa estrela mostraram que sua temperatura efetiva era cerca de 7350 K.\n\nO exoplaneta foi descoberto a partir do método de trânsito. Notou-se que o fluxo da estrela, que era de $3,\\;76 \\cdot 10^8$ W/m² quando o exoplaneta não estava na frente, diminuía um centésimo durante o trânsito.\n\nEncontre o raio do planeta em km.",
       "dicas": [
@@ -142,7 +142,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. (Petstars - 12 pontos) Carrit é um astrônomo com muita experiência em observação noturna.\n\nEle conseguiu identificar um sistema formado por 3 estrelas, nomeando-as Francis, Luke e Hulk.\n\nSabendo que o mínimo fluxo possível proveniente do sistema é $1,41 \\times 10^{-5} \\text{ W/m}^2$, que as estrelas Luke e Hulk são iguais, e que o raio de Francis é o dobro do raio de Luke, qual é a temperatura de Hulk?\n\nDados:\n\n$T_{\\text{Francis}} = 20000 \\text{ K}$\n\n$R_{\\text{Luke}} = 7,50 \\times 10^{10} \\text{ m}$\n\nDistância do sistema $= 100 \\text{ pc}$",
       "dicas": [
@@ -188,7 +188,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. (Satélite - 12 pontos) Katarine, realizando um projeto de sua universidade, lança um satélite cuja órbita final é circular de raio $r_1 = 0,70 \\text{ UA}$ ao redor do Sol, no mesmo plano da órbita terrestre e translação no mesmo sentido que o de nosso planeta. A sonda emite luzes de sinalização com comprimento de onda de laboratório $\\lambda_0 = 550 \\text{ nm}$. Assuma que a órbita da Terra também seja circular e determine o maior desvio $\\Delta\\lambda$ da luz emitida pelo satélite quando medido pela universitária.",
       "dicas": [
@@ -234,7 +234,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -281,7 +281,7 @@
       "moduloId": "m7",
       "capituloId": "m5-cap01",
       "subtopico": "Galáxias & Cosmologia",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "7. (Brilho Superficial - 35 pontos) A distribuição de diminuição de brilho superficial de uma galáxia espiral é dada por $I(r)=I_0e^{-r/a}$, em que $I(r)$ é o brilho superficial (luminosidade por unidade de área a certa distância $r$ do centro da galáxia) e $a$ é uma constante de escala. A partir da relação anterior, pode-se encontrar por integração a luminosidade total do disco galáctico, $2\\pi I_0 a^2$. Certa galáxia com brilho superficial satisfazendo a relação anterior tem constante de escala $a = 6, 0 \\text{ kpc}$ e luminosidade na banda B de $L_B = 2, 5 \\times 10^{10} L_{\\odot}$.\n\n(a) (5 pontos) Deduza uma expressão para $r$ em termos de $a$, $I(r)$ (em unidades de $L_{\\odot}/\\text{pc}^2$) e $L$.\n\n(b) (20 pontos) Formule uma expressão para conversão do brilho superficial em unidades de $\\text{mag}/\\text{arcsec}^2$ para $L_{\\odot}/\\text{pc}^2$ e mostre que tal grandeza é independente da distância até o observador. A expressão deve depender apenas da magnitude absoluta $M_B^{\\odot}$ do Sol na banda B.\n\n(c) (10 pontos) O Raio de Holmberg $R_H$ é definido como a distância no disco galáctico desde o centro em que o brilho superficial é $26, 5 \\text{ mag}/\\text{arcsec}^2$, para a banda B. Encontre $R_H$ para a galáxia em questão. Use, se necessário, que $M_B^{\\odot}=5, 44 \\text{ mag}$.",
       "dicas": [
@@ -327,7 +327,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "8. (Guerras Cósmicas - 35 pontos) Shell e Nathan são imperadores supremos de planetas em dois sistemas estelares inimigos. A distância entre os planetas equivale a 15,0 anos-luz. Um dia, após séculos de guerras, Shell decidiu lançar um ataque para destruir Nathan de uma vez por todas. Para isso, Shell decidiu voar em sua nave mais poderosa, que pode atingir uma velocidade de $0,750c$ e acelerar quase instantaneamente, para utilizar sua arma mais poderosa no planeta de Nathan.\n\n(a) (10 pontos) Shell começa a preparar sua arma assim que a nave sai do seu planeta. Considerando que Shell precisa estar com a arma pronta assim que ele chegar no planeta de Nathan, quanto tempo ele pode demorar para preparar a arma?\n\nA arma de Shell atira um composto radioativo extremamente tóxico. O tempo de meia-vida desse composto é igual a 12, 25 milissegundos e a razão entre a quantidade na amostra em função do tempo e a quantidade inicial é descrita por uma função exponencial na base e (número de Euler) cujo expoente é negativo e diretamente proporcional ao tempo. A arma de Shell é capaz de atirar esse composto a uma taxa de $158\\text{ mol/s}$ e a uma velocidade de $0,300c$.\n\nImportante: O tempo de meia vida corresponde ao intervalo de tempo necessário para que a amostra seja reduzida pela metade.\n\nShell estaciona sua nave imediatamente acima da atmosfera do planeta de Nathan, que possui uma espessura de $706\\text{ km}$, e mira no palácio de Nathan, localizado no nível do mar.\n\n(b) (10 pontos) As defesas do palácio de Nathan conseguem resistir a um ataque de no máximo $112\\text{ mol/s}$. Dessa forma, Nathan consegue sobreviver ao ataque de Shell?\n\n(c) (15 pontos) Caso Shell não tivesse estacionado a nave e atirasse em movimento logo acima da atmosfera do planeta, Nathan teria sobrevivido ao ataque? Nesse caso, $0,300c$ seria a velocidade relativa entre o tiro e a nave movendo-se a $0,750c$.",
       "dicas": [
@@ -368,7 +368,7 @@
       "moduloId": "m1",
       "capituloId": "m5-cap02",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "9. (Densidade é Tudo - 60 pontos)\n\nA Primeira Equação de Friedmann é a essência de toda a cosmologia. Contudo, outra equação vital para o desenvolvimento dessa ciência é a Equação de Fluidos. Com ela, é possível relacionar o fator de escala $a(t)$ com as densidades de energia $\\epsilon_0(t)$ das componentes de certo Universo. Ela surge principalmente a partir do fato de podermos escrever a pressão de certa componente como função de sua densidade de energia: $P = \\omega \\cdot \\epsilon$, onde $\\omega$ é um fator adimensional.\n\n(a) (12 pontos) A dedução dessa equação parte da premissa da expansão do Universo ser um fenômeno conservativo. Considerando que o Universo é uma esfera de raio próprio dado por $R(t) = a(t) \\cdot r$ e que o fenômeno de expansão/contração dele se dá de maneira adiabática, prove que podemos escrever, para uma certa componente, que:\n\n$$9\\epsilon + 3\\frac{9a}{a}(1 + \\omega)\\epsilon = 0$$\n\nOnde os pontos acima de cada variável significam a sua primeira derivada em relação ao tempo. Utilize a Primeira Lei da Termodinâmica.\n\n(b) (8 pontos) A partir da equação acima, mostre que a densidade de energia de cada componente é dada por:\n\n$$\\epsilon_\\omega(a) = \\epsilon_{\\omega,0} \\cdot a^{-3(1+\\omega)}$$\n\nOnde $\\epsilon_{\\omega,0}$ é a densidade de energia atualmente (para $a = 1$). Se necessário, utilize que:\n\n$$\\frac{9\\epsilon}{\\epsilon} = -3\\frac{9a}{a} \\quad \\text{para } \\epsilon \\propto a^n$$\n\n(c) (8 pontos) Encontre o valor de $\\omega_{rad}$ para radiação e o valor de $\\omega_{mat}$ para matéria não relativística. Para um fóton, lembre-se que $E = \\frac{hc}{\\lambda}$ e para matéria não relativa, $v \\ll c$.\n\n(d) (6 pontos) Uma forma muito comum de representar a constante cosmológica na Primeira Equação de Friedmann é interpretá-la como uma densidade de energia $\\epsilon_\\Lambda = \\frac{c^2}{8\\pi G \\Lambda}$. Com base nisso, encontre o valor de $\\omega_\\Lambda$ para a densidade de energia advinda da constante cosmológica.\n\n(e) (12 pontos) Encontre os intervalos de fator de escala $a$ da dominância para cada uma das componentes do nosso universo: matéria, radiação e energia escura (energia associada à constante cosmológica). A dominância de uma componente ocorre quando sua densidade de energia é maior do que todas as outras. Considere os seguintes parâmetros cosmológicos para o nosso universo:\n\nMatéria: $\\Phi_m,0 = 0,30$\n\nRadiação: $\\Phi_r,0 = 8,4 \\times 10^{-5}$\n\nEnergia escura: $\\Phi_\\Lambda,0 = 0,70$\n\nLembre-se que os possíveis valores para o fator de escala são: $a \\in [0, +\\infty)$\n\n(f) (14 pontos) A Primeira Equação de Friedmann é dada por:\n\n$$\\left(\\frac{9a}{a}\\right)^2 = \\frac{8\\pi G}{3c^2} \\epsilon - \\frac{k c^2}{R_0^2 a^2}$$\n\nPara esse item, considere que nosso universo é plano ($k = 0$). Uma aproximação usada para facilitar a interpretação do comportamento de $a(t)$ é considerar que apenas a componente dominante é responsável pela densidade de energia do universo (dado por $\\epsilon$ na equação acima) em cada intervalo de fator de escala calculado no item (e). Sua tarefa nesse item é calcular $a(t)$ para cada um dos seguintes intervalos: Universo dominado pela radiação e Universo dominado pela matéria. Dê suas respostas em função de $\\Phi_m,0$, $\\Phi_r,0$, $H_0$ (constante de Hubble atualmente) e $t$. Deixe sua resposta em formato analítico (e não numérico).",
       "dicas": [
@@ -409,7 +409,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

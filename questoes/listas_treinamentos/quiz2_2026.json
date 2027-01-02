@@ -9,7 +9,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Koi (10 pontos) Gustavinho estava sendo sugado pelo Instituto Tecnológico de Astrologia em seus estudos sobre anãs marrons...denso. Ele se deparou com uma protoestrela esfericamente simétrica, de massa total $M$ e raio $R$, em contração quase estática. Ele descobriu que sua densidade variava segundo a seguinte relação:\n\n$$\\rho(r) = \\rho_c \\left(1 - \\frac{r^2}{R^2}\\right)$$\n\nOnde $\\rho_c$ se refere à densidade no centro da protoestrela. Além disso, suas observações permitiram determinar que em seu centro a pressão é descrita pela seguinte equação de estado:\n\n$$P_c = \\rho_c k_B T_c / (\\mu m_H) + K \\rho_c^{5/3}$$ \\n\\nonde:\n\n$K = \\left(\\frac{3\\pi^2}{1}\\right)^{2/3} \\frac{\\hbar^2}{5m_e}$",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. Cinturão de Dududson (20 pontos) A civilização dos Duduzetes estava perto\n\nde sua extinção por falta de recursos energéticos e como última tentativa de salvar\n\ntodos, eles seguiram os ensinamentos de sua divindade Dududson e construíram\n\num cinturão de placas solares circulando sua estrela natal, a qual possui as mesmas\n\ncaracterísticas de temperatura e raio que o Sol, para obterem energia suficiente\n\npara realizar suas atividades e sobreviver. A estrela dos Duduzetes e o cinturão\n\npara captação de energia colocado nela estão retratados a seguir, onde o cinturão\n\nestá sendo representando como uma linha pela altura das placas ser muito menor\n\nque as dimensões da estrela:\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz2202_q02_fig1.png)\n\na) (12 pontos) Calcule a potência gerada pela estrela que é absorvida por um\n\nelemento infinitesimal dS de área do cinturão de painéis solares em função de\n\nTd, $R_\\odot$, r e dS. Considere que os painéis absorvem toda a energia que chega\n\naté eles.\n\nb) (8 pontos) Considerando que a temperatura do cinturão é homogênea e igual\n\na Td/16 , a distância r = $25\\,R_\\odot$ e que as placas emitem como um corpo negro\n\napenas para a direção contrária à estrela, sendo essa emissão a única fonte de\n\nperda de calor das placas. Encontre a porcentagem η da energia absorvida\n\npelas placas solares que é convertida em energia útil para os Duduzetes, ou\n\nseja a energia que fica armazenada nas placas e pode ser utilizada pelos\n\nDuduzetes.",
       "dicas": [
@@ -58,7 +58,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. Aproximações incomodam muito (30 pontos) Dr. Henri Lebesgue está de volta, e, mais uma vez, profundamente incomodado com o uso indiscriminado de aproximações em modelos atmosféricos usuais. Reconhecendo, no entanto, a complexidade intrínseca da natureza (e os limites que uma simples questão avaliativa possui), ele decide deliberadamente restringir sua análise ao regime de pequenos efeitos, onde aproximações controladas ainda permitem extrair fenômenos físicos relevantes.\n\nNesse espírito, ele propõe estudar um modelo simplificado para os efeitos de refracao atmosférica associados ao seeing.\n\nConsidere uma atmosfera plana e estratificada cujo índice de refração varia com a coordenada vertical z segundo\n\n$$npzq = n0(1 + \\beta z),$$\n\nβz << 1.\n\nUm feixe de luz proveniente de uma fonte distante entra na atmosfera em z = 0, com ângulo inicial θ0 em relação à vertical, como representado na imagem a seguir.\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz2202_q03_fig1.png)\n\nAdote a aproximação paraxial (θ << 1) e caso necessário utilize:",
       "dicas": [
@@ -104,7 +104,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -151,7 +151,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

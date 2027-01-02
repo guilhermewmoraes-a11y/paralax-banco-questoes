@@ -9,7 +9,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -39,7 +39,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. (JuvenSat - Parte 2 - 10 pontos) Conforme mencionado na questão 7 da prova teórica de Barra do Piraí, o lendário astrônomo Juventino lançou um satélite que (acidentalmente) realiza uma órbita elíptica ao redor da Terra.\n\nOs dados fornecido por Juventino sobre esse satélite naquela questão incluíam apenas pontos em que a velocidade radial era nula.\n\nJuventino ficou incomodado com a ausência de uma velocidade radial em seus dados. Por isso, ele decidiu realizar alguns cálculos para determinar a velocidade radial máxima do satélite.\n\nAo invés de calcular valores numéricos, Juventino decidiu que os parâmetros obtidos nos itens a seguir deveriam estar em função apenas do semieixo maior (a), da excentricidade (e), da massa da Terra (M) e de constantes físicas e matemáticas.\n\n(a) (8 pontos) Calcule a distância entre o satélite e a Terra nos momentos em que a velocidade radial do satélite (em módulo) é máxima.\n\n(b) (1 ponto) Calcule a anomalia verdadeira do satélite nos momentos em que a velocidade radial do satélite (em módulo) é máxima.\n\n(c) (1 ponto) Calcule a velocidade radial máxima do satélite (em módulo).",
       "dicas": [
@@ -64,7 +64,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -99,7 +99,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. (Toy Story - 10 pontos) Ao descobrir que irá receber seu próprio filme em Junho de 2022, o famoso astronauta Buzz Lightyear decide voltar ao espaço para garantir que suas técnicas de astronáutica estarão em ponto para as gravações do longa-metragem. Para sua estadia, ele escolhe ficar em uma espaçonave geoestacionária.\n\n(a) (1 ponto) Qual é o período e o raio da órbita de Buzz Lightyear? Em que plano ela está contida?\n\n(b) (3 pontos) Para uma das cenas do filme, Buzz terá que acertar sua própria nave com um tiro dado por um rifle localizado dentro de sua espaçonave. Considere que a bala sai com 2000 m/s da arma e que sua órbita está no mesmo plano da órbita da nave. Qual é o ângulo com relação à reta que liga a espaçonave ao centro da Terra que Buzz terá que mirar seu rifle para que a bala atinja a nave nas próximas 40 horas? Não é necessário provar que somente um ângulo satisfaz essa condição.\n\n(c) (3 pontos) Buzz deseja que, no referencial da Terra, a trajetória da bala esteja contida integralmente sobre a reta que liga a posição da nave no momento de disparo ao centro do planeta. Assim, encontre* a velocidade inicial, no referencial da Terra, que a bala deve ter para satisfazer a condição de Buzz e ainda atingir a nave. Faça isso sem utilizar cálculo diferencial e integral.\n\n*Para encontrar uma resposta numérica, seria necessário utilizar programas de computador.\n\nPara este item, é suficiente descrever como você encontraria a velocidade solicitada caso tivesse acesso a um programa que resolve qualquer equação - transcendental ou não.\n\n(d) (3 pontos) Nos pós-créditos, Buzz irá acertar sua nave com um rifle cujos tiros saem com velocidade entre 0 e 300 m/s. Entretanto, tal rifle só aponta para o próprio sentido de movimento da nave. Qual é o menor tempo de viagem possível da bala até que ela atinja a espaçonave?",
       "dicas": [
@@ -123,7 +123,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. (Segurança em primeiro lugar - 10 pontos) Balype, um curioso estudante de Ensino Médio, cotado para representar o Brasil nas olimpíadas internacionais de astronomia, foi projetar o seu foguete para a prova da MOBFOG 2022. Após diversos testes e planejamentos, ele atingiu o modelo ideal e estava pronto para conquistar mais uma medalha de ouro, mas antes precisava fazer alguns cálculos de trajetória para ter certeza de que seu foguete não atingiria nada sem querer.\n\n**(a)** (0,5 ponto) Considerando um plano $xy$, onde o eixo $x$ é o chão da área de lançamento, e o foguete está inicialmente na posição $(0, 0)$, calcule, para um dado $x_p$, qual a máxima altura $y_p$ que o foguete de Balype pode alcançar, e diga qual é o formato que o envoltório de todas as possíveis trajetórias assume. Assuma que a velocidade inicial do foguete é $v_0$ e a gravidade $g$ é constante.\n\nAnos se passaram, e agora Balype é o mais novo cientista brasileiro da NASA, mas logo em seu primeiro ano de trabalho já enfrenta um grande problema: um asteroide gigante, seguindo em órbita parabólica, se aproxima do Planeta Terra. Desesperados, os cientistas veem como única saída explodir o asteroide bem quando ele estiver passando pelo seu periélio, a uma distância $r_p < r_T$ do Sol, em que $r_T = 1\\text{ UA}$. Para tanto será lançado, a partir da Terra, um foguete com um míssil, o qual será então posto em uma órbita elíptica heliocêntrica de transferência, com o intuito de ao fim ser colocado em uma órbita circular de raio $r_p$.\n\n**(b)** (1 ponto) Assim, para a situação de urgência que os cientistas enfrentam, o foguete com o míssil deve ser colocado em sua órbita final o mais rápido possível. Decida, mostrando os cálculos, se é melhor usar uma Transferência de Hohmann ou uma Transferência bi-elíptica. De acordo com a sua resposta anterior, encontre uma expressão para o tempo $t_m$ necessário para colocar o foguete com o míssil na órbita circular heliocêntrica de raio $r_p$. Considere que o afélio da elipse de transição na Transferência bi-elíptica é $r_m \\geq r_p$.\n\nApós planejarem toda a missão, Balype percebeu que, para verificar se tal alternativa (explodir o asteroide com o míssil) era mesmo viável, eles deveriam checar se não há nenhum risco de algum dos pedaços remanescentes do asteroide colidir com a Terra (já que, por ser um corpo celeste gigante, mesmo seus destroços poderiam causar danos severos a alguma cidade do planeta). Assuma que, após a explosão do asteroide em seu periélio, vários pedaços são lançados em todas as direções com velocidades de mesmo módulo $v$, e que as órbitas de todos possuem energia total negativa.\n\n**(c)** (5,5 pontos) Determine a velocidade máxima $v = v_{\\max}$ (em função de $r_p$, $r_T$, $G$ e $M$) que os destroços podem ter ao serem lançados, de modo a assegurar que nenhum deles colida com a Terra. Além disso, encontre o formato e os parâmetros (em função de $r_p$, $G$, $M$ e $v$) que o envoltório de todas as possíveis trajetórias dos pedaços possui.\n\nPor fim, alguns dias antes do lançamento, mais um problema surge para o jovem cientista Balype. A previsão do tempo, no Cabo Canaveral, indicava grandes chances de nevasca (um evento raríssimo na região). Por sorte, como a tecnologia de foguete reutilizável da SpaceX já estava difundida, Balype bola um plano: lançar o foguete hoje para outro ponto da Terra e lançá-lo de lá.\n\n**(d)** (3 pontos) Supondo que o outro ponto de lançamento e Cabo Canaveral estejam em um mesmo círculo máximo e separados por um ângulo de $90^\\circ$ medido a partir do centro da Terra, determine a velocidade mínima de lançamento $v_{\\min}$ (em função de $G$, do raio da Terra $R_T$ e de sua massa $M_T$) que o foguete deve assumir para que a missão seja cumprida e qual deve ser o ângulo de lançamento com a horizontal nessa situação.",
       "dicas": [
@@ -147,7 +147,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {

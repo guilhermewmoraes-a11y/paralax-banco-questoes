@@ -9,7 +9,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "7. O astrônomo Luiz está analisando as principais curvas de um sistema binário de estrelas cujo período é de 37,834 dias e fluxo total é $F_T \\approx 1,09648 \\times 10^{-12} F_d$.\n\nVamos encontrar certos parâmetros do sistema encontrados por Luiz.\n\nPara os seguintes itens, não será necessário calcular o raio de cada estrela e considere que o plano orbital do binário possui inclinação $i = 90^\\circ$ e as órbitas são circulares.\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2021_gabarito_q07_fig1.png)\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2021_gabarito_q07_fig2.png)\n\n**(a)** Determine a massa de cada componente, em massas solares.\n\n**(b)** A partir da curva de luz, o que se pode dizer sobre os raios das estrelas?\n\n**(c)** Determine a magnitude aparente de cada estrela.\n\n**(d)** Determine a razão entre as suas temperaturas.",
       "dicas": [
@@ -33,7 +33,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

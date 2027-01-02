@@ -9,7 +9,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -61,7 +61,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. Hugo Observações (20 pontos) Durante um dos treinamentos em Barra do Piraí, Hugo decidiu realizar fotografias solares com seus alunos. Para isso, ele utilizou um telescópio catadióptrico Schmidt-Cassegrain e instalou um filtro solar polimérico que bloqueia 99,98% da luz incidente. As especificações técnicas do conjunto são:\n\n• Razão focal: $f=10$\n\n• Diâmetro do espelho principal ($D$): 300 mm\n\n• Diâmetro da obstrução do espelho secundário ($d_{obs}$): 100 mm\n\n• Tamanho físico de cada pixel ($l$): 10 $\\mu$m\n\n• Diâmetro do sensor CCD (e seu obturador): 100 mm",
       "dicas": [
@@ -102,7 +102,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -132,7 +132,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. ITA Cube (65 pontos) A ITA Cube é uma iniciativa estudantil do Instituto Tecnológico de Aeronáutica (ITA), com membros desde o primeiro até o último ano da graduação. Ela tem por objetivo projetar, construir e lançar nanossatélites para fins educacionais, proporcionando contato dos discentes com a prática de engenharia aeroespacial desde o início da graduação.\n\nSuponha que Elias, um estudante universitário, esteja no Centro Espacial do ITA ($\\phi_0 = 23^\\circ 12'\\text{ S}$, $\\lambda_0 = 45^\\circ 52'\\text{ O}$), monitorando um satélite recém-lançado em órbita baixa. O satélite orbita em sentido direto, e seus parâmetros orbitais seguem conforme o listado:\n\n• Semi-eixo maior $a = 7,20 \\times 10^6\\text{ m}$;\n\n• Excentricidade $e = 0,051$;\n\n• Inclinação (em relação ao Equador) $i = 28^\\circ 29' 1'$;\n\n• Longitude do Nodo Ascendente (em relação ao Equador) $\\Phi = 230^\\circ 07' 1'$;\n\n• Argumento do periastro $\\omega = 129^\\circ 53' 1'$;\n\nO satélite possui sensores e envia informações constantemente à estação de solo. Em determinado momento, Elias vê o satélite passar pelo seu zênite, viajando em sentido norte. Para continuar a comunicação com o satélite, ele precisa descobrir para onde deve apontar sua antena.\n\n(a) (10 pontos) Qual o tempo sideral local (TSL) no momento de observação?\n\n(b) (10 pontos) Qual a anomalia verdadeira, $\\nu$, no momento de observação?\n\n(c) (15 pontos) Qual a velocidade angular geocêntrica do satélite em ascensão reta ($\\mu_\\alpha = d\\alpha/dt$) e em declinação ($\\mu_\\delta = d\\delta/dt$)?\n\n(d) (15 pontos) 6 minutos depois, o satélite estará sobrevoando sobre quais coordenadas $(\\phi, \\lambda)$ na Terra?\n\n(e) (15 pontos) Com que altura ($h$) e que azimute ($A$) Elias observará o satélite depois dos 6 minutos terem passado?",
       "dicas": [

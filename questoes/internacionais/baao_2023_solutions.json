@@ -9,7 +9,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -48,7 +48,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "c. Utilizando seu gráfico para orientar você até o ponto relevante do ano, mas usando suas expressões algébricas precisas (em vez de ler no gráfico):\n\ni. Quais são as datas e valores dos máximos e mínimos de α?\n\nPodemos usar a diferencial de α para encontrar pontos críticos, e depois sabemos do gráfico que queremos os próximos perto de n ≈ 50 e n ≈ $300 \\alpha =$ \\alpha_{tilt} + \\alpha_{ecc} = $-9.86 \\sin(4\\pi / (n+10/365)) -7.65 \\sin (2\\pi / (n-4/365)$)\n\n\\therefore $\\frac{d\\alpha}{dn} = -9.86 \\times \\frac{4\\pi}{365} \\cos(4\\pi / (n+10/365)) -7.65 \\times \\frac{2\\pi}{365} \\cos(2\\pi / (n-4/365)$)\n\n[1]\n\nProcurando onde dα/dn = 0 (usando qualquer método adequado, por exemplo busca binária) encontramos os pontos críticos de α em:\n\nn= 44, 134, 207, 304 [0.5 ponto para cada]\n\n[2]\n\nQueremos os primeiros e últimos valores:\n\nn= 44 \\therefore data = 13º de fevereiro e $\\alpha = -14.31$ minutos\n\n[1]\n\nn= 304 \\therefore data = 31º de outubro e $\\alpha = +16.57$ minutos",
       "dicas": [
@@ -72,7 +72,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -119,7 +119,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -155,7 +155,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -189,7 +189,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Dada a simetria, o ângulo $\\angle ASB = 2 \\times 45^\\circ = 90^\\circ$.\n\nPortanto, a área do triângulo $ABS = \\frac{1}{2} \\times 7.92 = 31.2 \\text{ au}^2$.",
       "dicas": [
@@ -214,7 +214,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "d. Considere o modelo de disco da parte b com h constante. Encontre o tempo necessário para que o raio orbital do planeta se reduza à metade do valor inicial $r_0$. Use $\\gamma = 1.4$ e dê a resposta em termos do escalonamento temporal de migração, $t_m = \\frac{1}{h (h^3/q} M^* / M_{disc} \\tau_0$, onde $\\tau_0$ é o período orbital no raio inicial $r_0$.\n\nUtilizando a expressão anterior para $L$ e assumindo que apenas o raio orbital varia com o tempo:\n\n$$\\Gamma = \\frac{dL}{dt} = \\frac{d}{dt}(M_p \\sqrt{G M^* r_p}) = \\frac{1}{2} M_p (G M^* r_p)^{-1/2} \\frac{dr_p}{dt}$$\n\nNo modelo da parte b, $\\Sigma \\propto r^{-3/2}$, portanto comparando com a parte c., $\\alpha = 3/2$, e sabemos que $\\gamma = 1.4$.\n\nUtilizando a expressão da parte c para $\\Gamma$ e inserindo $\\Gamma_0$ com a expressão anterior para $\\Omega_p$:\n\n$$\\Gamma = (5.76 - (5.11 + 2.33 \\gamma) \\alpha) \\Gamma_0 = (5.76 - (5.11 + 2.33 \\times 1.4) \\times 1.5) \\times (q/h)^2 \\frac{\\Sigma_p}{G M^* r_p^3}$$\n\n$$= -6.80 (q/h)^2 \\frac{\\Sigma_p}{G M^* r_p}$$\n\nIgualando essas duas expressões para $\\Gamma$ e rearranjando para $\\frac{dr_p}{dt}$:\n\n$$\\frac{1}{2} M_p (G M^* r_p)^{-1/2} \\frac{dr_p}{dt} = -6.80 (q/h)^2 \\frac{\\Sigma_p}{G M^* r_p}$$\n\nPortanto:\n\n$$\\frac{dr_p}{dt} = -13.60 (q/h)^2 \\frac{\\Sigma_p}{\\sqrt{G M^*}} \\frac{M_p}{r_p^{3/2}}$$\n\nNo entanto, reconhecemos que $\\Sigma_p = \\Sigma_0 (r_p/r_0)^{-3/2}$.\n\nPortanto:\n\n$$\\frac{dr_p}{dt} = -13.60 (q/h)^2 \\frac{\\Sigma_0}{\\sqrt{G M^*}} \\frac{M_p}{r_0^{3/2}}$$\n\nTodos os parâmetros da expressão do lado direito são constantes, portanto $\\frac{dr_p}{dt}$ é constante. Se em tempo $t$ o raio do planeta se reduzir à metade ($r_p = r_0 / 2$), então:\n\n$$\\frac{dr_p}{dt} = -\\frac{1}{2 r_0} t$$\n\nSubstituindo e rearranjando para $t$:\n\n$$- \\frac{1}{2 r_0} t = -13.60 (q/h)^2 \\frac{\\Sigma_0}{\\sqrt{G M^*}} \\frac{M_p}{r_0^{3/2}}$$\n\nPortanto:\n\n$$t = \\frac{1}{27.19} (h/q)^2 \\frac{M_p^2}{\\sqrt{G M^*}} \\frac{1}{\\Sigma_0 r_0^{1/2}}$$\n\nDa terceira lei de Kepler, podemos derivar uma expressão para o período orbital inicial $\\tau_0$:\n\n$$\\tau_0 = \\frac{2 \\pi}{(G M^* r_0}^{3/4}$$\n\nPortanto:\n\n$$t = \\frac{1}{27.19} (h/q)^2 \\frac{M_p^2}{\\tau_0 \\pi \\Sigma_0 r_0^{2}}$$\n\nComo encontrado na parte b, $M_{disc} = 12 \\pi \\Sigma_0 r_0^2$ e lembrando que $q = M_p / M^*$:\n\n$$t = \\frac{6}{27.19} \\frac{M_p^2}{h^3 q M^* \\tau_0 \\Sigma_0} = 0.221 t_m$$",
       "alternativas": [

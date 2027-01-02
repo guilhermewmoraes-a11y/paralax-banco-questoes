@@ -9,7 +9,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "1. (A Grande Aposta - 10 pontos) Juventino e Carrit estão, cada um em sua nave, em uma órbita circular em torno da Terra cujo raio é igual ao diâmetro do nosso planeta. Eles decidem então apostar uma corrida: quem chegar primeiro à superfície da Terra, vence. Carrit opta por uma transferência de Hohmann com perigeu na superfície do planeta. Juventino escolhe aplicar um impulso de modo que sua nave fique com velocidade nula em relação à Terra e caia em direção ao planeta. Calcule o tempo de viagem de cada um e conclua: quem venceu a corrida?",
       "dicas": [
@@ -50,7 +50,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. (Temperatura de Cor Linear - 10 pontos) O astrocurioso Nathan quer saber a temperatura de uma estrela conhecida como 3, porém precisa trabalhar um pouco com alguns dados. Ele sabe que a estrela 1 tem índice de cor intrínseco $\\left( B-V \\right)_0$ = 0,4 mag e temperatura $T_1$ = 6880 K e a estrela 2 tem $\\left( B-V \\right)_0$ = 0,8 mag e $T_2$ = 5280 K, respectivamente. També, tinha que para sua estrela 3 $\\left( B-V \\right)_3$ = 0,66 mag e a distância era $d_3$ = 314 pc. Qual foi a temperatura encontrada por Nathan? Considere que para a posição do corpo luminoso no céu, $A_V$ = 1,00 mag/kpc, $\\frac{A_V}{E_{B-V}}$ = 3,0 e a relação entre o índice de cor intrínseco e a temperatura é linear para $0,4 \\leq \\left( B-V \\right)_0 \\leq 0,8.$",
       "dicas": [
@@ -75,7 +75,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. (Sol Verdadeiro - 15 pontos) Desconsiderando a excentricidade da órbita da Terra, calcule os valores de declinação do Sol verdadeiro nos quais a velocidade angular em ascensão reta do Sol verdadeiro é igual à velocidade angular em ascensão reta do Sol médio. Quantas vezes essas velocidades igualam-se ao longo de um ano trópico?\n\nA velocidade angular em ascensão reta instantânea é definida como a taxa de variação da ascensão reta em relação ao tempo.",
       "dicas": [
@@ -116,7 +116,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. (Lugar Geométrico - 15 pontos) Um fato curioso é que é uma esfera o lugar geométrico dos pontos onde a força gravitacional da Terra tem mesmo módulo que a força gravitacional do Sol.\n\nEncontre o raio e o centro dessa esfera. Para tal, considere o seguinte sistema de referência em coordenadas retangulares:\n\n• A origem dos eixos se encontra no centro da Terra;\n\n• As coordenadas do centro do Sol são constantes e iguais a (a, 0, 0), em que a é igual à distância Terra-Sol;\n\n• O eixo y aponta para o polo norte eclíptico e o eixo z aponta para o mesmo sentido de movimento da Terra ao redor do Sol.\n\nSuas respostas devem ser algébricas e devem ficar em função de a, M_d (massa do Sol) e M_T (massa da Terra). Despreze a atração gravitacional de outros corpos do Sistema Solar.",
       "dicas": [
@@ -167,7 +167,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap02",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. (Duas Estrelas - 20 pontos) Considere um sistema binário composto pelas estrelas A e B.\n\nPara um observador na Terra, as magnitudes aparentes delas no filtro V são: $V_A = 6,45$ e $V_B = 7,21$. Considere que a estrela mais brilhante é uma estrela semelhante ao Sol. Além disso,\n\nassuma que a extinção interestelar equivale a $a_V = 1,00$ mag/kpc e que a profundidade óptica da atmosfera da Terra, no comprimento de onda do filtro V, é de $\\tau = 0,480$. Caso necessário,\n\nconsidere que a correção bolométrica do Sol é nula.\n\n(a) (6 pontos) Calcule qual seria a magnitude aparente da estrela mais brilhante desconsiderando apenas a extinção atmosférica.\n\n(b) (7 pontos) Calcule qual seria a magnitude aparente da estrela mais brilhante desconsiderando a extinção atmosférica e a extinção interestelar.\n\n(c) (3 pontos) Calcule a distância do sistema binário à Terra.\n\n(d) (4 pontos) Calcule a magnitude absoluta da estrela menos brilhante",
       "dicas": [
@@ -213,7 +213,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "6. (Telescópios - 20 pontos) Bruno, Katarine, Lais, Nathan e Shell observaram astros em uma certa noite, cada um com um telescópio.\n\nCada astro só era possível de ser observado por um telescópio que tinha todos os parâmetros necessários para fazer a observação, ou seja, o telescópio de Bruno não poderia observar o astro que estava sendo observado por Shell, assim como o telescópio de Shell não poderia observar o astro que estava sendo observado por Bruno, nem por nenhum dos demais amigos.\n\n(a) (12 pontos) A tabela a seguir apresenta dados de cada telescópio. Faça os cálculos necessários e complete a tabela.\n\nTodos os telescópios eram equipados por um CCD de matriz quadrada, de 1024x1024 pixels, com 20mm de lado\n\n| Observador | D(mm) | F(mm) | λ(nm) | θR (\" ) | θp (\" ) | mlim |\n| ---|---|---|---|---|---|--- |\n| Bruno | 200 | 1000 | 700 | 0,88 |\n| Katarine | 1500 | 630 | 0,79 | 2,69 | 13,6 |\n| Lais | 500 | 1300 | 0,28 | 3,10 | 15,6 |\n| Nathan | 500 | 450 | 0,23 | 2,37 | 15,6 |\n| Shell | 800 | 2000 | 400 | 2,01 | 16,6 |",
       "dicas": [
@@ -238,7 +238,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -295,7 +295,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -342,7 +342,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -372,7 +372,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "10. (Desaparecimento de Polaris - 80 pontos) Polaris ($\\alpha$ UMi) subitamente desapareceu!\n\nNathan, Katarine e Lais, astrônomos de ponta, começam um intenso debate: qual o melhor método para determinar a posição do Polo Celeste Norte? Cada um propõe um procedimento distinto.\n\n**(a)** (5 pontos) Ao aplicar qualquer método, obtemos a posição de um Polo Imaginário. A distância angular entre esse Polo Imaginário e o Polo Celeste real determina o erro associado ao método. Sendo assim, calcule o erro do método utilizado antes do desaparecimento de Polaris.\n\nPara tanto, considere que o procedimento mais consagrado era simplesmente tomar Polaris como o Polo Imaginário.\n\n**(b)** (10 pontos) Nathan sugere um método semelhante ao que utilizamos no hemisfério sul: prolongar a distância entre Circitores ($\\varepsilon$ UMi) e Yildun ($\\delta$ UMi) 1 vez no sentido norte, partindo de Yildun. Obtemos, assim, o ponto PCN1. Calcule o erro do método de Nathan.\n\n**(c)** (10 pontos) Katarine tem uma ideia parecida: prolongar a distância entre Merak ($\\beta$ UMa) e Dubhe ($\\alpha$ UMa) 5 vezes em direção ao norte, partindo de Dubhe. Obtemos, assim, o ponto PCN2. Determine o erro associado ao método de Katarine.\n\n**(d)** (30 pontos) Lais foi mais audaciosa: prolongar a distância entre Merak ($\\beta$ UMa) e Dubhe ($\\alpha$ UMa) e também a distância entre Circitores ($\\varepsilon$ UMi) e Yildun ($\\delta$ UMi). O ponto de intersecção entre os dois prolongamentos seria o PCN3.\n\nNovamente, determine o erro associado a este método.\n\n**(e)** (5 pontos) Qual o método fornece um Polo Imaginário mais próximo ao real após o desaparecimento de Polaris?\n\n**(f)** (30 pontos) Carrit, um pesquisador muito atento, estava observando Polaris em seu observatório particular em South Bend ($\\varphi = 41{,}67^\\circ$) no momento do \"desaparecimento\" do astro. Ele notou que no exato instante da culminação inferior da estrela, ela se desprendeu da esfera celeste e continuou seu movimento com velocidade tangencial (constante) perpetuamente.\n\nApós um ano, quais as coordenadas de altura e azimute (medido a partir do norte) de Polaris que Carrit medirá em seu observatório? Determine também essas coordenadas após um tempo extremamente longo. Assuma que a esfera celeste rotaciona e a Terra permanece parada.\n\nDados:\n\n| Estrela | Ascensão Reta | Declinação |\n| --- | --- | --- |\n| $\\alpha$ UMa | $11\\text{h }05\\text{m }00\\text{s}$ | $+61^\\circ 38' 24''$ |\n| $\\beta$ UMa | $11\\text{h }03\\text{m }05\\text{s}$ | $+56^\\circ 16' 15''$ |\n| $\\alpha$ UMi | $2\\text{h }58\\text{m }15\\text{s}$ | $+89^\\circ 21' 05''$ |\n| $\\delta$ UMi | $17\\text{h }25\\text{m }38\\text{s}$ | $+86^\\circ 34' 16''$ |\n| $\\varepsilon$ UMi | $16\\text{h }43\\text{m }55\\text{s}$ | $+82^\\circ 00' 00''$ |",
       "dicas": [

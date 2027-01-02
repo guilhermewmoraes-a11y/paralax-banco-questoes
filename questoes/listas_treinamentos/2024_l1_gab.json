@@ -9,7 +9,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "1. Relógio de Sol (20 pontos) Considere um relógio de Sol composto por um mostrador vertical e um gnômon, conforme representado na figura.\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q01_fig1.png)\n\n**Termos da figura:** Semi-eixo maior (Semimajor axis); Distância (Distance); ...",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. (Equação do Tempo - 35 pontos) Nessa questão, derivaremos um método para encontrar a equação do tempo em um planeta cuja órbita possui parâmetros arbitrários. Por simplicidade, chamaremos a estrela de nosso planeta de Sol. Os sistemas de coordenadas altazimutal, equatorial e eclíptico desse planeta são definidos de forma análoga aos da Terra.\n\n**Figura 1 (Página 6)**\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q02_fig1.png)\n\n**Figura 2 (Página 7)**\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q02_fig2.png)\n\n**(a)** Sabendo que a latitude eclíptica do Sol é definida como β “ 0, demonstre o seguinte sistema de equações: $’ & ’ \\% tan α = cos ε tan λ cos α cos δ = cos λ sin δ = sin ε sin λ Onde α é a ascensão reta do Sol, λ a sua longitude eclíptica, δ a sua declinação e ε a obliquidade da eclíptica. **(b)** Considere que, em certo tempo t, o Sol possua coordenadas equatoriais α e δ e longitude eclíptica λ. Num momento posterior t ` ∆t, onde ∆t é muito pequeno, o Sol se move para suas novas coordenadas equatoriais α ` ∆α e δ ` ∆δ e longitude eclíptica. Suponha que a variação em suas coordenadas seja muito pequena. Através das equações obtidas no item anterior, demonstre que ∆α ∆t “ cos ε 1 ´ sin2 ε sin2 λ ∆λ ∆t **(c)** Utilizando a conservação de momento angular, encontre a velocidade angular ∆λ{∆t do Sol verdadeiro em seu movimento na eclíptica. Você deve deixar sua resposta em termos da massa M do Sol, do semi-eixo maior a da órbita elíptica do planeta, de sua excentricidade e, da longitude eclíptica λ e da longitude γ do periélio, isto é, o ângulo entre o ponto vernal e o periélio. **(d)** Obtenha uma expressão para a velocidade do Sol verdadeiro em ascensão reta, ∆α{∆t. Deixe sua resposta em termos de M, a, e, ε, λ e γ. **(e)** A equação obtida no item **(f)** Obtenha também uma expressão para a taxa de variação ∆ET {∆t da equação do tempo em função da longitude eclíptica do Sol e das constantes do problema. Essa expressão não é estritamente necessária para plotarmos o gráfico da equação do tempo no item seguinte, mas pode nos fornecer uma boa ideia de como a curva deveria ser. **(g)** Com tudo que obtemos até aqui, estamos prontos para obter graficamente a equação do tempo ET de qualquer planeta em função do tempo t desde o equinócio vernal. A seguir, temos dois gráficos para os quais foram utilizados os dados de um planeta fictício com γ “ 180°, ε “ 45° e e = 0,5. Construa uma tabela com 10 valores equiespaçados de tempo junto da longitude eclíptica e da equação do tempo correspondentes a cada tempo, começando em t = 0 e terminando em t = 1 ano. A partir dessa tabela, esboce um gráfico da equação do tempo (medida em horas extraterrestres) do planeta fictício em função do tempo (medido em anos extraterrestres).}}}$",
       "dicas": [
@@ -58,7 +58,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -89,7 +89,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. CR4b-2023 (45 pontos) CR4b-2023 é uma sonda em órbita heliocêntrica que foi construida e lançada em 2023 pelo jovem prodígio Caranguejo. O objetivo da sonda era estudar as tempestades solares e captar dados para que Caranguejo analisasse em seu observatório no Espírito Santo.\n\nCR4b-2023, porém, durante uma de suas expedições ao Sol, foi atingida por uma tempestade solar e sofreu uma danificação grave. Devido a isso, a sonda se desorientou e, assim, teve todos seus parâmetros orbitais alterados, de maneira que Caranguejo não soubesse mais sua localização.\n\nVisando traquear a posição de CR4b-2023 novamente, Caranguejo utilizou-se de seu observatório para coletar os valores das separações angulares ∆ϕ entre a sonda e o Sol e os valores do diâmetro angular θS da sonda, tudo em função do tempo t. A tabela obtida por Caranguejo pode ser vista abaixo.\n\nTabela 3: Valores medidos por Caranguejo\n\n∆ϕ (Graus)\tθS (mas)\tt (Dias)\n\n0,000\t99,27\t0,00\n\n4,889\t103,67\t1,79\n\n17,354\t104,72\t7,43\n\n29,015\t93,06\t20,62\n\n27,793\t81,18\t25,41\n\n19,140\t79,77\t45,98\n\n11,539\t77,97\t51,61\n\n6,864\t74,60\t53,41\n\n4,246\t74,46\t54,53\n\n2,656\t74,80\t55,31\n\n3,719\t77,03\t56,59\n\n7,177\t83,06\t58,43\n\n10,120\t96,31\t61,77\n\n22,480\t108,43\t80,59",
       "dicas": [

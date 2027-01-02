@@ -9,7 +9,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "O problema 1 da OLAA 2012 Grupal envolve a análise do fluxo de luz e brilho de Betelgeuse.\n\n**Figura 1**: Fluxograma do processo de cálculo (ver imagem).\n\nResponda:\n\na) Calcule o fluxo de Betelgeuse sabendo que sua distância é $d = 250\\text{ pc}$ e seu brilho aparente é $m = 1,9$.\n\nb) Explique por que o fluxo não depende da distância, mas o brilho ou densidade de flujo sim.\n\nc) Calcule a magnitude absoluta de Betelgeuse usando a relação de Pogson e os dados fornecidos.\n\nd) Determine qual seria o primeiro planeta que sobreviveria se Betelgeuse fosse um corpo celeste com massa $M = 10^4 M_{\\odot}$, ignorando sua gravidade e corona.",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m7",
       "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "M = -20 (si la galaxia estuviera a 10 pc)\n\nA energia mecânica do sistema é conservada. Em pontos A e B, o momento angular se conserva.\n\nComo os ângulos são de 90°, temos que:\n\nSe substituirmos em (EC.1):\n\n$\\sqrt{m_2^2 + m_3^2} = \\frac{m_2}{m_3}$\n\nPor isso, houve um $-160$ m/s, o que indica que a sonda foi lançada com 160 m/s em sentido contrário à velocidade da nave.",
       "dicas": [

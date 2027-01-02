@@ -9,7 +9,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "1. (Cristo Redentor - 10 pontos) O Cristo Redentor, localizado no Rio de Janeiro ($\\phi = 22^\\circ54'12''32$ S, $\\lambda = 43^\\circ10'12''12$ O, UTC-3), é uma das sete maravilhas do mundo moderno, sendo o mais célebre monumento brasileiro. A estátua encontra-se no topo do morro do Corcovado, o qual possui uma altitude de 710 m acima do nível do mar. A fotografia abaixo - capturada no dia 1 de fevereiro de 2019, às 18h 51min 04s - mostra um momento singular, no qual o Sol passa exatamente por trás do Cristo. Para simplificar, considere que no momento da foto, a borda superior do Sol aparentava \"tocar\" a ponta da cabeça do Cristo Redentor, enquanto a borda inferior do Sol aparentava \"tocar\" a base da estátua. No momento da foto em questão, a declinação do sol valia $-16^\\circ59'14''92$, e o horário de verão estava em vigência na cidade. A partir dessas informações, calcule, em metros, a altura do Cristo Redentor em relação ao topo do morro do Corcovado - isto é, da base da estátua até sua extremidade superior.\n\nObservações:\n\n• Despreze efeitos de refração atmosférica e da curvatura terrestre.\n\n• Considere que o observador encontrava-se ao nível do mar, e despreze a altura da câmera em relação ao solo.\n\n• A figura abaixo é meramente ilustrativa. Você não precisa realizar nenhuma medição a partir dela.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2022_2022p2ga_q01_fig1.png) (Figura 1: Fotografia do Sol passando por trás do Cristo Redentor. Fonte: Wikimedia)",
       "dicas": [
@@ -50,7 +50,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. (GPS - 10 pontos) O sistema de GPS consiste numa constelação de 24 satélites, todos contidos\n\nnuma órbita circular a uma altitude de h ≈ 20,2 × 10³ km em relação à superfície terrestre. Para\n\nassegurar a precisão na determinação da posição de objetos, o sistema deve levar em conta os\n\nefeitos da relatividade na datação dos dados. São eles: o efeito do campo gravitacional da Terra\n\ne o efeito da velocidade do observador móvel (o próprio satélite). A equação que determina a\n\ndilatação do tempo por um campo gravitacional associado a um objeto esfericamente simétrico\n\nde massa M é:\n\n∆t₁ = ∆t₀ $/ \\sqrt{1 - 2GM/(rc²)}$\n\nem que ∆t₁ é o intervalo de tempo entre dois eventos, medido por um observador a uma distância r do centro do campo; e ∆t₀ é o intervalo de tempo entre os eventos para um observador infinitamente distante do objeto.\n\nAo longo de um dia, determine qual o desvio, em µs, do relógio no referencial do GPS em relação ao referencial terrestre. Ele está adiantado ou atrasado?",
       "dicas": [
@@ -96,7 +96,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. (Estrela Ofuscada - 10 pontos) Em uma noite estrelada, Bruno, com seu telescópio, observa uma estrela de raio $R \\approx 3R_d$ e temperatura $T \\approx 10.000 \\text{ K}$. A distância até ela é de $d \\approx 10 \\text{ pc}$ e sua magnitude aparente é $m \\approx -1$. A estrela está rodeada por um grande envoltório esférico de poeira de raio de $2\"$ quando visto a partir da Terra, ofuscando seu brilho. Bruno, intrigado, pede que você calcule a temperatura do envoltório. Considere que sua espessura é desprezível em relação ao seu raio e ignore qualquer extinção interestelar - que não seja a causada pelo envoltório.",
       "dicas": [
@@ -147,7 +147,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. (Panspermia - 10 pontos) Recentemente, um estudo encontrou vestígios orgânicos possivelmente compatíveis com vida em rochas de halita na Formação Geológica de Browne, datada de 830 milhões de anos. Se confirmada por novos experimentos e estudos, a descoberta evidencia que a halita pode preservar vida por longos períodos de tempo, talvez em uma viagem espacial rumo à Terra. Segundo a hipótese da panspermia, a vida surgiu no espaço e foi trazida ao planeta por rochas espaciais, ou seja, mais que poeira das estrelas, seríamos verdadeiros filhos e filhas do espaço, ou pelo menos, descendentes de micro-organismos extra-terrestres.\n\nUm dos problemas da hipótese da panspermia é a elevada temperatura que atingem rochas em queda no planeta. Considere um asteroide esférico (coeficiente de arrasto $k_D \\approx 0,47$) de raio $r = 10\\,\\text{cm}$ formado integralmente por halita ($\\rho = 2,17\\,\\text{g/cm}^3$, calor específico $c = 1,16\\,\\text{J/g}\\cdot{}^\\circ\\text{C}$). Essa rocha advém de um local distante, muito fria e com velocidade baixa, e fricciona com a atmosfera terrestre ($\\rho_{ar} = 1,29\\,\\text{kg/m}^3$) até atingir o solo. Calcule a máxima temperatura que atinge o meteoro, dado que $0,002\\%$ da energia dissipada é utilizada para aquecê-lo.\n\nSe necessário, utilize que a força de arrasto é dada pela seguinte expressão, em que $A$ é a área de secção transversal e $v$ a velocidade relativa:\n\n$$F_D = \\frac{k_D \\rho_{ar} v^2 A}{2}$$",
       "dicas": [
@@ -193,7 +193,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. (Chuva de Meteoros - 20 pontos) Uma chuva de meteoros ocorre a 1,0 UA do Sol com velocidade heliocêntrica de 56,0 km/s, se movendo no sentido oposto ao da órbita da Terra. A uma distância de cerca de 100 km da superfície terrestre, a chuva se move exatamente em direção ao centro terrestre. Despreze efeitos atmosféricos da Terra, assim como sua rotação. Você também pode considerar a Terra uma esfera perfeita.\n\n(a) (12 pontos) Dependendo do ponto em que o observador se encontra na Terra, a velocidade angular que a chuva se movimenta no céu se altera drasticamente.\n\nCalcule a velocidade angular (em graus por segundo) para um observador que vê a chuva a uma altura de 30\" em seu céu.\n\n(b) (4 pontos) Calcule a velocidade angular (em graus por segundo) da chuva para um observador que a vê próxima do horizonte.\n\n(c) (4 pontos) Calcule a área da calota esférica (em km2) referente aos locais onde é possível avistar a chuva de meteoros",
       "dicas": [

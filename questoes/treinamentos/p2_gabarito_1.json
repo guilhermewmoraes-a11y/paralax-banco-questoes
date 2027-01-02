@@ -9,7 +9,7 @@
       "moduloId": "m7",
       "capituloId": "m5-cap02",
       "subtopico": "Galáxias & Cosmologia",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "1. Gurjão no gurjiverso (5 pontos) Em um dia normal para o padrão das seletivas, Gurjão vai ao mercado e acaba caindo em um universo paralelo onde as constantes cosmológicas assumem valores diferentes do universo em que vivemos. Intrigado, ele decide reviver um experimento clássico: Gurjão observa algumas galáxias e constrói o gráfico de sua velocidade radial em função da distância, conforme a figura abaixo. Determine a constante de Hubble para esse universo e explique brevemente seu método de estimativa.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q01_fig1.png)\n\nFigura 1: Dispersão de velocidade radial em função da distância para diferentes galáxias. Os dados são fictícios e específicos para o contexto da questão.",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. De olho no tucano (10 pontos) Depois de frustrações com um dobsoniano, Larissa decidiu investir em seu novo telescópio: um newtoniano f/7 de 15cm de abertura, no qual acoplou uma matriz CCD com 4 µm de largura de pixel e eficiência quântica de η = 0,80.\n\n(a) (5 pontos) Estime a contagem de fótons lidos ao se apontar o telescópio para 47 Tucanae (m = 4,91 mag) por um tempo ∆t = 60 s. Considere o visível centrado em 500 nm.\n\n(b) (5 pontos) Estime a quantidade de pixels ocupados pelo aglomerado, sabendo que seu diâmetro angular é de 43,8’.",
       "dicas": [
@@ -58,7 +58,7 @@
       "moduloId": "m7",
       "capituloId": "m5-cap02",
       "subtopico": "Galáxias & Cosmologia",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. Cosmologia Bantu (15 pontos) Ao longo da história, diferentes povos construíram cada qual sua forma particular de enxergar o universo. A cosmologia tradicional dos povos bantu é particularmente interessante pois apresenta uma série de paralelos com entendimentos de cosmologia física modernos.\n\nPara os bantu, o universo é resultado de uma força de fogo primordial [Kalûnga], a qual emergiu do vazio e originou toda a matéria num estado de magma e gás. O processo de resfriamento [nghodolo] deixa para trás estruturas sólidas e coesas, como planetas e luas. Ainda, a força primordial é responsável pela expansão contínua do universo [dingodingo dia mpiaya yayalanga].\n\nVamos tentar modelar um universo cuja expansão é causada pelo efeito de uma chama. Considere que o universo tenha uma certa densidade de energia $\\rho_{ptq}$ em um instante $t$, manifestada na forma de radiação.\n\nDepois de um intervalo $\\Delta t$, a chama terá emitido uma energia $\\Delta \\varepsilon$ conforme a radiação de um corpo negro, ou seja, proporcional a um fator de área e a um fator de temperatura à quarta, $\\Delta \\varepsilon_{emitida} = k T^4 \\cdot A$, onde $k$ é uma constante.\n\nA densidade de energia, portanto, segue $\\Delta \\rho_{emitida} = k T^4 \\cdot \\frac{dA}{dt}$ (correção: $\\Delta \\rho_{emitida} = C a^{-5}$).\n\nDetermine o valor de $A$ a partir do qual o universo está em expansão acelerada, em função de $\\rho$, $a$ e $G$.\n\nDado: Equação de Friedmann-Lemaítre em função da densidade de energia\n\n$$H^2 = \\frac{8\\pi G \\rho}{3}$$",
       "dicas": [
@@ -109,7 +109,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. Chicago (15 pontos)\n\nUalype mora na cidade de Chicago ($\\phi \\approx 41^\\circ 52'1\"$ N, $85^\\circ 40'1\"$ O) e adora assistir ao nascer do Sol todos os dias.\n\nEstime a razão entre a duração do nascer do Sol mais longo e do nascer do Sol mais curto que Ualype pode observar ao longo do ano. Considere que o nascer do Sol começa quando o primeiro ponto do disco do Sol toca o horizonte e termina no instante em que todos os pontos do Sol deixam de tocar o horizonte.\n\nIgnore a refração atmosférica e fique à vontade para realizar aproximações coerentes.",
       "dicas": [
@@ -160,7 +160,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "6. Modelo de Comprimento de Mistura (20 pontos)\n\nNessa questão, vamos estudar o Modelo de Comprimento de Mistura (em inglês, Mixing Length Theory, MLT), que é uma teoria para modelar a convecção estelar. Nesse modelo, considera-se que a convecção se dá pelo movimento de pacotes de matéria do interior estelar que possuem temperatura T_1 próxima a temperatura ambiente T do meio em que está situada. Dessa forma, o pacote de fluido, que está mais quente que o meio, se desloca um comprimento para cima devido apenas à força de empuxo, e após um deslocamento vertical l característico, esse pacote se mistura com o meio externo. Nesse modelo, considera-se que as constantes físicas do problema são aproximadamente constantes, uma vez que o deslocamento l é muito menor que os comprimentos característicos da estrela.\n\nEsse modelo, apesar de aproximado, é capaz de explicar a predominância do transporte de calor por radiação ou convecção em determinadas regiões da estrela\n\n**(a)** (6 pontos) A constante $Q$ representa como o material do meio varia de densidade com mudanças pequenas de temperatura, e é definida como $Q = \\frac{\\Delta \\rho}{\\Delta T}$. Expresse a aceleração $a$ do pacote de matéria de temperatura $T_1$ envolto em um meio de temperatura $T$ utilizando a constante $Q$ e a aceleração da gravidade $g$ no local de formação desse pacote de matéria. Dica:\n\n**(b)** (4 pontos) Nos casos de maior eficiência de convecção no MLT, a troca de calor entre o meio e o pacote ao longo de sua subida é mínima, de forma que o processo de subida pode ser considerado adiabático. Assim, com respeito, respectivamente, ao meio e ao pacote, define-se as constantes $\\beta$ e $\\beta_1$, que representam as variações de temperatura ao longo da subida do pacote na atmosfera (na direção $z$), como $\\beta = \\frac{\\Delta T}{\\Delta z}$ e $\\beta_1 = \\frac{\\Delta T_1}{\\Delta z}$ adiabático. Expresse como a diferença $(T_1 - T)$ varia conforme o tempo ($\\frac{\\Delta (T_1 - T)}{\\Delta t}$), em função da velocidade de subida do pacote, $v = \\frac{\\Delta z}{\\Delta t}$, e das constantes $\\beta$ e $\\beta_1$.\n\n**(c)** (6 pontos) Unindo as equações dos itens anteriores, é possível chegar na seguinte expressão. Determine a constante $C$. $\\frac{\\Delta a}{\\Delta t} = C \\cdot v$ onde $a = \\frac{\\Delta v}{\\Delta t}$ e $v = \\frac{\\Delta z}{\\Delta t}$\n\n**(d)** (4 pontos) Para que haja convecção, é esperado que o pacote de massa possa subir indefinidamente (até que se atinja o comprimento $l$), sem ficar preso em um movimento oscilatório. Determine os valores de $C$ para que haja convecção, em seguida, determine a relação entre $\\beta$ e $\\beta_1$ para isso ocorrer.",
       "dicas": [
@@ -186,7 +186,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "7. Poeira no Alto Espaço (25 pontos)\n\nHemétrio está em uma aventura no espaço! Em um sistema bem distante permeado por poeira, ele descreve uma órbita circular de raio $R$ em torno do buraco negro pLO-11 de massa $M$ e de raio bem pequeno. Repentinamente, sua tecnologia dá uma pane e um estouro faz com que a nave se distancie ligeiramente do buraco negro. Hemétrio percebe que a nave começa a fazer um Movimento Harmônico Simples na direção radial (tomando pLO-11 como origem). Qual é o período desse movimento, sabendo que a poeira remanescente da formação do sistema tem densidade $\\rho$? A imagem é apenas ilustrativa.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q07_fig1.png)",
       "dicas": [
@@ -237,7 +237,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -267,7 +267,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -298,7 +298,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Ruído Misterioso (80 pontos)\n\nAs Ejeções de Massa Coronal (EMC) são grandes erupções de plasma ocasionadas por alterações e perturbações locais no campo magnético coronal, caracterizadas pela ejeção de gases da coroa solar em altíssimas temperaturas. Quando essa matéria expelida se espalha pelo Sistema Solar, ela é chamada de tempestade solar. Esse evento representa uma grande preocupação para nós, pois sua interação com o campo magnético terrestre pode ocasionar intensas tempestades geomagnéticas, o que seria extremamente prejudicial aos sistemas de comunicação e distribuição elétrica.\n\nVisando prever esses eventos, a Heliofísica dispõe de diversos métodos de observação solar para prever a possibilidade de ocorrência de uma tempestade geomagnética. Dentre eles, temos a observação direta com sondas, como o STEREO A (Solar TErrestrial RElations Observatory), acoplado com diversos tipos de detectores CCD. Observe abaixo um registro de frames de uma EMC feito pelo detector da STEREO A.\n\n![Figura 1](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q10_fig1.png)\n\n![Figura 2](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q10_fig2.png)\n\n![Figura 3](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q10_fig3.png)\n\nFigura 4: Frames de uma EMC registrada pela STEREO A no dia 1 de setembro de 2014. Partindo da esquerda, temos um frame do início da EMC, um obtido uma hora depois e outro de 6 horas depois. No decorrer do tempo, a imagem começa a ser preenchida por grânulos brancos, indicando regiões de pixeis saturados.\n\nDados: $m_{\\pi^0} = 134.98 \\text{ MeV}/c^2$ e $m_p = 938.27 \\text{ MeV}/c^2$\n\nAmax = arccos $\\left( -\\frac{2p_π^0 c^2 m_p}{...} \\right)$\n\n**(a)** (5 pontos) Explique sucintamente por que os pixeis está granulando com pixeis saturados e qual o tipo de partícula predominantemente responsável por esse efeito.\n\n**(b)** (10 pontos) Em meio a tempestade de partículas ejetadas, diversas interações entre partículas ocorrem. Dentre elas, uma interação muito interessante, observada por um referencial inercial, é a de um próton de alta energia com um próton em repouso, criando um méson π0 entre outras partículas, por interação nuclear forte. Suponha que o π0 segue na mesma direção da velocidade inicial do próton e que a quantidade de partículas gerada é a mínima suficiente para obedecer às condições de contorno e as leis físicas que envolvem o problema. $p \\rightarrow p + \\pi^0$. Escreva a interação completa e a esquematize.\n\n**(c)** (25 pontos) Por mais que não seja uma partícula fundamental, o méson π0 é extremamente importante para a física, em estudos como quebras espontâneas de simetria, simetrias isospin, decaimentos anômalos e outras coisas divertidíssimas. Sendo assim, vamos supor que a STEREO A fosse equipada com um detector na faixa dos raios γ de altas energias. Suponha a ocorrência de um decaimento anômalo no qual um méson π0 gera dois fótons de mesma frequência, $\\pi^0 \\rightarrow \\gamma + \\gamma$, conhecido por anomalia de Adler-Bell-Jackiw. Determine a velocidade $v_{\\pi^0}$ do píon em função da frequência $\\nu$ dos fótons em seu referencial, além de constantes físicas. Para isso suponha que os fótons são detectados radialmente e, portanto, apenas efeitos relativísticos radiais precisam ser considerados.\n\n**(d)** (25 pontos) A compreensão da natureza fundamental da matéria depende fortemente dos estudos em torno das interações entre partículas. Para a compreensão desses fenômenos em laboratório, feixes de partículas são acelerados em velocidade próximas da velocidade para gerar colisões semelhantes as que ocorrem no espaço. Sendo assim, determine a velocidade do próton do item anterior em termos da velocidade da luz $c$, do momento do píon $p_{\\pi^0}$, da amplitude de espalhamento $A$ (ângulo de abertura das partículas geradas), da frequência da radiação detectada $\\nu$ e de constantes fundamentais.\n\n**(e)** (15 pontos) Mostre que a amplitude de espalhamento máxima $A_{max}$ da colisão é dada pelo resultado abaixo e encontre a velocidade limite do $\\pi^0$ associada a esse valor. $A_{max} = \\arccos \\left( -\\frac{2p_π^0 c^2 m_p}{...} \\right)$",
       "dicas": [

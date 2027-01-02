@@ -9,7 +9,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "Anti-Terra\n\nImagine que a Anti-Terra realmente exista e se mova exatamente ao longo da órbita da Terra, de modo que passe por seu apogeu no momento em que a Terra passa por seu periastro e vice-versa. Desprezar a interação gravitacional entre a Terra e a Anti-Terra.\n\nSuponha que a Terra esteja em seu periastro, a Anti-Terra em seu apogeu em algum momento. Qual deles e em quanto tempo mais cedo cruzará o eixo menor da órbita? Os observadores poderão detectar a Anti-Terra quando a Terra cruzar o eixo menor da órbita?",
       "alternativas": [
@@ -51,7 +51,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "4\n\nRed Skies\n\nUm binário estelar próximo consiste em dois componentes com a mesma brilho no banda V:\n\n| № | Espectral class | True 𝐵´ 𝑉 | True 𝑈´ 𝐵 |\n| ---|---|---|--- |\n| 1 | M2 | 1.8 | 2.1 |\n| 2 | B8 | -0.1 | -0.6 |\n\nDetermine os índices de cor do binário estelar após passar pelo ar terrestre a uma altitude de 45°. Qual dos componentes tem maior excesso de cor devido à absorção atmosférica? Considere apenas dispersão Rayleigh $\\sigma \\propto \\lambda^{-4}$, com absorção $A_V = 0.30$ m na banda V no zênite.\n\n**Nota:** O valor $m$ representa magnitude.",
       "alternativas": [
@@ -92,7 +92,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "O eclipse da Lua sobre uma estrela começa no Polo Norte terrestre e termina em um ponto com latitude 33°N (33 minutos de grau) no meridiano principal (longitude 0°) às 0h locais. Determine as coordenadas equatoriais da estrela e a data do eclipse.",
       "dicas": [
@@ -118,7 +118,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Um satélite está se movendo em uma órbita geocêntrica polar com excentricidade $e = 0.55$, argumento do pericentro $\\omega = 270^\\circ$ e semi-eixo maior $a = 15400 \\text{ km}$. Imagine que um observador está no Polo Norte da Terra. O satélite emite uma sinal com frequência de $2.4 \\text{ GHz}$. Em algum momento, o satélite é observado no horizonte.\n\nEstime:",
       "dicas": [
@@ -143,7 +143,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Um planeta com rotação síncrona orbita uma estrela em órbita circular. O planeta não possui atmosfera, mas o sistema está envolvido por um grande nebula esférica homogênea de gás. Essa nebula não absorve luz, mas apenas a dispersa isotropicamente e com as mesmas propriedades de dispersão para todos os comprimentos de onda.\n\nA temperatura superficial do planeta no ponto que enfrenta a estrela é duas vezes maior do que o ponto oposto. A magnitude aparente do Sol na superfície do planeta é 20m. Calcule a distância ao sistema. Ignore extinção interestelar.",
       "dicas": [
@@ -168,7 +168,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Portanto,\n\n$\\frac{1}{8}\\pi l^2 \\approx \\frac{15 R^2}{\\tau}$.\n\nO segundo equação não tem soluções para $\\tau$, a menos que consideremos o \"modelo próximo\" $l \\ll R$ com aproximação grosseira. Neste caso, o fragmento de neblina próxima ao planeta pode ser considerado uma camada plana com profundidade óptica $\\tau < 1$, iluminada com fluxo energético $J_S$. Ele difunde $\\tau$-parte do fluxo incidente para o lado externo e interno da neblina:\n\n$J_{N0} = \\frac{\\tau}{2} J_S$.\n\nPara satisfazer a relação de temperatura,\n\n$J_S = 16 J_{N0}$,\n\ndessa forma, obtemos o valor mínimo de $\\tau_{min} = \\frac{1}{8}$.\n\nGeralmente, devemos escrever a condição final sobre a profundidade óptica:\n\n$\\tau > \\frac{1}{8}$.\n\nO Sol tem magnitude absoluta $M_d = 4.74m$ e magnitude aparente $m = -20m$. Tomando o logaritmo da lei de Beer (1), obtemos a equação para a distância $r$:\n\n$m = M - 5 + 5 \\log_{10} r - 2.5 \\log_{10}(e \\tau)$.\n\nFinalmente,\n\n$\\log_{10} r < 4.03$\n\n$r > 11 \\text{ kpc}$.",
       "dicas": [

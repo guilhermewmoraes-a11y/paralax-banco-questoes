@@ -9,7 +9,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "A estrela Nenque (HD 6434200) foi descoberta a possuir um planeta denominado Eyeke, cujo período orbital é de $T = 5.98 \\times 10^7$ segundos. A distância entre Nenque e Eyeke é $s_{\\text{Nenque}} = 2.34 \\times 10^{11}$ metros.\n\nA aceleração gravitacional em Eyeke devido a Nenque é $g = 9,81 \\, \\mathrm{m/s^2}$. Determine a relação da massa de Nenque ($\\rho_{\\text{Nenque}}$), assumindo que o movimento orbital de Eyeke é circular e que a massa do Eyeke é desprezível.\n\nNota cultural: Os nomes Nenque significa \"Sol\" e Eyeke significa \"planeta\" (União Astronómica Internacional).",
       "dicas": [
@@ -50,7 +50,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -84,7 +84,7 @@
       "moduloId": "m6",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -135,7 +135,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -166,7 +166,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Uma estrela da sequência principal, que se encontra a 160 anos-luz de distância e esteja girando rapidamente em torno de seu eixo de rotação, tem magnitude aparente de 0,42 e cor B-V igual a −0,09. Orbitando a estrela foi descoberto um exoplaneta com uma massa muito menor que a do Sol e com uma órbita circular de período igual a 100 dias.",
       "dicas": [

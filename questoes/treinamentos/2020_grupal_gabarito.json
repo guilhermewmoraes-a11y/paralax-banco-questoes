@@ -9,7 +9,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "A figura deve ter a forma do painel principal da abaixo de Hawkins et al. 2013\n\nb) aplicando o log dos dois lados a expressão fica\n\n$\\log(\\xi(r)$) = -\\gamma_0 $+ \\gamma \\log(r)$\n\nc) a reta deve ser como na figura acima\n\nd) calculando em pontos convenientes dos eixos, o coeficiente angular, ou da lei de potência deve estar em torno de 1,6.\n\nO valor original do artigo é de 1,67.",
       "dicas": [
@@ -50,7 +50,7 @@
       "moduloId": "m1",
       "capituloId": "m5-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -82,7 +82,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

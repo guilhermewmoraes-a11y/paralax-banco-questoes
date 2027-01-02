@@ -9,7 +9,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. Nascer do Sol Miguel vive em uma ilha isolada no oceano pacífico sul, em uma longitude $\\lambda = 176^09^{13}7,7\"$W. Ao longo do ano, o local onde o Sol nasce visto por Miguel varia $\\Delta A = 67^038^{1}$ no horizonte. Para os dois primeiros itens, desconsidere a refração atmosférica. Com essas informações, descubra:",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {

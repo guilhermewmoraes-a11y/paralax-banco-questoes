@@ -9,7 +9,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Radiação de Corpo Negro\n\nLista 5\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l5ga_q01_fig1.png)\n\nA Lei de Wien para a radiação de corpo negro é dada por $B_{\\lambda} = \\frac{2hc^2}{\\lambda^5} \\cdot \\frac{1}{e^{h c / (\\lambda k T)} - 1}$, onde $B_{\\lambda}$ é a intensidade espectral em função do comprimento de onda $\\lambda$, $c$ é a velocidade da luz, $h$ é a constante de Planck, $k$ é a constante de Boltzmann e $T$ é a temperatura absoluta.\n\nPara determinar a temperatura de um corpo negro com base na curva de radiação observada (Figura 1), considere as seguintes alternativas:\n\n**(a)** Da Lei de Wien: $B_{\\lambda} = \\frac{2hc^2}{\\lambda^5} \\cdot \\frac{1}{e^{h c / (\\lambda k T)} - 1}$. Isolando-se a temperatura: $T = \\frac{h c}{\\lambda k} \\ln\\left(1 + \\frac{2hc^2}{\\lambda^5}\\right)$. Chega-se a um valor de $T = 7140$ K (Um procedimento análogo pode ser feito com $B_{\\nu}$).\n\n**(b)** Primeiramente, a aproximação de Wien usa a condição: $\\frac{h c}{\\lambda k T} \\approx 1$. De modo que: $e^{(h c / (\\lambda k T))} \\approx e$. Já a aproximação de Rayleigh-Jeans usa a condição em que $\\frac{h c}{\\lambda k T} \\ll 1$, resultando no desvio percentual: $\\text{Wien: } \\left| \\frac{3,86 \\times 10^{13} - 4,11 \\times 10^{13}}{4,11 \\times 10^{13}} \\right| \\times 100\\% = -6,08\\%$ $\\text{Rayleigh-Jeans: } \\left| \\frac{2,33 \\times 10^{14} - 4,11 \\times 10^{13}}{4,11 \\times 10^{13}} \\right| \\times 100\\% = 467\\%$ Logo, a aproximação de Wien seria a mais adequada para esse caso, pois retorna um menor desvio percentual.\n\n**(c)** Para os itens abaixo, usaremos o programa Excel, por ser o mais acessível. Há algumas limitações, as quais devem ser levadas em conta na resolução. A curva é dada abaixo:\n\n**(d)** Da lei de deslocamento de Wien: $\\lambda_{\\text{max}} = \\frac{2,898 \\times 10^{-3} \\, \\text{m}\\cdot\\text{K}}{T}$. Isso se deve ao fato de a lei de deslocamento de Wien ser obtida diretamente da curva de Planck. Ela é apenas uma expressão para o ponto de máximo do gráfico, deduzida igualando-se a derivada de $B_{\\lambda}$ em relação a $\\lambda$ a 0. Caso os valores sejam ligeiramente diferentes, o erro provavelmente está associado à quantidade de pontos plotados (caso a curva não seja contínua) ou às aproximações no procedimento de obtenção das medidas a partir do gráfico.\n\n**(e)** O fluxo bolométrico é obtido multiplicando-se a intensidade total (que é a área sob a curva) por $\\pi$ (a dedução é feita a partir de uma integral). Daí a importância do intervalo de comprimentos de onda da curva do item c): como se deve calcular a área sob a curva de $\\lambda = 0$ até $\\lambda \\rightarrow \\infty$, é essencial que a curva comece e termine em regiões em que $B_{\\lambda} \\rightarrow 0$. Calcularemos a área sob a curva usando a aproximação numérica de integrais denominada regra dos trapézios. O método descrito pode ser feito no Excel ou Google Sheets.",
       "dicas": [
@@ -36,7 +36,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -83,7 +83,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

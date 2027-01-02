@@ -9,7 +9,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "LSST (15 pontos)\n\nO LSST, ou Legacy Survey of Space and Time (tradução livre: Levantamento para o Legado do Espaço e do Tempo), é um levantamento astronômico, ou seja, um estudo do céu como um todo. O LSST será feito no Observatório Vera C. Rubin, nomeado em homenagem à astrônoma estadunidense que determinou, além de outras coisas, que as curvas de rotação de galáxias não eram explicadas pela matéria observada.\n\nO Observatório Rubin ficará no Cerro Páchon, uma montanha no deserto do Atacama, no Chile.\n\nEsse levantamento tem como objetivo principal entender a matéria e a energia escura, além de realizar um inventário de objetos do sistema solar, buscar por transientes e mapear a via láctea e a sua vizinhança.\n\nPara isso, o LSST observará cerca de metade do céu, ou 18,000 graus quadrados durante um período de 10 anos (2025-2035).\n\nPara que seja possível realizar tamanha tarefa, foi necessário projetar um telescópio e uma câmera que esteja pronto para o desafio. Nessa questão, estudaremos um pouco sobre a instrumentação que torna o LSST possível, incluindo a maior câmera digital existente.\n\n(a) (7 pontos) Observe a imagem a seguir:\n\n![Figura 1](/questoes/imagens/astronomia/treinamentos/trein_2025_p3gabari_q01_fig1.png)\n\nFigura 1: Plano focal do LSST (diâmetro de 64 cm, ilustrado pelo círculo maior), um mosaico que fornece 3.2 gigapixels por imagem; a Lua (30 minutos de arco) ilustra o tamanho do campo de visão.\n\nCrédito: Rubin Observatory/NSF/AURA.\n\nA partir das informações dadas na legenda, determine o campo de visão em graus e a resolução angular do CCD em segundos de arco por píxel. Estime também o tamanho do pixel em µm e assim calcule a escala de placa. Sabendo que o seeing mediano no pico do Cerro Páchon, onde ficará o Observatório Rubin, é de 0.7 segundos de arco, determine se o LSST será limitado pelo seeing ou pela resolução do CCD.\n\n(b) (8 pontos) Leia as alternativas a seguir e marque verdadeiro ou falso, justificando em ambos os casos. Respostas sem uma justificativa correta não serão contabilizadas.\n\n(a) Um telescópio grande como o LSST (8m) que precisa se mover rapidamente entre cada observação precisa uma grande razão focal para facilitar esses movimentos.\n\n(b) O uso da óptica adaptativa se torna mais fácil quanto maior o campo de visão.\n\n(c) A razão sinal-ruído de uma observação feita por um telescópio é proporcional ao tempo de exposição.\n\n(d) O seeing muda quando mudamos o filtro pelo qual fazemos a observação.",
       "dicas": [
@@ -55,7 +55,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. Ano Bissexto (15 Pontos)\n\nVocê tem as seguintes informações:\n\n• Duração do ano sideral em dias siderais: 366.256363\n\n• Período de precessão dos equinócios: 25780.00 anos siderais\n\n**(a)** (3 pontos) Utilizando-se apenas das informações dadas, qual é a duração do ano tropical em dias solares?\n\n**(b)** (4,5 pontos) Muitas pessoas pensam que um ano bissexto ocorre simplesmente em anos múltiplos de 4. No entanto, o calendário gregoriano (nosso atual calendário) possui regras adicionais para anos que são múltiplos de 100 e 400. Explique quais são essas ações extras para os anos múltiplos de 100 e 400, e por que elas são necessárias. Para justificar numericamente, utilize a duração do ano, arredondando-a para a quarta casa decimal com o algarismo sendo 5 (Ex: XXX,XXX5) como foi acordado em nosso calendário.\n\n**(c)** (3 pontos) Se não fizéssemos a aproximação anterior, com base nas regras do calendário gregoriano, após quantos anos teríamos um desvio acumulado de um dia em relação às estações?\n\n**(d)** (4,5 pontos) Elchym deu um soco na Terra e o seu período de precessão diminuiu para 2340 anos siderais. Qual nova regra deve ser adotada para anos bissextos?",
       "dicas": [
@@ -80,7 +80,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -111,7 +111,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. Correção Bolométrica (20 pontos)\n\nCorreção Bolométrica (BC) é o valor de correção para se obter a magnitude bolométrica a partir da magnitude de um dado filtro $x$:\n\n$$m_{\\text{bol}} = m_x - BC_x.$$\n\nA magnitude $m_x$ de um filtro qualquer é definida de forma que sua correção bolométrica é nula para uma estrela de tipo espectral F5 ($T_{\\text{F5}} = 6550\\text{ K}$). Considere que o filtro da banda B possui comprimento de onda central $\\lambda_B = 436\\text{ nm}$ e funciona como filtro ideal com largura de banda $\\Delta\\lambda_B = 94\\text{ nm}$. Sobre esse sistema de magnitudes, responda:\n\nDados:\n\ni) A densidade de radiação, por unidade de comprimento de onda, por unidade de esfero-radiano pode ser aproximada pela expressão de Wien\n\n$$B_\\lambda(T, \\lambda) = \\frac{2hc^2}{\\lambda^5} e^{-\\frac{hc}{\\lambda kT}} \\quad \\text{para } \\frac{hc}{\\lambda kT} = 1.$$\n\nii) Um passarinho que sabe integrar por partes uma vez te disse que\n\n$$\\int_{-a}^{x} e^{-a/x} x^{-5}\\,dx = e^{-a/x}\\left(\\frac{a^4}{x^3} + \\frac{3a^2}{x^2} + \\frac{6a}{x} + 6\\right) + C$$\n\n(a) (10 pontos) Calcule a razão $F_{0,\\text{bol}} / F_{0,B}$, sendo $F_{0,\\text{bol}}$ e $F_{0,B}$ os fluxos que possuem magnitudes nulas no sistema bolométrico e na banda B, respectivamente.\n\n(b) (10 pontos) Calcule $BC_B$ para uma estrela de temperatura $T = 4000\\text{ K}$",
       "dicas": [
@@ -152,7 +152,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -182,7 +182,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "6. Maranhão (20 pontos)\n\nHemettrius, aluno do MIT (Instituto Tecnológico do Maranhão), acaba de testar na sua faculdade um sensor de meteoros muito especial: ele só detecta a trilha de ionização se ela for perfeitamente perpendicular à linha de visada do sensor. Ou seja, se o sensor aponta para um ponto P, o radiante da chuva, ou o ponto de origem aparente, está a 90° de distância de P.\n\nÀs 10:32, horário local, Hemettrius detectou meteoros no horizonte, exatamente na direção leste. Animado com seu brinquedinho novo, ele girou o sensor em 40,0° ao longo do horizonte, para o sul. Após o giro, ele só voltou a detectar meteoros da mesma chuva às 12:32.\n\nConsiderando a ascensão reta do Sol nesse dia de aproximadamente 7h25min, e ignorando a equação do tempo e a diferença entre horário solar e civil, ajude nosso querido Hemettrius e encontre as coordenadas equatoriais do radiante dessa chuva de meteoros. Considere também que o radiante esteve sempre acima do horizonte nas duas observações e Maranhão está em 42,0°N.",
       "dicas": [
@@ -207,7 +207,7 @@
       "moduloId": "m1",
       "capituloId": "m5-cap02",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "7. Inflação (30 pontos)\n\nA teoria da inflação cósmica propõe um rápido período de expansão acelerada do universo logo após o Big Bang que elegantemente soluciona alguns dos desafios que o modelo padrão da Cosmologia ($\\Lambda$CDM) não consegue explicar: o problema do horizonte; a geometria essencialmente plana do universo; e a ausência de monopolos magnéticos. Nessa questão, exploraremos condições físicas para a ocorrência da inflação e como ela pode ser alimentada pela dinâmica de um campo escalar. Assuma, nos itens que seguem, um universo plano e dominado por uma componente com equação de estado $P = w\\varepsilon$, em que $P$ é sua pressão e $\\varepsilon = \\rho c^2$ a densidade de energia.\n\n**(a)** (3 pontos) A densidade em termos do fator de escala pode ser escrita como\n\n$$\\rho(a) \\propto a^n.$$\n\nEncontre o expoente $n$ em termos de $w$.\n\n**(b)** (7 pontos) Para que o universo esteja em um regime inflacionário, requeremos expansão acelerada ($\\ddot{a} > 0$). Mostre que, para isso, devemos ter:\n\n$$w < w_c.$$\n\nE determine $w_c$.\n\nAgora, assuma que a componente é um tipo de matéria uniformemente distribuída no espaço, descrita por uma função escalar $\\phi = \\phi(t)$ (campo escalar homogêneo) associada a um potencial $V(\\phi)$. É fornecido que sua densidade de energia e pressão são dadas por:\n\n$$\\varepsilon = \\frac{1}{2}\\dot{\\phi}^2 + V(\\phi), \\quad P = \\frac{1}{2}\\dot{\\phi}^2 - V(\\phi).$$\n\n**(c)** (2 pontos) Verifique que, para $V \\gg \\dot{\\phi}^2$, o campo escalar respeita a condição do item (b).\n\n**(d)** (4 pontos) Encontre $\\dot{H}$ em termos de $\\dot{\\phi}$ e $M_{\\text{Pl}} \\equiv 1/\\sqrt{8\\pi G}$.\n\n**(e)** (14 pontos) Considere um potencial exponencial do tipo:\n\n$$V(\\phi) = V_0 e^{-\\lambda \\phi / M_{\\text{Pl}}},$$\n\nonde $V_0$ e $\\lambda$ são constantes. Supondo soluções para $\\phi(t)$ e $a(t)$ do tipo\n\n$$\\phi(t) = \\alpha \\ln(\\beta t), \\quad a(t) = \\left(\\frac{t}{t_0}\\right)^\\gamma,$$\n\ncom $\\alpha$, $\\beta$, $\\gamma$ e $t_0$ constantes: (i) determine $\\alpha$, $\\beta$ e $\\gamma$, em termos de $\\lambda$, $V_0$ e $M_{\\text{Pl}}$; (ii) sendo o fim da inflação definido por $\\ddot{a} = 0$, mostre que o período inflacionário desse universo nunca cessa caso $\\lambda < \\sqrt{2}$.\n\nDica: Substitua $\\phi(t)$ e $a(t)$ na primeira equação de Friedmann e na relação encontrada no item passado.",
       "dicas": [
@@ -232,7 +232,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "8. Can You Hear The Music? (30 pontos)\n\nMuitos lembram de Julius Robert Oppenheimer como o pai da bomba atômica. Porém, poucos sabem que ele também contribuiu para a ciência com uma equação importante para o entendimento da estrutura de uma estrela considerando a Relatividade Geral.\n\nPara um corpo simetricamente esférico que não rota, pode valer o equilíbrio hidrostático dado pela Equação de Tolman-Oppenheimer-Volkoff:\n\n$$dP/dr = - (\\rho + P/c²) * [G m(r) c² + 4\\pi G r³ P] / [r (c² - 2 G m(r))]$$\n\nNesta questão, trataremos de uma estrela de nêutrons no limite de se tornar um buraco negro, isto é, incompressível e de densidade uniforme.\n\n**(a)** (4 pontos) Quais seriam as condições necessárias para que a Equação de TOV se aproxime do seu caso clássico?\n\n**(b)** (15 pontos) Agora, considerando a equação do caso geral, deduza uma expressão para a pressão no centro da estrela de nêutrons, em função de sua massa M, seu raio R e constantes físicas. Dica 1: Se necessário, utilize as integrais abaixo: $\\int dx (ax - 1)/x = \\ln |(ax^2 - 1)|/2a + C$ $\\int dx / (x^2 - ax) = \\ln |(a x - 1)/(a)| + C$\n\nDica 2: Se achar plausível, utilize a mudança de variável u = ρc² + P, em que ρ é a densidade da estrela, c é a velocidade da luz e P é a pressão em algum ponto.\n\n**(c)** (7 pontos) Sabendo disso, o que seria o limite mínimo para o raio da estrela de nêutrons em função de sua massa M e constantes físicas?\n\n**(d)** (4 pontos) Encontre a máxima massa de uma estrela de nêutrons em massas solares, sabendo da densidade típica de uma estrela de nêutrons incompressível ρn = 3.7 × 10^17 kg/m³.",
       "dicas": [
@@ -257,7 +257,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "10. O Devorar de Kronos (70 pontos)\n\nOs sistemas de anéis planetários são complexas formações compostas por partículas de gelo, poeira e rochas que orbitam um planeta, criando um disco ao seu redor. Presentes principalmente nos gigantes gasosos do Sistema Solar, esses anéis variam em tamanho, densidade e composição, sendo os de Saturno (Kronos) os mais notórios.\n\nA origem desses anéis ainda é debatida, mas as principais hipóteses sugerem que podem ter se formado a partir da destruição de luas ou cometas que chegaram perto demais dos planetas e foram despedaçados pelas forças de maré, ou então serem remanescentes de material primordial que nunca se aglutinou para formar satélites.\n\nPara os itens a seguir, adote MS = 5,7 × 10^26 kg para a massa de Saturno, RS = 5,8 × 10^8 m para o seu raio e aS = 1,43 × 10^12 m para a sua distância ao Sol. Além disso, deixe as respostas finais algébricas em termos somente das variáveis definidas no enunciado da questão e de constantes fundamentais.\n\n**(a)** (4 pontos) Considere um satélite natural esférico, rígido e homogêneo que orbita Saturno. Sabendo que sua densidade é ρ = 1,9 g/cm³, o quão próximo do centro de Saturno esse satélite deve chegar para que comece a se fragmentar? Assuma que o satélite não rotaciona.\n\n**(b)** (5 pontos) Determine uma expressão para a distância do item anterior, agora considerando que o satélite rotaciona com velocidade angular ω em torno de seu próprio eixo.\n\n**(c)** (2 pontos) Na prática, nenhum satélite natural é completamente rígido como o do item (a). Alguns satélites até se aproximam mais de fluídos. Nesse sentido, espera-se que a distância para que uma lua real se desintegre seja maior ou menor que a calculada no item (a), admitindo que ela tenha a mesma densidade ρ? Justifique.\n\n**(d)** (8 pontos) Estime uma expressão para a taxa aproximada com que a partícula de poeira perde momento angular. Denote o momento angular por J e deixe a expressão em função de J. Dica: Modele a reemissão de radiação como se a partícula estivesse perdendo uma massa efetiva dm, associada à energia irradiada via E = mc².\n\n**(e)** (12 pontos)\n\n**(f)** (2 pontos) Compare o valor calculado no item anterior com a idade estimada do Sistema Solar (4,6 Gyr). Com base nessa comparação, o que pode-se afirmar a respeito da permanência do anel E do sistema de Saturno?\n\n**(g)** (8 pontos) Demonstre a fórmula dada. Para os itens abaixo, considere um pequeno grão de poeira esférico de raio R e densidade ρ em órbita circular ao redor de Saturno. Admita que a partícula absorve 100% da radiação solar incidente e que se encontra em equilíbrio.\n\n**(h)** (12 pontos) Encontre a expressão para a taxa de perda de momento angular dessa partícula utilizando a fórmula da aberração da luz.\n\n**(i)** Encontre uma expressão para t, o tempo que a partícula, inicialmente em uma órbita de raio r0 em torno de Saturno, leva para chegar à superfície do planeta devido à perda gradual de momento angular. Considere que a órbita da partícula é sempre aproximadamente circular e que sua distância ao Sol é constante. (ii) O raio médio das partículas de poeira do anel E de Saturno é de 1 µm. Se a densidade dessas partículas é 3,0 g/cm³, quanto tempo uma partícula típica do anel E levaria para espiralar até Saturno a partir de uma distância inicial 5RS?",
       "dicas": [

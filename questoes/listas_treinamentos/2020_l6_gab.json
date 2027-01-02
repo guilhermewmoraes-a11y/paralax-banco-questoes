@@ -9,7 +9,7 @@
       "moduloId": "m7",
       "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Aglomerado de Jiang - Gabarito\n\nLista 6\n\n(Questão adaptada a partir das notas de aula da disciplina AST1100 da Universidade de Oslo).\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l6ga_q02_fig1.png)\n\nSeja R o raio do aglomerado em Mpc: $R = \\theta d = 32^\\circ \\cdot \\frac{\\pi}{60} \\cdot \\frac{180}{85} = 0,79$ Mpc\n\nA componente radial da velocidade de cada galáxia pode ser escrita como: $v_r = v_{rpagl} + v_{rprel}$ Sendo $v_{rpagl}$ a velocidade radial do aglomerado em relação à Terra e $v_{rprel}$ a velocidade radial da galáxia em relação ao centro de massa do aglomere. As velocidades das galáxias em relação ao centro de massa são aleatórias (movimento caótico), de modo que, para um número suficientemente grande de galáxias: $\\frac{1}{N} \\sum_{j=1}^{N} v_{rprel}$ ≈ 0. Assim, a média dos valores de $v_r$ da tabela resulta, aproximadamente, o valor de $v_{rpagl}$,\n\nPara demonstrar, usaremos o Teorema do Virial. Assumindo que o sistema esteja em equilíbrio, o teorema afirma que: $2\\langle K \\rangle + \\langle V \\rangle = 0$ sendo, para um longo período de tempo, $\\langle y \\rangle = \\lim_{\\tau \\to \\infty} \\frac{1}{\\tau} \\int_0^{\\tau} dt$. Mas, no caso do Aglomerado de Jiang, não dispomos de informações sobre um longo período de tempo, apenas de uma grande quantidade de \"partículas\" (as galáxias). Podemos usar a hipótese de ergodicidade: \"se um sistema vinculado possui um grande número de partículas ($N \\to \\infty$), analisá-las em um único instante seria equivalente a analisar o sistema por um grande período de tempo ($\\tau \\to \\infty$)\". Matematicamente, vale a equivalência: $\\lim_{\\tau \\to \\infty} \\frac{1}{\\tau} \\int_0^{\\tau} dt = \\lim_{N \\to \\infty} \\frac{1}{N} \\sum_{j=1}^{N}$\n\n**(a)** Seja R o raio do aglomerado em Mpc: $R = \\theta d = 32^\\circ \\cdot \\frac{\\pi}{60} \\cdot \\frac{180}{85} = 0,79$ Mpc\n\n**(b)** A componente radial da velocidade de cada galáxia pode ser escrita como: $v_r = v_{rpagl} + v_{rprel}$ Sendo $v_{rpagl}$ a velocidade radial do aglomerado em relação à Terra e $v_{rprel}$ a velocidade radial da galáxia em relação ao centro de massa do aglomere. As velocidades das galáxias em relação ao centro de massa são aleatórias (movimento caótico), de modo que, para um número suficientemente grande de galáxias: $\\frac{1}{N} \\sum_{j=1}^{N} v_{rprel}$ ≈ 0. Assim, a média dos valores de $v_r$ da tabela resulta, aproximadamente, o valor de $v_{rpagl}$\n\n**(c)** Para demonstrar, usaremos o Teorema do Virial. Assumindo que o sistema esteja em equilíbrio, o teorema afirma que: $2\\langle K \\rangle + \\langle V \\rangle = 0$ sendo, para um longo período de tempo, $\\langle y \\rangle = \\lim_{\\tau \\to \\infty} \\frac{1}{\\tau} \\int_0^{\\tau} dt$. Mas, no caso do Aglomerado de Jiang, não dispomos de informações sobre um longo período de tempo, apenas de uma grande quantidade de \"partículas\" (as galáxias). Podemos usar a hipótese de ergodicidade: \"se um sistema vinculado possui um grande número de partículas ($N \\to \\infty$), analisá-las em um único instante seria equivalente a analisar o sistema por um grande período de tempo ($\\tau \\to \\infty$)\". Matematicamente, vale a equivalência: $\\lim_{\\tau \\to \\infty} \\frac{1}{\\tau} \\int_0^{\\tau} dt = \\lim_{N \\to \\infty} \\frac{1}{N} \\sum_{j=1}^{N}$",
       "dicas": [
@@ -35,7 +35,7 @@
       "moduloId": "m7",
       "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -86,7 +86,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -129,7 +129,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -188,7 +188,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

@@ -9,7 +9,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. Astronáutica Solar (10 pontos)\n\nNa superfície do Sol, aparece uma mancha solar estacionária (sem movimento próprio) sobre o equador. Para estudá-lo, uma espaçonave é lançada para orbitar o Sol de forma que fique constantemente sobre esta mancha. Devido à construção dos instrumentos da espaçonave, ela só pode transmitir dados na direção oposto ao ponto de observação, e o ângulo do campo de visão da antena é θ = 3°.\n\na) Com que frequência e por quanto tempo o sinal deste satélite pode ser recebido na Terra?\n\nConsidere as órbitas da nave e da Terra como circulares. A órbita da Terra é considerada coincidente com o plano equatorial do Sol e da órbita da nave. O período sideral de rotação axial do Sol no equador é de 24,47 dias.",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. Fótons Marcianos (9 pontos)\n\nEm um telescópio com diâmetro de 20 cm e distância focal de 1000 mm (razão focal f/5), Marte é fotografado durante uma grande oposição (a distância entre Marte e a Terra é de 0,38 u.a.) usando uma matriz CCD com tamanho de pixel de 5 µm por lado.\n\na) Quantos pixels Marte ocupa? (6 pontos)\n\nb) Quantos fótons haverá em cada pixel, se usarmos um tempo de exposição de 1/200 de segundo? (3 pontos)\n\nSuponha que o CCD seja 100% eficiente e que 1 x 10^6 fótons por segundo por cm² cheguem de uma estrela de magnitude 0. A magnitude estelar de Marte durante grandes oposições é -2,9.",
       "dicas": [

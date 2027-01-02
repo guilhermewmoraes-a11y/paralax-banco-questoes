@@ -9,7 +9,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Fulano Astronomias (10 pontos)\n\nObservações de uma estrela hipotética da classe M, pertencente à sequência principal e localizada a d = 1,3 pc de distância mostram que seu fluxo tem quedas periódicas regulares a cada 11 dias, o que indicaria a possibilidade de um exoplaneta em órbita da estrela.\n\nSabendo que a magnitude aparente dessa estrela vista da Terra é m = 7,87 e que estrelas da sequência principal obedecem à relação L 9 M 3 de massa-luminosidade, encontre o semi-eixo maior da órbita do possível exoplaneta. Despreze quaisquer efeitos de extinção.",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Em Itabaiana (PB) (Φita \" 7\\u2084191462 S, λita \" 35\\u2084191592 O), um observador localiza o Sol com altura h = 43\\u2084451262 e azimute A = 82\\u2084241402, medido a partir do Norte em sentido Leste. No mesmo instante, um observador em Penang (ϕpen \" 5\\u208417172 N) visualiza o Sol no horizonte durante o ocaso. Com isso, calcule a longitude da cidade para que a localizemos no globo. Considere que as observações ocorram no equinócio de outono do hemisfério norte.",
       "dicas": [
@@ -59,7 +59,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. Nédra e Zapiza (12 pontos)\n\nDuas estrelas fictícias, Nédra e Zapiza, se formaram simultaneamente no mesmo local do espaço.\n\nUma vez criadas, considere, por simplicidade, que as estrelas partiram com velocidades de mesmo módulo em sentidos opostos, e se mantiveram em movimento retilíneo e uniforme. Atualmente,\n\nambolas são observadas sobre o mesmo meridiano, com as seguintes propriedades astrométricas:\n\n• Declinação de Nédra: $\\delta_1 = 34,3\"$\n\n• Movimento próprio de Nédra: $\\mu_1 = 44,7$ mas/ano (milissegundos de arco por ano)\n\n• Declinação de Zapiza: $\\delta_2 = -32,3\"$\n\n• Movimento próprio de Zapiza: $\\mu_2 = 22,2$ mas/ano (milissegundos de arco por ano)\n\nDetermine, em milhões de anos, o tempo transcorrido desde a formação das estrelas.",
       "dicas": [
@@ -84,7 +84,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. Pulsações em um sistema binário (13 pontos)\n\nConsidere um sistema binário composto por duas estrelas de nêutrons de massas idênticas e iguais a $1,5\\,M_\\odot$. Uma das estrelas é um pulsar com um período de 2 s. Devido ao efeito Doppler, contudo, existe uma variação aparente no período mensurado aqui na Terra. Calcule a diferença entre os períodos aparentes máximo e mínimo.\n\nDados: O sistema é edge-on, e as órbitas são circulares, demorando 8 h para completar uma revolução.",
       "dicas": [
@@ -109,14 +109,14 @@
       "moduloId": "m8",
       "capituloId": "m1-cap03",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. Extinção interestelar (20 pontos)\n\nConsidere uma estrela B, de magnitude absoluta visual $M_{V,B}$ = -3,18 e correção bolométrica $B_C$ = -1,6, além de outra estrela A, que fica no caminho entre a Terra e B. Astrônomos na Terra coletam os seguintes dados fotométricos:\n\n• Magnitude aparente bolométrica de B: $m_{bol,B}^{T}$ = 17,6\n\n• Índice de cor de B: $(B - V)_B^{T}$ = 2,24\n\n• Índice de cor de A: $(B - V)_A^{T}$ = 1,85\n\nEm que o sub-índice X/Y indica que a medição do astro X foi feita a partir do astro Y. Já astrônomos nas vizinhanças da estrela A coletaram os seguintes dados:\n\n• Magnitude aparente visual do Sol: $V_d^{A}$ = 21,1\n\n• Índice de cor de B: $(B - V)_B^{A}$ = 1,15\n\nQuais são os índices de cor intrínsecos das estrelas A e B? Qual estrela é mais quente?\n\nDica: Considere que o excesso de cor $E_{B-V}$ e a extinção na banda visual $A_V$ se relacionam como:\n\n$$E_{B-V} = \\frac{A_V}{3,1}$$",
       "dicas": [
         "Revise os conceitos de Carta Celeste & Observação.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
       ],
-      "resolucao": "Solução:\n\nPrimeiramente, notamos que:\n\n$$\\begin{cases}$$$E_{(B-V)}$^{B,T} = $a_V \\cdot d_B / 3.1$ \\\\$$$$$E_{(B-V)}$^{A,T} = $a_V \\cdot d_A / 3.1$ \\\\$$$$$E_{(B-V)}$^{B,A} = $a_V \\cdot (d_B - d_A) / 3.1$$$\\end{cases}$$$Assim:$$E_{(B-V)}^{B,T} - E_{(B-V)}^{A,T} = E_{(B-V)}^{B,A}$$$$\\left[(B - V)_B^T - (B - V)_B,0 \\right] - \\left[(B - V)_A^T - (B - V)_A,0 \\right] = \\left[(B - V)_B^A - (B - V)_B,0 \\right]$$Resolvendo:$$(B - V)_A,0 = (B - V)_B^{A} + (B - V)_A^{T} - (B - V)_B^{T}$$$$(B - V)_A,0 = 1.15 + 1.85 - 2.24 = 0.76$$Com isso, podemos encontrar$A_V$,$A_{T}$:$$A_{V,T} = \\frac{3.1 \\cdot E_{(B-V)}^{A,T}}{(B - V)_A^T - (B - V)_A,0}$$Agora vamos encontrar a distância$d_A$da Terra à estrela A. Para isso, usamos o módulo de distância aplicado para o Sol visto a partir de A:$$V_d^{A} = M_V,d + 5 \\log(d_A) - 5 + A_{V,T}$$Para encontrar o coeficiente de extinção$a_V$:$$a_V = \\frac{A_{V,T}}{d_A}$$Para o cálculo de$V_B^{T}$: Assim, aplicamos o módulo de distância até B:$$V_B^{T} - M_V,B = 5 \\log(d_B) - 5 + a_V d_B$$$$d_B = \\frac{V_B^{T} - M_V,B + 5}{\\log(10)} - \\frac{a_V}{5}$$Por iteração, obtemos$d_B$= 8,72 kpc. Finalmente, temos para$(B - V)_B,0$:$$E_{(B-V),B}^{T} = (B - V)_B^T - (B - V)_B,0$$$$(B - V)_B,0 = (B - V)_B^T - a_V d_B / 3.1$$$$(B - V)_B,0 = 2.24 - \\frac{a_V \\cdot 8.72}{3.1}$$Como$(B - V)_B,0 < (B - V)_A,0$, então a estrela B é mais azul e, portanto, mais quente.",
+      "resolucao": "Solução:\n\nPrimeiramente, notamos que:\n\n$$\\begin{cases}$$E_{(B-V)}$^{B,T} = $a_V \\cdot d_B / 3.1$ \\\\$$E_{(B-V)}$^{A,T} = $a_V \\cdot d_A / 3.1$ \\\\$$E_{(B-V)}$^{B,A} = $a_V \\cdot (d_B - d_A) / 3.1$$\\end{cases}$$Assim:$$E_{(B-V)}^{B,T} - E_{(B-V)}^{A,T} = E_{(B-V)}^{B,A}$$\\left[(B - V)_B^T - (B - V)_B,0 \\right] - \\left[(B - V)_A^T - (B - V)_A,0 \\right] = \\left[(B - V)_B^A - (B - V)_B,0 \\right]$$Resolvendo:$$(B - V)_A,0 = (B - V)_B^{A} + (B - V)_A^{T} - (B - V)_B^{T}$$(B - V)_A,0 = 1.15 + 1.85 - 2.24 = 0.76$$Com isso, podemos encontrar$A_V$,$A_{T}$:$$A_{V,T} = \\frac{3.1 \\cdot E_{(B-V)}^{A,T}}{(B - V)_A^T - (B - V)_A,0}$$Agora vamos encontrar a distância$d_A$da Terra à estrela A. Para isso, usamos o módulo de distância aplicado para o Sol visto a partir de A:$$V_d^{A} = M_V,d + 5 \\log(d_A) - 5 + A_{V,T}$$Para encontrar o coeficiente de extinção$a_V$:$$a_V = \\frac{A_{V,T}}{d_A}$$Para o cálculo de$V_B^{T}$: Assim, aplicamos o módulo de distância até B:$$V_B^{T} - M_V,B = 5 \\log(d_B) - 5 + a_V d_B$$d_B = \\frac{V_B^{T} - M_V,B + 5}{\\log(10)} - \\frac{a_V}{5}$$Por iteração, obtemos$d_B$= 8,72 kpc. Finalmente, temos para$(B - V)_B,0$:$$E_{(B-V),B}^{T} = (B - V)_B^T - (B - V)_B,0$$(B - V)_B,0 = (B - V)_B^T - a_V d_B / 3.1$$(B - V)_B,0 = 2.24 - \\frac{a_V \\cdot 8.72}{3.1}$$Como$(B - V)_B,0 < (B - V)_A,0$, então a estrela B é mais azul e, portanto, mais quente.",
       "ferramentas": [
         "Carta Celeste & Observação"
       ],
@@ -134,7 +134,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "6. (Pôr do Sol em Dubai - 30 pontos)\n\nO Burj Khalifa é a mais alta estrutura já erguida pela humanidade. O edifício, localizado em Dubai pϕ \" 25°31'56\" Nq, nos Emirados Árabes Unidos, possui um deck de observação a 452 m do solo.\n\nDurante sua curta visita a Dubai, o time da IOAA 2022 se espantou com a grandiosidade da construção. Eles, então, decidiram verificar a esfericidade do nosso planeta. Considere que a observação ocorra no equinócio de outono do hemisfério norte.\n\n(a) (10 pontos) Primeiramente, o time decidiu averiguar a possibilidade de observar dois ocasos no mesmo dia. Considere que o time parta do solo em um dos elevadores quando a borda superior do Sol se esconde no horizonte. Calcule a velocidade média mínima de subida para que a equipe chegue ao deck a tempo de ver a borda inferior do Sol tocar o horizonte novamente.\n\n(b) (20 pontos) Uma vez no deck, um segundo teste a ser feito é fotografar o horizonte, averiguando se existe alguma curvatura aparente. Considere que se fotografa com uma câmera como a da Figura 2, que projeta a imagem em um retângulo de dimensões 120\" (horizontal) por 90\" (vertical). Na Figura 3, vemos uma representação esquemática (exagerada) da foto.\n\nEncontre a razão entre as distâncias w (entre o ponto mais alto e o mais baixo da curvatura do horizonte) e y (altura da imagem), marcados na Figura 3.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t2ga_q06_fig1.png)\n\nFigura 2: Esquema da projeção simples\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t2ga_q06_fig2.png)",
       "dicas": [
@@ -159,7 +159,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "Ambiente de microgravidade (40 pontos)\n\nAo se planejar uma missão de satélite, um dos fatores a se considerar são as perturbações associadas ao ambiente de microgravidade. Dentre elas, uma das mais relevantes é aquela relacionada ao fato de a Terra não ser perfeitamente esférica. Uma boa aproximação é considerar nosso planeta com um formato de elipsoide de revolução.\n\nAssim, o potencial gravitacional é dado pela expressão:\n\nUg $= \\frac{GMm}{r} \\left(1 - \\frac{J_2 R_e^2}{2 r^2}\\right)\\left(3 \\sin^2 \\phi - 1\\right)$\n\nsendo M a massa da Terra, Re = 6378 km o raio equatorial terrestre, r a distância ao centro de nosso planeta, ϕ a latitude geocêntrica e J_2 = $1082 \\times 10^{-6}$ um coeficiente relacionado ao achatamento da Terra.\n\nPara os dois itens a seguir, considere um satélite em uma órbita equatorial circular, de altura h = 750 km em relação à superfície terrestre.",
       "alternativas": [
@@ -201,7 +201,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -231,7 +231,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "9. Stellae (65 pontos)\n\nNeste problema, celebraremos os mecanismos por trás do funcionamento de um dos principais corpos celestes presentes em nosso universo: estrelas!\n\nO colapso de uma nuvem de gás é um processo fundamental na formação de estrelas. Seja $U$ a energia potencial gravitacional de uma nuvem, e $K$ a sua energia cinética interna (associada ao movimento das partículas que a compõem). Podemos escrever a condição de colapso como:\n\n$$2K + U < 0$$\n\nAqui, consideraremos uma nuvem esférica de raio $R$ e massa $M$ homogeneamente distribuída. Nessa situação, $U$ será dado por:\n\n$$U = -\\frac{3}{5}\\frac{GM^2}{R}$$\n\n**(a)** (8 pontos) Determine a massa mínima $M_J$ (Massa de Jeans) para que uma nuvem de gás esférica e homogênea colapse. Responda em função da temperatura $T$, do raio $R$ e da massa $m$ das partículas do gás que a compõe, suposto diatômico. Com isso, responda se é provável o colapso de uma nuvem feita de gás hidrogênio, à temperatura $10\\text{ K}$, de massa $100\\,M_\\odot$ e de raio $10\\text{ pc}$.\n\nDurante a maioria da vida de uma estrela, a força gravitacional balanceia a pressão gasosa devido à produção de energia no núcleo, promovendo o equilíbrio hidrostático.\n\n**(b)** (7 pontos) Considere uma estrela esférica, na qual a densidade depende da distância $r$ ao centro da forma $\\rho(r)$. Sendo $m(r)$ a massa englobada por uma esfera de raio $r$ concêntrica e contida na estrela, mostre que, em um regime de equilíbrio hidrostático, o gradiente de pressão $\\Delta P/\\Delta r$ é dado por:\n\n$$\\frac{\\Delta P}{\\Delta r} = -\\frac{G m(r) \\rho(r)}{r^2}$$\n\nEm uma estrela, o transporte de energia do núcleo à superfície pode ser mediado por radiação, convecção ou condução; aqui, trataremos somente do primeiro, o qual é dominante em muitas estrelas.\n\n**(c)** (6 pontos) No regime radiativo, o gradiente de temperatura no interior da estrela segue uma expressão do tipo:\n\n$$\\frac{\\Delta T}{\\Delta r} = a \\cdot \\kappa^\\alpha \\cdot \\rho^\\beta \\cdot L^\\beta \\cdot r^{\\alpha+\\gamma} \\cdot T^\\gamma \\cdot \\sigma^\\delta$$\n\nem que $a$ é uma constante adimensional, $\\kappa$ é a opacidade, $\\rho$ a densidade, $L$ a luminosidade, $T$ a temperatura e $\\sigma$ a constante de Stefan-Boltzmann. Encontre os valores de $\\alpha$, $\\beta$, $\\gamma$ e $\\delta$.\n\nObservação: No SI, a opacidade possui dimensões de $\\text{kg}^{-1}\\cdot\\text{m}^2$.\n\nA solução exata dos sistemas de equações diferenciais resultantes do estudo da estrutura estelar só pode ser feita computacionalmente. Todavia, é possível derivar algumas relações entre propriedades físicas por meio de uma análise extremamente simplificada.\n\n**(d)** (18 pontos) Utilizando as equações obtidas nos itens anteriores e a lei dos gases ideais, obtenha uma dependência aproximada da luminosidade $L$ de uma estrela com sua massa e raio, isto é, se $L \\propto M^\\theta R^\\varepsilon$, encontre $\\theta$ e $\\varepsilon$ para:\n\n(i) estrelas pouco massivas, nas quais a opacidade segue a lei de opacidade de Kramers:\n\n$$\\kappa \\propto \\rho T^{-3{,}5}$$\n\n(ii) estrelas muito massivas, nas quais a opacidade é dominada por espalhamento de elétrons, e portanto:\n\n$$\\kappa \\approx \\text{constante}$$\n\nObservação: Não utilize a equação de Stefan-Boltzmann. Para fins de estimativa, considere que os gradientes de temperatura e pressão no interior estelar seguem uma relação linear, de forma que:\n\n$$\\frac{\\Delta T}{\\Delta r} \\approx \\frac{T}{R}, \\quad \\frac{\\Delta P}{\\Delta r} \\approx \\frac{P}{R}$$\n\n**(e)** (4 pontos) Baseando-se nos resultados do item anterior, responda: por que estrelas mais massivas possuem menor tempo de vida?\n\nOutra forma de entender melhor sobre a evolução e estrutura estelar é analisando as escalas de tempo nas quais diferentes processos físicos ocorrem.\n\n**(f)** (4 pontos) Surpreendentemente, apenas uma pequena fração da massa total de uma estrela está disponível para a geração de energia, aproximadamente $0{,}8\\%$. Sabendo disso, estime, em bilhões de anos, o período $t_N$ (tempo nuclear) pelo qual o Sol consegue sustentar sua luminosidade, assumida constante.\n\n**(g)** (10 pontos) Um meio alternativo de geração de energia e muito importante na fase inicial da vida de uma estrela é o mecanismo de Kelvin-Helmholtz, no qual a contração da estrela diminui sua energia interna, eventualmente emitindo essa diferença de energia na forma de radiação. Estime, em milhões de anos, o período $t_T$ (tempo térmico) pelo qual o Sol conseguiria sustentar sua luminosidade, assumida constante, caso essa fosse sua única fonte de energia.\n\nDica: A expressão fornecida de $U$ para uma esfera homogênea pode ser útil.\n\n**(h)** (8 pontos) Na gênese estelar, a pressão contrapondo o peso das camadas superiores é praticamente nula, e a estrela contrai. Estime o período $t_D$ (tempo dinâmico), em horas, para que o Sol colapsasse caso estivesse nesse regime.",
       "dicas": [

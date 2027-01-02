@@ -9,7 +9,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -57,7 +57,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "آزمون های1400\n\nآزمون های تئوری",
       "dicas": [
@@ -83,7 +83,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "O modelo simplificado para a nuvem de neblina é um cilindro com altura igual a 1/10 do raio do cilindro. Com um leve aquecimento do ar, observamos que a névoa desaparece e o solo se enche de umidade (o método mais importante de irrigação em altitudes). Após a desaparição da névoa, a umidade do solo é aproximadamente 6 mg por cm². Qual é a densidade da névoa em g/m³?\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q03_fig1.png)",
       "dicas": [
@@ -108,7 +108,7 @@
       "moduloId": "m7",
       "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Uma estrela está próxima de nós e a transição para o vermelho observada dessa estrela é igual a $z = 10^{-5}$. Essa estrela se encontra com longitude galáctica $l = 30^\\circ$ e latitude galáctica $b = 10^\\circ$. Suponha que a razão de variações da longitude galáctica para a latitude galáctica para essa estrela seja igual a 2. Calcule a distância dessa estrela até nós e sua velocidade tangencial.\n\nSuponha que a galáxia esteja alinhada ao eixo $z$.\n\nConstantes:\n\n$A = 14.8 \\, km/s/Mpc$, $B = -12.4 \\, km/s/Mpc$\n\nRelações possíveis de ajuda:\n\n$$\\oint \\vec{g} \\cdot d\\vec{A} = -4\\pi G M_{in}/V$$\n\n$V_r = A \\sin(2l)$\n\n$V_t = A \\cos(2l) + B d$",
       "dicas": [
@@ -133,7 +133,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -181,7 +181,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap02",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "O modelo padrão da cosmologia introduz três componentes do universo: matéria, radiação e energia escura. Em um dos estudos sobre o modelo padrão na cosmologia, as fases de evolução do nosso universo foram analisadas.\n\nNo início do universo, com base na equação da densidade de radiação, esse componente dominou os outros componentes, portanto pode ser considerado um modelo simples para o universo primordial. Além disso, a geometria do nosso universo é fechada ou plana. Queremos analisar o volume do universo como função do tempo em diferentes períodos.\n\n(a) Primeiro, com base na fechamento do universo e usando a métrica de Robertson-Walker, derive uma relação para o volume do universo em termos da curvatura $k$ e do fator de escala $a(t)$.\n\n(b) Agora, considerando que no universo primordial houve predominância de radiação, derive uma expressão para o volume do universo como função do tempo e constantes.\n\nApós um longo período após o Big Bang, a energia escura, com densidade constante ao longo do tempo, dominará. Portanto, podemos assumir que o universo é fechado e a energia escura domina.\n\nc) Neste caso, derive uma expressão para o volume do universo como função do tempo e constantes.\n\nd) Considere um galáxio de diâmetro $D$. Derive uma relação para o ângulo angular desse galáxio em termos do fator de escala $a(t)$, constantes $H_0$ e $\\Omega_0$, e a velocidade da luz $c$ (funções algébricas são funções que resultam da combinação de polinômios, potências e radicais; por exemplo, funções trigonométricas ou exponenciais não são consideradas funções algébricas).\n\ne) Derive uma expressão para o parâmetro de curvatura $k$ apenas em termos da velocidade de expansão do universo $\\dot{a}$.",
       "dicas": [
@@ -206,7 +206,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -237,7 +237,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "Um planeta orbita em uma elipse com o foco central na estrela. Um satélite é projetado para se mover sempre sobre um círculo auxiliar dessa elipse de forma que, no sistema onde a direção $\\hat{i}$ aponta para o pericentro da órbita do planeta, a componente $x$ do satélite e do planeta sejam iguais.\n\n(α) Denote por $\\alpha$ o ângulo entre o satélite e a direção $\\hat{i}$ visto pela estrela central e obtenha esse valor em função de $\\theta$ (anomalia verdadeira) e $E$ (anomalia excentrica).\n\n(β) A estrela central encontra um ponto onde o ângulo entre o planeta e o satélite é máximo. Mostre que nesse momento $\\dot{\\theta} = \\dot{\\alpha}$.\n\n(γ) Reescreva a equação acima apenas em função de $E$ e constantes físicas.\n\n(δ) Calcule $\\sin \\theta$ neste ponto apenas em função de $e$.",
       "alternativas": [
@@ -280,7 +280,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -311,7 +311,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Para esta questão, três gráficos estão disponíveis no anexo. Cada gráfico corresponde a um dos itens do problema.\n\n(a) Em um diagrama de Hertzsprung-Russell, identifique aproximadamente a posição das estrelas da sequência principal, gigantes, anãs brancas e amarelas.\n\n(b) Em um diagrama de Hertzsprung-Russell, identifique as estrelas da sequência principal. Desenhe os trajetos para estrelas com massa igual a 1, 5 e 10 vezes a massa do Sol.\n\n(c) Após identificar as estrelas da sequência principal, desenhe o caminho de evolução após a sequência principal para estrelas com massa igual a 1, 5 e 10 vezes a massa do Sol. Indique o ponto em que começa a fusão de hélio no núcleo para essas estrelas.\n\nEm todos os itens desta questão devem ser apresentadas as calculações necessárias na resposta.",
       "dicas": [
@@ -336,7 +336,7 @@
       "moduloId": "m6",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "آزمون تئوری نهایی\n\nآ.) از لحاظ فیزیکی دلیل این اتفاق را به صورت کوتاه توضیح دهید\n\nب) طول موج های اصلی فیلتر شده را بر حسب فاصله آینه و نیم آینه و دیگر پارامتر های مورد نیاز بدست بیاورید\n\nپ) برای اینکه فیلترکردن بهتر اتفاق بیفتد نیم آینه باید چه خاصیتی داشته باشد؟\n\nسوال7\n\nناظری در عرض جغرافیایی40 درجه دو ستاره را با ارتفاع های برابر71 درجه می بیند، همچنین یکی از این ستارگان در سمت53 درجه شرقی قرار دارد و دیگری در سمت53 درجه غربی\n\nآ) بازه ای از عرض جغرافیایی را بیابید که در آن این دو ستاره هیچ گاه نه هم سمت شده و نه اختلاف سمتشان 180 درجه می شود\n\nب) چند ساعت بعد از دید ناظر این دو ستاره هم سمت می شوند؟\n\nسوال8\n\nنیرو در اطلاعات زمین شناختی یک مدل خوب برای دما است پس در نظر بگیریم که دما با ارتفاع به صورت خطی کاهش می یابد و دما سطح زمین $T_0$ و دما انتها جو $T_s$ است. از طرفی جو در تعادل است و رابطه تعادل هایی برقرار است. حال می خواهیم رابطه چگالی جو را تابعی از ارتفاع از سطح زمین بدست آوریم.\n\nآ) با توجه به اینکه کل ارتفاع جو نسبت به شعاع زمین مقدار کوچک است، از تغییر گرانش در نقاط مختلف جو صرف نظر کنید. همچنین جو را گاز کامل و جرم ماده آن را $\\bar{m}$ در نظر بگیرید و رابطه مذکور را بدست آوریم.\n\nب) حال فرض کنید که می خواهیم گرانش را تا مرتبه اول نسبت به ارتفاع جو گذاری کنیم. با توجه به دراختیار داشتن جرم و شعاع زمین، رابطه مرتبه اول برای گرانش بنویسیم و سپس رابطه چگالی جو بر حسب ارتفاع را بدست آوریم.\n\nآزمون تئوری نهایی\n\nسوال9\n\nگروهی قصد پرتاب فضاپیما به منزله بررسی سطح خورشید دارند و می خواهند این فضاپیما در نزدیک ترین حالت خود به خورشید نزدیک تر از زمین به خورشید باشد تا بتواند اطالعات را دقیق تر دریافت کند. همچنین حرکت فضاپیما به گونه ای طراحی شده که اوج مداری آن بر روی مدار زمین باشد.\n\nهمچنین این گروه می خواهد دقیقا بعد از یک سال و دقیقا زمانی که زمین در همین نقطه است فضاپیما نیز در اوج باشد تا بتوانند آن را فرود بیاورند.\n\nآ) حساب کنید که چند مدار مختلف با این قابلیت وجود دارند و برای تمامی این مدارها نیم قطر بزرگ و خروج از مرکز را بیابید\n\nب) فرض کنید این گروه تصمیم می گیرد که از بین مدارهای به دست آمده در بخش الف مدار با نیم قطر بزرگ بیشینه را انتخاب کند. در این صورت دقت مشاهده سطح خورشید وقتی که این فضاپیما در حضیض است به نسبت وقتی که بر روی زمین بود چند برابر شده است؟\n\nپ) زمانی که این فضاپیما به حضیض می رسد این گروه تصمим می گیرد ماموریتش را عوض کند و با یک مانور مداری آن را در یک مدار دایره ای (با شعاعی برابر حضیض مدار قبلی) مستقر می کند. این ماهواره اطالعات خود را با امواج رادیویی در فضا می فرستد. اگر فرض کنیم امواج از داخل خورشید رد نشوند این فضاپیما بعد از چند روز ارتباطش با زمین قطع خواهد شد؟\n\nسوال۱۰\n\nفرض کنید چگالی تعداد برای ستارگان در کهکشان راه شیری برابر با $14 \\times 10^6$ $pc^{-3}$ است و همچنین تمامی ستارگان کهکشان را رشته اصلی در نظر بگیرید به طوری که درخشندگی آن ها با جرم‌ها رابطه $L \\propto M^{3.5}$ دارد.\n\nآ) حساب کنید دورترین ستاره ای با جرم $M^*$ که می توانیم با چشم غیر مسلح ببینیم در چه فاصله ای از ما قرار دارد؟\n\nب) اگر بازه جرم ستارگان رشته اصلی از $0.1 M_{\\odot}$ تا $100 M_{\\odot}$ باشد و توزیع آن یکنواخت باشد مجموع جرم ستارگان قابل رویت برای ما چقدر خواهد بود؟",
       "dicas": [
@@ -361,7 +361,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -392,7 +392,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -440,7 +440,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -472,7 +472,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -502,7 +502,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -533,7 +533,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -581,7 +581,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -616,7 +616,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Questão 1:\n\n#حافظه (\n\n5۰\n\n)نمره\n\nآ)\n\n5\n\nستاره با نام بایر گاما از نقشه ی۱ حذف شده است. آن ها را روی نقشه ی۱ مشخص نمایید، نام مستعار آن ها را در صورت وجود نوشته و بگویید هر ستاره برای کدام صورت فلکی هستند. برای پرهیز از شلوغی در نقشه ی۱ ،\n\nاز کادر زیر برای پاسخ به این قسمت استفاده کنید\n\nب)\n\nتمامی ستاره ها با نام بایر𝛿 را با◯ در نقشه ی۱ مشخص نمایید. آنها را شماره گذاری کرده و در صورت وجود، نام مستعار آن ها رa بنویسید. برای پرهیز از شلوغی در نقشه ی۱ ، از کادر زیر برای پاسخ به این قسمت استفاده کنید\n\nپ)\n\nتمامی ستاره ها با نام بایر𝛽 را با△ در نقشه ی۱ مشخص نمایید. آنها را شماره گذاری کرده و در صورت وجود، نام مستعار آن ها را بنویسید. برای پرهیز از شلوغی در نقشه ی۱ ، اz کادر زیر برای پاسخ به این قسمt استفاده کنید\n\nt)\n\nاجرام مسیه با دهگان۳ را در نقشه ی۱ مشخص کرده و نوع هر کدام را در کادر زیر بنویسید. (کهکشان – سحابی – خوشه ی باز– خوشه ی کروی)\n\nث)\n\n4 ماهواره در نقشه ی۱ وجود دارند. آنها را با▢ مشخص نمایید سپس شماره گذاری کرده و بگویید هر کدام در چه صورت فلکی هستند\n\nج)\n\nاستوای کهکشانی، استوای سماوی و دایرۀ البروج را به همراه قطب های آنان در نقشه ی۱ رسم نمایید\n\nچ)\n\nحال استوای کهکشانی را معیار قرار داده و مرزبندی تقریبی صورت فلکی های موجود در نقشه ی۱ را رسم نمایید",
       "dicas": [
@@ -663,7 +663,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "A figura abaixo mostra uma carta celeste com um objeto marcado como \"Y ۱\" (página 39 do documento).\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q20_fig1.png)\n\nA página 39 do documento foi intencionalmente deixada em branco para evitar que o objeto seja identificado por meio de uma análise visual. O objetivo desta questão é analisar a estratégia utilizada na carta celeste.\n\nResponda:\n\n- Qual é a posição angular do objeto Y ۱?\n\n- Como essa posição foi determinada sem usar a análise visual?",
       "dicas": [
@@ -710,7 +710,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "O Sol apresenta um ciclo de atividade solar com períodos de 2023 a 2026, onde o número máximo de manchas solares é alcançado. Recentemente, foram observadas manchas solares interessantes na superfície do Sol usando filtros específicos.\n\nNo diagrama abaixo, estão representados dois registros fotográficos do disco solar em horário de 12:00:\n\n- Figura 1: Disco solar em modo de contraste (quinta-feira, 14 de agosto de 2021)\n\n- Figura 2: Disco solar em modo de contraste (sábado, 15 de agosto de 2021)\n\nEm ambos os registros, o eixo equatorial do Sol está completamente horizontal. A maneira como as coordenadas são definidas é semelhante à da Lua para latitudes específicas (acima da linha ecuatorial até 90° norte e abaixo dela até 90° sul), mas para longitudes geográficas, o sistema começa no meridiano central do meio-dia (que conecta o polo norte ao sul) e vai de 0° a 180° em direção leste e oeste respectivamente (direita e esquerda do observador terrestre). Além disso, há um registro detalhado da região com maior densidade de manchas solares no sábado, 15 de agosto de 2021, capturado por um telescópio Galileiano de 10 cm em comprimento de onda Hα.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q21_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q21_fig2.png)",
       "alternativas": [
@@ -756,7 +756,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -789,7 +789,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Para registrar a imagem 3, utilizamos um olho de microscópio com diâmetro de 5 mm e campo visual de 40°. Calcule a ampliação da imagem, a relação focal do telescópio e o comprimento da lente.\n\nEm impressão de imagens retangulares, o campo visual circular do telescópio é equivalente ao diâmetro rectangular na impressão.",
       "dicas": [
@@ -814,7 +814,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -846,7 +846,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -881,7 +881,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": ".\n\nتسطیح اسطرالب دو ویژگی بسیار مهم دارد\n\n۱)\n\nتصویر دایره صغیره و عظیمه بر روی صفحه، دایره است. دقت نمایید مرکز دایره ی تسطیح شده با تصوirm\n\nمرکز دایره صغیره یا عظیمه الزاما یکی نیست\n\n۲)\n\nزاویه ی بین دایره عظیمه ها حفظ می .شود\n\nحال اگر تسطیح به مرکزیت نقطه یS\n\n،انجام شود𝜃𝑜\n\nبرابر با فاصله زاویه ای مرکز دایره صغیره تا نقطه یS  و𝜓\n\n.نیز برابر با شعاع دایره صغیره بر روی کره باشد، روابط زیر برقرار هستند\n\n$D= \\frac{C}{\\sin \\theta_o} \\cos \\psi + \\cos \\theta_o R$\n\n$R= \\frac{C}{\\sin \\psi} \\cos \\psi + \\cos \\theta_o C$\n\nدر این روابطC\n\n،برابر با ضریب مقیاسD\n\nبرابر با فاصله ی مرکز دایره\n\nصغیره ی تسطیح شده تا نقطه یS\n\nوR\n\nنیز برابر با شعاع دایره صغیره.ی تسطیح شده بر روی تصویر است\n\nشکل۱\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q26_fig1.png)\n\nنقشه ی۲\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q26_fig2.png)",
       "alternativas": [
@@ -923,7 +923,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "O Sextant é um tipo de instrumento óptico astronômico utilizado para medir ângulos (entre estrelas, altura de corpos celestes e ...) . Este instrumento utiliza uma lente e um espelho que formam seu arranjo ótico, como mostrado na Figura 2.\n\nA luz do objeto a ser medido atinge primeiro o espelho principal (todo o espelho) e reflete-se no segundo espelho para retornar ao instrumento. O segundo espelho está ajustado de modo que seu eixo movel esteja alinhado com zero graus de inclinação, como mostrado na Figura 3.\n\nAo girar o braço fixo conectado ao primeiro espelho, é possível medir a altura do objeto em questão através da leitura no ângulo inferior.\n\nFigura 1 (Página 53)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q27_fig1.png)\n\nFigura 2 (Página 54)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q27_fig2.png)",
       "dicas": [
@@ -948,7 +948,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -996,7 +996,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -1044,7 +1044,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Encontramos uma nuvem estelar cujas magnitudes absolutas seguem a relação $M = -5 \\times (d / kpc)^{3/5}$. Observamos que a magnitude aparente de uma estrela intermediária aumenta 0,1 para cada quiloparsec. Qual é a magnitude absoluta de uma estrela dessa nuvem cuja magnitude aparente é $21$?",
       "dicas": [
@@ -1069,7 +1069,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Em projetos de telescópios, uma das condições muito importantes é minimizar o valor da aberração. Por isso, um físico famoso chamado Fritz Zernike apresentou definições precisas de aberrações e os formulou matematicamente no meio do século XX. Ele obteve a relação para a aberração esférica que está abaixo:\n\n$F(\\rho) = 1 - 6 \\rho^2 + 6 \\rho^4$\n\nem que $\\rho = r/R$, em que $r$ é a distância de um ponto do centro da lente e $R$ é o raio da lente. Zernike também definiu que para uma lente com equação de superfície $G(\\rho)$, o coeficiente de aberração esférica é dado por:\n\n$\\alpha F = \\int F(\\rho) G(\\rho) d\\rho$",
       "dicas": [
@@ -1094,7 +1094,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -1125,7 +1125,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Suponha que tenhamos observado uma estrela de nêutrons. Sabemos que a diferença angular para esta estrela é igual a 0,002 segundos de arco. Além disso, sabemos que a temperatura desta estrela é igual a 1000000 graus. Se o máximo de emissão desta estrela ocorrer em um comprimento de onda de 2,901 nanômetros e a largura espectral for igual a 0,04 nanômetros, calcule o raio e o período de rotação dessa estrela (uma estrela de nêutrons com massa aproximadamente 1,4 M⊙ tem um raio cerca de 12 km).",
       "dicas": [
@@ -1150,7 +1150,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Um meteorito com massa $m = 2 \\times 10^{22} \\,\\text{kg}$ se move em direção à Terra. Este meteorito está movendo-se perpendicularmente ao plano do meridiano, com o centro da Terra como origem ($\\hat{n}$), e colide com um ponto no plano do meridiano. O ângulo $\\alpha$ é o ângulo de impacto do meteorito sobre o plano do meridiano, medido em sentido anti-horário (do ponto de vista de $\\hat{n}$) a partir do polo norte, onde o valor desse ângulo no polo norte é zero. Se este meteorito colide com a Terra com velocidade $v = 30 \\,\\text{km/s}$ de forma inelástica;\n\n(a) Calcule os valores de $\\alpha$ e do período orbital terrestre para que o período orbital terrestre seja mínimo, máximo ou permaneça inalterado.\n\n(b) Qual é a energia cinética máxima transferida nesse impacto?",
       "dicas": [
@@ -1175,7 +1175,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Um astro de massa $M_{NS} = 1.65 M_\\sun$ e raio $R_{NS} = 10 \\text{ km}$ é considerado, com distribuição de massa homogênea. Além disso, ele gira em torno do seu eixo com uma frequência de 700 revoluções por segundo.\n\n(a) Sabendo que estrelas de nêutrons possuem campos magnéticos muito intensos, qual é o motivo físico para a existência desse campo magnético?\n\n(b) Suponha que toda a energia do astro de nêutron inclua dois componentes: energia potencial gravitacional e energia cinética rotacional. Além disso, a distribuição da energia é homogênea. Calcule a densidade energética $\\epsilon_{NS}$ desse astro.\n\n(c) Considerando que, devido ao campo magnético intenso, uma quantidade significativa de energia do astro de nêutron é expelida por jatos através de cilindros com raio $R$ e altura $Z_{max}$. Se um ponto aleatório na superfície do astro de nêutron for escolhido, qual é a probabilidade de que esse ponto esteja dentro desse jato? (O diâmetro do jato é 1 km).\n\n(d) Suponha que para o cilindro dos jatos tenhamos uma função da densidade energética dada por $\\epsilon(r,z) = \\left(\\epsilon_0 - A \\left(\\frac{r}{R}\\right)^3\\right)e^{-\\alpha z}$, onde $r$ é a distância radial do eixo central do cilindro e $z$ é a distância da base inferior do cilindro. Calcule a energia total dentro de cada um dos jatos em termos das constantes.\n\n(e) Suponha que $Z_{max}$ seja o valor onde a densidade energética no centro do cilindro dos jatos seja igual à densidade na base do cilindro, ou seja, $\\epsilon(0,Z_{max}) = \\epsilon_0$. Calcule $Z_{max}$ em termos das constantes.\n\n(f) Se conhecemos que $\\epsilon(R,z=0.1 Z_{max}) = 7 \\epsilon_{NS}$, $\\epsilon(r=0,z=0) = 900 \\epsilon_{NS}$ e $\\epsilon(r=0,z=Z_{max}) = 540 \\epsilon_{NS}$, calcule todos os valores das constantes e a energia total numérica.\n\n(g) Agora, suponha que esses jatos sejam objetos negros. Se toda essa energia dentro dos jatos for expelida em $1.3$ segundos através da área lateral do cilindro, qual é a temperatura do objeto negro?\n\n**(a)** O campo magnético de estrelas de nêutrons é causado pela rotação rápida e intensa que gera um fluxo de corrente elétrica no interior do astro, resultando em um campo magnético muito forte.\n\n**(b)** O campo magnético de estrelas de nêutrons é causado pela presença de materiais ferromagnéticos na sua estrutura interna que se alinham sob a influência da rotação.\n\n**(c)** O campo magnético de estrelas de nêutrons é resultado do processo de colapso gravitacional durante a formação estelar, onde o movimento rápido das partículas gera um campo magnético.\n\n**(d)** O campo magnético de estrelas de nêutrons é causado pela interação entre os pares de dipolos magnéticos que se formam durante a fusão nuclear no núcleo do astro.",
       "dicas": [
@@ -1200,7 +1200,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -1230,7 +1230,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Um observador está posicionado no centro de um espaço vazio entre paredes que se estendem até o infinito. Se a altura das paredes é 3 m e o comprimento do interior é 5 m, qual porcentagem do céu ele consegue ver? Considere o observador com a mesma altitude da superfície terrestre.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q37_fig1.png)",
       "dicas": [
@@ -1255,7 +1255,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Álgebra e geometria esférica: Calcule o potencial gravitacional gerado por um planeta em forma de spheroid (elipsóide) com raio equatorial $R(1-e^2)$, onde $e$ é a excentricidade. Considere que o planeta tem densidade constante e rotação uniforme.\n\nParte A: Para um elemento dentro da superfície equatorial do planeta, reescreva a equação de equilíbrio hidrostático incluindo a força centrífuga. Verifique essa equação no caso sem rotação (sobre o eixo de rotação).\n\nParte B: Calcule a pressão central usando essas duas equações e determine a relação entre os raios polar e equatorial.\n\nPara velocidades de rotação baixas, pode-se aproximar que a Terra se transforma em um spheroid. Essa forma geométrica é obtida pela rotação de uma elipse ao redor de um eixo fixo. Nesse caso, o eixo de rotação é o eixo do spheroid. A distância do centro do spheroid para a superfície externa (saída do spheroid) corresponde à distância da superfície externa da elipse original.\n\nParte C: Calcule a saída do centro e o semi-eixo maior em termos de $R$ e os valores obtidos na Parte B.\n\nParte D: Derive a equação da posição superficial do spheroid em função do ângulo polar para pequenos ângulos, mostrando que ela é igual a:\n\n$$r(\\theta) = R(1-e^2/2 \\cos(2\\theta))$$\n\nParte E: Considere um modelo muito bom para analisar o potencial gravitacional da Terra: suponha que a distribuição de massa do planeta seja composta por uma esfera uniforme (Terra sem rotação com raio $R$) e uma camada superficial com densidade superficial dependente do ângulo polar. Para velocidades de rotação suficientemente baixas, a diferença entre a esfera e o spheroid é apenas em uma camada muito fina superficial.\n\nParte F: Usando a equação obtida na Parte D e as explicações dadas, prove que a densidade superficial da camada é igual a:\n\n$$\\sigma(\\theta) = -\\sigma_0 \\cos(2\\theta),$$\n\nde onde $\\sigma_0$ é uma constante de densidade superficial e $\\theta$ é o ângulo polar. Calcule $\\sigma_0$ em termos de $R$, $e$ e $\\phi$.\n\nParte G: Para um planeta com densidade constante e raio $R$, use a simetria esférica na equação de Laplace para calcular o potencial gravitacional no espaço inteiro.\n\nParte H: Justifique por que o potencial da camada superficial não depende do ângulo lateral $\\phi$.",
       "dicas": [
@@ -1280,7 +1280,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "آزمون تئوری سه\n\nح) در صورتی که پتانسیلی در فضای کروی، تنها تابع شعاع و زاویه قطبی باشد، پتانسیل از جمع زیر محاسبه می.شود\n\n$\\Phi(𝑟, 𝜃) = \\sum_{l=0}^{\\infty} (A_l r^l + B_l r^{-l-1}) P_l(cos(θ))$\n\nکه $P_l(x)$ تابع چندجمله ای لژاندر است. با استفاده از رابطه تعامد این توابع، پتانسیل این رویه را محاسبه کنید. برای این کار، اثبات کنید $cos(2θ)$ را به شکل زیر می.توان بسط دهیم\n\n$cos(2θ) = \\frac{1}{3} (4P_2(cos(θ)) - P_0(cos(θ)))$\n\n(توجه کنید باید از رابطه تعامد برای بدست آوردن این رابطه محاسبه کنید. تنها بررسی این معادله بخش کوچکی از نمره را بدست می)دهد\n\nخ) میدان گرانشی را بر روی سطح کره-گون محاسبه کنید. برای ناظر دوار بر روی سطح این کره، میدان در کدام نقطه کمینه است؟ آیا می توان انتظار داشت ارتفاع کوه ها در این نواحی بیشتر از نواحی دیگر است؟\n\n\\nd) در عرض جغرافیایی 45 درجه (زاویه قطبی 45 درجه)، زاویه بین میدان و بردار مکان چقدر است？\n\n**(a)** Verifique se a equação $cos(2θ) = \\frac{1}{3} (4P_2(cos(θ)) - P_0(cos(θ)))$ é correta usando as propriedades de ortogonalidade das funções de Legendre.\n\n**(b)** Calcule o potencial gravitacional $\\Phi(r, \\theta)$ na superfície da esfera com raio $R$ e determine a posição onde o campo gravitacional é mínimo.\n\n**(c)** Determine o ângulo entre o campo gravitacional e o vetor de posição em latitude 45° para um observador na superfície da esfera.",
       "dicas": [
@@ -1304,7 +1304,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Assim que o problema foi convertido para português, a imagem do enunciado deve ser inserida no ponto exato do texto. A figura está em /questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q40_fig1.png.\n\nO problema foi traduzido para o português brasileiro natural e técnico, mas a imagem do enunciado deve ser inserida no ponto exato do texto. A figura está em /questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q40_fig1.png.\n\nO problema foi traduzido para o português brasileiro natural e técnico, mas a imagem do enunciado deve ser inserida no ponto exato do texto. A figura está em /questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q40_fig1.png.\n\nO problema foi traduzido para o português brasileiro natural e técnico, mas a imagem do enunciado deve ser inserida no ponto exato do texto. A figura está em /questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q40_fig1.png.\n\nO problema foi traduzido para o português brasileiro natural e técnico, mas a imagem do enunciado deve ser inserida no ponto exato do texto. A figura está em /questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q40_fig1.png.\n\nO problema foi traduzido para o português brasileiro natural e técnico, mas a imagem do enunciado deve ser inserida no ponto exato do texto. A figura está em /questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q40_fig1.png.\n\nO problema foi traduzido para o português brasileiro natural e técnico, mas a imagem do enunciado deve ser inserida no ponto exato do texto. A figura está em /questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q40_fig1.png.\n\nO problema foi traduzido para o português brasileiro natural e técnico, mas a imagem do enunciado deve ser inserida no ponto exato do texto. A figura está em /questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q40_fig1.png.\n\nO problema foi traduzido para o português brasileiro natural e técnico, mas a imagem do enunciado deve ser inserida no ponto exato do texto. A figura está em /questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q40_fig1.png.",
       "dicas": [
@@ -1330,7 +1330,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "Um observador está realizando a coleta de luz estelar com um telescópio que não possui lentes. Suponha que este observador deseje observar as estrelas Polux e Capella e que o telescópio seja apontado para um ponto do céu onde receba a maior energia das duas estrelas. As coordenadas equatoriais dessas estrelas são:\n\n$$Polux: \\alpha = 7h45m, \\delta = 28°, m = 1.14$$\n\nCapella: α = 5h16m, δ = 46°, m = 0.08\n\nPara qual ponto do céu o telescópio deve ser apontado?",
       "alternativas": [
@@ -1373,7 +1373,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -1449,7 +1449,7 @@
       "moduloId": "m6",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -1505,7 +1505,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -1535,7 +1535,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -1592,7 +1592,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Considerando que a estrela Vega tem um raio $R$ e uma temperatura de emissão $T$, o brilho específico em um intervalo de comprimento de onda centrado em $\\lambda_0$ com largura $\\Delta \\lambda$ é dado por:\n\n$$b(\\lambda_0, \\Delta \\lambda) = \\pi R^2 \\int_{\\frac{\\lambda_0 - \\Delta \\lambda}{2}}^{\\frac{\\lambda_0 + \\Delta \\lambda}{2}} B_\\lambda(\\lambda, T) d\\lambda$$\n\nonde $B_\\lambda$ é a função de Planck definida como:\n\n$$B_\\lambda(\\lambda, T) = \\frac{2hc^2}{\\lambda^5} \\frac{1}{e^{\\frac{hc}{\\lambda kT}} - 1}$$\n\nDado que o telescópio James Webb Space Telescope (JWST) pode captar dados apenas no intervalo de comprimento de onda de 200 a 300 nanômetros, e que a estrela MM1926 tem um raio igual ao de Vega ($R$), mas outros parâmetros físicos diferentes. Além disso, o brilho absoluto de Vega é $M_V = 0.58$. Calcule:\n\n(a) A expressão para o brilho específico em termos do comprimento de onda centrado $\\lambda_0$ e da largura $\\Delta \\lambda$.\n\n(b) Com base nos dados fornecidos no quadro abaixo, calcule a relação entre os brilhos específicos das estrelas Vega em dois diferentes bandpass (B e V), considerando que o brilho específico é definido como:\n\n$$b_\\lambda \\equiv \\frac{db}{d\\lambda}$$\n\n| $\\Delta \\lambda / \\lambda$ | $\\lambda(\\text{nm})$ | Bandpass | Abreviação |\n|------------------------|----------------------|-----------|-------------|\n| 0.22                   | 440                  | B         | B (azul)    |\n| 0.16                   | 550                  | V         | V (visível) |\n\n(c) Determine a temperatura de Vega, considerando que o brilho específico em cada banda é dado por $b_B$ e $b_V$.\n\n**(a)** O brilho específico da estrela Vega no intervalo de comprimento de onda centrado em $\\lambda_0$ com largura $\\Delta \\lambda$ é dado por: $b(\\lambda_0, \\Delta \\lambda) = \\pi R^2 \\int_{\\frac{\\lambda_0 - \\Delta \\lambda}{2}}^{\\frac{\\lambda_0 + \\Delta \\lambda}{2}} B_\\lambda(\\lambda, T) d\\lambda$ onde $B_\\lambda$ é a função de Planck definida como: $B_\\lambda(\\lambda, T) = \\frac{2hc^2}{\\lambda^5} \\frac{1}{e^{\\frac{hc}{\\lambda kT}} - 1}$\n\n**(c)** A temperatura de Vega é calculada usando a relação: $T = \\frac{2.8977719 \\times 10^{-3} \\text{mK}}{\\lambda_{\\text{max}}}$ onde $\\lambda_{\\text{max}}$ é o comprimento de onda máximo da estrela.\n\n**(e)** A temperatura de Vega é determinada por: $T = \\frac{2.8977719 \\times 10^{-3} \\text{mK}}{\\lambda_{\\text{max}}}$ onde $\\lambda_{\\text{max}}$ é o comprimento de onda máximo da estrela.",
       "dicas": [
@@ -1616,7 +1616,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "Análise de dados\n\nDado o espectro da estrela MM1926 com os seguintes valores:\n\n\\begin{tabular}{c|c}\n\n$\\lambda$ (nm) & $B_\\lambda$ ($10^{13} \\, \\text{Wm}^{-3}\\text{s}^{-1}$)\n\n\\hline\n\n3.56 | 200\n\n4.33 | 212\n\n5.92 | 229\n\n7.43 | 252\n\n8.12 | 260\n\n9.33 | 281\n\n10.28 & 300\n\n\\end{tabular}\n\nCom ajuste da curva a esses dados, calcule a temperatura do corpo com seu erro.\n\n$\\lambda_{max}$ é o comprimento de onda em que o brilho máximo ocorre. Calcule $\\lambda_{max}$ com seu erro; depois calcule $B_\\lambda$ máximo com seu erro e desenhe o gráfico de Planck para esta estrela.\n\nPara o desenho, observe os seguintes pontos:\n\n- Um dos dados $B_\\lambda$ com erro de linha em ambos os lados;\n\n- Os dados incluem bandas com erro de intensidade (erro no comprimento de onda não é necessário);\n\n- Para cada banda há três dados: $\\lambda_0$, $\\lambda_0 + \\Delta \\lambda/2$, $\\lambda_0 - \\Delta \\lambda/2$.\n\nOs dados da parte (c) devem ser separados dos dados da parte (d), ou seja, duas séries de dados diferentes em um mesmo gráfico:\n\n- Best-fit: curva que passa pelos pontos centrais;\n\n- Overestimate: curva que passa pelos pontos superiores;\n\n- Underestimate: curva que passa pelos pontos inferiores.\n\nPara a parte (e), calcule o índice de cor da estrela com seu erro e reporte-o corretamente. Tenha cuidado para não assumir que o erro é simétrico.\n\nPara a parte (f), determine a magnitude absoluta bolométrica MM1926 com seu erro e mostre esta estrela no diagrama H-R (com erro). Qual é a classe espectral da estrela?",
       "alternativas": [
@@ -1658,7 +1658,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "O gráfico abaixo mostra a relação entre a intensidade luminosa e o comprimento de onda. Analise as equações de ajuste linear para determinar qual das seguintes afirmações é correta.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q48_fig1.png)\n\nRelações de ajuste linear:\n\n\\begin{equation*}\n\ny = A + Bx \\end{equation*}\n\n\\begin{equation*}\n\nd_i = x_i - (A + Bx_i) \\end{equation*}\n\n\\begin{equation*}\n\nB $= \\frac{\\sum_{i=1}^{N} y_i(x_i - \\bar{x})}{\\sum_{i=1}^{N}(x_i - \\bar{x})^2}$\n\n\\end{equation*}\n\n\\begin{equation*}\n\nA $= \\bar{y} - B\\bar{x}$\n\n\\end{equation*}\n\n\\begin{equation*}\n\n$\\Delta B^2 = \\frac{1}{N-2}\\left( \\frac{\\sum_{i=1}^{N} d_i^2}{\\sum_{i=1}^{N}(x_i - \\bar{x})^2} \\right$)\n\n\\end{equation*}\n\n\\begin{equation*}\n\n$\\Delta A^2 = \\left( \\frac{1}{N+}\\right)\\left( \\frac{\\sum_{i=1}^{N} d_i^2}{\\sum_{i=1}^{N}(x_i - \\bar{x})^2} \\right$)\n\n\\end{equation*}\n\nRelações de ajuste linear para passagem por origem:\n\n\\begin{equation*}\n\ny = Bx \\end{equation*}\n\n\\begin{equation*}\n\nB $= \\frac{\\sum_{i=1}^{N} x_i y_i}{\\sum_{i=1}^{N} x_i^2}$\n\n\\end{equation*}\n\n\\begin{equation*}\n\n$\\Delta B^2 = \\frac{1}{N-2}\\left( \\frac{\\sum_{i=1}^{N} d_i^2}{\\sum_{i=1}^{N} x_i^2} \\right$)\n\n\\end{equation*}",
       "alternativas": [
@@ -1700,7 +1700,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "O gráfico abaixo representa o Diagrama de Hertzsprung-Russell (HR) para estrelas com massa entre 0,8 e 2,4 M☉. As estrelas A, B, C e D estão marcadas no diagrama.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q49_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q49_fig2.png)\n\n**(a)** Quais estrelas estão na sequência principal?\n\n**(b)** Quais estrelas estão na sequência principal?\n\n**(c)** Quais estrelas estão na sequência principal?\n\n**(d)** Quais estrelas estão na sequência principal?",
       "dicas": [
@@ -1725,7 +1725,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "O teste consiste em três partes, separadas umas das outras.\n\nParte 1\n\nMostre que $y - \\theta(x - E(x))$ é um estimador de $y$.\n\nParte 2\n\nUm telescópio gira aleatoriamente seu próprio eixo e olha para o campo visual. Suponha que não haja estrelas no campo visual com probabilidade $\\frac{1}{3}$, que haja um par de estrelas no campo visual com probabilidade $\\frac{1}{3}$ e que haja uma única estrela no campo visual com probabilidade $\\frac{1}{3}$. Se esse processo for repetido 300 vezes; qual é a probabilidade de pelo menos 32 estrelas serem vistas durante essas operações?\n\nParte 3\n\nEm uma escola há alunos do programa Olimpíada de Matemática, Física, Química e Astronomia. 30% dos alunos são da Olimpíada de Astronomia, 25% dos alunos são da Olimpíada de Matemática, 20% dos alunos são da Olimpíada de Física e 20% dos alunos são da Olimpíada de Química. Dentre esses alunos, 70% dos que participam da Olimpíada de Astronomia usam a biblioteca, 50% dos que participam da Olimpíada de Física e 30% dos que participam da Olimpíada de Matemática também utilizam a biblioteca. Qual é o percentual total de alunos do programa Olimpíada que usam a biblioteca?\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q50_fig1.png)\n\n**(b)** Parte 1 Mostre que $y - \\theta(x - E(x))$ é um estimador de $y$.\n\n**(c)** Parte 2 Um telescópio gira aleatoriamente seu próprio eixo e olha para o campo visual. Suponha que não haja estrelas no campo visual com probabilidade $\\frac{1}{3}$, que haja um par de estrelas no campo visual com probabilidade $\\frac{1}{3}$ e que haja uma única estrela no campo visual com probabilidade $\\frac{1}{3}$. Se esse processo for repetido 300 vezes; qual é a probabilidade de pelo menos 32 estrelas serem vistas durante essas operações?\n\n**(d)** Parte 3 Em uma escola há alunos do programa Olimpíada de Matemática, Física, Química e Astronomia. 30% dos alunos são da Olimpíada de Astronomia, 25% dos alunos são da Olimpíada de Matemática, 20% dos alunos são da Olimpíada de Física e 20% dos alunos são da Olimpíada de Química. Dentre esses alunos, 70% dos que participam da Olimpíada de Astronomia usam a biblioteca, 50% dos que participam da Olimpíada de Física e 30% dos que participam da Olimpíada de Matemática também utilizam a biblioteca. Qual é o percentual total de alunos do programa Olimpíada que usam a biblioteca?",
       "dicas": [
@@ -1750,7 +1750,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -1784,7 +1784,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -1831,7 +1831,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -1884,7 +1884,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -1933,7 +1933,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -1990,7 +1990,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "O problema apresenta um trecho da prova do IOAA 2021, com questões em perspectiva de uma história clássica sobre Apolo e Calig. A figura 1 mostra o céu na região do campamento de Apolo (Kafé), incluindo a montanha Crux no norte e a fonte mágica que Apolo levou para o céu, enquanto a figura 2 apresenta o mapa da área governada por Apolo com seus subúnios. A questão pede:\n\n(a) Indique a direção do norte e a posição da montanha Crux na Figura 1.\n\n(b) Qual é a forma astronômica (constelação ou estrela) que tem o menor ângulo leste na Figura 2?\n\n(c) Em qual forma astronômica Apolo deve mover-se para chegar à montanha Crux?\n\n(d) Após o fracasso da missão de Calig, Apolo enviou um cofre de joias celestiais (uma parte do sistema estelar da Via Láctea) na direção do campamento Kafé. Indique a posição desse cofre na Figura 1.\n\n(e) Apolo, feliz com o sucesso de obtenção do cofre, decidiu buscar os dois troncos norte e sul do céu, mas só tinha camelos disponíveis no caminho. Como a velocidade dos camelos é muito lenta (apenas 1 grau por ano), quantos anos levaria para Apolo obter esses dois troncos?\n\n**Nota:** As imagens referidas são:\n\n- Figura 1: /questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q57_fig1.png (Página 114)\n\n- Figura 2: /questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q57_fig2.png (Página 115)",
       "alternativas": [
@@ -2035,7 +2035,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -2074,7 +2074,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -2113,7 +2113,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "O observador deseja realizar uma foto de estrela com seu telescópio. Para isso, ele executa todas as imagens necessárias: Bias, Dark Current, Flat Field e Science. Os quatro padrões abaixo foram capturados.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q61_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q61_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q61_fig3.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q61_fig4.png)\n\nExplique qual é o propósito e as condições de obtenção de cada tipo de imagem (Bias, Dark Current, Flat Field e Science) e identifique qual das quatro imagens 1 a 4 corresponde a cada um desses tipos.",
       "dicas": [
@@ -2159,7 +2159,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -2199,7 +2199,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -2241,7 +2241,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -2297,7 +2297,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "As três figuras abaixo representam mapas celestes (mapas de coordenadas) para um observador em uma posição fixa na Terra. As setas indicam a direção do movimento aparente dos astros no céu.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q65_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q65_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2021_t32021e2_q65_fig3.png)",
       "alternativas": [
@@ -2339,7 +2339,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -2374,7 +2374,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -2421,7 +2421,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -2486,7 +2486,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -2525,7 +2525,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

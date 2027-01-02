@@ -9,7 +9,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -65,7 +65,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. (Paralaxe Alterada - 15 pontos) A medição da paralaxe anual foi a primeira forma confiável de determinar a distância para as estrelas mais próximas. As primeiras medições com sucesso da paralaxe estelar foram feitas por Friedrich Bessel em 1838 para a estrela 61 Cygni, usando um heliômetro. Sabe-se que a perda de massa do Sol inevitavelmente altera a distância entre nós e nossa estrela. Estime a razão entre a variação de paralaxe e a paralaxe atual de um astro qualquer entre a época de Bessel e os dias de hoje. Despreze a perda de massa por vento solar e,",
       "dicas": [
@@ -111,7 +111,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. (Telescópio Kepleriano - 20 pontos) O Telescópio Refrator Kepleriano consiste em um instrumento óptico que usa lentes biconvexas, cujas faces possuem o mesmo raio de curvatura, como objetiva e ocular. Essa montagem permite observar objetos com um campo de visão e um alívioocular consideravelmente maiores, mas ainda possui pontos negativos frente a outras montagens.\n\n(a) (2 pontos) Cite duas desvantagens desse tipo de montagem.\n\nEm um belo dia, o astrônomo Komato e seu fiel companheirinho, Ualypinho, decidem montar um telescópio kepleriano afocal com comprimento de tubo variável. As distâncias focais das lentes usadas, medidas no ar, são iguais a $f_{ob}$, para a objetiva, e $f_{oc}$, para a ocular, ambas de material de índice de refração $n_L$. Inicialmente, o comprimento do tubo é $d$.\n\nInfelizmente, esse belo dia se transformou em uma triste noite, pois Ualypinho falhou em apontar para Vênus, resultando em um estrondoso chorinho. Em decorrência de sua tristeza, o interior do tubo do telescópio foi inteiramente preenchido pelas lágrimas do pequeno astrônomo, descalibrando, dessa forma, o telescópio afocal da dupla. Com o intuito de apoiar seu colega, Komato propõe uma alteração no comprimento do tubo, para que ele volte a suas características iniciais, sem que as lágrimas sejam retiradas.\n\nDados: Índice de refração das lágrimas: $n$. Índice de refração do ar: $n_{ar} \\approx 1$.\n\n(b) (4 pontos) Determine $d$ em função de $f_{ob}$ e $f_{oc}$ segundo as condições do problema.\n\n(c) (14 pontos) Escreva uma expressão para o novo comprimento do tubo, $d_1$, após as alterações de Komato. Expresse sua resposta em termos de $n$, $n_L$ e $d$. Mostre que o caso limite em que $n \\approx 1$ fornece a mesma expressão encontrada no item (b).\n\nObservação: Um telescópio afocal é aquele em que, a partir de um objeto impróprio, gera uma imagem imprópria.\n\nEquações importantes:\n\nEquação dos Fabricantes de Lentes (Convenção utilizada: se o centro de curvatura está na mesma direção da propagação do raio luminoso, $R_i \\geq 0$).\n\n$$\\frac{1}{f} = n_{lente}\\left(\\frac{n_{meio}}{n_{meio}} - 1\\right)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$$\n\nEquação do dioptro esférico\n\n$$\\frac{n_1}{p} + \\frac{n_2}{p'} = \\frac{n_2 - n_1}{R}$$",
       "dicas": [
@@ -157,7 +157,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. (Pequeno Impulso - 20 pontos) Um satélite em uma órbita circular com velocidade $v$ vai sofrer um pequeno impulso instantâneo na direção de seu movimento. Assim, sua velocidade aumentará para $v + \\Delta v$, e que $\\beta = \\frac{\\Delta v}{v}$.\n\n(a) (14 pontos) Mostre que a excentricidade da órbita resultante é aproximadamente:\n\n$$e \\approx 2 \\beta$$\n\n(b) (6 pontos) Mostre que o incremento no período orbital é aproximadamente:\n\n$$\\Delta T \\approx 3 T_0 \\beta$$\n\nOnde $T_0$ é o período da órbita inicial.",
       "dicas": [
@@ -182,7 +182,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. (35 pontos) Em 2021, em um local de latitude ϕ ≈ 60°, Ualype decide estudar como o tamanho da sombra de uma haste que aponta para o zênite varia de acordo com a época do ano. Para tal, ele decide anotar o tamanho da sombra para todos os dias - no decorrer de um ano - no momento da passagem do sol pelo meridiano local. Sabendo que a haste possui 1 metro, responda:\n\n(a) (5 pontos) Qual o tamanho máximo e mínimo da sombra formada pela haste (em metros) que Ualype registrou?\n\n(b) (10 pontos) Em um certo dia, Ualype registrou um tamanho de sombra L. Após exato meio ano, o jovem registrou uma sombra de tamanho 3L no momento da passagem do Sol pelo meridiano local. Com base nisso, encontre a declinação do sol (em graus) para a primeira e segunda registro. Considere que o sol se move na eclíptica com velocidade angular constante - isto é, desconsidere os efeitos de excentricidade da órbita terrestre.\n\n(c) (15 pontos) Sabendo que o equinócio ocorreu no dia 20 de março em 2021, calcule as datas do primeiro e segundo registros de Ualype.\n\n(d) (5 pontos) Encontre as ascensões reta (em horas) do sol nos dois registros de Ualype.",
       "dicas": [
@@ -228,7 +228,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap02",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "6. (Fotometria Estelar - 50 pontos) Nill das Graças Tyson era um entusiasta da observação astronômica. Certa noite ele estava entusiasmadamente observando o sistema binário constituído de Mizar e Alcor. Após alguns minutos de observação algo inesperado aconteceu: a magnitude total do sistema aumentou em $\\Delta m_{\\text{sis}} \\approx 0.1$. Após algum tempo estudando o ocorrido a fim de determinar o que ocorreu, Nill encontrou a razão para essa mudança: uma nuvem de poeira passou perto do sistema e Alcor absorveu parte de sua matéria formando uma camada adicional sobre a fotosfera da estrela.\n\nDados:\n\n• Magnitude aparente de Alcor: $3.9$\n\n• Magnitude aparente de Mizar: $2.2$\n\n• Temperatura da Fotosfera de Alcor: $T_0 \\approx 8200\\,K$\n\n• Massa de Alcor: $1.84M_d$\n\n• Raio de Alcor: $1.85R_d$\n\n• $\\mu = 1.67 \\times 10^{-27}\\,kg$",
       "dicas": [
@@ -273,7 +273,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "8. (Acreção em buracos negros - 70 pontos) O estudo de buracos negros e o processo de acreção de massa é muito valioso no campo da astrofísica, ajudando a explicar, por exemplo, o processo de formação de galáxias. Por conta disso, trataremos nesta questão sobre os diversos processos de acreção de massa e liberação de energia em buracos negros.\n\n(a) (5 pontos) Sabendo que o raio externo do disco de acreção de um buraco negro é $R$ e ele está localizado a uma distância $D$ da Terra, qual seria o diâmetro mínimo de um telescópio para resolver o disco na banda do raio-X (comprimento de onda $\\lambda$.)\n\nMuitos são os mecanismos pelos quais um buraco negro irradia; analisaremos 4 principais processos. Considere inicialmente um buraco negro sem rotação cuja massa vale $M_0 = 6,5 \\times 10^9\\,M_\\odot$, e que acreta massa à uma taxa constante $dm/dt = 90\\,M_\\odot/\\text{dia}$.\n\n(b) (10 pontos) Para efeitos de análise, utilize que no processo de acreção a massa acretada libera energia potencial gravitacional na forma de luz de uma distância inicial $d_0 \\gg r_s$ até uma distância final $d_f = 3r_s$, onde $r_s$ é o raio de Schwarzschild do buraco negro. Qual a eficiência de tal processo quando comparado com a energia de repouso da massa acretada?\n\n(c) (14 pontos) Considerando um disco de acreção rígido, esfericamente simétrico e de hidrogênio ionizado, e sendo $m_p$ a massa do próton e $\\sigma_t$ a seção transversal de Thomson para o elétron, encontre a expressão da luminosidade $L_{\\text{edd}}$ no limite de Eddington (situação em que a resultante de forças na camada exterior da nuvem de acreção vale 0).\n\n(d) (18 pontos) Caso o buraco negro do enunciado acrete massa tal que a luminosidade do disco de acreção $L_{\\text{acc}} = L_{\\text{edd}}$, mostre que a massa $M$ evolui tal que: $M = M_0 e^{t/\\tau}$. Qual o valor de $\\tau$? Dados:\n\n$$\\int_{x_0}^{x} \\frac{dx}{x} = \\ln(x/x_0), \\quad \\sigma_t = 6,65 \\times 10^{-29}\\text{ m}^2 \\text{ e } m_p = 1,67 \\times 10^{-27}\\text{ kg}$$\n\n(e) (14 pontos)(ITEM PARCIALMENTE ANULADO) No entanto, quando existe um disco de acreção magnetizado em volta de um buraco negro em rotação ocorre o processo de Blandford-Znajek(BZ). Para o nosso caso, considerando agora um buraco negro em rotação, podemos estimar a ordem de magnitude da potência liberada a partir dos valores do campo magnético $B$ do disco de acreção, da constante gravitacional $G$, da massa $M_0$ do buraco negro, da velocidade da luz $c$ e da permissividade magnética do vácuo $\\mu_0$. Assim, encontre por meio de análise dimensional uma fórmula para a potência liberada no mecanismo de BZ em função dos parâmetros dados. Qual a razão entre a potência do processo de acreção descrito no item (b) e o descrito agora? (Assuma que o fator adimensional da fórmula vale 1, utilize a massa dada no enunciado, que $B = 10^{10}\\text{ T}$ e que $\\mu_0 = 1,26 \\times 10^{-6}\\text{ T}\\cdot\\text{m/A}$).\n\nA dissipação do momento angular é um outro problema interessante do disco de acreção de buraco negro, pois matéria no disco precisa perder ou transportar uma enorme quantidade de momento angular para ser acretada.\n\n(f) (9 pontos) O buraco negro de M87 consome aproximadamente 90 Terras em massa por dia. Considerando a massa de M87 como a utilizada até agora, estime o mínimo torque necessário para causar tal acreção de massa.",
       "dicas": [

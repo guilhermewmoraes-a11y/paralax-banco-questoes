@@ -9,7 +9,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "8. (Classe C2) Considere uma fonte de ondas gravitacionais com uma frequência bem definida $\\nu \\approx$ 200 Hz, localizada em $\\delta = -22^\\circ 28' 11.22\"$ e $\\alpha = 17h 03m 15s$. Seja P o ponto da Terra no qual a onda fez seu primeiro contato. Se o tempo sideral de Greenwich no momento da detecção é $T_{SG} = 14h 7m 57s$, determine as distâncias angulares $\\theta_L$ e $\\theta_W$ entre o ponto P e os observatórios de Louisiana e Washington, respectivamente.",
       "alternativas": [
@@ -55,7 +55,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "9. (Classe C2) Considere agora uma nova fonte de sinal, com a mesma frequência, e cujo sinal atinge a Terra em P 1, formando ângulos θ₁_L = 23°12'56\"2 e θ₁_W = 82°47'13\"2. Encontre a diferença de fase ∆ϕ (em radianos) com a qual os observatórios detectam este sinal.",
       "alternativas": [
@@ -101,7 +101,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "10. (Classe C2) Determine a massa $M_N$ da estrela de nêutrons resultante.\n\n(a) $8,54 \\times 10^{29} \\text{ kg}$\n\n(b) $3,67 \\times 10^{30} \\text{ kg}$\n\n(c) $6,89 \\times 10^{30} \\text{ kg}$\n\n(d) $9,47 \\times 10^{30} \\text{ kg}$\n\n(e) $2,15 \\times 10^{31} \\text{ kg}$\n\n(f) $5,36 \\times 10^{31} \\text{ kg}$\n\n(g) $7,44 \\times 10^{31} \\text{ kg}$\n\n(h) n.d.a.",
       "alternativas": [
@@ -147,7 +147,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "11. (Classe C2) A energia luminosa emitida corresponde à qual fração da energia total liberada pela supernova, em porcentagem?\n\n(a) 0,01%\n\n(b) 0,02%\n\n(c) 0,04%\n\n(d) 0,06%\n\n(e) 0,08%\n\n(f) 0,1%\n\n(g) 0,2%\n\n(h) n.d.a.",
       "alternativas": [
@@ -193,7 +193,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "12. (Classe C2) Qual deve ser a altura $h_1$ para que, ao se pendurar no elástico, a gravidade efetiva sentida por Lucas seja igual à gravidade na Terra?",
       "alternativas": [
@@ -239,7 +239,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "13. (Classe C2) Considere a altura mínima $h_2$ para que, ao ser impulsionado pelo elástico, ele alcance a velocidade de escape do planeta e nunca mais retorne. Determine a equação de segundo grau que fornece $h_2$ como raiz.",
       "alternativas": [
@@ -285,7 +285,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "14. (Classe C2) O primeiro sistema planetário que nosso amiguinho encontrou foi um igual ao do nosso universo, ou seja, em que tanto o planeta quanto a estrela eram esferas. Ele resolveu nomear a estrela como M0m0, enquanto o planeta ele chamou-o de M0n0. Então, encontre a temperatura $T_n$ de M0n0 que possui emissividade $\\epsilon$, albedo $\\alpha$ e dista $r$ de M0m0, a qual possui raio $R_m$ e temperatura $T_m$. Considere que o planeta possui rotação rápida.\n\n(a) $T_n = \\frac{T_m^4 c R_m \\alpha}{4 r \\epsilon}$\n\n(b) $T_n = \\frac{T_m^4 c R_{m}^{3}(1 - \\alpha)}{4 r^3 \\epsilon}$\n\n(c) $T_n = \\frac{T_m^4 c R_{m}^{3} \\alpha}{4 r^3 \\epsilon}$\n\n(d) $T_n = \\frac{T_m^4 d R_m (1 - \\alpha)}{4 r (1 - \\epsilon)}$\n\n(e) $T_n = \\frac{T_m^4 d R_m^2 \\alpha}{4 r^2 (1 - \\epsilon)}$\n\n(f) $T_n = \\frac{T_m^4 c R_{m}^{3} \\alpha}{4 r^3 \\epsilon}$\n\n(g) $T_n = \\frac{T_m^4 c R_m^2 (1 - \\alpha)}{4 r^2 \\epsilon}$\n\n(h) $T_n = \\frac{T_m^4 d R_m^2 (1 - \\alpha)}{4 r^2 (1 - \\epsilon)}$",
       "alternativas": [
@@ -331,7 +331,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "Então, vagando por esse novo universo, Ualypinho encontrou um sistema interessante. Esse novo sistema planetário era formado por cilindros, ou seja, tanto a estrela quanto o planeta eram cilíndricos! Então, ele decidiu dar nome ao planeta e a estrela também, sendo a estrela chamada de J3ss3 Llum1 e o planeta, Sh0gun. Assim, encontre a temperatura $T_s$ de Sh0gun, sabendo que possui mesma emissividade $\\epsilon$ e albedo $\\alpha$ de M0n0, e dista $r$ de J3ss3 Llum1, que possui raio $R_j$ e temperatura $T_j$. Considere que Sh0gun possui rápida rotação (para evitar a formação de um disco de acreção) e que o fluxo se propaga radialmente da estrela para o planeta.\n\n**Dica:** A área superficial da estrela cilíndrica é $A = 2 \\pi R_j h_j$.",
       "alternativas": [
@@ -377,7 +377,7 @@
       "moduloId": "m6",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -429,7 +429,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "Assuma que a excentricidade da órbita do asteroide seja $\\epsilon \\approx 1.4$, se movendo sobre o plano equatorial. Encontre as coordenadas de sua maior aproximação à Terra.",
       "alternativas": [

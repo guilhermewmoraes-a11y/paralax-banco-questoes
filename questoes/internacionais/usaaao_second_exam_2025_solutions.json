@@ -9,7 +9,7 @@
       "moduloId": "m6",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -61,7 +61,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. (15 pontos) O Olho como uma Câmera\n\nDerive o limite de magnitude para visibilidade naked-eye de uma estrela em ambiente noturno escuro, considerando uma analogia a uma câmera CCD.\n\nAssuma que a principal fonte de ruído é o ruído de fótons (shot noise) e que 'visibilidade' requer um relação sinal-ruído (SNR) ≥ 1.\n\nVocê precisará das seguintes informações:\n\n• O pupil dilatado da pessoa em condições de adaptação noturna tem diâmetro de 6 mm. A eficiência quântica dos cones utilizados para visão noturna é aproximadamente 5% (média ao longo do espectro visível), e o tempo de exposição efetivo é cerca de 30 ms.\n\n• Para uma referência de magnitude conveniente, a intensidade da luz solar no espectro visível é $5 \\times 10^2$ W/m², e a magnitude aparente do Sol é -26.7.\n\nSentido: você pode aproximar todos os fótons visíveis como tendo comprimento de onda $\\lambda = 500$ nm para calcular a energia dos fótons. Isso está próximo da sensibilidade máxima para visão noturna humana.",
       "dicas": [
@@ -108,7 +108,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. (15 pontos) Navegação\n\nConsidere um suposto painel solar hipotético que começa sua trajetória justamente fora da superfície do Sol e visa atingir a órbita de Júpiter. Este é um quadrado com tamanho l = 50 m, massa m = 2,0 kg e reflexividade η = 85%. Os demais 15% dos fótons são absorvidos pelo painel.\n\nPara simplificar os cálculos, considere apenas a gravidade e a pressão radiante do Sol. Assuma que o painel está inicialmente em repouso com relação ao Sol. Estime quanto tempo levaria para este painel atingir a órbita de Júpiter.\n\nSinta-se livre para fazer aproximações razoáveis se necessário, mas certifique-se de declarar e justificar qualquer aproximação que você faça.",
       "dicas": [
@@ -149,7 +149,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. (20 pontos) Ondas gravitacionais\n\nEm um sistema de estrelas de nêutrons binário, duas estrelas de nêutrons idênticas de massa $M$ cada realizam uma órbita circular de raio $R$ em torno do centro de massa. Este problema explora o efeito relativístico das ondas gravitacionais neste sistema, mas o sistema pode ser aproximado como órbitas circulares newtonianas que radiam energia, permanecendo muito próximo a circular mesmo com mudanças lentíssimas no raio ao longo do tempo.\n\n(a) (5 pontos) A luminosidade total das ondas gravitacionais do sistema, $L_{\\text{GW}}$, pode ser aproximada segundo a relatividade geral por um único termo que inclui apenas uma constante dimensional, as constantes físicas $G$ e $c$, e $M$ e $R$. Além disso, $c$ e $R$ são elevados à mesma potência. Utilizando o fato de que a constante dimensional da relatividade geral é $\\frac{2}{5}$, determine a expressão para $L_{\\text{GW}}$. Use o valor dado da constante dimensional para o resto deste problema.\n\n(b) (5 pontos) Usando a expressão do item (a), encontre uma expressão para $\\frac{dR}{dt}$, a taxa de variação do raio $R$ da órbita circular com respeito ao tempo, usando as mesmas constantes e variáveis.\n\n(c) (3 pontos) Astrônomos medem $R = 0.750 \\text{ AU}$ e o período orbital $P = 387 \\text{ dias}$. Calcule $M$, a massa de cada estrela de nêutrons, em massas solares.\n\n(d) (3 pontos) Verifique a suposição que cada órbita pode ser aproximada como circular calculando o parâmetro dimensional\n\n$\\frac{dR/dt}{R/P}$ e comentando sobre o significado do valor calculado.\n\n(e) (4 pontos) Em segundos e anos, calcule $t_m$, o tempo até a fusão entre as duas estrelas de nêutrons, sob as suposições que a expressão do item (b) é sempre verdadeira e que a fusão ocorre quando $R = 0$ (já que os raios das estrelas de nêutrons são negligíveis comparados ao tamanho da órbita).\n\nDica: $\\int_{a}^{b} x^\\beta dx = \\frac{1}{\\beta+1}(b^{\\beta+1} - a^{\\beta+1})$.",
       "dicas": [
@@ -201,7 +201,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. (30 pontos) Stupendous Man’s Saga\n\nVocê pode tentar subseções sem tentar as partes anteriores, fazendo suposições adequadas e justificando-as.\n\nO famoso Stupendous Man está em uma viagem do escritório da G.R.O.S.S. (sua base) até os Shady Acres (um desenvolvimento residencial assustador que está invadindo a floresta). Ele viaja em seu Carpete Voando, que sempre segue o caminho ótimo (mais curto) entre quaisquer dois pontos na Terra.\n\nStupendous Man recebe informações de que Shady Acres tem latitude 23° N. Enquanto isso, ele ouve que a base da G.R.O.S.S. também está no hemisfério norte, mas não sabe a latitude específica. Assuma que o Tropic of Cancer (Tropic of Cancer) esteja em 23,5° N.\n\n(a) (2 pontos) Em algum momento, Stupendous Man observa que o Carpete Voando está em latitude 50° N e está se movendo exatamente para Oeste. Stupendous Man wonders se ele atualmente está mais ao Norte do que a base da G.R.O.S.S. É possível responder esta pergunta sem outras informações? Se sim, qual é a resposta? Se não, explique por quê.\n\n(b) (9 pontos) Qual fração do restante do caminho de voo (do seu local atual até os Shady Acres) está acima do Tropic of Cancer?\n\n(c) (2 pontos) Para destruir os Shady Acres, Stupendous Man precisa ativar um dispositivo que só pode ser ativado se o Sol estiver diretamente sobre ele (no zênite). Para qual fração do caminho de voo isso seria possível (o mês é desconhecido)?\n\n(d) (2 pontos) Stupendous Man descobre que o Sol está atualmente exatamente sobre ele em algum ponto no voo e consegue ativar seu dispositivo! Qual é o mês atual? Apenas dê uma resposta.\n\n(e) (15 pontos) Algum tempo depois, é 21 de junho e Stupendous Man está de volta aos Shady Acres para mostrar a sua parceira, Hobbes, como foi bem-sucedido seu ataque. Ele quer mostrar a Hobbes uma vista aérea maravilhosa da natureza que cresceu ali desde com um voo em balão. Ele nota que o Sol está se pondo, dando rise a uma visão bela! Para mesmerizar Hobbes, Stupendous Man quer manter o Sol no horizonte enquanto ele se põe. Stupendous Man e Hobbes estão atualmente em um balão 100 metros acima da superfície terrestre. Neste momento, qual deve ser a velocidade instantânea (em m/s) do balão para manter o Sol no horizonte enquanto ele se põe? Você pode ignorar os efeitos de refração atmosférica.\n\nPara ajudá-lo, aqui estão algumas regras de diferenciação:\n\n1. $\\frac{d}{dx} \\text{arcosin } x = -\\frac{1}{\\sqrt{1-x^2}}$\n\n2. $\\frac{d}{dx} f(g(x)) = \\frac{df}{dg} \\cdot \\frac{dg}{dx}$\n\n3. $\\frac{d}{dx}(x^n) = nx^{n-1}$",
       "dicas": [
@@ -226,7 +226,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

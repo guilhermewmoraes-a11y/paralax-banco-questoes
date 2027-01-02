@@ -9,7 +9,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "1. Dissipação por ondas gravitacionais (10 pontos)\n\nA emissão de ondas gravitacionais por sistemas binários estelares causa uma dissipação energética no sistema, uma vez que a energia radiada por essas ondas é retirada da energia orbital do sistema binário. Esse processo faz com que as estrelas se aproximem gradualmente uma da outra e que suas órbitas encolham ao longo do tempo. Como resultado, a taxa de emissão de ondas gravitacionais aumenta, causando uma dissipação ainda maior de energia. Esse processo continua até que as estrelas eventualmente colidam ou se fundam em uma única estrela.\n\nA dissipação energética devido à emissão de ondas gravitacionais é um importante fenômeno astrofísico que tem implicações em várias áreas da física, incluindo a astrofísica estelar, a evolução galáctica e a cosmologia. Nesse problema, analisaremos certas propriedades dessa dissipação, bem como suas influências na evolução do sistema.",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m7",
       "capituloId": "m5-cap02",
       "subtopico": "Galáxias & Cosmologia",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Curva de rotação galáctica (10 pontos)\n\nA principal evidência de que a matéria escura desempenha um importantíssimo papel na dinâmica de galáxias é o formato da curva de rotação galáctica, que corresponde ao plot da velocidade orbital de estrelas visíveis (ou gás) em função da distância radial ao centro da galáxia. Aqui, estudaremos a discrepância existente entre as curvas observada e prevista teoricamente (quando não consideramos a existência de matéria escura). Considere uma galáxia esférica de raio $R_0$ (i.e., pouquíssimas estrelas estão a uma distância $r \\geq R_0$ do centro). Assuma que todas as estrelas possuem massa $m$, movem-se em órbitas circulares e que estão distribuídas uniformemente pela galáxia, com densidade numérica $\\eta$. Utilize a mecânica newtoniana.\n\n(a) Caso a galáxia seja composta apenas por estrelas, encontre a velocidade orbital $V(r)$ e esboce o gráfico de $V(r)$ versus $r$. Apresente em seu esboço o comportamento para $r < R_0$ e $r \\geq R_0$.\n\nAbaixo, temos o comportamento observado (simplificado) de uma típica curva de rotação galáctica. Note que a velocidade apresenta um crescimento linear para $r < R_0$, e se mantém constante para $r \\geq R_0$. Ao comparar com o esboço feito no item passado, percebe-se facilmente a diferença, a qual pode ser explicada com base na existência de matéria escura.\n\n(b) Com base no gráfico mostrado, determine a densidade de matéria escura $\\rho(r)$ na galáxia para as regiões (i) $r < R_0$ e (ii) $r \\geq R_0$. Assuma uma distribuição esfericamente simétrica de matéria escura.",
       "dicas": [
@@ -59,7 +59,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. Estrutura estelar (10 pontos)\n\nNessa questão, considere uma estrela de raio R com distribuição de gás tal que a densidade a uma distância r do centro estelar $\\rho(r)$ é dada por:\n\n$$\\rho(r) = \\begin{cases}\n\n\\rho_0, | \\text{se } r \\leq R/5\n\n  \\frac{\\rho_0}{r} + \\frac{R}{5}, & \\text{se } r > R/5\n\n\\end{cases}$$\n\nem que $\\rho_0$ é uma constante.\n\n(a) Sendo $L(r)$ a luminosidade a uma distância $r$ do centro da estrela (isto é, a quantidade de energia por segundo que irradia de uma esfera de raio $r$ centrada no centro estelar) e assumindo que:\n\n$$\\frac{dL}{dr} = K \\rho(r)$$\n\nem que $K$ é uma constante e $m(r)$ a massa dentro de uma esfera de raio $r$, encontre uma expressão para $L(0)$ em função de $R$, da temperatura efetiva $T_{\\text{ef}}$, $K$, $\\rho_0$ e outras constantes fundamentais.\n\nAinda, argumente qual deve ser o valor esperado de $L(0)$ e com isso encontre uma expressão para $K$.\n\nOs principais mecanismos de transferência de calor no interior de uma estrela são a radiação e a convecção. Desprezando efeitos de convecção, a condutividade térmica $k$ no interior de uma estrela devido ao processo de difusão dos fótons é dada por:\n\n$$k = \\frac{16\\sigma}{3} \\left( \\frac{T(r)}{r^3} \\right) \\kappa(r) \\rho(r)$$\n\nem que $\\kappa(r)$ é a opacidade do gás e $T(r)$ é a temperatura, ambos a uma distância $r$ do centro estelar.\n\n(b) Considerando que a opacidade segue a lei de opacidade de Kramers, isto é, que ela é dada por:\n\n$$\\kappa(r) = \\kappa_0 \\frac{\\rho(r)}{(T(r))^{3.5}}$$\n\nem que $\\kappa_0$ é uma constante, encontre uma expressão para a temperatura $T_C$ no centro da estrela em função de $T(R/5)$. Comente como seria o procedimento para obter $T(R/5)$ em função da temperatura efetiva $T_{\\text{ef}} = T(R)$ (basta comentar brevemente o que deveria ser feito, não é necessário realizar os cálculos).",
       "dicas": [
@@ -83,7 +83,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. Alinhamento (15 pontos)\n\nNo dia juliano 2460,000, as estrelas de um sistema binário e o exoplaneta que as orbitava alinharam seus centros para um observador na Terra, como na imagem abaixo:\n\n![Figura 3](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l3ga_q04_fig1.png)\n\nSabendo disso e que o fluxo da luz refletida pelo planeta medido na Terra no dia juliano 2578,125 é $F_T \\approx 1.24 \\times 10^{-17} \\text{ W/m}^2$. Qual é a luminosidade da estrela A?\n\nDados: $T_{\\text{binário}} = 135$ dias; $T_{\\text{exoplaneta}} = 315$ dias; $M_A = 3.00 \\times 10^{30}$ kg; $M_B = 1.50 \\times 10^{30}$ kg;\n\n$D_{\\text{Terra-sistema}} = 1$ pc; $D_{A-\\text{exoplaneta}}^\\prime = 4.18 \\times 10^{10}$ (unidade não especificada); $p = 0.4$ (albedo geométrico do exoplaneta);\n\n$R_A > R_B > R_{\\text{exoplaneta}} = 3000$ km\n\n(Considere que as órbitas são circulares, tem mesmo sentido e são edge-on)",
       "dicas": [

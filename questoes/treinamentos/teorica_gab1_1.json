@@ -9,7 +9,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "1. Trânsito (10 pontos) A curva de magnitude aparente de uma estrela hipotética foi recolhida durante um trânsito de dois de seus planetas (Figura 1). Determine a razão entre o raio do planeta maior e do menor.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2026_teoricag_q01_fig1.png)",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. A Revanche de Aghnar (15 pontos) Corram! O dia chegou! A ditadura metababarônica retornou! Após escapar por um triz do ataque que destruiu a nave de seu pai, o\n\nMetabarão Othon, Aghnar fugiu para as sombras do espaço. Anos se passaram, e agora\n\nele está de volta com um plano ainda mais ousado. Utilizando uma tecnologia ancestral\n\nde manipulação gravitacional, ele decide atacar a Terra, achatando-a de forma extrema\n\npara testar os limites da sobrevivência terrestre. O resultado é um planeta em formato elipsoidal oblato, com excentricidade $e = 0,6$.\n\nDurante os testes, uma base de monitoramento na cidade de Cassilândia (MS) começa a registrar discrepâncias entre dois conceitos distintos de latitude:\n\n• Latitude astronômica $\\phi_A$: definida como o ângulo entre a vertical local e o plano do equador;\n\n• Latitude geográfica $\\phi_G$: definida como o ângulo entre o plano do equador e o segmento de reta que liga o centro do planeta ao ponto da superfície (nesta caso, Cassilândia).\n\nSabendo que a cidade mede uma latitude astronômica $\\phi_A = -19^\\circ$, determine a diferença $\\Delta = \\phi_G - \\phi_A$ entre a latitude geográfica e a latitude astronômica de Cassilândia.\n\nDica: Fórmula da derivada implícita da elipse:\n\n$$\\frac{dy}{dx} = -\\frac{b^2}{a^2}\\cdot \\frac{x}{y}$$",
       "dicas": [
@@ -74,7 +74,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. Luís com sono de novo (15 pontos) Após mais uma noite mal dormida (como de costume), Luís, conhecido por observar o céu mesmo lutando contra o sono, montava seu fiel telescópio artesanal feito de MDF no quintal de casa. Ao apontá-lo para o horizonte, algo lhe chamou a atenção: a poluição luminosa proveniente de uma cidade próxima não parecia distribuída uniformemente no céu, mas apresentava um máximo bem definido em uma certa direção angular. Intrigado, Luís decidiu modelar o fenômeno utilizando apenas refração geométrica.\n\nConsidere a Terra como uma esfera de raio R e modele a atmosfera como um meio óptico isotrópico cujo índice de refração depende apenas da distância r ao centro da Terra, segundo a lei\n\n$$n(r) = n_0 \\left(\\frac{R}{r}\\right)^p$$\n\ncom $n_0 > 1$ e $p > 1$ constantes. Despreze efeitos de espalhamento, absorção e extinção: a luz propaga-se apenas por refração geométrica.\n\nUma cidade localizada ao nível do solo emite luz artificial durante a noite. Um raio luminoso parte da cidade na superfície da terra, formando um ângulo $\\psi_0$ com a direção radial local.\n\na) (7 pontos) Demonstre a conservação da seguinte quantidade ao longo da propagação do raio em um meio radial:\n\n$$n(r) r \\sin \\psi = \\text{constante}$$\n\nonde $\\psi(r)$ é o ângulo entre a direção do raio e a direção radial local.\n\nb) (8 pontos) Para o índice de refração dado no enunciado, determine o raio máximo $r_{\\max}$ atingido por um raio lançado com ângulo inicial $\\psi_0$; em função de $p$, $R$ e $\\psi_0$; e determine o ângulo máximo $\\theta_{\\max}$ acima do horizonte a partir do qual um raio ainda não escapa da atmosfera, em função de $R$, $p$ e $H$ a altura efetiva da atmosfera.",
       "dicas": [
@@ -100,7 +100,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. Pressão de Radiação (20 pontos) Considere um sistema composto pela estrela Buchius e um planeta que a orbita, denominado Haalanus. Devido à sua própria emissão de radiação térmica, o planeta sofre um efeito dissipativo associado à pressão de radiação, que resulta em uma força tangencial oposta ao seu movimento orbital. Observe que estamos estudando somente a influência da radiação do próprio planeta sobre o seu movimento, e desconsiderando a radiação da estrela.\n\nSe, em determinado momento, a estrela observa o planeta se movendo no sentido positivo do eixo x, então um quadrivetor de componentes $E_0$ e $p_x$ (no referencial do planeta) se transforma em $E_1$ e $p_{x}$ (no referencial da estrela), segundo as equações:\n\n$$E_1 = \\gamma \\left( p E_0 + v p_x \\right)$$\n\n$$p_{x} = \\gamma \\left( -\\frac{p_x + v E_0}{c^2}\\right)$$\n\na) (10 pontos) Considere um fóton de frequência $f_0$, emitido no referencial de Haalanus formando um ângulo $\\theta_0$ com a direção de movimento do planeta, cuja velocidade orbital é $v$. Determine, no referencial inercial da estrela Buchius, a frequência $f_1$ e o ângulo $\\theta_1$ de propagação do fóton, expresse seu resultado em função de $\\theta$, $f_0$ e $v$.\n\nb) (10 pontos) Assumindo que o planeta emite isotropicamente no seu referencial próprio, determine a força $\\vec{F}$ exercida sobre Haalanus devido à emissão de radiação, expresse o resultado em função de $\\vec{v}$ e $L_0$ a luminosidade própria do planeta.\n\nDica: Existe uma forma de resolver o item b sem precisar do item a.",
       "dicas": [
@@ -124,7 +124,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. Senhör Bizu e sua estação espacial (20 pontos) O Senhor Bizu lança sua própria estação espacial em órbita baixa (LEO) a uma altitude de aproximadamente $H = 500$ km da superfície terrestre.\n\nConsidere que a órbita da estação é circular, com inclinação $i = 40^\\circ$, e que o lançamento ocorre no equinócio de março a partir de Alcântara ($\\phi = 0^\\circ$, $\\lambda = 46^\\circ$ O) exatamente às 18h (horário local).\n\nA estação é inserida diretamente em órbita de forma que, no instante do lançamento (admita que a estação encontra-se instantaneamente em sua órbita após o disparo) a longitude do nodo ascendente coincida com o meridiano de Alcântara.\n\n**Nota:** O valor $H$ é dado como aproximadamente 500 km, mas na solução será usado exatamente 500 km.",
       "dicas": [
@@ -148,7 +148,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap02",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "6. Modela Aí: Teorema de Bertrand (30 pontos) O Teorema de Bertrand constitui um dos resultados mais profundos da mecânica clássica, estabelecendo que os únicos potenciais de força central para os quais todas as órbitas ligadas são fechadas são aqueles proporcionais a $r^{-1}$ (órbita kepleriana) e a $r^{2}$ (oscilação harmônica). Esse resultado possui consequências diretas e observáveis em sistemas físicos reais. Em particular, ele mostra que a ausência de precessão orbital é um comportamento extremamente especial. Em sistemas reais, pequenas correções ao potencial gravitacional, como efeitos relativísticos, achatamento do corpo central ou perturbações de outros corpos, levam imediatamente ao aparecimento de precessão do periélio.\n\nNesta questão, será desenvolvida a etapa inicial da dedução desse teorema, restringindo a análise ao regime de pequenas perturbações em órbitas circulares.\n\n**(a)** (9 pontos) Mostre que o movimento tridimensional de uma partícula de massa $m$ sobre ação de um potencial radial $V(r)$ é equivalente ao movimento unidimensional em $r$ de uma partícula $m$ sobre o potencial efetivo $V_{\\text{eff}} = V(r) + \\frac{L^2}{2mr^2}$, onde $L$ é o momento angular orbital do sistema.\n\n**(b)** (12 pontos) Considere que toda órbita circular, quando levemente perturbada, continue fechada. Prove que essa propriedade implica que o potencial deve necessariamente ser da forma $V(r) = kr^n$, com $k$ e $n$ constantes reais.\n\n**(c)** (9 pontos) Suponha agora $V(r) = kr^n$, com $kn > 0$, garantindo a existência de órbitas circulares. Determine a condição necessária sobre $n$ para que a órbita circular seja estável e o movimento perturbado leve a uma órbita fechada. Além disso, obtenha o desvio angular $\\Delta \\phi$ por revolução em função de $n$, discutindo os casos para os quais não há precessão. Dica: Se a órbita é fechada, então o período do movimento radial e o período do movimento angular estão em uma razão de números inteiros.",
       "dicas": [
@@ -173,7 +173,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "8. Geométrio e a falta do que fazer (40 pontos) Após ficar entediado sem ter o\n\nque fazer no Maceió Institute of Technology, Geométrio começou a estudar Pulsares\n\nrecém-nascidos. Ele observou um em específico. O pulsar (estrela de nêutrons) possuía\n\nmomento de inércia $I$, campo magnético superficial dipolar $B$, raio médio $R$ e elipticidade $\\epsilon$ no equador, e girava com velocidade angular $\\Phi$.\n\nApós uma rigorosa análise, ele notou que o pulsar perde energia rotacional por dois\n\nmecanismos simultâneos, cujas luminosidades são dadas por:\n\nRadiação de Dipolo Magnético: $L_{\\text{dip}} = 2B^{x}R^{y}\\frac{c^{z}}{\\Phi^{w}}$\n\nRadiação de Ondas Gravitacionais: $L_{\\text{GW}} = \\frac{32G I}{c^{5}} \\epsilon^{2}$\n\nMas Geométrio esqueceu os valores numéricos de $w$, $x$, $y$, $z$, $x_1$, $y_1$ e $z_1$. Ele também mediu o ângulo entre o momento magnético e o eixo de rotação e, para sua surpresa, o mesmo era de exatamente $\\frac{\\pi}{2}$.\n\nNota: Considere as equações no sistema CGS/Gaussiano, onde o campo magnético $B$ é medido em Gauss (G), dispensando o uso da constante de permeabilidade do vácuo. Também é útil destacar que $\\text{Gauss}^2$ tem as dimensões de densidade de energia.\n\n**(a)** (8 pontos) Encontre os valores numéricos de w, x, y, z, x1, y1 e z1 e escreva as fórmulas corretas para Ldip e LGW. (Note que a elipticidade ϵ é uma quantidade adimensional).\n\n**(b)** (14 pontos) Utilizando conservação de energia, mostre que a variação da velocidade angular pode ser escrita na forma 9Ω“ ´pαΩ3`βΩ5q, determinando claramente quais são os valores das constantes α e β em função de R, I, B, ϵ, G e c. Dica: A energia de um objeto de momento de inércia I girando com velocidade angular Ωé dada por Erot = 1 2IΩ2\n\n**(c)** (3 pontos) Para calcular parâmetros mais avançados, Geométrio precisou da se- gunda derivada temporal da velocidade angular. Usando a expressão encontrada no item anterior, encontre :Ωem função de α, β, Ωe 9Ω.\n\n**(d)** (10 pontos) O índice de frenagem é um parâmetro empírico definido por n “ Ω:Ω 9Ω2 . Para um pulsar dominado apenas por magnetismo, n = 3; para um pulsar dominado apenas por ondas gravitacionais, n = 5. Utilizando os resultados dos itens anteriores, demonstre que para o pulsar misto encontrado por Geométrio, o índice de frenagem observado no instante t é dado por: npΩq “ 3 ` 2 1 ` RpΩq Onde RpΩq “ Ldip LGW é a razão entre a luminosidade magnética e a gravitacional no instante medido.\n\n**(e)** (5 pontos) Ao olhar para outro pulsar, Geométrio rapidamente lembrou do seu amigo King-Crab, uma vez que o outro pulsar era um \"Crab-like\"observado com frequência f = 30 Hz e índice de frenagem medido em n = 2,5. Explique fisicamente por que valores de n ă 3 são frequentemente medidos na realidade. Qual premissa do modelo acima (que prevê 3 ď n ď 5) deve estar \"falhando\"? Dica: O modelo assume I, B e o ângulo de inclinação como grandezas imutáveis. O que pode estar acontecendo com o pulsar ao longo do tempo?",
       "dicas": [
@@ -198,7 +198,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

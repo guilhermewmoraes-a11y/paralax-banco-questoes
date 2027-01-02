@@ -9,7 +9,7 @@
       "moduloId": "m2",
       "capituloId": "m3-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "+ 1 pt. (formula + estimation)\n\n + 1 pt.\n\n + 1 pt.",
       "dicas": [
@@ -60,7 +60,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Um radiotelescopio RT-22 (CrAO) possui um espelho com diâmetro de 22 m e comprimento focal $F$ igual a 9,5 m. Eles vão observar o Sol no primeiro sidelobe do padrão de radiação do telescópio (veja Figura 7) em uma frequência de 420 MHz. Um receptor está localizado no foco principal do espelho. Considere o espelho como esférico. Determine a distância entre o centro do espelho e o centro da sombra do receptor na superfície do espelho.\n\n![](/questoes/imagens/astronomia/internacionais/owao_2024_owao24_q04_fig1.png)",
       "dicas": [

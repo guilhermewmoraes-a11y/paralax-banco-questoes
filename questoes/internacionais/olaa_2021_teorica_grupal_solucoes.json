@@ -9,7 +9,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "XIII OLAA – 2021 – Peru\n\nProf. Thiago Paulin Caraviello\n\nProva Teórica em Grupo\n\n1) VISITANDO O RELÓGIO SOLAR INTIHUATANA, EM MACHU PICCHU: A Intihuatana é uma das muitas pedras rituais da América do Sul. Essas pedras são organizadas para apontar diretamente para o Sol durante o solstício de inverno. Os incas acreditavam que essa pedra sustentava o Sol durante sua jornada anual no céu. Considere que o Sol acabou de se pôr e que as coordenadas da Intihuatana são $13^\\circ 09' 45''\\text{ S}$ e $72^\\circ 32' 44''\\text{ W}$. Desconsidere os efeitos de refração atmosférica. Para os enunciados seguintes, o azimute é medido no sentido NESO.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q01_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q01_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q01_fig3.png)\n\n**(a)** Complete o quadro abaixo tendo em conta que o tempo sideral local é $T_{SL} = 22\\text{h }14\\text{min}$.\n\n| Objeto | $\\alpha$ | $\\delta$ | $H$ | $A$ | $h$ |\n| --- | --- | --- | --- | --- | --- |\n| Lua | $16\\text{h }47\\text{min}$ | $-23^\\circ 32'$ | | | |\n| Vênus | $18\\text{h }06\\text{min}$ | $-27^\\circ 14'$ | | | |\n| Altair | | $+8^\\circ 55'$ | $2\\text{h }23\\text{min}$ | | |\n\nAdote: $\\alpha$ a ascensão reta, $\\delta$ a declinação, $H$ o ângulo horário, $A$ o azimute e $h$ a altura.\n\n**(b)** Determine a separação angular (em graus) entre Vênus e a Lua nesse instante para um observador em Intihuatana.\n\n**(c)** Desenhe e explique qual a fase da Lua o observador está vendo em Intihuatana.",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -86,7 +86,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -129,9 +129,9 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
-      "enunciado": "XIII OLAA – 2021 – Peru\n\nProf. Thiago Paulin Caraviello\n\nA supernova mais próxima da Terra é a SN 2021a (Figura 1). A energia luminosa total emitida por esta explosão é $L_{\\text{Sol}} = 1,43 \\times 10^{46} \\, \\text{m}^2$.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q04_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q04_fig2.png)\n\n**(a)** Da definição de fluxo, temos: $F = \\frac{L}{4\\pi d^2} \\Rightarrow F_{\\text{Sol}} = \\frac{1.43 \\times 10^{46}}{4\\pi d^2}$\n\n**(b)** Sabendo que fluxo atual é $F_0 = 1366 \\, \\text{W/m}^2$, temos que o fator $n$ pelo qual o fluxo luminoso aumentará será: $n = \\frac{F}{F_0} = \\frac{2.13 \\times 10^{26}}{1366}$\n\n**(c)** A potência luminosa recebida ($P_R$) pelo planeta Terra, de raio $r$, devido a supernova é: $P_R = \\frac{F}{4\\pi r^2}$. Considerando o planeta Terra como um corpo negro ideal (\\$\\epsilon = 1$) em equilíbrio térmico, temos que a potência recebida ($P_R$) é igual a potência emitida ($P_E$), logo: $P_E = \\frac{4\\pi r^2 \\sigma T^4}{\\epsilon} \\Rightarrow P_R = 4\\pi r^2 \\sigma T^4$$**(d)** Para que a vida não fique em perigo, no equilíbrio térmico, o fluxo máximo ($F_{$\\text{máx}$}$) deve ser:$F_{$\\text{máx}$} $= \\frac{1.911 \\times 10^{26} \\, \\text{W/m}^2}{4\\pi r^2}$$. Logo, a distância mínima ($d_{$\\text{mín}$}$) que esta explosão supernova deve acontecer é:$d_{$\\text{mín}$} $= \\frac{L_{\\text{Sol}}}{4\\pi F_{\\text{máx}}} = 3.1 \\times 10^{26}$ \\$, \\text{m}$$$$$",
+      "enunciado": "XIII OLAA – 2021 – Peru\n\nProf. Thiago Paulin Caraviello\n\nA supernova mais próxima da Terra é a SN 2021a (Figura 1). A energia luminosa total emitida por esta explosão é $L_{\\text{Sol}} = 1,43 \\times 10^{46} \\, \\text{m}^2$.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q04_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2021_grupsol_q04_fig2.png)\n\n**(a)** Da definição de fluxo, temos: $F = \\frac{L}{4\\pi d^2} \\Rightarrow F_{\\text{Sol}} = \\frac{1.43 \\times 10^{46}}{4\\pi d^2}$\n\n**(b)** Sabendo que fluxo atual é $F_0 = 1366 \\, \\text{W/m}^2$, temos que o fator $n$ pelo qual o fluxo luminoso aumentará será: $n = \\frac{F}{F_0} = \\frac{2.13 \\times 10^{26}}{1366}$\n\n**(c)** A potência luminosa recebida ($P_R$) pelo planeta Terra, de raio $r$, devido a supernova é: $P_R = \\frac{F}{4\\pi r^2}$. Considerando o planeta Terra como um corpo negro ideal (\\$\\epsilon = 1$) em equilíbrio térmico, temos que a potência recebida ($P_R$) é igual a potência emitida ($P_E$), logo: $P_E = \\frac{4\\pi r^2 \\sigma T^4}{\\epsilon} \\Rightarrow P_R = 4\\pi r^2 \\sigma T^4$$**(d)** Para que a vida não fique em perigo, no equilíbrio térmico, o fluxo máximo ($F_{$\\text{máx}$}$) deve ser:$F_{$\\text{máx}$} $= \\frac{1.911 \\times 10^{26} \\, \\text{W/m}^2}{4\\pi r^2}$$. Logo, a distância mínima ($d_{$\\text{mín}$}$) que esta explosão supernova deve acontecer é:$d_{$\\text{mín}$} $= \\frac{L_{\\text{Sol}}}{4\\pi F_{\\text{máx}}} = 3.1 \\times 10^{26}$ \\$, \\text{m}$$",
       "dicas": [
         "Use a definição de fluxo para relacionar energia luminosa e distância.",
         "O equilíbrio térmico implica que potência recebida é igual à potência emitida."

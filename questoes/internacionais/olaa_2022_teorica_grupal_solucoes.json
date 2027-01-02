@@ -9,7 +9,7 @@
       "moduloId": "m7",
       "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Escreva a 3ª Lei de Kepler expressando a massa do objeto central em termos do semieixo maior da sua órbita em UA. (1 ponto)\n\nHaja vista que todas as estrelas estão muito próximas ao centro galáctico, então pode-se assumir que sua distância até o Sol é a mesma e também que a distância do objeto central. Neste resultado, $\\Theta_a$ deve ser expresso em massa (milisegundos de arco) e a distância em kpc (dica: utilize a definição de pc). (1 ponto)\n\n3. Reescreva a 3ª Lei de Kepler expressa no inciso a) utilizando $\\Theta_a$ e $d_o$ em vez de $a$. (3 pontos)\n\n4. Tome o logaritmo da relação e exprima-a na forma que permita graficar o período da órbita de uma estrela em função do semieixo maior: por exemplo, $y=\\lambda x + c$. (2 pontos)\n\n5. Utilize os dados da tabela e coloque-os em um gráfico com log($P$) e log($\\Theta_a$), como sugerido no inciso d). Você encontrará útil para obter valores intermedios dos logaritmos das respectivas quantidades. (6 pontos)\n\n6. Desenhe o melhor ajuste que descreva os dados e obtenha a equação da pendente. (2 pontos)\n\n7. Compare com a equação do inciso d) e obtenha a equação que relaciona a massa do centro da galaxia $M_c$ com a distância ao Sol $d_o$. (2 pontos)",
       "dicas": [
@@ -60,7 +60,7 @@
       "moduloId": "m7",
       "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. La estrella S2 se ha observado en su movimiento orbital desde 1992. Su periodo es similar al tiempo desde que los datos se han compilado y entonces permite los cálculos con gran precisión.\n\nLa velocidad orbital $v$ a cualquier posición $r$, en una órbita elíptica es:\n\n$$v^2 = G M_c \\left(\\frac{2}{r} - 1\\right)\\frac{1}{a} \\quad (Eq. 1)$$\n\ndonde la posición de la estrella a uno de los focos de la elipse está dada por:\n\n$$r = a \\left(\\frac{1-e^2}{1+e \\cos\\theta}\\right) \\quad (Eq. 2)$$\n\nde donde $e$ es la excentricidad y el ángulo $\\theta$ se mide desde el pericentro.\n\na. La velocidad máxima fue medida como $7650 \\, km/s$. Utilice las ecuaciones 1 y 2 para obtener un valor máximo de la velocidad y obtenga una relación que conecte la masa del objeto central con la distancia al centro galáctico. (6 puntos)\n\nb. Combine las ecuaciones que obtuvo en los incisos a) y b) para calcular la masa $M_c$ del objeto central y la distancia $d_o$ al centro galáctico (será más sencillo si utiliza ambas ecuaciones en las formas en que las cantidades aparecen como logaritmos). (2 puntos)\n\nc. El objeto en el centro de la galaxia debería quedar en la órbita de la estrella más cercana a él.\n\ni) ¿Qué tipo de objeto es este? (2 puntos)\n\nii) Si tuviera que observar este agujero negro con un radiotelescopio que opera a una longitud de onda de $1.5 \\, mm$, ¿cuál sería el diámetro del telescopio que podría resolverlo? ¿con qué se compara? (3 puntos)",
       "dicas": [

@@ -9,7 +9,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "1. (Distância Angular)\n\nCalcule o ângulo $\\angle 132$ do triângulo esférico formado pelas estrelas 1, 2 e 3.\n\nCoordenadas:\n\n| Estrela | Sistema eclíptico | Sistema equatorial | Sistema azimutal |\n|---------|-------------------|--------------------|------------------|\n| 1       | $\\ell = 92^\\prime 15$\"   | $\\alpha = 6h22m$    | $A = 152^\\prime 48$\" |\n| 2       | $b = 50^\\prime 00$\"     | $\\delta = 47^\\prime 32$\" | - |\n| 3       | $z = 17^\\prime 52$\"    | $\\phi = 53^\\prime 36$\"   | - |\n\nLegenda:\n\n- $\\ell$: longitude eclíptica\n\n- $b$: latitude eclíptica\n\n- $\\alpha$: ascensão reta\n\n- $\\delta$: declinação\n\n- $A$: azimute\n\n- $z$: distância zenital\n\nObservação: A estrela 3 é vista de um local com latitude $\\phi = 53^\\prime 36$\" e tempo sideral $T = 5h00m0s$. Considere que o azimute cresce no sentido horário a partir do ponto cardeal Norte.",
       "dicas": [
@@ -50,7 +50,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "2. (Pôr do Sol no Solstício)\n\nNo dia do solstício de verão no hemisfério Sul, Juvelino estava relaxando na Casa Siloé ($\\phi = 23.01^\\circ S$; $\\lambda = 46.96^\\circ O$) e decidiu que estava com vontade de ver o pôr do Sol. Contudo, o horário solar verdadeiro de Juvelino naquele instante era 3h00min da tarde, então ele precisaria esperar algumas horas para ver o pôr do Sol.\n\nContudo, Juvelino estava muito impaciente e decidiu que seria mais fácil se teleportar para um local em que o pôr do Sol estivesse ocorrendo exatamente naquele instante. Infelizmente, Juvelino ainda não havia dominado completamente a sua habilidade de teleporte.\n\nPortanto, ele só se teleportava ao longo de um arco de círculo máximo e seu destino final sempre deveria estar exatamente a Norte, Sul, Leste ou Oeste do ponto de partida.\n\n(a) Caso Juvelino decidisse ir para Leste para ver o pôr do Sol, qual seria o seu deslocamento angular?\n\n(b) Caso Juvelino decidisse ir para Norte para ver o pôr do Sol, qual seria o seu deslocamento angular?",
       "dicas": [
@@ -96,7 +96,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "3. (Nuvem quase estranha)\n\nCarrit, um astrônomo muito proativo, resolveu olhar o céu despretensiosamente em uma bela noite. Ao apontar seu telescópio para Sirius, ele teve uma grande surpresa: a estrela mudou sua cor e magnitude repentinamente. Isso ocorreu pelo fato dele ter observado o exato momento em que a estrela entrou em uma densa nuvem de poeira interestelar.\n\nSabendo que o índice de cor B-V de Sirius se tornou igual ao índice de cor de Arcturus e que a extinção monocromática da poeira é proporcional ao comprimento de onda elevado a -1,33, resolva os seguintes itens:\n\n(a) Qual a razão entre a extinção (causada pela nuvem) na banda B e V (isto é, AB/AV )?\n\n(b) Calcule a nova magnitude visual aparente (mV ) de Sirius após a estrela entrar na nuvem.\n\n(c) Calcule a nova magnitude aparente na banda B (mB) de Sirius após a estrela entrar na nuvem.\n\nDados:\n\npB-V qSirius = 0,00m\n\npB - V qArcturus = 1,23m\n\nmV pSiriusq = -1,46m\n\nmV pArcturusq = -0,04m\n\nOs comprimentos de onda centrais nas bandas B e V são 442 nm e 540 nm, respectivamente.\n\nObs: considere que os dados de Sirius se referem ao momento em que a estrela ainda não tinha entrado na nuvem.",
       "dicas": [
@@ -137,7 +137,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. (Aglomerado Exótico)\n\nCerto aglomerado aberto jovem possui 19 estrelas formadas da mesma nuvem interestelar. Analisando os espectros de cada uma e seus movimentos próprios em relação ao baricentro do sistema, notou-se que todas, com exceção de duas, são estrelas tipo solar. Uma das estrelas não tipo solar é uma variável pulsante do tipo cefeida, com período 2,12 dias e magnitude aparente, na banda do visual, sendo 8,929. Já a outra é bem exótica, com 300 massas solares. Além disso, observa-se a magnitude bolométrica aparente do conjunto sendo -1,374.\n\nA partir disso, encontre alguns parâmetros do sistema a seguir e desconsidere o brilho da nuvem ao redor do aglomerado, bem como quaisquer extinção atmosférica e interestelar na linha de visada do objeto celeste.",
       "dicas": [
@@ -178,7 +178,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "5. (A Terra é Oca)\n\nsua rotina de apagar incêndios pelo universo, o astronauta Eduardo viaja pelo cosmos em sua moderna espaçonave de bombeiro, quando avista então o exoplaneta 2018 LLHES, do sistema V-4550-UR45. Ele possui massa M \" M' e raio R \" R', idênticos aos da Terra. Instigado,\n\nele resolve seguir curso até o planeta, quando entra em desespero ao notar uma falha no sistema mecânico da nave, forçando-o a permanecer o tempo todo com o motor desligado, i.e., o movimento da nave é influenciado somente pela gravidade do planeta. Considere que, inicialmente, a nave encontrava-se a uma grande distância do planeta (no infinito), e movia-se com velocidade de módulo v8 = 5,00 km/s em relação à ele, com um parâmetro de impacto b = 1,5R conforme ilustra a figura a seguir.\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l0ga_q05_fig1.png)\n\n(a) À medida que a nave se aproxima cada vez mais do planeta, Eduardo resolve se acalmar e aceitar seu destino cruel. Em um certo momento, a espaçonave colide com a superfície do astro. Definimos φ como sendo o menor ângulo entre o vetor velocidade da nave imediatamente antes do choque e a linha radial do planeta. Calcule o ângulo φ.\n\n(b) Calcule o ângulo β, que caracteriza o ponto de colisão da nave com o planeta.",
       "dicas": [
@@ -202,7 +202,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "7. (Telescópios)\n\nNuma bela noite Lais decide usar seu mais novo telescópio refrator para analisar 2 objetos: A e B, ambos alinhados com o Sol e o centro da Via Láctea, estando o Sol entre o centro da galáxia e ambos os objetos. A é uma galáxia edge-on a dgal = $9,55 \\times 10^6$ pc de distância da Terra, raio Rgal = $7,5 \\times 10^3$ pc e de luminosidade Lgal = $1,67 \\times 10^{37} W$, e B é um aglomerado globular que dista dglo = $84,2 \\times 10^3$ pc da Terra e possui raio Rglo = 79,7 pc e luminosidade Lglo = $1,92 \\times 10^{34} W$. O telescópio de Lais possui lentes com distâncias focais fobj = 650 mm e focu = 20 mm, campo de visão FOV = $50\\text{\\textquotedblleft}$, diâmetro D = 274 mm e um CCD quadrado de lado 2,08 mm com pixeis de lado 0,26 mm. Considere efeitos de absorção intragalácticos, com coeficiente de absorção aV = 0,5 mag/Kpc.\n\n(a) Qual a magnitude limite deste telescópio? Ela é alta o suficiente para que ambos os objetos possam ser enxergados?\n\n(b) As imagens dos objetos cabem no CCD?\n\nApós tirar as fotos que desejava, Lais retira seu CCD do telescópio e resolve acoplar uma lente Barlow 2X.\n\nc) Qual o novo campo de visão do telescópio?",
       "dicas": [
@@ -243,7 +243,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

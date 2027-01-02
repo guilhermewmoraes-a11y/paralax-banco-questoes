@@ -9,7 +9,7 @@
       "moduloId": "m7",
       "capituloId": "m5-cap01",
       "subtopico": "Galáxias & Cosmologia",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Problema 1\n\nEl perfil de intensidad radial de una galaxia, de acuerdo a Sérsic, se escribe:\n\n$$\\log_{10}\\left( \\frac{I(r)}{I_e} \\right) = -b_n \\left[ \\left( \\frac{r}{r_e} \\right)^{1/n} - 1 \\right]$$\n\nde donde $I_e$ es la intensidad efectiva en un radio $r_e$, que encierra el 50 % de la luz y $b_n = 1,999n - 0,3271$, $1 < n < 10$. Para el caso del disco de galaxias espirales se describe bien cuando $n = 1$, mientras que en el caso del bulbo se describe bien cuando $n = 4$.\n\nEncuentre la diferencia entre la magnitud absoluta y la magnitud efectiva $M_e$ en función de $r$ e $r_e$. Realice esto tanto para el disco como para el bulbo. Tome que la variación de magnitud absoluta con respecto a la magnitud del Sol es\n\n$$M = M_{\\odot} - 2,5 \\log_{10}\\left( \\frac{L}{L_\\odot} \\right)$$\n\ney suponga que el área estudiada y el área asociada a la efectiva son iguales.",
       "dicas": [
@@ -55,7 +55,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Problema 2\n\nUn grupo de jóvenes quiere observar la estrella Vega en una noche clara desde una ciudad situada a una latitud de $\\phi = +40^\\circ$. Sabiendo que Vega tiene una ascensión recta de $18$ horas y una declinación de $\\delta = +38^\\circ$, determine\n\n**(a)** ¿Cuál será el ángulo horario de Vega a las 22:00 horas de tiempo universal (TU) si el tiempo sideral local (TSL) en ese momento es de 16 horas?\n\n**(b)** ¿A qué hora cruza Vega el meridiano local?\n\n**(c)** La altitud de la estrella Vega en el momento de la observación. Utilice la relación $\\sin \\alpha = \\sin \\phi \\sin \\delta + \\cos \\phi \\cos \\delta \\cos h$.",
       "dicas": [
@@ -80,7 +80,7 @@
       "moduloId": "m3",
       "capituloId": "m5-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -111,7 +111,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {

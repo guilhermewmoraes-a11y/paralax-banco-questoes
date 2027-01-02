@@ -9,7 +9,7 @@
       "moduloId": "m3",
       "capituloId": "m3-cap01",
       "subtopico": "Radiação & Fotometria",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "1. Radiação de Corpo Negro (15 pontos) Em relação à radiação e à lei de Planck para a radiação,\n\nmarque verdadeiro ou falso, e justifique com uma ou duas frases:\n\nA fórmula para a lei de Planck para a radiação pode ser útil: $B_\\nu(T) = \\frac{2h\\nu^3}{c^2} \\cdot \\frac{1}{e^{h\\nu/kT} - 1}$\n\n(a) Sabemos que para um corpo negro (uma estrela idealizada) de temperatura T, o comprimento de onda no qual temos maior intensidade específica é $\\lambda_{max} = b/T$, onde $b$ é a constante de Wien. Assim, podemos concluir que a frequência na qual temos maior intensidade específica é $\\nu_{max} = c/\\lambda_{max}$, onde $c$ é a velocidade da luz no vácuo.\n\n(b) Se aumentarmos a temperatura do corpo negro, a intensidade específica aumenta para todos os comprimentos de onda.\n\n(c) Se aumentarmos a temperatura do corpo negro, a intensidade específica aumenta para todas as frequências.\n\n(d) Para altas energias, a lei de Planck para a radiação pode ser aproximada pela aproximação de Rayleigh-Jeans, $B_\\nu(T) = \\frac{2k_B T}{c^2} \\cdot \\nu^2$, onde $k_B$ é a constante de Boltzmann.\n\n(e) Para altas energias, a lei de Planck para a radiação pode ser aproximada pela aproximação de Wien, $B_\\nu(T) = \\frac{2h}{c^2} \\cdot \\nu^3 e^{-h\\nu/k_B T}$, onde $h$ é a constante de Planck não reduzida.",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Mapa de pulsares (20 pontos) Você informaria seu endereço para um desconhecido? Esse é o intuito dos mapas de pulsares, a bordo das missões Voyager: comunicar a localização da Terra para qualquer civilização alienígena que encontre uma das naves.\n\nSuponha um mapa que apresente um conjunto característico de pulsares, bem como os ângulos entre eles, dois a dois, vistos a partir da Terra. Considere que, no conjunto escolhido, não haja configurações especiais, como três colineares ou quatro coplanares. Qual a menor quantidade de pulsares que especifica inequivocamente a posição do planeta? Justifique geometricamente sua resposta.",
       "dicas": [
@@ -59,7 +59,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -90,7 +90,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. Binárias (25 pontos) O grande astrônomo Eduardo está observando um sistema binário de órbita com $i = 90^\\circ$, em que a estrela B tem $\\frac{2}{3}$ da massa da outra. Ele checa os registros das estrelas e vê os dados das coordenadas das estrelas para duas datas diferentes:\n\nTabela 1: Posição das estrelas\n\nData\tEstrela\tAscensão Reta\tDeclinação\n\n13 de janeiro de 2024\tComponente A\t7h 23m 38,96s\t36\" 421 53,77\"\n\n13 de janeiro de 2024\tComponente B\t7h 23m 39,09s\t36\" 421 55,27\"\n\n11 de julho de 2024\tComponente A\t7h 23m 38,97s\t36\" 421 53,69\"\n\n11 de julho de 2024\tComponente B\t7h 23m 39,08s\t36\" 421 55,52\"\n\nEduardo se deparou com um segundo sistema binário e ficou muito surpreso em ver que ele estava a mesma distância da Terra que o primeiro sistema. As velocidades tangenciais mínimas medidas das componentes foram $\\mu_B = 99$ mas/ano e $\\mu_A = 64$ mas/ano e a velocidade máxima de afastamento da estrela A foi $u_A = 14,38$ km/s. Além disso, o período medido do sistema é $T = 16,76$ anos.\n\n(a) Eduardo, sempre pensando em criar novas questões, quer descobrir mais informações sobre o sistema. Assim, descubra a distância até esse sistema.\n\nDica: Pode ser útil calcular a paralaxe do sistema.\n\n(b) Agora, descubra uma informação muito importante do sistema: qual a massa de cada componente? Considere que suas órbitas são circulares.",
       "dicas": [
@@ -113,7 +113,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -145,7 +145,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap02",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "6. Fica frio aí!\n\n(30 pontos) Em um gélido inverno, refletindo sobre o seu futuro, Mychel acaba se lembrando da célebre frase do cientista alemão Rudolf Clausius, onde ele afirmava que: \"Há um destino final sugerido para o universo, no qual o universo se reduziu a um estado sem energia livre termodinâmica e, portanto, não pode mais sustentar processos que consomem energia.\"\n\nIntrigado, Mychel decide tentar demonstrar o resultado previsto por Clausius e, para isso, ele supõe que nosso Universo estará sempre em expansão.",
       "dicas": [
@@ -170,7 +170,7 @@
       "moduloId": "m4",
       "capituloId": "m4-cap01",
       "subtopico": "Instrumentação & Telescópios",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "7. Modelamento Óptico das Lentes Gravitacionais (30 pontos)\n\nO fenômeno das lentes gravitacionais é considerado um dos mais fascinantes por diversos astrofísicos ao redor do mundo. Ele foi descoberto e provado a partir da Teoria da Relatividade Geral de Albert Einstein, e até hoje gera diversos impactos positivos para ciência. Nessa questão, abordaremos um modelamento óptico visando estudar as lentes gravitacionais e a condição para que elas sejam observadas, seguindo os postulados da física moderna (e não clássica).\n\nSabe-se que, pela Teoria da Relatividade Geral, a velocidade da luz quando na presença de um potencial gravitacional é dada por:\n\n$$c_{\\text{eff}} = \\left(1 - \\frac{2GM}{rc^2}\\right)c$$\n\nUma vez de posse disso, podemos calcular o índice de refração da luz $n(r)$ a uma distância $r$ de um corpo massivo de massa $M$, e assim modelar seu movimento.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q07_fig1.png)\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q07_fig2.png)\n\n**(a)** Sabendo que o índice de refração da luz em um meio $k$ qualquer pode ser calculado por $n = \\frac{c}{c_k}$, onde $c_k$ é a velocidade da luz no meio $k$, mostre que o índice de refração da luz $n(r)$ devido ao potencial gravitacional de um corpo de massa $M$ é dado por:\n\n$$n(r) \\approx 1 + \\frac{k_1 GM}{rc^2}$$\n\ne encontre o valor numérico de $k_1$.\n\nDado: Se necessário, use que $(1 + x)^n \\approx 1 + nx$, quando $x \\ll 1$.\n\nUma vez que a luz se aproxima de um corpo massivo, sua trajetória é curvada. Para modelar a curva descrita pela luz, é útil considerar que a luz, ao se propagar, passa por diversas cascas esféricas, como na figura. Pela Lei de Snell, é possível, por meio disso, encontrar uma equação invariável que dita o movimento da luz.\n\n**(b)** Mostre que, nas condições anteriores:\n\n$$n(r)\\,r\\sin\\theta(r) = \\text{cte}$$\n\nou seja, que o valor acima é uma constante. Considere $n(r)$ como o índice de refração da luz a uma distância $r$ e $\\theta(r)$ o ângulo formado pela direção da luz e a normal da casca esférica.\n\nDado: Lei de Snell $n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$.\n\nCom base no que foi visto, conseguimos então estudar o desvio da luz devido a corpos massivos. Para isso, considere um cenário em que um raio de luz se aproxima de um corpo massivo de massa $M$ e raio $R$ a partir de um parâmetro de impacto $b$. Sabe-se que, pela Teoria da Relatividade Geral, o raio será curvado devido ao potencial gravitacional do corpo massivo até se focalizar em um ponto $F$. Contudo, a depender do valor do parâmetro de impacto $b$, o raio pode não ser focalizado, de modo que o fenômeno das lentes gravitacionais não seja observado. Na condição limite em que a luz não é focalizada, $b = b_{\\text{lim}}$. Nesse cenário, é importante calcular a distância mínima $r_{\\min}$ apresentada pelo raio de luz ao corpo massivo e avaliar as condições para que o raio de luz seja focalizado. Perceba que, pela física moderna, NÃO podemos calcular $r_{\\min}$ utilizando princípios da mecânica clássica, como conservação de energia e momento angular, tendo, assim, que recorrer às equações que vimos anteriormente.\n\n**(c)** Por meio do modelamento óptico para o desvio gravitacional da luz a partir da Teoria da Relatividade Geral, mostre que o valor de $r_{\\min}$ é dado por:\n\n$$r_{\\min} \\approx b - \\frac{k_2 GM}{c^2}$$\n\ne encontre o valor de $k_2$.\n\n**(d)** Na condição limite em que o fenômeno de lentes gravitacionais é observado, qual o valor do parâmetro de impacto $b = b_{\\text{lim}}$? O que aconteceria caso $b < b_{\\text{lim}}$?",
       "dicas": [
@@ -195,7 +195,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap01",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "8. Encontrando a curva de luz (40 pontos)\n\nHugo planejava observar o eclipse de um sistema binário edge-on durante sua estadia no Hotel Fazenda Ribeirão, mas seus planos foram adiados por conta de uma grande chuva durante a noite. Sem nada para fazer, ele decide se preparar para uma futura observação desenhando curvas de luz para sistemas binários edge-on de diferentes parâmetros.\n\nEm todas as suas curvas, a estrela menor, chamada de estrela 2, oculta parcialmente a estrela maior, chamada de estrela 1. Nossa tarefa é ajudá-lo a obter uma função que descreva a curva de luz para uma dada razão entre os raios das estrelas $A = R_2/R_1$ e uma dada razão entre suas temperaturas $B = T_2/T_1$. Assim, queremos encontrar a variação de magnitude $\\Delta m > 0$ do binário em relação à situação sem eclipse em função de um parâmetro $x$, definido nesse problema como a razão entre distância angular entre os centros das estrelas e a distância angular entre eles no início do eclipse, isto é, $x = \\theta/(\\theta_1 + \\theta_2)$. Assumindo que a velocidade relativa entre as estrelas permaneça constante, $x$ também nos dá uma parametrização do tempo durante o eclipse.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q08_fig1.png)\n\n**(a)** A figura a seguir mostra o binário em um certo momento durante o eclipse (as cores são meramente ilustrativas): Como as distâncias angulares neste problema são muito pequenas, aproximamos os arcos de medida $\\theta_1$, $\\theta_2$ e $\\theta$ para retas. Obtenha as expressões para os ângulos $\\alpha$ e $\\beta$ em termos de $A$ e $x$. Assuma que $\\theta_1 - \\theta_2 < \\theta < \\theta_1 + \\theta_2$.\n\n**(b)** Encontre a área angular $S$ da estrela 1 que é ocultada durante o eclipse em termos de $\\theta_1$, $\\theta_2$, $\\alpha$ e $\\beta$ (você não precisa substituir as expressões encontradas no item anterior).\n\n**(c)** Encontre a variação de magnitude $\\Delta m > 0$ do binário em relação à situação sem eclipse. Deixe sua resposta em termos de $A$, $B$, $\\alpha$ e $\\beta$.\n\n**(d)** Argumente por que a expressão obtida no item anterior só é válida na condição $(1 - A)/(1 + A) \\leq x \\leq 1$. Encontre uma expressão para $\\Delta m$ em termos de $A$ e $B$ quando $0 \\leq x \\leq (1 - A)/(1 + A)$.",
       "dicas": [
@@ -221,7 +221,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "9. O bom samaritano (50 pontos) Por alguns anos, a precessão do periélio de Mercúrio foi uma pedra no sapato dos astrônomos, pois o valor medido experimentalmente não estava de acordo com aquele previsto na teoria. Diversas soluções foram propostas, até que finalmente a Teoria da Relatividade Geral colocou um ponto final na história.\n\nInfelizmente, reproduzir os cálculos que levam ao valor preciso do período de precessão da órbita de Mercúrio estão fora do escopo dessa questão... Mas, por sorte, certo dia um bom samaritano me mostrou que a energia potencial central de uma órbita pode ser escrita como\n\n$$U = \\frac{\\alpha}{r} - \\frac{\\beta}{r^2}$$\n\nEm que o primeiro termo corresponde ao potencial de Kepler, sendo $\\alpha > 0$ e $\\beta > 0$.\n\nMuito jocoso, ele decide não dizer como encontrar o período precessão a partir desse potencial, mas prometeu que em sua volta explicaria como encontrá-lo.\n\nComo não sabemos quando ele irá voltar, vamos aos cálculos...\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q09_fig1.png)",
       "dicas": [

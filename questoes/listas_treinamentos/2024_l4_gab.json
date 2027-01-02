@@ -9,7 +9,7 @@
       "moduloId": "m7",
       "capituloId": "m7-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Tamanho Angular em Função do Redshift (10 pontos)\n\nUm objeto de tamanho linear L (perpendicular à linha de visada) subentende um pequeno ângulo α. Suponha que o objeto e o observador são ambos comóveis e que o redshift do objeto é z.\n\nPara um tamanho linear fixo, o ângulo é uma função do redshift: α = α(z).\n\nALTERNATIVAS:\n\n**(a)** Se α2 < 1, α ∝ L. Encontre a constante de proporcionalidade para um universo de Einstein-de-Sitter (k = 0 $e \\dot{a}$ ∝ $t^{2/3}$). Deixe sua resposta em termos de z, da velocidade da luz c, e do tempo atual, t₀.\n\n**(b)** Encontre o valor de z para o qual α é mínimo.\n\n**(c)** Se as galáxias se formaram há muito tempo e têm um mesmo tamanho típico de 5 kpc, qual é o tamanho angular mínimo de uma galaxia em um universo de Einstein-de-Sitter, em milissegundos de arco (mas)?",
       "dicas": [
@@ -34,7 +34,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -64,7 +64,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. Medindo o Universo Acelerado (15 pontos)\n\nNeste problema, mediremos a aceleração do universo.\n\nNa Lista 3, aprendemos que para um universo de geometria euclidiana (\"plano\"), a distância de luminosidade pode ser escrita como:\n\n$$d_{L}(z) = c \\int_0^z \\frac{dz}{E(z)} H_0$$.\n\nPodemos aplicar a lei de Pogson (modificada para distâncias expressas em Mpc ao invés de pc)\n\npode ser escrita como:\n\n$$\\mu(z, L) = m_{\\text{p}}(z) - M(L) = 5 \\log_{10} d_L + 25$$\n\n**(a)** Use a tabela no fim da página e a expansão de Taylor próxima de z = 0 de $d_L$: $d_L = c H_0 \\cdot z + \\frac{1}{2}(1 - q_0)z^2$ onde $q_0 = -\\frac{\\ddot{a}}{aH^2}$, e obtenha uma estimativa com incerteza para a constante de Hubble, $H_0$ e uma estimativa para $q_0$, sem incerteza. Dica: Você pode usar sua calculadora para realizar uma regressão quadrática.\n\n**(b)** Mostre que num universo somente com matéria e energia escura, $q_0 = \\frac{1}{2}(\\Omega_m,0 - \\Omega_{\\Lambda},0)$.\n\n**(c)** Calcule $\\Omega_{\\Lambda},0$ sabendo que $\\Omega_m,0 = 0.32$ Tabela: z µ 0.010000 33.113069 0.014737 33.961197 0.019474 34.577963 0.024211 35.056811 0.028947 35.451737 0.033684 35.789394 0.038421 36.081266 0.043158 36.341311 0.047895 36.575505 0.052632 36.787591 0.057368 36.981852 0.062105 37.162193 0.066842 37.328641 0.071579 37.485179 0.076316 37.631392 0.081053 37.769490 0.085789 37.900369 0.090526 38.023944 0.095263 38.142016 0.100000 38.254524",
       "dicas": [

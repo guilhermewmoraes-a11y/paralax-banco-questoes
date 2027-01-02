@@ -9,7 +9,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -45,7 +45,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -76,7 +76,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap02",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "4. Em relação ao modelo cosmológico do Big Bang para descrever a expansão do universo, considere as seguintes informações:\n\n- A densidade atual do universo é $\\rho_0 \\approx 3 \\times 10^{-27} \\text{kg/m}^3$.\n\n- O parâmetro de Hubble atual é $H_0 = 70 \\frac{km}{s}\\cdot Mpc$.\n\na) Calcule a taxa de produção de massa no universo.\n\nb) Se o raio do sistema galáctico da Via Lactea tem um diâmetro de $30\\text{kpc}$, qual é a velocidade escalar média dos objetos que compõem esse sistema?\n\n![Figura 1](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q05_fig1.png)\n\n![Figura 2](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q05_fig2.png)\n\n![Figura 3](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q05_fig3.png)",
       "dicas": [
@@ -101,7 +101,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -131,7 +131,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap02",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -165,7 +165,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Considere um satélite em órbita ao redor de uma massa central $M$, com velocidade orbital $v$ e raio da órbita $r$. O movimento do satélite é descrito por equações paramétricas:\n\n$$v_x = -\\frac{\\mu}{h} \\sin \\theta, \\quad v_y = +\\frac{\\mu}{h}(e + \\cos \\theta)$$\n\nOnde $\\mu = GM$ é a constante gravitacional reduzida e $h$ é o momento angular por unidade de massa. A transformação de coordenadas para um sistema rotativo com ângulo $\\beta$ é dada por:\n\n$$v_x' = v_x \\cos \\beta - v_y \\sin \\beta, \\quad v_y' = v_x \\sin \\beta + v_y \\cos \\beta$$\n\nApós simplificação, obtemos:\n\n$$v_x' = -\\frac{\\mu}{h} (e \\sin \\beta + \\sin(\\theta + \\beta)), \\quad v_y' = \\frac{\\mu}{h}(e \\cos \\beta + \\cos(\\theta + \\beta))$$\n\nA equação da trajetória no sistema rotativo é:\n\n$$(v_x')^2 + (v_y')^2 = \\left( \\frac{\\mu}{h} \\right)^2$$\n\nPara um elipse com excentricidade $e$, temos $\\frac{\\mu}{h} = \\sqrt{GM a (1 - e^2)}$ e $\\frac{\\mu}{h e} = 0.6$ ou $1.1$. Calcule o valor de $e$ para cada caso.\n\nFigura 1: Representação do sistema rotativo com ângulos $\\theta$ e $\\beta$\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q08_fig1.png)\n\nFigura 2: Gráfico da trajetória no sistema rotativo para diferentes valores de excentricidade\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q08_fig2.png)\n\nFigura 3: Exemplo de elipse com $e = 0.54$ e $\\frac{\\mu}{h} = 1.1$, $\\frac{\\mu}{h e} = 0.6$\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q08_fig3.png)\n\nFigura 4: Exemplo de elipse com $e = 1.83$ e $\\frac{\\mu}{h} = 0.6$, $\\frac{\\mu}{h e} = 1.1$\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q08_fig4.png)",
       "dicas": [
@@ -190,7 +190,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Para um observador fora da atmosfera terrestre e dentro da atmosfera, calcule o maior ângulo máximo de elevação do Sol que pode ser visto a partir de um ponto específico no planeta Terra em 22 de Margesh (2024), 3 horas após o azan do meio-dia local. Calcule também a diferença entre esses dois valores.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q09_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q09_fig2.png)",
       "dicas": [
@@ -215,7 +215,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -254,7 +254,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -285,7 +285,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -334,7 +334,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "Considere um sistema de duas estrelas em órbita ao redor de uma estrela central com massa $M$. A massa da estrela secundária é muito menor que a massa do corpo central ($m \\ll M$). As duas estrelas estão inicialmente separadas por um ângulo $\\theta_0 = 60^\\circ$ em relação à estrela central. Calcule o período orbital de precessão da estrela secundária, assumindo que o momento angular do sistema é muito pequeno e não afeta o período orbital.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q15_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q15_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q15_fig3.png)",
       "alternativas": [
@@ -376,7 +376,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Considere um sistema de dois corpos em órbita circular com massa $m$ e $M$, onde $M \\gg m$. A equação diferencial do movimento é dada por:\n\n$$\\frac{d^2\\theta}{dt^2} = -\\frac{Gm}{4r^2}\\left(\\frac{cos(\\theta/2)}{sin^2(\\theta/2)}\\right)$$\n\nSe $\\theta_0 = 60^\\circ$, calcule o ângulo total de rotação $\\Delta \\theta$ em um período completo do movimento. (Use $G=6,67430 \\times 10^{-11} \\text{ m}^3 \\text{ kg}^{-1} \\text{s}^{-2}$ e $M = 5,972 \\times 10^{24} \\text{ kg}$.)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q16_fig1.png)",
       "dicas": [
@@ -400,7 +400,7 @@
       "moduloId": "m5",
       "capituloId": "m5-cap02",
       "subtopico": "Astrofísica Estelar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -447,7 +447,7 @@
       "moduloId": "m7",
       "capituloId": "m5-cap02",
       "subtopico": "Galáxias & Cosmologia",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "A figura abaixo apresenta os valores de magnitude aparente ($M$) e distância (d) para seis galáxias observadas em um estudo cosmológico. Calcule a velocidade recolhida do universo com base nos dados fornecidos, considerando que $H_0 = 80.87 \\pm 2.49 \\frac{km}{s.Mpc}$ e $d = 583.45 \\pm 18.00 Mpc$.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q19_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q19_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q19_fig3.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q19_fig4.png)",
       "alternativas": [
@@ -501,7 +501,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -552,7 +552,7 @@
       "moduloId": "m6",
       "capituloId": "m5-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -609,7 +609,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap03",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -652,7 +652,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -690,7 +690,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Considere as equações:\n\n$y = a + b \\cdot x$, $y = \\sin(\\delta_\\odot)$\n\n$cos(\\Omega t)$, $x = tan(\\Omega t)$, $a = -sin(i) sin(\\Omega t_0)$,\n\n$b = sin(i) cos(\\Omega t_0)$\n\nCom os valores:\n\n$a = 0.3782$, $b = 0.4781$, $r = 0.9998$\n\n$t_0 = -245.9$ dias, $i = 37.56^\\circ$\n\nCalcule o erro de posição do asteroide em função do tempo e determine a precisão angular para um período de observação de 10 anos.\n\n**Figura 1**: Representação esquemática da posição do asteroide no céu (Página 49)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q25_fig1.png)\n\n**Figura 2**: Valores de $\\alpha$ e $\\Delta \\alpha$ para diferentes tempos (Página 49)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q25_fig2.png)\n\n**Figura 3**: Valores de $\\delta$ e $\\Delta \\delta$ para diferentes tempos (Página 50)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q25_fig3.png)\n\n**Figura 4**: Valores de $\\alpha$, $\\Delta \\alpha$ e $r$ para diferentes tempos (Página 50)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q25_fig4.png)",
       "dicas": [
@@ -715,7 +715,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -757,7 +757,7 @@
       "moduloId": "m2",
       "capituloId": "m1-cap03",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "enunciado": "A figura abaixo representa um sistema de coordenadas esféricas. Considere o seguinte:\n\n$\\cos(\\theta) = \\sin(a') \\sin(a^*) + \\cos(a') \\cos(a^*) \\cos(A - A^*)$\n\n$a' * = a'_6 = 30$, $A^* = A_6 = 118$.\n\nPara cada questão, calcule o valor de $\\theta$ em graus usando os valores fornecidos. (Nota: Este é um exercício para treinar cálculo com coordenadas esféricas.)\n\n**Figura 1**: Representação do sistema de coordenadas esféricas.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q29_fig1.png)\n\n**Figura 2**: Gráfico da função $\\theta$ em relação a um ângulo variável.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q29_fig2.png)\n\n**Figura 3**: Detalhe do gráfico da função $\\theta$ em relação a um ângulo variável.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q29_fig3.png)\n\n**Figura 4**: Detalhe do gráfico da função $\\theta$ em relação a um ângulo variável.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q29_fig4.png)",
       "alternativas": [
@@ -799,7 +799,7 @@
       "moduloId": "m2",
       "capituloId": "m2-cap01",
       "subtopico": "Mecânica Celeste",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -820,7 +820,7 @@
         "Use a equação do movimento para encontrar a derivada.",
         "O ângulo de inclinação é dado por $\\tan \\theta = \\frac{dz}{dx}$."
       ],
-      "resolucao": "**Resolução:**\n\nA partir das definições dos parâmetros $A$, $B$ e $C$:\n\n$$A + B = \\frac{v_0}{h}\\cos\\psi, \\qquad C = -\\frac{v_0}{h}\\sin\\psi$$\n\nDividindo as duas relações para eliminar $v_0/h$:\n\n$$\\frac{C}{A + B} = -\\tan\\psi \\implies \\psi = \\tan^{-1}\\left(\\frac{-C}{A + B}\\right)$$\n\nSubstituindo os valores numéricos ($A = 9,384 \\times 10^{-9}\\text{ m}^{-1}$, $B = 1,017 \\times 10^{-8}\\text{ m}^{-1}$ e $C = 2,094 \\times 10^{-8}\\text{ m}^{-1}$):\n\n$$\\psi = \\tan^{-1}\\left(\\frac{-2,094 \\times 10^{-8}}{9,384 \\times 10^{-9} + 1,017 \\times 10^{-8}}\\right) = -46,963^\\circ$$\n\nPara determinar a massa do planeta $M_p$, somamos os quadrados de $(A+B)$ e $C$:\n\n$$(A + B)^2 + C^2 = \\frac{v_0^2}{h^2}(\\cos^2\\psi + \\sin^2\\psi) = \\frac{v_0^2}{h^2}$$\n\nComo $A = \\frac{k}{h^2} \\implies h^2 = \\frac{k}{A}$ e $k = GM_p$, temos:\n\n$$(A + B)^2 + C^2 = \\frac{v_0^2}{k}A = \\frac{A v_0^2}{GM_p} \\implies M_p = \\frac{A v_0^2}{G\\big((A + B)^2 + C^2\\big)}$$\n\nSubstituindo $v_0 = 13,25\\text{ km s}^{-1} = 1,325 \\times 10^4\\text{ m s}^{-1}$:\n\n$$M_p = 5,036\\,M_\\oplus$$",
+      "resolucao": "**Resolução:**\n\nA partir das definições dos parâmetros $A$, $B$ e $C$:\n\n$$A + B = \\frac{v_0}{h}\\cos\\psi, \\qquad C = -\\frac{v_0}{h}\\sin\\psi$$\n\nDividindo as duas relações para eliminar $v_0/h$:\n\n$$\\frac{C}{A + B} = -\\tan\\psi \\implies \\psi = \\tan^{-1}\\left(\\frac{-C}{A + B}\\right)$$\n\nSubstituindo os valores numéricos ($A = 9,384 \\times 10^{-9}\\text{ m}^{-1}$, $B = 1,017 \\times 10^{-8}\\text{ m}^{-1}$ e $C = 2,094 \\times 10^{-8}\\text{ m}^{-1}$):\n\n$$\\psi = \\tan^{-1}\\left(\\frac{-2,094 \\times 10^{-8}}{9,384 \\times 10^{-9} + 1,017 \\times 10^{-8}}\\right) = -46,963^\\circ$$\n\nPara determinar a massa do planeta $M_p$, somamos os quadrados de $(A+B)$ e $C$:\n\n$$(A + B)^2 + C^2 = \\frac{v_0^2}{h^2}(\\cos^2\\psi + \\sin^2\\psi) = \\frac{v_0^2}{h^2}$$\n\nComo $A = \\frac{k}{h^2} \\implies h^2 = \\frac{k}{A}$ e $k = GM_p$, temos:\n\n$$(A + B)^2 + C^2 = \\frac{v_0^2}{k}A = \\frac{A v_0^2}{GM_p} \\implies M_p = \\frac{A v_0^2}{G\\big((A + B}^2 + C^2\\big)$$\n\nSubstituindo $v_0 = 13,25\\text{ km s}^{-1} = 1,325 \\times 10^4\\text{ m s}^{-1}$:\n\n$$M_p = 5,036\\,M_\\oplus$$",
       "ferramentas": [
         "Cálculo diferencial (derivadas)",
         "Relações entre velocidade e aceleração"
@@ -838,7 +838,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -877,7 +877,7 @@
       "moduloId": "m6",
       "capituloId": "m1-cap01",
       "subtopico": "Sistema Solar",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -924,7 +924,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -989,7 +989,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -1029,7 +1029,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "enunciado": "Em uma observação de um aglomerado estelar triente (Poseidon Triade), foram capturados dois fotos com telescópios de distâncias focais diferentes. Com base nos dois fotos, responda às seguintes perguntas:\n\n(a) Desenhe o campo de visão mais pequeno no maior foto e trace cuidadosamente a linha de limite.\n\n(7 pontos)\n\n(b) Se o diâmetro do campo de visão menor for 37 minutos de arco, calcule o comprimento real e a largura real (em minutos de arco).\n\n(2 pontos)\n\n(c) Calcule a razão entre as distâncias focais dos dois telescópios.\n\n(4 pontos)\n\n(d) Se um telescópio com distância focal maior for um telescópio Cassegrain com distância focal 2 m, qual é a distância focal do outro telescópio?\n\n(2 pontos)\n\n**Dados:**\n\n- Comprimento real: 53.0 minutos de arco\n\n- Largura real: 79.5 minutos de arco\n\n- $\\frac{F_{O}V_1}{F_{O}V_2} = \\frac{f_2}{f_1}$ → $\\frac{f_2}{f_1} = \\sqrt{\\frac{53^2 + 79.5^2}} = 0.387$\n\n- $\\frac{f_1}{f_2} = 2.58$\n\n**Figura 1**\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q37_fig1.png)\n\n**Figura 2**\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q37_fig2.png)\n\n**Figura 3**\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q37_fig3.png)",
       "dicas": [
@@ -1055,7 +1055,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -1090,7 +1090,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -1126,7 +1126,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
@@ -1195,7 +1195,7 @@
       "moduloId": "m8",
       "capituloId": "m1-cap01",
       "subtopico": "Carta Celeste & Observação",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Discursiva",
       "imagens": [
         {
@@ -1249,7 +1249,7 @@
       "moduloId": "m1",
       "capituloId": "m1-cap03",
       "subtopico": "Astronomia de Posição & Tempo",
-      "nivel": "Seletivas / Barra",
+      "nivel": "Vinhedo / IOAA",
       "tipo": "Objetiva",
       "imagens": [
         {
