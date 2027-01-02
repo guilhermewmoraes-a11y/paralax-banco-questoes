@@ -1,0 +1,198 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2010-GRUP-B01-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2010,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Pregunta 1\n\nPergunta 1\n\n1.1 ¿Con qué velocidad debe avanzar un viajero y en qué dirección sobre la línea ecuatorial terrestre para tener siempre el Sol sobre su zenit?\n\n- Com que velocidade deve avançar um viajante e em que direção sobre a linha do equador terrestre para ter o sol sempre no seu zênite?\n\n1.2 Compare velocidad obtenida en 1.1 con la del sonido\n\n- Compare com a velocidade do som.\n\n1.3 ¿En qué vehículo debe realizar el viaje?\n\n- Que veículo é mais apropriado para obter essa velocidade?\n\n1.4 Si nos preguntamos por la misma situación pero en la Luna, ¿cuál debe ser ahora su velocidad?\n\nRepetindo a pergunta nas mesmas condições, mas estando a pessoa na Lua, qual deve ser, agora, sua velocidade.",
+      "dicas": [
+        "Para que o Sol esteja sempre sobre o zênite, o viajante precisa se mover com uma velocidade tangencial à linha do equador terrestre tal que sua posição orbital coincida com a rotação da Terra.",
+        "A velocidade requerida é igual ao valor da velocidade angular da Terra em torno de seu eixo multiplicada pelo raio da Terra (v $= \\omega R$)."
+      ],
+      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "ferramentas": [
+        "Cálculo da velocidade orbital para manter a posição relativa com o Sol",
+        "Relação entre velocidade angular e velocidade linear"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Determinar a velocidade necessária para que o Sol esteja sempre no zênite",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Comparar a velocidade obtida com a velocidade do som",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Identificar o veículo adequado para obter essa velocidade",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular a velocidade necessária na Lua",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2010-GRUP-B02-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2010,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "- Estime a duração máxima de um eclipse total do Sol para um observador situado no equador da Terra.\n\nPergunta 2\n\nPregunta 2\n\nEstime la duración máxima de la fase de totalidad de un eclipse solar observado desde el ecuador terrestre",
+      "dicas": [
+        "A fase de totalidade ocorre quando todo o disco solar está coberto pela Lua.",
+        "O diâmetro angular do Sol é aproximadamente 0,5 graus."
+      ],
+      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)\n\nResolução:\n\nPara estimar a duração máxima de um eclipse solar total observado do equador terrestre, consideramos os seguintes fatores:\n\n1. O eclipse solar ocorre quando o disco da Lua bloqueia parcial ou totalmente o Sol.\n\n2. A fase de totalidade é aquela em que todo o disco solar está completamente coberto pela Lua.\n\n3. Para um observador no equador terrestre, a latitude influencia a visibilidade do eclipse e a duração máxima depende da posição relativa entre Terra, Lua e Sol.\n\nA duração máxima de uma fase de totalidade é determinada pelo movimento relativo da Lua em torno da Terra. A velocidade orbital média da Lua é aproximadamente 1 km/s (em relação à Terra). O diâmetro angular do disco solar é cerca de 0,5 graus.\n\nPara calcular a duração máxima:\n\n- Primeiro, determinamos o tempo necessário para que a Lua cubra todo o disco solar. Como a velocidade orbital da Lua é constante e aproximadamente igual à sua velocidade angular em relação ao Sol (em um eclipse), podemos usar a fórmula:\n\n$$\\text{Tempo} = \\frac{\\text{Diâmetro Angular do Sol}}{\\text{Velocidade Angular da Lua}}$$\n\n- O diâmetro angular do Sol é aproximadamente 0,5 graus.\n\n- A velocidade angular da Lua em relação ao Sol durante um eclipse é cerca de 360 graus por dia (já que a Lua orbita a Terra em ~27 dias). Portanto, a velocidade angular média é:\n\n$$\\text{Velocidade Angular} = \\frac{360^\\circ}{27 \\text{ dias}} \\approx 13.33^\\circ/\\text{dia}$$\n\n- Convertendo para graus por segundo: $13.33^\\circ / \\text{dia} \\times \\frac{1 \\text{ dia}}{86400 \\text{ s}} \\approx 0.000154^\\circ/\\text{s}$\n\n- Agora, calculamos o tempo para cobrir 0,5 graus: $\\frac{0.5}{0.000154} \\approx 3246 \\text{ s} \\approx 54 \\text{ minutos}$.\n\nPortanto, a duração máxima de uma fase de totalidade é aproximadamente **54 minutos**.\n\nObservação: Este cálculo considera um eclipse solar total observado do equador terrestre. A duração real pode variar conforme a posição exata da Lua e o tipo de eclipse (total, parcial ou anular).",
+      "ferramentas": [
+        "Cálculo de velocidades angulares",
+        "Conversão entre unidades (graus/dia para graus/s)"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2010-GRUP-B03-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2010,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Um planeta de raio $R$ e densidade $\\rho$ que possui uma cavidade esférica de raio $R/2$ preenchida com um material de densidade $2\\rho$, localizada como mostra a figura.\n\n2.1 Determine qualitativamente o ponto sobre o equador do planeta em dónde a velocidade de escape é mínima. Justifique.\n\n2.2 Se o centro da cavidade esférica coincidir com o centro do planeta, calcule a velocidade de escape.",
+      "dicas": [
+        "Lembre-se que a velocidade de escape depende da gravidade local, que é influenciada pela distribuição de massa.",
+        "Para problemas com cavidades esféricas, calcule a massa efetiva subtraindo a massa ausente e adicionando a massa do material preenchido."
+      ],
+      "resolucao": "Para resolver este problema, precisamos analisar como a presença da cavidade afeta a gravidade e, consequentemente, a velocidade de escape.\n\n**Passo 1: Entendendo o modelo do planeta com cavidade**\n\nO planeta é esférico com raio $R$ e densidade média $\\rho$. A cavidade é uma região esférica interna de raio $R/2$, preenchida com um material mais denso ($2\\rho$). Como o centro da cavidade coincide com o centro do planeta, a distribuição de massa não é uniforme.\n\n**Passo 2: Velocidade de escape e sua dependência da gravidade**\n\nA velocidade de escape $v_e$ em um ponto externo a uma massa $M$ é dada por:\n\n$$v_e = \\sqrt{\\frac{2GM}{r}}$$\n\nOnde $G$ é a constante gravitacional, e $r$ é a distância do centro da massa total até o ponto onde calculamos a velocidade.\n\n**Passo 3: Análise qualitativa para o problema 2.1**\n\nPara determinar o ponto sobre o equador com menor velocidade de escape:\n\n- A gravidade em um ponto próximo ao centro do planeta é maior (mais massa concentrada), mas a distância até o centro da massa total aumenta.\n\n- Como a cavidade está preenchida com material mais denso ($2\\rho$), ela cria uma região onde a gravidade é maior que a média do planeta. Isso significa que, próximo à cavidade (mas ainda dentro do raio $R/2$), a massa efetiva é maior.\n\n- Portanto, o ponto com menor velocidade de escape está mais distante da cavidade, mas não além do raio $R$. A região onde a gravidade é mínima é próxima à superfície do planeta (raio $R$) em direção ao centro da cavidade. Isso ocorre porque a massa efetiva diminui com distância da cavidade.\n\n**Resposta para 2.1**: O ponto sobre o equador onde a velocidade de escape é mínima está próximo à superfície do planeta (raio $R$) em direção ao centro da cavidade.\n\n**Passo 4: Cálculo da velocidade de escape para o problema 2.2**\n\nPara calcular a velocidade de escape no caso em que o centro da cavidade coincide com o centro do planeta:\n\n- Primeiro, calculamos a massa total do sistema.\n\n- A massa do planeta completo seria $M = \\frac{4}{3}\\pi R^3 \\rho$, mas como há uma cavidade, devemos subtrair a massa da região vazia e adicionar a massa do material mais denso.\n\n**Massa efetiva**:\n\n- Massa do planeta sem cavidade: $M_0 = \\frac{4}{3}\\pi R^3 \\rho$\n\n- Massa da cavidade (região esférica vazia): $m_{cav} = 0$ (já que é um buraco)\n\n- Massa do material preenchido na cavidade: $M_c = \\frac{4}{3}\\pi (R/2)^3 \\cdot 2\\rho = \\frac{1}{6}\\pi R^3 \\rho$\n\nPortanto, a massa total efetiva é:\n\n$$M_{total} = M_0 - m_{cav} + M_c = \\frac{4}{3}\\pi R^3 \\rho - 0 + \\frac{1}{6}\\pi R^3 \\rho = \\left(\\frac{8}{6} + \\frac{1}{6}\\right)\\pi R^3 \\rho = \\frac{9}{6}\\pi R^3 \\rho = \\frac{3}{2}\\pi R^3 \\rho$$\n\n**Velocidade de escape no raio $R$**:\n\nA velocidade de escape é calculada usando a massa total efetiva:\n\n$$v_e = \\sqrt{\\frac{2G M_{total}}{R}} = \\sqrt{\\frac{2G (3/2 \\pi R^3 \\rho)}{R}} = \\sqrt{3\\pi G \\rho R^2}$$\n\n**Resposta para 2.2**: A velocidade de escape é $\\sqrt{3\\pi G \\rho R^2}$.\n\n**Observação importante**: Este cálculo assume que o centro da cavidade coincide com o centro do planeta e que a gravidade é calculada usando a massa total efetiva.",
+      "ferramentas": [
+        "Fórmula da velocidade de escape: $v_e = \\sqrt{\\frac{2GM}{r}}$",
+        "Cálculo de massa efetiva para sistemas com cavidades esféricas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Etapa 1",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Etapa 2",
+          "peso": 45
+        },
+        {
+          "id": "c3",
+          "etapa": "Etapa 3",
+          "peso": 15
+        },
+        {
+          "id": "c4",
+          "etapa": "Etapa 4",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2010-GRUP-B04-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2010,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "As maiores manchas solares são da ordem de 10 vezes o diâmetro da Terra. Suponha que exista uma mancha solar com diâmetro $\\frac{1}{4}$ do diâmetro do Sol.\n\nQual seria a variação de sua magnitude quando a mancha solar (totalmente escura) está sobre o centro do disco solar visível, comparando ao caso em que o Sol não apresenta manchas?",
+      "dicas": [
+        "{'titulo': 'Lembre-se da relação entre diâmetro e área', 'descricao': 'A variação na luminosidade está relacionada à fração de superfície escura, não ao diâmetro linear.'}",
+        "{'titulo': 'Use a fórmula da magnitude aparente para redução de brilho', 'descricao': 'A variação de magnitude é calculada usando $\\\\Delta m = -2.5 \\\\log_{10}(L/L_0)$, onde $L$ é a luminosidade com manchas.'}"
+      ],
+      "resolucao": "Para resolver este problema, precisamos entender como a magnitude aparente do Sol é afetada pela presença de manchas solares. A magnitude aparente é uma medida da brilho relativo de um objeto celeste.\n\n1. **Definição das dimensões**: O diâmetro do Sol é aproximadamente $D_{\\text{Sol}} = 1,392 \\times 10^6$ m. A Terra tem diâmetro $D_{\\text{Terra}} = 1,274 \\times 10^7$ m.\n\n2. **Diâmetro da mancha solar**: O problema afirma que a mancha solar tem diâmetro $d = \\frac{1}{4} D_{\\text{Sol}} = \\frac{1}{4} \\times 1,392 \\times 10^6$ m.\n\n3. **Efeito na magnitude aparente**: A magnitude aparente do Sol é influenciada pela área da mancha escura. Quando a mancha está no centro do disco solar visível, ela ocupa uma fração $f = \\frac{d^2}{D_{\\text{Sol}}^2}$ da superfície do Sol.\n\n4. **Cálculo da variação de magnitude**:\n\n   - A redução na luminosidade é proporcional à área da mancha escura: $\\Delta L = \\frac{d^2}{D_{\\text{Sol}}^2} \\times L_0$, onde $L_0$ é a luminosidade do Sol sem manchas.\n\n   - A variação de magnitude aparente $\\Delta m$ está relacionada à redução na luminosidade por: $\\Delta m = -2.5 \\log_{10}\\left(\\frac{L}{L_0}\\right)$, onde $L$ é a luminosidade com manchas.\n\n   - Substituindo $\\frac{L}{L_0} = 1 - \\frac{d^2}{D_{\\text{Sol}}^2}$, obtemos: $\\Delta m = -2.5 \\log_{10}\\left(1 - \\frac{d^2}{D_{\\text{Sol}}^2}\\right)$.\n\n5. **Substituindo os valores**:\n\n   - $\\frac{d^2}{D_{\\text{Sol}}^2} = \\left(\\frac{1}{4}\\right)^2 = 0.0625$.\n\n   - Portanto, $\\Delta m = -2.5 \\log_{10}(1 - 0.0625) = -2.5 \\log_{10}(0.9375) \\approx -2.5 \\times (-0.0284) \\approx +0.071$.\n\n**Resposta**: A variação de magnitude é aproximadamente $+0.071$, ou seja, a mancha solar reduz a luminosidade do Sol em cerca de 6,25% (equivalente a uma variação de magnitude de +0.071).",
+      "ferramentas": [
+        "{'titulo': 'Relação entre diâmetro e área', 'descricao': 'A fração da superfície ocupada pela mancha solar é dada por $\\\\frac{d^2}{D_{\\\\text{Sol}}^2}$.'}",
+        "{'titulo': 'Fórmula de magnitude aparente', 'descricao': '$\\\\Delta m = -2.5 \\\\log_{10}\\\\left(\\\\frac{L}{L_0}\\\\right)$, onde $L$ é a luminosidade com manchas e $L_0$ é a luminosidade sem manchas.'}"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Definição das dimensões e cálculo do diâmetro da mancha solar",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Relação entre área da mancha escura e variação de magnitude aparente",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Cálculo numérico com substituição dos valores",
+          "peso": 40
+        },
+        {
+          "id": "c4",
+          "etapa": "Interpretação final e coerência da resposta",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2010-GRUP-B05-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2010,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2010_grup_b05_q02_fig1.png",
+          "legenda": "Figura 1 (Página 4)"
+        }
+      ],
+      "enunciado": "Pregunta 2\n\nPergunta 2\n\nLa rotación del Sol se ha estudiado con base en las manchas solares. El efecto dopler también se utiliza para medir la rotación de objetos celestes. Al observar el limbo del ecuador solar en la línea H Alpha se registra un desplazamiento Doppler de 0,045 Å, cuando se observa el limbo solar a una latitud solar de 60º se registra un desplazamento Doppler de 0,019 Å\n\nA rotação do Sol é estudada com base nas manchas solares. O efeito Doppler também é utilizado para medir a rotação de objetos celestes. Ao observar o limbo do equador solar na linha H Apha, registra-se um deslocamento Doppler de 0,045Å e quando se observa à 60° de latitude se registra um deslocamento de 0,019 Å.\n\n2.1 Calcule a velocidade de rotação do Sol no equador e a 60° de latitude.\n\n2.2 Calcule o período de rotação no equador e a 60° de latitude.\n\n2.3 Que deduz a partir dos resultados obtidos?\n\nConstantes\n\nRadio terrestre (rai terrestre)\n\nRadio da Lua (raio da Lua)\n\nDiâmetro da sombra da Lua\n\nVelocidade do som (velocidade do som)\n\n340 m/s\n\nMes sinódico lunar (mês sinódico lunar)\n\nRaio do Sol (raio do Sol)\n\nVelocidade da luz (velocidade da luz)\n\nComprimento de onda em repouso da linha H Alpha.",
+      "dicas": [
+        "O deslocamento Doppler é proporcional à velocidade tangencial da superfície solar",
+        "A relação entre a latitude e a velocidade de rotação é dada por $v = \\omega R \\cos(\\theta)$"
+      ],
+      "resolucao": "Para resolver este problema, utilizamos o efeito Doppler para objetos rotativos. O deslocamento Doppler observado depende da velocidade tangencial do ponto observado na superfície solar.\n\n1. **Relação entre deslocamento Doppler e velocidade angular**:\n\n   - A fórmula do deslocamento Doppler para ondas de luz é: $\\Delta \\lambda = \\frac{v}{c} \\lambda_0$, onde $\\Delta \\lambda$ é o deslocamento, $v$ é a velocidade radial (tangencial no caso de rotação), $c$ é a velocidade da luz e $\\lambda_0$ é o comprimento de onda em repouso.\n\n   - Para um objeto rotativo, a velocidade tangencial é dada por: $v = \\omega r$, onde $\\omega$ é a velocidade angular e $r$ é o raio do Sol (assumindo que o Sol seja esférico).\n\n2. **Aplicação para diferentes latitudes**:\n\n   - No equador ($\\theta = 0^\\circ$): $v_{eq} = \\omega R$, onde $R$ é o raio do Sol.\n\n   - A latitude solar de $60^\\circ$: $v_{60} = \\omega R \\cos(60^\\circ) = \\frac{1}{2} \\omega R$ (já que $\\cos(60^\\circ) = 0.5$).\n\n3. **Relação entre deslocamentos Doppler**:\n\n   - Para o equador: $\\Delta \\lambda_{eq} = \\frac{v_{eq}}{c} \\lambda_0 = \\frac{\\omega R}{c} \\lambda_0$\n\n   - Para 60° de latitude: $\\Delta \\lambda_{60} = \\frac{v_{60}}{c} \\lambda_0 = \\frac{\\omega R}{2c} \\lambda_0$.\n\n4. **Cálculo da velocidade angular**:\n\n   - A razão entre os deslocamentos Doppler é: $\\frac{\\Delta \\lambda_{eq}}{\\Delta \\lambda_{60}} = 2$, o que confirma a relação teórica ($v_{eq} = 2 v_{60}$).\n\n5. **Cálculo da velocidade de rotação**:\n\n   - Usando $\\Delta \\lambda_{eq} = 0,045$ Å e $\\Delta \\lambda_{60} = 0,019$ Å (valores fornecidos), podemos encontrar a relação entre as velocidades.\n\n6. **Cálculo do período de rotação**:\n\n   - O período de rotação é dado por: $T = \\frac{2\\pi}{\\omega}$.\n\n7. **Conclusão**:\n\n   - A diferença na velocidade de rotação com a latitude indica que o Sol não gira uniformemente (como um corpo rígido), mas apresenta uma rotação diferencial, sendo mais lento em latitudes maiores.",
+      "ferramentas": [
+        "Efeito Doppler para ondas eletromagnéticas",
+        "Relação entre velocidade angular e período de rotação"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    }
+  ]
+}

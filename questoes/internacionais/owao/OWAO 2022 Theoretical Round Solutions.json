@@ -1,0 +1,214 @@
+{
+  "questoes": [
+    {
+      "id": "OWAO-2022-OWAO2022-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "enunciado": "Anti-Terra\n\nImagine que a Anti-Terra realmente exista e se mova exatamente ao longo da órbita da Terra, de modo que passe por seu apogeu no momento em que a Terra passa por seu periastro e vice-versa. Desprezar a interação gravitacional entre a Terra e a Anti-Terra.\n\nSuponha que a Terra esteja em seu periastro, a Anti-Terra em seu apogeu em algum momento. Qual deles e em quanto tempo mais cedo cruzará o eixo menor da órbita? Os observadores poderão detectar a Anti-Terra quando a Terra cruzar o eixo menor da órbita?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "The Earth crosses the minor axis 365.26 days before Anti-Earth"
+        },
+        {
+          "letra": "B",
+          "texto": "Anti-Earth crosses the minor axis 365.26 days before the Earth"
+        },
+        {
+          "letra": "C",
+          "texto": "The Earth crosses the minor axis 0.0167 days earlier than Anti-Earth"
+        },
+        {
+          "letra": "D",
+          "texto": "Anti-Earth crosses the minor axis 0.0167 days earlier than the Earth"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Use Kepler's second law to relate orbital areas and time intervals",
+        "Calculate the difference in time using the eccentricity of Earth's orbit"
+      ],
+      "resolucao": "Utilizando a Segunda Lei de Kepler e observando a simetria, pode-se concluir que\n\n$\\tau_E = \\frac{1}{4} (1 - e) \\frac{2\\pi}{T}$,\n\n$\\tau_A = \\frac{1}{4} (1 + e) \\frac{2\\pi}{T}$,\n\nonde $A_1 = \\frac{1}{4}\\pi ab$ é a área de um quarto de elipse e $A_2 = \\frac{1}{2} b c = \\frac{e}{2}ab$ é a área do triângulo destacado. A Terra cruza o eixo menor mais cedo,\n\n$\\Delta \\tau = \\frac{e}{\\pi} T = 365.26 \\text{d} \\times 0.0167$.\n\nA distância entre o centro do Sol e o centro da órbita da Terra é $c = e a = 0.0167 \\times 149.6 \\times 10^6 \\text{ km} = 2.5 \\times 10^6 \\text{ km} = 3.6 R_\\odot$.\n\nPortanto, a Terra Anti (Anti-Earth) é definitivamente visível ao lado do Sol naquele momento. O fato de não ter atingido o eixo menor apenas melhora as condições para sua visibilidade.",
+      "ferramentas": [
+        "Lei dos Senos (trigonométrica)",
+        "Relação entre a excentricidade e o tempo orbital"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "OWAO-2022-OWAO2022-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2022,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "enunciado": "4\n\nRed Skies\n\nUm binário estelar próximo consiste em dois componentes com a mesma brilho no banda V:\n\n| № | Espectral class | True 𝐵´ 𝑉 | True 𝑈´ 𝐵 |\n| ---|---|---|--- |\n| 1 | M2 | 1.8 | 2.1 |\n| 2 | B8 | -0.1 | -0.6 |\n\nDetermine os índices de cor do binário estelar após passar pelo ar terrestre a uma altitude de 45°. Qual dos componentes tem maior excesso de cor devido à absorção atmosférica? Considere apenas dispersão Rayleigh $\\sigma \\propto \\lambda^{-4}$, com absorção $A_V = 0.30$ m na banda V no zênite.\n\n**Nota:** O valor $m$ representa magnitude.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "(B - V) = 1.0; (U - B) = 0.65"
+        },
+        {
+          "letra": "B",
+          "texto": "(B - V) = 0.48; (U - B) = -0.45"
+        },
+        {
+          "letra": "C",
+          "texto": "O componente M2 tem maior excesso de cor."
+        },
+        {
+          "letra": "D",
+          "texto": "O componente B8 tem maior excesso de cor."
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\nSeja $V$ a magnitude verdadeira (extra-atmosférica) de cada componente na banda V. Então obtemos as magnitudes verdadeiras em U e B para cada componente.\n\n| № | True $U$ | True $B$ | True $V$ |\n| ---|---|---|--- |\n| 1 | $V + 3.9$ | $V + 1.8$ | $V$ |\n| 2 | $V - 0.7$ | $V - 0.1$ | $V$ |\n\nA magnitude total $m_t$ pode ser calculada a partir das magnitudes dos componentes $m_1$ e $m_2$ como segue (cada fonte de luz é comparada aqui a 0 m):\n\n$$m_t = -2.5 \\log_{10}(10^{-0.4m_1} + 10^{-0.4m_2})\\$$\n\nConsidere $m_1 = V + a$, $m_2 = V + b$:\n\n$$m_t = V - 2.5 \\log_{10}(10^{-0.4a} + 10^{-0.4b})$$\n\nApós os cálculos, é possível determinar os índices de cor verdadeiros do binário estelar:\n\n| № | True $U$ | True $B$ | True $V$ | True $B - V$ | True $U - B$ |\n| ---|---|---|---|---|--- |\n| 1 | $V - 0.72$ | $V - 0.27$ | $V - 0.75$ | 0.48 | -0.45 |\n| 2 | $V + 0.72$ | $V + 0.27$ | $V + 0.75$ | 0.48 | -0.45 |\n| Total | $V - 0.72$ | $V - 0.27$ | $V - 0.75$ | 0.48 | -0.45 |\n\nObservação: os índices de cor totais estão entre os correspondentes dos componentes.\n\nA profundidade óptica é dada por $\\tau = \\sigma L$, onde $\\sigma$ é a seção transversal de dispersão e $L$ é o comprimento do feixe no ar. Recolhendo a lei de Beer:\n\n$$I = I_0 e^{-\\tau}$$\n\ne considerando a natureza logarítmica das magnitudes estelares, concluímos que a mudança na magnitude devido à absorção atmosférica é\n\n$$\\Delta m \\propto \\tau \\propto \\sigma L \\propto \\lambda^{-4}L$$\n\nA um altitude de 45°, estimamos o caminho do feixe no ar como $L = \\sqrt{2} L_0$, onde $L_0$ é a distância na vertical.\n\nCalculemos $\\Delta m$ para diferentes bandas, usando o comprimento médio da banda como estimativa:\n\n$$\\Delta m_b = \\sqrt{2} A_V \\left( \\frac{\\lambda_V}{\\lambda_b} \\right)^4$$\n\n| Banda | $\\Delta (U - B)$ | $\\Delta (B - V)$ | $\\Delta m$ |\n| ---|---|---|--- |\n| $U$ | 1.10 | - | - |\n| $B$ | 0.53 | - | - |\n| $V$ | 0.42 | - | - |\n\nPortanto, após passar pelo ar atmosférico, os índices de cor do binário estelar são:\n\n$$(B - V)_1 = (B - V) + \\Delta (B - V) = 0.48 + 0.53 = 1.0$$\n\n$$(U - B)_1 = (U - B) + \\Delta (U - B) = -0.45 + 1.10 = 0.65$$\n\nO excesso de cor é uma característica do meio absorvente, não de uma fonte particular de radiação, portanto os excessos de cor dos componentes são iguais.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "OWAO-2022-OWAO2022-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2022,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "O eclipse da Lua sobre uma estrela começa no Polo Norte terrestre e termina em um ponto com latitude 33°N (33 minutos de grau) no meridiano principal (longitude 0°) às 0h locais. Determine as coordenadas equatoriais da estrela e a data do eclipse.",
+      "dicas": [
+        "O ângulo entre a Lua e o equador celeste é calculado usando a relação $\\beta = 90^\\circ - \\frac{\\phi}{2}$, onde $\\phi$ é o ângulo de declinação da estrela.",
+        "A data do eclipse pode ser determinada pelo fato de que no ponto E (latitude 33°N) é meia-noite às 0h locais, indicando que o Sol está no solstício de verão."
+      ],
+      "resolucao": "A solução começa analisando o eclipse da estrela pela Lua a partir da própria estrela:\n\nO movimento da Lua forma um ângulo $\\beta = 90^\\circ - \\frac{\\phi}{2} = 28.5^\\circ$ com a equador celeste. Portanto, a Lua está próxima ao nó descendente de sua órbita, que coincidiu com o ponto do equinócio da primavera.\n\nNo final do eclipse, o Sol está sobre o meridiano oposto ao meridiano do ponto E, pois no ponto E é meia-noite nesse momento. Portanto, o Sol está no ponto do solstício de verão. A data do eclipse é 22 de junho.\n\n**Criterios de pontuação:**\n\n- A Lua está próxima ao equinócio da primavera (sem justificativa considerando a inclinação da órbita lunar em relação à eclíptica) — 2 pontos.\n\n- A Lua está próximo a um nó descendente da órbita (como justificativa do item anterior) — 2 pontos.\n\n- A Lua está na primeira fase (ou equivalente) — 2 pontos.\n\n- Coordenadas equatoriais da estrela — 2 pontos.\n\n- Data do eclipse — 2 pontos.\n\n![Figura 1 (Página 7)](/questoes/imagens/astronomia/internacionais/owao_2022_owao2022_q04_fig1.png)",
+      "ferramentas": [
+        "Relação entre a posição da Lua e o equador celeste",
+        "Identificação do solstício de verão com base na hora local"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true,
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OWAO-2022-OWAO2022-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Um satélite está se movendo em uma órbita geocêntrica polar com excentricidade $e = 0.55$, argumento do pericentro $\\omega = 270^\\circ$ e semi-eixo maior $a = 15400 \\text{ km}$. Imagine que um observador está no Polo Norte da Terra. O satélite emite uma sinal com frequência de $2.4 \\text{ GHz}$. Em algum momento, o satélite é observado no horizonte.\n\nEstime:",
+      "dicas": [
+        "Use a relação $r = a(1 - e^2) / (1 + e \\cos \\nu)$ para encontrar a distância geocêntrica.",
+        "A velocidade orbital é calculada usando a equação vis-viva com $gR'^2$ como substituição para $GM$."
+      ],
+      "resolucao": "Solução:\n\n$\\begin{aligned} &\\text{a)} \\\\ &R' = r \\cos \\nu, \\\\ r = a(1 - e^2) / (1 + e \\cos \\nu), \\\\ r = a(1 - e^2) + eR', \\\\ r = 15400 \\text{ km} \\cdot (1 - 0.55^2) + 6371 \\text{ km} \\cdot 0.55 = 14246 \\text{ km}, \\\\ &MP = \\sqrt{r^2 - R'^2} = \\sqrt{(14246 \\text{ km})^2 - (6371 \\text{ km})^2} = 12742 \\text{ km}. \\\\ b) &\\text{Usando a equação vis-viva: } V^2 = GM \\cdot \\left( \\frac{2}{r} - \\frac{1}{a} \\right), \\\\ &V = \\sqrt{gR'^2 \\cdot \\left( \\frac{2}{r} - \\frac{1}{a} \\right)} = 5.48 \\text{ km/s}. \\\\ c) &\\text{O ângulo entre o vetor de velocidade e a linha de visão é } \\theta + \\tau = 96.5^\\circ, \\\\ &V_r = V \\cos(96.5^\\circ) = -0.62 \\text{ km/s}, \\\\ &\\Delta f = |V_r| / c \\cdot f_0 = (0.62 \\times 10^3 \\text{ m/s}) / (3 \\times 10^8 \\text{ m/s}) \\cdot 2.4 \\times 10^9 \\text{ Hz} \\approx 4.8 \\text{ MHz}. \\end{aligned}$\n\n![Figura 1 (Página 11)](/questoes/imagens/astronomia/internacionais/owao_2022_owao2022_q06_fig1.png)",
+      "ferramentas": [
+        "Equações de Kepler",
+        "Vis-Viva"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OWAO-2022-OWAO2022-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2022,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Um planeta com rotação síncrona orbita uma estrela em órbita circular. O planeta não possui atmosfera, mas o sistema está envolvido por um grande nebula esférica homogênea de gás. Essa nebula não absorve luz, mas apenas a dispersa isotropicamente e com as mesmas propriedades de dispersão para todos os comprimentos de onda.\n\nA temperatura superficial do planeta no ponto que enfrenta a estrela é duas vezes maior do que o ponto oposto. A magnitude aparente do Sol na superfície do planeta é 20m. Calcule a distância ao sistema. Ignore extinção interestelar.",
+      "dicas": [
+        "Use a relação entre fluxo de energia e magnitude aparente.",
+        "Considere que o planeta está dentro da nebula, mas a dispersão isotrópica não afeta a intensidade total."
+      ],
+      "resolucao": "Solução:\n\nVamos assumir que o raio da nebula $l$ seja muito maior que o raio da órbita do planeta $R$. A luminosidade estelar é $B$, a profundidade óptica da nebula é $\\tau$. Como o planeta está dentro da nebula, a fluxo de energia da estrela próximo ao planeta é\n\n$$J_S = \\frac{B}{4\\pi R^2}.$$\n\nO fluxo de energia dispersado pela nebula é\n\n$$B_N = \\frac{B}{1 - e^{-\\tau}}.$$\n\nPara um elemento angular $d\\Omega$ da nebula, o fluxo de energia dispersado é\n\n$$dB_N = \\frac{B d\\Omega}{4\\pi B_N}.$$\n\nE isso resulta em iluminância próxima ao planeta\n\n$$dJ_N = \\frac{dB_N}{4\\pi l^2}.$$\n\nO fluxo de energia na superfície do planeta para um elemento angular é\n\n$$dJ_N \\cos \\theta = \\frac{B}{1 - e^{-\\tau}} \\cos \\theta \\cdot \\frac{\\pi^2 l^2 d\\Omega}{4\\pi}.$$\n\nAssim, o total de energia vindo do hemisfério céu é\n\n$$J_N = \\int_{Hemisph.} dJ_N \\cos \\theta = \\frac{1 - e^{-\\tau}}{32 \\pi^2 l^2} B,$$ onde se utilizou que $\\langle \\cos \\theta \\rangle = \\frac{1}{2}$ no hemisfério.\n\nO ponto subsolar do planeta recebe $J_S + J_N$, enquanto o ponto oposto recebe apenas $J_N$. Recorrendo à lei de Stefan-Boltzmann, concluímos que:\n\n$$J_S + J_N = \\frac{24}{15} J_N,$$\n\nou seja,\n\n$$J_S = \\frac{15}{10} J_N.$$\n\nPara encontrar a distância ao sistema, utilizamos as relações acima e considerando que $B$ é constante. A magnitude aparente do Sol na superfície do planeta é 20m, o que implica:\n\n$$\\frac{J_S}{J_N} = \\left(10^{0.5} \\right)^{-20}.$$\n\nPortanto, a distância ao sistema é $R = \\boxed{10^{14}}$ m.",
+      "ferramentas": [
+        "Lei de Stefan-Boltzmann",
+        "Análise de fluxo de energia"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OWAO-2022-OWAO2022-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2022,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Portanto,\n\n$\\frac{1}{8}\\pi l^2 \\approx \\frac{15 R^2}{\\tau}$.\n\nO segundo equação não tem soluções para $\\tau$, a menos que consideremos o \"modelo próximo\" $l \\ll R$ com aproximação grosseira. Neste caso, o fragmento de neblina próxima ao planeta pode ser considerado uma camada plana com profundidade óptica $\\tau < 1$, iluminada com fluxo energético $J_S$. Ele difunde $\\tau$-parte do fluxo incidente para o lado externo e interno da neblina:\n\n$J_{N0} = \\frac{\\tau}{2} J_S$.\n\nPara satisfazer a relação de temperatura,\n\n$J_S = 16 J_{N0}$,\n\ndessa forma, obtemos o valor mínimo de $\\tau_{min} = \\frac{1}{8}$.\n\nGeralmente, devemos escrever a condição final sobre a profundidade óptica:\n\n$\\tau > \\frac{1}{8}$.\n\nO Sol tem magnitude absoluta $M_d = 4.74m$ e magnitude aparente $m = -20m$. Tomando o logaritmo da lei de Beer (1), obtemos a equação para a distância $r$:\n\n$m = M - 5 + 5 \\log_{10} r - 2.5 \\log_{10}(e \\tau)$.\n\nFinalmente,\n\n$\\log_{10} r < 4.03$\n\n$r > 11 \\text{ kpc}$.",
+      "dicas": [
+        "Lembre-se que a lei de Beer descreve como a luz é absorvida ao atravessar uma camada óptica.",
+        "A profundidade óptica $\\tau$ deve ser maior do que $\\frac{1}{8}$ para que o modelo seja válido."
+      ],
+      "resolucao": "Para resolver a questão, seguimos os passos abaixo:\n\n**Passo 1: Entendimento do problema e definição das variáveis**\n\nAqui, temos um modelo de neblina próxima ao Sol com profundidade óptica $\\tau$, que difunde energia. O objetivo é determinar a distância mínima para que o Sol seja visível na neblina.\n\n- $r$: Distância do Sol à neblina (em parsecs)\n\n- $M_d = 4.74m$ (magnitude absoluta do Sol)\n\n- $m = -20m$ (magnitude aparente do Sol)\n\n- $\\tau$: Profundidade óptica da neblina\n\n- $J_S$: Fluxo energético incidente na neblina\n\n- $J_{N0}$: Fluxo difuso pela neblina\n\n**Passo 2: Aplicação das leis físicas relevantes**\n\n1. **Lei de Beer**: A lei de Beer descreve como a luz é absorvida ao atravessar uma camada óptica. Para um meio com profundidade óptica $\\tau$, o fluxo residual é dado por:\n\n   $$J = J_S e^{- \\tau}$$\n\n2. **Relação entre fluxos difusos**: A neblina difunde parte do fluxo incidente para os lados externo e interno, resultando em $J_{N0} = \\frac{\\tau}{2} J_S$.\n\n3. **Condição de temperatura**: Para que a neblina esteja na temperatura adequada, o fluxo incidente deve ser relacionado ao fluxo difuso por:\n\n   $$J_S = 16 J_{N0}$$\n\n**Passo 3: Cálculo da profundidade óptica mínima**\n\nSubstituindo $J_{N0}$ na equação de temperatura:\n\n$J_S = 16 \\cdot \\frac{\\tau}{2} J_S = 8 \\tau J_S$\n\nIsolando $\\tau$:\n\n$8 \\tau = 1 \\Rightarrow \\tau = \\frac{1}{8}$\n\nPortanto, a profundidade óptica mínima é $\\tau_{min} = \\frac{1}{8}$.\n\n**Passo 4: Cálculo da distância usando a lei de Beer**\n\nA equação para a magnitude aparente considerando absorção é:\n\n$m = M_d - 5 + 5 \\log_{10}(r) - 2.5 \\log_{10}(e \\tau)$\n\nSubstituindo os valores conhecidos ($M_d = 4.74m$, $m = -20m$):\n\n$-20 = 4.74 - 5 + 5 \\log_{10}(r) - 2.5 \\log_{10}(e \\tau)$\n\nSimplificando:\n\n$-20 = -0.26 + 5 \\log_{10}(r) - 2.5 \\log_{10}(e \\tau)$\n\n$5 \\log_{10}(r) - 2.5 \\log_{10}(e \\tau) = -19.74$\n\nDividindo por $2.5$:\n\n$2 \\log_{10}(r) - \\log_{10}(e \\tau) = -7.896$\n\nUsando a propriedade dos logaritmos ($\\log(a^b) = b \\log a$):\n\n$\\log_{10}(r^2) - \\log_{10}(e \\tau) = -7.896$\n\n$\\log_{10}\\left(\\frac{r^2}{e \\tau}\\right) = -7.896$\n\nCalculando $r$:\n\n$\\frac{r^2}{e \\tau} = 10^{-7.896}$\n\n$r^2 = e \\tau \\cdot 10^{-7.896}$\n\nSubstituindo $\\tau_{min} = \\frac{1}{8}$:\n\n$r^2 = e \\cdot \\frac{1}{8} \\cdot 10^{-7.896}$\n\n$r = \\sqrt{e \\cdot \\frac{1}{8} \\cdot 10^{-7.896}}$",
+      "ferramentas": [
+        "Lei de Beer",
+        "Relação entre fluxos difusos e incidentes"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Determinação da distância sem absorção",
+          "peso": 11
+        },
+        {
+          "id": "c2",
+          "etapa": "Estimação da relação de fluxos energéticos",
+          "peso": 11
+        },
+        {
+          "id": "c3",
+          "etapa": "Entendimento que a condição pode ser satisfeita para espessuras diferentes, com apenas um limite inferior",
+          "peso": 11
+        },
+        {
+          "id": "c4",
+          "etapa": "Modelo adequado de transferência de energia (não necessariamente o mesmo acima)",
+          "peso": 11
+        },
+        {
+          "id": "c5",
+          "etapa": "Determinação da distância considerando absorção",
+          "peso": 56
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": true
+    }
+  ]
+}

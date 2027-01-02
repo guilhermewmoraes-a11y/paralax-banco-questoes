@@ -1,0 +1,333 @@
+{
+  "questoes": [
+    {
+      "id": "USAAAO-2022-USAAAOSE-B01-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2022,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "1. (10 pontos) As energias de um elétron em um átomo de hidrogênio são dadas por\n\n$E_n = -\\frac{13.606}{n^2}$ eV,\n\nonde $n = 1, 2, 3, \\ldots$ representa o número quântico principal da camada em que o elétron está localizado.\n\nA linha espectral Ly-α é produzida quando um elétron transfere-se da camada com $n=2$ para a camada com $n=1$. Astrônomos observam que o comprimento de onda da linha Ly-α em uma galáxia distante receding (separando-se) tem um valor de $\\Delta \\lambda = 7.13$ nm maior do que o medido em laboratório.\n\nCalcule a distância aproximada deste objeto até nós em Mpc (considerando $H_0 = 70$ km/s/Mpc).",
+      "dicas": [
+        "Lembre-se que o deslocamento ao vermelho é dado por $\\frac{\\Delta \\lambda}{\\lambda} = \\frac{v_r}{c}$ para velocidades não relativísticas.",
+        "Use a energia do hidrogênio para calcular $E_2 - E_1$ e, em seguida, o comprimento de onda da linha Ly-α."
+      ],
+      "resolucao": "Para encontrar o comprimento de onda da linha espectral, observamos que:\n\n$$\\lambda = \\frac{hc}{E_2 - E_1}$$\n\nEntão,\n\n$$\\lambda = \\frac{hc}{E_2 - E_1}$$\n\nRespostas dentro de $\\pm 0.5$ nm deste resultado devem ser aceitas devido a possíveis diferenças no arredondamento.\n\nPara calcular a velocidade recesiva, utilizamos o fato de que $\\Delta \\lambda$ resulta do vermelhimento causado pelo movimento afastando-se de nós. Assim,\n\n$$v_r = c \\frac{\\Delta \\lambda}{\\lambda}$$\n\nPara calcular a distância deste objeto, usamos a Lei de Hubble:\n\n$$d = \\frac{v_r}{H_0}$$",
+      "ferramentas": [
+        "Fórmula do deslocamento ao vermelho",
+        "Lei de Hubble"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular o comprimento de onda da linha espectral Ly-α em laboratório",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Determinar a relação entre $\\Delta \\lambda$ e a velocidade recesiva usando a fórmula do deslocamento ao vermelho",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Aplicar a Lei de Hubble para encontrar a distância em Mpc",
+          "peso": 45
+        }
+      ],
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "USAAAO-2022-USAAAOSE-B02-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. (10 pontos) A seguinte expressão descreve a função de massa de um sistema binário:\n\n$\\frac{M_1^3 \\sin^3 i}{(M_1 + M_2)^2}$\n\n• $M_1$: Massa da estrela 1.\n\n• $M_2$: Massa da estrela 2.\n\n• $i$: Inclinação do orbit.\n\nConsidere um sistema binário eclipsante com período de 70 anos e semi-eixo maior total de 36 UA. Neste sistema, o semi-eixo maior da estrela 1 é duas vezes maior que o semi-eixo maior da estrela 2.\n\nEstime a função de massa do sistema binário em termos de massas solares.",
+      "dicas": [
+        "Lembre-se que em sistemas binários eclipsantes, a inclinação orbital é quase perpendicular ao plano do céu ($i \\approx 90^\\circ$).",
+        "Use as relações de Kepler para calcular a massa total do sistema."
+      ],
+      "resolucao": "A primeira etapa é calcular a massa total do sistema:\n\n$\\frac{a^3}{T^2} = M_{total}$\n\n$M_{total} = \\frac{36^3}{70^2} = 9.5 \\, M_\\odot$\n\nComo o semi-eixo maior da estrela 1 é duas vezes maior que o semi-eixo maior da estrela 2, a massa da estrela 2 deve ser duas vezes maior que a massa da estrela 1:\n\n$M_1 + M_2 = M_{total}$\n\n$\\frac{1}{2}M_2 + M_2 = 9.5 \\, M_\\odot$\n\n$M_2 = 6.3 \\, M_\\odot$\n\nComo o sistema binário é eclipsante, o valor da inclinação deve ser extremamente próximo de $90^\\circ$. Portanto, usando este valor nas calculações resultará em um valor muito preciso para a função de massa:\n\n$\\frac{M_1^3 \\sin^3 i}{(M_1 + M_2)^2} = \\frac{(6.3)^3 \\sin^3 (90^\\circ)}{(9.5)^2}$\n\n$= 2.8 \\, M_\\odot$",
+      "ferramentas": [
+        "Lei de Kepler (terceira lei)",
+        "Relação entre semi-eixo maior e massas das estrelas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular a massa total do sistema usando a lei de Kepler",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Relacionar as massas das estrelas com o semi-eixo maior",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Aplicar a inclinação de $90^\\circ$ para calcular a função de massa",
+          "peso": 45
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "USAAAO-2022-USAAAOSE-B03-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "3. (10 pontos) Considere uma estrela A com magnitude aparente mA ≈ 10,9 e raio RA ≈ $0,42\\,R_\\odot$. Um evento periódico de transito observado apresenta uma redução no fluxo coletado de 0,07 %. Se este evento foi causado por um exoplaneta orbitando a estrela A, qual seria o raio desse exoplaneta em unidades de raio terrestre?\n\n**Dica:** O profundidade do transito δ é igual à razão dos quadrados dos raios do planeta e da estrela: $\\delta = \\frac{R_p^2}{R_\\star^2}$.",
+      "dicas": [
+        "A profundidade de um transito δ é igual à razão dos quadrados dos raios do planeta e da estrela: $\\delta = \\frac{R_p^2}{R_\\star^2}$.",
+        "Para calcular o raio do exoplaneta, utilize a relação entre a redução de fluxo observada (δ) e o raio da estrela."
+      ],
+      "resolucao": "A profundidade de um transito $\\delta$ é dada pela relação entre os quadrados dos raios do exoplaneta e da estrela: $\\delta = \\left( \\frac{R_p}{R_\\star} \\right)^2$. Portanto, o raio do exoplaneta pode ser calculado como:\n\n$$R_p = R_\\star \\sqrt{\\delta}$$\n\nSubstituindo os valores fornecidos: $R_\\star = 0,42R_d$ e $\\delta = 0,07\\% = 0,0007$, temos:\n\n$$R_p = 0,42R_d \\cdot \\sqrt{0,0007} \\approx 0,42R_d \\cdot 0,0265 \\approx 1,21R_d$$\n\nO raio do exoplaneta é aproximadamente $1,21$ unidades de raio terrestre ($R_d$).",
+      "ferramentas": [
+        "Relação de transito: $\\delta = \\left( \\frac{R_p}{R_\\star} \\right)^2$",
+        "Conversão de porcentagem para fração decimal"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "USAAAO-2022-USAAAOSE-B04-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "4. (10 pontos) Posidonius, do século I a.C., estimou o comprimento da circunferência terrestre observando o nascer e o pôr do astro Canopus. Vamos retratar seus cálculos neste problema. Ele observou Canopus em Rodés, mas nunca acima do horizonte. Por outro lado, Canopus atingiu um máximo de cerca de 7,5° acima do horizonte em Alexandria. Suponha que Rodés e Alexandria tenham a mesma longitude e que a distância entre as duas cidades seja de 800 km. Dado apenas essa informação, estime o raio da Terra. Quanto está distante esse valor do valor real de 6400 km? Justifique sua resposta.",
+      "dicas": [
+        "Lembre-se que a diferença de latitude entre duas cidades com mesma longitude é diretamente proporcional à distância arco da Terra.",
+        "Use a fórmula para o comprimento do arco: $s = \\theta R$, onde $\\theta$ está em radianos."
+      ],
+      "resolucao": "Solução: Dada a suposição simplificadora de que as duas cidades pertencem à mesma longitude, a diferença de 7,5° no máximo da altitude culminante de Canopus traduz diretamente para uma diferença de latitude entre as duas cidades.\n\nSe $d$ é a distância entre Rodés e Alexandria,\n\n$$d = \\frac{7.5}{360} \\cdot 2\\pi R_E$$\n\nPortanto, obtemos:\n\n$$R_E = \\frac{800 \\times 360}{2 \\times 7.5 \\times \\pi} \\approx 6111 \\text{ km}.$$\n\nEste valor difere do valor real de 6400 km em cerca de 5%.",
+      "ferramentas": [
+        "Relação entre ângulo central e comprimento de arco",
+        "Conversão de graus para radianos"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "USAAAO-2022-USAAAOSE-B05-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2022,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "5. (10 pontos) Existe um elétron com massa $m_e$ que orbita um próton com massa $m_p$ em um raio $r$. Se apenas assumirmos a atração coulombiana,\n\n(a) Escreva uma expressão para o total de energia e o momento angular orbital do elétron.\n\n(b) Reescreva a expressão da energia total $E$ em termos do momento angular orbital $L$, ambos a partir da parte (a).\n\nUse $e$ para a quantidade de carga elétrica e assuma que $m_p$ é incomparavelmente maior que $m_e$ ($m_p \\gg m_e$).",
+      "dicas": [
+        "{'titulo': 'Sistema de dois corpos com massa reduzida', 'descricao': 'Quando $m_p \\\\gg m_e$, o próton está praticamente fixo, e a energia total do sistema é dada por uma expressão em termos da massa do elétron.'}",
+        "{'titulo': 'Relação entre momento angular e raio orbital', 'descricao': 'O momento angular $L$ pode ser relacionado ao raio orbital $r$ através da equação $L = m_e v r$, o que permite expressar a energia total em termos de $L$.'}"
+      ],
+      "resolucao": "Solução: (a) A energia potencial do elétron é\n\n$$V = -\\frac{e^2}{4\\pi\\epsilon_0 r},$$\n\ne a energia cinética\n\n$$K = \\frac{1}{2}m_e v^2.$$\n\nComo a força coulombiana mantém o elétron em uma órbita centrípeta,\n\n$$\\frac{1}{2}m_e v^2 = \\frac{e^2}{8\\pi\\epsilon_0 r}.$$\n\nPortanto, a energia total é\n\n$$E_{total} = V + K = -\\frac{e^2}{4\\pi\\epsilon_0 r} + \\frac{e^2}{8\\pi\\epsilon_0 r} = -\\frac{e^2}{8\\pi\\epsilon_0 r}.$$\n\nO momento angular orbital é\n\n$$L = m_e v r.$$\n\n(b) A partir das equações acima, temos\n\n$$m_e v^2 = \\frac{e^2}{4\\pi\\epsilon_0 r}.$$\n\nCombinando com a expressão\n\n$$L = m_e v r,$$\n\ne obtemos\n\n$$r = \\frac{4\\pi\\epsilon_0 L^2}{e^2 m_e}.$$\n\nPortanto,\n\n$$E = -\\frac{e^2}{8\\pi\\epsilon_0} \\cdot \\frac{e^2 m_e}{4\\pi\\epsilon_0 L^2} = -\\frac{e^4 m_e}{32\\pi^2 \\epsilon_0^2 L^2}.$$\n\n---\n\n**Dicas:**\n\n1. Para sistemas de dois corpos, quando $m_p \\gg m_e$, o próton está praticamente fixo e a massa reduzida é aproximadamente igual à massa do elétron.\n\n2. A energia total em um sistema orbital coulombiano é dada por $E = -\\frac{k^2}{2r}$, onde $k$ é uma constante relacionada ao momento angular.",
+      "ferramentas": [
+        "{'titulo': 'Força coulombiana', 'descricao': 'A força entre duas cargas elétricas é dada por $F = \\\\frac{e^2}{4\\\\pi\\\\epsilon_0 r^2}$.'}",
+        "{'titulo': 'Energia total em sistemas orbitais', 'descricao': 'Para um sistema orbital coulombiano, a energia total é $E = -\\\\frac{k^2}{2r}$, onde $k$ é uma constante relacionada ao momento angular.'}"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Expressão da energia potencial e cinética",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Relação entre força coulombiana e velocidade orbital",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Cálculo do momento angular orbital",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Substituição da expressão do raio na energia total",
+          "peso": 15
+        },
+        {
+          "id": "c5",
+          "etapa": "Simplificação final e verificação",
+          "peso": 5
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "USAAAO-2022-USAAAOSE-B06-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "1. (30 pontos) A velocidade da luz\n\nO ano é 1671 e você é um astrônomo, Ole Rømer, medindo o período de órbita de Io em torno de Júpiter, observando os passos de Io para dentro ou fora da sombra de Júpiter.\n\nEm dezembro de 1671, Júpiter está na primeira quadratura e você observa eclipses no seguinte horário:\n\n• 18 de dezembro às 06:17:48\n\n• 20 de dezembro às 00:46:09\n\n• 21 de dezembro às 19:14:30\n\nEm junho de 1672, Júpiter está na segunda quadratura e você observa eclipses no seguinte horário:\n\n• 19 de junho às 08:42:50\n\n• 21 de junho às 03:11:30\n\n• 22 de junho às 21:40:10\n\n(a) (2 pontos) Qual é o intervalo entre eclipses de Io, como medido em dezembro de 1671 e qual é ele em junho de 1672?\n\n(b) (7 pontos) Estes períodos orbitais são ligeiramente diferentes. Rømer hipoteticizou que isso é evidência de que a luz tem velocidade finita. Explique por quê ele pensou assim.\n\n(c) (15 pontos) Calcule a velocidade da luz com base nestas observações e o que você sabe sobre as órbitas da Terra e Júpiter. Explicite quais simplificações você faz. Quão próxima é essa velocidade da luz do valor correto?\n\n(d) (6 pontos) Em 1672, Rømer não tinha uma medição precisa da distância entre a Terra e o Sol. Escreva a velocidade da luz como ele teria que escrever, em termos da distância desconhecida Terra-Sol $a$.\n\n(Atenção: Rømer também não conhecia a constante gravitacional ou a massa do Sol!)",
+      "dicas": [
+        "Use a diferença entre os períodos orbitais para calcular o atraso na luz",
+        "Lembre-se das quadraturas: na primeira quadratura a Terra está se aproximando do Júpiter e na segunda afastando-se"
+      ],
+      "resolucao": "Solução:\n\n(a) Em dezembro de 1671, o intervalo observado entre eclipses sucessivos é de 42 horas, 28 minutos e 21 segundos.\n\nEm junho de 1672, o intervalo observado entre eclipses sucessivos é de 42 horas, 28 minutos e 40 segundos.\n\nNote que os períodos diferem em 19 segundos.\n\n(b) Como a luz tem velocidade finita, não observamos os eclipses de Io até um certo tempo após eles acontecerem: há um atraso na luz. Quando a distância entre Júpiter e a Terra está diminuindo, o atraso da luz deve estar diminuindo com cada eclipse, então o intervalo entre eclipses parece mais curto. Da mesma forma, quando a distância entre Júpiter e a Terra está aumentando, o intervalo entre eclipses parece maior.\n\nIsso é muito semelhante ao conceito moderno de efeito Doppler, embora Rømer não tenha chamado isso na época.\n\n(c) Vamos denotar o período orbital verdadeiro como $p$ e a velocidade radial de Júpiter em relação à Terra como $v$. Se a velocidade da luz é $c$, então o tempo de atraso entre eclipses sucessivos mudará por $\\frac{pv}{c}$. Portanto, o período observado é maior que o verdadeiro por $\\Delta p = \\frac{pv}{c}$.\n\nA velocidade da luz pode ser calculada como:\n\n$$c = \\frac{pv}{\\Delta p}$$\n\nJúpiter tem uma velocidade orbital ligeiramente menor do que a Terra e é quase totalmente tangencial em relação à radial. Assim, fazemos a simplificação de que a velocidade radial de Júpiter em relação à Terra na primeira e segunda quadratura é apenas a velocidade orbital da Terra (direção para a Terra na primeira quadratura e afastando-se da Terra na segunda quadratura). Portanto $v$ é simplesmente a velocidade orbital terrestre, que, segundo a lei dos três corpos de Kepler, é:\n\n$$v = \\frac{2\\pi}{T}a = 30 \\text{ km/s}$$\n\nO período orbital verdadeiro de Io é aproximadamente a média dos dois períodos medidos, então $p = 42:28:30.5$, e $\\Delta p = 9.5$ segundos. Substituindo esses valores na expressão acima para a velocidade da luz:\n\n$$c = \\frac{4.8 \\times 10^8 \\text{ m/s}}{1}$$\n\nHoje sabemos que isso é cerca de 60% maior do que o valor correto, mas não é ruim dada todas as aproximações feitas.\n\n(d) Podemos tentar realizar a mesma derivação como no item anterior, deixando $a$ como uma constante desconhecida. Isso dá:\n\n$$c = \\frac{p}{\\Delta p} \\sqrt[3]{GM_{\\text{sol}} a^{-1/2}}$$\n\nMas essa expressão depende de $G$ e $M_{\\text{sol}}$, que Rømer não conhecia na época. Rømer não conhecia nenhum dos valores individuais de $a$, $G$ e $M_{\\text{sol}}$, mas ele sabia que o período orbital da Terra é:\n\n$$T = \\frac{2\\pi a^{3/2}}{\\sqrt{GM_{\\text{sol}}}} = 1 \\text{ ano}$$\n\nPortanto, podemos escrever:\n\n$$v = \\frac{2\\pi a}{T} = \\frac{2\\pi p}{(1 \\text{ ano}) \\Delta p} = \\frac{a}{5m12s}$$\n\nIsso é equivalente a dizer que leva 5 minutos e 12 segundos para a luz viajar do Sol até a Terra. Pode-se argumentar que Rømer não estava medindo realmente a velocidade da luz, mas sim o tempo de viagem da luz da Terra ao Sol.",
+      "ferramentas": [
+        "Lei dos três corpos de Kepler (relação entre período orbital e velocidade)",
+        "Análise da variação do tempo de luz em função da distância relativa"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular o intervalo entre eclipses",
+          "peso": 15
+        },
+        {
+          "id": "c2",
+          "etapa": "Explicar por que Rømer acreditou na velocidade finita da luz",
+          "peso": 21
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular a velocidade da luz com base nos dados fornecidos e explicar as aproximações",
+          "peso": 45
+        },
+        {
+          "id": "c4",
+          "etapa": "Expressar a velocidade da luz em termos da distância Terra-Sol $a$",
+          "peso": 19
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "USAAAO-2022-USAAAOSE-B07-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2022,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. (30 pontos) Um meteorito que se aproxima radialmente da Terra colide com uma estação espacial que orbita a Terra em uma órbita circular de raio $R$. Para todas as partes desta questão, exprima seus resultados em termos da massa $M$ da Terra, da constante gravitacional $G$, da massa $m_1$ do meteorito e da massa $m_2$ da estação espacial.\n\n(a) Suponha que, após o impacto, o meteorito e a estação espacial formem um conglomerado que se move em uma órbita fechada que aproxima-se do centro da Terra a uma distância mínima $R/2$. State qual é a forma da órbita do conglomerado e determine:\n\n(i) a velocidade do meteorito imediatamente antes do impacto,\n\n(ii) as velocidades mínimas e máximas do conglomerado,\n\n(iii) a distância máxima do conglomerado do centro da Terra.\n\nDetermine a condição que $m_1$ e $m_2$ devem satisfazer para que o cenário acima seja possível.\n\n(b) Determine a velocidade mínima que o meteorito deve ter imediatamente antes do impacto para que o conglomerado se mova em uma órbita aberta após o impacto. Para este valor mínimo de velocidade do meteorito, state qual é a forma da órbita do conglomerado e determine\n\n(i) a velocidade máxima do conglomerado,\n\n(ii) sua distância mínima do centro da Terra,\n\n(iii) o ângulo percorrido pelo raio orbital desde o momento do impacto até o momento em que o conglomerado aproxima-se ao centro da Terra a distância mínima.",
+      "dicas": [
+        "Use conservação de momento angular para relacionar velocidades e distâncias.",
+        "Para órbitas fechadas, a energia mecânica total deve ser negativa (elipse); para abertas, positiva (parábola ou hipérbole)."
+      ],
+      "resolucao": "Solução:\n\n(a) A órbita do conglomerado após o impacto será uma elipse.\n\nConservação de momentum implica que os componentes radial e tangencial (respectivamente $v_r$ e $v_t$) da velocidade do conglomerado são:\n\n$$v_r = \\frac{m_1}{m_1 + m_2} v$$\n\ne\n\n$$v_t = \\frac{m_2}{m_1 + m_2} \\sqrt{\\frac{GM}{R}} .$$\n\nAqui, $v$ é a velocidade do meteorito antes do impacto.\n\nConservação de momento angular do conglomerado durante seu movimento orbital implica:\n\n$$\\left( \\frac{m_2}{m_1 + m_2} \\sqrt{\\frac{GM}{R}} \\right) R = v_{max} \\frac{R}{2} .$$\n\nPortanto, concluímos que\n\n$$v_{max} = \\frac{2m_2}{m_1 + m_2} \\sqrt{\\frac{GM}{R}} .$$\n\nFinalmente, conservação de energia mecânica por unidade de massa do conglomerado resulta em:\n\n$$\\frac{1}{2} v_{max}^2 - \\frac{GM}{R/2} = \\frac{1}{2}(v_r^2 + v_t^2) - \\frac{GM}{R} .$$\n\nCombinando todas as equações anteriores, encontramos\n\n$$-\\left( \\frac{2m_2}{m_1 + m_2} \\right)^2 \\frac{GM}{R} - 4 \\frac{GM}{R} = -\\left( \\frac{m_1}{m_1 + m_2} \\right)^2 v^2 - \\left( \\frac{m_2}{m_1 + m_2} \\right)^2 \\frac{GM}{R} + 2 \\frac{GM}{R},$$\n\ne que imediatamente resulta em\n\n$$v = \\sqrt{\\frac{3m_2^2 - 2(m_1 + m_2)^2}{m_1}} \\sqrt{\\frac{GM}{R}},$$\n\ndado que\n\n$$3m_2 > 2(m_1 + m_2) \\quad \\Rightarrow \\quad m_1 < \\left( \\frac{3}{2} - 1 \\right) m_2 = \\frac{1}{2} m_2 .$$\n\nAgora, podemos encontrar o semi-eixo maior da órbita do conglomerado:\n\n$$\\frac{1}{a} = \\frac{2}{R/2} - \\frac{v_{max}^2}{GM} = 4 \\left( 1 - \\frac{m_2^2}{(m_1 + m_2)^2} \\right) \\quad \\Rightarrow \\quad a = \\frac{R (m_1 + m_2)^2}{(m_1 + m_2)^2 - m_2^2} .$$\n\nAlém disso, se denotarmos a excentricidade da órbita por $e$, encontramos\n\n$$a(1 - e) = \\frac{R}{2} \\quad \\Rightarrow \\quad ae = a - \\frac{R}{2} .$$\n\nPortanto,\n\n$$r_{max} = a(1 + e) = 2a - \\frac{R}{2} = \\frac{R m_2^2}{(m_1 + m_2)^2 - m_2^2} .$$\n\nConservação de momento angular imediatamente resulta em\n\n$$v_{min} = v_{max} \\frac{r_{min}}{r_{max}} = \\frac{2m_1(m_1 + 2m_2)}{m_2(m_1 + m_2)} \\sqrt{\\frac{GM}{R}} .$$\n\n(b) A órbita do conglomerado terá a forma de uma parábola. Este cenário ocorre quando\n\n$$v_r^2 + v_t^2 = 2 \\frac{GM}{R} \\quad \\Rightarrow \\quad v = \\sqrt{\\frac{(m_1 + m_2)^2 - m_2^2/2}{m_1}} \\sqrt{\\frac{GM}{R}} .$$\n\nConservação de energia mecânica resulta em\n\n$$v_{max}^2 = 2 \\frac{GM}{r_{min}},$$\n\ne conservação de momento angular implica:\n\n$$v_{max} r_{min} = \\left( \\frac{m_2}{m_1 + m_2} \\sqrt{\\frac{GM}{R}} \\right) R .$$\n\nPortanto,\n\n$$v_{max} = 2 \\frac{(m_1 + m_2)}{m_2} \\sqrt{\\frac{GM}{R}},$$\n\ne\n\n$$r_{min} = \\frac{m_2^2 R}{2(m_1 + m_2)^2} .$$\n\nDa equação de uma parábola em coordenadas polares:\n\n$$r = \\frac{2 r_{min}}{1 + \\cos \\theta},$$\n\ne podemos encontrar\n\n$$\\frac{1 + \\cos \\theta}{2} = \\frac{r_{min}}{r} \\quad \\Rightarrow \\quad \\cos^2 \\theta/2 = \\left( \\frac{r_{min}}{r} \\right) \\quad \\Rightarrow \\quad \\theta = 2 \\arccos \\sqrt{\\frac{r_{min}}{R}} = 2 \\arccos \\sqrt{\\frac{m_2}{2(m_1 + m_2)}} .$$",
+      "ferramentas": [
+        "Conservação de momento angular",
+        "Equações da órbita em coordenadas polares"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "USAAAO-2022-USAAAOSE-B08-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2022,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "1. (45 pontos) O Órbita Curiosa do James Webb\n\nPara sua apresentação no Clube de Astronomia, Will pesquisa o telescópio espacial James Webb (JWST), o próximo telescópio projetado como sucessor do Hubble Space Telescope. O maior telescópio espacial já construído, o JWST utiliza sua grande área coletora para observar no espectro infravermelho. Ele orbita em torno do ponto de Lagrange L2 do sistema Terra-Sol.\n\nPontos de Lagrange são pontos de equilíbrio para um corpo pequeno no sistema Terra-Sol; L2 é o ponto na linha Terra-Sol localizado além da órbita terrestre.\n\nNo problema, considere M e m como as massas do Sol e da Terra, respectivamente, com M \" m. Além disso, considere os raios solares e terrestres como $R_\\odot$ e R‘, respectivamente, e a Terra orbitando o Sol em uma órbita circular de raio R.\n\n(a) (2 pontos) A órbita do JWST foi projetada para girar ao redor de L2 em uma órbita grande o suficiente para evitar a sombra da Terra. Qual é o benefício de i) estar em um ponto de Lagrange e ii) evitar a sombra terrestre?\n\n(b) (5 pontos) Considerando aproximações de primeira ordem, quantos quilômetros está L2 da Terra?\n\nExpresse sua resposta tanto em termos das variáveis definidas quanto numericamente, em km.\n\n(c) (5 pontos) No referencial rotativo no qual a Terra e o Sol estão estacionários, o JWST orbita L2 no plano perpendicular à linha Terra-Sol que passa por L2. Se o JWST orbita em um círculo de raio r ao redor de L2 neste referencial, qual é o mínimo r que evita a sombra terrestre a todo momento?\n\nExpresse sua resposta tanto em termos das variáveis definidas quanto numericamente, em km.\n\n(d) (20 pontos) Considere um cenário onde o JWST está estacionário no referencial rotativo mencionado anteriormente e tem uma pequena deslocamento δr = δxî + δyĵ relativo a L2, onde î é o vetor unitário ao longo da linha Terra-Sol afastando do Sol e ĵ é um vetor unitário perpendicular a î. Ambos î e ĵ são estacionários no referencial rotativo. Para primeira ordem (ou seja, assumindo |δr| ! x), qual é a aceleração do JWST neste referencial?\n\n(e) (5 pontos) A presença da força de Coriolis no referencial rotativo destabiliza órbitas ao redor de L1, L2 e L3 enquanto estabiliza órbitas ao redor de L4 e L5. Ignorando a força de Coriolis para esta parte apenas, as órbitas são estáveis em torno de L2 quando não há força de Coriolis? É este resultado geralizável? Ou seja, o que se pode dizer sobre a estabilidade das órbitas ao redor de um ponto arbitrário estacionário onde não há massas dentro da órbita e sem forças fictícias envolvidas?\n\n(f) (8 pontos) Suponha que o JWST orbita no círculo descrito na parte (c) com velocidade constante e raio orbital de 500.000 km. Suponha ainda que a propulsão de jato do JWST seja programada para contrabalançar apenas a força de Coriolis; o resto do movimento é devido à dinâmica gravitacional natural em L2. Usando a suposição que a expressão da primeira ordem derivada na parte (d) ainda se aplica, se o JWST tem massa de 6500 kg, qual é o módulo médio da força ao longo de um período prolongado? Os seguintes valores médimos (calculados de 0 a 2π) podem ser úteis:\n\n|sin x| = 2/π\n\n$$sin^2x = 1/2$$\n\n|sin³x| = 4/(3π)\n\nPara referência, o módulo da força de Coriolis é dado como,\n\n|F| = 2m|ω × v|",
+      "dicas": [
+        "Lembre-se que os pontos de Lagrange são equilíbrio para corpos pequenos no sistema Terra-Sol.",
+        "Para problemas de primeira ordem, use aproximações binomiais e ignore termos de segunda ordem."
+      ],
+      "resolucao": "SOLUÇÃO:\n\n(a) i) Um ponto de Lagrange está estacionário em relação à Terra e ao Sol, o que é benéfico para um telescópio espacial porque requer pouca quantidade de combustível para manter sua posição.\n\nii) Evitar a sombra terrestre é benéfico para o JWST porque ele sempre tem acesso à energia solar, nunca interrompida por eclipses.\n\n(b) Este é um problema clássico. L2 é o ponto de Lagrange justo além da órbita terrestre. Definimos a distância entre L2 e a Terra como x, onde x ! R. Considerando as forças do Sol e da Terra:\n\n\\begin{equation}\n\n$GM \\frac{1}{(R + x)^2} + Gm \\frac{1}{x^2} = \\omega^2 (R + x)$\n\n\\end{equation}\n\nde onde $\\omega = \\sqrt{GM/R^3}$ é a velocidade de rotação da órbita terrestre. Utilizando as aproximações:\n\n\\begin{align*}\n\n& $GM \\frac{1}{R^2} \\left( 1 - \\frac{2x}{R} \\right) + Gm \\frac{1}{R^2} \\left( -1 + \\frac{x}{R} \\right)$\n\n\\end{align*}\n\nResolvendo a equação, obtemos:\n\nx = $R^{3/2}$ $\\frac{m}{3M} = 1.50 \\times 10^6 \\text{ km}$\n\n(c) A partir da geometria, o JWST deve estar fora do cone definido pelas tangentes internas comum entre a Terra e o Sol. O vértice do cone tem um ângulo:\n\n\\begin{equation}\n\n$2\\theta = 2 \\sin^{-1} \\left( \\frac{R_d + R'}{R} \\right$)\n\n\\end{equation}\n\nSe estender uma das tangentes internas como segue (inserir diagrama), pode-se ver que $r_{min}$ satisfaz a equação:\n\n\\begin{equation}\n\n$\\tan \\theta = \\frac{R_d}{\\cos \\theta + r} \\cdot \\frac{1}{R + x}$\n\n\\end{equation}\n\nPortanto:\n\n$r_{min}$ $= \\frac{(R + x) R' + x R_d}{\\sqrt{R^2 - (R_d + R')^2}} = 1.34 \\times 10^4 \\text{ km}$\n\n(d) Como L2 é um ponto de Lagrange, sabemos que no referencial rotativo as forças em L2 equilibram-se. Portanto, precisamos apenas encontrar mudanças de primeira ordem na força relativas a L2. Suponha uma massa M localizada a distância R à esquerda de L2. Então a mudança no campo gravitacional de L2 para L2 + δr é:\n\n\\begin{equation}\n\n$\\delta g = - \\frac{GM}{(R + \\delta x)^3} (R + x) \\hat{i} + \\frac{GM}{R^3} \\delta y \\hat{j}$\n\n\\end{equation}\n\nO termo $\\delta y^2$ no denominador da primeira expressão é de segunda ordem e pode ser descartado. Usando aproximação binomial:\n\n\\begin{align*}\n\n& $\\frac{GM}{R^3} \\left( 1 - \\frac{2x}{R} - 1 \\right) \\hat{i} - \\frac{GM}{R^3} \\delta y \\hat{j}$ \\\\\n\n= & $\\frac{GM}{R^3} (2\\delta x \\hat{i} - \\delta y \\hat{j})$\n\n\\end{align*}\n\nAgora, para encontrar a aceleração do JWST, basta somar o $\\delta g$ da Terra e do Sol, depois adicionar $\\delta a$ da força centrífuga (a força de Coriolis é 0 porque o JWST está estacionário). O $\\delta a$ devido à força centrífuga é simplesmente:\n\n\\begin{equation}\n\n$\\delta a = \\delta(\\omega^2 r) = \\omega^2 \\delta r = \\frac{GM}{R^3} (\\delta x \\hat{i} + \\delta y \\hat{j})$\n\n\\end{equ",
+      "ferramentas": [
+        "Aproximação binomial",
+        "Força centrífuga"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Análise do problema: identificar os pontos de Lagrange e suas características.",
+          "peso": 14
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo da distância L2 da Terra usando aproximações de primeira ordem.",
+          "peso": 21
+        },
+        {
+          "id": "c3",
+          "etapa": "Determinação do raio mínimo para evitar a sombra terrestre com base na geometria dos cones tangentes.",
+          "peso": 14
+        },
+        {
+          "id": "c4",
+          "etapa": "Cálculo da aceleração em primeira ordem no referencial rotativo, considerando forças gravitacionais e centrífuga.",
+          "peso": 36
+        },
+        {
+          "id": "c5",
+          "etapa": "Análise da estabilidade das órbitas ao redor de L2 sem força de Coriolis usando princípios de gravitação.",
+          "peso": 15
+        }
+      ],
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "USAAAO-2022-USAAAOSE-B09-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2022,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. (45 pontos) O Relógio de Sol I\n\nEnquanto caminhava na Universidade de Princeton, Leo encontrou o seguinte relógio de sol montado na parede sul de um edifício:\n\n![](/questoes/imagens/astronomia/internacionais/usaaao_2022_usaaaose_b09_q02_fig1.png) (Figura 1: Foto tirada por Leo Yao, dezembro de 2020)\n\nEle estava familiarizado com as linhas que indicam o tempo do dia a partir do centro. No entanto, também notou três curvas cruzando essas linhas. Após um pouco de reflexão, ele percebeu que essas curvas marcavam o caminho da sombra nos equinócios e solstícios.\n\n(a) (3 pontos) Para cada um dos dois equinócios e solstícios, associe o dia à curva (superior, média, inferior) indicando o caminho da sombra nesse dia. (Não é necessário explicação)\n\n(b) (1 ponto) Para os dias correspondentes à curva média, qual é a declinação solar nesses dias? Assuma que o comprimento do dia é pequeno comparado com o ano. (Não é necessário explicação)\n\nEle então percebeu que a curva média parecia ser uma reta e começou a pensar se isso é verdade. Primeiro, ele considerou um sistema mais simples: um bastão montado verticalmente em uma superfície plana, projetando sombra no chão.\n\n(c) (9 pontos) Considere o traço da ponta do bastão, que pode possivelmente descrever uma reta ao longo do dia. Explique por quê, se isso acontecer, só é possível em um dia cuja declinação solar seja a determinada acima.\n\nEste parte pode ser resolvida independentemente ou como parte da solução para o próximo item. Se sua solução para o próximo item também provasse isso, anote no seu caderno e prossiga diretamente para o próximo item.\n\n(d) (24 pontos) Prove que, para a declinação solar determinada acima, a sombra da ponta do bastão descreve uma reta ao longo do dia.\n\nQualquer método é aceitável, desde que seja apresentado claramente e rigorosamente. Por exemplo, um possível método envolve os seguintes passos:\n\ni) Determinar a orientação da linha e explicar por quê ela deve estar nessa orientação;\n\nii) Determinar o comprimento da sombra para uma posição específica do Sol em coordenadas alt-az;\n\niii) Derivar uma relação entre altitude e azimute dado que a ponta da sombra está na linha;\n\niv) Determinar uma quantidade constante e mostrar que ela é constante ao longo de todas as posições do Sol nesse dia.\n\nSe você pulou o item anterior, certifique-se de que sua prova também mostre o inverso: para uma declinação solar diferente, a ponta da sombra não descreve uma reta.\n\nVocê não precisa seguir necessariamente esses passos. Métodos mais simples e/ou rápidos podem ser possíveis, incluindo aqueles que não precisam de equações. Qualquer explicação totalmente formada e válida dá crédito completo.\n\nApós descobrir o caso mais simples, Leo percebeu que ele poderia generalizar facilmente para o relógio de sol montado na parede. Então começou a pensar sobre outras formas como o modelo e o relógio de sol na parede diferiam, notando a orientação da linha central, que não estava perfeitamente horizontal, mas sim inclinada.\n\n(e) (8 pontos) Com base na foto e na orientação da linha central, a parede corre perfeitamente leste-oeste ou nordeste-sudoeste ou sudeste-nordeste? Explicação necessária para crédito.",
+      "dicas": [
+        "Lembre-se que o Sol está mais alto no solstício de verão e mais baixo no solstício de inverno, mas a orientação do relógio de sol em uma parede vertical inverte essa tendência.",
+        "A curva média corresponde aos equinócios, onde a declinação solar é zero."
+      ],
+      "resolucao": "Solução:\n\n(a) O Sol está mais alto no solstício de verão e mais baixo no solstício de inverno. Portanto, as sombras do relógio de sol no chão são mais curtas no verão que no inverno. No entanto, este relógio de sol está em uma parede vertical, então essa tendência é invertida: a curva superior (sombras mais curtas) corresponde ao solstício de inverno e a curva inferior (sombras mais longas) corresponde ao solstício de verão.\n\nTambém note que há uma sombra visível próxima à curva superior; como a foto foi tirada em dezembro de 2020, essa sombra corresponde ao solstício de inverno e novamente a curva superior.\n\nOs equinócios correspondem à curva média.\n\n(b) Em equinócios, a declinação solar é $\\delta = 0$.\n\n(c) Existem muitas possíveis soluções para esta parte; aqui apresentamos uma.\n\nPrimeiro note que, como o caminho do Sol é simétrico em relação ao meridiano, por simetria, a linha deve ser perfeitamente leste-oeste.\n\nConsidere a posição do Sol no meio-dia de qualquer dia: se o Sol não nascer, não há linha possível. Mas se o Sol nascer, a altitude do Sol ao cruzar o meridiano é não nula.\n\nPara um bastão de altura finita, o comprimento da sombra é finito.\n\nPortanto, a linha deve estar uma distância finita do bastão.\n\nAgora considere o azimute do Sol no pôr do sol. Se $\\alpha \\neq 270$, então há um componente da sombra que corre de norte para sul. Mas como a altitude do Sol vai para zero, o comprimento da sombra vai para infinito.\n\nComo a linha é leste-oeste, a linha deve estar uma distância infinita do bastão, o que é uma contradição.\n\nPortanto, isso só é possível se $\\alpha = 270$ no pôr do sol, implicando $\\delta = 0$.\n\n(d) Apresentamos uma variedade de soluções.\n\nPrimeiro apresentamos o método descrito no problema:\n\ni) Da parte anterior, sabemos que a linha deve ser perfeitamente leste-oeste, a uma distância finita do bastão.\n\nii) Se o Sol tem altitude $h$, então se o bastão tem altura $h_0$, o comprimento da sombra é dado por $l = \\frac{h_0}{\\tan h}$.\n\niii) Defina $a =$ azimute $- 90$, de modo que o Sol nasça em $a = 0$ e seponha em $a = 180$. Seja a linha uma distância $x_0$ do bastão; então precisamos $l \\sin a = x_0$.\n\niv) Portanto, $\\frac{h_0 \\sin a}{\\tan h} = x_0$, que devemos manter para todas as posições $(a, h)$ do Sol ao longo do dia. Temos então derivado uma quantidade constante $\\frac{\\sin a}{\\tan h}$.\n\nPara finalizar a prova, precisamos mostrar que essa é uma quantidade constante:\n\n$\\frac{\\sin a}{\\tan h} = \\frac{\\sin a \\cos h}{\\sin h}$\n\nUsando a lei dos cossenos esféricos:\n\n$= \\frac{\\sin a}{\\sin h} (\\cos a \\cos d + \\sin a \\sin d \\cos(90 - \\phi))$\n\nUsando a igualdade do triângulo esférico direto $\\cos d = \\cos h \\cos a$:\n\n$= \\frac{\\sin a}{\\sin h} (\\cos^2 a \\cos h + \\sin a \\sin d \\sin \\phi)$\n\n$= \\frac{\\cos^2 a \\sin a \\cos h}{\\sin h} + \\frac{\\sin^2 a \\sin d}{\\sin h \\sin \\phi}$\n\nNotando que o primeiro termo tem a mesma forma do original:\n\n$(1 - \\cos^2 a) \\frac{\\sin a}{\\tan h} = \\frac{\\sin^2 a \\sin d}{\\sin h \\sin \\phi}$\n\nUsando $1 - \\cos^2 a = \\sin^2 a$ e cancelando termos:\n\n$\\frac{\\sin a}{\\tan h} = \\frac{\\sin d}{\\sin h \\sin \\phi}$\n\nUsando a lei dos senos esféricos $\\frac{\\sin h}{\\sin(90 - \\phi)} = \\frac{\\sin d}{\\sin p}$:\n\n$= \\frac{\\sin \\phi}{\\sin(90 - \\phi)} = \\tan \\phi$\n\nPortanto, essa é uma quantidade constante, o que significa que a ponta da sombra está sempre nessa reta.\n\nSe a parte anterior foi pulada, também é necessário provar que a linha é perfeitamente leste-oeste e que ela está a uma distância finita do bastão, como essas suposições foram usadas na derivação acima.\n\nO inverso também precisa ser justificado corretamente. Por exemplo, um jeito de fazer isso seria simplificar $\\frac{\\sin a}{\\tan h}$ sem a suposição $\\delta = 0$.\n\nUsando a lei dos cossenos esféricos para derivar a transformação de coordenadas:\n\n$\\cos(90 - \\delta) = \\cos(90 - \\phi) \\cos(90 - h) + \\sin(90 - \\phi) \\sin(90 - h) \\cos(a + 90)$\n\n$\\sin \\delta = \\sin \\phi \\sin h - \\cos \\phi \\cos h \\sin a$\n\nAplicando essa transformação:\n\n$\\frac{\\sin a}{\\tan h} = \\frac{1}{\\tan h} \\left( \\frac{\\sin \\phi \\sin h - \\sin \\delta}{\\cos \\phi \\cos h} \\right)$\n\n$= \\tan \\phi - \\frac{\\sin \\delta}{\\cos \\phi} \\cdot \\frac{1}{\\sin h}$\n\nA latitude $\\phi$ é constante, e a declinação $\\delta$ não muda significativamente ao longo do dia. No entanto, $\\frac{1}{\\sin h}$ varia ao longo do dia enquanto o Sol nasce e se põe. Portanto, para que essa seja uma quantidade conservada, precisamos de $\\sin \\delta = 0$, implicando $\\delta = 0$.\n\nNo entanto, este problema pode ser resolvido muito mais rapidamente geometricamente usando apenas propriedades de grandes circunferências e planos.\n\n![Figura 2 (Página 16)](/questoes/imagens/astronomia/internacionais/usaaao_2022_usaaaose_b09_q02_fig2.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": false
+    }
+  ]
+}

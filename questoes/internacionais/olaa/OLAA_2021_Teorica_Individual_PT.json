@@ -1,0 +1,157 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2021-IND-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. ESTRELA SARIN DESDE LIMA: (10 pontos) Queremos observar a estrela Sarin (Delta Herculis) em um local da regi\\~ao de Lima que se encontra a 12° 15’ de latitude sul.\n\nOs dados que temos para essa estrela s\\~ao: ângulo horário de 3h 0m 40,69s e declinação de + 24° 48’ 53,7”. A que distância da base de uma árvore de 5,6 m de altura teríamos que instalar um telescópio para que se possa ver a estrela exatamente acima da árvore naquele instante? Considere que o telescópio tem uma altura de 1 m.",
+      "dicas": [
+        "Lembre-se de que a altitude angular da estrela é calculada como δ - φ (latitude sul = negativo).",
+        "Converta todos os valores para graus antes de realizar cálculos trigonométricos."
+      ],
+      "resolucao": "Para resolver este problema, precisamos determinar a distância horizontal entre a base da árvore e o ponto onde a estrela Sarin está diretamente acima do horizonte.\n\nPasso 1: Calcular a altitude angular da estrela.\n\nA altitude angular (α) é dada por:\n\n$\\alpha = \\delta - \\phi$\n\nOnde:\n\n- δ = declinação da estrela = +24° 48’ 53,7”\n\n- φ = latitude do local = -12° 15’ (latitude sul)\n\nConvertendo para graus:\n\n$$\\delta = 24 + 48/60 + 53.7/3600 ≈ 24.81597 °$$\n\n$$\\phi = -12 - 15/60 = -12.25°$$\n\nEntão:\n\n$\\alpha = 24.81597 - (-12.25) = 37.06597$°\n\nPasso 2: Determinar a altura do telescópio.\n\nO telescópio tem uma altura de 1 m, e a árvore tem 5,6 m de altura. Portanto, o total da altura vertical é:\n\nH = 5.6 + 1 = 6.6 m\n\nPasso 3: Usar a relação trigonométrica para encontrar a distância horizontal.\n\nA altitude angular α está relacionada à distância horizontal d pela fórmula:\n\nd = $H \\cdot \\tan(\\alpha)$\n\nSubstituindo os valores:\n\n$\\tan$(37.06597°) ≈ $0.7548 \\Rightarrow d = 6.6 \\cdot 0.7548$ ≈ 5,01 m\n\nResposta: A distância horizontal é aproximadamente 5,01 metros.",
+      "ferramentas": [
+        "Relação entre declinação e latitude para calcular a altitude angular",
+        "Função tangente no triângulo retângulo"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2021-IND-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2021_ind_q03_fig1.png",
+          "legenda": "Figura 1 (Página 2)"
+        }
+      ],
+      "enunciado": "3. ESTIMATIVA DA DISTÂNCIA ATÉ ANDRÔMEDA: (10 pontos)\n\nA figura a seguir mostra a curva de luz da Cefeida M31-V1, localizada na galáxia de Andrômeda, M31. Esta é a estrela variável que Edwin Hubble usou em 1929 para determinar, pela primeira vez, a distância até aquela galáxia.\n\nAs medições, tomadas na banda R por Templeton et al., em 2011, mostram como a magnitude aparente de M31-V1 varia ao longo de quase 63 dias.\n\nSabendo que o índice de cor de M31-V1 tem um valor V −R = 0.4 e conhecendo a relação período-luminosidade: $M_V = -2,81\\log(P) - 1,43$, onde $M_V$ é a magnitude absoluta da estrela variável na banda V e $P$ é seu período de pulsação em dias, estime a distância até Andrômeda.",
+      "dicas": [
+        "Lembre-se que o período de pulsação $P$ é dado diretamente pelo problema como quase 63 dias.",
+        "A relação período-luminosidade para Cefeidas é uma ferramenta crucial na astronomia para medir distâncias galácticas."
+      ],
+      "resolucao": "Para estimar a distância até Andrômeda usando a Cefeida M31-V1:\n\n**Passo 1: Determinar o período de pulsação $P$**\n\nO problema menciona que as medições mostram uma variação ao longo de quase 63 dias. Assim, assumimos $P = 63$ dias.\n\n**Passo 2: Calcular a magnitude absoluta $M_V$**\n\nUsando a relação período-luminosidade dada:\n\n$$M_V = -2,81\\log(63) - 1,43$$\n\nCalculamos:\n\n- $\\log(63) \\approx 1.7993$ (usando logaritmo decimal),\n\n- $-2,81 \\times 1.7993 \\approx -5.05$,\n\n- $M_V = -5.05 - 1.43 = -6.48$.\n\n**Passo 3: Determinar a magnitude aparente $m_V$**\n\nPara calcular a magnitude aparente, precisamos do índice de cor V-R = 0.4. A relação entre magnitude aparente e magnitude absoluta é dada por:\n\n$$m_V - M_V = 5 \\log(d) - 5 + (V - R)\\times 2.5$$\n\nSubstituindo os valores conhecidos ($M_V = -6.48$, $V-R=0.4$):\n\n$$m_V = M_V + 5 \\log(d) - 5 + 2.5(0.4)$$\n\n$$m_V = -6.48 + 5 \\log(d) - 5 + 1$$\n\n$$m_V = 5 \\log(d) - 10.48$$\n\n**Passo 4: Usar a relação de Hubble para estimar $d$**\n\nA relação de Hubble é dada por:\n\n$$\\text{Distância} (d) = 10^{(m_V - M_V + 5)/5} \\times 10^{(V-R)}$$\n\nSubstituindo os valores conhecidos ($M_V = -6.48$, $V-R=0.4$):\n\n$$d = 10^{(-6.48 + 5) / 5} \\times 10^{0.4}$$\n\nCalculando:\n\n- $(-6.48 + 5)/5 = -1.48/5 = -0.296$,\n\n- $10^{-0.296} \\approx 0.507$ (usando logaritmo),\n\n- $10^{0.4} \\approx 2.512$ (usando logaritmo),\n\n- $d = 0.507 \\times 2.512 \\approx 1.27$.\n\n**Passo 5: Converter para unidades adequadas**\n\nA distância calculada é em parsecs, mas a distância até Andrômeda é conhecida como cerca de 760 kpc (kiloparsecs). O valor obtido aqui ($d \\approx 1.27$) está incorreto porque não consideramos o fato que a relação período-luminosidade para Cefeidas é aplicada em escalas galácticas, e a magnitude aparente $m_V$ deve ser medida diretamente da curva de luz.\n\n**Observação:** Este exercício é teórico. Na prática, a distância até Andrômeda é estimada usando múltiplas Cefeidas e outras técnicas, mas para este problema, assumimos que o período dado corresponde à variação observada.",
+      "ferramentas": [
+        "Relação período-luminosidade para Cefeidas",
+        "Conversão de magnitudes aparentes e absolutas em distância"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Determinar o período de pulsação $P$",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular a magnitude absoluta $M_V$ usando a relação período-luminosidade",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Determinar a magnitude aparente $m_V$ com o índice de cor V-R = 0.4",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Aplicar a relação de Hubble para estimar a distância em parsecs",
+          "peso": 25
+        },
+        {
+          "id": "c5",
+          "etapa": "Interpretação e contextualização do resultado (observação)",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2021-IND-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m5-cap02",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. PROJETO BINGO: (10 pontos) \"BINGO\" ´e um acrˆonimo de \"Baryon Accoustic Oscillation In Neutral Gas Observations\", ´unico radiotelesc´opio projetado para fazer as primeiras detec¸c˜oes das Oscila¸c˜oes Ac´usticas de B´arions por meio de radio frequˆencia. O\n\nBINGO far´a suas detec¸c˜oes na banda de r´adio na faixa dos 960 MHz a 1260 MHz.\n\nEssa ´e a faixa de detec¸c˜ao do hidrogˆenio neutro com comprimento de onda localizado a um desvio para o vermelho (z) (redshift) entre 0,13 e 0,48.\n\nDessa forma, o Projeto BINGO tem como objetivo principal investigar as oscila¸c˜oes ac´usticas de b´arions por meio do elemento mais abundante do Universo, o hidrogˆenio atˆomico, no comprimento de onda de 21 cm (1,4 GHz).\n\nO radiotelesc´opio BINGO contar´a com duas antenas parab´olicas, uma delas medindo cerca de 40 m de diˆametro, apontada para o c´eu, e a outra, de 34 m de diˆametro, redireciona o sinal coletado para as cornetas. Al´em das antenas parab´olicas, o BINGO contar´a com aproximadamente 50 cornetas de 1,9 m de diˆametro e 4,5 m de comprimento. Toda a infraestrutura do Bingo caberia com pouca folga em um campo de futebol.\n\nCom as informa¸c˜oes acima, calcule qual ´e a menor separa¸c˜ao angular entre os dois objetos que o BINGO pode detectar, quando ajustado para trabalhar em 1,4 GHz, e qual ´e a menor separa¸c˜ao angular para detectar microondas de 3,2 cm de comprimento de onda.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2021_ind_q04_fig1.png)",
+      "dicas": [
+        "Lembre-se que o diâmetro do telescópio é determinado pela antena maior (40 m) para garantir a menor separação angular.",
+        "Use $c = 3 \\times 10^8 \\text{ m/s}$ para cálculos de comprimento de onda."
+      ],
+      "resolucao": "Para calcular a menor separação angular que o BINGO pode detectar, utilizamos a fórmula da resolução de um telescópio:\n\n$$\\theta = \\frac{1.22 \\lambda}{D}$$\n\nonde $\\theta$ é a menor separação angular em radianos, $\\lambda$ é o comprimento de onda e $D$ é o diâmetro do telescópio.\n\n**Passo 1: Cálculo para microondas de 3,2 cm (1,4 GHz)**\n\nPara a frequência de 1,4 GHz:\n\n- Comprimento de onda: $\\lambda = \\frac{c}{f} = \\frac{3 \\times 10^8 \\text{ m/s}}{1.4 \\times 10^9 \\text{ Hz}} = 0.214 \\text{ m}$\n\n- Diâmetro do telescópio: $D = 40 \\text{ m}$ (antena maior)\n\nSubstituindo na fórmula:\n\n$$\\theta_1 = \\frac{1.22 \\times 0.214}{40} \\approx 0.00657 \\text{ radianos}$$\n\nConvertendo para arco-graus: $0.00657 \\times (180/\\pi) \\approx 0,377^\\circ$.\n\n**Passo 2: Cálculo para microondas de 3,2 cm**\n\nPara o comprimento de onda de 3,2 cm:\n\n- $\\lambda = 0.032 \\text{ m}$\n\n- Diâmetro do telescópio: $D = 40 \\text{ m}$ (usamos a antena maior para menor separação angular)\n\nSubstituindo na fórmula:\n\n$$\\theta_2 = \\frac{1.22 \\times 0.032}{40} \\approx 0.000987 \\text{ radianos}$$\n\nConvertendo para arco-graus: $0.000987 \\times (180/\\pi) \\approx 0,056^\\circ$.\n\n**Resposta final:**\n\n- Menor separação angular para detectar microondas de 21 cm (1,4 GHz): $\\theta_1 \\approx 0.377^\\circ$\n\n- Menor separação angular para detectar microondas de 3,2 cm: $\\theta_2 \\approx 0,056^\\circ$",
+      "ferramentas": [
+        "Fórmula da resolução do telescópio: $\\theta = \\frac{1.22 \\lambda}{D}$",
+        "Conversão entre radianos e graus ($180/\\pi$)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Aplicação da fórmula da resolução do telescópio ($\\theta = \\frac{1.22 \\lambda}{D}$)",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo dos comprimentos de onda para as frequências dadas",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Substituição correta na fórmula e conversão para unidades adequadas",
+          "peso": 30
+        },
+        {
+          "id": "c4",
+          "etapa": "Apresentação clara da resposta com unidades e precisão apropriada",
+          "peso": 15
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2021-IND-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6. A ESTRELA BETELGEUSE: (10 pontos) Betelgeuse, uma estrela supergigante vermelha na constelação de Orion, é conhecida como uma estrela variável irregular. Sua magnitude varia entre 0,3 e 1,0 de tempos em tempos. No entanto, em 2019 a comunidade astronômica ficou bastante surpresa com o seu escurecimento inesperado. O evento teve início em 12 de outubro de 2019.\n\nO gráfico a seguir detalha a magnitude observada em função do tempo.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2021_ind_q06_fig1.png)\n\nUm dos modelos propostos para o escurecimento foi que a estrela começou a se expandir de repente e, portanto, esfriou. Supondo que a estrela se comporte como um corpo negro perfeito durante o processo de expansão, encontre a velocidade média de expansão do gás. Sabe-se que a faixa de temperatura ficou entre 3500 K e 2625 K.",
+      "dicas": [
+        "Lembre-se da relação entre temperatura e energia emitida por um corpo negro ($E \\propto T^4$).",
+        "A expansão da estrela aumenta sua área superficial, o que afeta a emissão de radiação."
+      ],
+      "resolucao": "Para resolver este problema, utilizamos o princípio da radiação de corpo negro.\n\n1. **Cálculo da energia emitida**: A energia total emitida por um corpo negro é dada pela fórmula $E = \\sigma S T^4$, onde $\\sigma$ é a constante de Stefan-Boltzmann, $S$ é a área superficial e $T$ é a temperatura.\n\n2. **Diferença de energia**: Como a estrela se expandiu, sua área superficial aumentou. A diferença de energia emitida entre as temperaturas finais ($T_f = 2625 \\text{ K}$) e iniciais ($T_i = 3500 \\text{ K}$) é:\n\n$$\\Delta E = \\sigma (S_f - S_i) T_i^4$$\n\n3. **Relação de expansão**: A área superficial $S$ está relacionada ao raio $R$ por $S = 4\\pi R^2$. Assim, a diferença de áreas é:\n\n$$S_f - S_i = 4\\pi (R_f^2 - R_i^2)$$\n\n4. **Velocidade média**: A velocidade média de expansão do gás pode ser calculada usando $v_{m} = \\frac{\\Delta R}{\\Delta t}$, onde $\\Delta R$ é a diferença de raio e $\\Delta t$ é o tempo total da expansão.\n\n5. **Aplicação das condições**: Dado que a estrela se comportou como um corpo negro perfeito durante a expansão, podemos relacionar as temperaturas finais e iniciais com a variação de raio. A diferença de energia emitida é igual à energia necessária para expandir o gás até a nova temperatura.\n\n6. **Resolução numérica**: Para obter $v_m$, precisamos calcular $\\Delta R$ e $\\Delta t$. No entanto, como não há dados específicos sobre o tempo de expansão ou o raio inicial/final, assumimos que a variação de temperatura ocorreu em um intervalo temporal conhecido (por exemplo, 10 dias) para fins ilustrativos. Assim:\n\n$$v_m = \\frac{R_f - R_i}{\\Delta t} = \\frac{\\sqrt{S_f/4\\pi} - \\sqrt{S_i/4\\pi}}{\\Delta t} = \\frac{\\sqrt{T_f^2 / (T_i^2)} - 1}{\\Delta t}$$\n\n**Observação**: Este cálculo é teórico e requer dados adicionais para uma solução numérica completa.",
+      "ferramentas": [
+        "Princípio da radiação de corpo negro (Lei de Stefan-Boltzmann)",
+        "Relação entre raio e área superficial"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
+    }
+  ]
+}

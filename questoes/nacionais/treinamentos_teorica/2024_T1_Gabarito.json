@@ -1,0 +1,240 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2024-2024T1GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "1. Radiação de Corpo Negro (15 pontos) Em relação à radiação e à lei de Planck para a radiação,\n\nmarque verdadeiro ou falso, e justifique com uma ou duas frases:\n\nA fórmula para a lei de Planck para a radiação pode ser útil: $B_\\nu(T) = \\frac{2h\\nu^3}{c^2} \\cdot \\frac{1}{e^{h\\nu/kT} - 1}$\n\n(a) Sabemos que para um corpo negro (uma estrela idealizada) de temperatura T, o comprimento de onda no qual temos maior intensidade específica é $\\lambda_{max} = b/T$, onde $b$ é a constante de Wien. Assim, podemos concluir que a frequência na qual temos maior intensidade específica é $\\nu_{max} = c/\\lambda_{max}$, onde $c$ é a velocidade da luz no vácuo.\n\n(b) Se aumentarmos a temperatura do corpo negro, a intensidade específica aumenta para todos os comprimentos de onda.\n\n(c) Se aumentarmos a temperatura do corpo negro, a intensidade específica aumenta para todas as frequências.\n\n(d) Para altas energias, a lei de Planck para a radiação pode ser aproximada pela aproximação de Rayleigh-Jeans, $B_\\nu(T) = \\frac{2k_B T}{c^2} \\cdot \\nu^2$, onde $k_B$ é a constante de Boltzmann.\n\n(e) Para altas energias, a lei de Planck para a radiação pode ser aproximada pela aproximação de Wien, $B_\\nu(T) = \\frac{2h}{c^2} \\cdot \\nu^3 e^{-h\\nu/k_B T}$, onde $h$ é a constante de Planck não reduzida.",
+      "dicas": [
+        "Lembre-se da relação entre frequência e comprimento de onda para corpos negros (leis de Wien e Planck).",
+        "Verifique se as aproximações de Rayleigh-Jeans e Wien são aplicáveis em diferentes regiões do espectro."
+      ],
+      "resolucao": "Solução:\n\n(a) Falso. Outra distribuição deve ser obtida para a frequência, e a partir disso, se obtém uma expressão para a moda dessa distribuição.\n\n(b) Verdadeiro. Pode-se mostrar isso tirando a derivada parcial em relação à temperatura e ver que ela é positiva para todos os comprimentos de onda.\n\n(c) Verdadeiro. Pode-se mostrar isso tirando a derivada parcial em relação à temperatura e ver que ela é positiva para todas as frequências.\n\n(d) Falso. Para altas energias, a lei de Planck para a radiação pode ser aproximada pela aproximação de Wien, já que o termo dominante é o exponencial.\n\n(e) Verdadeiro. Veja a justificativa acima.",
+      "ferramentas": [
+        "Lei de Planck para radiação: $B_\\nu(T) = \\frac{2h\\nu^3}{c^2} \\cdot \\frac{1}{e^{h\\nu/kT} - 1}$",
+        "Constantes físicas relevantes: $k_B$ (constante de Boltzmann), $h$ (constante de Planck)"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T1GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Mapa de pulsares (20 pontos) Você informaria seu endereço para um desconhecido? Esse é o intuito dos mapas de pulsares, a bordo das missões Voyager: comunicar a localização da Terra para qualquer civilização alienígena que encontre uma das naves.\n\nSuponha um mapa que apresente um conjunto característico de pulsares, bem como os ângulos entre eles, dois a dois, vistos a partir da Terra. Considere que, no conjunto escolhido, não haja configurações especiais, como três colineares ou quatro coplanares. Qual a menor quantidade de pulsares que especifica inequivocamente a posição do planeta? Justifique geometricamente sua resposta.",
+      "dicas": [
+        "Analise os graus de liberdade para diferentes números de pulsares",
+        "Considere simetrias espelhadas e planos definidos pelos pulsares"
+      ],
+      "resolucao": "Solução: Para responder esse problema, precisamos pensar nas simetrias e nos graus de liberdade da situação. Vamos começar com dois pulsares que são vistos pela Terra sob um ângulo $\\alpha$. Para manter esse ângulo invariante, podemos percorrer um arco da circunferência circunscrita aos três pontos:\n\n![Figura 1 (Página 5)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q02_fig1.png)\n\nEsse arco de circunferência define um lugar geométrico contido num semi-plano. Percorrê-lo é nosso primeiro grau de liberdade. Agora perceba que a reta que conecta os dois pulsares define um eixo de simetria rotacional. Sendo assim, além de percorrer um arco, podemos rotacionar o semi-plano em que aquele está contido, o que caracteriza nosso segundo grau de liberdade.\n\n![Figura 2 (Página 5)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q02_fig2.png)\n\nMigremos para a situação com três pulsares. Para pensarmos em uma nova posição possível para a Terra, vamos começar escolhendo uma dupla de pulsares e alterando um de seus graus de liberdade.\n\nEmbora o ângulo entre os dois pulsares em específico se mantenha invariante, (como não há colinearidade entre os três) a alteração distorce o ângulo entre as outras duplas. Sendo assim, precisamos alterar em conjunto o segundo grau de liberdade, a fim de corrigir o efeito causado. Assim que essa alteração corrige o efeito causado em uma segunda dupla, não temos mais graus de liberdade para corrigir o efeito na terceira dupla. Contudo, ainda podemos questionar se a correção da segunda já serviu para corrigir a terceira. Isso ocorre se há simetria no problema. No caso, como os três pulsares definem um plano, existe uma simetria espelhada na figura.\n\n![Figura 3 (Página 6)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q02_fig3.png)\n\nFinalmente, uma configuração de quatro pulsares não coplanares elimina a simetria outrora existente, mas mantendo a quantidade de restrições maior que a de graus de liberdade. Portanto, a quantidade mínima de pulsares necessários é quatro.",
+      "ferramentas": [
+        "Geometria analítica esférica",
+        "Lugares geométricos em superfícies"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T1GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q03_fig1.png",
+          "legenda": "Figura 1 (Página 7)"
+        }
+      ],
+      "enunciado": "3. Analema (20 pontos)\n\nA equação do tempo é definida como a diferença entre o tempo solar verdadeiro e o tempo solar médio (que transcorre em ritmo constante, sem considerar fuso-horário ou horário de verão). Para pequenas excentricidades e inclinações orbitais, ela pode ser escrita como a soma de duas componentes:\n\nE.T. = 2e·sen(k1) · $sen(\\frac{M}{2}) + tan^2(\\frac{ε}{2}$) · sen(k2) · (M + λ_P)\n\nEm que e é a excentricidade, ε a inclinação orbital, M a anomalia média e λ_P a longitude eclíptica do periastro.\n\n(a) Determine as constantes k1 e k2. Justifique sua resposta.\n\n(b) Se sobrepusermos fotografias do Sol ao longo do ano tiradas num horário fixo, obteremos a figura do analema. Determine a declinação solar no ponto de nó do analema.\n\nDica: Para calcular a declinação solar em função da anomalia média, talvez compense desprezar a excentricidade da Terra.",
+      "dicas": [
+        "Para calcular a declinação solar em função da anomalia média, talvez compense desprezar a excentricidade da Terra.",
+        "O ponto de nó do analema ocorre quando há duas anomalias médias com mesma declinação e mesma equação do tempo."
+      ],
+      "resolucao": "Solução:\n\n(a) A E.T. apresenta um ventre quando a velocidade do Sol verdadeiro é igual à velocidade do Sol fictício.\n\nPara uma órbita elíptica, a única simetria é em relação à linha das apsides. Sendo assim, existem dois pontos de ventre.\n\nPara ter dois ventres, o período deve ser igual ao ano todo:\n\nJá considerando a obliquidade da Eclíptica, existem duas simetrias, uma em relação à linha dos Solstícios, a outra, dos Equinócios. Por conta disso, há quatro pontos de ventre.\n\nPara ter quatro ventres, o período deve ser igual à metade do ano:\n\nSendo assim, encontramos: k1 = 1 (senoide com período de um ano), e k2 = 2 (senoide com período de meio ano).\n\n(b) A declinação solar é dada por:\n\n$\\delta = \\varepsilon$ · $sen(\\nu +$ $lambda_P) \\delta = \\varepsilon$ · sen(M + \\lambda_P)$$No ponto de nó existem duas anomalias médias que apresentam a mesma declinação e a mesma $E.T. \\varepsilon$ · sen(M1 + \\lambda_P) $= \\varepsilon$ · sen(M2 + \\lambda_P)\n\nDe onde surgem duas soluções:\n\nM2 = M1 (solução trivial)\n\nM2 $= \\pi - M1 - 2$\\lambda_P (solução específica)\n\nIgualando as equações do tempo:\n\n-2e·sen(M1) + $tan^2(\\frac{ε}{2}$) · sen(2M1 + 2λ_P) = -2e·sen(M1 + 2λ_P) - $tan^2(\\frac{ε}{2}$) · sen(2M1 + 2λ_P)\\$ntan^2(\\frac{ε}{2}$) · sen(2M1 + 2λ_P) = e · [sen(M1) - sen(M1 + 2λ_P)]$\n\nUtilizando o seno do arco duplo e prostaférese:\n\n2 $tan^2(\\frac{ε}{2}$) · sen(M1 + \\lambda_P) · cos(M1 + \\lambda_P) = -2e · sen(\\lambda_P) · cos(M1 + \\lambda_P)\n\nOs casos cos(M1+\\lambda_P) representam os pontos de solstício, para os quais a condição de contorno δ1 = δ2 apresenta duas soluções $triviais. \\tan^2(\\frac{ε}{2}$) · sen(M1 + \\lambda_P) = -e · sen(\\lambda_P)\\nsen(M1 + \\lambda_P) = -e · sen(\\lambda_P)\\$ntan(\\frac{ε}{2}) \\delta = -e$ · ε · sen(\\lambda_P) / $tan(\\frac{ε}{2}$)$\n\n![Figura 2 (Página 7)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q03_fig2.png)\n\n![Figura 3 (Página 8)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q03_fig3.png)\n\n![Figura 4 (Página 8)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q03_fig4.png)\n\n![Figura 5 (Página 8)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q03_fig5.png)$$",
+      "ferramentas": [
+        "Seno do arco duplo",
+        "Prostaférese"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T1GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "4. Binárias (25 pontos) O grande astrônomo Eduardo está observando um sistema binário de órbita com $i = 90^\\circ$, em que a estrela B tem $\\frac{2}{3}$ da massa da outra. Ele checa os registros das estrelas e vê os dados das coordenadas das estrelas para duas datas diferentes:\n\nTabela 1: Posição das estrelas\n\nData\tEstrela\tAscensão Reta\tDeclinação\n\n13 de janeiro de 2024\tComponente A\t7h 23m 38,96s\t36\" 421 53,77\"\n\n13 de janeiro de 2024\tComponente B\t7h 23m 39,09s\t36\" 421 55,27\"\n\n11 de julho de 2024\tComponente A\t7h 23m 38,97s\t36\" 421 53,69\"\n\n11 de julho de 2024\tComponente B\t7h 23m 39,08s\t36\" 421 55,52\"\n\nEduardo se deparou com um segundo sistema binário e ficou muito surpreso em ver que ele estava a mesma distância da Terra que o primeiro sistema. As velocidades tangenciais mínimas medidas das componentes foram $\\mu_B = 99$ mas/ano e $\\mu_A = 64$ mas/ano e a velocidade máxima de afastamento da estrela A foi $u_A = 14,38$ km/s. Além disso, o período medido do sistema é $T = 16,76$ anos.\n\n(a) Eduardo, sempre pensando em criar novas questões, quer descobrir mais informações sobre o sistema. Assim, descubra a distância até esse sistema.\n\nDica: Pode ser útil calcular a paralaxe do sistema.\n\n(b) Agora, descubra uma informação muito importante do sistema: qual a massa de cada componente? Considere que suas órbitas são circulares.",
+      "dicas": [
+        "Pode ser útil calcular a paralaxe do sistema."
+      ],
+      "resolucao": "Solução:\n\n(a) Para calcular a distância do sistema, calculamos a paralaxe, que é a variação da posição do centro de massa em 6 meses.\n\nPodemos encontrar a posição do centro de massa por:\n\n$$\\delta_{CM} = \\delta_A + \\Delta\\delta_A$$\n\n$$\\alpha_{CM} = \\alpha_A + \\Delta\\alpha_A$$\n\n$$\\frac{a_A}{a_B} = \\frac{\\Delta\\delta_A}{\\Delta\\delta}$$\n\nonde $\\Delta\\delta_A$ é a variação de declinação entre o centro de massa e a estrela A e $a_A$ sua distância ao centro de massa. Fazendo o mesmo para a ascensão reta:\n\n$$\\frac{a_A}{a_B} = \\frac{\\Delta\\alpha_A}{\\Delta\\alpha}$$\n\nPor propriedades do sistema binário:\n\n$$\\frac{a_A}{a_B} = \\frac{M_B}{M_A + M_B} = \\frac{2}{5}$$\n\n$$\\alpha_{CM,1} = 7h 23m 39,01s$$\n\n$$\\delta_{CM,1} = 36\" 421 54,37\"$$\n\n$$\\alpha_{CM,2} = 7h 23m 39,01s$$\n\n$$\\delta_{CM,2} = 36\" 421 54,42\"$$\n\nA variação na posição do centro de massa é:\n\n$$\\Delta p^2 = (\\delta_{CM,2} - \\delta_{CM,1})^2 + (\\alpha_{CM,2} - \\alpha_{CM,1})^2$$\n\nLogo, a distância do sistema é $40$ pc.\n\n(b) A velocidade tangencial espacial de uma das estrelas é dada por:\n\n$$v_t = \\mu \\cdot d$$\n\nSubstituindo, encontramos $v_{t,A} = 12144$ m/s e $v_{t,B} = 18785$ m/s.\n\nA inclinação da órbita pode ser encontrada por:\n\n$$\\tan i = \\frac{v_t}{v_r}$$\n\nUtilizando os valores de A, temos $i = 40,2\"$.\n\nPor trigonometria:\n\n$$v_t = v \\cdot \\sin i$$\n\nAssim, encontramos $v_A = 18822$ m/s e $v_B = 29155$ m/s.\n\nComo a órbita é circular, podemos utilizar:\n\n$$v_A + v_B = \\frac{2\\pi a}{T}$$\n\nPela terceira lei de Kepler:\n\n$$\\frac{T^2}{a^3} = \\frac{4\\pi^2}{G M}$$\n\nDevido a ser um sistema binário, temos:\n\n$$\\frac{v_A}{v_B} = \\frac{M_B}{M_A}$$\n\nvB / (1 + vA/vB) = ...\n\nPor fim, encontramos:\n\n$M_A = 8,44 \\times 10^{31}$ kg\n\n$M_A = 42,4 M_d$ e $M_B = 27,4 M_d$",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T1GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q05_fig1.png",
+          "legenda": "Figura 1 (Página 12)"
+        }
+      ],
+      "enunciado": "Davi está amando seu tempo como estudante de física na Universidade de São Paulo (φ = 23,56° S, λ = 46,64° O). É como uma luva para a sua mão, tão natural como a luz do dia. Gostou tanto que entrou num pequeno clube de astronomia para passar mais tempo observando objetos astrofísicos como hobbie. Em um dos estudos em grupo, o líder do clube propôs a Davi que ele subisse uma montanha artificial que tem o formato de um hemisfério esférico, de raio R = 2 km, que fica bem no centro de São Paulo, no dia 20 de junho de 2024. Com um telescópio de 5 kg nas mãos, Davi quis manter o centro do Sol no horizonte quanto tempo fosse possível durante sua subida. Por isso, assim que o centro do Sol tocou o horizonte, Davi começou a percorrer o mais rápido que podia a superfície da montanha, com velocidade v = 30 m/s.\n\nCom base nisso, por quanto tempo Davi será capaz de manter o Sol no horizonte?\n\nDica: Se necessário, utilize que, para x bem $pequeno, \\frac{1 - \\frac{x^2}{2}}{1} = 1 - \\frac{x^2}{2}$",
+      "dicas": [
+        "Use a aproximação para x bem pequeno: $\\frac{1 - \\frac{x^2}{2}}{1} = 1 - \\frac{x^2}{2}$",
+        "O raio da Terra é aproximadamente 6378 km, mas R << RT (R = 2 km)."
+      ],
+      "resolucao": "Solução: A altura de Davi pode ser expressa como h = R sin α. Seja RT o raio da Terra. Seja θ o ângulo correspondente ao arco perpendicular ao horizonte inicial e ao horizonte observado por Davi na altura h em que ele está.\n\n![Figura 2 (Página 12)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q05_fig2.png)\n\nDa imagem a seguir, podemos calculá-lo facilmente:\n\n$\\cos \\theta = \\frac{RT}{RT + R sin α} = \\left(1 + \\frac{R sin α}{RT}\\right$)^{-1}\n\nPodemos, então, usar as aproximações dadas, já que R << RT:\n\n\\begin{aligned}\n\n | 1 $- \\frac{\\theta^2}{2} \\approx 1 - \\frac{R sin α}{RT}$\n\n&$\\theta \\approx \\sqrt{\\frac{2R sin α}{RT}}$\n\n\\end{aligned}\n\nAplicando a lei dos cossenos no Triângulo de Posição, conseguimos:\n\n$\\cos(90^\\circ + \\theta) = \\cos(90^\\circ + \\delta) \\cos(90^\\circ + \\phi) + \\sin(90^\\circ + \\delta) \\sin(90^\\circ + \\phi) \\cos(H_0 + \\Delta H)$\\\\\n\n$- \\sin \\theta = \\sin \\phi \\sin \\delta + \\cos \\phi \\cos \\delta \\cos(H_0 + \\Delta H)$\n\nOnde H_0 é o ângulo horário do centro do Sol quando ele estava no horizonte inicial. Ou seja, é algo que facilmente podemos encontrar aplicando a lei dos cossenos no Triângulo de Posição na configuração em que a altura do Sol é $90^\\circ$: $\\cos H_0 = - \\tan \\delta \\tan \\phi$.\n\nSabendo que $\\cos(H_0 + \\Delta H) = - \\theta = \\sin \\phi \\sin \\delta + \\cos \\phi \\cos \\delta (\\cos H_0 - \\sin H_0 \\Delta H)$,\n\nperceba, então, que, $se \\cos H_0 = - \\tan \\delta \\tan \\phi$, então 0 $= \\sin \\phi \\sin \\delta + \\cos \\phi \\cos \\delta \\cos H_0$. Daí:\n\n$\\theta = \\sin H_0 \\Delta H \\cos \\phi \\cos \\delta$\n\nSubstituindo a expressão previamente encontrada, lembrando que $\\Delta H = \\frac{\\pi \\Delta t}{12 \\cdot 3600} e$ que α $= \\frac{v \\Delta t}{R}$:\n\n$\\sqrt{\\frac{2R sin \\left(\\frac{v \\Delta t}{R}\\right)}{RT}} = \\cos \\phi \\cos \\delta \\sin H_0 \\cdot \\frac{\\pi \\Delta t}{12 \\cdot 3600}$\n\nEssa equação transcendental pode ser facilmente resolvida pelo método de iteração, resultando em:\n\n$\\Delta t = \\frac{12 \\cdot 3600 \\cdot \\cos \\phi \\cos \\delta \\sin H_0}{\\pi} \\sqrt{\\frac{R^2}{RT}} \\left( \\frac{v \\Delta t}{R} \\right)$\n\nOnde φ = 23,56° S e λ = 46,64° O (coordenadas geográficas de São Paulo). Para o dia 20 de junho de 2024, a declinação solar δ é aproximadamente -19,78°. Usando os valores acima, calculamos:\n\n$\\Delta t \\approx 356,5 \\text{ s} = 5,94 \\text{ minutos}$.\n\n![Figura 3 (Página 13)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q05_fig3.png)",
+      "ferramentas": [
+        "Triângulo de Posição",
+        "Lei dos Cossenos no Triângulo de Posição",
+        "Aproximação para x bem pequeno"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T1GA-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "6. Fica frio aí!\n\n(30 pontos) Em um gélido inverno, refletindo sobre o seu futuro, Mychel acaba se lembrando da célebre frase do cientista alemão Rudolf Clausius, onde ele afirmava que: \"Há um destino final sugerido para o universo, no qual o universo se reduziu a um estado sem energia livre termodinâmica e, portanto, não pode mais sustentar processos que consomem energia.\"\n\nIntrigado, Mychel decide tentar demonstrar o resultado previsto por Clausius e, para isso, ele supõe que nosso Universo estará sempre em expansão.",
+      "dicas": [
+        "Use a Lei de Wien para relacionar temperatura e comprimento de onda da CMB.",
+        "A entropia do universo aumenta continuamente, mesmo em escalas macroscópicas simples."
+      ],
+      "resolucao": "Solução:\n\n(a) Partindo da definição de redshift\n\n$z = \\frac{\\lambda_f - \\lambda_i}{\\lambda_i}$\n\nConsiderando a mesma onda no espaço, porém em tempos diferentes, teremos uma diferença em seu comprimento de onda, causada pela expansão do Universo, logo\n\n$z = \\frac{\\lambda(t_0) - \\lambda(t_{em})}{\\lambda(t_{em})}$\n\nonde $\\lambda(t_0)$ é o comprimento de onda observado no instante atual, enquanto $\\lambda(t_{em})$ é o comprimento de onda na época em que ele foi emitido. Logo,\n\n$z = \\frac{\\lambda(t_0)}{\\lambda(t_{em})} - 1$\n\nAplicando a Lei de Wien, encontramos a expressão desejada.\n\n$T_{\\text{9}} = T(t_{em}) = T(t_0)(1 + z)$\n\nFigura 1: Modelo encontrado por Mychel da temperatura do Universo em função do redshift\n\nA CMB é a escolha mais sensata para essa análise, pois foi emitida logo após o Universo deixar de ser opaco, ou seja, é a luz mais antiga do Universo e, portanto, carrega mais informações a respeito de sua evolução até o presente.\n\n(b) Pela Segunda Lei da Termodinâmica, podemos de imediato constatar que a entropia do Universo irá aumentar enquanto existirem corpos emitindo calor, uma vez que esse processo não é reversível. Em larga escala, esse é o efeito predominante: emissão, absorção e reemissão de energia.\n\nSendo assim, esse ciclo irá continuamente gerar entropia. Demonstremos esse resultado para a troca de calor mais simples possível. Podemos calcular as variações de entropia de cada corpo, bem como a do universo, assumindo uma pequena transferência de calor:\n\n$\\Delta S_1 = - \\frac{Q}{T_1}$\n\n$\\Delta S_2 = \\frac{Q}{T_2}$\n\n$\\Delta S_{\\text{universo}} = Q \\cdot \\left( \\frac{T_1 - T_2}{T_1 T_2} \\right)$\n\nComo $T_1 > T_2$, a variação de entropia do universo é positiva. Esse resultado independe das capacidades caloríficas, isso é, da natureza dos corpos. Na verdade, o aumento da entropia segue da conservação da energia e do fluxo do corpo quente para o corpo frio.\n\n![Figura 2 (Página 16)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q06_fig2.png)\n\nFigura 2: Esboço do comportamento da entropia do Universo ao longo do tempo, note que a única condição imposta ao esboço é que ele seja continuamente crescente de alguma forma.\n\n(c) Clausius previu um fim onde o Universo não tem mais energia livre, onde não ocorrem mais trocas de calor, ou seja, a morte térmica do Universo.\n\nCom base no modelo de Mychel, toda radiação emitida no espaço sofrerá um constante \"alongamento\" causado pela expansão do Universo. Por outro lado, caso essa luz interaja com alguma matéria, ela será absorvida e reemitida, reiniciando o processo.\n\nSendo assim, notamos que quando $t \\to \\infty$, $T_{\\text{Universo}} \\to 0$. Por outro lado, o item (b) nos mostra que a entropia do Universo irá aumentar continuamente, até atingir um valor limítrofe onde não ocorrem mais trocas de calor, ou seja, não existe mais energia livre termodinamicamente, sendo impossível ocorrerem processos que consomem energia.\n\nCom o fim dos processos térmicos, a matéria do Universo será continuamente agregada por buracos negros que irão \"evaporar\".\n\nSendo assim, concluímos que o Universo chegará em um estado dominado por entropia, onde nada mais ocorre.\n\n![Figura 1 (Página 15)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q06_fig1.png)",
+      "ferramentas": [
+        "Lei de Wien",
+        "Segunda Lei da Termodinâmica"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T1GA-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "7. Modelamento Óptico das Lentes Gravitacionais (30 pontos)\n\nO fenômeno das lentes gravitacionais é considerado um dos mais fascinantes por diversos astrofísicos ao redor do mundo. Ele foi descoberto e provado a partir da Teoria da Relatividade Geral de Albert Einstein, e até hoje gera diversos impactos positivos para ciência. Nessa questão, abordaremos um modelamento óptico visando estudar as lentes gravitacionais e a condição para que elas sejam observadas, seguindo os postulados da física moderna (e não clássica).\n\nSabe-se que, pela Teoria da Relatividade Geral, a velocidade da luz quando na presença de um potencial gravitacional é dada por:\n\n$$c_{\\text{eff}} = \\left(1 - \\frac{2GM}{rc^2}\\right)c$$\n\nUma vez de posse disso, podemos calcular o índice de refração da luz $n(r)$ a uma distância $r$ de um corpo massivo de massa $M$, e assim modelar seu movimento.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q07_fig1.png)\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q07_fig2.png)\n\n**(a)** Sabendo que o índice de refração da luz em um meio $k$ qualquer pode ser calculado por $n = \\frac{c}{c_k}$, onde $c_k$ é a velocidade da luz no meio $k$, mostre que o índice de refração da luz $n(r)$ devido ao potencial gravitacional de um corpo de massa $M$ é dado por:\n\n$$n(r) \\approx 1 + \\frac{k_1 GM}{rc^2}$$\n\ne encontre o valor numérico de $k_1$.\n\nDado: Se necessário, use que $(1 + x)^n \\approx 1 + nx$, quando $x \\ll 1$.\n\nUma vez que a luz se aproxima de um corpo massivo, sua trajetória é curvada. Para modelar a curva descrita pela luz, é útil considerar que a luz, ao se propagar, passa por diversas cascas esféricas, como na figura. Pela Lei de Snell, é possível, por meio disso, encontrar uma equação invariável que dita o movimento da luz.\n\n**(b)** Mostre que, nas condições anteriores:\n\n$$n(r)\\,r\\sin\\theta(r) = \\text{cte}$$\n\nou seja, que o valor acima é uma constante. Considere $n(r)$ como o índice de refração da luz a uma distância $r$ e $\\theta(r)$ o ângulo formado pela direção da luz e a normal da casca esférica.\n\nDado: Lei de Snell $n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$.\n\nCom base no que foi visto, conseguimos então estudar o desvio da luz devido a corpos massivos. Para isso, considere um cenário em que um raio de luz se aproxima de um corpo massivo de massa $M$ e raio $R$ a partir de um parâmetro de impacto $b$. Sabe-se que, pela Teoria da Relatividade Geral, o raio será curvado devido ao potencial gravitacional do corpo massivo até se focalizar em um ponto $F$. Contudo, a depender do valor do parâmetro de impacto $b$, o raio pode não ser focalizado, de modo que o fenômeno das lentes gravitacionais não seja observado. Na condição limite em que a luz não é focalizada, $b = b_{\\text{lim}}$. Nesse cenário, é importante calcular a distância mínima $r_{\\min}$ apresentada pelo raio de luz ao corpo massivo e avaliar as condições para que o raio de luz seja focalizado. Perceba que, pela física moderna, NÃO podemos calcular $r_{\\min}$ utilizando princípios da mecânica clássica, como conservação de energia e momento angular, tendo, assim, que recorrer às equações que vimos anteriormente.\n\n**(c)** Por meio do modelamento óptico para o desvio gravitacional da luz a partir da Teoria da Relatividade Geral, mostre que o valor de $r_{\\min}$ é dado por:\n\n$$r_{\\min} \\approx b - \\frac{k_2 GM}{c^2}$$\n\ne encontre o valor de $k_2$.\n\n**(d)** Na condição limite em que o fenômeno de lentes gravitacionais é observado, qual o valor do parâmetro de impacto $b = b_{\\text{lim}}$? O que aconteceria caso $b < b_{\\text{lim}}$?",
+      "dicas": [
+        "Use a Lei de Snell para relacionar os ângulos e índices de refração nas cascas esféricas.",
+        "O parâmetro de impacto $b$ é definido como a distância mínima entre o raio de luz e o corpo massivo no plano do movimento."
+      ],
+      "resolucao": "Solução:\n\n**(a)** Pelas informações do enunciado:\n\n$$n = \\frac{c}{c_{\\text{eff}}}$$\n\nAssim:\n\n$$n(r) = \\left(1 - \\frac{2GM}{rc^2}\\right)^{-1}$$\n\nUtilizando a aproximação dada no enunciado para $\\frac{2GM}{rc^2} \\ll 1$:\n\n$$n(r) \\approx 1 + \\frac{2GM}{rc^2}$$\n\nConcluímos então que $k_1 = 2$.\n\n**(b)** Denomine $\\alpha$ o ângulo formado pela direção do raio na interface entre os meios $n(r)$ e $n(r_1)$. Pela Lei de Snell:\n\n$$n(r)\\sin\\alpha = n(r_1)\\sin\\theta_1$$\n\nPorém, pela Lei dos Senos no triângulo formado pelo centro do corpo massivo e os pontos de incidência nas duas cascas esféricas:\n\n$$\\frac{\\sin\\alpha}{r} = \\frac{\\sin\\theta}{r_1} \\implies \\sin\\alpha = \\frac{r}{r_1}\\sin\\theta$$\n\nSubstituindo na Lei de Snell:\n\n$$n(r)\\,\\frac{r}{r_1}\\sin\\theta = n(r_1)\\sin\\theta_1$$\n\nEntão:\n\n$$n(r)\\,r\\sin\\theta = n(r_1)\\,r_1\\sin\\theta_1 = \\dots = \\text{cte}$$\n\n**(c)** No momento em que a distância é mínima, $\\theta = 90^\\circ$. Dessa maneira, pela equação anterior:\n\n$$n(r_{\\min})\\,r_{\\min} = n_\\infty r_\\infty \\sin\\theta_\\infty$$\n\nPerceba, porém, que $n_\\infty = 1$ e $r_\\infty \\sin\\theta_\\infty = b$, de tal forma que:\n\n$$n(r_{\\min})\\,r_{\\min} = b$$\n\nSubstituindo o valor aproximado de $n(r)$, obtemos:\n\n$$\\left(1 + \\frac{2GM}{r_{\\min} c^2}\\right) r_{\\min} \\approx b \\implies r_{\\min} + \\frac{2GM}{c^2} \\approx b$$\n\nLogo:\n\n$$r_{\\min} \\approx b - \\frac{2GM}{c^2}$$\n\nde onde concluímos que $k_2 = 2$.\n\n**(d)** No limite em que o raio de luz é focalizado, $r_{\\min} = R$, de tal modo:\n\n$$R = b_{\\text{lim}} - \\frac{2GM}{c^2} \\implies b_{\\text{lim}} = R + \\frac{2GM}{c^2}$$\n\nCaso $b < b_{\\text{lim}}$, o raio de luz será interceptado/absorvido pelo corpo massivo e, portanto, não será focalizado em nenhum ponto.",
+      "ferramentas": [
+        "Lei de Snell",
+        "Aproximação para pequenas distâncias gravitacionais"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T1GA-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "8. Encontrando a curva de luz (40 pontos)\n\nHugo planejava observar o eclipse de um sistema binário edge-on durante sua estadia no Hotel Fazenda Ribeirão, mas seus planos foram adiados por conta de uma grande chuva durante a noite. Sem nada para fazer, ele decide se preparar para uma futura observação desenhando curvas de luz para sistemas binários edge-on de diferentes parâmetros.\n\nEm todas as suas curvas, a estrela menor, chamada de estrela 2, oculta parcialmente a estrela maior, chamada de estrela 1. Nossa tarefa é ajudá-lo a obter uma função que descreva a curva de luz para uma dada razão entre os raios das estrelas $A = R_2/R_1$ e uma dada razão entre suas temperaturas $B = T_2/T_1$. Assim, queremos encontrar a variação de magnitude $\\Delta m > 0$ do binário em relação à situação sem eclipse em função de um parâmetro $x$, definido nesse problema como a razão entre distância angular entre os centros das estrelas e a distância angular entre eles no início do eclipse, isto é, $x = \\theta/(\\theta_1 + \\theta_2)$. Assumindo que a velocidade relativa entre as estrelas permaneça constante, $x$ também nos dá uma parametrização do tempo durante o eclipse.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q08_fig1.png)\n\n**(a)** A figura a seguir mostra o binário em um certo momento durante o eclipse (as cores são meramente ilustrativas): Como as distâncias angulares neste problema são muito pequenas, aproximamos os arcos de medida $\\theta_1$, $\\theta_2$ e $\\theta$ para retas. Obtenha as expressões para os ângulos $\\alpha$ e $\\beta$ em termos de $A$ e $x$. Assuma que $\\theta_1 - \\theta_2 < \\theta < \\theta_1 + \\theta_2$.\n\n**(b)** Encontre a área angular $S$ da estrela 1 que é ocultada durante o eclipse em termos de $\\theta_1$, $\\theta_2$, $\\alpha$ e $\\beta$ (você não precisa substituir as expressões encontradas no item anterior).\n\n**(c)** Encontre a variação de magnitude $\\Delta m > 0$ do binário em relação à situação sem eclipse. Deixe sua resposta em termos de $A$, $B$, $\\alpha$ e $\\beta$.\n\n**(d)** Argumente por que a expressão obtida no item anterior só é válida na condição $(1 - A)/(1 + A) \\leq x \\leq 1$. Encontre uma expressão para $\\Delta m$ em termos de $A$ e $B$ quando $0 \\leq x \\leq (1 - A)/(1 + A)$.",
+      "dicas": [
+        "Use a lei dos cossenos para encontrar os ângulos $\\alpha$ e $\\beta$.",
+        "A área ocultada é a soma das áreas dos setores circulares menos as áreas dos triângulos."
+      ],
+      "resolucao": "Solução:\n\n(a) Aplicando a lei dos cossenos ao triângulo da figura:\n\n$$\\theta_2^2 = \\theta_1^2 + \\theta^2 - 2\\theta_1\\theta \\cos \\alpha$$\n\nIsolando $\\cos \\alpha$:\n\n$$\\cos \\alpha = \\frac{\\theta_1^2 + \\theta^2 - \\theta_2^2}{2\\theta_1\\theta}$$\n\nSubstituindo $\\theta = (\\theta_1 + \\theta_2)x$:\n\n$$\\cos \\alpha = \\frac{\\theta_1^2 + (\\theta_1 + \\theta_2)^2x^2 - \\theta_2^2}{2\\theta_1(\\theta_1 + \\theta_2)x}$$\n\nDividindo o numerador e o denominador por $\\theta_1^2$ e lembrando que $\\theta_2/\\theta_1 = R_2/R_1 = A$:\n\n$$\\alpha = \\arccos \\left( \\frac{1 + (1 + A)^2x^2 - A^2}{2(1 + A)x} \\right) = \\arccos \\left( \\frac{1 - A + (1 + A)x^2}{2x} \\right)$$\n\nPodemos realizar um procedimento análogo para $\\beta$:\n\n$$\\cos \\beta = \\frac{\\theta_2^2 + \\theta^2 - \\theta_1^2}{2\\theta_2\\theta}$$\n\nSubstituindo $\\theta = (\\theta_1 + \\theta_2)x$:\n\n$$\\cos \\beta = \\frac{\\theta_2^2 + (\\theta_1 + \\theta_2)^2x^2 - \\theta_1^2}{2\\theta_2(\\theta_1 + \\theta_2)x}$$\n\nDividindo o numerador e o denominador por $\\theta_1^2$ e lembrando que $\\theta_2/\\theta_1 = A$:\n\n$$\\beta = \\arccos \\left( \\frac{A^2 + (1 + A)^2x^2 - 1}{2Ax} \\right) = \\arccos \\left( \\frac{A - 1 + (1 + A)x^2}{2Ax} \\right)$$\n\n(b) Utilizaremos a seguinte figura para calcular a área pedida:\n\n![Figura 2 (Página 21)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q08_fig2.png)\n\nAtravés dela, vemos que a área ocultada é igual à soma das áreas dos setores circulares correspondentes aos ângulos $\\angle PO_1Q$ e $\\angle PO_2Q$ subtraída das áreas dos triângulos $\\triangle PO_1Q$ e $\\triangle PO_2Q$. Podemos escrever essas áreas como sendo\n\n$$S_{PO_1Q} = \\frac{1}{2}\\theta_1^2 \\cdot 2\\alpha = \\theta_1^2 \\alpha$$\n\n$$S_{PO_2Q} = \\theta_2^2 \\beta$$\n\n$$S_{\\triangle PO_1Q} = \\frac{1}{2} \\cdot \\theta_1 \\cos \\alpha \\cdot 2\\theta_1 \\sin \\alpha = \\theta_1^2 \\sin \\alpha \\cos \\alpha$$\n\n$$S_{\\triangle PO_2Q} = \\theta_2^2 \\sin \\beta \\cos \\beta$$\n\nAssim, temos que a área angular ocultada é:\n\n$$S = S_{PO_1Q} + S_{PO_2Q} - S_{\\triangle PO_1Q} - S_{\\triangle PO_2Q} = \\theta_1^2(\\alpha - \\sin \\alpha \\cos \\alpha) + \\theta_2^2(\\beta - \\sin \\beta \\cos \\beta)$$\n\n(c) Sendo $d$ a distância do binário até a Terra, o fluxo vindo da estrela 1 na situação sem eclipse é dado por:\n\n$$F_1 = \\frac{4\\pi R_1^2 \\sigma T_1^4}{4\\pi d^2} = \\frac{\\sigma (R_1/d)^2 T_1^4}{1} = \\sigma \\left( \\frac{R_1}{d} \\right)^2 T_1^4$$\n\nAnalogamente:\n\n$$F_2 = \\sigma \\left( \\frac{R_2}{d} \\right)^2 T_2^4$$\n\nSabemos que o fluxo vindo de uma estrela é proporcional à sua área visível. Assim, o fluxo vindo da estrela 1 durante o eclipse é:\n\n$$F_1' = F_1 \\cdot \\left( 1 - \\frac{S}{\\pi R_1^2} \\right)$$\n\nPela equação de Pogson:\n\n$$\\Delta m = -2.5 \\log \\left( \\frac{F_1 + F_2 - F_1' }{F_1 + F_2} \\right) = -2.5 \\log \\left( 1 - \\frac{F_1'}{F_1 + F_2} \\right)$$\n\nSubstituindo $F_1'$:\n\n$$\\Delta m = -2.5 \\log \\left( 1 - \\frac{F_1 (1 - S/\\pi R_1^2)}{F_1 + F_2} \\right) = -2.5 \\log \\left( 1 - \\frac{S}{\\pi R_1^2} \\cdot \\frac{F_1}{F_1 + F_2} \\right)$$\n\nDividindo o numerador e o denominador da fração nos parênteses por $F_1$:\n\n$$\\Delta m = -2.5 \\log \\left( 1 - \\frac{S}{\\pi R_1^2} \\cdot \\frac{1}{1 + (R_2/R_1)^2 (T_2/T_1)^4} \\right) = -2.5 \\log \\left( 1 - \\frac{S}{\\pi R_1^2} \\cdot \\frac{1}{1 + A^2 B^4} \\right)$$\n\nSubstituindo a expressão de $S$:\n\n$$\\Delta m = -2.5 \\log \\left( 1 - \\frac{\\theta_1^2 (\\alpha - \\sin \\alpha \\cos \\alpha) + \\theta_2^2 (\\beta - \\sin \\beta \\cos \\beta)}{\\pi R_1^2 (1 + A^2 B^4)} \\right)$$\n\n(d) A expressão obtida para $\\Delta m$ é válida a partir do momento inicial do eclipse, quando $\\theta = \\theta_1 + \\theta_2$ e $x = 1$. Porém, ela para de ser válida quando $\\theta = \\theta_1 - \\theta_2$, pois a partir daí a área ocultada torna-se constante (já que a estrela 2 está totalmente na frente da estrela 1). Nesse momento:\n\n$$x = \\frac{\\theta_1 - \\theta_2}{\\theta_1 + \\theta_2} = \\frac{1 - A}{1 + A}$$\n\nAssim, a expressão obtida é válida para $\\frac{1 - A}{1 + A} \\leq x \\leq 1$. Para $0 \\leq x \\leq \\frac{1 - A}{1 + A}$, podemos utilizar $S = \\pi R_2^2$, obtendo:\n\n$$\\Delta m = -2.5 \\log \\left( 1 - \\frac{A^2}{1 + A^2 B^4} \\right)$$",
+      "ferramentas": [
+        "Lei dos cossenos",
+        "Área de setor circular",
+        "Equação de Pogson"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T1GA-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "9. O bom samaritano (50 pontos) Por alguns anos, a precessão do periélio de Mercúrio foi uma pedra no sapato dos astrônomos, pois o valor medido experimentalmente não estava de acordo com aquele previsto na teoria. Diversas soluções foram propostas, até que finalmente a Teoria da Relatividade Geral colocou um ponto final na história.\n\nInfelizmente, reproduzir os cálculos que levam ao valor preciso do período de precessão da órbita de Mercúrio estão fora do escopo dessa questão... Mas, por sorte, certo dia um bom samaritano me mostrou que a energia potencial central de uma órbita pode ser escrita como\n\n$$U = \\frac{\\alpha}{r} - \\frac{\\beta}{r^2}$$\n\nEm que o primeiro termo corresponde ao potencial de Kepler, sendo $\\alpha > 0$ e $\\beta > 0$.\n\nMuito jocoso, ele decide não dizer como encontrar o período precessão a partir desse potencial, mas prometeu que em sua volta explicaria como encontrá-lo.\n\nComo não sabemos quando ele irá voltar, vamos aos cálculos...\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t1ga_q09_fig1.png)",
+      "dicas": [
+        "O potencial central é dado por U $= \\frac{\\alpha}{r} - \\frac{\\beta}{r^2}$, onde α > 0 e β > 0.",
+        "Para órbitas circulares, a força centrípeta deve equilibrar o gradiente do potencial."
+      ],
+      "resolucao": "Solução:\n\n(a) Em uma órbita circular temos indubitavelmente: $r = \\text{constante}$. Então, escrevendo a força resultante para uma massa de prova $m$, temos:\n\n$$m\\ddot{r} - m\\omega^2 r = -\\frac{d}{dr}\\left(-\\frac{\\alpha}{r} + \\frac{\\beta}{r^2}\\right)$$\n\n$$0 = m\\omega^2 r - \\frac{\\alpha}{r^2} + \\frac{2\\beta}{r^3}$$\n\nCom o momento angular, obtemos:\n\n$$L = I\\omega = m r^2 \\omega$$\n\n$$\\omega = \\frac{L}{m r^2}$$\n\nSubstituindo na expressão encontrada anteriormente:\n\n$$\\frac{L^2}{m r^3} + \\frac{2\\beta}{r^3} - \\frac{\\alpha}{r^2} = 0$$\n\n$$\\frac{L^2}{m} + 2\\beta - r\\alpha = 0$$\n\n$$r = \\frac{L^2 / m + 2\\beta}{\\alpha}$$\n\nIsso nos mostra que é possível ter uma órbita circular com esse potencial, sob a condição de:\n\n$$r = \\frac{L^2 + 2m\\beta}{m\\alpha}$$\n\nInterpretando a situação proposta, podemos concluir que os efeitos do potencial adicional só serão relevantes se, e somente se, o raio da órbita for totalmente discrepante em relação ao esperado para uma órbita circular kepleriana clássica.\n\nPara que isso ocorra, é necessário que o termo adicional $\\Delta r$ seja muito menor que o valor kepleriano do raio orbital, ou seja:\n\n$$L^2 = 2m\\beta$$\n\n$$\\beta > \\frac{L^2}{2m}$$\n\n(b) Supondo que uma massa de prova $m$ está sujeita ao potencial central fornecido, podemos escrever sua força resultante radial:\n\n$$m\\ddot{r} - m\\omega^2 r = -\\frac{d}{dr}\\left(-\\frac{\\alpha}{r} + \\frac{\\beta}{r^2}\\right)$$\n\n$$m\\ddot{r} = m\\omega^2 r - \\frac{\\alpha}{r^2} + \\frac{2\\beta}{r^3}$$\n\nEscrevendo $\\omega$ em termos do momento angular da órbita ($I = m r^2$):\n\n$$m\\ddot{r} = \\frac{L^2}{m r^3} - \\frac{\\alpha}{r^2} + \\frac{2\\beta}{r^3}$$\n\nManipulando a expressão:\n\n$$m\\ddot{r} = \\frac{L^2 + 2m\\beta}{r^3} - \\frac{\\alpha}{r^2}$$\n\nCompletando o quadrado no primeiro termo:\n\n$$m\\ddot{r} = \\left(\\frac{L^2 + 2m\\beta}{r^3}\\right) - \\frac{\\alpha}{r^2}$$\n\nConforme mostrado no item anterior, quando o potencial de Kepler predomina, temos $L^2 = 2m\\beta$ e, portanto, o termo $\\frac{m\\beta}{L}$ pode ser desprezado, nos levando a:\n\n$$m\\ddot{r} = \\left(\\frac{L + m\\beta / L}{r}\\right)^2 - \\frac{\\alpha}{r^2}$$\n\nEm uma órbita processionando em seu plano orbital, esperamos que seu momento angular efetivo $L_{\\text{eff}}$ seja dado pela soma do momento angular devido ao movimento orbital de translação, o momento angular de uma órbita kepleriana de mesmos parâmetros, com o momento angular associado ao movimento de precessão. Sendo assim, esperamos algo do tipo:\n\n$$L_{\\text{eff}} = m r^2 \\dot{\\theta} + m r^2 \\dot{\\phi}$$\n\nEstudando a expressão para $m\\ddot{r}$, notamos que:\n\n$\\left(\\frac{L + m\\beta / L}{r}\\right)$ corresponde ao $L_{\\text{eff}}$ esperado, logo:\n\n$$m r^2 \\dot{\\theta} + m r^2 \\dot{\\phi} = L + \\frac{m\\beta}{L}$$\n\nUsando como artifício o fato de termos uma órbita onde $e \\ll 1$, podemos aproximar a velocidade angular da órbita kepleriana $\\dot{\\theta}$ para a velocidade angular de uma órbita kepleriana circular, permitindo concluir que:\n\n$$\\dot{\\phi} = \\frac{2\\pi \\beta}{L^2 T}$$\n\n(c) Conforme demonstrado anteriormente, a equação da força resultante radial atuando na massa de prova $m$ é dada por:\n\n$$m\\ddot{r} = \\left(\\frac{L + m\\beta / L}{r}\\right)^2 - \\frac{\\alpha}{r^2}$$\n\n$$\\frac{\\alpha}{r^2} = \\left(\\frac{L + m\\beta / L}{r}\\right)^2$$\n\nInvocando o resultado de que $L^2 = 2m\\beta$, temos:\n\n$$\\frac{\\alpha}{r^2} = \\frac{L^2}{m r^3}$$\n\nEssa aproximação, na referida situação, é válida, pois o potencial de Kepler prevalece no potencial central, enquanto a excentricidade é muito pequena.\n\nManipulando algebricamente a expressão para velocidade angular de precessão:\n\n$$\\dot{\\phi} = \\frac{2\\pi}{T} \\frac{m\\alpha}{L^2 \\beta}$$\n\nManipulando a expressão encontrada no início, temos:\n\n$$\\frac{\\alpha}{r^2} = \\frac{L^2}{m r^3}$$\n\n$$L^2 = m\\alpha r$$\n\n$$\\frac{m\\alpha}{L^2} = \\frac{1}{r}$$\n\nComo a órbita é praticamente circular (diante das aproximações usadas), tomemos por conveniência o raio dessa órbita aproximada como sendo o periastro da órbita verdadeira. Logo, substituindo e isolando o termo correspondente a perturbação, é possível encontrar a expressão desejada:\n\n$$\\eta = \\frac{1 - e}{f_{\\text{prec}}} \\cdot \\frac{2\\pi \\beta}{T} \\cdot \\frac{T}{2\\pi} = (1 - e) f_{\\text{prec}}$$\n\nPortanto: $\\eta = (1 - e) f_{\\text{prec}}$",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    }
+  ]
+}

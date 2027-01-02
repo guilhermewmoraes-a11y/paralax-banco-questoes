@@ -1,0 +1,245 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2020-2020L4GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l4ga_q01_fig1.png",
+          "legenda": "Figura 1 (Página 5)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l4ga_q01_fig2.png",
+          "legenda": "Figura 2 (Página 5)"
+        }
+      ],
+      "enunciado": "Errata:\n\nO tempo de exposição do item a) deveria ser 3 milissegundos. A estrela é razoavelmente brilhante e, assim, um tempo de exposição de 30 segundos levaria a uma imagem saturada do objeto. Esse erro também fez com que o valor de razão sinal-ruído calculado fosse extremamente alto, incoerente com a realidade.\n\nÉ importante evidenciar esse descompasso com a realidade, para que se tenha em mente o que é um valor plausível de tempo de exposição para um objeto ao fazer o imageamento com uma CCD.\n\nDo mesmo modo, Juvelino possui uma super CCD. Uma razão sinal-ruído de 10, como consta no item c), é muito modesta. O valor mais adequado seria 100.\n\nApesar de tudo isso, a questão podia ser feita normalmente. Essa errata trata apenas de um esclarecimento dos valores irreais obtidos.\n\nSimulação da imagem:\n\nOs pontos em verde e indicados por 0 correspondem aos pixels abrangidos pela imagem do aglomerado. Com o auxílio da simulação, chega-se ao valor real de número 1513 pixels na imagem. Não era necessário tamanho rigoroso, por isso o amplo intervalo de 1360 a 1640.\n\nSobre a CCD de Juvelino, ela é, de fato, uma super CCD. Os valores de ruído térmico e de leitura foram colocados com propósitos cômicos, tendo em vista que eles são extremamente baixos. Tais valores são observados nas melhores CCDs utilizadas no VLT e em regime de temperaturas criogênicas (≈150 𝐾). Veja o gráfico abaixo. Para essa mesma CCD, o valor de RON costuma flutuar entre 2 e 10 contagens/pixel. A eficiência tem seu pico próximo a 500 nm, atingindo 95%.\n\nFonte: https://www.eso.org/sci/facilities/develop/detectors/optdet/docs/reports/EEV-report.html",
+      "dicas": [
+        "{'titulo': 'Importância da simulação de imagem', 'descricao': 'A simulação permite estimar o número de pixels abrangidos pelo objeto sem necessidade de um cálculo rigoroso.'}",
+        "{'titulo': 'Especificações técnicas das CCDs super', 'descricao': 'As melhores câmeras do VLT operam em temperaturas criogênicas (~150 K) com baixos valores de ruído térmico e leitura.'}"
+      ],
+      "resolucao": "A questão apresenta uma errata que deve ser considerada para evitar confusão com valores irreais. O tempo de exposição do item a) deveria ser 3 milissegundos, não 30 segundos, já que a estrela é razoavelmente brilhante e um tempo de exposição longo levaria à saturação da imagem.\n\nPara uma super CCD (como a utilizada por Juvelino), os valores de ruído térmico e de leitura são extremamente baixos, típicos das melhores câmeras do VLT operando em temperaturas criogênicas (~150 K). O valor mais adequado para razão sinal-ruído é 100, não 10, como consta no item c).\n\nA simulação da imagem indica que há 1513 pixels abrangidos pelo aglomerado (com um intervalo de confiança entre 1360 e 1640). Para essa CCD:\n\n- O RON (Readout Noise + Thermal Noise) flutua entre 2 a 10 contagens/pixel.\n\n- A eficiência da câmera atinge 95% em ~500 nm.\n\nEsses valores são compatíveis com as especificações técnicas das melhores CCDs utilizadas no VLT, reforçando que o uso de super CCDs permite uma alta qualidade de imagem mesmo sob condições restritivas.",
+      "ferramentas": [
+        "{'nome': 'Simulação de imagem', 'descricao': 'Uso da simulação para determinar o número de pixels abrangidos pelo objeto (1513).'}",
+        "{'nome': 'Especificações técnicas do VLT', 'descricao': 'Referência às câmeras super CCDs utilizadas no VLT com temperaturas criogênicas (~150 K) e baixos valores de ruído.'}"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação da errata e correção do tempo de exposição",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Análise dos valores de ruído térmico e de leitura",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Cálculo da razão sinal-ruído adequada",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Interpretação da simulação de pixels",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "LTREIN-2020-2020L4GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "A Figura 1 apresenta um esquema do telesc´opio.\n\nFigura 1: Esquema representando o caminho da luz dentro do telesc´opio\n\nfp: ´e a distˆancia focal do espelho prim´ario;\n\np: ´e a distˆancia entre o espelho secund´ario e o foco do espelho prim´ario;\n\ns: ´e a distˆancia entre os dois espelhos;\n\nb: ´e a distˆancia entre o ﬁnal do tubo e o ponto focal\n\nq = s + b\n\n(1)\n\np = fp −s\n\n(2)\n\nA distˆancia focal efetiva do telesc´opio ´e dada por\n\nf = fp ∗q / p\n\n(3)\n\nOs dados do enunciado fornecem que fp = 50cm e b = 10cm\n\nA partir disso podemos calcular a distˆancia focal para o modelo que utiliza o espelho plano e para o modelo que utiliza o espelho hiperb´olico.",
+      "dicas": [
+        "Lembre-se das propriedades dos espelhos planos: a distância do objeto até o espelho é igual à distância do espelho até a imagem.",
+        "Para a hipérbole, a relação entre os focos e os semieixos maior e menor é dada por $d = 2z + 2a$, onde $z$ é a distância focal da curva."
+      ],
+      "resolucao": "Gabarito - espelho secundário\n\n**Modelo 1: Espelho Plano**\n\nPelas propriedades de um espelho plano, sabemos que a distˆancia do objeto at´e o espelho ser´a igual a distˆancia do espelho at´e a imagem. Por conta disso, temos que $p = s + b$ para esse modelo.\n\nNote que $q = s + b$, ent˜ao\n\n$$q = p$$\n\nSubstituindo o resultado encontrado em (4) na expressão da distˆancia focal (3), chegamos em\n\n$$f = f_p \\cdot 1 \\Rightarrow f = f_p = 50\\text{ cm}$$\n\nA distˆancia focal do telesc´opio ser´a igual a distˆancia focal do espelho prim´ario para esse modelo. Isso ´e o equivalente ao foco de um telesc´opio do tipo Newtoniano.\n\n**Modelo 2: Espelho Hiperbólico**\n\nOs raios de luz que chegam em dire¸cão a um dos focos do espelho hiperbólico s˜ao reﬂetidos na dire¸cão ao outro foco.\n\nSe considerarmos que o primeiro foco da hipérbole ´e coincidente com o foco do espelho prim´ario e que o segundo foco da hipérbole ´e coincidente com o foco onde a imagem ser´a formada, os raios reﬂetidos no espelho primário, que vã em dire¸cão ao primeiro foco, serão reﬂetidos e irão em dire¸cão ao segundo foco.\n\nFigura 2: Esquema representando o funcionamento de um espelho hiperbólico\n\nSendo $a$ o semieixo maior da hipérbole e $z$ a sua distˆancia focal (que coincide com a distância entre o espelho secundário e o foco do espelho primário), temos que $z = p$.\n\nA distância entre os focos ($d$) da hipérbole é:\n\n$$d = 2 \\cdot z + 2 \\cdot a = 2 \\cdot p + 2 \\cdot a = p + s + b = f_p + b = 50 + 10 = 60\\text{ cm}$$\n\nSabendo que $a = 15$ cm e substituindo acima, temos que:\n\n$$2 \\cdot (p + a) = 60 \\Rightarrow p + a = 30 \\Rightarrow p = 15\\text{ cm}$$\n\n![Figura 1 (Página 11)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l4ga_q02_fig1.png)\n\n![Figura 2 (Página 12)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l4ga_q02_fig2.png)",
+      "ferramentas": [
+        "Relações geométricas em espelhos",
+        "Propriedades das hipérboles"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação do modelo de espelho plano e aplicação das propriedades dos espelhos planos para determinar $p$",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo da distância focal efetiva usando a expressão dada ($f = f_p \\cdot q / p$) e substituição das relações obtidas",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Análise do modelo hiperbólico, identificação dos focos da hipérbole e aplicação das propriedades da hipérbole para determinar $p$",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Cálculo final da distância focal efetiva com base nos valores fornecidos ($f_p = 50\\text{ cm}$ e $b = 10\\text{ cm}$)",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "LTREIN-2020-2020L4GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Substituindo $b = 10\\,\\text{cm}$ e $p = 15\\,\\text{cm}$ na expressão $p + s + b = 60$, encontramos que $s = 35\\,\\text{cm}$. Voltando para a expressão (1), $q = s + b = 35 + 10 = 45\\,\\text{cm}$. Basta substituir na fórmula da distância focal do telescópio (3):\n\n$f = \\frac{f_p \\cdot q}{p} = \\frac{50 \\cdot 45}{15} = 150\\,\\text{cm}$.\n\nA distância focal do telescópio é trêsz vezes maior do que a distância focal do espelho primário.\n\n(b) Sendo $L_p$ o tamanho do lado de um pixel e $f$ a distância focal do telescópio, a escala de placa é dada por\n\n$\\theta_p = \\frac{L_p}{f}$ (9)\n\nO enunciado fornece que $L_p = 1,95 \\cdot 10^{-5}\\,\\text{m}$. Relembrando que a escala de placa é o tamanho angular de uma imagem que no sensor possui o mesmo tamanho de um pixel.\n\nPara o Modelo 1 (espelho plano), encontramos que $f = 50\\,\\text{cm} = 0,5\\,\\text{m}$. Usaremos $f_{\\text{plano}} = f$ para diferenciar do espelho hiperbólico. Substituindo os dados em (9), temos que\n\n$\\theta_p = \\frac{1,95 \\cdot 10^{-5}}{0,5} = 3,9 \\cdot 10^{-5}\\,\\text{rad}$ (10)\n\nO enunciado pede para que a escala de placa seja dada em $\"/\\text{pixel}$. Convertendo as unidades:\n\n$\\theta_p = 3,9 \\cdot 10^{-5}\\,\\text{rad}/\\text{pixel} \\times \\frac{180^\\circ}{\\pi}\\,\\frac{60' }{1^\\circ} \\times \\frac{60\"}{1'} = 8,0\"/\\text{pixel}$ (11)\n\nPara o Modelo 2 (espelho hiperbólico), encontramos que $f = 150\\,\\text{cm}$. Substituindo os dados em (9) e fazendo a conversão de unidades, temos\n\n$\\theta_p = \\frac{1,95 \\cdot 10^{-5}}{1,5} = 1,3 \\cdot 10^{-5}\\,\\text{rad} = 2,7\"/\\text{pixel}$ (12)\n\nO campo angular da Matriz CCD é dado por $C = \\theta_p \\cdot n$, sendo $n$ o número de pixels em um lado da matriz. Como a matriz é a mesma, $n$ é o mesmo. Dessa forma, o maior campo angular será aquele que terá maior escala de placa: O campo do modelo 1 (espelho plano) será maior do que o campo do modelo 2 (espelho hiperbólico).\n\n(c) Esse item depende apenas do diâmetro do telescópio, por isso será o mesmo valor para ambos os modelos.\n\nPara calcularmos a magnitude limite do telescópio, temos\n\n$\\text{mlim}$: magnitude aparente limite do telescópio;\n\n$\\text{m}_{\\text{olho}}$: magnitude aparente limite observada pelo olho humano;\n\n$F_{\\text{lim}}$: fluxo de um astro que possui a magnitude aparente limite do telescópio;\n\n$F_{\\text{olho}}$: fluxo de um astro que possui a magnitude aparente limite do olho humano;\n\n$D$: diâmetro do telescópio\n\n$D_{\\text{olho}}$: diâmetro da pupila humana\n\nA equação (13) é:\n\n$\\text{mlim} - \\text{m}_{\\text{olho}} = -2,5 \\cdot \\log(\\frac{F_{\\text{lim}}}{F_{\\text{olho}}})$\n\nSabendo que $\\text{Fluxo} \\propto \\frac{1}{A} \\Rightarrow \\text{Fluxo} \\propto \\frac{1}{D^2}$, temos:\n\n$\\text{mlim} - \\text{m}_{\\text{olho}} = -2,5 \\cdot \\log(\\frac{D_{\\text{olho}}}{D})^2 \\Rightarrow \\text{mlim} - \\text{m}_{\\text{olho}} = -5 \\cdot \\log(\\frac{D_{\\text{olho}}}{D})$\n\nSubstituindo os valores dados na tabela de constantes:\n\n$\\text{mlim} - 6 = -5 \\cdot \\log(\\frac{6}{D}) \\Rightarrow \\text{mlim} = 2,1 + 5 \\cdot \\log(D) \\Rightarrow \\text{mlim} = 2,1 + 5 \\cdot \\log(200) = 13,6$ (15)\n\n$D$ é colocado em milímetros porque $D_{\\text{olho}}$ foi colocado em milímetros.\n\nO poder de resolução é:\n\n$\\theta_R = 1,22 \\cdot \\frac{\\lambda}{D} = 1,22 \\cdot \\frac{550 \\cdot 10^{-9}\\,\\text{m}}{200 \\cdot 10^{-3}\\,\\text{m}} = 3,36 \\cdot 10^{-6}\\,\\text{rad} = 0,69\"$ (16)",
+      "dicas": [
+        "Lembre-se da relação entre escala de placa e distância focal: $\\theta_p = \\frac{L_p}{f}$.",
+        "Converta a escala de placa para unidades angulares (arcos) usando fórmulas de conversão."
+      ],
+      "resolucao": "A questão aborda o cálculo da escala de placa e do campo angular para dois modelos de telescópios: um com espelho plano e outro hiperbólico. Além disso, calcula a magnitude limite e o poder de resolução.\n\n**Passo 1**: Calcular a distância focal do telescópio usando os valores fornecidos.\n\n- Substituindo $b = 10\\,\\text{cm}$ e $p = 15\\,\\text{cm}$ na expressão $p + s + b = 60$, obtemos $s = 35\\,\\text{cm}$.\n\n- Usando a relação $q = s + b = 45\\,\\text{cm}$ e substituindo na fórmula da distância focal:\n\n$$f = \\frac{f_p \\cdot q}{p} = \\frac{50 \\cdot 45}{15} = 150\\,\\text{cm}$$\n\n**Passo 2**: Calcular a escala de placa para os dois modelos.\n\n- **Modelo 1 (espelho plano)**: $f = 50\\,\\text{cm}$\n\n$$\\theta_p^{(1)} = \\frac{L_p}{f} = \\frac{1,95 \\cdot 10^{-5}}{0,5} = 3,9 \\cdot 10^{-5}\\,\\text{rad}$$\n\n- **Modelo 2 (espelho hiperbólico)**: $f = 150\\,\\text{cm}$\n\n$$\\theta_p^{(2)} = \\frac{L_p}{f} = \\frac{1,95 \\cdot 10^{-5}}{1,5} = 1,3 \\cdot 10^{-5}\\,\\text{rad}$$\n\n**Passo 3**: Converter a escala de placa para unidades de $\"/\\text{pixel}$.\n\n- Para o Modelo 1:\n\n$$\\theta_p^{(1)} = 3,9 \\cdot 10^{-5}\\,\\text{rad} \\times \\frac{180^\\circ}{\\pi} \\times \\frac{60' }{1^\\circ} \\times \\frac{60\"}{1'} = 8,0\"/\\text{pixel}$$\n\n- Para o Modelo 2:\n\n$$\\theta_p^{(2)} = 1,3 \\cdot 10^{-5}\\,\\text{rad} \\times \\frac{180^\\circ}{\\pi} \\times \\frac{60' }{1^\\circ} \\times \\frac{60\"}{1'} = 2,7\"/\\text{pixel}$$\n\n**Passo 4**: Comparar os campos angulares.\n\n- Como $n$ (número de pixels) é o mesmo para ambas as matrizes CCD, o modelo com maior escala de placa terá menor campo angular. Portanto, o Modelo 1 (espelho plano) tem um campo angular maior do que o Modelo 2 (espelho hiperbólico).\n\n**Passo 5**: Calcular a magnitude limite e o poder de resolução.\n\n- **Magnitude limite**:\n\n$$\\text{mlim} = 6 + 5 \\cdot \\log(200) = 13,6$$\n\n- **Poder de resolução** (usando $\\lambda = 550\\,\\text{nm}$ e $D = 200\\,\\text{mm}$):\n\n$$\\theta_R = 1,22 \\cdot \\frac{550 \\cdot 10^{-9}}{200 \\cdot 10^{-3}} = 3,36 \\cdot 10^{-6}\\,\\text{rad} = 0,69\"$$\n\n**Conclusão**: O campo angular do telescópio com espelho plano é maior que o do telescópio com espelho hiperbólico. A magnitude limite do telescópio é $13,6$ e seu poder de resolução é $0,69\"$.",
+      "ferramentas": [
+        "Fórmula da escala de placa ($\\theta_p = \\frac{L_p}{f}$)",
+        "Conversão de unidades: $1\\,\\text{rad} = \\frac{180^\\circ}{\\pi}$",
+        "Relação entre magnitude e diâmetro do telescópio (equação da magnitude limite)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular a distância focal do telescópio",
+          "peso": 15
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular a escala de placa para os dois modelos",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Converter a escala de placa para unidades $\"/\\text{pixel}$",
+          "peso": 15
+        },
+        {
+          "id": "c4",
+          "etapa": "Comparar os campos angulares dos dois modelos",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "Calcular a magnitude limite e o poder de resolução",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "LTREIN-2020-2020L4GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l4ga_q05_fig1.png)\n\nO diagrama abaixo representa a posição de um satélite artificial em relação à Terra e ao Sol. O satélite está orbitando a Terra com velocidade constante, mas o movimento do Sol é considerado fixo.\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l4ga_q05_fig2.png)\n\nConsidere que a distância entre o centro da Terra e o satélite é $R$, a distância entre o centro da Terra e o Sol é $D$ (constante), e que o ângulo central formado pelo satélite, a Terra e o Sol ($\\angle RST$) varia com o tempo. Seja $t=0$ o momento em que $\\angle RST = 90^\\circ$, e seja $T(t)$ a função que representa a distância do satélite ao Sol no instante $t$. Determine:\n\n(a) A expressão para $T(t)$.\n\n(b) O valor mínimo de $T(t)$, em termos de $R$ e $D$.",
+      "dicas": [
+        "Use o teorema do cosseno para relacionar as distâncias e os ângulos no triângulo Terra-Satélite-Sol",
+        "A variação angular uniforme implica que a função trigonométrica é seno ou cosseno com fase inicial conhecida"
+      ],
+      "resolucao": "Para resolver este problema, precisamos analisar a geometria do sistema Terra-Satélite-Sol. Vamos denotar os pontos como segue: $S$ é o centro da Terra, $T$ é o satélite artificial e $R$ é o Sol.\n\n**Passo 1:** Definir as variáveis e identificar a geometria.\n\n- Distância Terra-Satélite: $R$\n\n- Distância Terra-Sol: $D$ (constante)\n\n- Ângulo central $\\angle RST = \\theta(t)$, que varia com o tempo\n\n- $t=0$: $\\theta(0) = 90^\\circ$ (condição inicial)\n\n- Função desejada: $T(t)$, distância satélite-Sol\n\n**Passo 2:** Relação geométrica.\n\nA distância do satélite ao Sol ($T(t)$) pode ser expressa usando o teorema de Pitagoras em triângulo $RST$:\n\n$$T(t)^2 = R^2 + D^2 - 2RD \\cos(\\theta(t))$$\n\n**Passo 3:** Expressão para $\\theta(t)$.\n\nComo o satélite orbita com velocidade constante, a variação angular é uniforme. Vamos assumir que $\\theta(t) = \\omega t + \\phi$, onde $\\omega$ é a frequência angular e $\\phi$ é uma fase inicial.\n\nNa condição inicial ($t=0$), $\\theta(0) = 90^\\circ = \\pi/2$ radianos. Portanto:\n\n$$\\phi = \\frac{π}{2}$$\n\nEntão, a expressão para $\\theta(t)$ é:\n\n$$\\theta(t) = \\omega t + \\frac{π}{2}$$\n\n**Passo 4:** Expressão para $T(t)$.\n\nSubstituindo $\\theta(t)$ na equação do teorema de Pitagoras:\n\n$$T(t)^2 = R^2 + D^2 - 2RD \\cos(\\omega t + \\frac{π}{2})$$\n\nUsando a identidade trigonométrica $\\cos(x + π/2) = -\\sin x$, temos:\n\n$$T(t)^2 = R^2 + D^2 + 2RD \\sin(\\omega t)$$\n\nPortanto, a expressão para $T(t)$ é:\n\n$$T(t) = \\sqrt{R^2 + D^2 + 2RD \\sin(\\omega t)}$$\n\n**Passo 5:** Valor mínimo de $T(t)$.\n\nPara encontrar o valor mínimo, analisamos a função $T(t)$. Como $\\sin(\\omega t)$ varia entre -1 e 1:\n\n- O mínimo ocorre quando $\\sin(\\omega t) = -1$:\n\n$$T_{\\text{mín}} = \\sqrt{R^2 + D^2 - 2RD} = \\sqrt{(D - R)^2} = |D - R|$$\n\nComo a distância Terra-Sol ($D$) é maior que a distância Terra-satélite ($R$), temos $T_{\\text{mín}} = D - R$.\n\n**Resposta final:**\n\n(a) $T(t) = \\sqrt{R^2 + D^2 + 2RD \\sin(\\omega t)}$\n\n(b) O valor mínimo de $T(t)$ é $D - R$.",
+      "ferramentas": [
+        "Teorema do Cosseno (trigonometria esférica)",
+        "Identidades trigonométricas para simplificar expressões"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Relacionar as distâncias e ângulos usando o teorema do cosseno",
+          "peso": 28
+        },
+        {
+          "id": "c2",
+          "etapa": "Determinar a expressão para $\\theta(t)$ com base na condição inicial ($t=0$)",
+          "peso": 17
+        },
+        {
+          "id": "c3",
+          "etapa": "Substituir $\\theta(t)$ e simplificar usando identidades trigonométricas",
+          "peso": 22
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular o valor mínimo de $T(t)$ analisando a variação do seno",
+          "peso": 33
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "LTREIN-2020-2020L4GA-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l4ga_q07_fig1.png)\n\nA figura abaixo representa um sistema de coordenadas celestes. O ponto A está na posição do Sol no dia 21 de dezembro (solstício de inverno). O ponto B está na posição do Sol no dia 21 de junho (solstício de verão).\n\nO movimento aparente do Sol ao longo do ano é descrito por um ciclo de 360°, com o Sol se deslocando a uma velocidade média de $v = \\frac{\\pi}{9} \\text{ rad/s}$.\n\nDetermine a diferença angular entre os pontos A e B no dia 21 de dezembro (solstício de inverno).",
+      "dicas": [
+        "Lembre-se que os solstícios são pontos opostos no círculo celestial, separados por 180°.",
+        "O movimento aparente do Sol é descrito por um ciclo de 360° ao longo do ano."
+      ],
+      "resolucao": "Para resolver este problema, precisamos entender o ciclo orbital do Sol em relação à Terra. O movimento aparente do Sol ao longo do ano é descrito por um ciclo de 360°, com o Sol se deslocando a uma velocidade média de $v = \\frac{\\pi}{9} \\text{ rad/s}$.\n\nPrimeiro, observamos que o Sol está no solstício de inverno (ponto A) em 21 de dezembro e no solstício de verão (ponto B) em 21 de junho. O intervalo entre esses dois dias é de aproximadamente 6 meses.\n\nO ciclo completo do Sol é de 360°, o que corresponde a um período orbital anual de 365,25 dias. No entanto, para este problema, vamos considerar diretamente o movimento angular do Sol em relação ao sistema de coordenadas celestes.\n\nA diferença angular entre os pontos A e B é igual à metade do ciclo completo (180°), pois os solstícios são opostos no círculo celestial. Portanto, a diferença angular é $\\theta = 180^\\circ$ ou $\\pi \\text{ rad}$.\n\nResposta: A diferença angular entre os pontos A e B no dia 20 de dezembro (solstício de inverno) é $\\boxed{\\pi \\text{ rad}}$.",
+      "ferramentas": [
+        "Conhecimento sobre solstícios e seu significado no círculo celestial",
+        "Conversão entre graus e radianos"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação do ciclo orbital",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo da diferença angular",
+          "peso": 50
+        },
+        {
+          "id": "c3",
+          "etapa": "Formatação da resposta",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    }
+  ]
+}

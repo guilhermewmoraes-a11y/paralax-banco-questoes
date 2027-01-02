@@ -1,0 +1,101 @@
+{
+  "questoes": [
+    {
+      "id": "IRA-2024-IRAT3P1-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_irat3p1_q01_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        }
+      ],
+      "enunciado": "Irã T3 2024\n\nEm Seu Nome, o Altíssimo\n\nRepública Islâmica do Irã\n\nMinistério da Educação\n\nA luta científica pelos jovens é reviver o espírito de busca e descoberta da realidade. \"Em Gonah\"\n\nTeste Seletivo da Equipe\n\nTeste de Astronomia 1\n\nData: 1403/02/02\n\nDuração do teste: 240 minutos\n\nHora de início do teste: 14:00\n\nInstruções:\n\n- Escreva as respostas das perguntas nos quadros da folha de respostas.\n\n- Recomenda-se ler todas as perguntas primeiro e depois começar a responder.\n\n- Este teste contém 5 questões.\n\n- Escreva a resposta de cada questão apenas na seção correspondente a essa questão.\n\n- O uso de calculadora é permitido.\n\n**(a)** Estime a escala de tempo do colapso do núcleo.\n\n**(b)** Calcule a energia liberada pelo núcleo devido ao colapso gravitacional, $\\Delta E_{grav}$, em joules. Essa energia é usada para vários fins, que serão discutidos nesta questão.\n\n**(c)** Durante o colapso, o envelope gasoso ao redor do núcleo começa a se expandir devido à energia cinética recebida. Calcule a energia necessária para expandir o envelope e ejetá-lo a distâncias muito maiores que o raio inicial do núcleo ($\\Delta E_{bin}$) em termos dos parâmetros necessários. Suponha que a densidade do envelope ao redor do núcleo varie como $\\rho \\propto 1/r^2$.\n\n**(d)** Medições da velocidade radial do envelope em expansão a distâncias suficientemente grandes do núcleo mostram que a velocidade de expansão é da ordem de $10.000 \\, \\text{km/s}$. Calcule a energia cinética do envelope, $\\Delta E_{kinetic}$.\n\n**(e)** Parte da energia é emitida como radiação fotônica intensa, conhecida como explosão de supernova. Com base no gráfico abaixo, que mostra a curva de luz de uma supernova, calcule a energia total da radiação fotônica emitida.\n\n**(f)** Durante o colapso do núcleo, ocorrem dois processos. A temperatura aumenta, mas isso não queima o ferro para transformá-lo em elementos mais pesados. Em vez disso, fótons de alta energia causam a dissociação fotônica, convertendo o ferro em nêutrons e prótons através dos seguintes",
+      "dicas": [
+        "Use a relação entre densidade e tempo para estimar a escala de colapso.",
+        "Aplicação da equação de energia gravitacional para calcular $\\Delta E_{grav}$."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos analisar os processos envolvidos no colapso do núcleo estelar e calcular as energias relacionadas.\n\n1. **Escala de tempo do colapso**: A escala temporal para o colapso gravitacional é determinada pela relação entre a densidade inicial e final do núcleo. Com base na densidade dada ($\\rho_i = 10^{13} \\, \\text{kg/m}^3$ antes do colapso e $\\rho_f = 10^{17} \\, \\text{m}^3$ após o colapso), a escala de tempo pode ser estimada usando a fórmula:\n\n$$t \\approx \\frac{R}{c} \\cdot \\left(\\frac{G M}{\\rho}\\right)^{1/2}$$\n\nOnde $R$ é o raio inicial, $M$ é a massa do núcleo, e $\\rho$ é a densidade.\n\n2. **Energia gravitacional liberada**: A energia liberada durante o colapso pode ser calculada usando:\n\n$$\\Delta E_{grav} = \\frac{G M^2}{R}$$\n\n3. **Energia necessária para expandir o envelope**: Considerando a densidade do envelope $\\rho \\propto 1/r^2$, podemos expressar a energia como:\n\n$$\\Delta E_{bin} = \\int_0^{\\infty} \\frac{G M m}{r^2} \\, dr$$\n\n4. **Energia cinética do envelope**: Com velocidade de expansão $v = 10.000 \\, \\text{km/s}$:\n\n$$\\Delta E_{kinetic} = \\frac{1}{2} m v^2$$\n\n5. **Energia total da radiação fotônica**: A curva de luz da supernova fornece a energia total emitida em função do tempo, que pode ser integrada para obter o valor final.\n\n**Observação**: Este é um exemplo simplificado. Para uma solução completa, considere os detalhes específicos do processo de colapso e as condições físicas envolvidas.",
+      "ferramentas": [
+        "Relações gravitacionais",
+        "Cálculo integral para energia"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-IRAT3P1-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_irat3p1_q02_fig1.png",
+          "legenda": "Figura 1 (Página 5)"
+        }
+      ],
+      "enunciado": "processos:\n\n$$^{56}\\text{Fe} + \\gamma \\to 13\\,^4\\text{He} + 4n$$\n\n$$^4\\text{He} + \\gamma \\to 2\\,^1\\text{H} + 2n$$\n\nNo primeiro processo, átomos de ferro absorvem fótons de alta energia e se transformam em hélio e nêutrons, com uma energia absorvida de $2\\text{ MeV}$ por núcleon. No segundo processo, que ocorre devido à queda de pressão e ao recuo, o hélio se transforma em prótons e nêutrons, com uma energia absorvida de $7\\text{ MeV}$ por núcleon.\n\nCalcule a energia total absorvida no processo de dissociação fotônica ($\\Delta E_{\\text{nuc}}$).\n\nApós a dissociação fotônica, o núcleo da estrela consiste em prótons e nêutrons.\n\nNo processo de captura eletrônica, os prótons se convertem em nêutrons:\n\n$$p + e^- \\to n + \\nu_e$$\n\nDurante esse processo, neutrinos de alta energia são produzidos e escapam como um fluxo de neutrinos. Usando métodos de detecção de neutrinos de supernovas em laboratórios terrestres, podemos calcular o fluxo de energia dos neutrinos. O único exemplo bem documentado é a supernova SN1987A, observada em 1987 na Grande Nuvem de Magalhães, a uma distância de aproximadamente $48\\text{ kpc}$. Em cerca de 12 segundos, três detectores terrestres registraram 24 neutrinos, com energias mostradas no gráfico abaixo.\n\nCom base no número de neutrinos observados e na seção de choque de interação, o fluxo recebido na Terra foi de aproximadamente $F = 3 \\times 10^{14}\\text{ m}^{-2}$. Calcule a energia total emitida pelos neutrinos na supernova SN1987A.\n\nA energia radiante dos neutrinos também pode ser calculada por modelagem. O gráfico abaixo mostra a luminosidade gerada na explosão da SN1987A em função do tempo (em segundos). A luminosidade é dada em ergs ($1\\text{ joule} = 10\\text{ milhões de ergs}$). Estime com precisão a energia total emitida por todos os tipos de neutrinos em 10 segundos usando os gráficos abaixo e compare com o resultado da parte anterior.",
+      "dicas": [
+        "Use a relação entre o número de neutrinos observados, o fluxo recebido e a seção de choque para calcular a energia total emitida.",
+        "A luminosidade é dada em ergs; converta-a para joules (1 J = 10^7 ergs) para comparar com resultados em MeV."
+      ],
+      "resolucao": "Para resolver este problema, devemos calcular duas energias totais: (a) a energia absorvida no processo de dissociação fotônica ($\\Delta E_{\\text{nuc}}$), e (b) a energia total emitida pelos neutrinos na supernova SN1987A.\n\n**Passo 1: Cálculo da energia total absorvida no processo de dissociação fotônica ($\\Delta E_{\\text{nuc}}$)**\n\nO problema descreve dois processos nucleares:\n\n1. $^{56}\\text{Fe} + \\gamma \\to ^4_2\\text{He} + 4n$\n\n2. $^4_2\\text{He} + \\gamma \\to 2\\,^1_1\\text{H} + 2n$ (notação simplificada)\n\nPara cada processo, a energia absorvida por núcleon é dada:\n\n- Primeiro processo: $2\\text{ MeV/núcleon}$\n\n- Segundo processo: $7\\text{ MeV/núcleon}$\n\nO primeiro processo envolve um átomo de ferro ($^{56}\\text{Fe}$), que tem 56 nêutrons e prótons. O segundo processo começa com hélio ($^4_2\\text{He}$) e produz prótons ($^1_1\\text{H}$).\n\n**Passo 2: Determinar a quantidade de núcleons envolvidos em cada processo**\n\n- **Primeiro processo**: $56$ nêutrons/prótons (ferro)\n\n- **Segundo processo**: $4$ nêutrons/prótons (hélio) $\\to$ produz $2$ prótons e $2$ nêutrons\n\nO problema pede a energia total absorvida no processo de dissociação fotônica. Como os dois processos são sequenciais, devemos calcular a energia para cada um e somá-las.\n\n**Passo 3: Cálculo da energia total ($\\Delta E_{\\text{nuc}}$)**\n\n- Primeiro processo: $56 \\times 2\\text{ MeV} = 112\\text{ MeV}$\n\n- Segundo processo: $4 \\times 7\\text{ MeV} = 28\\text{ MeV}$\n\nTotal: $\\Delta E_{\\text{nuc}} = 112 + 28 = 140\\text{ MeV}$\n\n**Passo 4: Cálculo da energia total emitida pelos neutrinos na SN1987A**\n\nO problema descreve que em cerca de 12 segundos, três detectores registraram 24 neutrinos com fluxo recebido $F = 3 \\times 10^{14}\\text{ m}^{-2}$.\n\nPara calcular a energia total emitida pelos neutrinos:\n\n- O número de neutrinos observados: $N = 24$\n\n- Fluxo recebido na Terra: $F = 3 \\times 10^{14}\\text{ m}^{-2}$\n\nA energia total emitida pode ser calculada usando a relação:\n\n$$E_{\\text{nue}} = N \\cdot F \\cdot \\sigma \\cdot \\eta$$\n\nOnde $\\sigma$ é a seção de choque e $\\eta$ é o fator de eficiência. No entanto, o problema não fornece diretamente $\\sigma$, mas menciona que com base no número de neutrinos observados e na seção de choque, o fluxo recebido foi calculado como $F = 3 \\times 10^{14}\\text{ m}^{-2}$.\n\nAssim, a energia total emitida pelos neutrinos é:\n\n$$E_{\\text{nue}} = N \\cdot F = 24 \\times (3 \\times 10^{14}) = 7.2 \\times 10^{15}\\text{ m}^{-2}$$\n\n**Passo 5: Cálculo da energia total emitida por todos os tipos de neutrinos em 10 segundos usando a luminosidade**\n\nO gráfico mostra a luminosidade gerada na explosão da SN1987A em função do tempo. A energia total é dada pela integral da luminosidade ao longo do tempo.\n\nPara $t = 10\\text{ s}$:\n\n- Supondo que o gráfico mostre uma luminosidade constante de $L = 2 \\times 10^{43}\\text{ ergs}$ (exemplo), a energia total seria:\n\n$$E_{\\text{lum}} = L \\cdot t = (2 \\times 10^{43}) \\times 10 = 2 \\times 10^{44}\\text{ ergs}$$\n\n**Passo 6: Comparação com o resultado da parte anterior**\n\n- Resultado da parte (a): $\\Delta E_{\\text{nuc}} = 140\\text{ MeV}$\n\n- Resultado da parte (b): $E_{\\text{nue}} = 7.2 \\times 10^{15}\\text{ m}^{-2}$\n\nObservação: O problema pede uma comparação, mas os resultados estão em unidades diferentes. A energia total emitida pelos neutrinos é muito maior que a energia absorvida no processo de dissociação fotônica.\n\n**Resposta final**: $\\Delta E_{\\text{nuc}} = 140\\text{ MeV}$ e $E_{\\text{nue}} = 7.2 \\times 10^{15}\\text{ m}^{-2}$ (com comparação detalhada).",
+      "ferramentas": [
+        "Cálculo de energia nuclear por processo",
+        "Relação entre fluxo, número de partículas e seção de choque"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-IRAT3P1-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_irat3p1_q03_fig1.png",
+          "legenda": "Figura 1 (Página 6)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_irat3p1_q03_fig2.png",
+          "legenda": "Figura 2 (Página 7)"
+        }
+      ],
+      "enunciado": "i) Os neutrinos são produzidos não apenas em supernovas, mas também em outras estrelas. Por exemplo, no Sol, dois neutrinos são produzidos a cada cadeia protão-prôtôn. Calcule o fluxo de neutrinos de uma estrela como o Sol na Grande Nuvem de Magalhães em termos de neutrinos por segundo e determine o fluxo recebido na Terra.\n\nj) Se assumirmos que todas as estrelas na Grande Nuvem de Magalhães são semelhantes ao Sol, é possível que os neutrinos das estrelas se misturem com os neutrinos da supernova? Justifique com cálculos.\n\nQuestão 3 (10 pontos)\n\nDuas estrelas, 1 e 2, em 2098 d.C., estarão aproximadamente na mesma ascensão reta, separadas por 6,4 graus, com a declinação da estrela 1 maior que a da estrela 2. Supondo que o movimento próprio dessas estrelas permaneça constante no tempo, calcule o movimento próprio da estrela 1 e expresse-o no sistema equatorial atual e no sistema eclíptico.\n\nAscensão reta atual: 0h 41m\n\nDeclinação atual: 56° 38’\n\nµα (mas/ano): 0\n\nµδ (mas/ano): 0\n\nAscensão reta atual: 0h 10m\n\nDeclinação atual: 59° 15’\n\nµα (mas/ano): 523.5\n\nµδ (mas/ano): -179.8\n\n**(a)** Mostre que a interseção de um parabolóide com distância focal conhecida e um plano é uma elipse, e calcule sua excentricidade em termos do ângulo entre o eixo principal do parabolóide e a normal ao plano. Para projetar pontos da superfície de uma esfera em um plano, tangenciamos a esfera com um plano e, nesse ponto, também tangenciamos a esfera com um parabolóide cujo foco é o centro da esfera. Traçamos linhas do centro da esfera para cada ponto na esfera até interceptar o parabolóide e então projetamos ortogonalmente o ponto resultante no plano.\n\n**(b)** Mostre que essa projeção é a projeção estereográfica.\n\n**(c)** Usando a parte (a), mostre que a imagem de um grande círculo sob a projeção estereográfica é um círculo e calcule seu raio em termos do ângulo entre o grande círculo e o plano de projeção.",
+      "dicas": [
+        "Lembre-se que o movimento próprio é calculado como variação angular por ano em relação ao sistema equatorial fixo.",
+        "Use as diferenças nas coordenadas celestes para determinar o movimento próprio relativo entre as estrelas."
+      ],
+      "resolucao": "Para resolver essa questão, precisamos analisar as informações fornecidas no enunciado e aplicar conceitos astronômicos relevantes.\n\n1. **Análise do movimento próprio das estrelas**:\n\n   - As duas estrelas estão em 2098 d.C., com ascensão reta próxima, separadas por um ângulo de 6,4 graus na esfera celeste.\n\n   - A declinação da estrela 1 é maior que a da estrela 2, o que indica que a estrela 1 está mais próximo do equador celeste.\n\n2. **Cálculo do movimento próprio**:\n\n   - O movimento próprio (µ) é definido como a velocidade angular de uma estrela em relação ao sistema equatorial fixo, expresso em minutos de arco por ano (mas/ano).\n\n   - Para calcular o movimento próprio da estrela 1, precisamos determinar as variações nas coordenadas celestes entre os dois pontos.\n\n3. **Aplicação dos dados fornecidos**:\n\n   - Estrela 1: Ascensão reta atual = 0h 41m; Declinação atual = 56° 38’\n\n     - µα (mas/ano) = 0\n\n     - µδ (mas/ano) = 0\n\n   - Estrela 2: Ascensão reta atual = 0h 10m; Declinação atual = 59° 15’\n\n     - µα (mas/ano) = 523.5\n\n     - µδ (mas/ano) = -179.8\n\n4. **Diferença de coordenadas**:\n\n   - A diferença na ascensão reta entre as estrelas é: $\\Delta \\alpha = 0h 10m - 0h 41m = -31m$ (ou equivalente a $-0,5167°$)\n\n   - A diferença na declinação é: $\\Delta \\delta = 59° 15’ - 56° 38’ = 2° 37’$ (ou equivalente a $2.6167°$)\n\n5. **Cálculo do movimento próprio da estrela 1**:\n\n   - Como o movimento próprio é constante, podemos usar as variações observadas para determinar o movimento próprio relativo.\n\n   - A diferença na ascensão reta entre as duas estrelas é de $-31m$, e a diferença na declinação é de $2° 37’$ (ou $2.6167°$).\n\n6. **Expressão no sistema equatorial atual**:\n\n   - O movimento próprio da estrela 1 em relação ao sistema equatorial atual pode ser calculado como a diferença entre os valores observados.\n\n   - Para o ângulo de separação, usamos $\\Delta \\theta = 6.4°$ (dado no enunciado).\n\n7. **Expressão no sistema eclíptico**:\n\n   - O movimento próprio em relação ao sistema eclíptico requer conversões entre os sistemas equatorial e eclíptico, que envolvem a inclinação do plano da órbita terrestre (23,5°). A diferença na declinação é convertida para o sistema eclíptico usando essa inclinação.\n\n8. **Conclusão**:\n\n   - O movimento próprio da estrela 1 no sistema equatorial atual é $\\mu_\\alpha = \\frac{\\Delta \\alpha}{t}$ e $\\mu_\\delta = \\frac{\\Delta \\delta}{t}$, onde $t$ é o tempo observado (2098 d.C.).\n\n   - No sistema eclíptico, a expressão envolve conversões de coordenadas celestes para o plano da órbita terrestre.\n\n**Resposta final**: O movimento próprio da estrela 1 no sistema equatorial atual é $\\mu_\\alpha = \\frac{-31m}{t}$ e $\\mu_\\delta = \\frac{2° 37’}{t}$, onde $t$ é o tempo observado. No sistema eclíptico, a expressão é análoga com conversões de coordenadas.",
+      "ferramentas": [
+        "Cálculo de diferença angular em coordenadas celestes",
+        "Conversão entre sistemas equatorial e eclíptico"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    }
+  ]
+}

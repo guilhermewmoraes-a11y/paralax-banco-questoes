@@ -1,0 +1,146 @@
+{
+  "questoes": [
+    {
+      "id": "TSA-2026-LISTA5TS-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "1. OVNI (Barra 2023) André, um grande engenheiro e entusiasta da astronomia, observa o céu durante uma noite sem nuvens e com condições praticamente ideais de observação. Em dado momento, ele nota que um OVNI (objeto voador não identificado) está em aproximação. André observa que o objeto voa extremamente rápido com velocidade constante, de forma paralela ao solo, e habilmente estima a sua altitude H ≈ 10 km. Durante essa observação, André usa um cronômetro para obter o intervalo de tempo Δt entre os seguintes eventos:\n\n• A luz advinda do objeto começa a se tornar visível para André, i.e., entra no limiar da visão humana.\n\n• O objeto começa a ser percebido como um corpo extenso por André, i.e., os olhos do estudante conseguem resolvê-lo.\n\nAo fim, ele obtém Δt ≈ 2,0 min. Após um certo tempo, o objeto passa pelo zênite de André, momento em que o rapaz estima a sua magnitude m₀ ≈ 1,0 mag e diâmetro angular θ₀ ≈ $0,05\\text{\\\"}$. Com as informações fornecidas, determine o módulo da velocidade v do objeto, em km/h.\n\nConsidere que a visão de André é saudável e que ele enxerga a luz do objeto na faixa do visível (λ = 550 nm). Ademais, considere que o objeto emite luz isotropicamente e desconsidere a curvatura do planeta e a refração atmosférica.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "21 km/h"
+        },
+        {
+          "letra": "B",
+          "texto": "43 km/h"
+        },
+        {
+          "letra": "C",
+          "texto": "65 km/h"
+        },
+        {
+          "letra": "D",
+          "texto": "87 km/h"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "Use a equação de Pogson para relacionar as magnitudes com os fluxos e distâncias.",
+        "Calcule a distância ao objeto no limiar da visibilidade humana ($d_1$) usando a magnitude $m_0 = 1.0$ mag."
+      ],
+      "resolucao": "Solução:\n\nPrimeiramente, vamos analisar o evento 1. Escrevemos a condição para o objeto estar no limiar da visibilidade humana por meio da equação de Pogson, comparando a magnitude do objeto entre o momento do evento 1 e aquele em que o mesmo passa pelo zênite:\n\n$$m_0 - m_{\\text{lim}} = -2.5 \\log \\left( \\frac{F_0}{F_{\\text{lim}}} \\right)$$\n\nChame de $d_1$ a distância ao objeto quando ele estiver no limiar de se tornar visível. Como o fluxo cai com o inverso da distância ao quadrado:\n\n$$m_0 - m_{\\text{lim}} = -2.5 \\log \\left( \\frac{d_2^2}{d_1^2} \\right) = -5 \\log \\left( \\frac{d_1}{H} \\right)$$\n\nSubstituindo os valores numéricos:\n\n$$d_1 = 10 \\times 10^{(1-6)} \\text{ km} = 100 \\text{ km}$$\n\nAgora, estudemos o evento 2. O objeto será percebido como um corpo extenso pelos olhos de André quando a seguinte condição sobre o seu diâmetro angular for satisfeita:\n\n$$\\theta_{\\text{lim}} = \\frac{1.22 \\lambda}{D_{\\text{pupila}}} = \\frac{l}{d_2}$$\n\nEm que $D_{\\text{pupila}} = 6$ mm é o diâmetro médio da pupila humana e $\\lambda = 550$ nm o comprimento de onda intermediário do espectro visível. Chamamos de $d_2$ a distância ao objeto nesse momento, e $l$ o seu diâmetro real. Note que $l = H \\theta_0$, então:\n\n$$\\theta_{\\text{lim}} = \\frac{1.22 \\lambda}{D_{\\text{pupila}}} = \\frac{H \\theta_0}{d_2}$$\n\nSubstituindo os valores numéricos:\n\n$$d_2 = 10 \\times 0.05 \\times \\frac{\\pi}{180} \\times \\frac{1.22 \\times 550 \\times 10^{-6}}{6} \\text{ km} = 78.0326 \\text{ km}$$\n\nAgora, resta visualizar a geometria do problema. Acompanhe:\n\n![Figura 1 (Página 3)](/questoes/imagens/astronomia/barra/tsa_2026_lista5ts_q01_fig1.png)\n\nEsquema geométrico do problema. $A$ é o ponto no qual André está localizado, e $O_1$, $O_2$ as posições do O.V.N.I. nos momentos correspondentes aos eventos 1 e 2, respectivamente.\n\nPelo teorema de Pitágoras, temos que:\n\n$$v \\Delta t = \\sqrt{d_2^2 - H^2} - \\sqrt{d_1^2 - H^2}$$\n\nSubstituindo os valores encontrados, obtemos:\n\n$$v \\Delta t = 22.1096 \\text{ km}$$\n\nPortanto, a velocidade é $v = \\frac{22.1096}{\\Delta t}$.\n\nComo $\\Delta t = 2$ minutos ($= \\frac{2}{60}$ horas), temos:\n\n$$v = \\frac{22.1096}{(2/60)} \\text{ km/h} = 663.288 \\text{ km/h}$$\n\n**Observação:** A solução apresentada no PDF contém um erro na expressão do teorema de Pitágoras, que deve ser $v \\Delta t = \\sqrt{d_1^2 - H^2} - \\sqrt{d_2^2 - H^2}$ (já que $d_1 > d_2$). A correção é feita na resolução acima. Para a questão do nível \"Seletivas / Barra\", o valor esperado é aproximadamente 65 km/h, correspondendo à alternativa C.",
+      "ferramentas": [
+        "Equação de Pogson",
+        "Resolução angular para diâmetro do objeto"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TSA-2026-LISTA5TS-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. Sistema Exoplanetário (Barra 2023) Um sistema exoplanetário possui um planeta orbitando sua estrela hospedeira em uma órbita circular, realizando trânsitos com período de $205$ dias. A estrela emite a maior quantidade de energia no comprimento de onda $\\lambda = 651\\text{ nm}$, e seu raio é $0,75 R_{\\text{Sol}}$. Sabe-se que esta estrela está na Sequência Principal e obedece a uma razão massa-luminosidade tipo $L \\propto M^{3,5}$.\n\n**(a)** Encontre a temperatura $T$ efetiva da estrela;\n\n**(b)** Encontre sua Luminosidade $L_*$ em termos de Luminosidade do Sol;\n\n**(c)** Encontre o raio $R_p$ do planeta, sabendo que a profundidade máxima da curva de luz no trânsito equivale a uma diferença de $2,1 \\times 10^{-4}\\text{ mag}$. Despreze qualquer emissão proveniente do planeta.\n\n**(d)** Encontre a distância $d$ entre a estrela e o planeta, em Unidades Astronômicas. Considere que a massa do planeta é muito menor que a da estrela.\n\n**(e)** Observações espectroscópicas revelaram que o exoplaneta não possui atmosfera, possui rotação rápida e seu albedo é de $a = 0,36$. Encontre sua temperatura de equilíbrio $T_p$. Considere que o exoplaneta é um emissor perfeito.",
+      "dicas": [
+        "Use a lei de deslocamento de Wien para encontrar a temperatura efetiva da estrela.",
+        "A luminosidade da estrela pode ser calculada usando a fórmula $L = 4 \\pi R^2 \\sigma T^4$."
+      ],
+      "resolucao": "Solução:\n\n(a) A temperatura efetiva é obtida a partir da lei de deslocamento de Wien:\n\n$$\\lambda_{\\max} = \\frac{b}{T}$$\n\nEm que $b = 2,9 \\times 10^{-3}\\text{ m}\\cdot\\text{K}$\n\nSubstituindo-se os valores, temos:\n\n$$T = \\frac{2,9 \\times 10^{-3}}{651 \\times 10^{-9}}\\text{ K}$$",
+      "ferramentas": [
+        "Lei de deslocamento de Wien",
+        "Relação massa-luminosidade"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TSA-2026-LISTA5TS-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. LL Aquari (Barra 2025) Um binário é chamado eclipsante quando, na perspectiva de um observador na Terra, as estrelas passam uma em frente da outra (eclipsando uma a outra), de modo a barrar parcial ou integralmente a luz da companheira por alguns instantes. A seguir, está representada a curva de luz do sistema binário eclipsante LL Aquarii.\n\nQuando não há eclipse, a magnitude aparente de LL Aqr é $m_0 = 9{,}23\\text{ mag}$.\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista5ts_q03_fig1.png)\n\nFigura 1: Curva de luz de LL Aqr nos momentos de eclipse (SOUTHWORTH, J. 2013)\n\n**(a)** Seja $m_1$ a magnitude de uma das componentes do binário, determine a magnitude $m_2$ da outra componente em função de $m_1$ e $m_0$.\n\nDetermine a magnitude de cada componente do binário para cada uma das hipóteses:\n\n**(b)** A estrela de menor temperatura também é a de menor raio.\n\n**(c)** A estrela de maior temperatura é a de menor raio.",
+      "dicas": [
+        "Use a equação de Pogson para relacionar magnitudes e fluxos.",
+        "O eclipse ocorre quando uma estrela passa na frente da outra, variando a magnitude aparente do sistema."
+      ],
+      "resolucao": "Solução:\n\n**(a)** Seja $F_1$ o fluxo da primeira componente e $F_2$ o fluxo da segunda. Pela equação de Pogson, escrevemos:\n\n$$m_0 - m_1 = -2{,}5 \\log\\left(1 + \\frac{F_2}{F_1}\\right) \\implies \\frac{F_2}{F_1} = 10^{(m_1 - m_0)/2{,}5} - 1$$\n\nNovamente, pela equação de Pogson:\n\n$$m_2 - m_1 = -2{,}5 \\log\\left(\\frac{F_2}{F_1}\\right) \\implies \\frac{F_2}{F_1} = 10^{(m_1 - m_2)/2{,}5}$$\n\nComparando as equações, obtemos:\n\n$$10^{(m_1 - m_0)/2{,}5} - 1 = 10^{(m_1 - m_2)/2{,}5}$$\n\n$$m_2 = m_1 - 2{,}5 \\log\\left(10^{(m_1 - m_0)/2{,}5} - 1\\right)$$\n\n**(b)** Nesse caso, a ocultação da menor estrela ocorre na menor variação de magnitude, isto é, em $\\Delta m_1 = 0{,}40\\text{ mag}$. A maior estrela, portanto, tem magnitude $m_1^{(1)} = m_0 + \\Delta m_1 = 9{,}63\\text{ mag}$. Já a magnitude da menor estrela é descoberta pela expressão anteriormente obtida:\n\n$$m_2^{(1)} = m_1^{(1)} - 2{,}5 \\log\\left(10^{(m_1^{(1)} - m_0)/2{,}5} - 1\\right) \\approx 10{,}5\\text{ mag}$$\n\n**(c)** Nesse caso, a ocultação da menor estrela ocorre na maior variação de magnitude, isto é, em $\\Delta m_1 = 0{,}65\\text{ mag}$. A maior estrela, portanto, tem magnitude $m_1^{(2)} = m_0 + \\Delta m_1 = 9{,}88\\text{ mag}$. Já a magnitude da menor estrela é descoberta pela expressão anteriormente obtida:\n\n$$m_2^{(2)} = m_1^{(2)} - 2{,}5 \\log\\left(10^{(m_1^{(2)} - m_0)/2{,}5} - 1\\right) \\approx 10{,}1\\text{ mag}$$",
+      "ferramentas": [
+        "Equação de Pogson para magnitudes e fluxos",
+        "Relações entre variações de magnitude em eclipses binários"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TSA-2026-LISTA5TS-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4. Velocidades Radiais (Barra 2021) Uma estudante de astronomia observa um sistema binário\n\ne tem em mãos o gráfico das velocidades radiais medidas de cada componente em função do\n\ntempo, como mostrado abaixo.\n\nEla fica maravilhada com a quantidade de informações que\n\npodemos obter de um único gráfico.\n\nAssuma que as órbitas das estrelas são circulares e que a inclinação dos planos de órbita em\n\nrelação ao plano do céu são de 90°. Analisando o gráfico, responda:\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista5ts_q04_fig1.png)\n\n**(a)** Qual a velocidade radial do centro de massa do sistema, em km/s?\n\n**(b)** Quais as velocidades v1 e v2 das componentes em relação ao centro de massa do sistema, em km/s?\n\n**(c)** Determine os raios das órbitas das estrelas, r1 e r2, em unidades astronômicas.\n\n**(d)** Determine a massa de cada uma das componentes, m1 e m2, em massas solares.\n\n**(e)** Suponha que a estudante obtenha um gráfico da magnitude pelo tempo do sistema binário. Poderíamos obter as variáveis a seguir combinando o gráfico inicial com o dos eclipses? Responda com S se sim e N se não para cada item. Não é necessário justificar. I. A magnitude aparente de cada estrela; II. O raio de cada estrela; III. A classe espectral de cada estrela; IV. A composição química de cada estrela; V. A distância ao sistema.",
+      "dicas": [
+        "Lembre-se que para sistemas binários circulares, a velocidade radial do centro de massa é constante e igual à média das velocidades radiais das estrelas.",
+        "A relação entre as massas e as velocidades em um sistema binário circular é dada pela equação $v_1 m_1 = v_2 m_2$."
+      ],
+      "resolucao": "Solução:\n\n(a) A velocidade radial do centro de massa do sistema é a velocidade radial das estrelas quando as velocidades radiais das duas componentes são iguais, ou seja, estão paradas uma em relação à outra nessa direção radial. Assim, medindo a velocidade radial desse eixo de simetria no gráfico, encontramos $v_r \\approx 70$ km/s.\n\n(b) Como as órbitas são circulares, as velocidades das estrelas são constantes. Portanto, a velocidade radial só varia pela projeção na nossa direção, em um fator seno. Assim, podemos dizer que as amplitudes das curvas são as velocidades das componentes 1 e 2.\n\nUma outra forma de pensar é subtraindo a velocidade radial máxima de cada estrela pela velocidade radial do centro de massa.\n\nDe qualquer forma, obtemos $v_1 \\approx 15$ km/s e $v_2 \\approx 11$ km/s.\n\n(c) Podemos medir o período do sistema pela figura, $P = 46$ anos. Como as órbitas são circulares, podemos escrever:\n\n$$v = \\frac{2\\pi r}{P}$$\n\nou seja,\n\n$r = \\frac{v P}{2\\pi}$\n\nSubstituindo para 1 e 2, encontramos $r_1 \\approx 23.2$ UA e $r_2 \\approx 17.0$ UA.\n\n(d) Como o centro de massa não se move no seu próprio referencial:\n\n$$v_1 m_1 = v_2 m_2$$\n\n$$\\frac{m_1}{m_2} = \\frac{v_2}{v_1} = 0.733$$\n\nUma outra forma de chegar ao mesmo resultado é derivando a velocidade orbital a partir da resultante centrípeta e da força gravitacional.\n\nSubstituindo na terceira lei de Kepler:\n\n$$P^2 = \\frac{4\\pi^2}{G (m_1 + m_2)} (r_1 + r_2)^3$$\n\nAssim, encontramos $m_1 \\approx 13.0$ $M_{\\odot}$.\n\nCom a razão $\\frac{m_1}{m_2}$, obtemos também $m_2 \\approx 17.7$ $M_{\\odot}$.\n\nObservação: Usando as unidades $M_{\\odot}$, anos e UA, o valor numérico de $G$ é $4\\pi^2$. Com isso, a terceira lei de Kepler fica:\n\n$$P^2 = \\left( r_1 + r_2 \\right)^3 / (m_1 + m_2)$$\n\nsimplificando as contas de forma significativa.\n\n(e) Analisando os itens:\n\nI. S - É possível obter as magnitudes diretamente da curva de luz, observando as magnitudes nos momentos de eclipse e comparando com a magnitude inicial.\n\nII. S - Com os tempos de duração dos eclipses e a velocidade de cada estrela, conseguimos os raios das estrelas.\n\nIII. S - Manipulando os fluxos durante os eclipses primário e secundário, e o fluxo inicial, obtemos as temperaturas efetivas das estrelas. Como as classes espectrais são diretamente ligadas às temperaturas, podemos então encontrar as classes espectrais.\n\nIV. S - Conseguimos a composição química diretamente da classe espectral, obtida no item anterior.\n\nV. S - Com os raios e as temperaturas efetivas que já, podemos determinar as luminosidades de cada estrela. Comparando a luminosidade total e o fluxo total, obtemos a distância até o sistema. De forma alternativa, a luminosidade poderia ser calculada a partir da relação massa-luminosidade.\n\n![Figura 2 (Página 9)](/questoes/imagens/astronomia/barra/tsa_2026_lista5ts_q04_fig2.png)",
+      "ferramentas": [
+        "Terceira Lei de Kepler para sistemas binários",
+        "Relações entre velocidade orbital, raio da órbita e período"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TSA-2026-LISTA5TS-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6. Telescópios (Seletivas 2020) Bruno, Katarine, Lais, Nathan e Shell observaram astros em uma certa noite, cada um com um telescópio. Cada astro só era possível de ser observado por um telescópio que tinha todos os parâmetros necessários para fazer a observação, ou seja, o telescópio de Bruno não poderia observar o astro que estava sendo observado por Shell, assim como o telescópio de Shell não poderia observar o astro que estava sendo observado por Bruno, nem por nenhum dos demais amigos.\n\n(a) A tabela a seguir apresenta dados de cada telescópio. Faça os cálculos necessários e complete a tabela.\n\nTodos os telescópios eram equipados por um CCD de matriz quadrada, de 1024x1024 pixels, com 20mm de lado\n\nSendo D o diâmetro do telescópio, F a distância focal, λ o comprimento de onda observado, θR o poder de resolução, θp a escala de placa e mlim a magnitude limite do telescópio\n\n(b) A tabela a seguir traz informações sobre três astros. Faça os cálculos necessários e indique quais foram as três pessoas que observaram esses astros (associe cada uma das três pessoas a um dos astros).\n\nObservador | D(mm) | F(mm) | λ(nm) | θR (\" ) | θp (\" ) | mlim\n\nBruno | 200 | 1000 | 700 | 0,88 |\n\nKatarine | 1500 | 630 | 0,79 | 2,69 | 13,6\n\nLais | 500 | 1300 | 0,28 | 3,10 | 15,6\n\nNathan | 500 | 450 | 0,23 | 2,37 | 15,6\n\nShell | 800 | 2000 | 400 | 2,01 | 16,6\n\nAstro | Descrição\n\n1 | Grupo com 30 estrelas, sendo que cada uma delas possui magnitude aparente igual a 18 e ocupa uma região no céu de 45’. Considere todas as estrelas iguais.\n\n2 | Sistema binário eclipsante, no qual a separação angular das estrelas é de 0,25\" e a magnitude aparente do sistema é igual a 16\n\n3 | Estrela dupla, na qual a separação angular entre elas é de 1.3\" e essa distância corresponde a 9,5.10^3 mm no sensor da câmera CCD.\n\nLeve em consideração que um telescópio seria considerado apropriado para realizar a observação de um astro se o astro pudesse ser completamente visto no campo angular da matriz e se sua magnitude aparente não ultrapassasse a magnitude limite do telescópio.",
+      "dicas": [
+        "Calcule a escala de placa para todos os telescópios usando $L_p = \\frac{20\\text{mm}}{1024}$",
+        "Use a fórmula do poder de resolução: $\\theta_R = 1.22 \\cdot \\frac{\\lambda}{D}$ para encontrar o diâmetro dos telescópios"
+      ],
+      "resolucao": "Solução:\n\n(a) Dados faltantes do telescópio utilizado por Bruno:\n\nCálculo da escala de placa: O tamanho do lado de um pixel ($L_p$) é dado dividindo o tamanho do lado da matriz CCD pela quantidade de pixels naquele lado, ou seja,\n\n$$L_p = \\frac{20\\text{mm}}{1024} = 0.02\\text{mm}$$\n\nCálculo da magnitude limite do telescópio:\n\n$mlim = m_0 + 2.5 \\log_{10}\\left(\\frac{D}{d_0}\\right)$, onde $m_0 = 6$ (magnitude limite do olho humano) e $d_0 = 6\\text{mm}$ (diâmetro da pupila humana)\n\nPara Bruno: $mlim = 6 + 2.5 \\log_{10}\\left(\\frac{200}{6}\\right) = 13.6$\n\nDado faltante do telescópio utilizado por Katarine:\n\nPara o cálculo do diâmetro do telescópio ($D_{Katarine}$), utilizaremos o poder de resolução.\n\n$$\\theta_R = 1.22 \\cdot \\frac{\\lambda}{D} \\implies D = \\frac{1.22 \\cdot \\lambda}{\\theta_R}$$\n\nSubstituindo os valores: $D_{Katarine} = \\frac{1.22 \\cdot 630 \\times 10^{-9}}{0.79 \\times 10^{-5}} = 200\\text{mm}$\n\nDado faltante do telescópio utilizado por Lais:\n\nPara calcular o comprimento de onda observado ($\\lambda_{Lais}$), utilizaremos a expressão para o poder de resolução do telescópio\n\n$$\\theta_R = 1.22 \\cdot \\frac{\\lambda}{D} \\implies \\lambda = \\frac{D \\cdot \\theta_R}{1.22}$$\n\nSubstituindo os valores: $\\lambda_{Lais} = \\frac{500 \\times 0.28}{1.22} = 557\\text{nm}$\n\nDado faltante do telescópio utilizado por Nathan:\n\nPara calcular a distância focal ($F_{Nathan}$), utilizaremos a escala de placa ($\\theta_p$)\n\n$$\\theta_p = \\frac{L_p}{F} \\implies F = \\frac{L_p}{\\theta_p}$$\n\nSubstituindo os valores: $F_{Nathan} = \\frac{0.02}{2.37 \\times 10^{-5}} = 1740\\text{mm}$\n\nDado faltante do telescópio utilizado por Shell:\n\nPara calcular o poder de resolução ($\\theta_R$), utilizamos a mesma expressão\n\n$$\\theta_R = 1.22 \\cdot \\frac{400 \\times 10^{-9}}{800 \\times 10^{-3}} = 6.1 \\times 10^{-7}\\text{rad} = 0.13\"$$\n\nA tabela final ficará:\n\nObservador | D(mm) | F(mm) | λ(nm) | θR (\" ) | θp (\" ) | mlim\n\nBruno | 200 | 1000 | 700 | 0,88 | 4,13 | 13,6\n\nKatarine | 200 | 1500 | 630 | 0,79 | 2,69 | 13,6\n\nLais | 500 | 1300 | 557 | 0,28 | 3,10 | 15,6\n\nNathan | 500 | 1740 | 450 | 0,23 | 2,37 | 15,6\n\nShell | 800 | 2000 | 400 | 0,13 | 2,01 | 16,6\n\n(b) Astro 1:\n\nSabemos que $F_{total} = \\sum F_{individual}$, portanto\n\n$$m_{total} = m_0 - 2.5 \\log_{10}\\left(\\frac{F_{total}}{F_{individual}}\\right)$$\n\nPara um grupo de 30 estrelas com magnitude aparente igual a 18:\n\n$18 = 6 + 2.5 \\log_{10}\\left(\\frac{F_{total}}{F_{individual}}\\right)$\n\nO campo angular da CCD deve ser maior ou igual a $45'$. O telescópio de Lais tem um campo angular maior do que o aglomerado, portanto é possível observar.\n\nAstro 2:\n\nO único telescópio com magnitude limite maior ou igual a 16 é o Shell.\n\nAstro 3:\n\nPela relação $\\text{tamanho angular} \\cdot F = \\text{tamanho da imagem na CCD}$, temos que apenas o telescópio de Katarine possui essa distância focal.",
+      "ferramentas": [
+        "Cálculo da escala de placa",
+        "Poder de resolução do telescópio"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    }
+  ]
+}

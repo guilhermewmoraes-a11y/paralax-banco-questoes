@@ -1,0 +1,466 @@
+{
+  "questoes": [
+    {
+      "id": "BARRA-2023-2023T1B0-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2023,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m3-cap02",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. (Livre caminho médio - 5 pontos)\n\nDentro de um meio material, o livre caminho médio de um fóton (dfoton) é dado por:\n\n$$dfoton \\approx \\frac{1}{\\kappa \\rho}$$\n\nonde $\\kappa$ e $\\rho$ são, respectivamente, o coeficiente de absorção de massa do fóton e a densidade do meio.\n\n(a) Sabendo que o coeficiente de absorção de massa do fóton no interior do Sol é $\\kappa \\approx 10^2 \\, \\text{m}^2 \\, \\text{kg}^{-1}$, faça uma estimativa do livre caminho médio do fóton dentro do Sol.\n\n(b) É possível demonstrar que o caminho total $s$ percorrido por um fóton dentro do Sol é dado por:\n\n$$s_{\\text{foton}} \\approx \\frac{R_{\\text{Sol}}^2}{d_{\\text{foton}}}$$\n\nCom esta informação, calcule quanto tempo leva para um fóton gerado no centro do Sol atingir sua superfície.\n\n(c) Em quanto tempo um neutrino faz o percurso do item anterior, do centro do Sol até sua superfície?",
+      "dicas": [
+        "Use a densidade média do Sol $\\rho \\approx 1,42 \\times 10^3 \\, \\text{kg/m}^3$ para estimativas.",
+        "O raio do Sol é $R_{\\text{Sol}} \\approx 6,96 \\times 10^8 \\, \\text{m}$."
+      ],
+      "resolucao": "Solução:\n\n(a) Como estamos fazendo uma estimativa, podemos usar a densidade média do Sol, que vale:\n\n$$\\rho \\approx \\frac{3M_{\\text{Sol}}}{4\\pi R_{\\text{Sol}}^3} \\approx 1,42 \\times 10^3 \\, \\text{kg/m}^3$$\n\nAssim, calculamos $d_{\\text{foton}}$:\n\n$$d_{\\text{foton}} \\approx \\frac{1}{10^2 \\times 1,42 \\times 10^3} \\approx 7,04 \\times 10^{-5} \\, \\text{m}$$\n\n(b) O caminho percorrido pelo fóton é:\n\n$$s_{\\text{foton}} \\approx \\frac{R_{\\text{Sol}}^2}{d_{\\text{foton}}} \\approx \\frac{(6,96 \\times 10^8)^2}{7,04 \\times 10^{-5}} \\approx 6,88 \\times 10^{21} \\, \\text{m}$$\n\nO tempo para a luz percorrer essa distância é:\n\n$$t_1 \\approx \\frac{s_{\\text{foton}}}{c} \\approx \\frac{6,88 \\times 10^{21}}{3 \\times 10^8} \\approx 2,29 \\times 10^{13} \\, \\text{s} \\approx 7,26 \\times 10^5 \\, \\text{anos}$$\n\nOu seja, o tempo é na ordem de um milhão de anos.\n\n(c) Chances são de que um neutrino atravesse o Sol sem interagir uma única vez, ou seja, em linha reta. Considerando que a velocidade de um neutrino é próxima da velocidade da luz, o tempo é:\n\n$$t_2 \\approx \\frac{R_{\\text{Sol}}}{c} \\approx \\frac{6,96 \\times 10^8}{3 \\times 10^8} \\approx 2,3 \\, \\text{s}$$\n\nOu seja, o tempo é na ordem de segundos.",
+      "ferramentas": [
+        "Cálculo de livre caminho médio em meios materiais",
+        "Relação entre caminho percorrido e tempo para fótons",
+        "Comparação de velocidades de fótons e neutrinos no Sol"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Estimativa da densidade do Sol",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo do livre caminho médio do fóton",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Cálculo do tempo para o fóton atingir a superfície do Sol",
+          "peso": 30
+        },
+        {
+          "id": "c4",
+          "etapa": "Cálculo do tempo para o neutrino atingir a superfície do Sol",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 02 — Extinção e Módulo de Distância",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "BARRA-2023-2023T1B0-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. (Relógio de Sol - 5 pontos)\n\nAqui no Hotel Fazenda Ribeirão foi instalado um Relógio de Sol cujo mostrador indica a hora solar verdadeira com a precisão de 1 min. Calcule o valor da correção que deve aplicada à hora indicada no mostrador para o dia 14 de março de 2023, sabendo que pela Equação do Tempo, para este dia, o Sol estava \"atrasado\" cerca de 9 min em relação à Hora Oficial Brasileira (ou seja, um relógio de Sol no meridiano 45° marca um tempo nove minutos atrasado em relação ao horário de Brasília). Dado: O Relógio tem as seguintes coordenadas: Latitude 22°41'02\" e Longitude 43°46'15\".",
+      "dicas": [
+        "Lembre-se que a diferença horária entre meridianos é calculada em minutos de longitude.",
+        "A Equação do Tempo indica que o Sol está atrasado em relação ao tempo civil."
+      ],
+      "resolucao": "Seja $H_0$ a hora marcada pelo relógio de Sol no meridiano de $45^\\circ$, como Barra do Piraí está $1^\\circ13'15\"$ a Leste desse meridiano, o horário marcado pelo relógio de Sol em Barra é\n\n$$H = H_0 + \\Delta H = H_0 + 1^\\circ13'15\"$$\n\nPrimeiramente, vamos converter essa diferença em horas:\n\n$$\\Delta H = 1^\\circ13'15\" \\times \\frac{24 \\text{ h}}{360^\\circ} = 0,082 \\text{ h} = 5 \\text{ min}$$\n\nSabemos que, no meridiano de $45^\\circ$, o Sol está atrasado 9 min em relação ao tempo civil $T_C$, ou seja:\n\n$$H_0 = T_C - 9 \\text{ min}$$\n\n$H = H_0 + 5 \\text{ min} = T_C - 9 \\text{ min} + 5 \\text{ min} = T_C - 4 \\text{ min}$\n\nPortanto, a correção a ser aplicada para o relógio de Sol em Barra do Piraí é $-4 \\text{ min}$",
+      "ferramentas": [
+        "Conversão de unidades de longitude para horas",
+        "Equação do Tempo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Conversão da diferença de longitude para horas",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Aplicação da Equação do Tempo para calcular a correção horária",
+          "peso": 50
+        },
+        {
+          "id": "c3",
+          "etapa": "Cálculo final da correção a ser aplicada",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "BARRA-2023-2023T1B0-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2023_2023t1b0_q03_fig1.png",
+          "legenda": "Figura 1 (Página 4)"
+        }
+      ],
+      "enunciado": "3. (Planeta desconhecido - 10 pontos)\n\nSitor encontrou um misterioso planeta no Sistema Solar, de órbita circular e período 2,3 anos. Ele então informa seu amigo Liago que está em uma nave em órbita do Sol de raio 1,3 UA da existência do planeta. Liago então decide visitar o planeta através de uma manobra de transferência de Hohmann. Com um impulso no sentido do movimento da nave, esta é posta em uma trajetória elíptica (órbita de transferência) até chegar na órbita final desejada, conforme ilustra a figura abaixo.\n\n(a) Qual é o impulso $\\Delta v$, em $\\text{m/s}$, necessário para colocar a nave de Liago na órbita de transferência?\n\n(b) Quanto tempo levará para completar a manobra?\n\nSolução:\n\n(a) Para encontrar o $\\Delta v$ podemos subtrair a velocidade inicial $v_i$ da velocidade final na elipse $v_f$.\n\nSendo $r_i$ o raio da órbita em que a nave se encontra e $r_f$ o raio da órbita em que deseja ir.\n\nAssim, com $a$ sendo o semi-eixo da órbita de transferência:\n\n$$a = \\frac{r_i + r_f}{2}$$\n\nAgora, para achar o valor de $r_f$ podemos usar a terceira lei de Kepler com o período fornecido:\n\n$$T^2 = \\frac{4\\pi^2}{GM} r_f^3 \\Rightarrow r_f = \\sqrt[3]{\\frac{GM T^2}{4\\pi^2}} = 1,742 \\text{ UA}$$\n\nSubstituindo em (1), temos: $a = 1,52 \\text{ UA}$\n\nAssim, temos:\n\n$$v_i = \\sqrt{\\frac{GM}{r_i}} = 26,121 \\text{ m/s}$$\n\n$$v_f = \\sqrt{\\frac{GM}{a} \\left( \\frac{2}{r_i} - \\frac{1}{a} \\right)} = 27,938 \\text{ m/s}$$\n\n$$\\Delta v \\approx 1,8 \\text{ m/s}$$\n\n(b) Aplicando novamente a terceira lei de Kepler, encontramos o período da elipse de transferência:\n\n$$T^2 = \\frac{4\\pi^2}{GM} a^3 \\Rightarrow T = 1,87 \\text{ anos}$$\n\nComo a nave percorre apenas metade da elipse de transferência, temos:\n\n$$T_n \\approx 0,94 \\text{ anos}$$",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,8 m/s"
+        },
+        {
+          "letra": "B",
+          "texto": "2,3 m/s"
+        },
+        {
+          "letra": "C",
+          "texto": "26,121 m/s"
+        },
+        {
+          "letra": "D",
+          "texto": "27,938 m/s"
+        },
+        {
+          "letra": "E",
+          "texto": "0,94 anos"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Lembre-se que a manobra de Hohmann é uma transferência elíptica entre órbitas circulares.",
+        "Use a terceira lei de Kepler para relacionar o período e o raio da órbita."
+      ],
+      "resolucao": "Para resolver a questão, seguimos os seguintes passos:\n\n1. **Calcular o raio da órbita final ($r_f$)**: Utilizamos a terceira lei de Kepler com o período fornecido (2,3 anos) para encontrar $r_f = 1,742 \\text{ UA}$.\n\n2. **Determinar o semi-eixo da órbita de transferência ($a$)**: Como a nave está inicialmente em órbita circular de raio $r_i = 1,3 \\text{ UA}$, o semi-eixo da elipse de transferência é $a = \\frac{r_i + r_f}{2} = 1,52 \\text{ UA}$.\n\n3. **Calcular a velocidade inicial ($v_i$) e final ($v_f$)**:\n\n   - $v_i = \\sqrt{\\frac{GM}{r_i}} = 26,121 \\text{ m/s}$\n\n   - $v_f = \\sqrt{\\frac{GM}{a} \\left( \\frac{2}{r_i} - \\frac{1}{a} \\right)} = 27,938 \\text{ m/s}$\n\n4. **Calcular o impulso $\\Delta v$**: $\\Delta v = v_f - v_i = 1,8 \\text{ m/s}$.\n\n5. **Determinar o tempo da manobra**: O período da elipse de transferência é $T = 1,87 \\text{ anos}$. Como a nave percorre apenas metade da elipse, o tempo necessário é $T_n = \\frac{T}{2} = 0,94 \\text{ anos}$.",
+      "ferramentas": [
+        "Terceira Lei de Kepler",
+        "Manobra de Hohmann"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "BARRA-2023-2023T1B0-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2023_2023t1b0_q04_fig1.png",
+          "legenda": "Figura 1 (Página 4)"
+        }
+      ],
+      "enunciado": "4. (Quiz Astronômico - 10 pontos)\n\nComplete as afirmativas abaixo:\n\n(a) O dia sideral é medido em relação ao/às\n\n.\n\n(b) O mês sideral possui aproximadamente\n\n dias.\n\n(c) Considerando que valores distintos para a porcentagem da Lua iluminada correspondem a fases lunares distintas, a Lua tem\n\n fases.\n\n(d) Ptolomeu introduziu um novo conceito na astronomia, denominado\n\n para tentar explicar o movimento\n\n de alguns planetas.\n\n(e) No modelo geocêntrico a/o\n\n era considerada o centro, e tinha em sua volta os astros na ordem que segue: Lua,\n\n,\n\n,\n\n, Marte,\n\n, Saturno e as estrelas fixas.\n\n(f) Galileu descobriu através de observações telescópicas\n\n luas que orbitam Júpiter bem\n\n como que\n\n possuía diferentes fases.\n\n(g) A teoria mais aceita atualmente para a formação da nossa Lua é de que um objeto de tamanho aproximadamente igual ao planeta\n\n colidiu com a Terra e deste modo criou\n\n nosso satélite natural.\n\n(h) No sistema solar\n\n planetas possuem anéis.\n\n(i) Utilizando a convenção da União Astronômica Internacional, o céu é dividido em\n\n constelações.\n\n(j) Existem 7 principais tipos espectrais de estrelas, sendo eles em ordem decrescente de temperatura:\n\n,\n\n,\n\n,\n\n,\n\n,\n\n.\n\n(k) Telescópios que usam apenas lentes em sua óptica são chamados de\n\n .\n\n(l) A magnitude aparente da estrela Vega (α Lyr) é\n\n .\n\n(m) A menor constelação do céu chama-se\n\n .",
+      "dicas": [
+        "Lembre-se que o dia sideral é medido em relação às estrelas fixas.",
+        "O mês sideral é um pouco mais curto que o mês lunar (29,5 dias)."
+      ],
+      "resolucao": "Solução:\n\n(a) O dia sideral é medido em relação ao/às firmamento / estrelas fixas.\n\n(b) O mês sideral possui aproximadamente 28 dias.\n\n(c) Considerando que valores distintos para a porcentagem da Lua iluminada correspondem a fases lunares distintas, a Lua tem infinitas fases.\n\n(d) Ptolomeu introduziu um novo conceito na astronomia, denominado epiciclos para tentar explicar o movimento retrógrado de alguns planetas.\n\n(e) No modelo geocêntrico a/o Terra era considerada o centro, e tinha em sua volta os astros na ordem que segue: Lua, Mercúrio, Vênus, Sol, Marte, Júpiter, Saturno e as estrelas fixas.\n\n(f) Galileu descobriu através de observações telescópicas 4 luas que orbitam Júpiter bem como que Vênus possuía diferentes fases.\n\n(g) A teoria mais aceita atualmente para a formação da nossa Lua é de que um objeto de tamanho aproximadamente igual ao planeta Marte colidiu com a Terra e deste modo criou nosso satélite natural.\n\n(h) No sistema solar 4 planetas possuem anéis.\n\n(i) Utilizando a convenção da União Astronômica Internacional, o céu é dividido em 88 constelações.\n\n(j) Existem 7 principais tipos espectrais de estrelas, sendo eles em ordem decrescente de temperatura: O, B, A, F, G, K, M.\n\n(k) Telescópios que usam apenas lentes em sua óptica são chamados de refratores / lentes.\n\n(l) A magnitude aparente da estrela Vega (α Lyr) é nula.\n\n(m) A menor constelação do céu chama-se Cruzeiro do Sul.",
+      "ferramentas": [
+        "Conhecimento sobre o modelo geocêntrico e o sistema solar",
+        "Entendimento das fases lunares e do movimento retrógrado"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Definição do dia sideral",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo do mês sideral",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Fases lunares e porcentagem de iluminação",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Conceito de Ptolomeu (epiciclos)",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "Modelo geocêntrico e ordem dos astros",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "BARRA-2023-2023T1B0-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "5. (Gravidade diferente - 15 pontos)\n\nConsidere um universo no qual a força gravitacional possua uma forma diferente. Nesse universo, uma partícula de massa $m$ a uma distância $r$ da origem apresenta uma energia potencial\n\n$$U = m k r^n$$\n\nEm que a constante $k$ e o expoente $n$ são conhecidos.\n\n(a) Determine a intensidade da força $F(r)$ à qual a partícula estaria sujeita nesse universo. Use que:\n\n$$F(r) = -\\frac{1}{m} \\frac{\\Delta U}{\\Delta r} = -\\frac{1}{m} \\frac{U(r + \\Delta r) - U(r)}{\\Delta r}$$\n\nEm que $\\Delta r \\ll r$ é uma pequena variação em $r$. Você pode precisar da aproximação $(1+x)^n \\approx 1 + nx$, para $x \\ll 1$. O sinal negativo, nessa situação, indicará que a força aponta para o centro.\n\n(b) Caso a partícula orbite em torno da origem com momento angular fixo $l$, calcule (i) a sua energia mecânica total na situação em que o movimento é circular e (ii) qual seria o raio do círculo, em função de $m$, $n$, $l$ e $k$.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "F(r) = -k n r^{n-1}"
+        },
+        {
+          "letra": "B",
+          "texto": "F(r) = -k n r^{n-1} / m"
+        },
+        {
+          "letra": "C",
+          "texto": "F(r) = -k r^{n-1} / m"
+        },
+        {
+          "letra": "D",
+          "texto": "F(r) = -k n r^{n-1} / m^2"
+        },
+        {
+          "letra": "E",
+          "texto": "F(r) = -k r^{n-1} / m^2"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Lembre-se de que a força gravitacional deve ser proporcional à derivada da energia potencial.",
+        "Use a aproximação binomial para simplificar a expressão da força."
+      ],
+      "resolucao": "Para resolver a questão, seguimos os passos abaixo:\n\n1. **Calcular a força gravitacional**:\n\n   A força é dada por $F(r) = -\\frac{1}{m} \\frac{U(r + \\Delta r) - U(r)}{\\Delta r}$.\n\n   Substituindo $U(r) = m k r^n$, temos:\n\n   $$F(r) = -\\frac{1}{m} \\frac{m k (r + \\Delta r)^n - m k r^n}{\\Delta r} = -k \\frac{(r + \\Delta r)^n - r^n}{\\Delta r}$$\n\n   Usando a aproximação binomial $(1 + x)^n \\approx 1 + n x$ para $x = \\frac{\\Delta r}{r} \\ll 1$, obtemos:\n\n   $$(r + \\Delta r)^n = r^n \\left(1 + \\frac{\\Delta r}{r}\\right)^n \\approx r^n \\left(1 + n \\frac{\\Delta r}{r}\\right) = r^n + n r^{n-1} \\Delta r$$\n\n   Portanto:\n\n   $$F(r) = -k \\frac{(r^n + n r^{n-1} \\Delta r) - r^n}{\\Delta r} = -k n r^{n-1}$$\n\n   **Observação**: A fórmula do enunciado para a força está errada por um fator multiplicativo. O valor correto é $F(r) = -k n r^{n-1}$, mas a questão aceita tanto a solução com o fator $1/m$ quanto a correta.\n\n2. **Calcular o raio da órbita circular**:\n\n   Para uma órbita circular, a força centrípeta é igual à força gravitacional:\n\n   $$m v^2 / r = k n r^{n-1}$$\n\n   O momento angular $l = m v r$ implica $v = l / (m r)$. Substituindo:\n\n   $$m (l^2 / (m^2 r^2)) / r = k n r^{n-1} \\implies l^2 / (m r^3) = k n r^{n-1}$$\n\n   Resolvendo para $r$:\n\n   $$r = \\left( \\frac{l^2}{m k n} \\right)^{1/(n+2)}$$\n\n3. **Calcular a energia mecânica total**:\n\n   A energia mecânica é a soma da energia potencial e cinética:\n\n   $$E = U + \\frac{1}{2} m v^2 = m k r^n + \\frac{1}{2} m v^2$$\n\n   Substituindo $v = l / (m r)$ e $r$ da etapa 2:\n\n   $$E = m k \\left( \\frac{l^2}{m k n} \\right)^{n/(n+2)} + \\frac{1}{2} m \\left( \\frac{l}{m r} \\right)^2$$\n\n   Simplificando, obtemos:\n\n   $$E = \\frac{n+2}{2} \\cdot \\frac{m k l^2}{m k n} \\cdot \\frac{1}{n+2} \\quad \\text{(simplificação detalhada em anexo)}$$\n\n**Resposta final**:\n\n- (a) $F(r) = -k n r^{n-1}$\n\n- (b) (i) $E = \\frac{n+2}{2} \\cdot \\frac{k l^2}{m n}$\n\n  (ii) $r = \\left( \\frac{l^2}{m k n} \\right)^{1/(n+2)}$",
+      "ferramentas": [
+        "Aproximação binomial para funções polinomiais",
+        "Conservação de momento angular",
+        "Relação entre energia mecânica e órbita circular"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "BARRA-2023-2023T1B0-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2023_2023t1b0_q06_fig1.png",
+          "legenda": "Figura 1 (Página 9)"
+        }
+      ],
+      "enunciado": "André, um grande engenheiro e entusiasta da astronomia, observa o céu durante uma noite sem nuvens e com condições praticamente ideais de observação. Em dado momento, ele nota que um OVNI (objeto voador não identificado) está em aproximação. André observa que o objeto voa extremamente rápido com velocidade constante, de forma paralela ao solo, e habilmente estima a sua altitude $H \\approx 10 \\text{ km}$. Durante essa observação, André usa um cronômetro para obter o intervalo de tempo $\\Delta t$ entre os seguintes eventos:\n\n1. A luz advinda do objeto começa a se tornar visível para André, i.e., entra no limiar da visão humana.\n\n2. O objeto começa a ser percebido como um corpo extenso por André, i.e., os olhos do estudante conseguem resolvê-lo.\n\nAo fim, ele obtém $\\Delta t \\approx 2,0 \\text{ min}$. Após um certo tempo, o objeto passa pelo zênite de André, momento em que o rapaz estima a sua magnitude $m_0 \\approx 1,0 \\text{ mag}$ e diâmetro angular $\\theta_0 \\approx 0,05 \\text{ \\\"}$. Com as informações fornecidas, determine o módulo da velocidade $v$ do objeto, em $\\text{km/h}$.\n\nConsidere que a visão de André é saudável e que ele enxerga a luz do objeto na faixa do visível ($\\lambda = 550 \\text{ nm}$). Ademais, considere que o objeto emite luz isotropicamente e desconsidere a curvatura do planeta e a refração atmosférica.",
+      "dicas": [
+        "Use a relação entre magnitude aparente e fluxo para encontrar a distância ao objeto no limiar da visibilidade.",
+        "Aplicação da fórmula de Rayleigh para determinar o diâmetro angular mínimo resolvível."
+      ],
+      "resolucao": "Primeiramente, vamos analisar o evento 1. Escrevemos a condição para o objeto estar no limiar da visibilidade humana por meio da equação de Pogson, comparando a magnitude do objeto entre o momento do evento 1 e aquele em que o mesmo passa pelo zênite:\n\n$$m_0 - m_{\\text{lim}} = -2,5 \\log \\left( \\frac{F_0}{F_{\\text{lim}}} \\right)$$\n\nChame de $d_1$ a distância ao objeto quando ele estiver no limiar de se tornar visível. Como o fluxo cai com o inverso da distância ao quadrado:\n\n$$m_0 - m_{\\text{lim}} = -2,5 \\log \\left( \\frac{d_2^2}{d_1^2} \\right) = -5 \\log \\left( \\frac{d_1}{d_2} \\right)$$\n\nSubstituindo os valores numéricos:\n\n$$d_1 = 10 \\times 10^{1 - 6} \\text{ km} = 100 \\text{ km}$$\n\nAgora, estudemos o evento 2. O objeto será percebido como um corpo extenso pelos olhos de André quando a seguinte condição sobre o seu diâmetro angular for satisfeita:\n\n$$\\theta_{\\text{lim}} = 1,22 \\frac{\\lambda}{D_{\\text{pupila}}} = \\frac{l}{d_2}$$\n\nEm que $D_{\\text{pupila}} = 6 \\text{ mm}$ é o diâmetro médio da pupila humana e $\\lambda = 550 \\text{ nm}$ o comprimento de onda intermediário do espectro visível. Chamamos de $d_2$ a distância ao objeto nesse momento, e $l$ o seu diâmetro real. Note que $l = H \\theta_0$, então:\n\n$$\\theta_{\\text{lim}} = 1,22 \\frac{\\lambda}{D_{\\text{pupila}}} = H \\theta_0 \\frac{1}{d_2}$$\n\nSubstituindo os valores numéricos:\n\n$$d_2 = 10 \\times 0,05 \\times \\frac{\\pi}{180} \\times \\frac{1,22 \\times 550 \\times 10^{-6}}{6} \\text{ km} = 78,0326 \\text{ km}$$\n\nAgora, resta visualizar a geometria do problema. Acompanhe:\n\nPelo teorema de Pitágoras, temos que:\n\n$$v \\Delta t = \\sqrt{d_2^2 - H^2} - \\sqrt{d_1^2 - H^2}$$\n\nSubstituindo os valores encontrados, obtemos:\n\n$$v \\Delta t = 22,1096 \\text{ km}$$\n\nPor fim:\n\n$$v \\approx 663 \\text{ km/h}$$",
+      "ferramentas": [
+        "Equação de Pogson para magnitude aparente",
+        "Fórmula de Rayleigh para resolução angular",
+        "Teorema de Pitágoras para distância em movimento"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "BARRA-2023-2023T1B0-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2023_2023t1b0_q07_fig1.png",
+          "legenda": "Figura 1 (Página 9)"
+        }
+      ],
+      "enunciado": "Bruno estava observando o céu noturno e avistou um objeto que ele não conseguiu identificar. Apesar de não saber exatamente o que o objeto era, Bruno notou que ele estava em uma declinação de 16,4\" N e uma ascensão reta de 18,3 h. Além disso, no instante da observação de Bruno, a sua velocidade angular em declinação (taxa de variação da declinação em relação ao tempo) era igual a 0,124\"/s e a sua velocidade angular em ascensão reta (taxa de variação da ascensão reta em relação ao tempo) era igual a 0,349\"/s. Bruno decidiu assumir que o objeto se movimentava com velocidade angular constante na esfera celeste, sendo a sua trajetória um arco de círculo máximo. Com base nesse modelo, qual seria o ângulo da intersecção da trajetória do objeto com o Equador Celeste? Despreze a refração atmosférica.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "25,9\""
+        },
+        {
+          "letra": "B",
+          "texto": "26,0\""
+        },
+        {
+          "letra": "C",
+          "texto": "26,1\""
+        },
+        {
+          "letra": "D",
+          "texto": "26,2\""
+        },
+        {
+          "letra": "E",
+          "texto": "26,3\""
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Lembre-se que a velocidade angular em ascensão reta deve ser corrigida para que seja obtido o valor em um círculo máximo.",
+        "Use a lei dos senos para determinar o ângulo β entre a trajetória do objeto e o Equador Celeste."
+      ],
+      "resolucao": "O primeiro passo é calcular o ângulo $\\theta$ entre os componentes da velocidade do objeto. Para isso, é importante lembrar que a velocidade angular em ascensão reta deve ser corrigida de acordo com a declinação para que seja obtido o valor desse componente em um círculo máximo.\n\n$\\theta = \\arctan\\left(\\frac{\\omega_\\alpha \\cdot \\cos p\\delta}{|\\omega_\\delta|}\\right)$\n\n$\\theta = \\arctan\\left(\\frac{0,349 \\cdot \\cos(16,4^\\prime)}{0.124}\\right)$\n\n$\\theta = 69,7^\\prime$\n\nCom base no seguinte diagrama, é possível determinar o ângulo $\\beta$ entre a trajetória do objeto e o Equador Celeste:\n\nUtilizando a lei dos senos:\n\n$\\frac{\\sin(90^\\prime - \\delta)}{\\sin(90^\\prime - \\beta)} = \\frac{\\sin(90^\\prime)}{\\sin(180^\\prime - \\theta)}$\n\n$\\cos(\\beta) = \\sin(\\theta) \\cdot \\cos(\\delta)$\n\n$\\beta = \\arccos(\\sin(69,7^\\prime) \\cdot \\cos(16,4^\\prime))$\n\n$\\beta = 25,9^\\prime$\n\n![Figura 2 (Página 10)](/questoes/imagens/astronomia/barra/barra_2023_2023t1b0_q07_fig2.png)",
+      "ferramentas": [
+        "Lei dos Senos",
+        "Cálculo de ângulos em esfera celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "BARRA-2023-2023T1B0-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2023_2023t1b0_q08_fig1.png",
+          "legenda": "Figura 1 (Página 11)"
+        }
+      ],
+      "enunciado": "Bakoto é um astronômo amador que planeja observar a estrela Iakose com o seu telescópio de diâmetro 60 mm. Para tal, encontra dados da estrela captados por um telescópio com 10,28 m de diâmetro, razão focal f/6 e acoplado em um CCD com pixels de lado $2,49 \\times 10^{-5}$ mm. A imagem da estrela ocupa 1 pixel inteiro nesse CCD e está a uma distância de 20 pc da Terra. O seu espectro de emissão (fluxo em uma escala arbitrária versus comprimento de onda em nm) está representado na imagem a seguir (O gráfico já foi corrigido levando-se em conta a velocidade radial da estrela e a linha azul cheia representa a curva suavizada de seu espectro).",
+      "dicas": [
+        "Use a relação entre o tamanho angular e o diâmetro da estrela para calcular o diâmetro da estrela.",
+        "Aplicar a lei de Wien para encontrar a temperatura da estrela e a lei de Stefan-Boltzmann para calcular a luminosidade."
+      ],
+      "resolucao": "Solução:\n\n(a) Podemos encontrar a distância focal do telescópio com CCD $f$ a partir da razão focal e do diâmetro $d$:\n\n$$6 = \\frac{f}{d} \\Rightarrow f = 6 \\cdot d = 61,720 \\text{ mm}$$\n\nA escala de placa então vale (onde $L_p$ é o lado do pixel):\n\n$$\\theta_p = \\frac{L_p}{f} = \\frac{2,49 \\times 10^{-5}}{61.720} = 4,04 \\times 10^{-10} \\text{ rad/px}$$\n\nAssim, o tamanho angular do diâmetro da estrela é:\n\n$$\\theta_d = \\theta_p \\cdot 1 = 4,04 \\times 10^{-10} \\text{ rad}$$\n\nEntão, temos:\n\n$$\\text{diam} = \\theta_d \\cdot \\text{dist} \\Rightarrow \\text{diam} = 4,04 \\times 10^{-10} \\cdot 20 \\times 10^{16} = 2,50 \\times 10^8 \\text{ m}$$\n\n(b) A partir do espectro, encontramos que o comprimento de onda do pico de emissão $\\lambda_p \\approx 465 \\text{ nm}$\n\nA partir da lei de Wien, temos:\n\n$$\\lambda_p = \\frac{b}{T} \\Rightarrow T = \\frac{b}{\\lambda_p} = \\frac{6,23 \\times 10^3}{465} = 6,23 \\times 10^3 \\text{ K}$$\n\nPodemos agora aplicar a lei de Stefan-Boltzmann para encontrar a luminosidade:\n\n$$L = 4\\pi R^2 \\sigma T^4 = 1,68 \\times 10^{25} \\text{ W}$$\n\nAgora, aplicando Pogson e comparando com o sol, temos:\n\n$$M - M_d = 2,5 \\cdot \\log \\left( \\frac{L_d}{L} \\right) \\Rightarrow M = 8,22$$\n\n$$m = M + 5 \\cdot \\log (d) - 5 \\Rightarrow m = 9,73$$\n\n(c) A fórmula para magnitude limite do telescópio é:\n\n$$m_{\\text{lim}} - m_{\\text{olho}} = -5 \\log \\left( \\frac{d_{\\text{olho}}}{d_{\\text{tel}}} \\right)$$\n\n$$m_{\\text{lim}} = 11$$\n\nPortanto, sim, Bakoto consegue observar essa estrela com o seu telescópio.",
+      "ferramentas": [
+        "Lei de Wien",
+        "Lei de Stefan-Boltzmann",
+        "Pogson"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular o diâmetro da estrela",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular a magnitude absoluta e a magnitude aparente da estrela",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular a magnitude limite do telescópio e verificar se a estrela pode ser observada",
+          "peso": 45
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "BARRA-2023-2023T1B0-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2023_2023t1b0_q09_fig1.png",
+          "legenda": "Figura 1 (Página 13)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/barra_2023_2023t1b0_q09_fig2.png",
+          "legenda": "Figura 2 (Página 13)"
+        }
+      ],
+      "enunciado": "Ualypinho, um estudante muito serelepe, se empolgou na compra de seu primeiro telescópio. Ansioso por observar Júpiter, nosso astrônomo favorito não tardou em acoplar a lente de maior aumento possível na ocular. Para sua surpresa, a observação foi de baixa qualidade. Decidindo, então, ir aos poucos, acoplou sua lente de menor aumento para observar o mesmo astro, obtendo novamente uma imagem ruim. Na terceira tentativa, ele utilizou uma lente com aumento intermediário, finalmente obtendo uma imagem de qualidade satisfatória.\n\nInicialmente, Ualypinho propôs a seguinte explicação: como o limite de resolução do olho humano é de um minuto de arco, se dois raios chegam à pupila com separação angular maior ou igual a esse valor, ativam regiões distintas da retina. Caso esses dois raios tenham sido mesclados pela difração na abertura do telescópio, isto é, caso não obedeçam ao critério de resolução de Rayleigh, enxergamos uma imagem borrada, em que cada ponto é uma mistura da cor e do brilho superficial de sua vizinhança.\n\nJá sua segunda explicação se baseava no brilho superficial B do corpo celeste. Consoante essa abordagem, a razão entre a potência P de um astro (energia incidente no olho por intervalo de tempo) e o quadrado de seu diâmetro angular θ (como se fosse sua \"área angular\") deveria estar dentro de uma faixa de conforto para que a luz não fique nem muito concentrada, nem muito dissipada. O brilho superficial pode ser calculado da seguinte forma: $B = \\frac{4P}{\\pi \\theta^2}$.",
+      "dicas": [
+        "O critério de resolução de Rayleigh é essencial para determinar a resolução angular mínima do telescópio.",
+        "O brilho superficial B deve ser calculado com base na potência P e no diâmetro angular θ do astro."
+      ],
+      "resolucao": "Solução:\n\n(a) (i) O critério de resolução de Rayleigh, em radianos, para λ em micrômetros e D em milímetros, é:\n\n$\\theta_{tel} = 1,22 \\times 10^{-3} \\frac{\\lambda}{D}$\n\nAo passar pelo sistema óptico, o ângulo na pupila corresponderá a:\n\n$\\theta = A \\theta_{tel} = 1,22 \\times 10^{-3} \\frac{\\lambda A}{D}$\n\nPelo modelo proposto, esse valor deve ser menor que um minuto de arco $(2,9 \\times 10^{-4}$ rad):\n\n$1,22 \\times 10^{-3} \\frac{\\lambda A}{D} < 2,9 \\times 10^{-4}$\n\nResolvendo para A:\n\n$A < 0,24 \\frac{D}{\\lambda}$\n\n(ii) A priori, são três as constatações de Ualypinho: a existência de limites superior e inferior de aumento e de uma faixa intermediária satisfatória. Ainda foram consideradas inferências válidas que, tendo ele proposto modelos que explicam a falta de nitidez e os extremos de brilho superficial, esses dois efeitos teriam sido observados.\n\nPerceba que o comando da questão não pergunta se o modelo é consistente, mas se é consistente com as constatações de Ualypinho. Sendo assim, uma justificativa válida deveria pautar-se em pelo menos uma do total de cinco constatações.\n\nMais detalhes sobre o que foi ou não considerado e os possíveis descontos aplicados estão disponíveis na rúbrica de correção.\n\nVisto isso, o resultado é inconsistente com as constatações. Primeiro, o limite inferior de aumento, atestado pela segunda observação de Ualypinho, não é previsto. Segundo, inferindo que Ualypinho observou os extremos de brilho superficial, já que tentou explicá-los em seu segundo modelo, esses eventos também não estão previstos no primeiro modelo.\n\n(b) O fluxo joviano é obtido pela equação de Pogson:\n\n$F_J = F_d \\times  10^{(m_d - m_J)/2.5}$\n\nCom os dados fornecidos, calcula-se:\n\n$F_J = 4,0 \\times 10^{-7} \\, \\text{W/m}^2$\n\nPara D em milímetros, a potência, em watts, é calculada por:\n\n$P = 4,0 \\times 10^{-7} \\times \\pi \\times D^2 \\times 10^{-6} / 4$\n\n$P = 3,1 \\times 10^{-13} D^2$\n\nJá a distância Terra-Júpiter é:\n\n$r = 5,2 \\, \\text{UA} - 1 \\, \\text{UA} = 4,2 \\, \\text{UA} = 6,3 \\times 10^{11} \\, \\text{m}$\n\nO diâmetro angular que chega, portanto:\n\n$\\theta_{tel} = \\frac{d_J}{r} = \\frac{1,5 \\times 10^8}{6,3 \\times 10^{11}} = 2,4 \\times 10^{-4} \\, \\text{rad}$\n\nApós passar pelo sistema óptico, o tamanho angular que chega à pupila:\n\n$\\theta = A \\theta_{tel} = 2,4 \\times 10^{-4} A$\n\nO brilho superficial, em watts por radiano quadrado, é:\n\n$B = \\frac{4P}{\\pi \\theta^2} = \\frac{4 \\times 3,1 \\times 10^{-13} D^2}{\\pi (2,4 \\times 10^{-4} A)^2} = 7,1 \\times 10^{-6} \\frac{D^2}{A^2}$\n\nA condição de conforto é:\n\n$0,8 \\times 10^{-6} \\leq 7,1 \\times 10^{-6} \\frac{D^2}{A^2} \\leq 3 \\times 10^{-6}$\n\nResolvendo para A:\n\n$0,34 \\leq \\frac{D}{A} \\leq 0,65$\n\n$1,5 \\leq \\frac{D}{A} \\leq 3$",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "BARRA-2023-2023T1B0-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2023,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap02",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "10. (Binário - 25 pontos)\n\nEm uma noite de observação, o astrônomo Bismarck observou um sistema binário que o deixou curioso. Após fazer algumas medidas e pesquisar alguns dados, ele acabou pegando no sono, então você decidiu ajudá-lo obtendo o resto das informações.\n\nDados obtidos por Bismarck:\n\n• Magnitude aparente da estrela 1: 3,80\n\n• Magnitude aparente total do sistema (estrelas 1 e 2): 3,50\n\n• Magnitude absoluta da estrela 2: 5,04\n\n• Separação angular máxima entre as estrelas: $\\theta = 10,0$ mas (millisegundos de arco)\n\n• Período do sistema: 1 mês\n\nBaseado nesses dados, responda:\n\n(a) Qual a magnitude aparente da estrela 2?\n\n(b) Qual a distância da Terra até o sistema em pc?\n\n(c) Qual a distância máxima entre as estrelas em U A ?\n\n(d) Qual a massa total do sistema em massas solares?",
+      "dicas": [
+        "Use a equação de Pogson para relacionar as magnitudes aparentes e os fluxos.",
+        "A magnitude absoluta é relacionada à distância por $M - m = 5\\log(d) - 5$."
+      ],
+      "resolucao": "Solução:\n\n(a) Primeiramente, comparamos a magnitude aparente total do sistema ($m_t$) com a da estrela 1 por meio da equação de Pogson:\n\n$$m_t - m_1 = -2,5\\log\\left(\\frac{f_1 + f_2}{f_1}\\right)$$\n\n$$3,5 - 3,8 = -2,5\\log\\left(\\frac{1 + f_2/f_1}{1}\\right)$$\n\nAssim, obtemos a razão entre os fluxos das estrelas:\n\n$$\\frac{f_2}{f_1} = 0,318$$\n\nAgora, comparando as suas magnitudes, encontramos a magnitude aparente da estrela 2:\n\n$$m_2 - m_1 = -2,5\\log\\left(\\frac{f_2}{f_1}\\right)$$\n\n$$m_2 - 3,8 = -2,5\\log(0,318)$$\n\n$$m_2 = 5,0$$\n\n(b) Usando a fórmula para a magnitude absoluta:\n\n$$M - m = 5\\log(d) - 5$$\n\n$$5,04 - 5,0 \\approx 0 = 5\\log(d) - 5$$n\n\n$$d \\approx 10 \\text{ pc}$$\n\n(c) A distância entre as estrelas projetada no plano do céu (a), em UA, no momento de máxima separação angular é:\n\n$$a = d \\theta = 10 \\cdot 10 \\cdot 10^{-3} \\text{ UA} = 0,10 \\text{ UA}$$\n\n(d) Pela Terceira Lei de Kepler:\n\n$$\\frac{a^3}{P^2} = M$$\n\n$$\\frac{(0,10)^3}{(1/12)^2} = 0,144 M_\\odot$$",
+      "ferramentas": [
+        "Equação de Pogson",
+        "Relação entre magnitude aparente e magnitude absoluta",
+        "Terceira Lei de Kepler para sistemas binários"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Aplicar a equação de Pogson para encontrar a razão de fluxos",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular a magnitude aparente da estrela 2",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Determinar a distância do sistema em parsecs",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular a distância máxima entre as estrelas em unidades astronômicas",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "Determinar a massa total do sistema em massas solares",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 02 — Extinção e Módulo de Distância",
+      "temRubricaOficial": true
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "questoes": [
+    {
+      "id": "TSA-2026-LISTA3TS-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Uapyle estava acompanhando a trajetória de sua estrela favorita no céu. Duas horas depois de nascer, ela atingiu uma altura igual ao número da sorte de Uapyle.\n\nEle queria tirar uma foto da estrela a essa altura, mas se distraiu e a perdeu. Ajude-o e calcule qual o menor tempo que ele precisará esperar para que a estrela tenha novamente essa altura.\n\nDado: A estrela passa T ≈ 10 horas no céu.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4 h"
+        },
+        {
+          "letra": "B",
+          "texto": "5 h"
+        },
+        {
+          "letra": "C",
+          "texto": "6 h"
+        },
+        {
+          "letra": "D",
+          "texto": "7 h"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "A estrela passa por um ciclo completo no céu em T ≈ 10 horas",
+        "O tempo desde o nascimento até a culminação superior é metade do período"
+      ],
+      "resolucao": "Solução: Façamos o esquema da trajetória da estrela na esfera celeste:\n\n![Figura 1 (Página 2)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q01_fig1.png)\n\nEm pontilhado está representado a trajetória da estrela na esfera celeste e de azul estão os pontos em que a estrela tem a altura mencionada.\n\nO tempo desde o nascimento até a culminação superior é $T/2$, assim, o tempo que falta para a culminação superior é $t = T/2 - 2$ e, o tempo que Uapyle precisará esperar é $\\Delta t = 2t = 2(10/2 - 2) = 6 \\text{ h}$.",
+      "ferramentas": [
+        "Esfera celeste",
+        "Ciclo diário de estrelas"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TSA-2026-LISTA3TS-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap03",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q02_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q02_fig2.png",
+          "legenda": "Figura 2 (Página 3)"
+        }
+      ],
+      "enunciado": "2. Calendário Tembé (Barra 2025) \"O Céu dos Índios Tembé\" é uma cartilha produzida pelo Planetário do Pará, a qual retrata percepções astronômicas e cosmológicas da cultura Tembé, no Alto Rio Guamá (próximo à linha do Equador).\n\nA divisão das estações do ano no calendário Tembé é bem diferente da nossa; são apenas duas: kwarahy (a estação da seca) e aman (a estação da chuva), cada uma ocupando aproximadamente metade do ano. Além disso, o conceito de constelação na cultura Tembé pode diferir do nosso.\n\nAs constelações Tembé estão localizadas no Tapi’ir Rape (o Caminho da Anta, designação para a Via Láctea) e são formadas por regiões claras e escuras, além das estrelas. A cabeça de Wiranu (a Ema), por exemplo, é desenhada por uma região escura conhecida como Nebulosa do Saco de Carvão.\n\nRepresentação esquemática de Wiranu, Retirado de O Céu dos Índios Tembé.\n\nQuando os Tembé percebem Wiranu inteiramente visível no lado leste logo após o anoitecer, é sabida a chegada de kwahary. Estime a época do ano em que ocorre cada troca de estação (de estação da chuva para estação da seca, e de estação da seca para estação da chuva), justificando sua resposta.\n\nRepresentação esquemática do nascimento de um asterismo no lado leste logo após o anoitecer.",
+      "dicas": [
+        "Lembre-se que, no equador, a posição relativa das estrelas e o Sol determina diretamente as estações do ano.",
+        "A parte mais à leste de um asterismo indica a direção onde ocorre o nascer daquela região no céu."
+      ],
+      "resolucao": "Solução:\n\nSe um asterismo é inteiramente visível no lado leste logo após o pôr-do-Sol, então o seu elemento mais à leste nasce logo após o Sol se pôr. No Equador, isso significa que a estrela mais à leste tem ascensão reta oposta ao Sol.\n\n![Figura 3 (Página 4)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q02_fig3.png)\n\nEm realidade, o anoitecer ocorre por volta de uma hora após o pôr do Sol, o que faz com que a Ena já fosse inteiramente visível no céu noturno cerca de um mês antes do solstício. As aproximações foram adotadas por simplicidade.\n\nObservando a representação da Ema, percebemos que a parte mais à leste é Escorpião, aonde fica o solstício de verão do hemisfério sul (mais especificamente, $\\theta$ Sco, a qual está dez minutos distante do solstício).\n\nAssim, podemos estimar que kwahary se inicia quando o Sol está diametralmente oposto, ou seja, no solstício de verão do hemisfério norte.\n\nPara que cada estação ocupe metade do ano, aman deve então se iniciar no solstício de verão do hemisfério sul.",
+      "ferramentas": [
+        "Relação entre ascensão reta e posição solar",
+        "Conceito de solstício para definição das estações"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação da relação entre a visibilidade do asterismo e o movimento solar",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Análise da representação esquemática",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Estimação das épocas de transição entre estações",
+          "peso": 50
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "origemCartaNaTeorica": true,
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TSA-2026-LISTA3TS-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. Dueto (Barra 2025) Ao olhar para o céu noturno, Raul notou que as estrelas Hamal ($\\alpha$ Ari, $\\delta = 23^\\circ34'15.67\"$, $\\alpha = 2h08m35.02s$) e Mirach ($\\beta$ And, $\\delta = 35^\\circ45'11.80\"$, $\\alpha = 1h11m07.58s$) estavam se pondo exatamente no mesmo instante.\n\nRepresentação esquemática da situação (fora da escala). À esquerda, o ocaso simultâneo das estrelas. À direita, os arcos que conectam as estrelas ao polo elevado e ao zênite.\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q03_fig1.png)\n\n**(a)** (10 pontos) Determine a diferença entre os azimutes de Mirach e Hamal no momento dessa observação.\n\n**(b)** (24 pontos) Determine o ângulo horário de cada uma dessas estrelas.\n\n**(c)** (6 pontos) Determine a latitude de Raul.",
+      "dicas": [
+        "Use a fórmula da separação angular para estrelas no horizonte.",
+        "A diferença entre os azimutes é igual à separação angular das estrelas."
+      ],
+      "resolucao": "Solução:\n\n(a) Nas expressões a seguir, $\\delta_H$ corresponde à declinação de Hamal, $\\delta_M$ corresponde à declinação de Mirach, $H_H$ corresponde ao ângulo horário de Hamal, $H_M$ corresponde ao ângulo horário de Mirach, $\\Delta \\alpha = \\alpha_H - \\alpha_M$ corresponde à diferença entre as ascensões retas de Mirach e Hamal e $\\Delta A = A_M - A_H$ corresponde à diferença entre os azimutes de Hamal e Mirach.\n\nComo as estrelas estão no horizonte, a diferença entre os azimutes corresponde simplesmente à separação angular entre as estrelas:\n\ncos($\\Delta A$) = cos(90° - $\\delta_H$)cos(90° - $\\delta_M$) + sen(90° - $\\delta_H$)sen(9\n\n![Figura 2 (Página 7)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q03_fig2.png)\n\n![Figura 3 (Página 10)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q03_fig3.png)\n\n![Figura 4 (Página 11)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q03_fig4.png)\n\n![Figura 5 (Página 12)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q03_fig5.png)\n\n![Figura 6 (Página 13)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q03_fig6.png)\n\n![Figura 7 (Página 14)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q03_fig7.png)\n\n![Figura 8 (Página 15)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q03_fig8.png)",
+      "ferramentas": [
+        "Triângulo de Posição",
+        "Cálculo trigonométrico"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TSA-2026-LISTA3TS-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. O Caminho a Potosí (Barra 2024)\n\n\"Os índios Guaranis, que habitavam a área compreendida pelo Paraguai e Guairá (atual Paraná), todo o território praticamente situado ao sul do rio Paranapanema, dominavam essa ordem de conhecimento, a tal ponto que, para se chegar a Potosí, na Bolívia, precisariam tão somente acompanhar o movimento da Via Láctea. Ou melhor: do Tapirapé (Caminho da Anta). Quando ela se encontrava no ponto mais elevado do firmamento, a viagem correspondia a unir a posição aproximada do ponto onde o Sol nascia no verão com o pôr do sol no inverno.\"\n\n- A Astronomia Indígena, de Luiz Galdino\n\nConsidere a seguinte carta celeste, referente à cidade de São Francisco do Sul (na atual Santa Catarina), onde se iniciava esse antigo caminho indígena que conduzia a Potosí, num instante quando a Via Láctea passa pelo zênite.\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q05_fig1.png)\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q05_fig2.png)\n\n**(a)** Na carta, circule Acrux (α Cru), Hadar (β Cen) e Rigil Kent (α Cen). Você não precisa identificar qual estrela é qual.\n\n**(b)** Na carta, trace e identifique o plano da Via Láctea. Dica: as três estrelas supracitadas estão muito próximas a ele.\n\n**(c)** Para seguir rumo à Potosí, o viajante deveria seguir perpendicularmente à Via Láctea, como se estivesse atravessando um arco. Na carta, trace um segmento de reta que parte do zênite em direção à Potosí, encerrando-se na borda da carta. Dica: A Bolívia fica mais ao norte que o Paraná.\n\n**(d)** O nascer e o pôr do Sol nos solstícios, para essa latitude, ocorrem aproximadamente a 30° da linha leste-oeste. Sabendo disso, trace os meridianos zenitais leste-oeste e norte-sul na carta, identificando os pontos cardeais nos extremos dessas linhas.\n\n**(e)** Dado que a latitude de São Francisco do Sul é 26°14'38\\\" S, marque com um X, na carta, o Polo Sul Celeste; identifique-o com \"PSC\".\n\n**(f)** Essa observação foi feita mais próximo do verão ou do inverno? Justifique sua resposta. No decorrer do ano, o céu se altera, e existe outra configuração possível com a Via Láctea passando pelo zênite, para a mesma localização.\n\n**(g)** Trace, nessa nova carta, a direção de Potosí. Dica: As cartas não necessariamente apresentam a mesma orientação.\n\n**(h)** Mesmo que a Via Láctea não esteja mais perpendicular à direção de Potosí, ainda existem orientações naturais nessa direção: uma estrela muito brilhante (aponte uma seta e identifique-a) e um famoso asterismo de três estrelas (apenas o circule). Encontrar esses elementos ilustra como uma observação simples pode construir um conhecimento científico impressionante, no caso, a orientação estabelecida por meio dos ciclos astronômicos.",
+      "dicas": [
+        "A Via Láctea passa pelo zênite na observação descrita.",
+        "O Polo Sul Celeste é essencial para determinar a direção de Potosí."
+      ],
+      "resolucao": "Solução:\n\n(a) As estrelas estão circuladas na figura acima.\n\n(b) Como a Via Láctea passa pelo zênite, sua curva é um segmento de reta passando pelo centro, muito próximo das estrelas circuladas, vide imagem acima.\n\n(c) Para encontrar a direção de Potosí, basta traçar a perpendicular no sentido norte (lembre-se de que estamos em direção à Bolívia).\n\n(d) A linha leste-oeste está rotacionada em 30° em relação ao caminho para Potosí (do ponto em que o Sol nasce no verão na direção do ponto em que o Sol se põe no inverno). Dessa informação, existem duas candidatas. Perpendicular a ela, está o meridiano norte-sul, que passa pelo PSC. Portanto, um conhecimento mínimo da posição do polo era exigido. Lembre-se de que a projeção do céu na carta celeste inverte as direções leste-oeste.\n\n(e) A projeção de Airy é feita a partir de regra de três entre as distâncias angulares e distâncias na carta:\n\n$$\\frac{distância \\ zênite-borda}{90\"} = \\frac{distância \\ borda-polo}{latitude}$$\n\n(f) A observação foi feita mais perto do inverno. A constelação de escorpião está próxima ao zênite, ela é popularmente conhecida como constelação do inverno, pois, durante o inverno do hemisfério sul, o Sol está na direção das constelações aproximadamente opostas a ela.\n\n(g) A partir da posição do Polo Sul (definida na parte anterior), podemos traçar o meridiano norte-sul, consequentemente a linha leste-oeste. Para encontrar o caminho a Potosí, basta marcar a direção a 30° do ponto cardeal oeste, no sentido norte.\n\n(h) A estrela Sirius está apontada com a seta, e as Três Marias estão circuladas. Perceba que acabamos de criar um conhecimento astronômico impressionante: \"Quando quisermos chegar a Potosí, esperemos a Via Láctea atingir o ponto mais alto do firmamento. Se estiver visível o Escorpião (mais próximo ao inverno), atravessamos a faixa galáctica como um arco. Já se estiver visível Órion (mais próximo ao verão), basta seguir o seu cinturão, ou a estrela Sirius.\"\n\n![Figura 3 (Página 18)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q05_fig3.png)\n\n![Figura 4 (Página 19)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q05_fig4.png)",
+      "ferramentas": [
+        "Carta celeste com projeção azimutal",
+        "Relação angular entre latitude e distância no céu"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "origemCartaNaTeorica": true,
+      "modoPrancheta": true,
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TSA-2026-LISTA3TS-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q06_fig2.png",
+          "legenda": "Figura 2 (Página 21)"
+        }
+      ],
+      "enunciado": "6. Relógio celeste (Barra 2024)\n\nInserido no ritmo de trabalho da Segunda Revolução Industrial, o Coelho Branco (do livro Alice no País das Maravilhas, de Lewis Carroll) é uma figura icônica conhecida por sua compulsão pelo tempo e obsessão por relógios. Suponha que ele finalmente tenha tirado suas merecidas férias nas Ilhas Baleares. Contudo, velhos hábitos nunca morrem: quando o Coelho vai conferir seu famoso relógio... Ah, parece que está quebrado...\n\nQue azar! Todos os seus relógios reservas também decidiram quebrar. Eufórico, ele faz um apelo aos céus; eis o céu no local em que estava:\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q06_fig1.png)\n\nComo a boa pessoa que você é, ajude nosso amigo felpudo.\n\n**(a)** O céu da carta gira no sentido horário ou anti-horário?\n\n**(b)** Vernal ou anti-vernal, eis a questão. Marque o ponto visível com um X na carta. Além disso, identifique-o por \"vernal\"ou \"anti-vernal\".\n\n**(c)** Na carta, marque o meridiano local; identifique-o por \"ML\".\n\n**(d)** Na carta, circule as estrelas Dubhe (α UMa) e Merak (β UMa). Identifique-as por α e β. Dica: essas estrelas têm, praticamente, a mesma ascensão reta.\n\n**(e)** Determine a relação entre o horário t1, marcado no relógio celeste, e o tempo sideral ts.\n\n**(f)** O equinócio vernal ocorre no dia 21 de março. Supondo que o Sol tenha velocidade constante em ascensão reta, determine o dia em que o Sol estará no meridiano oposto a Dubhe e Merak.\n\n**(g)** Determine o horário solar td, em função de t1 e do número n de meses (considere um mês com 30 dias) que se passaram desde a data encontrada no item anterior.\n\n**(h)** Considere que a observação tenha ocorrido no dia 21 de junho e que as Ilhas Baleares usem o horário espanhol (GMT +1), embora tenha longitude 5° leste. Sabendo que nessa data vale o horário de verão na Espanha (incluindo as Ilhas Baleares), qual é o tempo civil t da observação?",
+      "dicas": [
+        "O céu do hemisfério norte gira no sentido anti-horário.",
+        "O ponto anti-vernal está visível na carta."
+      ],
+      "resolucao": "Solução:\n\n(a) Como se trata do céu do hemisfério norte, ele gira no sentido anti-horário, conforme ilustrado acima.\n\n(b) O ponto anti-vernal está visível e traçado acima.\n\n(c) O meridiano local está traçado acima.\n\n(d) As estrelas estão circuladas acima.\n\n(e) Há 24 meridianos partindo do Polo, logo os meridianos consecutivos são separados por ângulos de $1h$. Como as estrelas estão um meridiano a oeste do ponto anti-vernal, a ascensão reta delas é de aproximadamente $11h$.\n\nObserve, agora, a figura:\n\nPerceba que, na marcação do relógio, 360° são equivalentes a 12h, não 24h. Por conta disso, é necessário o fator 2 multiplicando $t_1$.\n\nAlém disso, perceba que a soma das marcações é o ângulo que parte do meridiano local em direção oeste até o ponto vernal, ou seja, o tempo sideral:\n\n$$t_S = 24h - 2t_1 + 11h$$\n\nComo tratamos de tempo sideral, é indiferente somar ou subtrair múltiplos de $24h$. Assim, podemos dizer que o tempo sideral é o seguinte ângulo, preferencialmente corrigido para o intervalo de 0 a $24h$:\n\n$$t_S = 11h - 2t_1$$\n\n(f) No equinócio vernal, a ascensão reta solar é nula. Para que ela seja $23h$ (ou, equivalentemente, $-1h$), é necessário voltar no tempo um intervalo $\\Delta t$ (ou equivalente, avançar no tempo um ano menos a correção de $\\Delta t$):\n\n$$-1h = \\frac{365 dias}{24h} \\cdot \\Delta t$$\n\nRealizando essa subtração, resultamos no dia 6 de março.\n\n(g) Em um mês, o Sol terá andado:\n\n$$\\Delta\\alpha = 30 dias \\cdot \\frac{24h}{365 dias} = 2h/mês$$\n\nO ângulo horário do Sol é dado por:\n\n$$H_d = t_S - \\alpha_d$$\n\n$$H_d = 11h - 2t_1 - (23h + 2h/mês \\cdot n)$$\n\n$$H_d = -2t_1 - 2h/mês \\cdot n - 12h$$\n\nJá o tempo solar,\n\n$$t_d = H_d + 12h$$\n\n$$t_d = -2t_1 - 2h/mês \\cdot n$$\n\nComo estamos tratando de tempo solar, podemos adicionar ou subtrair múltiplos de $24h$. Assim, o tempo solar é o valor, preferencialmente corrigido para o intervalo entre 0 e $24h$:\n\n$$t_d = 24h - 2t_1 - 2h/mês \\cdot n$$\n\n(h) Entre 6 de março e 21 de junho, passaram-se 109 dias, ou $3,63$ meses.\n\nNa carta,\n\nobservamos que o meridiano local e o das estrelas distam cinco marcações, ou seja,\n\nformam um ângulo de $75^\\circ$ no sentido oeste. No relógio imaginário, o ponteiro lê 9h30.\n\nAssim, o tempo solar é:\n\n$$t_d = 48h - 2 \\cdot 9,5h - 2h/mês \\cdot 3,63 meses$$\n\n$$t_d = 21h44min$$\n\nAinda, como o observador está $10^\\circ$ a oeste do fuso de referência, devemos somar $40m$ ao horário. Por fim, para contabilizar o horário de verão, devemos adicionar mais uma hora, finalizando:\n\n$$t = 23h24min$$\n\n![Figura 3 (Página 22)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q06_fig3.png)\n\n![Figura 4 (Página 23)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q06_fig4.png)",
+      "ferramentas": [
+        "$1h$ (intervalo entre meridianos consecutivos)",
+        "$\\frac{24h}{365 dias}$ (velocidade do Sol em ascensão reta)"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TSA-2026-LISTA3TS-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "7. Alinhamento planetário (Barra 2025) Em 25 de janeiro de 2025, seis planetas foram visíveis simultaneamente (quatro deles visíveis a olho nu, a depender do sítio de observação), evento conhecido como \"alinhamento planetário\".\n\nAs figuras a seguir representam a configuração do sistema solar nessa data. As figuras não estão rotacionadas uma em relação a outra, i.e., se a Terra aparenta estar em determinada direção na primeira imagem, então, se tivéssemos precisão suficiente para ver a Terra na segunda imagem, ela estaria na mesma direção.\n\n![Figura 1 (Página 25)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q07_fig1.png)\n\nRepresentação do sistema solar até a órbita de Marte, em sua configuração no dia 25 de jan. de 2025.\n\nFeito com Solar System Scope.\n\n![Figura 2 (Página 25)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q07_fig2.png)\n\nRepresentação do sistema solar até a órbita de Saturno, em sua configuração no dia 25 de jan. de 2025. A órbita de Marte e as regiões internas a ela foram ocultadas.\n\nFeito com Solar System Scope.\n\n![Figura 3 (Página 26)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q07_fig3.png)\n\nCarta celeste em projeção azimutal equi-distante, referente ao dia 25 de jan. de 2025. A seta aponta um planeta visível a olho nu nessa data.\n\nFeito com Armchair Astronautics.\n\nObs.: Nos itens que solicitam explicação breve do raciocínio, respostas sem justificativa não serão pontuadas.\n\n**(a)** (10 pontos) Estime o semi-eixo maior da órbita de Mercúrio, em unidades astronômicas, bem como sua excentricidade. Explique brevemente seu raciocínio.\n\n**(b)** (12 pontos) Estime a magnitude de Marte, sabendo que seu albedo é 0,17 e seu raio, $3,40 \\times 10^6$ m. Despreze efeitos de terminador (considere como se toda a porção iluminada de Marte fosse visível) e explique brevemente seu raciocínio. Dados: • $1\\,u.a.$ $= 1,5 \\times 10^{11}$ m; • Luminosidade solar: $3,82 \\times 10^{26}$ W; • Magnitude aparente de referência (Sol): $-26,8$ mag.\n\n**(c)** (6 pontos) Na carta celeste, circule as estrelas Dubhe (identifique-a como \"$\\alpha$ UMa\"), Polaris (identifique-a como \"$\\alpha$ UMi\") e Deneb (identifique-a como \"$\\alpha$ Cyg\").\n\n**(d)** (14 pontos) Na carta celeste, aponte com setas todos os planetas visíveis a olho nu, e identifique-os pelo nome.\n\n**(e)** (14 pontos) Sabe-se que, nessa data, nenhum outro planeta ou planeta-anão está na mesma constelação que Saturno.\n\n**(f)** (10 pontos) Na carta celeste, trace a Eclíptica.\n\n**(g)** (12 pontos) As representações do Sistema Solar são computacionalmente simuladas, mas imagine que elas tivessem sido feitas por uma câmera em uma nave espacial.",
+      "dicas": [
+        "Use a figura 1 para estimar o afélio e periélio de Mercúrio.",
+        "Calcule a magnitude de Marte usando a fórmula $m = m_0 - 2,5 \\log_{10}(F / C_d)$."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 4 (Página 28)](/questoes/imagens/astronomia/barra/tsa_2026_lista3ts_q07_fig4.png)",
+      "ferramentas": [
+        "Medição de distâncias em figuras",
+        "Cálculo de fluxo solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "origemCartaNaTeorica": true,
+      "semGabarito": true,
+      "temRubricaOficial": false
+    }
+  ]
+}

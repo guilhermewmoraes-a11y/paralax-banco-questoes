@@ -1,0 +1,29 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2026-TEORICAG-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Lente Gravitacional (30 pontos) Seu Isaías Nilson foi uma dos grandes físicos brasileiros esquecidos na memória do tempo. No início do século XVIII, o cientista explorava um modelo no qual a luz é composta de pequenas partículas de baixa massa. Um dos efeitos interessantes dessa abordagem é a ocorrência de lentes gravitacionais.\n\nSe os raios de luz caminhassem em linha reta, a fonte seria vista sob um certo ângulo θ, conforme marcado na figura como ponto objeto. No entanto, quando os raios paralelos entram em trajetória hiperbólica ao redor de um corpo massivo, o objeto começa a produzir duas imagens, conforme representado na figura.\n\nPara testar seu modelo, Nilson decide observar o eclipse solar de 15 de agosto de 1719 no distrito de Piraí, na cidade de Bagé (RS). Para todos os itens, considere $c = 3,00 \\times 10^8$ m/s a velocidade da luz quando está muito distante do Sol, e utilize uma abordagem de mecânica clássica, respeitando o modelo proposto. Considere apenas os efeitos gravitacionais do Sol, desprezando os da Terra e da Lua.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2026_teoricag_q07_fig1.png)\n\n**(a)** (3 pontos) Determine o semi-eixo real\n\n**(b)** (15 pontos) O ângulo $\\gamma$ representa a inclinação das assíntotas em relação ao eixo real na trajetória do segundo ponto imagem. Determine $\\tan(\\gamma)$ em função da distância $d$ entre a Terra e o Sol, do semi-eixo real $a$ e do ângulo $\\theta$. Deixe sua resposta na forma algébrica, sem substituir essas três variáveis.\n\n**(c)** (8 pontos) Determine o desvio angular $\\alpha$ do segundo ponto imagem, em função de $\\tan(\\gamma)$, da distância $d$, da massa $M$ do Sol, da velocidade $c$ e de constantes físicas. Deixe sua resposta na forma algébrica.\n\n**(d)** (4 pontos) Na data do eclipse, o Sol estava a $3'\\!471$ de Regulus (α-Leo). Se Nilson fosse um pouco mais sortudo, o eclipse teria ocorrido no dia 19, e Regulus estaria a $271$ de arco do Sol. Determine o desvio angular $\\alpha$ do segundo ponto imagem para ambos os casos. Compare suas respostas com o raio angular do Sol.",
+      "dicas": [
+        "Use a equação da energia mecânica para encontrar o semi-eixo real.",
+        "Aplicar geometria hiperbólica e relações trigonométricas para determinar $\\tan(\\gamma)$."
+      ],
+      "resolucao": "Solução:\n\n1. O semi-eixo maior da órbita pode ser encontrado pela energia:\n\n$$c^2/2 = GM/(2a)$$\n\nque é muito menor do que o raio do Sol. Isso significa que a excentricidade da segunda trajetória deve ser muito alta para que a partícula não caia dentro do Sol, pois a máxima aproximação $\\approx (1 - e)$ deve ser maior que o raio solar.\n\n2. Da geometria da hipérbole, sabemos que:\n\n$$\\tan(\\gamma) = \\sqrt{e^2 - 1}$$\n\n$$\\cos(\\gamma) = 1/e$$\n\nPela equação polar das cônicas, sabemos que:\n\n$$d = a \\cdot (e^2 - 1)/(1 + e \\cdot \\cos(\\gamma + \\theta))$$\n\n3. Pela geometria da hipérbole, o parâmetro de impacto é dado por:\\nb = $tan(\\gamma) \\cdot a = tan(\\gamma) \\cdot$ GM/c^2\n\nO momento angular específico, portanto:\\nh = $b \\cdot c = tan(\\gamma) \\cdot$ GM/c\n\n4. Substituindo os dados, obtemos $\\alpha = 62$ mas na primeira situação e $\\alpha = 520$ mas na segunda. Ambos os valores são notavelmente menores que o disco solar.\n\nAlém disso, podemos calcular a excentricidade a partir de $\\tan(\\gamma)$ e a distância de periélio a partir da excentricidade e do semi-eixo real. O periélio é menor do que o raio solar (43 km no primeiro caso e 370 km no segundo), de modo que o feixe seria absorvido pelo Sol antes de chegar na Terra.\n\nNesse sentido, o segundo ponto imagem não é adequado para observar o fenômeno de lente gravitacional.",
+      "ferramentas": [
+        "Equações da energia mecânica",
+        "Geometria hiperbólica"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    }
+  ]
+}

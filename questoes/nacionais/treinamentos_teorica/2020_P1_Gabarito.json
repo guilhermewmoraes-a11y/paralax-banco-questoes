@@ -1,0 +1,391 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2020-2020P1GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "1. (A Grande Aposta - 10 pontos) Juventino e Carrit estão, cada um em sua nave, em uma órbita circular em torno da Terra cujo raio é igual ao diâmetro do nosso planeta. Eles decidem então apostar uma corrida: quem chegar primeiro à superfície da Terra, vence. Carrit opta por uma transferência de Hohmann com perigeu na superfície do planeta. Juventino escolhe aplicar um impulso de modo que sua nave fique com velocidade nula em relação à Terra e caia em direção ao planeta. Calcule o tempo de viagem de cada um e conclua: quem venceu a corrida?",
+      "dicas": [
+        "Lembre-se que uma elipse degenerada é aquela com excentricidade tendendo a 1 (segmento de reta).",
+        "Use a Segunda Lei de Kepler para calcular o tempo de viagem em fun\n\ncia do período da órbita."
+      ],
+      "resolucao": "Solution: Primeiramente, calcularemos o tempo de viagem de Carrit usando a Segunda Lei de Kepler. Para tanto, ele percorre a área hachurada abaixo:\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q01_fig2.png)\n\nNotamos que o semi-eixo maior da órbita de transferência é a $\\frac{3R}{2}$. Sendo $b$ o semi-eixo menor da elipse e $T$ o período, temos:\n\n$$\\frac{πab}{T} = \\frac{πab}{2}$$\n\nOu seja, o tempo de viagem é metade do período da órbita. Da Terceira Lei de Kepler, em que $M$ é a massa da Terra:\n\n$$T^2 = \\frac{4π^2}{GM} a^3$$\n\nNo caso de Juventino, usaremos o conceito de elipse degenerada. O caminho de sua nave até a sua superfície pode ser considerado uma elipse com excentricidade tendendo a 1 (um segmento de reta pode ser interpretado como uma elipse de excentricidade tendendo a 1). Teríamos, então, uma elipse de semi-eixo maior $a = R$, como ilustra a figura.\n\nSe a elipse é degenerada, $b \\to 0$ e o arco compreendido pelos pontos B e C determina um segmento de reta. Além disso, o centro da Terra coincide com um dos focos da elipse. Assim, a área hachurada percorrida seria um quarto da elipse mais a área do triângulo retângulo.\n\n$$\\frac{πab}{T} = \\frac{πab}{4} + \\frac{ab}{2}$$\n\nDa Terceira Lei de Kepler, analogamente:\n\n$$T^2 = \\frac{4π^2}{GM} a^3$$\n\nTemos, por fim:\n\n$\\Delta t_{Carrit} = 1.30$ hora\n\n$\\Delta t_{Juventino} = 0.58$ hora\n\nJuventino vence a corrida!\n\n![Figura 1 (Página 1)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q01_fig1.png)",
+      "ferramentas": [
+        "Segunda Lei de Kepler: $\\frac{dA}{dt} = \\frac{L}{2m}$",
+        "Terceira Lei de Kepler: $T^2 = \\frac{4π^2}{GM} a^3$"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Aplicar Segunda Lei de Kepler para Carrit (transferência de Hohmann)",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular o tempo de viagem de Juventino usando elipse degenerada",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Comparar os tempos e concluir quem venceu a corrida",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020P1GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. (Temperatura de Cor Linear - 10 pontos) O astrocurioso Nathan quer saber a temperatura de uma estrela conhecida como 3, porém precisa trabalhar um pouco com alguns dados. Ele sabe que a estrela 1 tem índice de cor intrínseco $\\left( B-V \\right)_0$ = 0,4 mag e temperatura $T_1$ = 6880 K e a estrela 2 tem $\\left( B-V \\right)_0$ = 0,8 mag e $T_2$ = 5280 K, respectivamente. També, tinha que para sua estrela 3 $\\left( B-V \\right)_3$ = 0,66 mag e a distância era $d_3$ = 314 pc. Qual foi a temperatura encontrada por Nathan? Considere que para a posição do corpo luminoso no céu, $A_V$ = 1,00 mag/kpc, $\\frac{A_V}{E_{B-V}}$ = 3,0 e a relação entre o índice de cor intrínseco e a temperatura é linear para $0,4 \\leq \\left( B-V \\right)_0 \\leq 0,8.$",
+      "dicas": [
+        "Use a fórmula do excesso de cor: $E_{B-V} = (B - V) - (B - V)_0$ para encontrar o índice intrínseco da estrela 3.",
+        "Calcule $A_V,3$ usando a absorção por unidade de distância: $A_V,3 = a_V \\cdot d_3$."
+      ],
+      "resolucao": "Para encontrarmos a temperatura da estrela 3, precisa-se antes saber seu índice de cor intrínseco $(B - V)_0,3$ e o conseguimos com o excesso de cor:\n\n$$E_{B-V} = (B - V) - (B - V)_0 \\Rightarrow (B - V)_0,3 = (B - V)_3 - A_V,3$$\n\nPara obter $A_V,3$ utilizamos a absorção por unidade de distância:\n\n$$A_{V,3} = a_V \\cdot d_3$$\n\nSubstituindo os dados do enunciado nas expressões acima ($d_3 = 314$ pc; $a_V = 1$ mag/kpc; $(B - V)_3 = 0,66$ mag):\n\n$$(B - V)_0,3 = 0,55533 \\text{ mag}$$\n\nPara encontrarmos a temperatura utilizamos a relação linear comentada no enunciado. O gráfico comparativo justifica a consideração da linearidade:\n\n$$\\frac{T - T_1}{(B - V)_0 - 0,4} = \\frac{T_2 - T_1}{0,8 - 0,4}$$\n\nAlém disso, o índice de cor intrínseco da estrela 3 atende às condições impostas no enunciado para uso da expressão linear, então usando-a encontramos:\n\n$T_3 = \\frac{(T_2 - T_1) \\cdot (B - V)_0,3 + T_1 \\cdot (0,8 - 0,4)}{0,8 - 0,4} = 6258,667 \\text{ K}$\n\n$T_3 = 6260 \\text{ K}$\n\n![Figura 1 (Página 4)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q02_fig1.png)",
+      "ferramentas": [
+        "Fórmula do excesso de cor: $E_{B-V} = (B - V) - (B - V)_0$",
+        "Relação linear entre temperatura e índice de cor intrínseco"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2020-2020P1GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "3. (Sol Verdadeiro - 15 pontos) Desconsiderando a excentricidade da órbita da Terra, calcule os valores de declinação do Sol verdadeiro nos quais a velocidade angular em ascensão reta do Sol verdadeiro é igual à velocidade angular em ascensão reta do Sol médio. Quantas vezes essas velocidades igualam-se ao longo de um ano trópico?\n\nA velocidade angular em ascensão reta instantânea é definida como a taxa de variação da ascensão reta em relação ao tempo.",
+      "dicas": [
+        "Lembre-se que o Sol verdadeiro segue uma órbita elíptica ao redor do Sol, mas para este problema desconsideramos a excentricidade da órbita terrestre.",
+        "A velocidade angular em ascensão reta é definida como a taxa de variação da ascensão reta em relação ao tempo."
+      ],
+      "resolucao": "Solution:\n\nPrimeiramente, é necessário desenhar a seguinte figura:\n\n![Figura 1](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q03_fig1.png)\n\nUtilizando a lei dos senos:\n\n$$sen(x) / sen(90° - \\varepsilon ) = sen(90°) / sen(90° - \\delta )$$\n\n$$sen(x) = cos(\\varepsilon ) / cos(\\delta )$$\n\nÉ possível decompor a velocidade angular do Sol verdadeiro em dois componentes utilizando o ângulo x. Um desses componentes é a velocidade angular em declinação.\n\nJá o outro componente deve ser dividido pelo cosseno da declinação para obter a velocidade angular em ascensão reta. Portanto:\n\n$$\\omega _\\alpha = \\omega _* * sen(x) / cos(\\delta )$$\n\nSubstituindo a expressão para o seno de x nessa fórmula:\n\n$$\\omega _\\alpha = \\omega _* * cos(\\varepsilon ) / cos²(\\delta )$$\n\nConsiderando que nos pontos em questão a velocidade angular em ascensão reta do Sol verdadeiro é igual à velocidade angular do Sol médio, que é igual à velocidade angular total:\n\n$$\\omega _\\alpha = \\omega _* * cos(\\varepsilon ) / cos²(\\delta )$$\n\n$$\\omega = \\omega _* * cos(\\varepsilon ) / cos²(\\delta )$$\n\n$$cos²(\\delta ) = cos(\\varepsilon )$$\n\n$$cos(\\delta ) = ±√[cos(\\varepsilon )]$$\n\nComo 90° ≤ δ ≤ 90°, apenas a raiz positiva é relevante nesse caso:\n\n$$cos(\\delta ) = √[cos(23°27')]$$\n\nδ = arccos(0,9578)\n\n$$\\delta = ±16,70°$$\n\nDessa forma, a velocidade angular do Sol verdadeiro em ascensão reta é igual à do Sol médio quatro vezes ao longo do ano. Em duas delas a declinação do Sol verdadeiro é igual a 16,70° e nas outras duas, -16,70°.",
+      "ferramentas": [
+        "Lei dos Senos",
+        "Relações trigonométricas no triângulo esférico"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificar a expressão da velocidade angular em ascensão reta do Sol verdadeiro e equacionar com a velocidade angular média",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Aplicar a lei dos senos para encontrar relações trigonométricas envolvendo a declinação do Sol verdadeiro",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular os valores de declinação que satisfazem a equação e interpretar o resultado no contexto do ano trópico",
+          "peso": 50
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020P1GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "4. (Lugar Geométrico - 15 pontos) Um fato curioso é que é uma esfera o lugar geométrico dos pontos onde a força gravitacional da Terra tem mesmo módulo que a força gravitacional do Sol.\n\nEncontre o raio e o centro dessa esfera. Para tal, considere o seguinte sistema de referência em coordenadas retangulares:\n\n• A origem dos eixos se encontra no centro da Terra;\n\n• As coordenadas do centro do Sol são constantes e iguais a (a, 0, 0), em que a é igual à distância Terra-Sol;\n\n• O eixo y aponta para o polo norte eclíptico e o eixo z aponta para o mesmo sentido de movimento da Terra ao redor do Sol.\n\nSuas respostas devem ser algébricas e devem ficar em função de a, M_d (massa do Sol) e M_T (massa da Terra). Despreze a atração gravitacional de outros corpos do Sistema Solar.",
+      "dicas": [
+        "Use coordenadas retangulares para simplificar os cálculos.",
+        "Lembre-se de que a força gravitacional é inversamente proporcional ao quadrado da distância."
+      ],
+      "resolucao": "Solution:\n\nDo enunciado, temos que o lugar geométrico satisfaz:\n\n$$F_{\\text{Sol}} = F_{\\text{Terra}} \\Rightarrow \\frac{G M_d}{d^2} = \\frac{G M_T}{d'^2}$$\n\nConsiderando um ponto $(x, y, z)$ genérico no espaço, podemos encontrar o quadrado da distância desse ponto ao Sol e à Terra:\n\n• Distância à Terra: $d'^2 = x^2 + y^2 + z^2$\n\n• Distância ao Sol: $d^2 = (x - a)^2 + y^2 + z^2$\n\nSubstituindo na primeira equação, podemos escrever:\n\n$$\\frac{G M_d}{(x - a)^2 + y^2 + z^2} = \\frac{G M_T}{x^2 + y^2 + z^2}$$\n\nCom termos quadráticos, é perceptível que a equação acima é uma esfera. Agora, basta organizarmos os termos para descobrirmos tal lugar geométrico:\n\n\\begin{align*}\n\n$$G M_d (x^2 + y^2 + z^2) &= G M_T ((x - a)^2 + y^2 + z^2) \\\\$$\n\n$$(GM_d - GM_T)x^2 + 2GM_T a x + (GM_d - GM_T)(y^2 + z^2) &= GM_T a^2$$\n\n\\end{align*}\n\nDividindo a expressão por $(G M_d - G M_T)$, encontramos:\n\n$$x^2 + \\frac{2M_T a}{M_d - M_T} x + y^2 + z^2 = \\frac{M_T a^2}{M_d - M_T}$$\n\nAgora, completaremos quadrado para encontrar a equação da esfera:\n\n\\begin{align*}\n\nx^2 $+ \\frac{2M_T a}{M_d - M_T} x + \\left( \\frac{M_T a}{M_d - M_T} \\right)$^2 + y^2 + z^2 &$= \\frac{M_T a^2}{M_d - M_T} \\left( \\frac{M_T a}{M_d - M_T} \\right)$ \\\\\n\n$\\left(x + \\frac{M_T a}{M_d - M_T}\\right)$^2 + y^2 + z^2 &$= \\left( \\frac{a M_T}{M_d - M_T} \\right)$^2\n\n\\end{align*}\n\nPortanto, teremos uma esfera com as seguintes características:\n\n• Centro: $\\left(-\\frac{M_T a}{M_d - M_T}, 0, 0\\right)$\n\n• Raio: $\\frac{a M_T}{|M_d - M_T|}$",
+      "ferramentas": [
+        "Equações do lugar geométrico",
+        "Completação de quadrados"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Definir a equação que relaciona as forças gravitacionais da Terra e do Sol",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular as distâncias ao Sol e à Terra em termos de coordenadas",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Organizar a equação para identificar que é uma esfera",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Realizar a completação de quadrados para encontrar o centro e raio",
+          "peso": 15
+        },
+        {
+          "id": "c5",
+          "etapa": "Expressar as respostas em termos algébricas corretamente",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020P1GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap02",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "5. (Duas Estrelas - 20 pontos) Considere um sistema binário composto pelas estrelas A e B.\n\nPara um observador na Terra, as magnitudes aparentes delas no filtro V são: $V_A = 6,45$ e $V_B = 7,21$. Considere que a estrela mais brilhante é uma estrela semelhante ao Sol. Além disso,\n\nassuma que a extinção interestelar equivale a $a_V = 1,00$ mag/kpc e que a profundidade óptica da atmosfera da Terra, no comprimento de onda do filtro V, é de $\\tau = 0,480$. Caso necessário,\n\nconsidere que a correção bolométrica do Sol é nula.\n\n(a) (6 pontos) Calcule qual seria a magnitude aparente da estrela mais brilhante desconsiderando apenas a extinção atmosférica.\n\n(b) (7 pontos) Calcule qual seria a magnitude aparente da estrela mais brilhante desconsiderando a extinção atmosférica e a extinção interestelar.\n\n(c) (3 pontos) Calcule a distância do sistema binário à Terra.\n\n(d) (4 pontos) Calcule a magnitude absoluta da estrela menos brilhante",
+      "dicas": [
+        "Lembre-se que a magnitude aparente é uma medida da brilho observado, enquanto a magnitude absoluta é a brilho em uma distância padrão (10 pc).",
+        "A extinção atmosférica ($\\tau$) reduz o brilho observado devido à absorção na atmosfera terrestre."
+      ],
+      "resolucao": "Solution:\n\n(a) É possível utilizar a Lei de Pogson para comparar a magnitude fora da atmosfera ($V_1^A$) com a magnitude para um observador na superfície da Terra:\n\n$$V_A = V_1^A - 2,5 \\cdot \\log\\left(\\frac{F_1 e^{\\tau}}{F_1}\\right)$$\n\nSubstituindo os valores conhecidos:\n\n$$V_1^A = V_A - 2,5 \\cdot \\tau \\cdot \\ln(e)$$\n\n$V_1^A = 6,45 - 2,5 \\cdot 0,480 \\cdot \\ln(e)$\n\n$V_1^A = 5,93$\n\n(b) É possível utilizar a Lei de Pogson novamente para comparar a magnitude absoluta da estrela, que é igual à magnitude absoluta do Sol ($M_d$), com a magnitude calculada no item anterior. É importante levar a extinção interestelar em consideração:\n\n$$V_1^A - M_d = 5 \\cdot \\log(d) - 5 + a_V \\cdot d$$\n\nReorganizando para encontrar $d$:\n\n$$5 \\cdot \\log(d) - a_V \\cdot d = V_1^A - M_d + 5$$\n\nSubstituindo os valores conhecidos ($M_d = 4,80$, $V_1^A = 5,93$):\n\n$$5 \\cdot \\log(d) - 1,00 \\cdot 10^{-3} \\cdot d = 5,93 - 4,80 + 5$$\n\n$5 \\cdot \\log(d) - 1,00 \\cdot 10^{-3} \\cdot d = 6,13$\n\nPor tentativa e erro, é possível obter o valor da distância:\n\n$d = 16,7$ pc\n\nAgora, é possível calcular a magnitude aparente da estrela desconsiderando tanto a extinção atmosférica quanto à extinção interestelar ($V_2^A$):\n\n$$V_2^A = V_1^A - a_V \\cdot d$$\n\n$V_2^A = 5,93 - 1,00 \\cdot 10^{-3} \\cdot 16,7$\n\n$V_2^A = 5,91$\n\n(c) A distância já foi calculada no item anterior.\n\n$d = 16,7$ pc\n\n(d) A diferença entre as magnitudes aparentes é igual à diferença entre as magnitudes absolutas. Dessa forma, a magnitude absoluta da estrela B no filtro V ($M_B$) é a seguinte:\n\n$$V_B - V_A = M_B - M_d$$\n\n$7,21 - 6,45 = M_B - 4,80$\n\n$M_B = 5,56$",
+      "ferramentas": [
+        "Lei de Pogson: $m = M + 5 \\log(d) - 5 + a_V d$",
+        "Cálculo da magnitude aparente desconsiderando extinções"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular a magnitude aparente sem extinção atmosférica ($V_1^A$)",
+          "peso": 26
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular a distância do sistema binário à Terra",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular a magnitude aparente desconsiderando ambas as extinções ($V_2^A$)",
+          "peso": 22
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular a magnitude absoluta da estrela menos brilhante",
+          "peso": 22
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 02 — Extinção e Módulo de Distância",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020P1GA-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "6. (Telescópios - 20 pontos) Bruno, Katarine, Lais, Nathan e Shell observaram astros em uma certa noite, cada um com um telescópio.\n\nCada astro só era possível de ser observado por um telescópio que tinha todos os parâmetros necessários para fazer a observação, ou seja, o telescópio de Bruno não poderia observar o astro que estava sendo observado por Shell, assim como o telescópio de Shell não poderia observar o astro que estava sendo observado por Bruno, nem por nenhum dos demais amigos.\n\n(a) (12 pontos) A tabela a seguir apresenta dados de cada telescópio. Faça os cálculos necessários e complete a tabela.\n\nTodos os telescópios eram equipados por um CCD de matriz quadrada, de 1024x1024 pixels, com 20mm de lado\n\n| Observador | D(mm) | F(mm) | λ(nm) | θR (\" ) | θp (\" ) | mlim |\n| ---|---|---|---|---|---|--- |\n| Bruno | 200 | 1000 | 700 | 0,88 |\n| Katarine | 1500 | 630 | 0,79 | 2,69 | 13,6 |\n| Lais | 500 | 1300 | 0,28 | 3,10 | 15,6 |\n| Nathan | 500 | 450 | 0,23 | 2,37 | 15,6 |\n| Shell | 800 | 2000 | 400 | 2,01 | 16,6 |",
+      "dicas": [
+        "Calcule a escala de placa para cada telescópio usando $L_p = \\frac{20\\text{mm}}{1024\\text{pixels}}$",
+        "Use a fórmula do poder de resolução: $\\theta_R = 1.22 \\cdot \\frac{\\lambda}{D}$ para encontrar o diâmetro dos telescópios",
+        "A magnitude limite é calculada com base no olho humano e na pupila humana"
+      ],
+      "resolucao": "Solução:\n\n(a) Dados faltantes do telescópio utilizado por Bruno:\n\nCálculo da escala de placa: O tamanho do lado de um pixel ($L_p$) é dado dividindo o tamanho do lado da matriz CCD pela quantidade de pixels naquele lado, ou seja,\n\n$$L_p = \\frac{20\\text{mm}}{1024\\text{pixels}} = 0.02\\text{mm}$$\n\nCálculo da magnitude limite do telescópio:\n\n$$mlim = m_0 + 2.5 \\log \\left( \\frac{D_{\\text{olho}}}{D_{\\text{telescópio}}} \\right)$$\n\nSubstituindo os valores\n\n$$mlim = 13.6$$\n\nForam utilizados os dados da magnitude limite do olho humano ($m_0 = 6$) e do diâmetro da pupila humana ($D_{\\text{olho}} = 6\\text{mm}$), fornecidos na tabela de constantes.\n\nDados faltantes do telescópio utilizado por Katarine:\n\nPara o cálculo do diâmetro do telescópio ($D_{\\text{Katarine}}$), utilizaremos o poder de resolução. É importante ressaltar que o diâmetro sairá na unidade que for inserido o comprimento de onda e que o poder de resolução deve ser colocado em radianos.\n\n$$\\theta_{R,\\text{Katarine}} = 1.22 \\cdot \\frac{\\lambda_{\\text{Katarine}}}{D_{\\text{Katarine}}}$$\n\nSubstituindo os valores\n\n$$D_{\\text{Katarine}} = \\frac{1.22 \\cdot 630 \\times 10^{-6}}{2.69 \\times 10^{-6}} = 200\\text{mm}$$\n\nDados faltantes do telescópio utilizado por Lais:\n\nPara calcular o comprimento de onda observado ($\\lambda_{\\text{Lais}}$), utilizaremos novamente a expressão para o poder de resolução do telescópio\n\n$$\\theta_{R,\\text{Lais}} = 1.22 \\cdot \\frac{\\lambda_{\\text{Lais}}}{D_{\\text{Lais}}}$$\n\nSubstituindo os valores\n\n$$\\lambda_{\\text{Lais}} = \\frac{1.22 \\cdot D_{\\text{Lais}} \\cdot \\theta_{R,\\text{Lais}}}{10^{-6}} = 557\\text{nm}$$\n\nNote que $\\theta_{p,\\text{Lais}} = 0.28\" = 1.36 \\times 10^{-6}\\text{rad}$.\n\nDados faltantes do telescópio utilizado por Nathan:\n\nPara calcular a distância focal do telescópio ($F_{\\text{Nathan}}$), utilizaremos a escala de placa ($\\theta_{p,\\text{Nathan}}$). Note que $L_p = 0.02\\text{mm}$ já foi calculado anteriormente e que $\\theta_{p,\\text{Nathan}} = 2.37\" = 1.15 \\times 10^{-5}\\text{rad}$.\n\n$$F_{\\text{Nathan}} = \\frac{L_p}{\\theta_{p,\\text{Nathan}}} = \\frac{0.02}{1.15 \\times 10^{-5}} = 1740\\text{mm}$$\n\nDados faltantes do telescópio utilizado por Shell:\n\nPara calcular o poder de resolução ($\\theta_{R,\\text{Shell}}$), utilizaremos a expressão para o poder de resolução do telescópio\n\n$$\\theta_{R,\\text{Shell}} = 1.22 \\cdot \\frac{\\lambda_{\\text{Shell}}}{D_{\\text{Shell}}} = 1.22 \\cdot \\frac{400 \\times 10^{-9}}{800 \\times 10^{-3}} = 2.01\" \\quad (já fornecido)$$\n\n(b) Astro 1:\n\nSabemos que $F_{\\text{total}}$ será a soma dos fluxos de todas as estrelas do aglomerado, portanto\n\n$$F_{\\text{total}} = 30 \\cdot F_{\\text{individual}}$$\n\nA magnitude individual é dada por:\n\n$$m_{\\text{individual}} = m_{\\text{total}} - 2.5 \\log \\left( \\frac{F_{\\text{total}}}{F_{\\text{individual}}} \\right)$$\n\nSubstituindo os valores\n\n$$m_{\\text{individual}} = 18 + 2.5 \\log (30) = 14.31$$\n\nCom esse resultado, podemos excluir como opções os telescópios do Bruno e da Katarine, pois estes possuem magnitude limite de $13.6$, sobrando então os telescópios da Lais, do Nathan e do Shell. Para verificar qual deles fez a observação desse aglomerado, iremos utilizar a segunda informação do enunciado, que diz que ocupa uma região no céu de $45'$, portanto, o campo angular da CCD deve ser maior ou igual a $45'$. O campo da CCD é calculado como sendo $C = \\theta_p \\cdot n$, sendo $n$ o número de pixels em um lado.\n\nTelescópio Lais: $C = 3.10 \\times 1024 = 286.7\" = 531'$. Esse campo é maior do que o tamanho angular do aglomerado, portanto é possível de ser observado nesse telescópio.\n\nObserve que a escala de placa dos telescópios de Nathan e de Shell são menores do que de Lais, consequentemente o campo da CCD será menor e resultará em um valor menor do que o campo do aglomerado.\n\nPortanto, o Astro 1 foi observado por Lais.\n\nAstro 2:\n\nO enunciado diz que o sistema binário possui magnitude aparente igual a $16$. O único telescópio capaz de fazer essa observação era o telescópio de Shell porque os demais possuem magnitude limite menor do que a magnitude do astro.\n\nPortanto, o Astro 2 foi observado por Shell.\n\nAstro 3:\n\nPelo tamanho da imagem na CCD, podemos encontrar a distância focal do telescópio pela relação:\n\n$$(\\text{tamanho angular do objeto}) \\cdot (distância focal) = \\text{tamanho da imagem na CCD}$$\n\nSabendo que $1.3\" = 6.30 \\times 10^{-6}\\text{rad}$, temos que\n\n$$F_{\\text{telescópio}} = \\frac{9.5 \\times 10^{-3} \\text{mm}}{6.30 \\times 10^{-6} \\text{rad}} = 1504\\text{mm}$$\n\nRetornando para a tabela com os dados dos telescópios, vemos que apenas um dos telescópios possui essa distância focal, que é o telescópio de Katarine.\n\nPortanto, o Astro 3 foi observado por Katarine.",
+      "ferramentas": [
+        "Carta Celeste & Observação"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2020-2020P1GA-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q07_fig1.png",
+          "legenda": "Figura 1 (Página 12)"
+        }
+      ],
+      "enunciado": "7. (Latitude da Torre - 30 pontos) A imagem abaixo é uma fotografia via satélite feita de uma torre no Hemisfério Norte. Sabe-se que a imagem foi tirada no dia 08 de outubro de 2019 as 10 h 18 min no horário solar local (desconsidere fuso-horários). A altura da torre é de 150 m (sem se levar em consideração a antena no topo). Sabendo que a linha rosa possui 25 m na escala da figura, e que a razão entre o tamanho da linha vermelha (sombra da torre) e o da amarela é 8, 52, calcule:\n\n(a) (10 pontos) A declinação do Sol no dia em que a imagem foi retirada. Considere que o Equinócio de Outono se deu no dia 23 de setembro e que o Sol se move com velocidade angular constante na eclíptica.\n\n(b) (20 pontos) A latitude do local da torre.",
+      "dicas": [
+        "Use a relação entre o tamanho da sombra e a altura para encontrar a distância zenital do Sol.",
+        "Aplicar a Lei dos Cossenos na esfera terrestre para relacionar latitude, declinação solar e ângulo horário."
+      ],
+      "resolucao": "Solution:\n\n(a) Ângulo percorrido pelo Sol na eclíptica: $\\theta = \\frac{360}{365.24} \\cdot 15 \\text{ dias} = 14,78$'\n\nPortanto, pela lei dos senos para triângulos esféricos:\\$n\\sin$(δ) $/ \\sin(\\epsilon) = \\sin(\\theta) / \\sin(90^\\circ)$\\n\\delta_d = -5,8'$(b) Primeiro, vamos calcular a distância zenital do Sol: Fazendo as devidas conversões de escala para encontrarmos o tamanho da sombra: 8, 52 = h_sombra /$$25 \\Rightarrow h_sombra = 213 m$$Agora, podemos calcular a altura e a distância zenital do Sol no momento da imagem: \\nh_d =$$arctan(150/213) \\Rightarrow h_d = 35,15$$' e z_d = 54,85' Agora calcularemos o Ângulo Horário do Sol no momento da fotografia: H_d = 10 h 18 min - 12 h = -1 h 42 min = -25,5' Portanto , com a Lei dos Cossenos: \\ncos(z_d) =$$sin(90^\\circ -$$δ$$_d) \\cdot sin(90^\\circ - \\phi) \\cdot$$cos(H_d) +$$cos(90^\\circ -$$δ$$_d) \\cdot cos(90^\\circ - \\phi$$)\\$$n\\cos$$(54,85') =$$cos(\\phi) \\cdot$$sin(95,83'$$) \\cdot$$cos(25,5') +$$sin(\\phi) \\cdot$$cos(95,83')$$Fazendo x =$$sin(\\phi$$) e expandindo a equação, encontramos: 0, 8166x^2 + 0, 1170x - 0, 4748 =$$0 \\Rightarrow x = 0$$, 6942 ou x = -0, 8375 Como o local se encontra no Hemisfério Norte,$$sin(\\phi$$) > 0. Logo,$$sin(\\phi$$) = 0, 6942. Desse modo, teremos que: \\$$n\\phi =$$arcsin(0, 6942) = 43,95' (latitude do local).$$",
+      "ferramentas": [
+        "Lei dos Senos para Triângulos Esféricos",
+        "Cálculo da Distância Zenital do Sol"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular o ângulo percorrido pelo Sol na eclíptica entre 23 de setembro e 08 de outubro",
+          "peso": 18
+        },
+        {
+          "id": "c2",
+          "etapa": "Determinar a declinação do Sol usando a lei dos senos para triângulos esféricos",
+          "peso": 24
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular o tamanho da sombra da torre com base na escala fornecida",
+          "peso": 18
+        },
+        {
+          "id": "c4",
+          "etapa": "Determinar a altura e distância zenital do Sol no momento da imagem",
+          "peso": 24
+        },
+        {
+          "id": "c5",
+          "etapa": "Calcular o ângulo horário do Sol usando a hora solar local",
+          "peso": 16
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020P1GA-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q08_fig1.png",
+          "legenda": "Figura 1 (Página 14)"
+        }
+      ],
+      "enunciado": "8. (Corpo Luminoso - 30 pontos) Um estranho corpo luminoso foi detectado no c\\u00e9u noturno terrestre! Foi descoberto que este estava a uma dist\\u2014ancia de 2, 40 UA da Terra e que sua trajet\\u00f3ria pertencia ao plano da Ecl\\u00edptica. Soube-se, tamb\\u00e9m, que havia um blueshift de 0, 0650 nm do corpo quando se observava sua emiss\\u2013ao em um comprimento de onda de laborat\\u00f3rio igual a 524 nm. Sabendo que, no momento da observa\\u00e7\\u00e3o, o movimento aparente do corpo no c\\u00e9u terrestre era de 35, 0 \\\"{hora e que a dist\\u2014ancia angular entre o corpo e o Sol (visto da Terra) era de 90, 0\\\" , calcule:\n\n(a) (5 pontos) A velocidade do corpo no referencial do Sol em km{s no momento da observa\\u00e7\\u00e3o. Considere, para fins de aproxima\\u00e7\\u00e3o, que o corpo se encontrava no z\\u00eanite do observador.\n\n(b) (10 pontos) A dist\\u2014ancia peri\\u00f3elica do corpo em UA. Qual o formato da \\u00f3rbita? Desconsidere a atra\\u00e7\\u00e3o gravitacional de qualquer planeta sobre o corpo.\n\n(c) (15 pontos) O intervalo de tempo decorrido (em anos) para o corpo ir da posi\\u00e7\\u00e3o em que estava quando foi observado at\\u00e9 a posi\\u00e7\\u00e3o de seu peri\\u00f3elio. Explique qualquer aproxima\\u00e7\\u00e3o utilizada.",
+      "dicas": [
+        "Use o Efeito Doppler para calcular a velocidade radial do corpo.",
+        "Calcule a distância periélica usando a relação entre excentricidade e parâmetros orbitais."
+      ],
+      "resolucao": "Solution:\n\n(a) Pelo Efeito Doppler, podemos escrever:\n\n$\\frac{\\Delta \\lambda}{\\lambda_0} = \\frac{v_{radial}}{c}$\n\nSubstituindo $\\Delta \\lambda = 0, 0650$ nm e $\\lambda_0 = 524$ nm na equa\\u00e7\\u00e3o do efeito Doppler, obtemos: $v_{radial} = 7, 40 \\text{ km/s}$\n\nPara a velocidade tangencial, teremos que:\n\n$v_{tangencial} = \\frac{d\\theta}{dt} \\cdot r$,\n\nonde $r$ –e a dist\\u00f4ncia do objeto  a Terra e $\\frac{d\\theta}{dt}$ –e o movimento pr\\u00f3prio do corpo como visto da Terra. Fazendo as devidas convers\\u00f5es, obtemos: $v_{tangencial} = 16, 9 \\text{ km/s}$\n\nCom isso, podemos obter a velocidade do corpo em rela\\u00e7\\u00e3o ao Sol:\n\n$V = \\sqrt{v^2_{radial} + v^2_{tangencial}} = 18, 5 \\text{ km/s}$\n\n(b) Dist\\u2014ancia do corpo ao Sol:\n\n$d^2 = 1, 002^2 + 2, 40^2 \\Rightarrow d = 2, 60 \\text{ UA}$\n\nEquacionando a energia do sistema, temos:\n\n$\\frac{v^2}{2} - \\frac{GM}{d} < 0$\n\nLogo, a \\u00f3rbita –e EL\\u00edPTICA.\n\nDesse modo, podemos igualar a soma da energia cin\\u00e9tica e potencial com a energia total da \\u00f3rbita:\n\n$\\frac{v^2}{2} - \\frac{GM}{d} = -\\frac{GM}{2a}$\n\nPerceba que:\n\n$tan \\beta = \\frac{v_{radial}}{v_{tangencial}} = \\frac{7, 40}{16, 9} \\Rightarrow \\beta = 23, 6'$\n\n$tan \\gamma = \\frac{2, 4}{1, 0} \\Rightarrow \\gamma = 67, 4'$\n\nAssim, a partir da figura, podemos escrever:\n\n$cos(\\gamma - \\beta) = e \\Rightarrow e = cos(43, 8') \\Rightarrow e = 0, 722$\n\nDe esse modo, a menor dist\\u00e2ncia ser\\u00e1:\n\n$d_{perielio} = a(1 - e) = 0, 723 \\text{ UA}$\n\n(c) Pela Terceira Lei de Kepler, podemos encontrar o per\\u00edodo da \\u00f3rbita do objeto:\n\n$\\frac{a^3}{T^2} = 1 \\Rightarrow T = 4, 19 \\text{ anos}$\n\nDa Lei das \\u00c1reas (ou Segunda Lei de Kepler):\n\n$A = \\frac{t}{T} \\cdot A_{elipse}$\n\nPortanto, teremos:\n\n$A_{elipse} = \\pi ab$ e $A = \\pi ab - a e b$,\n\nsendo que $b = \\frac{a}{\\sqrt{1 - e^2}}$\n\nDesse modo, podemos escrever:\n\n$t = \\frac{\\pi a^2 \\sqrt{1-e^2} }{4} - \\frac{a^2 e \\sqrt{1-e^2}}{2}$\n\nSubstituindo os valores, encontramos:\\n\\nt = 0,566 anos\n\n![Figura 2 (Página 15)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q08_fig2.png)\n\n![Figura 3 (Página 16)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q08_fig3.png)",
+      "ferramentas": [
+        "Efeito Doppler (relação de deslocamento de onda)",
+        "Lei das Áreas (Segunda Lei de Kepler)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 17
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 33
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 50
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020P1GA-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q09_fig1.png",
+          "legenda": "Figura 1 (Página 18)"
+        }
+      ],
+      "enunciado": "9. (Juventauro - 70 pontos) Juvelino é um amante da astrofotografia que passa noites a fio observando o céu. Ele possui um telescópio refletor de diâmetro 40 cm e razão focal $f = 9, 0$. No jornal astronômico, saiu a notícia que um novo cometa foi descoberto, o qual foi apelidado de Juventauro pelo astrônomo amador. Juventauro possui uma órbita elíptica, praticamente no plano da eclíptica, com latus rectum $l = 2, 48$ UA e excentricidade $e = 0, 71$. Ele também se move no mesmo sentido de translação da Terra. Considere que esse cometa possui albedo 1 e é um corpo esférico.\n\n(a) (15 pontos) Quando o cometa se encontra na sua configuração de menor distância possível em relação à Terra, sua magnitude tem valor 7 mag. Sendo assim, calcule a menor magnitude possível do cometa quando o mesmo se encontra no afélio, por favor.\n\n(b) (7 pontos) É possível que Juvelino consiga ver Juventauro quando ele se encontra no afélio? Justifique.\n\nPara conseguir identificar melhor o cometa, Juvelino instalou uma câmera CCD de 2048 × 2048 pixels, sendo cada pixel um quadrado de lado 9 µm. O tempo mínimo de detecção da câmera é de 250 s para um objeto com magnitude 19 mag no filtro V.\n\n(c) (8 pontos) O astrônomo conseguiu calibrar perfeitamente o sistema para que o telescópio acompanhe Juventauro no afélio. Na configuração do item a, qual o tempo mínimo de exposição necessário para que Juvelino identifique o cometa?\n\n(d) (8 pontos) Na verdade, Juvelino percebeu que o objeto demorou mais do que esperado para ser identificado pelo CCD. Foram exatos 300 s de exposição. Ele já conhecia o tempo teoricamente ideal (calculado no item c), porém não sabia o valor da profundidade óptica da atmosfera. Sabendo que o Juventauro se encontra no zênite, ajude-o e calcule esse valor.\n\nSubitamente, quando o cometa se encontra no afélio, sofre uma explosão isotrópica, formando uma grande nuvem de partículas que reflete toda a radiação incidente. O gráfico abaixo foi feito por Juvelino e identifica a mudança de magnitude do cometa, em detrimento da explosão, em função do tempo. Ele já possui correção de extinção atmosférica.\n\n(e) (16 pontos) Sabendo que, no momento da explosão, Juventauro se encontra em oposição, estime a densidade de partículas no dia 1/11/2007. O diâmetro angular da nuvem é $1, 83^\\circ$.\n\nConsidere que, nesse caso, a magnitude é proporcional à área de reflexão, a densidade é pequena o suficiente para que as partículas não se sobreponham, e a distribuição de partículas na nuvem é isotrópica.\n\nAconteceu algo bem interessante. Algumas partículas, após a explosão, ficaram estáticas em relação ao Sol. Para o item posterior, assuma que a radiação é totalmente absorvida por essas partículas estáticas, que elas são esféricas e possuem densidade $\\rho = 5, 75 \\times 10^2$ kg/m³ e que o Sol emite monocromáticamente em $\\lambda = 500$ nm. Despreze a atração gravitacional da própria nuvem e de planetas.\n\n(f) (16 pontos) Calcule o diâmetro delas. Se esse diâmetro fosse duplicado, o que aconteceria?",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solution:\n\n(a) Vamos achar os principais elementos da órbita usando a equação polar da elipse. No latus rectum:\n\n$l = \\frac{a(1 - e^2)}{1 + e\\cos 90^\\circ} \\Rightarrow a = 5$ UA $\\Rightarrow r_p = 1, 45$ UA $\\Rightarrow r_a = 8, 55$ UA\n\nO fluxo recebido pelo observador proveniente do cometa é proporcional a:\n\n$F \\propto \\frac{\\sigma}{d^2}$\n\nOnde $\\sigma$ é a área de seção transversal do cometa, $d_{cometa}$ a distância do sol ao cometa e $d'_{cometa}$ a distância do observador ao cometa. Portanto, utilizando a fórmula de Pogson, temos:\n\n$m_{min} - 7 = -2,5 \\log ( \\frac{(r_p - 1)^2 r^2}{(r_a - 1)^2 r^a} ) \\Rightarrow m_{min} = 17,0$\n\n(b) Como o diâmetro da lente objetiva do telescópio é maior que o diâmetro da pupila, a magnitude limite observada pelo telescópio é maior que a magnitude limite observada pelo olho humano, que tem valor 6. Então:\n\n$m_{lim} - 6 = 2,5 \\log ( \\frac{D^2_{objetiva}}{D^2_{pupila}} ) \\Rightarrow m_{lim} = 15,1$\n\nPortanto, como $m_{lim} < m_{min}$, Juvelino não consegue observar Juventauro nessas condições.\n\n(c) Para o objeto ser identificado pelo CCD, é necessário que uma energia mínima chegue ao pixel. Essa energia é proporcional a:\n\n$Energia \\propto F t$\n\nOnde $F$ é o fluxo recebido pelo objeto e $t$ é o tempo de exposição. Daí, como na configuração do item a a magnitude é 17:\n\n• Utilizando Pogson:\n\n$17 - 19 = -2,5 \\log \\frac{F_{17}}{F_{19}} \\Rightarrow \\frac{F_{17}}{F_{19}} = 6,31$\n\n• Utilizando a proporção:\n\n$F_{17} t_{min} = F_{19} 300 s \\Rightarrow t_{min} = 39,6$ s\n\n(d) Utilizando a mesma proporção do item anterior e chamando $\\tau$ de profundidade óptica, temos:\n\n$\\frac{F_{recebido}}{F_{17}} = \\frac{39,6s}{300s} = e^{-\\tau} \\Rightarrow \\tau = 2,02$\n\n(e) Para esse item, vamos assumir que o cometa, quando explodiu, foi dividido em $N$ partículas de mesmo tamanho. Sendo $r$ o raio de cada partícula e $R$ o raio do cometa antes da explosão, temos que, por conservação de massa:\n\n$\\frac{4 \\pi r^3 N}{3} = \\frac{4 \\pi R^3}{3} \\Rightarrow \\frac{r}{R} = N^{-1/3}$\n\nPelo gráfico, deduz-se que a magnitude após a explosão é aproximadamente 2. Portanto, utilizando a mesma relação de proporção do item a para relacionar a área total refletora e a área do cometa, temos:\n\n$2 - 17 = -2,5 \\log ( \\frac{N \\pi r^2}{\\pi R^...}$",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2020-2020P1GA-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "10. (Desaparecimento de Polaris - 80 pontos) Polaris ($\\alpha$ UMi) subitamente desapareceu!\n\nNathan, Katarine e Lais, astrônomos de ponta, começam um intenso debate: qual o melhor método para determinar a posição do Polo Celeste Norte? Cada um propõe um procedimento distinto.\n\n**(a)** (5 pontos) Ao aplicar qualquer método, obtemos a posição de um Polo Imaginário. A distância angular entre esse Polo Imaginário e o Polo Celeste real determina o erro associado ao método. Sendo assim, calcule o erro do método utilizado antes do desaparecimento de Polaris.\n\nPara tanto, considere que o procedimento mais consagrado era simplesmente tomar Polaris como o Polo Imaginário.\n\n**(b)** (10 pontos) Nathan sugere um método semelhante ao que utilizamos no hemisfério sul: prolongar a distância entre Circitores ($\\varepsilon$ UMi) e Yildun ($\\delta$ UMi) 1 vez no sentido norte, partindo de Yildun. Obtemos, assim, o ponto PCN1. Calcule o erro do método de Nathan.\n\n**(c)** (10 pontos) Katarine tem uma ideia parecida: prolongar a distância entre Merak ($\\beta$ UMa) e Dubhe ($\\alpha$ UMa) 5 vezes em direção ao norte, partindo de Dubhe. Obtemos, assim, o ponto PCN2. Determine o erro associado ao método de Katarine.\n\n**(d)** (30 pontos) Lais foi mais audaciosa: prolongar a distância entre Merak ($\\beta$ UMa) e Dubhe ($\\alpha$ UMa) e também a distância entre Circitores ($\\varepsilon$ UMi) e Yildun ($\\delta$ UMi). O ponto de intersecção entre os dois prolongamentos seria o PCN3.\n\nNovamente, determine o erro associado a este método.\n\n**(e)** (5 pontos) Qual o método fornece um Polo Imaginário mais próximo ao real após o desaparecimento de Polaris?\n\n**(f)** (30 pontos) Carrit, um pesquisador muito atento, estava observando Polaris em seu observatório particular em South Bend ($\\varphi = 41{,}67^\\circ$) no momento do \"desaparecimento\" do astro. Ele notou que no exato instante da culminação inferior da estrela, ela se desprendeu da esfera celeste e continuou seu movimento com velocidade tangencial (constante) perpetuamente.\n\nApós um ano, quais as coordenadas de altura e azimute (medido a partir do norte) de Polaris que Carrit medirá em seu observatório? Determine também essas coordenadas após um tempo extremamente longo. Assuma que a esfera celeste rotaciona e a Terra permanece parada.\n\nDados:\n\n| Estrela | Ascensão Reta | Declinação |\n| --- | --- | --- |\n| $\\alpha$ UMa | $11\\text{h }05\\text{m }00\\text{s}$ | $+61^\\circ 38' 24''$ |\n| $\\beta$ UMa | $11\\text{h }03\\text{m }05\\text{s}$ | $+56^\\circ 16' 15''$ |\n| $\\alpha$ UMi | $2\\text{h }58\\text{m }15\\text{s}$ | $+89^\\circ 21' 05''$ |\n| $\\delta$ UMi | $17\\text{h }25\\text{m }38\\text{s}$ | $+86^\\circ 34' 16''$ |\n| $\\varepsilon$ UMi | $16\\text{h }43\\text{m }55\\text{s}$ | $+82^\\circ 00' 00''$ |",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n**(a)** Para o método atual, seja $\\theta_A$ a distância angular entre o Polo Celeste Norte e o Polo Imaginário. Nessa primeira situação, o erro é simplesmente a distância angular entre o Polo e Polaris:\n\n$$\\theta_A = 90^\\circ - \\delta_p = 90^\\circ - 89^\\circ 21' 05'' \\iff \\theta_A = 38' 55''$$\n\n**(b)** Faremos uma representação esquemática:\n\n$$\\begin{cases} \\theta_1 = \\text{erro angular do método} \\\\ \\theta = \\text{distância angular } \\delta\\text{ UMi} - \\varepsilon\\text{ UMi} \\end{cases}$$\n\nPara qualquer ângulo $\\beta$, usaremos a notação de ângulo complementar: $\\bar{\\beta} = 90^\\circ - \\beta$.\n\nDefinimos: $\\Delta\\alpha = \\alpha_\\delta - \\alpha_\\varepsilon = 41\\text{m }43\\text{s} = 10{,}429167^\\circ$.\n\n**(i)** Determinando $\\theta$ pela lei dos cossenos:\n\n$$\\cos\\theta = \\sin\\delta_\\varepsilon \\sin\\delta_\\delta + \\cos\\delta_\\varepsilon \\cos\\delta_\\delta \\cos\\Delta\\alpha \\iff \\theta = 4{,}668930^\\circ$$\n\n**(ii)** Determinar $B$ pela lei dos senos:\n\n$$\\frac{\\sin B}{\\cos\\delta_\\delta} = \\frac{\\sin\\Delta\\alpha}{\\sin\\theta} \\iff B = 7{,}643552^\\circ$$\n\n**(iii)** Calcular $\\theta_1$ a partir do triângulo $\\varepsilon - \\text{PCN1} - \\text{PCN}$:\n\n$$\\cos\\theta_1 = \\sin\\delta_\\varepsilon \\cos 2\\theta + \\cos\\delta_\\varepsilon \\sin 2\\theta \\cos B \\iff \\theta_1 = 1^\\circ 45' 46''$$\n\n**(c)** O método de resolução será bem semelhante: $\\Delta\\alpha_2 = 1\\text{min }55\\text{s} = 0{,}479167^\\circ$.\n\nSeja $\\kappa$ a distância angular entre $\\alpha\\text{ UMa}$ e $\\beta\\text{ UMa}$:\n\n**(i)**\n\n$$\\cos\\kappa = \\sin\\delta_\\beta \\sin\\delta_\\alpha + \\cos\\delta_\\beta \\cos\\delta_\\alpha \\cos\\Delta\\alpha_2$$\n\n**(ii)**\n\n$$\\frac{\\sin C}{\\cos\\delta_\\alpha} = \\frac{\\sin\\Delta\\alpha_2}{\\sin\\kappa} \\iff C = 2{,}430587^\\circ$$\n\n**(iii)**\n\n$$\\cos\\theta_2 = \\sin\\delta_\\beta \\cos 6\\kappa + \\cos\\delta_\\beta \\sin 6\\kappa \\cos C \\iff \\theta_2 = 1^\\circ 59' 07''$$\n\nObs: Katarine é uma astrônoma de ponta. Nem pense em dizer que $\\Delta\\alpha_2 \\approx 0$ e calcular apenas a diferença de declinações! Isso levaria a um valor de $\\theta_2 = 1^\\circ 30' 51''$ (suficiente para ultrapassar o método de Nathan).\n\n**(d)** Para resolvermos esse problema, usaremos a lei dos 4 elementos. Além disso, os resultados intermediários dos itens (b) e (c) serão úteis.\n\n$$\\Delta\\alpha_3 = \\alpha_{\\delta\\text{ UMi}} - \\alpha_{\\beta\\text{ UMa}} = 6\\text{h }22\\text{min }33\\text{s} = 95{,}637500^\\circ$$\n\nNo item (c) vimos que o prolongamento $\\beta - \\alpha\\text{ UMa}$ passa bem próximo ao PCN, isto é, acima de $\\varepsilon$ e $\\delta\\text{ UMi}$.\n\nUsaremos 2 vezes a lei dos 4 elementos:\n\n$$\\cos b \\cos C = \\cot a \\sin b - \\cot A \\sin C$$\n\n**(i)** Do primeiro triângulo:\n\n$$\\sin\\delta_\\beta \\cos(\\Delta\\alpha_3 + E) = \\cot\\theta_3 \\cos\\delta_\\beta - \\cot C \\sin(\\Delta\\alpha_3 + E)$$\n\nHá duas incógnitas ($E$ e $\\theta_3$, pois $C$ foi calculado anteriormente).\n\n**(ii)** Para o outro triângulo esférico:\n\n$$\\sin\\delta_\\varepsilon \\cos(\\Delta\\alpha + E) = \\cot\\theta_3 \\cos\\delta_\\varepsilon - \\cot B \\sin(\\Delta\\alpha + E)$$\n\nHá as mesmas duas incógnitas da equação anterior.\n\nSistema obtido:\n\n$$\\begin{cases} \\sin\\delta_\\beta \\cos(\\Delta\\alpha_3 + E) + \\cot C \\sin(\\Delta\\alpha_3 + E) = \\cot\\theta_3 \\cos\\delta_\\beta \\\\ \\sin\\delta_\\varepsilon \\cos(\\Delta\\alpha + E) + \\cot B \\sin(\\Delta\\alpha + E) = \\cot\\theta_3 \\cos\\delta_\\varepsilon \\end{cases}$$\n\nEssa equação é facilmente resolvida usando-se as identidades trigonométricas:\n\n$$\\begin{cases} \\cos(a + b) = \\cos a \\cos b - \\sin a \\sin b \\\\ \\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b \\end{cases}$$\n\nDesenvolvendo-se a expressão e rearranjando-a ($\\cos E$ à esquerda):\n\n$$\\cos E \\left[ \\frac{\\tan\\delta_\\beta \\cos\\Delta\\alpha_3 + \\cot C \\sin\\Delta\\alpha_3}{\\cos\\delta_\\beta} - \\frac{\\tan\\delta_\\varepsilon \\cos\\Delta\\alpha + \\cot B \\sin\\Delta\\alpha}{\\cos\\delta_\\varepsilon} \\right] = \\sin E \\left[ \\frac{\\tan\\delta_\\beta \\sin\\Delta\\alpha_3 - \\cot C \\cos\\Delta\\alpha_3}{\\cos\\delta_\\beta} - \\frac{\\tan\\delta_\\varepsilon \\sin\\Delta\\alpha + \\cot B \\cos\\Delta\\alpha}{\\cos\\delta_\\varepsilon} \\right]$$\n\nSubstituindo-se os valores numéricos:\n\n$$\\tan E = \\frac{25{,}385472}{57{,}026651} \\iff E = 23{,}996286^\\circ$$\n\nRetomando-se uma das expressões do sistema, calcula-se:\n\n$$\\theta_3 = 1^\\circ 35' 06''$$\n\n**(e)** Apesar de mais complexo, o método proposto por Lais possui o menor erro.\n\n**(f)** A esfera celeste e o eixo de coordenadas serão:\n\nNo exato instante da culminação inferior:\n\n$$\\begin{cases} \\omega = \\text{velocidade angular da esfera celeste} \\\\ R = \\text{raio da esfera celeste} \\\\ \\vec{V}_p = \\omega R \\cos\\delta\\,\\hat{j} \\implies \\text{a velocidade de Polaris apenas altera a coordenada } y \\\\ h_p = \\Phi - (90^\\circ - \\delta) = \\delta + \\Phi - 90^\\circ \\\\ A_p = 0^\\circ \\\\ |x_p| = R \\cos h_p \\\\ y_p = 0 \\\\ z_p = R \\sin h_p \\end{cases}$$\n\nSubstituindo-se alguns valores numéricos:\n\n$$\\begin{cases} \\omega = \\frac{2\\pi}{T_s} \\quad (\\text{sendo } T_s \\text{ o período sideral}) \\\\ t = 1\\text{ ano} \\\\ \\delta = 89^\\circ 21' 05'' \\\\ h_p = 41{,}02^\\circ \\end{cases}$$\n\nApós Polaris se deslocar:\n\n$$\\begin{cases} x_t = x_p \\\\ y_t = 0 + v_p t = \\omega R \\cos\\delta\\,t \\quad (t \\text{ é o tempo decorrido desde o desprendimento da estrela}) \\\\ z_t = z_p \\end{cases}$$\n\nTemos, assim, após 1 ano:\n\n$$\\tan h = \\frac{z_t}{\\sqrt{x_t^2 + y_t^2}} = \\frac{R \\sin h_p}{\\sqrt{(R \\cos h_p)^2 + (\\omega R \\cos\\delta\\,t)^2}} \\iff h = 1{,}44^\\circ$$\n\nApós um tempo muito longo, $y_t$ tende a infinito e $\\tan h_f$ tende a zero:\n\n$$\\tan h_f = \\frac{R \\sin h_p}{\\sqrt{(R \\cos h_p)^2 + (\\omega R \\cos\\delta\\,t)^2}} \\to 0 \\iff h_f = 0^\\circ$$\n\nPara o azimute:\n\n$$\\cos A = \\frac{x_t}{\\sqrt{x_t^2 + y_t^2}} = \\frac{\\cos h_p}{\\sqrt{(\\cos h_p)^2 + (\\omega \\cos\\delta\\,t)^2}}$$\n\nApós 1 ano: $A = 88{,}34^\\circ$.\n\nSe $t$ for muito grande, a fração tende a $0$ e, portanto:\n\n$$\\cos A_f = \\frac{x_t}{\\sqrt{x_t^2 + y_t^2}} \\to 0 \\iff A_f = 90^\\circ$$\n\n![Figura 1 (Página 22)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q10_fig1.png)\n\n![Figura 2 (Página 23)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q10_fig2.png)\n\n![Figura 3 (Página 23)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q10_fig3.png)\n\n![Figura 4 (Página 24)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q10_fig4.png)\n\n![Figura 5 (Página 24)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q10_fig5.png)\n\n![Figura 6 (Página 25)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q10_fig6.png)\n\n![Figura 7 (Página 26)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q10_fig7.png)\n\n![Figura 8 (Página 27)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p1ga_q10_fig8.png)",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    }
+  ]
+}

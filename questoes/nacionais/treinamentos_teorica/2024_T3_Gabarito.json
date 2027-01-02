@@ -1,0 +1,277 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2024-2024T3GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "enunciado": "Entre Paredes (10 pontos)\n\nUm observador está localizado na latitude ϕ ≈ 40° N, no ponto A. Duas paredes perpendiculares entre si (com altura de 5 metros) estão à sua frente. A figura abaixo mostra a vista do observador a partir do zênite. A distância do observador até cada uma das paredes é de 10 metros.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t3ga_q01_fig1.png)\n\nEntre as estrelas que estão sempre visíveis ao observador, qual é a declinação mínima? (a flecha da figura aponta em direção ao norte, ao longo do eixo de simetria das paredes).",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20°"
+        },
+        {
+          "letra": "B",
+          "texto": "30°"
+        },
+        {
+          "letra": "C",
+          "texto": "40°"
+        },
+        {
+          "letra": "D",
+          "texto": "50°"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Use a relação entre latitude e declinação para estrelas sempre visíveis.",
+        "Calcule os ângulos zenitais dos pontos de intersecção das paredes com o céu."
+      ],
+      "resolucao": "Solução: Seja P o ponto mais alto de intersecção das duas paredes e Q o ponto superior mais próximo do observador. Por geometria, as distâncias zenitais desses pontos são\n\n$z_P = \\tan^{-1}\\left(\\frac{10}{\\sqrt{2} \\cdot 5}\\right)$\n\n$z_Q = \\tan^{-1}\\left(\\frac{10}{5}\\right)$\n\nAinda, a diferença de azimute entre Q e P é $\\Delta A = 45^\\circ$. A borda superior da parede, projetada na esfera celeste, forma um arco de círculo máximo. Pela lei dos 4 elementos, o ângulo $\\beta = \\angle QPZ$ é tal que\n\n$\\cot \\beta = \\frac{\\sin \\Delta A + \\cos \\Delta A \\cdot \\cos z_P}{\\sin z_P}$\n\nA distância $\\delta_P$ do ponto P ao polo celeste norte é\n\nO complemento da declinação da estrela pedida no enunciado corresponde à distância entre o polo celeste norte e o arco de círculo máximo formado pela borda superior da parede. Pela lei dos senos:\n\n$\\frac{\\sin 90^\\circ}{\\sin \\delta_P} = \\frac{\\sin \\beta}{\\sin (90^\\circ - \\delta_{\\text{min}})}$\n\nPortanto, $\\delta_{\\text{min}} = 90^\\circ - \\arcsin\\left(\\frac{\\sin \\beta}{\\sin 90^\\circ}\\right)$",
+      "ferramentas": [
+        "Geometria esférica (lei dos 4 elementos)",
+        "Relações entre latitude e declinação"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2024-2024T3GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. Telescópio Kleperiano (10 pontos)\n\nA objetiva e a ocular de um telescópio são lentes simétricas duplamente convexas feitas de vidro com um índice de refração $n \\approx 1.5$. O telescópio é ajustado ao infinito quando a separação entre a objetiva e a ocular é $L_0 = 16$ cm. Determine a distância $L$ que separa a objetiva e a ocular do telescópio ajustado ao infinito quando há água no espaço entre a objetiva e a ocular $n_W \\approx 1.3$.",
+      "dicas": [
+        "Use a Equação do Dioptro Esférico para calcular o foco efetivo da objetiva e ocular com água.",
+        "Aplicar a relação $R_o = 2(n - 1)f_o$ para lentes duplamente convexas."
+      ],
+      "resolucao": "Solução: Seja $f_{ob}$ o comprimento focal da objetiva e $f_{oc}$ o comprimento focal da ocular, sabemos que a distância inicial é dada por:\n\n$$L_0 = f_{ob} + f_{oc}$$\n\nApós a adição de água no tubo do telescópio, teremos que, pela Equação do Dioptro Esférico, o foco efetivo $f_{ef}$ da objetiva poderá ser calculado por:\n\n$$\\frac{1}{f_{ef}} = \\left( n - 1 \\right) \\frac{1}{R_o} + \\left( n_W - 1 \\right) \\frac{1}{R_o}$$\n\nLogo:\n\n$$f_{ef} = \\frac{n_W R_o}{2n - n_W - 1}$$\n\nSabemos, contudo, pela Equação dos Fabricantes de Lentes, que:\n\n$$R_o = 2(n - 1)f_{ob}$$\n\nentão:\n\n$$f_{ef} = \\frac{2n_W (n - 1) f_{ob}}{2n - n_W - 1}$$\n\nAnalogamente, o foco efetivo da ocular $f_{ef}$ é dado por:\n\n$$f_{ef} = \\frac{2n_W (n - 1) f_{oc}}{2n - n_W - 1}$$\n\nAssim, temos que:\n\n$$L = f_{ef} + f_{ef}$$\n\nSubstituindo os valores numéricos ($n = 1.5$, $n_W = 1.3$), obtemos que:\n\n$$L = 30 \\text{ cm}$$",
+      "ferramentas": [
+        "Equação do Dioptro Esférico para lentes com índice de refração variável",
+        "Relações geométricas das lentes duplamente convexas"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T3GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "3. Trânsito Diferente (10 pontos)\n\nConsidere um planeta que realiza uma órbita elíptica de semi-eixo maior $a = 4 \\, \\text{UA}$ e excentricidade $e = 0.4$ ao redor de uma Super Gigante Vermelha de massa $M_s = 25 \\, M_d$. Observadores na Terra observam diminuições periódicas no fluxo da estrela devido aos trânsitos planetários que duram, em média, $\\Delta t = 167$ dias.\n\nSabe-se que os momentos de alinhamento central dos trânsitos ocorrem sempre no apoastro e que ocasionam uma variação de magnitude $\\Delta m = 0.000001$. Com base nisso:\n\n(a) (8 pontos) Encontre o raio $R_s$ da estrela em termos do raio do Sol.\n\n(b) (2 pontos) Encontre o raio $r_p$ do planeta em termos do raio de Júpiter.",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n(a) Este item pode ser resolvido por simples geometria. Primeiramente, imagine um sistema de coordenadas cartesianas com um eixo x no semieixo maior e um eixo y paralelo ao semieixo menor, com origem no foco que contém a estrela. Uma vez que o observador está vendo o trânsito na direção do apoastro, a coordenada $y$ do planeta no início do trânsito corresponde ao raio $R_s$ da estrela.\n\nPodemos achar essa coordenada usando a famosa Equação de Kepler:\n\n$$M = E - e \\sin E$$\n\nEm que $M = \\omega t = 2\\pi t / P$ se trata da anomalia média e $E$ é o que chamamos de anomalia verdadeira. $t$ é o tempo que se passou desde a última passagem do planeta pelo periastro.\n\nDevido à segunda Lei de Kepler e a simetria da elipse, sabemos que:\n\n$$\\frac{a^2}{b^2} = \\frac{1}{(1 - e)^2}$$\n\nA partir da Terceira Lei de Kepler:\n\n$$P^2 = \\frac{4\\pi^2}{G M_s} a^3$$\n\nLogo:\n\n$P = 584$ dias\n\nIterando, encontramos que $E = 1.7392$ rad.\n\nDa geometria, sabe-se que $y = b \\sin E = \\frac{a}{\\sqrt{1 - e^2}} \\sin E$. Com essa informação, finalmente:\n\n$R_s = 776 \\, R_{\\text{sol}}$\n\n(b) É uma aproximação pertinente dizer que o fluxo observado da estrela é proporcional a sua área que é observada. Dito isso:\n\n$$\\frac{F}{F_0} = \\frac{R_s^2 - r_p^2}{R_s^2} = 1 - \\left(\\frac{r_p}{R_s}\\right)^2$$\n\nUma vez que temos a variação total de magnitude, veja que, pela Equação de Pogson:\n\n$$\\Delta m = -2.5 \\log_{10} \\left( \\frac{F}{F_0} \\right)$$\n\nO que nos leva a, finalmente:\n\n$r_p = 7.42 \\, R_{\\text{jup}}$",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T3GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "4. Neutrinos Cósmicos (15 pontos)\n\nNeste problema, vamos calcular a relação entre a temperatura da radiação cósmica de fundo e a temperatura dos neutrinos cósmicos após a aniquilação de elétrons e pósitrons, usando a conservação de entropia.\n\nSabemos que quando a temperatura do universo era aproximadamente 10^10 K (≈ 1 MeV), os neutrinos cósmicos se desacoplaram. Após este evento, na temperatura de 5×10^9 K (≈ 0.5 MeV), os pares elétron-pósitron se aniquilaram e após isso, não interagiram mais com outras partículas.\n\nA aniquilação ocorre conforme a equação:\n\ne^- + e^+ → γ + γ\n\nresultando na produção de dois fótons.\n\nEsta produção de fótons retarda a taxa de resfriamento da radiação cósmica de fundo.\n\nA lei de conservação da entropia no universo é dada por:\n\ndS/dt = 0\n\nonde a é o fator de escala e S é a densidade de entropia, que é dada pela soma das densidades de entropia de cada partícula compondo o universo. Assuma a seguinte expressão para a densidade de entropia de um bóson:\n\ns_b $= \\frac{2\\pi^2}{45} g_b T^3$\n\nonde T_b é a temperatura da partícula e g_b é o grau de liberdade ou número de espécies da partícula. Para um férmion, a expressão é a mesma exceto por um fator multiplicativo adicional de 7/8.\n\nApós a aniquilação dos pares elétron-pósitron, calcule a razão entre a temperatura dos neutrinos cósmicos e a temperatura dos fótons da radiação cósmica de fundo. Sabemos que os elétrons e pósitrons têm dois estados de spin cada um. Você pode considerar que apenas fótons, elétrons e pósitrons contribuem para a entropia do universo de maneira significativa.",
+      "dicas": [
+        "Revise os conceitos de Astrofísica Estelar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução: Inicialmente, há uma alta temperatura e um equilíbrio térmico entre fótons e neutrinos. Quando a temperatura diminui, os elétrons e pósitrons se aniquilam formando fótons, o que afeta a temperatura dos fótons mas não a dos neutrinos, pois elas já estão desacopladas. A densidade de entropia do universo deve permanecer a mesma antes e depois da aniquilação dos elétrons e pósitrons.\n\nAntes da aniquilação, ela possui contribuições de fótons, elétrons e pósitrons. Após a aniquilação, ela inclui apenas contribuições de fótons. Para os fótons, temos g_γ = 2, pois possuem dois estados de polarização. Para o elétron e o pósitron, g_e = $g_{e^+}$ = 2, pois possuem dois estados de spin.\n\nComo fótons são bósons e elétrons/pósitrons são férmions, a densidade de entropia antes da aniquilação é:\n\ns_0 $= \\left(\\frac{2}{1} + \\frac{7}{8}\\right) \\cdot \\frac{2\\pi^2}{45} T^3 = \\frac{11}{2} \\cdot \\frac{2\\pi^2}{45} T^3$_γ,0\n\nApós a aniquilação, apenas os fótons contribuem:\n\ns_f = $2 \\cdot \\frac{2\\pi^2}{45} T^3$_γ,f\n\nComo o fator de escala não muda significativamente durante a aniquilação, podemos igualar as duas:\n\n$\\frac{11}{2} T^3$_{γ,0} = 2 T^3_{γ,f}\n\n$T_{γ,f}$/$T_{γ,0}$ $= \\left(\\frac{11}{4}\\right)$^{1/3}\n\nComo os neutrinos se desacoplaram antes da aniquilação, sua temperatura escala com a expansão do universo:\n\nT_ν ∝ 1/a\n\nComo a conservação de entropia afeta somente a temperatura dos fótons, a temperatura dos neutrinos depois da aniquilação permanece relacionada com a temperatura antes da aniquilação através de:\n\n$T_{ν,f} = T_{γ,0}$\n\nAssim, a razão entre $T_{ν,f}$ e $T_{γ,f}$ é:\n\n$\\frac{T_{ν,f}}{T_{γ,f}} = \\frac{T_{γ,f}}{T_{γ,0}} = \\left(\\frac{11}{4}\\right)$^{1/3}",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T3GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap02",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "5. Parâmetros de Distância (30 pontos)\n\nA distância de luminosidade $d_L$ é definida em termos da relação entre a magnitude absoluta $M$ e a magnitude aparente $m$ de um objeto astronômico: $M = m + 5\\log_{10}(d_L) - 5$, e a distância de ângulo diâmetro $d_A$ é definida em termos do tamanho físico $x$ de um objeto e do tamanho angular $\\theta$ do objeto visto da Terra: $d_A = \\frac{x}{\\theta}$. A distância radial comóvel $d_C$ é semelhante à distância própria, mas leva em consideração a expansão do universo, resultando em uma distância que não muda no tempo; é igual para a distância própria $d_P$ no momento.\n\n**(a)** (10 pontos) Mostre que a distância de luminosidade é dada por $d_L = d_C(1 + z)$ e que a distância de ângulo diâmetro é dada por $d_A = \\frac{d_C}{1 + z}$.\n\n**(b)** (5 pontos) A intensidade luminosa de uma fonte distante depende do redshift da forma: $I \\propto (1 + z)^m$. Determine o valor do expoente $m$.\n\n**(c)** (15 pontos) Em um universo Einstein-de Sitter (plano e composto apenas por matéria não relativística), um objeto de magnitude absoluta $M = 2,80$ é medido como tendo redshift $z = 1$ e abrange 102 kly de diâmetro. Determine seu diâmetro angular $\\theta$ e magnitude aparente $m$ como visto da Terra.",
+      "dicas": [
+        "Use a relação entre distância comóvel e redshift para calcular a distância luminosidade.",
+        "A intensidade luminosa é inversamente proporcional ao quadrado do fator de expansão do universo."
+      ],
+      "resolucao": "Solução:\n\n(a) O fluxo de um objeto muda por um fator de $\\frac{1}{(1 + z)^2}$ a medida que o universo expande. O primeiro fator de $\\frac{1}{1 + z}$ acontece porque o comprimento de onda dos fótons aumenta por um fator de $1 + z$, resultando no decrescimento da energia de cada fóton por esse fator. O segundo fator de $\\frac{1}{1 + z}$ vem do fato de que o intervalo de detecção desses fótons é $(1 + z)$ vezes maior do que o intervalo entre duas sucessivas emissões de fótons. Daí:\n\n$F = \\frac{L}{4\\pi d_L^2} = \\frac{L}{4\\pi d_C^2(1 + z)^2}$\n\nA distância do diâmetro ângular é $d_A = \\frac{D}{\\delta \\theta}$ onde $D$ é o diâmetro do objeto e $\\delta \\theta = \\frac{D}{d_C}$. Perceba que o $D$ é medido no momento da emissão do fóton $t_1$:\n\n$d_A = d_C(1 + z)$\n\n(b) É meio intuitivo que:\n\n$I \\propto (1 + z)^{-4}$\n\n(c) Perceba que:\n\n$\\frac{dc}{dt} = 2c_H \\left[1 - \\frac{1}{\\sqrt{1 + z}}\\right] = 2 \\cdot \\frac{299792458 \\, m/s}{67.80 \\, km/s/Mpc} \\cdot \\left[1 - \\frac{1}{\\sqrt{2}}\\right] = 7.993 \\times 10^{25} \\, m$\n\n$d_A = \\frac{dc}{1 + z} = 3.997 \\times 10^{25} \\, m$\n\n$\\theta = \\frac{102.000 \\, ly}{3.997 \\times 10^{25} \\, m} = 2.41 \\times 10^{-5} \\, rad$\n\n$m = 46.37$",
+      "ferramentas": [
+        "Relação de distância comóvel $d_C$ e redshift $z$",
+        "Cálculo do diâmetro angular em universo Einstein-de Sitter"
+      ],
+      "capituloRelacionado": "M3 · Cap. 02 — Extinção e Módulo de Distância",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T3GA-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "6. Sinais de Rádio (35 pontos)\n\nConsidere um satélite em órbita heliocêntrica com semi-eixo maior $a = 3 \\, \\text{UA}$, excentricidade $e = 0.3$ e inclinação orbital em relação ao plano da eclíptica $i = 30^\\prime$. Utiliza-se o satélite para pesquisas científicas, de modo que são enviados sinais em frequência de rádio $f_0 = 100 \\, \\text{Hz}$ periodicamente à Terra. Sabendo que no instante inicial $t = 0$ o satélite está em seu periélio e está alinhado com a Terra, estando no nodo ascendente de sua órbita, responda:\n\n**(a)** (10 pontos) Calcule a anomalia verdadeira $\\theta$ do satélite passados 50 dias desde o instante inicial de alinhamento.\n\n**(b)** (10 pontos) Calcule as coordenadas eclípticas do satélite $(\\lambda_S, b_S)$ e da Terra $(\\lambda_\\prime, b_\\prime)$ passados 50 dias desde o instante inicial de alinhamento e suas respectivas variações temporais: $\\dot{\\lambda}_S$, $\\dot{b}_S$ e $\\dot{\\lambda}_\\prime$, $\\dot{b}_\\prime$.\n\n**(c)** (5 pontos) Encontre uma expressão literal para os vetores posição do satélite $\\vec{r}_S$ e da Terra $\\vec{r}_\\prime$ passados 50 dias desde o instante inicial de alinhamento em função dos parâmetros mencionados no enunciado e no item anterior. Obtenha também a expressão para o vetor da distância $\\vec{r}$ entre o satélite e a Terra.\n\n**(d)** (10 pontos) Determine, por fim, a frequência $f$ dos sinais do satélite recebidos pela Terra passados 50 dias desde o alinhamento.",
+      "dicas": [
+        "Use as equações de Kepler para calcular a anomalia verdadeira.",
+        "As coordenadas eclípticas da Terra são fixas no plano da eclíptica, mas o satélite orbita em inclinação."
+      ],
+      "resolucao": "Solução:\n\n(a) Para resolução desse item, devemos primeiramente calcular a anomalia excêntrica do satélite passados 50 dias desde o instante inicial. Para isso, acompanhe:\n\n$$M = E - e \\sin E$$\n\nsubstituindo o valor de $M$:\n\n$$\\frac{GM}{a^3} t = E - e \\sin E$$\n\nsubstituindo os valores numéricos e iterando, encontramos o valor de $E$. Portanto, conseguimos calcular a anomalia verdadeira $\\theta$ pela seguinte relação:\n\n$$a(1 - e \\cos E) = a(1 - e^2) \\frac{1 + e \\cos \\theta}{1}$$\n\nou seja:\n\n$$\\theta = \\arccos \\left( \\frac{1 - e^2}{e} (1 - e \\cos E) - 1 \\right)$$\n\n(b) As coordenadas eclípticas da Terra podem ser calculadas por:\n\n$$\\lambda_\\prime = \\omega_\\prime t$$\n\ne\n\n$$b_\\prime = 0$$\n\nJá as do satélite, devem ser calculadas por trigonometria esférica. Acompanhe a figura:\n\n![Figura 1 (Página 10)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t3ga_q06_fig1.png)\n\nTemos:\n\n$$\\lambda_S = \\arctan(\\tan \\theta \\cos i)$$\n\ne\n\n$$b_S = \\arcsin(\\sin \\theta \\sin i)$$\n\ne suas variações temporais podem ser calculadas por:\n\n$$\\dot{\\lambda}_S = \\frac{\\sec^2 \\theta \\cos i}{1 + (\\tan \\theta \\cos i)^2} \\cdot \\frac{GM(1 - e^2)}{r^2}$$\n\ne\n\n$$\\dot{b}_S = \\frac{\\cos \\theta \\sin i}{1 - (\\sin \\theta \\sin i)^2} \\cdot \\frac{GM(1 - e^2)}{r^2}$$\n\n(c) Nesse caso, teremos que:\n\n$$\\vec{r}_\\prime = r_\\prime \\cos(\\omega_\\prime t) \\hat{x} + r_\\prime \\sin(\\omega_\\prime t) \\hat{y}$$\n\ne\n\n$$\\vec{r}_S = r_S \\cos \\lambda_S \\cos b_S \\hat{x} + r_S \\sin \\lambda_S \\cos b_S \\hat{y} + r_S \\sin b_S \\hat{z}$$\n\nentão:\n\n$$\\vec{r} = (r_S \\cos \\lambda_S \\cos b_S - r_\\prime \\cos(\\omega_\\prime t)) \\hat{x} + (r_S \\sin \\lambda_S \\cos b_S - r_\\prime \\sin(\\omega_\\prime t)) \\hat{y} + (r_S \\sin b_S) \\hat{z}$$\n\n(d) Calculando o módulo de $\\vec{r}$, obtemos que:\n\n$$r = \\sqrt{r^2_\\prime + r^2_S - 2 r_\\prime r_S \\cos b_S \\cos(\\lambda - \\omega_\\prime t)}$$\n\nEntão, para obter a velocidade radial do satélite, basta derivar a expressão acima, tal que:\n\n$$v_r = \\frac{d}{dt} r = r_S \\dot{r}_S + r_\\prime \\dot{r}_S \\sin b_S \\cos(\\lambda - \\omega_\\prime t) + r_\\prime \\dot{r}_S \\cos b_S \\sin(\\lambda - \\omega_\\prime t)(\\dot{\\lambda} - \\omega_\\prime)$$\n\ne\n\n$$f = \\frac{f_0}{1 + \\frac{v_r}{c}}$$",
+      "ferramentas": [
+        "Equações de Kepler (anomalia média, excêntrica e verdadeira)",
+        "Trigonometria esférica para coordenadas eclípticas"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T3GA-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2024_2024t3ga_q07_fig1.png",
+          "legenda": "Figura 1 (Página 12)"
+        }
+      ],
+      "enunciado": "7. Star Wars (35 pontos)\n\nA nave Millennium Falcon, enquanto fugia dos soldados do Império Sith, adentrou uma nuvem esférica de raio $R$ preenchida uniformemente por poeira de densidade $\\rho$. Sabe-se que as partículas de poeira, durante o percurso da nave, sofrem colisões elásticas e, portanto, não são acretadas. Para essa questão, pode-se aproximar a nave para um disco de espessura $\\epsilon$, raio $r$ e massa $M$. Sabe-se que a nave está se movendo com velocidades relativísticas, visando fugir o mais rápido possível de seus inimigos, e que sua velocidade inicial é $v_0$.\n\n**(a)** (15 pontos) Mostre que a magnitude da força de arrasto atuante na nave, no referencial do laboratório, é dada por:\n\n$$F = \\frac{8\\gamma^2 \\rho r \\epsilon v^2}{3}$$\n\nem que $\\gamma$ é o fator de Lorentz da nave.\n\n**(b)** (20 pontos) Calcule o tempo total $t_0$ que a nave permanece na nuvem de poeira, no referencial do laboratório.\n\nDado: Se necessário, use que:\n\n$$\\int \\frac{dx}{x^2\\sqrt{1 - x^2}} = -\\frac{\\sqrt{1 - x^2}}{x} + C$$\n\n$$\\int \\frac{dx}{\\sqrt{1 + x^2}} = \\operatorname{arcsinh}(x) + C$$",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n**(a)** Para calcular a força de arrasto resultante, devemos considerar as colisões das partículas de poeira na nave, supostas elásticas, no referencial da nave (índices com apóstrofo $'$):\n\nA variação de momento na horizontal pode ser calculada pela expressão:\n\n$$dp' = \\gamma \\rho' v (1 + \\cos 2\\theta)\\,dV'$$\n\nem que $dV'$ é o volume percorrido pelas partículas de poeira até colidirem com o cilindro.\n\nPerceba que, no referencial do laboratório, $\\gamma\\rho = \\rho'$. Assim, usando que $dV' = v r\\,d\\theta \\cos\\theta\\,\\epsilon\\,dt'$, obtemos:\n\n$$F'_x = \\frac{\\Delta p'}{\\Delta t'} = \\gamma^2 \\rho v^2 r \\epsilon \\int_{-\\pi/2}^{\\pi/2} (1 + \\cos 2\\theta)\\cos\\theta\\,d\\theta$$\n\nPerceba que, pela transformação de forças paralelas ao movimento na relatividade restrita:\n\n$$F_x = F'_x$$\n\nAssim:\n\n$$F = \\gamma^2 \\rho v^2 r \\epsilon \\int_{-\\pi/2}^{\\pi/2} (1 + \\cos 2\\theta)\\cos\\theta\\,d\\theta = \\frac{8\\gamma^2 \\rho r \\epsilon v^2}{3}$$\n\n**(b)** Para resolver esse item, precisaremos utilizar a Segunda Lei de Newton relativística para a nave. Ou seja:\n\n$$\\gamma^3 M \\frac{dv}{dt} = -\\frac{8\\gamma^2 \\rho r \\epsilon v^2}{3}$$\n\nAssim:\n\n$$\\gamma \\frac{dv}{dt} = -\\frac{8 \\rho r \\epsilon v^2}{3M}$$\n\nSubstituindo o valor de $\\gamma$, usando inicialmente $c = 1$, e manipulando:\n\n$$\\int_{v_0}^{v} \\frac{dv}{v^2\\sqrt{1 - v^2}} = -\\frac{8\\rho \\epsilon r}{3M} \\int_0^t dt$$\n\nPela integral dada no enunciado, obtemos então que:\n\n$$\\frac{\\sqrt{1 - v^2}}{v} - \\frac{\\sqrt{1 - v_0^2}}{v_0} = \\frac{8\\rho \\epsilon r}{3M} t$$\n\nIsolando $v = \\frac{dx}{dt}$ e integrando ao longo do diâmetro $2R$ da nuvem:\n\n$$\\int_0^{2R} dx = \\int_0^{t_0} \\frac{dt}{\\sqrt{1 + \\left(\\frac{3M\\sqrt{1 - v_0^2} + 8\\rho \\epsilon r v_0 t}{3M v_0}\\right)^2}}$$\n\nUtilizando a segunda integral dada no enunciado:\n\n$$2R = \\frac{3M}{8\\rho \\epsilon r}\\left[\\operatorname{arcsinh}\\left(\\frac{3M\\sqrt{1 - v_0^2} + 8\\rho \\epsilon r v_0 t_0}{3M v_0}\\right) - \\operatorname{arcsinh}\\left(\\frac{\\sqrt{1 - v_0^2}}{v_0}\\right)\\right]$$\n\nLogo, restaurando o fator $c$ para ajustar as unidades:\n\n$$t_0 = \\frac{3M}{8\\rho \\epsilon r c}\\sinh\\left[\\frac{16 R \\rho \\epsilon r}{3M} + \\operatorname{arcsinh}\\left(\\frac{\\sqrt{1 - v_0^2/c^2}}{v_0/c}\\right)\\right] - \\frac{3M\\sqrt{1 - v_0^2/c^2}}{8\\rho \\epsilon r v_0}$$\n\n![Figura 2 (Página 12)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t3ga_q07_fig2.png)",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T3GA-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "8. Abóbolua (35 pontos)\n\nA malvada bruxa Paula Henrica lançou um feitiço na noite de Halloween que transformou a Terra em um disco plano de densidade superficial de massa $\\sigma_0$ e raio $R$. Brabinela, que inicialmente estava dormindo, acorda exatamente no centro do disco. Assustada, ela corre desesperadamente para frente e acaba sendo presa, devido a sua ação precipitada, em pequenas oscilações radiais de amplitude $r_0 < R$.\n\nSabendo que a Terra mantém seu movimento de rotação em torno de um eixo perpendicular a sua superfície e passa pelo seu centro, porém com duração sincronizada ao do período de oscilação de Brabinela, responda:\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t3ga_q08_fig1.png)\n\n**(a)** (15 pontos) Mostre que o módulo do campo gravitacional radial atuante em Brabinela, quando a uma distância $r = \\eta R$ do centro do disco, pode ser calculada pela expressão:\n\n$$g = \\frac{2G\\sigma_0}{\\pi} \\int_{0}^{\\pi/2} \\ln\\left( \\frac{1 + \\eta\\cos\\theta}{1 - \\eta\\cos\\theta} \\right) \\cos\\theta\\,d\\theta$$\n\n**(b)** (5 pontos) Mostre que para pequenas oscilações, ou seja $\\eta \\to 0$, o módulo do campo radial atuante em Brabinela se reduz para: $g = \\frac{\\pi G \\sigma_0 r}{R}$ e encontre a equação de movimento e o período de oscilações radiais de Brabinela no referencial girante.\n\n**(c)** (10 pontos) Devido a rotação terrestre, em um referencial externo, Brabinela estará se movimentando tanto radialmente quanto longitudinalmente. Sabendo disso, mostre que a trajetória de Brabinela, em relação a um referencial externo, é uma elipse de curva: $r_p(\\theta) = \\frac{A}{1 + B\\cos\\theta}$ e encontre os valores das constantes $A$ e $B$.\n\n**(d)** (5 pontos) Por fim, no referencial de Brabinela, a Lua movimenta-se rapidamente no céu, de modo que seu movimento resulta na imagem aparente de uma abóbora (elipsoide). Encontre o ângulo sólido total $\\Phi$ ocupado pela apavorante Abóbolua no céu. Considere que a distância da Lua a Terra permaneça inalterada e igual a $d_{TL} > R$, que a Lua se localiza no eixo de rotação da Terra, e que seu raio é $R_L > r_0$.",
+      "dicas": [
+        "Use o princípio da superposição para calcular o campo gravitacional do disco plano.",
+        "Para pequenas oscilações, utilize a aproximação η → 0 e simplifique a expressão logarítmica."
+      ],
+      "resolucao": "Solução:\n\n(a) Para resolver essa questão, acompanhe a seguinte figura:\n\nUma pequena área dentro de uma cunha na figura acima tem uma massa $\\sigma r\\,dr\\,d\\theta$. Então, no ponto dado $P$, a magnitude do campo devido a esta pequena área é $\\frac{\\sigma r\\,dr\\,d\\theta}{4\\pi\\epsilon_0 r^2} = \\frac{\\sigma\\,dr\\,d\\theta}{4\\pi\\epsilon_0 r}$. Mas apenas o componente vertical (no plano da página) sobrevive, o que traz um fator de $\\cos\\theta$, resultando em $\\frac{\\sigma \\cos\\theta\\,dr\\,d\\theta}{4\\pi\\epsilon_0 r}$. Se integrarmos isso de $r = 0$ até um dos $r_1$ ou $r_2$ na figura acima obtemos um resultado infinito. No entanto, a divergência de uma cunha cancela a divergência da outra, porque o campo devido ao segmento curto da cunha cancela o campo devido à parte da longa cunha até uma distância $r_1$.\n\nA parte não cancelada da longa cunha vem dos valores de $r$ variando de $r_1$ até o final em $r_2$. A componente vertical resultante do campo das duas cunhas opostas na figura acima é, portanto,\n\n$$g = \\int_{r_1}^{r_2} \\frac{G\\sigma \\cos\\theta\\,dr\\,d\\theta}{r} = G\\sigma \\ln\\left( \\frac{r_2}{r_1} \\right) \\cos\\theta\\,d\\theta.$$\n\nAgora devemos integrar este resultado ao longo de $\\theta$. Podemos integrar de $0$ a $\\pi/2$ e depois dobrar o resultado; isso cobrirá todo o disco. A tarefa agora é encontrar $r_1$ e $r_2$ em termos de $\\theta$. Podemos encontrar $r_2$ usando a lei dos cossenos no triângulo envolvendo $r_2$ na figura anterior. Isso dá $R^2 = (\\eta R)^2 + r_2^2 - 2(\\eta R)r_2 \\cos\\theta$. Resolvendo esta equação quadrática para $r_2$ e escolhendo a raiz positiva, temos\n\n$$r_2 = \\frac{R}{\\sqrt{1 - \\eta^2 \\sin^2\\theta + \\eta \\cos\\theta}}.$$\n\nO processo envolvendo $r_1$ (com o triângulo contendo o ângulo $\\pi - \\theta$) é o mesmo, exceto pela substituição de $\\cos\\theta$ com $-\\cos\\theta$. Então, integramos o resultado na equação anterior de $0$ a $\\pi/2$ e obtemos\n\n$$g = \\frac{2G\\sigma}{\\pi} \\int_{0}^{\\pi/2} \\ln\\left( \\frac{1 + \\eta\\cos\\theta}{1 - \\eta\\cos\\theta} \\right) \\cos\\theta\\,d\\theta.$$\n\n(b) Vamos agora olhar para pequenos valores de $\\eta$. Podemos ignorar termos de ordem $\\eta^2$, então o termo logarítmico na equação acima torna-se\n\n$$\\ln\\left( \\frac{1 + \\eta\\cos\\theta}{1 - \\eta\\cos\\theta} \\right) = \\ln\\left( \\frac{(1 + \\eta\\cos\\theta)^2}{1 - \\eta^2 \\cos^2\\theta} \\right).$$\n\nIntegrando de $0$ a $\\pi/2$, obtemos:\n\n$$\\int_{0}^{\\pi/2} \\cos^2\\theta\\,d\\theta = \\frac{4G\\sigma\\eta}{\\pi}.$$\n\nLogo, no referencial girante, teremos que:\n\n$$r'' = -\\frac{\\pi G \\sigma_0 r}{R} + \\omega^2 r$$\n\nEntão:\n\n$$\\omega^2 = \\frac{\\pi G \\sigma_0}{R} - \\omega_T^2$$\n\nTal que:\n\n$$\\omega = \\sqrt{\\frac{2\\pi G \\sigma_0}{R}}$$\n\nassim:\n\n$$T = 2\\pi \\sqrt{\\frac{R}{2\\pi G \\sigma_0}}.$$\n\n(c) Nesse caso, considere que inicialmente Brabinela se situava no eixo $x$, teremos que as suas coordenadas $x$ e $y$ serão representadas por:\n\n$$x(t) = r(t) \\cos(\\omega t)$$\n\ne\n\n$$y(t) = r(t) \\sin(\\omega t)$$\n\nSubstituindo o valor de $r(t)$ e utilizando artifícios trigonométricos, obtemos que:\n\n$$x(t) = \\frac{r_0}{2}(1 + \\cos(2\\omega t))$$\n\ne\n\n$$y(t) = \\frac{r_0}{2} \\sin(2\\omega t)$$\n\nManipulando as duas expressões algebricamente, encontramos que:\n\n$$\\left(x - \\frac{r_0}{2}\\right)^2 + y^2 = \\left(\\frac{r_0}{2}\\right)^2$$\n\nque é a equação de uma circunferência (elipse de excentricidade nula). Assim:\n\n$$r_p(\\theta) = \\frac{r_0}{2}$$\n\nou seja, $A = \\frac{r_0}{2}$ e $B = 0$.\n\n(d) Nessa situação, a área da Lua no céu vai ser equivalente à de uma círculo de raio:\n\n$$r_1 = r_0/2 + R_L$$\n\nentão:\n\n$$A = \\pi (r_0/2 + R_L)^2$$\n\nassim, concluímos que o ângulo sólido da Abóbolua é dado por:\n\n$$\\Phi = \\frac{\\pi(r_0/2 + R_L)^2}{d_{TL}^2}.$$\n\n![Figura 2 (Página 15)](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t3ga_q08_fig2.png)",
+      "ferramentas": [
+        "Princípio da superposição para campos gravitacionais",
+        "Aproximação de pequenas oscilações (η → 0)",
+        "Lei dos cossenos para triângulos planos"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T3GA-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "9. Separação de Massa (60 pontos)\n\nA separação de massa em aglomerados estelares é um fenômeno que ocorre em aglomerados estelares quando, após muito tempo, as estrelas mais massivas se separam significativamente das mais leves. Isso significa que, em média, as estrelas mais massivas são encontradas mais próximas ao centro do aglomerado, enquanto as mais leves são encontradas em maiores distâncias e algumas até escapam do aglomerado.\n\nPara simplificar o problema, assumimos inicialmente que as estrelas do aglomerado são semelhantes em termos de massa e velocidade, e definimos a massa total do aglomerado $M$, a massa de uma estrela $m$, o raio do aglomerado $R$, a velocidade de uma estrela no aglomerado $v$, e o número de estrelas no aglomerado $N$.\n\n**(a)** (10 pontos) Usando o teorema do virial, obtenha a velocidade quadrática média de uma estrela no aglomerado em função dos parâmetros do aglomera do. Suponha que a densidade estelar no aglomerado seja uniforme.\n\n**(b)** (10 pontos) Derive o raio efetivo de colisão, $r_{\\text{eff}}$, que é a distância em que duas estrelas, em média, colidem. Suponha que a energia potencial de uma estrela a uma distância $r_{\\text{eff}}$ de outra seja igual à energia cinética de cada estrela. Para os cálculos, assuma duas estrelas idênticas de massa média. Deixe sua resposta em termos de $R$ e $N$.\n\n**(c)** (10 pontos) Calcule o tempo de relaxação de uma estrela, $t_{\\text{relax}}$, que é o tempo máximo que uma estrela pode se mover livremente no aglomerado sem colidir com outra estrela. Expresse este tempo apenas em termos de $N$, $R$, e $v$.\n\n**(d)** (20 pontos) Até agora consideramos que todas as estrelas possuem a mesma massa. De agora em diante, a i-ésima estrela possuirá massa $m_i$ e velocidade $v_i$. Considere uma colisão entre uma estrela massiva de massa $m_A$ e uma estrela leve de massa $m_B$, com $m_A \\gg m_B$. Calcule a razão entre os tempos de relaxação da estrela leve e da estrela massiva após a colisão.\n\n**(e)** (10 pontos) Como você explicaria a separação de massa se muito tempo tivesse passado desde a formação do aglomerado ($t \\gg t_{\\text{relax}}$)?",
+      "dicas": [
+        "Use o teorema do virial para relacionar energia cinética e potencial gravitacional.",
+        "Para calcular $r_{\\text{eff}}$, equacione a energia potencial gravitacional igual à energia cinética média."
+      ],
+      "resolucao": "Solução:\n\n(a) Pelo teorema do virial, temos que\n\n$$2K = U$$\n\nOnde $K$ é a energia cinética total do aglomerado e $U$ sua energia potencial gravitacional.\n\nComo sua densidade é uniforme, sabemos que a expressão para $U$ é\n\n$$U = -\\frac{3GM^2}{5R}$$\n\nAinda, $K$ é a soma de todas as energias cinéticas:\n\n$$K = \\sum_{i=1}^{N} \\frac{m_i v_i^2}{2} = \\frac{Mv^2}{2}$$\n\nSubstituindo essas duas expressões na equação do teorema do virial, obtemos a resposta final:\n\nv $= \\sqrt{\\frac{3GM}{5R}}$\n\n(b) Pelo enunciado, quando duas estrelas estão a uma distância $r_{\\text{eff}}$ uma da outra, a energia potencial gravitacional é igual à energia cinética de uma das estrelas:\n\n$$\\frac{Gm^2}{r_{\\text{eff}}} = \\frac{mv^2}{2}$$\n\nNo caso médio, $m = \\frac{M}{N}$ e $v$ é a velocidade encontrada no item anterior. Substituindo:\n\nr_{$\\text{eff}$} $= \\frac{10R}{3N}$\n\n(c) A estrela possui um raio efetivo de colisão $r_{\\text{eff}}$. Quando ela se move por um tempo $\\Delta t$, ela varre um cilindro de volume $\\pi r_{\\text{eff}}^2 v \\Delta t$.\n\nNesse tempo, ela colide com um certo número de estrelas, dado pelo volume varrido multiplicado pela densidade numérica de estrelas:\n\n$$\\frac{3Nv r_{\\text{eff}}^2}{4R^3} \\Delta t = 1$$\n\nQuando $\\Delta t = t_{\\text{relax}}$, a estrela colide com apenas uma estrela:\n\nt_{$\\text{relax}$} $= \\frac{4R^3}{3Nv r_{\\text{eff}}^2}$.\n\nSubstituindo a expressão de $r_{\\text{eff}}$:\n\nt_{$\\text{relax}$} $= \\frac{3NR}{25v}$\n\n(d) Assumimos a colisão como sendo frontal e elástica. Nas equações de conservação de momento linear e energia, o subscrito 0 indica uma quantidade antes da colisão e f após:\n\nm_A $v_{A0}$ + m_B $v_{B0}$ = m_A $v_{Af}$ + m_B $v_{Bf}$\n\n$\\frac{1}{2}m_A v^2$_{A0} $+ \\frac{1}{2}m_B v^2$_{B0} $= \\frac{1}{2}m_A v^2$_{Af} $+ \\frac{1}{2}m_B v^2$_{Bf}\n\nEssas equações têm uma solução conhecida do estudo de colisões:\n\n$v_{Af}$ $= \\frac{m_A - m_B}{m_A + m_B} v_{A0} + \\frac{2m_B}{m_A + m_B} v_{B0}$\n\n$v_{Bf}$ $= \\frac{2m_A}{m_A + m_B} v_{A0} - \\frac{m_A - m_B}{m_A + m_B} v_{B0}$\n\nSem perda de generalidade, podemos assumir que a estrela mais massiva estava se movendo para a direita e a estrela mais leve para a esquerda antes da colisão, ambas com velocidade de módulo $v$. Ainda, utilizando a condição $m_A \\gg m_B$:\n\n$$\\frac{t_{\\text{relax},B}}{t_{\\text{relax},A}} = \\frac{v_{Af}}{v_{Bf}} = \\frac{1}{3}$$\n\n(e) Do item anterior, sabemos que, a cada colisão, uma estrela leve aproximadamente triplica sua velocidade e diminui o tempo até a próxima colisão por um fator de $\\frac{1}{3}$. Assim, ela passa a ter colisões mais frequentes do que uma estrela massiva, e adquire uma velocidade consideravelmente alta, fatores que fazem com que ela tenha uma maior tendência a se afastar do centro do aglomerado ou até escapar gravitacionalmente dele se sua velocidade for alta o suficiente.",
+      "ferramentas": [
+        "Teorema do virial",
+        "Energia potencial gravitacional",
+        "Colisões elásticas"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2024-2024T3GA-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Acreção (60 pontos)\n\nConsidere sistemas binários em que uma das estrelas é uma gigante vermelha e a outra é uma estrela de nêutrons. A estrela de nêutrons atrai matéria da gigante vermelha, formando um disco de acreção.\n\nParte dessa matéria pode passar pelo ponto de Lagrange L1 e formar um jato de acreção ao redor da estrela de nêutrons, como mostrado na figura abaixo.\n\nA gigante vermelha é definida como tendo massa igual ao do Sol e a estrela de nêutrons com massa igual a $1.4\\,M_\\odot$ e raio de 10 km. O disco de acreção resultante tem um raio de rmax medido do centro de massa da estrela de nêutrons. Finalmente, rmin é o raio da superfície da estrela de nêutrons.\n\nA taxa de acreção $\\dot{m}$ é constante e dada por $\\dot{m} = \\frac{\\Delta m}{\\Delta t}$.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2024_2024t3ga_q10_fig1.png)\n\n**(a)** (5 pontos) Se uma massa $m$ se move com um raio $r$ em uma órbita circular em um disco de acreção de massa, mostre que a energia potencial gravitacional da massa é dada por $E = -\\frac{GMm}{2r}$.\n\n**(b)** (10 pontos) Prove que quando o raio orbital da massa $m$ muda de uma quantidade $\\Delta r \\ll r$, esse raio brilhará com luminosidade $L_{ring} = \\frac{GM \\dot{m}}{2r^2}\\Delta r$.\n\n**(c)** (8 pontos) Suponha que a energia de acreção seja dissipada como radiação térmica com temperatura $T$. Prove que a luminosidade total acima e abaixo do anel fino de espessura $\\Delta r$ no raio $r$ é obtida como $L_{ring} = 4\\pi r \\sigma T^4 \\Delta r$.\n\n**(d)** (6 pontos) Determine a temperatura da superfície na parte mais interna do disco de acreção, quando a taxa de acreção é de $1.2 \\times 10^{13} \\text{ kg/s}$.\n\n**(e)** (5 pontos) Calcule o comprimento da onda eletromagnética irradiada na parte mais interna do disco de acreção.\n\n**(f)** (5 pontos) Derive a relação entre a luminosidade $L$ do jato de acreção em termos da taxa de acreção $\\dot{m}$, da velocidade da luz $c$ e da eficiência de acreção $\\eta$.\n\n**(g)** (7 pontos) A potência luminosa total de todo o disco de acreção de massa pode ser estimada a partir da equação: $L = \\frac{GM \\dot{m}}{2} \\left(\\frac{1}{r_{min}} - \\frac{1}{r_{max}}\\right)$. Sabendo disso, encontre a eficiência de acreção $\\eta_{acc}$ quando a massa é transferida para o raio de uma estrela de nêutrons, neste caso, considerando $r_{max} > r_{min}$.\n\n**(h)** (12 pontos) Determine a eficiência de combustão das reações nucleares (eficiência de queima nuclear) $\\eta_{nuc}$. Compare-a com a eficiência de acreção $\\eta_{acc}$ encontrada anteriormente.\n\n**(i)** (2 pontos) Qual processo é mais eficiente na liberação de energia? Reações de fusão nuclear no Sol ou liberação de energia através do mecanismo de acreção?",
+      "dicas": [
+        "Lembre-se que a energia potencial gravitacional para um corpo em órbita circular é dada por $E = -\\frac{GMm}{2r}$.",
+        "Use aproximações binomiais para calcular variações pequenas de raio orbital."
+      ],
+      "resolucao": "Solução:\n\n(a) Nesse caso, basta perceber que a velocidade orbital de um corpo em órbita circular é dada por:\n\n$$\\frac{mv^2}{r} = \\frac{GMm}{r^2}$$\n\nou seja:\n\n$$v = \\sqrt{\\frac{GM}{r}}$$\n\nPortanto, substituindo na fórmula da energia total,\n\n$$E = \\frac{mv^2}{2} - \\frac{GMm}{r}$$\n\nencontramos que:\n\n$$E = -\\frac{GMm}{2r}$$\n\n(b) Para uma pequena quantidade de massa $\\Delta m$ que é transferida de um raio $r$ para $r-\\Delta r$, temos que:\n\n$$\\Delta E = \\frac{GM \\Delta m}{2r} - \\frac{GM \\Delta m}{2(r + \\Delta r)}$$\n\nUtilizando aproximações binomiais, obtemos:\n\n$$\\Delta E = \\frac{GM \\Delta m}{2r^2}\\Delta r$$\n\nAssim, utilizando o fato de que a luminosidade é dada por\n\n$$L = \\frac{\\Delta E}{\\Delta t}$$\n\nconcluímos que:\n\n$$L = \\frac{GM \\dot{m}}{2r^2}\\Delta r$$\n\n(c) Nesse caso, precisamos primeiramente calcular a área do anel. Perceba que, como $\\Delta r \\ll r$, podemos aproximá-la para a de um retângulo de comprimento $2\\pi r$ e espessura $\\Delta r$, tal que:\n\n$$A = 2\\pi r \\Delta r$$\n\nPerceba que, na Lei de Stefan-Boltzmann, deveremos considerar tanto a área do anel de cima, quanto a do anel de baixo, de forma que:\n\n$$A_{eff} = 2A$$\n\nassim:\n\n$$L = A_{eff}\\sigma T^4 \\Rightarrow L = 4\\pi r \\sigma T^4 \\Delta r$$\n\n(d) Nessa situação, devemos conservar a energia dissipada pela acreção com a emitida por radiação térmica. Logo:\n\n$$4\\pi r \\sigma T^4 \\Delta r = \\frac{GM \\dot{m}}{2r^2} \\Delta r$$\n\nou seja:\n\n$$T = \\left(\\frac{GM \\dot{m}}{8\\pi \\sigma r^3}\\right)^{1/4}$$\n\nSubstituindo os valores numéricos:\n\n$$T = 6.3 \\times 10^{6} \\text{ K}$$\n\n(e) Podemos, nesse item, aplicar a Lei de Wien, de modo que:\n\n$$\\lambda = \\frac{b}{T}$$\n\nsubstituindo os valores numéricos, obtemos:\n\n$$\\lambda = 0.46 \\text{ nm}$$\n\n(f) Nesse caso, podemos utilizar a equação que relaciona massa e energia para obter a seguinte relação:\n\n$$L = \\eta \\dot{m} c^2$$\n\n(g) Nessa situação, como $r_{max} > r_{min}$, obtemos que:\n\n$$L = \\frac{GM \\dot{m}}{2 r_{min}}$$\n\nCom isso, obtemos que:\n\n$$\\eta_{acc} c^2 = \\frac{GM \\dot{m}}{2 r_{min}}$$\n\ne então:\n\n$$\\eta_{acc} = \\frac{GM}{2 r_{min} c^2}$$\n\nsubstituindo os valores numéricos, concluímos que: $\\eta_{acc}$ é calculado com base nos dados fornecidos.\n\n(h) Podemos representar a equação resultante de queima nuclear do Sol pela seguinte maneira:\n\n$$4 \\text{H} \\rightarrow \\text{He} + 2 \\nu$$\n\nCalculando a energia total liberada, obtemos:\n\n$$\\Delta E = (m_{\\text{He}} - 4 m_{\\text{p}}) c^2$$\n\nDesse modo, a eficiência total pode ser calculada pela energia liberada dividida pela inicial:\n\n$$\\eta_{nuc} = \\frac{(m_{\\text{He}} - 4 m_{\\text{p}}) c^2}{4 m_{\\text{p}} c^2} = \\frac{m_{\\text{He}}}{4 m_{\\text{p}}} - 1$$\n\nsubstituindo os valores numéricos, obtemos que:\n\n$$\\eta_{nuc} \\approx 0.7\\%$$\n\n(i) O processo de acreção é bem mais eficiente que as reações nucleares.",
+      "ferramentas": [
+        "Lei da gravitação universal",
+        "Lei de Stefan-Boltzmann",
+        "Lei de Wien"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    }
+  ]
+}

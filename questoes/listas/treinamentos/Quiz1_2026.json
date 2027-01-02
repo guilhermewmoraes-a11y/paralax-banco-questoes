@@ -1,0 +1,153 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2026-QUIZ1202-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz1202_q01_fig1.png",
+          "legenda": "Figura 1 (Página 4)"
+        }
+      ],
+      "enunciado": "Queda Livre (10 pontos) Considere um pequeno corpo em órbita de excentricidade $e$ e ao redor da Terra, de massa $M$. Em um dado momento, ele é observado com velocidade total $v$ a uma distância $r$ do centro do planeta.\n\n(a) (5 pontos) Encontre os possíveis pares $(E_1,M_1)$ e $(E_2,M_2)$ de anomalia excentrícia e anomalia média no momento de observação. Explique sucintamente por que dois pares são possíveis, e qual informação relacionada à velocidade poderia distinguir quais as anomalias no momento de observação.\n\n(b) (5 pontos) Um objeto foi arremessado de uma distância $r$ em direção ao solo, com velocidade $v$. Calcule o tempo de queda livre até que ela atinja o solo.",
+      "dicas": [
+        "Use a equação vis-viva para encontrar o semi-eixo maior da órbita.",
+        "A anomalia média é calculada pela equação de Kepler $M = E - e \\sin E$."
+      ],
+      "resolucao": "Solução:\n\n(a) Podemos encontrar o semi-eixo maior da órbita pela equação vis-viva:\n\n$$v = \\sqrt{GM \\left(\\frac{2}{r} - \\frac{1}{a}\\right)}$$\n\n$$a = \\frac{GMr}{2GM - v^2 r}$$\n\nA equação polar das cônicas, em função da anomalia excentrícia, é dada por:\n\n$$r = a (1 - e \\cos E)$$\n\nDa equação vis-viva, temos $e$ como:\n\n$$e = \\sqrt{\\frac{v^2 r}{GM} - 1}$$\n\nSubstituindo em $r$, obtemos:\n\n$$\\frac{r}{a} = 1 - e \\cos E \\Rightarrow \\cos E = \\frac{1 - \\frac{r}{a}}{e}$$\n\nPortanto, as anomalias excentrícia são:\n\n$$E_1 = \\cos^{-1}\\left(\\frac{1 - \\frac{r}{a}}{e}\\right) \\quad \\text{e} \\quad E_2 = 2\\pi - \\cos^{-1}\\left(\\frac{1 - \\frac{r}{a}}{e}\\right)$$\n\nA anomalia média pode ser encontrada pela equação de Kepler:\n\n$$M = E - e \\sin E$$\n\nPara $E_1$, o seno é positivo, e para $E_2$, o seno é negativo. Sendo assim, as anomalias médias são:\n\n$$M_1 = E_1 - e \\sin E_1 \\quad \\text{e} \\quad M_2 = E_2 - e \\sin E_2$$\n\nExistem dois pares possíveis, pois existem dois momentos distintos na órbita em que o corpo está a mesma distância e com a mesma velocidade, um em sentido de afastamento, outro em sentido de aproximação. O par $(E_1,M_1)$, no intervalo de 0 a $\\pi$ se refere à situação de afastamento, e o par $(E_2,M_2)$, entre $\\pi$ e $2\\pi$ se refere à aproximação. Poderíamos distingui-los pelo sentido da velocidade radial.\n\n(b) Os valores de $r$ e $v$ já são conhecidos para a situação inicial. Na colisão com o solo, a distância $R$ é o próprio raio da Terra, e a velocidade $V$ é encontrada por conservação de energia:\n\n$$\\frac{V^2}{2} - \\frac{GM}{R} = \\frac{v^2}{2} - \\frac{GM}{r}$$\n\n$$V = \\sqrt{v^2 + 2GM \\left(\\frac{1}{R} - \\frac{1}{r}\\right)}$$\n\nPara determinar o tempo, vamos primeiro determinar o semi-eixo maior da órbita degenerada:\n\n$$a = \\frac{GMr}{2GM - v^2 r}$$\n\nO período pode ser encontrado pela terceira lei de Kepler como:\n\n$$T = 2\\pi \\sqrt{\\frac{a^3}{GM}}$$\n\nPor fim, o tempo de queda é dado por:\n\n$$\\Delta t = T \\cdot \\left(1 - \\frac{M_{final}}{2\\pi}\\right)$$\n\n![Figura 2 (Página 6)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz1202_q01_fig2.png)",
+      "ferramentas": [
+        "Equações vis-viva",
+        "Anomalias excentrícia e média"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular o semi-eixo maior da órbita usando a equação vis-viva",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Determinar as anomalias excentrícia e média para os dois casos possíveis",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Explicar por que existem dois pares possíveis e como distinguir com a velocidade radial",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular o tempo de queda livre usando conservação de energia e a terceira lei de Kepler",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "LTREIN-2026-QUIZ1202-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. Hugo Observações (20 pontos) Durante um dos treinamentos em Barra do Piraí, Hugo decidiu realizar fotografias solares com seus alunos. Para isso, ele utilizou um telescópio catadióptrico Schmidt-Cassegrain e instalou um filtro solar polimérico que bloqueia 99,98% da luz incidente. As especificações técnicas do conjunto são:\n\n• Razão focal: $f=10$\n\n• Diâmetro do espelho principal ($D$): 300 mm\n\n• Diâmetro da obstrução do espelho secundário ($d_{obs}$): 100 mm\n\n• Tamanho físico de cada pixel ($l$): 10 $\\mu$m\n\n• Diâmetro do sensor CCD (e seu obturador): 100 mm",
+      "dicas": [
+        "Use a relação $f = R \\cdot D$ para calcular a distância focal.",
+        "A escala de placa é dada por $p = \\frac{206265 \\cdot l}{f}$."
+      ],
+      "resolucao": "Solução:\n\na) A distância focal do telescópio pode ser calculada diretamente pela razão focal e diâmetro principal:\n\n$$f = R \\cdot D = 10 \\cdot 300 = 3000\\,\\text{mm}$$\n\n$$f = 300\\,\\text{cm}$$\n\nA escala de placa em $2{pixel}$ é dada pela expressão:\n\n$$p = \\frac{206265 \\cdot l}{f} = \\frac{206265 \\cdot 0.01}{3000}$$\n\nb) O diâmetro angular do Sol é $30^\\circ = \\frac{180^\\circ}{6}$.\n\nConvertendo o diâmetro angular para número de pixels, temos:\n\n$d_{px} = 26.2$ mm. Como o sensor e o obturador possuem 100 mm de diâmetro, a imagem do Sol cabe no CCD.\n\nA área projetada (número de pixels sensibilizados) será a área do círculo:\n\n$$N_d = \\frac{\\pi p^2}{4}$$\n\nc) A energia incidente considera a área de captação descontando a obstrução do espelho secundário:\n\n$$E = F_d \\cdot \\frac{π}{4}(D^2 - d_{obs}^2) = 1367 \\cdot \\frac{π}{4}(0.3^2 - 0.1^2)\\,\\text{W}$$\n\nA parcela de energia absorvida pelo obturador metálico depende do seu albedo $\\alpha$:\n\n$$E_{abs} = (1 - \\alpha)E = (1 - 0.4) \\cdot 85.9 = 51.5\\,\\text{W}$$\n\nNo equilíbrio térmico, a potência absorvida é igual à irradiada pela Lei de Stefan-Boltzmann. A chapa metálica emite por ambas as faces, logo a área de emissão é duas vezes a área de um círculo de 100 mm:\n\n$$E_{abs} = 2 \\cdot \\frac{π D^2}{4} \\sigma (T_e^4 - T_a^4)$$\n\n$$T_e = \\sqrt[4]{\\frac{4 E_{abs}}{π D^2 \\sigma} + T_a^4}$$\n\n$T_e \\approx 233^\\circ C$ é alta o suficiente para danificar componentes plásticos e derreter conexões soldadas da placa do CCD, ilustrando o perigo de remover o filtro solar antes de desapontar o instrumento.",
+      "ferramentas": [
+        "Lei de Stefan-Boltzmann",
+        "Cálculo da área projetada do Sol"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Análise correta das afirmativas e conceitos físicos",
+          "peso": 40
+        },
+        {
+          "id": "c2",
+          "etapa": "Justificativa técnica consistente de cada item",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Classificação final correta (V/F) de todos os itens",
+          "peso": 20
+        }
+      ],
+      "temRubricaOficial": true
+    },
+    {
+      "id": "LTREIN-2026-QUIZ1202-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz1202_q03_fig1.png",
+          "legenda": "Figura 1 (Página 10)"
+        }
+      ],
+      "enunciado": "Dudu Geometrias (20 pontos) Dudu está em um sistema estelar distante, observando a órbita elíptica de um planeta ao redor de sua estrela. A estrela estava no foco $F$ da elipse; o outro foco era $F_1$. Para observar o sistema, Dudu se posiciona em um ponto fixo $P$, distante 1 UA da estrela, no plano da órbita.\n\nAo longo de uma translação, Dudu observa máximas elongações de $\\theta_1 \\approx 60^\\circ$ a leste e $\\theta_2 \\approx 30^\\circ$ a oeste. Além disso, a análise espectral do planeta aponta que seu redshift se anula em toda elongação de $\\theta_3 \\approx 15^\\circ$ a leste, independente do planeta estar em movimento direto ou retrógrado.\n\n(a) (8 pontos) Na imagem a seguir, $P$ é um ponto externo a uma elipse de focos $F_1$ e $F_2$. Os pontos $T_1$ e $T_2$ são pontos de tangência, e os pontos $A$ e $B$ são reflexões do foco $F_1$ sobre as retas $PT_1$ e $PT_2$, respectivamente. Prove que os ângulos $\\alpha$ e $\\beta$ são iguais. Esse resultado é conhecido como Teorema de Poncelet.\n\n(b) (12 pontos) Determine os valores do semi-eixo maior $a$ e da excentricidade $e$ da órbita.",
+      "dicas": [
+        "Use as propriedades da elipse para relacionar os focos e o ponto observador.",
+        "A normal à órbita corresponde a uma bissetriz do ângulo formado pelos raios focais."
+      ],
+      "resolucao": "Solução:\n\n(a) Pela construção da reflexão geométrica, a reta tangente $PT_1$ atua como a mediatriz do segmento $F_1A$, o que implica que a tangente é a bissetriz do ângulo $\\angle F_1T_1A$. Consequentemente, prolongando a reta $AT_1$, o ângulo entre essa reta e a tangente é estritamente igual ao ângulo entre o raio focal $F_1T_1$ e a própria tangente. Pela propriedade óptica fundamental das elipses, a tangente forma ângulos iguais com os raios focais no ponto de tangência. Para que essa condição angular seja satisfeita, a reta prolongada deve obrigatoriamente passar pelo segundo foco, provando que o foco refletido $A$, o ponto de tangência $T_1$ e o foco $F_2$ são colineares.\n\nAlém disso, pela simetria da reflexão, temos que $T_1F_1 = T_1A$. Aproveitando a colinearidade, a distância total do segmento é $AF_2 = AT_1 + F_2T_1$.\n\nSubstituindo a igualdade simétrica, obtemos $AF_2 = T_1F_1 + F_2T_1 = 2a$, de acordo com a própria definição de elipse. A propriedade que descreve este lugar geométrico dos focos refletidos, que sempre distam $2a$ do segundo foco, é conhecida como círculo auxiliar.\n\nPela natureza da construção das reflexões utilizando os eixos das tangentes, a distância do observador exterior $P$ aos pontos refletidos é conservada em relação à distância original de $P$ ao foco $F_1$. Dessa forma, é garantido que $PA = PB = PF_1$.\n\nAvaliando agora a geometria maior, focamos nos triângulos $\\triangle PAF_2$ e $\\triangle PBF_2$. Nós temos que: $PA = PB$ pela construção de isometria das reflexões; $AF_2 = BF_2 = 2a$ pela constância do círculo diretor e o lado $PF_2$ é compartilhado por ambos os triângulos.\n\nPelo caso de congruência Lado-Lado-Lado, concluímos que o triângulo $\\triangle PAF_2$ é estritamente congruente ao triângulo $\\triangle PBF_2$. Uma consequência geométrica direta e necessária dessa congruência é a igualdade dos ângulos centrais no vértice $P$:\n\n$$\\angle F_2PA = \\angle F_2PB$$\n\nDefinindo o ângulo fixo entre as linhas visuais dos focos a partir de $P$ como $\\angle F_1PF_2 = \\gamma$, podemos compor a soma dos ângulos.\n\nComo a tangente atua como bissetriz no triângulo formado pela reflexão, o ângulo gerado $\\angle APF_1$ corresponde a duas vezes o ângulo original, isto é, $2\\alpha$. Igualmente, para a outra tangente, o ângulo $\\angle BPF_1$ é exatamente $2\\beta$.\n\nApoiando-se na disposição da figura e na construção angular, as equações dos ângulos totais assumem a forma:\n\n$$\\angle F_2PA = \\angle F_1PF_2 + \\angle APF_1 = \\gamma + 2\\alpha$$\n\n$$\\angle F_2PB = \\angle F_1PF_2 + \\angle BPF_1 = \\gamma + 2\\beta$$\n\nIgualando as duas expressões a partir da congruência provada:\n\n$\\alpha = \\beta$\n\n(b) A observação espectroscópica constitui o fundamento físico para a resolução deste problema. Um redshift estritamente nulo indica que a componente radial da velocidade do planeta em relação ao observador é igual a zero. Como o vetor velocidade é sempre tangente à trajetória geométrica, conclui-se que a linha de visão do observador no ângulo $\\theta_3 = 15^\\circ$ deve ser perpendicular à tangente da órbita naquele instante. Em suma, a linha de visão coincide com a reta normal geométrica à elipse. Além disso, os ângulos de elongação máxima configuram os pontos de tangências entre a linha de visada e a órbita elíptica.\n\nAdotamos a linha focal $PF$ como eixo angular de referência ($0^\\circ$). As retas tangentes à órbita encontram-se aos ângulos de $-60^\\circ$ e $30^\\circ$, enquanto a reta normal está localizada a $15^\\circ$.\n\nPela propriedade de isogonalidade das tangentes traçadas a partir de um ponto exterior a uma cônica, provada no item (a), a bissetriz do ângulo entre as tangentes coincide com a bissetriz do ângulo formado pelas linhas focais $PF$ e $PF_1$ (onde $F_1$ representa o segundo foco da elipse), ou seja, $\\angle F_2PF = \\angle F_1PF_2$. A bissetriz das tangentes corresponde ao ângulo médio, cujo valor é exatamente $15^\\circ$. Sabendo que o foco $F$ encontra-se a $0^\\circ$, a linha do foco $PF_1$ deve obrigatoriamente estar posicionada no ângulo de $30^\\circ$.\n\nNota-se que a reta normal, a $15^\\circ$, coincide perfeitamente com a bissetriz focal traçada a partir de $P$. Pela propriedade óptica da elipse, a normal em um dado ponto atua como a bissetriz do ângulo interno formado pelos raios focais no ponto de contato. Para que uma reta partindo do observador $P$ seja, de forma simultânea, a bissetriz do ângulo $\\angle FPF_1$ e a bissetriz do ângulo focal na elipse, por congruência de triângulos temos que as distâncias do observador a ambos os focos sejam idênticas:\n\n$$PF_1 = PF = 1 \\text{ UA}$$\n\nRealizando a reflexão do foco $F$ através da tangente de $60^\\circ$, obtemos o ponto $F'$, o qual forma um ângulo de $120^\\circ$ com a reta de referência. O triângulo $\\triangle F'PF_1$ possui, no vértice $P$, um ângulo interno $\\angle F'PF_1 = 120^\\circ - 30^\\circ = 90^\\circ$.\n\nUsando a propriedade do círculo diretor centrado em $F_1$, a distância do foco refletido ao segundo foco corresponde à constante do eixo maior da elipse. Aplicando o Teorema de Pitágoras no triângulo retângulo $\\triangle F'PF_1$, de catetos $PF' = 1$ e $PF_1 = 1$:\n\n$$a = \\sqrt{2} \\text{ UA}$$\n\nPara determinar a excentricidade, analisamos a distância focal geométrica $FF_1 = 2ae$ no triângulo $\\triangle FPF_1$, cujo ângulo interno é de $30^\\circ$. Aplicando a Lei dos Cossenos:\n\n$$p2aeq^2 = 1^2 + 1^2 - 2 \\cdot 1 \\cdot 1 \\cdot \\cos(30^\\circ)$$\n\n$4a^2e^2 = 2 - \\sqrt{3}$\n\nSubstituindo o valor conhecido de $a^2 = \\frac{1}{2}$, obtemos:\n\n$$4 \\cdot \\frac{1}{2} \\cdot e^2 = 2 - \\sqrt{3}$$\n\n$2e^2 = 2 - \\sqrt{3}$\n\nExtraindo a raiz quadrada, encontramos a excentricidade exata:\n\n$$e = \\frac{\\sqrt{3} - 1}{2}$$\n\n![Figura 2 (Página 12)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz1202_q03_fig2.png)\n\n![Figura 3 (Página 13)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz1202_q03_fig3.png)",
+      "ferramentas": [
+        "Carta Celeste & Observação"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2026-QUIZ1202-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "5. ITA Cube (65 pontos) A ITA Cube é uma iniciativa estudantil do Instituto Tecnológico de Aeronáutica (ITA), com membros desde o primeiro até o último ano da graduação. Ela tem por objetivo projetar, construir e lançar nanossatélites para fins educacionais, proporcionando contato dos discentes com a prática de engenharia aeroespacial desde o início da graduação.\n\nSuponha que Elias, um estudante universitário, esteja no Centro Espacial do ITA ($\\phi_0 = 23^\\circ 12'\\text{ S}$, $\\lambda_0 = 45^\\circ 52'\\text{ O}$), monitorando um satélite recém-lançado em órbita baixa. O satélite orbita em sentido direto, e seus parâmetros orbitais seguem conforme o listado:\n\n• Semi-eixo maior $a = 7,20 \\times 10^6\\text{ m}$;\n\n• Excentricidade $e = 0,051$;\n\n• Inclinação (em relação ao Equador) $i = 28^\\circ 29' 1'$;\n\n• Longitude do Nodo Ascendente (em relação ao Equador) $\\Phi = 230^\\circ 07' 1'$;\n\n• Argumento do periastro $\\omega = 129^\\circ 53' 1'$;\n\nO satélite possui sensores e envia informações constantemente à estação de solo. Em determinado momento, Elias vê o satélite passar pelo seu zênite, viajando em sentido norte. Para continuar a comunicação com o satélite, ele precisa descobrir para onde deve apontar sua antena.\n\n(a) (10 pontos) Qual o tempo sideral local (TSL) no momento de observação?\n\n(b) (10 pontos) Qual a anomalia verdadeira, $\\nu$, no momento de observação?\n\n(c) (15 pontos) Qual a velocidade angular geocêntrica do satélite em ascensão reta ($\\mu_\\alpha = d\\alpha/dt$) e em declinação ($\\mu_\\delta = d\\delta/dt$)?\n\n(d) (15 pontos) 6 minutos depois, o satélite estará sobrevoando sobre quais coordenadas $(\\phi, \\lambda)$ na Terra?\n\n(e) (15 pontos) Com que altura ($h$) e que azimute ($A$) Elias observará o satélite depois dos 6 minutos terem passado?",
+      "dicas": [
+        "A anomalia excêntrica pode ajudar a responder essa questão?"
+      ],
+      "resolucao": "Solução:\n\n(a) Vamos começar com uma representação do satélite em órbita.\n\nNa figura abaixo, observamos duas representações distintas. A primeira (à esquerda) representa todos os ângulos como se fossem pertencentes ao primeiro quadrante, o que facilita a visualização, mas não é fiel aos dados fornecidos. A segunda imagem (à direita) representa a posição do satélite de forma fiel ao enunciado.\n\n[![Figura 1](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz1202_q05_fig1.png)]\n\nNo geral, teoremas de geometria desenvolvidos a partir de certas construções geométricas são dependentes das condições de existência dessas construções para se tornarem válidos. Em situações limítrofes, como ângulos nulos ou negativos, é possível que os resultados encontrados mudem de forma descontínua, impedindo sua generalidade e obrigando a análise a seguir o caso a caso.\n\nSe esse fosse o caso para os teoremas da trigonometria esférica, logo surgiriam problemas: e quando não soubéssemos como o satélite está posicionado? Teríamos que dividir o problema em intervalos e analisar caso a caso? Isso retiraria força do método e nos obrigaria a seguir etapas adicionais e inconvenientes na resolução dos problemas.\n\nNo entanto, a trigonometria esférica perfeitamente aceita triângulos que não são os mais bonitos. Por exemplo, repare que, naquele primeiro triângulo mostrado (com arcos no primeiro quadrante), o sentido de crescimento dos ângulos era norte e leste. Na figura à esquerda, os lados continuam crescendo em sentido norte e leste, mas têm valor negativo, o que os deixam a oeste e a sul do nodo. Já no triângulo à direita, os lados também continuam crescendo em sentido norte e leste, e são tão grandes que se cruzam no meio do caminho.\n\nA trigonometria esférica não vê problema em nenhum dos dois triângulos. Poderíamos, inclusive, misturar as coisas, e ter um arco negativo e outro dando a volta. Sendo assim, todas as equações deduzidas para aquele nosso primeiro triângulo (com tudo no primeiro quadrante) mantêm sua validade, desde que os sentidos de crescimento se conservem.\n\nPela lei das cotangentes:\n\n$$\\cos(\\alpha - \\Phi) \\cos(90^\\circ) = \\operatorname{sen}(\\alpha - \\Phi) \\cot(\\delta) - \\operatorname{sen}(90^\\circ) \\cot(i)$$\n\nComo o satélite está no hemisfério sul, viajando em sentido norte, $-90^\\circ < \\alpha - \\Phi < 0^\\circ$, ou seja, podemos aplicar a operação de arcosseno:\n\nComo o satélite passa pelo zênite, seu ângulo horário é nulo. Sendo assim,\n\n(b) Pela lei dos cossenos:\n\n$$\\cos(\\nu_0 + \\omega) = \\cos(\\alpha - \\Phi) \\cos(\\delta) + \\operatorname{sen}(\\alpha - \\Phi) \\operatorname{sen}(\\delta) \\cos(90^\\circ)$$\n\nPela posição do satélite (ao sul, deslocando-se em direção ao norte), sabemos que $270^\\circ < \\nu_0 + \\omega < 360^\\circ$. Ou seja, devemos corrigir o quadrante depois de usar o arcocosseno:\n\n(c) O momento angular específico do satélite é dado por:\n\n$$h = a^3 / T^{1/2}$$\n\nA distância até o satélite pode ser encontrada por meio de sua anomalia, segundo a equação polar da elipse:\n\n$$r_0 = \\frac{a(1 - e^2)}{1 + e \\cos \\nu}$$\n\nDesse modo, a velocidade tangencial é dada por:\n\n$$v_t = h / r_0$$\n\nEnquanto a velocidade angular é dada por:\n\n$$\\mu = v_t / r_0$$\n\nPara decompor essa velocidade, vamos encontrar o ângulo $\\beta$, que parte do norte em direção à trajetória em sentido retrógrado. Essa definição é útil porque, para qualquer ponto da órbita direta, $0^\\circ < \\beta < 180^\\circ$, o que nos permite utilizar o arcocosseno.\n\nPela lei dos cossenos:\n\n$$\\cos(90^\\circ - \\delta) \\cos(\\beta) = \\operatorname{sen}(90^\\circ - \\delta) \\cot(\\Delta\\theta) - \\operatorname{sen}(\\beta) \\cot(\\Delta\\alpha)$$\n\nPerceba que o termo $\\operatorname{sen}(\\delta) \\cos(\\beta)$ enquanto os termos com cotangente divergem. Embora, para valores reais, a diferença sempre retorne um resultado; a única solução para a divergência é que, no limite, o segundo membro da equação seja identicamente nulo. Isso não significa que ele se anule para valores reais, mas que os termos que compõem essa diferença podem tornar-se arbitrariamente maiores do que a diferença em si.\n\n$$\\cos(\\beta) = \\tan(\\delta) \\cot(\\nu_0 + \\omega)$$\n\n$$\\beta = \\cos^{-1}(\\tan(\\delta) \\cot(\\nu_0 + \\omega)) = 73^\\circ 00' 1'$$\n\nDiferente da projeção em geometria euclidiana, a projeção em geometria esférica deve tomar alguns cuidados.\n\nA figura abaixo representa um pequeno deslocamento angular feito de modo inclinado.\n\n[![Figura 2](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz1202_q05_fig2.png)]\n\nPela lei das cotangentes:\n\n$$\\cos(90^\\circ - \\delta) \\cos(\\beta) = \\operatorname{sen}(90^\\circ - \\delta) \\cot(\\Delta\\theta) - \\operatorname{sen}(\\beta) \\cot(\\Delta\\alpha)$$\n\nPerceba que o termo $\\operatorname{sen}(\\delta) \\cos(\\beta)$ enquanto os termos com cotangente divergem. Embora, para valores reais, a diferença sempre retorne um resultado; a única solução para a divergência é que, no limite, o segundo membro da equação seja identicamente nulo. Isso não significa que ele se anule para valores reais, mas que os termos que compõem essa diferença podem tornar-se arbitrariamente maiores do que a diferença em si.\n\n$$\\cos(\\delta) \\cot(\\Delta\\theta) = \\operatorname{sen}(\\beta) \\cot(\\Delta\\alpha)$$\n\n$$\\operatorname{sen}(\\Delta\\theta) = \\frac{\\operatorname{sen}(\\beta) \\cdot \\cos(\\Delta\\alpha)}{\\Delta\\alpha}$$\n\nPerceba que a decomposição em uma superfície esférica, diferentemente da decomposição no plano, carrega o fator $\\cos(\\delta)$. Já a decomposição da componente em declinação é similar ao análogo euclidiano. Pela lei dos cossenos:\n\n$$\\cos(90^\\circ - \\delta - \\Delta\\delta) = \\cos(90^\\circ - \\delta) \\cos(\\Delta\\theta) + \\operatorname{sen}(90^\\circ - \\delta) \\operatorname{sen}(\\Delta\\theta) \\cos(\\beta)$$\n\n(d) Vamos começar determinando o período de translação pela terceira lei de Kepler:\n\n$$T = 2\\pi \\sqrt{\\frac{a^3}{GM}}$$\n\nJá a anomalia média é determinada pela equação de Kepler:\n\n$$M = n(t - t_0),\\text{ onde } n = \\frac{2\\pi}{T}$$\n\nDepois de um tempo $\\Delta t$, a anomalia média será $M' = M + n\\,\\Delta t$\n\nA nova anomalia excêntrica pode ser determinada por muitos métodos, mas para este problema usamos:\n\n$$\\cos(\\nu) = \\frac{\\cos(E) - e}{1 - e \\cos(E)}$$\n\nComo $0^\\circ < \\nu_0 < 180^\\circ$, então $0^\\circ < E_0 < 180^\\circ$. Sendo assim, podemos utilizar o arcocosseno:\n\n$$E_0 = \\cos^{-1}\\left[\\frac{\\cos(\\nu) + e}{1 + e \\cos(\\nu)}\\right]$$\n\n(e) [Texto truncado]\n\n![Figura 3 (Página 22)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz1202_q05_fig3.png)\n\n![Figura 4 (Página 23)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz1202_q05_fig4.png)",
+      "ferramentas": [
+        "Trigonometria esférica",
+        "Lei dos cossenos",
+        "Lei das cotangentes",
+        "Equação polar da elipse"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": false
+    }
+  ]
+}

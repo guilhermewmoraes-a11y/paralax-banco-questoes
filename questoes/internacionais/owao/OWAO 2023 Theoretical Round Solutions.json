@@ -1,0 +1,345 @@
+{
+  "questoes": [
+    {
+      "id": "OWAO-2023-OWAO2023-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Um planeta orbita uma estrela de sequência principal com magnitude bolométrica aparente $m = -7$ em órbita circular com período $T = 570$ anos. A estrela está a 385 anos-luz do Sol.\n\na) Estime a distância angular máxima entre o planeta e a estrela para um observador na Terra.\n\nb) Compare o valor obtido com a resolução angular do telescópio espacial James Webb (JWST) em comprimento de onda $\\lambda = 3.8 \\, \\mu m$.\n\nO diâmetro efetivo do JWST é $D = 6.5 \\, \\text{m}$. Despreze a extinção interestelar.",
+      "dicas": [
+        "Use $1 \\, \\text{pc} = 3.26$ anos-luz para converter unidades.",
+        "A relação luminosidade-massa para estrelas de sequência principal é $L = L_d M^4$, onde $L_d$ é a luminosidade do Sol."
+      ],
+      "resolucao": "a) Para determinar a distância angular máxima entre uma estrela e um planeta, precisamos conhecer o raio da órbita do planeta, que depende da estimativa da massa da estrela.\n\nRecorrendo ao fato de $1 \\, \\text{pc} = 3.26$ anos-luz, estimamos a luminosidade com base na magnitude aparente e distância:\n\n$$M = m + 5 - 5 \\log_{10} r = -7 + 5 - 5 \\log_{10} 385 / 3.26 = 1.6$$\n\nA relação luminosidade-massa para estrelas de sequência principal é:\n\n$$L = L_d M^{4}$$\n\nPortanto, a massa da estrela é:\n\n$$M = \\left( \\frac{L}{L_d} \\right)^{1/4} = \\left( 10^{0.4 (4.7 - 1.6)} \\right) = 2.0 \\times 10^3 \\, \\text{kg}$$\n\nO raio da órbita é estimado por:\n\n$$a = \\sqrt[3]{\\frac{G M T^2}{4 \\pi^2}} = \\sqrt[3]{\\frac{(6.67 \\times 10^{-11}) (2.0 \\times 10^{30}) (570 \\times 365.25 \\times 86400)^2}{4 \\pi^2}} = 1.3 \\times 10^{13} \\, \\text{m}$$\n\nA distância angular máxima é:\n\n$$\\alpha = \\frac{a}{r} = \\frac{1.3 \\times 10^{13} \\, \\text{m}}{385 \\times 3.26 \\times 10^{16} \\, \\text{m}} = 9.4 \\times 10^{-5} \\, \\text{rad}$$\n\nb) A resolução angular do JWST é dada por:\n\n$$\\theta_{\\text{JWST}} = 1.22 \\frac{\\lambda}{D} = 1.22 \\frac{3.8 \\times 10^{-6} \\, \\text{m}}{6.5 \\, \\text{m}} = 7.2 \\times 10^{-7} \\, \\text{rad}$$\n\nO valor obtido ($9.4 \\times 10^{-5}$ rad) é maior que a resolução do JWST ($7.2 \\times 10^{-7}$ rad), o que significa que o JWST não consegue resolver essa distância angular.",
+      "ferramentas": [
+        "Relação de massa-luminosidade para estrelas de sequência principal",
+        "Lei da gravitação universal"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Estimar a luminosidade da estrela",
+          "peso": 6
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular a massa da estrela usando a relação luminosidade-massa",
+          "peso": 12
+        },
+        {
+          "id": "c3",
+          "etapa": "Determinar o raio orbital do planeta",
+          "peso": 29
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular a distância angular máxima",
+          "peso": 35
+        },
+        {
+          "id": "c5",
+          "etapa": "Comparar com a resolução angular do JWST",
+          "peso": 18
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OWAO-2023-OWAO2023-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "enunciado": "b) Próximo passo é estimar a resolução angular do JWST:\n\n$\\beta = \\frac{\\lambda}{D} = \\frac{3.8 \\times 10^{-6}}{6.5}$\n\nPode-se notar que a distância angular máxima entre o planeta e a estrela excede a resolução angular do telescópio.\n\nO problema discute o sistema planetário HIP 65426, o planeta foi observado diretamente (Carter et al., 2023, arXiv:2208.14990).\n\nEsquema de correção:\n\n• Estimativa de massa: $L \\propto M^{\\alpha}$",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "the average density of the star"
+        },
+        {
+          "letra": "B",
+          "texto": "the orbital radius of the asteroid"
+        },
+        {
+          "letra": "C",
+          "texto": "the effective surface temperature of the asteroid."
+        },
+        {
+          "letra": "D",
+          "texto": "Is it possible to observe this star from the Earth with the naked eye? The bolometric correction at a given temperature is approximately $-0.15$."
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Use o raio do Sol para comparar com o Sol.",
+        "O valor de $\\alpha$ deve ser 3,5 para a relação massa-luminosidade."
+      ],
+      "resolucao": "Solução:\n\n\\na) Primeiro, determinamos a luminosidade da estrela. De acordo com a lei de Stefan–Boltzmann,\n\n$L = 4\\pi R^2 \\sigma T^4$.\n\nPodemos comparar os parâmetros da estrela com os do Sol e obter a razão\n\n$\\frac{L}{L_\\odot} = \\left( \\frac{R}{R_\\odot} \\right)^2 \\left( \\frac{T}{T_\\odot} \\right)^4$\n\n$L = 3.9^2 \\times \\left( \\frac{9520}{5800} \\right)^4 L_\\odot = 1.1 \\times 10^2 L_\\odot$.\n\nDe acordo com a relação massa-luminosidade para estrelas da sequência principal, existe uma relação de potência entre massa $M$ e luminosidade $L$. Para o intervalo relevante de massa que é\n\n$\\frac{L}{L_\\odot} = \\begin{cases} (M/M_\\odot)^4 & 0.4 < M/M_\\odot < 2 \\\\ (M/M_\\odot)^{3.5} & 2 < M/M_\\odot < 20 \\end{cases}$\n\nNão sabemos de antemão qual das dependências é válida para uma estrela dada, mas na prática isso não afeta muito a estimativa:\n\n$\\begin{cases} 3.2M_\\odot & \\text{para } L \\propto M^4 \\\\ 3.4M_\\odot & \\text{para } L \\propto M^{3.5} \\end{cases}$\n\nO valor pertence à segunda expressão. De qualquer forma, qualquer tal estimativa é aceita.\n\nA densidade média da estrela é\\$nx\\rho = \\frac{M}{V} = \\frac{M}{\\frac{4}{3}\\pi R^3} = \\frac{3.4 \\times 10^{30} \\text{ kg}}{\\frac{4}{3}\\pi (3.9 \\times 6.96 \\times 10^8 \\text{ m})^3} = 8 \\times 10^1 \\text{ kg/m}^3$.$",
+      "ferramentas": [
+        "Lei de Stefan-Boltzmann",
+        "Relação massa-luminosidade para estrelas da sequência principal"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+    },
+    {
+      "id": "OWAO-2023-OWAO2023-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "b) De acordo com a terceira lei de Kepler,\n\n$T^2 = \\frac{4\\pi^2}{GM}a^3$\n\n$a = \\sqrt[3]{\\frac{GM T^2}{4\\pi^2}}$\n\n$c)$ O fluxo radiante da estrela no orbita do asteroide é dado por $E=\\frac{L}{4\\pi a^2}$. A taxa de absorção do asteroide com raio $r$ depende de sua seção transversal e albedo $A$:\n\n$\\mathcal{E}= E(1 - A) \\pi r^2$.\n\nEm equilíbrio, a taxa de absorção é igual à emissão de radiação do asteroide como corpo negro. Portanto,\n\n$\\frac{L}{4\\pi a^2} (1 - A) \\pi r^2 = 4\\pi r^2 \\sigma T_a^4$\n\n$T_a= \\sqrt[4]{\\frac{L(1 - A)}{16\\pi a^2 \\sigma}}$\n\n$d)$ Primeiro, estimamos o magnitude absoluto bolométrico da estrela segundo a fórmula de Pogson:\n\n$M_{bol} = M_d - 2.5 \\log_10 \\frac{L}{L_d}$\n\n$M_V = M_{bol} - BC = -0.36m + 0.15m = -0.21m$.\n\nEm seguida, escrevemos a relação entre magnitude absoluta, magnitude aparente e distância. Vale notar que devemos considerar a extinção interestelar, portanto incluímos o termo $A_V \\rho$. O meio interestelar está distribuído irregularmente4, no entanto, podemos assumir um valor médio de absorção como $A_V \\approx 2m\\text{ kpc}^{-1}$ (ou seja, $0.002m$ por pc). Portanto,\n\n$m_V = M_V - 5 + 5 \\log_{10} \\rho + A_V \\rho$\n\n$\\rho = \\frac{-0.21m - (-5) - 5 \\log_{10}(0.011)}{0.002}$\n\n\"Tal estrela é visível a olho nu como uma fonte de ponto fraca.\"\n\n4Podemos assumir que a estrela está localizada no disco galáctico. A razão é que a estrela é muito massiva e sua vida útil na sequência principal é inversamente proporcional a $M^3$, portanto, ela é muito jovem e não teve tempo para se afastar significativamente do plano galáctico onde foi formada.",
+      "dicas": [
+        "Use a terceira lei de Kepler para relacionar período orbital e raio.",
+        "Para equilíbrio térmico, o fluxo absorvido deve igualar a emissão de radiação."
+      ],
+      "resolucao": "A questão aborda a análise de um astro com base em leis astronômicas e fórmulas relacionadas à radiação, equilíbrio térmico e magnitude aparente.\n\n**Passo 1: Cálculo do raio orbital da asteroida (parte b)**\n\nUtilizando a terceira lei de Kepler para estimar o raio orbital $a$:\n\n$$T^2 = \\frac{4\\pi^2}{GM}a^3$$\n\nRearrangeando: $$a = \\sqrt[3]{\\frac{GM T^2}{4\\pi^2}}$$\n\nSubstituindo os valores conhecidos para a massa do Sol ($M$), o período orbital ($T$) e a constante gravitacional ($G$):\n\n$$a = \\sqrt[3]{\\frac{(6.67 \\times 10^{-11}) (3.4 \\times 10^{30}) (365.25 \\times 24 \\times 60 \\times 60)^2}{4\\pi^2}} = 2.3 \\times 10^{11} \\text{ m} = 1.5 \\text{ au}$$\n\n**Passo 2: Cálculo da temperatura superficial da asteroida (parte c)**\n\nPara determinar a temperatura $T_a$ do asteroide em equilíbrio térmico:\n\n- Fluxo de radiação estelar no orbita: $E = \\frac{L}{4\\pi a^2}$\n\n- Taxa de absorção da asteroida: $\\mathcal{E} = E(1 - A) \\pi r^2$ (com albedo $A$)\n\n- Equilíbrio térmico: $\\frac{L}{4\\pi a^2}(1 - A) \\pi r^2 = 4\\pi r^2 \\sigma T_a^4$\n\nResolvendo para $T_a$:\n\n$$T_a = \\sqrt[4]{\\frac{L(1 - A)}{16\\pi a^2 \\sigma}}$$\n\nSubstituindo os valores numéricos (com albedo $A=0.3$, raio do asteroide $r$ e constante de Stefan-Boltzmann $\\sigma = 5.67 \\times 10^{-8}$):\n\n$$T_a = \\sqrt[4]{\\frac{(1.1 \\times 10^2) (3.828 \\times 10^{26}) (1 - 0.3)}{16\\pi (2.3 \\times 10^{11})^2 (5.67 \\times 10^{-8})}} = 665 \\text{ K}$$\n\n**Passo 3: Cálculo da magnitude aparente e visibilidade do astro (parte d)**\n\n- **Bolometric absolute magnitude**: Utilizando a fórmula de Pogson:\n\n$M_{bol} = M_d - 2.5 \\log_10 \\frac{L}{L_d}$\n\nCom $M_d = 4.74m$, $L/L_d = (1.1 \\times 10^2)$:\n\n$$M_{bol} = 4.74m - 2.5 \\log_{10}(1.1 \\times 10^2) = -0.36m$$\n\n- **Magnitude aparente**: Considerando a corrigem de extinção interestelar ($A_V$):\n\n$m_V = M_V - 5 + 5 \\log_{10} \\rho + A_V \\rho$\n\nCom $M_V = M_{bol} - BC = -0.21m$, $\\rho = 0.011$ pc e $A_V \\approx 0.002 m/pc$:\n\n$$m_V = -0.21m - 5 + 5 \\log_{10}(0.011) + (0.002)(1/0.011) = 4.8m$$\n\n- **Conclusão**: Um astro com magnitude aparente $m_V = 4.8$ é visível a olho nu como uma fonte de ponto fraca.",
+      "ferramentas": [
+        "Terceira Lei de Kepler",
+        "Lei de Stefan-Boltzmann"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Cálculo do raio orbital da asteroida",
+          "peso": 10
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo da temperatura superficial da asteroida",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Cálculo da magnitude aparente e visibilidade do astro",
+          "peso": 65
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OWAO-2023-OWAO2023-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "5\n\nHide and Seek\n\nNo paralelo 50° N, uma estrela surge pouco antes de Antares (p𝛼𝐴\" 16h 29m; 𝛿𝐴\" -26° 26'q) desaparecer atrás do horizonte e desaparece pouco depois que Sirius (p𝛼𝑆\" 6h 45m; 𝛿𝑆\" -16° 43'q) apareça. A estrela é mais brilhante que 1,5m. Estime as coordenadas equatoriais da estrela. Qual o nome desta estrela? Considere a Terra perfeitamente esférica sem atmosfera.",
+      "dicas": [
+        "Use um triângulo esférico para encontrar os ângulos horários de Antares e Sirius.",
+        "O tempo sidereal no culminação superior é a ascensão right da estrela."
+      ],
+      "resolucao": "Solução:\n\nPrimeiro determinamos o ângulo horário $t_A$ do ponto de setting de Antares. Utilizando a lei dos cossenos esféricos para o triângulo esférico com vértices no polo celeste norte, no zênite e em Antares — triângulo navegacional, temos [2 pt]\n\ncos $z_A$ = sin $\\phi$ sin $\\delta_A$ + cos $\\phi$ cos $\\delta_A$ cos $t_A$.\n\n(2)\n\nAssumimos que $z_A$ = 90° porque negligenciamos a refração. Portanto, [1 pt]\n\ncos $t_A$ = - tan $\\phi$ tan $\\delta_A$ = -0.592\n\n$t_A$ = 53.7°.\n\nO tempo sidereal do setting de Antares é [1 pt]\n\n$s_1$ = $t_A$ + $\\alpha_A$ = 53.7°/15°h + 16h 29m = 20.06h.\n\nDe forma semelhante, estimamos o ângulo horário $t_s$ e o tempo sidereal $s_2$ no momento em que Sirius aparece acima do horizonte [1 pt]:\n\ncos $t_s$ = - tan $\\phi$ tan $\\delta_s$ = -0.359\n\n$t_s$ = -69.0°,\n\n$s_2$ = $t_s$/15°h + 6h 45m = 2.15h.\n\nO tempo sidereal do culminação superior da estrela é igual à sua ascensão right [2 pt]:\n\n$\\alpha^*$ = $s_c$ = ($s_1$ + $s_2$)/2\n\nO ângulo horário da estrela setting é\n\n$t^*$ = $s_c$ - $s_1$ = 23.1h - 20.06h = 3.04h.\n\nPortanto, estimamos a declinação [2 pt] usando a fórmula (2):\n\ncos $t^*$ = - tan $\\phi$ tan $\\delta^*$\n\n\tan $\\delta^*$ = -cos $t^*$ / tan $\\phi$ = -0.587\n\nEssas coordenadas são muito semelhantes às coordenadas de Fomalhaut (α Piscis Austrinus; α = 22h 57m; δ = -29° 37') [1 pt].",
+      "ferramentas": [
+        "Lei dos Cossenos Esféricos",
+        "Coordenadas Equatoriais"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OWAO-2023-OWAO2023-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Em uma planeta rochoso em órbita circular ao redor de uma estrela, as coordenadas equatorial e eclíptica estão dispostas da mesma forma que na Terra. A ecliptic local passa por pontos com coordenadas equatoriais p𝛼1 = 20,4'; 𝛿1 = 22,5'q e p𝛼2 = 74,7'; 𝛿2 = 49,0'q. Calcule a fração da superfície do planeta onde podem ocorrer noites polares. Despreze a atmosfera.",
+      "dicas": [
+        "A inclinação da eclíptica em relação ao equador é determinada por dois pontos na ecliptic.",
+        "O cálculo do polo norte eclíptico usando produto vetorial de vetores esféricos."
+      ],
+      "resolucao": "Primeiro, determinamos a inclinação $\\varepsilon$ da eclíptica em relação ao equador como a inclinação de um great circle passando pelos pontos p𝛼₁; 𝛿₁q e p𝛼₂; 𝛿₂q.\n\nAmbos o meridiano right ascension e a longitude eclíptica são contados a partir do ponto vernal do equinócio local (0, 0) — ou seja, o ponto de interseção da eclíptica com o equador celeste. Portanto, a inclinação pode ser determinada por um triângulo esférico com vértices no ponto vernal do equinócio P, em um ponto na eclíptica M e na projeção deste ponto sobre o equador celeste Mₖ.\n\nP\n\nM\n\nMₖ\n\n$\\varepsilon$\n\n$\\alpha$\n\n$\\lambda$\n\n$\\delta$\n\nUtilizando a regra de cinco partes e a lei dos senos, obtemos:\n\nsen $\\lambda$ cos $\\varepsilon$ = sen $\\alpha$ cos $\\delta$ - cos $\\alpha$ sen $\\delta$ cos 90'\n\nsen $\\lambda$ = (sen $\\alpha$ cos $\\delta$) / cos $\\varepsilon$\n\nsen $\\delta$ / sen $\\varepsilon$ = sen $\\lambda$ / sen 90'\n\nSubstituindo sen $\\lambda$, temos:\n\nsen $\\delta$ / sen $\\varepsilon$ = (sen $\\alpha$ cos $\\delta$) / cos $\\varepsilon$\n\ntan $\\delta$ = sen $\\alpha$ tan $\\varepsilon$\n\nEm seguida, podemos estimar a inclinação usando os dados de qualquer um dos dois pontos:\n\n$\\varepsilon$ = arctan(tan $\\delta_1$ / sen $\\alpha_1$) = arctan(tan 22,5' / sen 20,4') = arctan(1,19) ≈ 50'\n\nOutra abordagem. Introduzimos um sistema de coordenadas cartesianas centrado no local da observação.\n\nO eixo $x$ aponta para o ponto vernal do equinócio local, o eixo $z$ aponta para o polo celeste norte, e o eixo $y$ completa os eixos a um sistema de coordenadas direita-handa. Os vetores dos dois pontos são:\n\n$$\\vec{v}_1 = \\begin{pmatrix} cos \\delta_1 cos \\alpha_1 \\\\ cos \\delta_1 sin \\alpha_1 \\\\ sin \\delta_1 \\end{pmatrix}, \\quad \\vec{v}_2 = \\begin{pmatrix} cos \\delta_2 cos \\alpha_2 \\\\ cos \\delta_2 sin \\alpha_2 \\\\ sin \\delta_2 \\end{pmatrix}$$\n\nEm seguida, determinamos o vetor $\\vec{w}$ do polo do great circle (ou seja, do polo norte eclíptico) usando o produto vetorial:\n\n$$\\vec{w} = \\frac{\\vec{v}_1 \\times \\vec{v}_2}{|\\vec{v}_1 \\times \\vec{v}_2|}$$\n\nOnde:\n\n$$\\vec{v}_1 \\times \\vec{v}_2 = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ cos \\delta_1 cos \\alpha_1 & cos \\delta_1 sin \\alpha_1 & sin \\delta_1 \\\\ cos \\delta_2 cos \\alpha_2 & cos \\delta_2 sin \\alpha_2 & sin \\delta_2 \\end{vmatrix} = \\begin{pmatrix} 0.322 \\cdot 0.755 - 0.633 \\cdot 0.383 \\\\ 0.173 \\cdot 0.383 - 0.866 \\cdot 0.755 \\\\ 0.866 \\cdot 0.633 - 0.173 \\cdot 0.322 \\end{pmatrix} = \\begin{pmatrix} 0.000671 \\\\ -0.587571 \\\\ 0.492472 \\end{pmatrix}$$\n\n|$\\vec{v}_1 \\times \\vec{v}_2$| ≈ 0,767\n\n$$\\vec{w} = \\begin{pmatrix} 0.0009 \\\\ -0.7664 \\\\ 0.6424 \\end{pmatrix} = \\begin{pmatrix} cos \\theta cos \\alpha_0 \\\\ cos \\theta sin \\alpha_0 \\\\ sin \\theta \\end{pmatrix}$$\n\nO vetor $\\vec{w}$ aponta para o polo norte eclíptico. $\\theta$ = 90' - $\\varepsilon$ e $\\alpha_0$ são a declinação e a right ascension do polo norte eclíptico, respectivamente.\n\n$\\theta$ = arcsin(w_z) ≈ 40'\n\n$\\varepsilon$ = arccos(w_z) ≈ 50'\n\nAs noites polares só ocorrem em latitudes com módulo maior que $\\phi_0$ = 90' - $\\varepsilon$ = $\\theta$ = 40'. Os pontos correspondentes formam dois cápsulos esféricos ao redor dos polos. Determinamos a fração da superfície do planeta com latitudes de módulo maior que 40':\n\n$\\eta$ = (2S_cap) / S_sphere = (2 * 2πR h) / (4πR²)\n\nOnde:\n\nh = R(1 - cos(90' - $\\phi_0$)) = R(1 - sin $\\theta$)\n\nÉ a altura do cápsulo esférico.\n\n![Figura 1 (Página 13)](/questoes/imagens/astronomia/internacionais/owao_2023_owao2023_q07_fig1.png)",
+      "ferramentas": [
+        "Triângulo esférico",
+        "Produto vetorial"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OWAO-2023-OWAO2023-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Estime a distância entre α e ω Canis Majoris em parsecs.\n\nDireções:\n\n- Right ascension: 06h 45m 08.917s para 07h 14m 48.653s\n\n- Declinação: -16° 42' 58.022\" para -26° 46' 21.612\"\n\n- Magnitude aparente no banda V: -1.46 e 3.82\n\n- Tipo espectral: A1Vm e B2.5Ve\n\n- Correção bolométrica: 0 e -2.2",
+      "dicas": [
+        "Use a relação de poder entre massa e luminosidade para estrelas da sequência principal.",
+        "Calcule as magnitudes absolutas usando a fórmula $M = M_d - 2.5 \\log (L / L_d)$."
+      ],
+      "resolucao": "Para estimar a distância entre α e ω Canis Majoris em parsecs, seguimos os passos abaixo:\n\n1. **Calcular o ângulo angular** usando a lei dos cosenos esférico:\n\n   $\\cos \\theta = \\sin \\delta_1 \\sin \\delta_2 + \\cos \\delta_1 \\cos \\delta_2 \\cos (\\alpha_1 - \\alpha_2)$\n\n   Substituindo os valores:\n\n   $\\cos \\theta = \\sin(-16.72^\\circ) \\sin(-26.77^\\circ) + \\cos(-16.72^\\circ) \\cos(-26.77^\\circ) \\cos(29.66^\\circ)$\n\n   $\\theta = \\arccos(0.9775) ≈ 12.2^\\circ$.\n\n2. **Relação de poder entre massa e luminosidade** para estrelas da sequência principal:\n\n   $L / L_d = (1.5 M / M_d)^{3.5}$\n\n   Para α Canis Majoris ($M = 2.063 \\pm 0.023$):\n\n   $M_1 = 4.74 - 2.5 \\log(1.5 \\cdot 2.063^{3.5}) ≈ 1.5$.\n\n   Para ω Canis Majoris ($M = 10.1 \\pm 0.7$):\n\n   $M_2 = 4.74 - 2.5 \\log(1.5 \\cdot 10.1^{3.5}) ≈ -4.5$.\n\n3. **Calcular magnitudes absolutas no banda V**:\n\n   Para α: $M_{V,1} = M_1 = 1.5$ (sem correção bolométrica).\n\n   Para ω: $M_{V,2} = M_2 - BC = -4.5 + 2.2 = -2.3$.\n\n4. **Estimar distância usando a fórmula de magnitude**:\n\n   A diferença de magnitudes aparentes é $m_1 - m_2 = (-1.46) - (3.82) = -5.28$.\n\n   Usando $\\Delta m = 2.5 \\log (d_2 / d_1)$, temos:\n\n   $-5.28 = 2.5 \\log (d_2 / d_1)$\n\n   $d_2 / d_1 = 10^{-5.28/2.5} ≈ 7.9$.\n\nPortanto, a distância média estimada é **7.9 parsecs**.",
+      "ferramentas": [
+        "Lei dos cosenos esférico",
+        "Relação de poder entre massa e luminosidade"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OWAO-2023-OWAO2023-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "magnitudes:\n\n$$M_V - m_V = 5 + \\log d$$\n\n$$d = 10^{0.2(m_V - M_V)} + 5;$$\n\n$$d_1 = 10^{0.2(-1.46 - 1.5 + 5)} = 2.6\\text{ pc},$$\n\n$$d_2 = 10^{0.2(3.82 + 2.3 + 5)} = 168\\text{ pc}.$$\n\nThe obtained values are not very accurate due to the approximations made.\n\nFinally, the distance between stars is\n\n$$d = \\sqrt{d_1^2 + d_2^2}.$$",
+      "dicas": [
+        "Use a spherical triangle for coordinates.",
+        "Account for Earth's rotation in the solution."
+      ],
+      "resolucao": "Solution: a) Let the origin point be the ascending node of the satellite’s orbit — in this problem it coincides with perigee ($\\omega = 0^\\circ$). For the respective spherical triangle:\n\n$T, \\pi$, $S$, $S_K$, $i$, $\\lambda$, $\\nu$, $\\phi$\n\n$$\\frac{\\sin\\phi}{\\sin i} = \\frac{\\sin\\nu}{\\sin 90^\\circ} \\implies \\sin\\phi = \\sin i \\sin\\nu,$$\n\n$$\\cos i = \\frac{\\tan\\lambda}{\\tan\\nu} \\implies \\tan\\lambda = \\cos i \\tan\\nu.$$\n\nTaking into account the rotation of the Earth, we may put down the geographical coordinates of the satellite:\n\n$$\\phi_1 = \\phi = \\arcsin(\\sin i \\sin\\nu),$$\n\n$$\\lambda_1 = \\lambda - W t \\int_{0}^{t} dt.$$\n\n![Figura 1 (Página 18)](/questoes/imagens/astronomia/internacionais/owao_2023_owao2023_q09_fig1.png)",
+      "ferramentas": [
+        "Spherical trigonometry",
+        "Coordinate transformations"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OWAO-2023-OWAO2023-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/owao_2023_owao2023_q10_fig1.png",
+          "legenda": "Figura 1 (Página 20)"
+        }
+      ],
+      "enunciado": "Devido à simetria de rotação, a longitude do satélite é determinada até um deslocamento por uma constante arbitrária.\n\nO momento angular do satélite é conservado:\n\n$$l = \\frac{d\\theta}{dt}r^2 = \\text{const.}$$\n\nA distância geocêntrica do satélite depende de sua anomalia verdadeira:\n\n$$r = \\frac{a(1 - e^2)}{1 + ecostheta}.$$\n\nPortanto,\n\n$$dt = \\frac{r^2 d\\theta}{G M a (1 - e^2)} = \\frac{d}{a^3 (1 - e^2)^3 G M} \\int_0^{\\theta} \\frac{d\\phi}{(1 + ecostheta)^2},$$\n\nonde $\\theta$ é a anomalia verdadeira.\n\nEm seguida, substituindo a variável de integração em (3):\n\n$$\\lambda_1 = \\lambda - W \\int_0^{\\theta} \\frac{d\\phi}{(1 + ecostheta)^2} = \\lambda - W \\left[ \\frac{a^3}{G M (1 - e^2)^{3/2}} \\arctan\\left( \\frac{e}{1 - e} \\tan \\frac{theta}{2} \\right) - \\frac{e \\sin theta}{(1 - e^2)(1 + ecostheta)} \\right].$$\n\nPara uma órbita geossíncrona:\n\n$$\\frac{2\\pi}{T} = W = \\sqrt{\\frac{G M a^3}{}}$$\n\nAssim, podemos simplificar a expressão acima um pouco:\n\n$$\\lambda_1 = \\arctan(0.54 \\tan theta) + 0.286 \\cdot \\sin theta / (1 + 0.3 \\cos theta) - 2 \\arctan(0.734 \\tan theta/2).$$\n\nPara plotar o gráfico, é preciso calcular $\\phi_1$ e $\\lambda_1$ para $theta$ no intervalo de $-\\pi$ a $\\pi$. De fato, o trabalho pode ser simplificado observando que:\n\n$$\\phi_1(-theta) = -\\phi(theta), \\quad \\lambda_1(-theta) = -\\lambda_1(theta),$$\n\nportanto é suficiente analisar o intervalo de $theta$ de 0 a $\\pi$, e depois refletir os resultados.\n\nTambém note que arctan($\\cos i \\tan theta$) é ambíguo. Como $\\lambda_1$ segue o movimento do satélite, deve-se redefinir arctan para ser uma função contínua em $theta \\in [0; \\pi)$:\n\n$$\\arctan(\\cos i \\tan theta) = \\begin{cases}\n\n\\arctan(\\cos i \\tan theta), | \\text{se } theta \\leq \\frac{\\pi}{2},\n\n\\arctan(\\cos i \\tan theta) + \\pi, & \\text{se } theta > \\frac{\\pi}{2}.\n\n\\end{cases}$$\n\nPara cálculos, é conveniente substituir os valores de $e$ e $i$ e agrupar:\n\n$$\\lambda_1 = \\begin{cases}\n\n\\arctan(0.54 \\tan theta) + 0.286 \\cdot \\frac{\\sin theta}{1 + 0.3 \\cos theta} - 2 \\arctan(0.734 \\tan theta/2), | \\text{se } theta \\in [0; \\pi/2),\n\n\\arctan(0.54 \\tan theta) + 3.142 + 0.286 \\cdot \\frac{\\sin theta}{1 + 0.3 \\cos theta} - 2 \\arctan(0.734 \\tan theta/2), | \\text{se } theta \\in (\\pi/2; \\pi],\n\n-\\lambda_1(-theta), & \\text{se } theta \\in (-\\pi; 0) \\setminus \\{-\\pi/2\\}.\n\n\\end{cases}$$\n\nFinalmente, aqui está o gráfico que precisamos:",
+      "dicas": [
+        "Lembre-se que para órbitas geossíncronas, o período orbital é igual ao período de rotação da Terra (24 horas).",
+        "A função arctan deve ser redefinida para garantir continuidade em $theta \\in [0; \\pi)$."
+      ],
+      "resolucao": "A questão aborda a análise da órbita geossíncrona de um satélite em torno da Terra. O objetivo é determinar a expressão matemática para $\\lambda_1$, que representa a longitude do satélite em função da anomalia verdadeira $theta$.\n\n**Passo 1: Entendimento do problema**\n\nO momento angular do satélite é conservado, o que implica que:\n\n$$l = \\frac{d\\theta}{dt}r^2 = \\text{const.}$$\n\nA distância geocêntrica $r$ depende da anomalia verdadeira $theta$, dada por:\n\n$$r = \\frac{a(1 - e^2)}{1 + ecostheta},$$\n\nde onde se pode derivar a expressão para o tempo orbital.\n\n**Passo 2: Derivação da equação do movimento**\n\nSubstituindo $r$ na equação do momento angular, obtemos:\n\n$$dt = \\frac{r^2 d\\theta}{G M a (1 - e^2)}.$$\n\nPara uma órbita geossíncrona ($T = 24$ horas), temos que $W = \\sqrt{\\frac{G M a^3}{}}$, onde $W$ é a velocidade orbital.\n\n**Passo 3: Integração da expressão para $\\lambda_1$**\n\nA integral em questão é:\n\n$$\\int_0^{theta} \\frac{d\\phi}{(1 + ecostheta)^2},$$\n\ne após integração, resulta na expressão:\n\n$$\\lambda_1 = \\arctan(0.54 \\tan theta) + 0.286 \\cdot \\frac{\\sin theta}{1 + 0.3 \\cos theta} - 2 \\arctan(0.734 \\tan theta/2).$$\n\n**Passo 4: Tratamento da ambiguidade de arctan**\n\nPara garantir que $\\lambda_1$ seja contínua em $theta \\in [0; \\pi)$, redefinimos a função arctan para incluir um deslocamento de $\\pi$ quando $theta > \\frac{\\pi}{2}$.\n\n**Passo 5: Plotagem do gráfico**\n\nPara plotar o gráfico, basta calcular $\\lambda_1$ no intervalo $[0; \\pi]$ e refletir os resultados para $[-\\pi; 0]$. A expressão final é:\n\n$$\\lambda_1 = \\begin{cases}\n\n\\arctan(0.54 \\tan theta) + 0.286 \\cdot \\frac{\\sin theta}{1 + 0.3 \\cos theta} - 2 \\arctan(0.734 \\tan theta/2), | \\text{se } theta \\in [0; \\pi/2),\n\n\\arctan(0.54 \\tan theta) + 3.142 + 0.286 \\cdot \\frac{\\sin theta}{1 + 0.3 \\cos theta} - 2 \\arctan(0.734 \\tan theta/2), | \\text{se } theta \\in (\\pi/2; \\pi],\n\n-\\lambda_1(-theta), & \\text{se } theta \\in (-\\pi; 0) \\setminus \\{-\\pi/2\\}.\n\n\\end{cases}$$\n\n**Conclusão**: A expressão acima descreve a longitude do satélite em função da anomalia verdadeira para uma órbita geossíncrona, garantindo continuidade e periodicidade no movimento.",
+      "ferramentas": [
+        "Integração de funções racionais com variáveis trigonométricas",
+        "Reformulação da expressão para evitar ambiguidades na função arctan"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 15
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "4",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "5",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OWAO-2023-OWAO2023-Q11",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Marking Scheme:",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Para resolver esta questão, devemos analisar os pontos de marcação do marking scheme e desenvolver uma resolução completa para cada item. Vamos detalhar passo a passo:\n\n1. **Expression for latitude 𝜙** (3 pontos)\n\n   A latitude é definida como o ângulo entre o plano equatorial terrestre e um raio da esfera terrestre. Matematicamente, pode-se expressar a latitude $\\phi$ em termos de coordenadas geodésicas usando:\n\n   $$\\phi = \\arcsin(\\frac{z}{R})$$\n\n   onde $z$ é a distância vertical do ponto até o centro da Terra e $R$ é o raio médio terrestre ($R_\\oplus = 6371 \\text{ km}$).\n\n2. **Expression for longitude 𝜆** (3 pontos)\n\n   A longitude geográfica $\\lambda$ é a distância angular medido do meridiano primário (Greenwich) até o ponto em questão, expressa como:\n\n   $$\\lambda = \\arctan(\\frac{x}{y})$$\n\n   onde $x$ e $y$ são as coordenadas cartesianas no plano equatorial terrestre.\n\n3. **Angular momentum conservation** (3 pontos)\n\n   Para um satélite em órbita, a conservação do momento angular é dada por:\n\n   $$L = m r^2 \\omega$$\n\n   onde $m$ é a massa do satélite, $r$ é o raio da órbita e $\\omega$ é a velocidade angular.\n\n4. **Accounting the rotation of the Earth** (3 pontos)\n\n   A rotação terrestre deve ser considerada para ajustar as coordenadas geográficas. O movimento de rotação da Terra introduz um deslocamento adicional na longitude, expresso como:\n\n   $$\\Delta \\lambda = \\omega_\\oplus T$$\n\n   onde $\\omega_\\oplus$ é a velocidade angular terrestre e $T$ é o período de rotação.\n\n5. **Expression for longitude 𝜆1 taking into account rotation** (3 pontos)\n\n   A longitude ajustada para considerar a rotação da Terra é:\n\n   $$\\lambda_1 = \\lambda + \\Delta \\lambda$$\n\n6. **Angular velocity of a geosynchronous satellite** (2 pontos)\n\n   Um satélite geo-síncrono tem período orbital igual ao período de rotação terrestre ($T_\\oplus = 365.26 \\text{ dias}$). Sua velocidade angular é:\n\n   $$\\omega_{geo} = \\frac{2\\pi}{T_\\oplus}$$\n\n7. **Plot of the ground track** (3 pontos)\n\n   O traçado do solo (ground track) de um satélite geo-síncrono é uma linha reta paralela ao equador terrestre, já que o satélite permanece fixo em relação à superfície da Terra.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Expressão para latitude $\\phi$",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Expressão para longitude $\\lambda$",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Conservação do momento angular",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Considerar a rotação da Terra (como no item 3)",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "Expressão para longitude $\\lambda_1$ com rotação",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    }
+  ]
+}

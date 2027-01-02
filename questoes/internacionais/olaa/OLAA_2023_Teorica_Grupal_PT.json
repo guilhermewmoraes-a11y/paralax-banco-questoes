@@ -1,0 +1,81 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2023-GRUP-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. Astronáutica Solar (10 pontos)\n\nNa superfície do Sol, aparece uma mancha solar estacionária (sem movimento próprio) sobre o equador. Para estudá-lo, uma espaçonave é lançada para orbitar o Sol de forma que fique constantemente sobre esta mancha. Devido à construção dos instrumentos da espaçonave, ela só pode transmitir dados na direção oposto ao ponto de observação, e o ângulo do campo de visão da antena é θ = 3°.\n\na) Com que frequência e por quanto tempo o sinal deste satélite pode ser recebido na Terra?\n\nConsidere as órbitas da nave e da Terra como circulares. A órbita da Terra é considerada coincidente com o plano equatorial do Sol e da órbita da nave. O período sideral de rotação axial do Sol no equador é de 24,47 dias.",
+      "dicas": [
+        "Lembre-se que a velocidade angular do Sol é determinada pelo seu período sideral (24,47 dias).",
+        "O ângulo de campo de visão θ = 3° define o intervalo temporal em que o sinal é recebido na Terra."
+      ],
+      "resolucao": "Para resolver este problema, precisamos analisar a relação entre as velocidades angulares das órbitas terrestre e solar, considerando que o satélite está em uma órbita circular ao redor do Sol.\n\n1. **Determinação da velocidade angular do Sol**: O período sideral de rotação axial do Sol no equador é dado como 24,47 dias. Portanto, a velocidade angular do Sol é:\n\n$$\\omega_{\\text{Sol}} = \\frac{2\\pi}{T_{\\text{Sol}}} = \\frac{2\\pi}{24,47} \\text{ rad/dia}$$\n\n2. **Relação entre as velocidades angulares**: Como o satélite está constantemente sobre a mancha solar estacionária, sua velocidade angular deve ser igual à do Sol (já que não há movimento próprio da mancha). Portanto:\n\n$$\\omega_{\\text{sat}} = \\omega_{\\text{Sol}}$$\n\n3. **Cálculo do tempo de recebimento do sinal**: O satélite transmite dados na direção oposta ao ponto de observação, com um ângulo de campo de visão θ = 3°. Isso significa que o sinal é recebido na Terra apenas quando a nave está dentro desse ângulo angular.\n\n   - O tempo máximo em que o sinal pode ser recebido corresponde ao período durante o qual a nave está dentro do ângulo θ. Como as órbitas são circulares e a velocidade angular é constante, este tempo é dado por:\n\n$$t_{\\text{max}} = \\frac{\\theta}{\\omega_{\\text{Sol}}}$$\n\n   - Substituindo os valores:\n\n$$t_{\\text{max}} = \\frac{3^\\circ}{(2\\pi / 24,47) \\text{ rad/dia}}$$\n\n   - Convertendo θ para radianos (1° = π/180 rad):\n\n$$\\theta = 3 \\times \\frac{\\pi}{180} = \\frac{\\pi}{60} \\text{ rad}$$\n\n   - Calculando:\n\n$$t_{\\text{max}} = \\frac{\\pi/60}{2\\pi / 24,47} = \\frac{24,47}{120} \\approx 0,2039 \\text{ dias}$$\n\n   - Convertendo para horas: $0,2039 \\times 24 \\approx 4,894$ horas.\n\n4. **Frequência do sinal**: A frequência é o inverso do tempo máximo de recebimento:\n\n$$f = \\frac{1}{t_{\\text{max}}} \\approx \\frac{1}{0,2039} \\approx 4,907 \\text{ vezes por dia}$$\n\nPortanto, o sinal pode ser recebido na Terra com uma frequência de aproximadamente **4,91 vezes por dia** e por um período máximo de **aproximadamente 4,89 horas**.",
+      "ferramentas": [
+        "Relação entre velocidade angular e período (\\omega = \\frac{2\\pi}{T})",
+        "Conversão de ângulos do sistema sexagesimal para radianos"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2023-GRUP-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "3. Fótons Marcianos (9 pontos)\n\nEm um telescópio com diâmetro de 20 cm e distância focal de 1000 mm (razão focal f/5), Marte é fotografado durante uma grande oposição (a distância entre Marte e a Terra é de 0,38 u.a.) usando uma matriz CCD com tamanho de pixel de 5 µm por lado.\n\na) Quantos pixels Marte ocupa? (6 pontos)\n\nb) Quantos fótons haverá em cada pixel, se usarmos um tempo de exposição de 1/200 de segundo? (3 pontos)\n\nSuponha que o CCD seja 100% eficiente e que 1 x 10^6 fótons por segundo por cm² cheguem de uma estrela de magnitude 0. A magnitude estelar de Marte durante grandes oposições é -2,9.",
+      "dicas": [
+        "Use valores médios conhecidos para diâmetro e distância Terra-Marte.",
+        "A razão focal é dada como f/5, mas a distância focal deve ser convertida para metros (1000 mm = 1 m)."
+      ],
+      "resolucao": "Para resolver a questão, precisamos calcular:\n\n**Parte (a): Quantos pixels Marte ocupa?**\n\n1. **Calcular o diâmetro angular de Marte em radianos:**\n\n   - Distância Terra-Marte: $d = 0,38 \\text{ u.a.} = 0,38 \\times 149,6 \\times 10^6 \\text{ km} = 5,6848 \\times 10^7 \\text{ km}$\n\n   - Diâmetro de Marte: $D_{\\text{Marte}} = 6.792 \\text{ km}$ (valor médio)\n\n   - Diâmetro angular $\\theta$ em radianos: $\\theta = \\frac{D_{\\text{Marte}}}{d} = \\frac{6,792 \\times 10^3 \\text{ m}}{5,6848 \\times 10^{10} \\text{ m}} \\approx 1,195 \\times 10^{-7} \\text{ rad}$\n\n2. **Calcular o tamanho do pixel em unidades de distância angular:**\n\n   - Tamanho do pixel: $s = 5 \\mu\\text{m} = 5 \\times 10^{-6} \\text{ m}$\n\n   - O ângulo correspondente a um pixel: $\\alpha = \\frac{s}{f} = \\frac{5 \\times 10^{-6}}{1,000} \\text{ m} = 5 \\times 10^{-9} \\text{ rad}$ (já que $f$ é distância focal em metros)\n\n3. **Calcular o número de pixels:**\n\n   - Número de pixels: $N = \\frac{\\theta}{\\alpha} = \\frac{1,195 \\times 10^{-7}}{5 \\times 10^{-9}} \\approx 23,9 \\implies 24$ pixels\n\n**Parte (b): Quantos fótons por pixel?**\n\n1. **Calcular a intensidade luminosa de Marte em fótons/s/cm²:**\n\n   - Magnitude estelar: $m = -2,9$\n\n   - Magnitude da estrela padrão (magnitude 0): $m_0 = 0$ e fluxo $F_0 = 1 \\times 10^6 \\text{ fótons/s/cm}^2$\n\n   - Relação de magnitude: $\\Delta m = m - m_0 = -2,9 - 0 = -2,9$\n\n   - Fator de fluxo: $F/F_0 = 10^{(m_0 - m)/2.5} = 10^{(-2.9)/2.5} \\approx 10^{-1.16} \\approx 0.069$ (não é exato, mas para cálculo)\n\n   - Intensidade de Marte: $F_{\\text{Marte}} = F_0 \\times 0.069 \\approx 6,9 \\times 10^4 \\text{ fótons/s/cm}^2$\n\n2. **Calcular a área do telescópio:**\n\n   - Diâmetro: $D = 20 \\text{ cm}$\n\n   - Área: $A = \\pi (D/2)^2 = \\pi (10 \\text{ cm})^2 \\approx 314,16 \\text{ cm}^2$\n\n3. **Calcular a intensidade por pixel:**\n\n   - Intensidade total no telescópio: $F_{\\text{total}} = F_{\\text{Marte}} \\times A = 6,9 \\times 10^4 \\times 314,16 \\approx 2.18 \\times 10^7 \\text{ fótons/s}$\n\n   - Número de pixels: $N = 24$ (da parte a)\n\n   - Intensidade por pixel: $F_{\\text{pixel}} = \\frac{F_{\\text{total}}}{N} = \\frac{2.18 \\times 10^7}{24} \\approx 9,08 \\times 10^5 \\text{ fótons/s}$\n\n4. **Calcular o número de fótons em um tempo de exposição:**\n\n   - Tempo: $t = \\frac{1}{200} \\text{ s}$\n\n   - Número total de fótons por pixel: $N_{\\text{fótons}} = F_{\\text{pixel}} \\times t = 9,08 \\times 10^5 \\times \\frac{1}{200} \\approx 4.54 \\times 10^3$ fótons\n\n**Resposta final:**\n\n- a) $\\boxed{24}$ pixels\n\n- b) $\\boxed{4,54 \\times 10^3}$ fótons por pixel",
+      "ferramentas": [
+        "Cálculo de ângulos em astronomia",
+        "Relação entre magnitude estelar e fluxo luminoso",
+        "Conversão de unidades (u.a. → km, µm → m)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular o diâmetro angular de Marte em radianos",
+          "peso": 21
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular o tamanho do pixel em unidades de distância angular",
+          "peso": 16
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular o número de pixels para a parte (a)",
+          "peso": 26
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular a intensidade luminosa de Marte em fótons/s/cm²",
+          "peso": 11
+        },
+        {
+          "id": "c5",
+          "etapa": "Calcular a área do telescópio e a intensidade por pixel para a parte (b)",
+          "peso": 26
+        }
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": true
+    }
+  ]
+}

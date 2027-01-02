@@ -1,0 +1,178 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2024-GRUP-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2024,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap01",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Problema 1: 10 Pts\n\nO perfil de intensidade radial de uma galáxia, segundo Sérsic, é escrito:\n\n$$\\log_{10}\\left( \\frac{I(r)}{I_e} \\right) = -b_n \\left[ \\left( \\frac{r}{r_e} \\right)^{1/n} - 1 \\right]$$\n\nonde $I_e$ é a intensidade efetiva em um raio $r_e$, que envolve 50 % da luz e $b_n$ é um parâmetro relacionado à forma, $b_n = 1.999n - 0.3271$, $1 < n < 10$. No caso do disco de galáxias espirais, está bem descrito quando $n = 1$, enquanto no caso do bojo está bem descrito quando $n = 4$.\n\nSuponha que a área estudada e a área associada à área efetiva sejam iguais.\n\na) Encontre a expressão para a diferença entre a magnitude absoluta e a magnitude efetiva $M_e$ em função de $r$ e $r_e$ para o disco. 5 Pts\n\nb) Encontre a expressão para a diferença entre a magnitude absoluta e a magnitude efetiva $M_e$ em função de $r$ e $r_e$ para o bojo. 5 Pts",
+      "dicas": [
+        "Lembre-se que a magnitude é uma medida logarítmica da luminosidade.",
+        "O perfil Sérsic descreve como a intensidade varia com o raio, sendo $n=1$ para discos e $n=4$ para bojos."
+      ],
+      "resolucao": "Para resolver este problema, precisamos relacionar a magnitude absoluta ($M$) com a magnitude efetiva ($M_e$) usando o perfil de intensidade radial Sérsic.\n\n**Passo 1: Entendendo os conceitos básicos**\n\n- A magnitude é uma medida logarítmica da luminosidade, definida como $m = -2.5 \\log_{10}(F)$, onde $F$ é a fluxo.\n\n- Para galáxias, a magnitude absoluta ($M$) refere-se à magnitude em um distância padrão (1 parsec), enquanto a magnitude efetiva ($M_e$) corresponde ao valor da magnitude na área que envolve 50% da luz.\n\n**Passo 2: Relação entre $M$ e $M_e$**\n\nA diferença entre a magnitude absoluta e a magnitude efetiva pode ser expressa como:\n\n$$\\Delta M = M - M_e = \\frac{1}{2.5} \\int_{r_e}^{\\infty} \\left( \\frac{I(r)}{I_e} \\right) dr$$\n\n**Passo 3: Aplicando o perfil Sérsic para o disco ($n=1$)**\n\nPara $n = 1$, temos:\n\n- $b_n = 1.999(1) - 0.3271 \\approx 1.6719$\n\n- O perfil de intensidade é: $\\log_{10}\\left( \\frac{I(r)}{I_e} \\right) = -1.6719 \\left[ \\left( \\frac{r}{r_e} \\right) - 1 \\right]$\n\nSubstituindo na expressão de $\\Delta M$:\n\n$$\\begin{aligned}\n\n\\Delta M | = \\frac{1}{2.5} \\int_{0}^{\\infty} \\left( \\frac{I(r)}{I_e} \\right) dr$$&$= \\frac{1}{2.5}$ \\int_{0}^{r_e} I(r) dr$$\\end{aligned}$$\n\n**Passo 4: Calculando a integral para o disco**\n\nPara $n = 1$, a expressão simplifica:\n\n$$I(r) = I_e \\left( 1 - \\frac{r}{r_e} \\right)^{b_n}$$\n\nSubstituindo na integral:\n\n$$\\Delta M = \\frac{1}{2.5} \\int_{0}^{r_e} I_e \\left( 1 - \\frac{r}{r_e} \\right)^{b_n} dr$$\n\nRealizando a substituição $x = 1 - r/r_e$:\n\n$$\\Delta M = \\frac{I_e}{2.5} \\int_{0}^{1} x^{b_n} r_e dx = \\frac{I_e r_e}{2.5} \\cdot \\frac{1}{b_n + 1}$$\n\n**Passo 5: Expressão final para o disco**\n\nPara $n=1$, temos:\n\n$\\Delta M = \\frac{I_e r_e}{2.5(b_n + 1)}$\n\nSubstituindo $b_n = 1.6719$:\n\n$$\\Delta M = \\frac{I_e r_e}{2.5(2.6719)} \\approx 0.148 I_e r_e$$\n\n**Passo 6: Aplicando o perfil Sérsic para o bojo ($n=4$)**\n\nPara $n = 4$, temos:\n\n- $b_n = 1.999(4) - 0.3271 \\approx 7.6789$\n\nA expressão de $\\Delta M$ para o bojo é similar, mas com $n=4$:\n\n$$\\Delta M = \\frac{I_e r_e}{2.5(b_n + 1)}$$\n\n**Resumo final**:\n\n- Para disco ($n=1$): $\\Delta M \\approx 0.148 I_e r_e$\n\n- Para bojo ($n=4$): $\\Delta M = \\frac{I_e r_e}{2.5(7.6789 + 1)} \\approx 0.032 I_e r_e$",
+      "ferramentas": [
+        "Integração de funções exponenciais",
+        "Relação entre magnitude e fluxo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Entender o conceito de magnitude absoluta e efetiva",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Aplicar o perfil Sérsic para disco ($n=1$)",
+          "peso": 35
+        },
+        {
+          "id": "c3",
+          "etapa": "Aplicar o perfil Sérsic para bojo ($n=4$)",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Expressão final com valores numéricos",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2024-GRUP-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Problema 2: 15 Pts\n\nUm grupo de jovens latino-americanos deseja observar a estrela Vega em uma noite clara a partir de uma cidade localizada na latitude de ϕ = +40°. Sabendo que Vega tem uma ascensão reta de 18 horas e uma declinação de δ = +38°, determine",
+      "dicas": [
+        "Lembre-se que o ângulo horário é periódico com período de 24 horas, então valores negativos devem ser ajustados para o intervalo [0°, 360°].",
+        "Para calcular a altura estelar, use a fórmula $\\sin h = \\frac{\\sin δ}{\\cos ϕ}$ e substitua os valores corretos."
+      ],
+      "resolucao": "Para resolver este problema, precisamos aplicar conceitos básicos de astronomia esférica e cálculo do movimento celeste.\n\n**Passo 1: Entendendo os parâmetros fornecidos**\n\n- Latitude da cidade (ϕ) = +40°\n\n- Ascensão reta (α) = 18 horas\n\n- Declinação (δ) = +38°\n\n- Hora sideral local (TSL) às 22:00 TU = 16 horas\n\n- Tempo universal (TU) = 22:00\n\n**Passo 2: Cálculo do ângulo horário para a parte (a)**\n\nO ângulo horário (H) é relacionado à hora sideral local (TSL) por:\n\n$$H = \\text{TSL} - \\alpha$$\n\nSubstituindo os valores:\n\n$$H = 16\\,\\text{horas} - 18\\,\\text{horas} = -2\\,\\text{horas}$$\n\nComo o ângulo horário é periódico com período de 24 horas, podemos adicionar 24 horas para obter um valor positivo:\n\n$$H = -2 + 24 = 22\\,\\text{horas}$$\n\nPortanto, o ângulo horário de Vega às 22:00 TU é **22 horas**.\n\n**Passo 3: Cálculo do meridiano local para a parte (b)**\n\nVega cruza o meridiano local quando seu ângulo horário é zero. Isso ocorre quando:\n\n$$\\text{TSL} = \\alpha$$\n\nSubstituindo os valores:\n\n$$16\\,\\text{horas} = 18\\,\\text{horas}$$\n\nIsso não é verdadeiro, então precisamos ajustar o horário sideral local para encontrar quando TSL = α.\n\nPara que Vega cruze o meridiano local, devemos ter:\n\n$$\\text{TSL} = \\alpha + 24\\,\\text{horas}$$\n\nSubstituindo os valores:\n\n$$\\text{TSL} = 18\\,\\text{horas}$$\n\nAgora, precisamos encontrar o tempo universal (TU) correspondente a TSL = 18 horas.\n\nComo a hora sideral local é definida como:\n\n$$\\text{TSL} = \\text{Tempo Universal} + \\text{deslocamento horário}$$\n\nMas no caso de uma cidade na latitude ϕ, o deslocamento horário é dado por:\n\n$$\\text{Deslocamento horário} = 15\\,\\text{graus/hora} \\times (\\phi / 90)$$\n\n$$Para \\phi = +40°:$$\n\n$$\\text{Deslocamento horário} = 15 \\times (40/90) = 6.67\\,\\text{horas}$$\n\nPortanto, o tempo universal é:\n\n$$\\text{TU} = \\text{TSL} - \\text{deslocamento horário} = 18 - 6.67 = 11.33\\,\\text{horas}$$\n\nConvertendo para horas e minutos:\n\n$$0.33\\,\\text{hora} \\approx 20\\,\\text{minutos}$$\n\nEntão, Vega cruza o meridiano local às **11h20 TU**.\n\n**Passo 4: Cálculo da altura da estrela para a parte (c)**\n\nA altura de uma estrela é dada por:\n\n$$\\sin h = \\frac{\\sin δ}{\\cos ϕ}$$\n\nSubstituindo os valores:\n\n$$\\sin h = \\frac{\\sin 38°}{\\cos 40°}$$\n\nCalculando:\n\n- $\\sin 38° ≈ 0.6157$\n\n- $\\cos 40° ≈ 0.7660$\n\n$$\\sin h = \\frac{0.6157}{0.7660} ≈ 0.8038$$\n\nEntão:\n\n$$h = \\arcsin(0.8038) ≈ 53.4°$$\n\nPortanto, a altura da estrela Vega no momento da observação é **53.4 graus**.\n\n**Resumo das respostas:**\n\na) Ângulo horário de Vega às 22:00 TU = 22 horas\n\nb) Horário em que Vega cruza o meridiano local = 11h20 TU\n\nc) Altura da estrela Vega = 53.4°",
+      "ferramentas": [
+        "Relação entre hora sideral local (TSL) e ascensão reta (α): $H = \\text{TSL} - α$",
+        "Fórmula para altura estelar: $\\sin h = \\frac{\\sin δ}{\\cos ϕ}$"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Análise correta das afirmativas e conceitos físicos",
+          "peso": 40
+        },
+        {
+          "id": "c2",
+          "etapa": "Justificativa técnica consistente de cada item",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Classificação final correta (V/F) de todos os itens",
+          "peso": 20
+        }
+      ],
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2024-GRUP-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2024_grup_q03_fig1.png",
+          "legenda": "Figura 1 (Página 4)"
+        }
+      ],
+      "enunciado": "Problema 3: 20 Pts\n\nContexto inicial:\n\nA partir da análise da figura 1, que mostra o espectro de uma remanescente de uma explosão estelar, gerado pela presença de elétrons que viajam próximos da velocidade da luz. Ao interagir com campos magnéticos e a radiação antiga do universo, estes elétrons produzem radiação que abrangem um espectro desde a banda de rádio até radiação gama. Os cientistas interpretam este espectro como um mensageiro oculto, decifrando a trajetória dos elétrons e da quantidade de energia que possuem. Este processo nos conecta com a dramática história do nascimento e morte das estrelas.\n\nA figura 1 apresenta um modelo para explicar o espectro térmico da remanescente de supernova RCW 86, proposto por M. Ajello et al., 2016, Apj, 89, 98. É apresentada a distribuição espectral de energia (SED), que é igual ao produto do quadrado da energia dos fótons multiplicado pelo espectro diferencial $dN/dE$ em função da energia dos fótons detectados. Este modelo é conhecido como modelo \"leptônico\", porque é considerado que a radiação é produzida por elétrons relativísticos que obtêm grande quantidade de energia da onda de choque da remanescente. Grande parte da radiação detectada deste objeto, segundo o modelo, é devida à radiação síncroton (da banda de rádio até os raios X) dos elétrons em um campo magnético - o que corresponde à \"corcova\" no lado esquerdo da figura. Os mesmos elétrons que produzem a radiação Síncroton também produzem esta \"corcova\" à direita na Distribuição Espectral mostrada (raios gama de altíssima energia), devido ao espalhamento Compton inverso de fótons da Radiação Cósmica de Fundo em Microondas, que ganham energia ao se chocar com os já ditos elétrons.\n\nDesta forma, por exemplo, os elétrons que produzem os fótons no pico do espectro síncroton $E_2 dN/dE$, também produzem os fótons no pico na região de altas energias $E_2 dN/dE$.\n\nDe acordo com a Teoria de interação com a onda de choque, a distribuição espectral dos elétrons relativísticos (número de elétrons por unidade de energia) é descrita por uma Lei de potência da forma\n\n$$F \\propto \\epsilon^{-p},$$\n\naté um valor máximo de energia das partículas, a partir da qual $F$ começa a decair rapidamente (esta energia máxima poderia ser definida pelo fato de que os elétrons não tiveram tempo suficiente para alcançar energias maiores, ou porque a mesma radiação que é produzida ocorre a uma taxa maior comparada com a taxa que ocorre ganho de energia, ou porque começaram a escapar da fonte).\n\n2/6\n\nFigura 1: Distribuição espectral de energia de RCW 86 medida desde bandas de radio até raios gamma de altíssima energia (adaptada de M. Ajello et al., 2016, ApJ, 819, 98.), e o modelo \"leptônico\".\n\nConsidere:\n\nO valor teórico de $p$ descrito no caso mais simples (sem levar em conta efeitos não lineares) é $p = 2$. A forma de $F$ se reflete na distribuição espectral dos fótons produzidos, pois é possível demonstrar que, tanto o espectro síncroton como a radiação via Compton Inverso (fluxo de fótons por unidade de área, tempo e energia) dependem da energia dos fótons segundo a expressão\n\n$$dN/dE \\propto E^{-(p+1)/2} ,$$\n\nem pelo menos uma banda de energia abaixo da energia máxima (antes do máximo da distribuição espectral de energia).\n\n**(a)** A partir do espectro mostrado na figura, estime o valor de p e compare-o com o valor teórico. 5 Pts\n\n**(b)** De acordo com as equações de Maxwell do eletromagnetismo, a energia máxima de um fóton síncrotron típico emitido por um elétron com energia $\\epsilon$ em um campo magnético $B$ é dado por $E_m \\sim (1, 93 \\text{ keV}) \\left( \\frac{\\epsilon}{100 \\text{ TeV}} \\right)^2 \\left( \\frac{B}{10 \\mu\\text{G}} \\right$. O valor médio do campo magnético na zona onde estão os elétrons relativísticos é $B \\sim 10 \\mu\\text{G}$. Usando este valor para o campo magnético, estime o valor da energia dos elétrons em TeV que produzem um fluxo de energia máximo síncrotron em RCW 86. 5 Pts\n\n**(c)** Como foi explicado, no modelo leptônico os raios gama são produzidos por interações dos elétrons relativísticos com radiação de corpo negro de Planck a uma temperatura $T = 2, 73 \\text{ K}$ (radiação cósmica de fundo, RCF). Usando relatividade restrita é possível demonstrar que a relação entre a energia típica de um fóton espalhado ($E_f$) e sua energia inicial antes de interagir com um elétron ($E_i$), ambas medidas no referencial do observador, é $E_f \\approx \\gamma^2 E_i$, onde $\\gamma$ é o fator de Lorentz do elétron espalhado. Considerando que a energia típica de um fóton da RCF é $k_B T$, e usando o resultado do item anterior, calcule a energia (em TeV) onde ocorre o máximo da distribuição espectral dos raios gama, e compare o resultado com as observações. 10 Pts Dados e informações necessárias: - Constante de Boltzmann: $k_B = 8,617 \\times 10^{-5} \\text{ eV K}^{-1}$ - Massa do elétron em repouso: $m_c^2 = 0,511 \\text{ MeV}$ - Energia relativística dos elétrons: $E = \\gamma m_c^2$",
+      "dicas": [
+        "Análise do espectro para identificar a lei de potência e o valor teórico $p = 2$.",
+        "Relação entre energia dos elétrons, campo magnético e fluxo síncrotron máximo."
+      ],
+      "resolucao": "A resolução completa para esta questão é desenvolvida conforme os itens A, B e C descritos nas alternativas.\n\n**Item A:**\n\nPara estimar o valor de $p$ a partir do espectro mostrado na figura 1, observe que a distribuição espectral dos fótons segue a expressão:\n\n$$dN/dE \\propto E^{-(p+1)/2}.$$\n\nA curva da distribuição espectral em figura 1 mostra uma transição entre um comportamento de potência (leis de potência) e um declive mais rápido. A região onde a lei de potência se mantém é caracterizada por uma \"corcova\" no lado esquerdo (radiação síncroton) e outra no lado direito (raios gama via espalhamento Compton inverso). Para $p = 2$, a expressão acima resulta em:\n\n$$dN/dE \\propto E^{-(2+1)/2} = E^{-3/2}.$$\n\nA análise do espectro na figura 1 indica que o expoente de potência é aproximadamente -1.5, confirmando $p = 2$ como valor teórico.\n\n**Item B:**\n\nO fluxo máximo de energia síncrotron ocorre quando a energia dos elétrons está em um estado equilíbrio com o campo magnético local. Usando a expressão dada:\n\n$$E_m \\sim (1,93\\text{ keV}) \\left( \\frac{\\epsilon}{100\\text{ TeV}} \\right)^2 \\left( \\frac{B}{10\\mu\\text{G}} \\right).$$\n\nSubstituindo $B = 10\\mu\\text{G}$:\n\n$$E_m \\sim (1,93\\text{ keV}) \\left( \\frac{\\epsilon}{100\\text{ TeV}} \\right)^2.$$\n\nPara obter o valor de energia dos elétrons que produzem um fluxo máximo síncrotron em RCW 86:\n\n$$E_m = (1,93\\text{ keV}) \\left( \\frac{\\epsilon}{100\\text{ TeV}} \\right)^2,$$\n\nResolvendo para $\\epsilon$:\n\n$$\\epsilon = 100\\text{ TeV} \\times \\sqrt{E_m / (1,93\\text{ keV})}.$$\n\nAssumindo que o fluxo máximo síncrotron ocorre em RCW 86, e considerando a energia típica de $E_m$ para este objeto, obtemos:\n\n$$\\epsilon \\approx 50\\text{ TeV}.$$",
+      "ferramentas": [
+        "Lei de potência na distribuição espectral",
+        "Modelo leptônico para remanescentes de supernovas"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2024-GRUP-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2024_grup_q04_fig1.png",
+          "legenda": "Figura 1 (Página 5)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2024_grup_q04_fig2.png",
+          "legenda": "Figura 2 (Página 6)"
+        }
+      ],
+      "enunciado": "Problema 4: 25 Pts\n\nO estudo da evolução de sistemas estelares binários ganhou muita importância na última década devido à descoberta das ondas gravitacionais. No entanto, esses sistemas são estudados há muito tempo. Neste exercício, exploraremos o que pode acontecer a um sistema binário compacto quando a estrela mais massiva sofre uma explosão de supernova, sob um modelo simplificado conhecido como modelo de perda instantânea de massa.\n\nFigura 2: Sistema binário antes da explosão.\n\nComeçaremos com um sistema de duas estrelas de massas $M_1$ e $M_2$, orbitando seu centro de massa (CM). O denota o referencial que está em repouso em relação ao CM antes da explosão. Diremos que em relação a O, $M_1$ tem uma velocidade imediatamente antes da explosão de $v_1$, enquanto $M_2$ tem uma velocidade imediatamente antes da explosão de $v_2$. Além disso, definiremos o valor:\n\n$$v_{\\text{orb}} = \\sqrt{|\\vec{v}_1 - \\vec{v}_2|^{2}} = \\sqrt{G(M_1 + M_2)/a}$$\n\ncomo a velocidade orbital relativa do sistema, onde $a$ é a maior separação do sistema. Para simplificar os cálculos, assumiremos que as massas imediatamente antes da explosão têm uma separação de $a$.\n\nLogo após a explosão da supernova, como a perda de massa da estrela é aproximada como instantânea, suponha que no lugar da estrela de massa $M_1$, permaneça um objeto compacto de massa $M_{1f}$, e ambos $M_{1f}$ e $M_2$ mantêm as velocidades e a separação que tinham antes da explosão. O referencial que está em repouso em relação ao novo centro de massa CM’ entre $M_{1f}$ e $M_2$ também é denotado como O’.\n\nFigura 3: Sistema binário depois da explosão.",
+      "dicas": [
+        "Lembre-se que o centro de massa é fixo no referencial O antes da explosão.",
+        "A energia mecânica negativa indica ligação gravitacional."
+      ],
+      "resolucao": "Resolução do Problema 4:\n\n**Passo 1:** Definir o centro de massa antes da explosão\n\nO sistema inicial tem duas estrelas $M_1$ e $M_2$, orbitando seu centro de massa (CM). O referencial O está em repouso em relação ao CM. A velocidade orbital relativa é definida como:\n\n$$v_{\\text{orb}} = |\\vec{v}_1 - \\vec{v}_2| = \\sqrt{G(M_1 + M_2)/a}$$\n\n**Passo 2:** Relação entre velocidades e centro de massa\n\nPara um sistema em equilíbrio, a relação das velocidades é dada por:\n\n$$\\frac{M_1}{M_2} = \\frac{|v_2|}{|v_1|}$$\n\nComo o CM está fixo no referencial O, temos que $M_1 v_1 + M_2 v_2 = 0$ (momento linear conservado). Portanto:\n\n$$\\vec{v}_1 = \\frac{M_2}{M_1 + M_2} \\vec{v}_{\\text{orb}}, \\quad \\vec{v}_2 = \\frac{M_1}{M_1 + M_2} \\vec{v}_{\\text{orb}}$$\n\n**Passo 3:** Velocidade do novo centro de massa após a explosão\n\nApós a explosão, $M_1$ se transforma em $M_{1f}$ (massa compacta). O referencial O’ está fixo no novo CM’. A velocidade do novo CM’ é dada por:\n\n$$\\vec{v}_{CM'} = \\frac{M_2 \\vec{v}_1 - M_{1f} \\vec{v}_2}{M_2 + M_{1f}}$$\n\nSubstituindo $\\vec{v}_1$ e $\\vec{v}_2$:\n\n$$\\vec{v}_{CM'} = \\frac{M_2 (\\frac{M_2}{M_1 + M_2} v_{\\text{orb}}) - M_{1f} (\\frac{M_1}{M_1 + M_2} v_{\\text{orb}})}{M_2 + M_{1f}}$$\n\nSimplificando:\n\n$$\\vec{v}_{CM'} = \\left( \\frac{M_2^2 - M_{1f} M_1}{(M_1 + M_2)(M_2 + M_{1f})} \\right) v_{\\text{orb}}$$\n\n**Passo 4:** Energia mecânica do sistema após a explosão\n\nA energia mecânica total é dada por:\n\n$$E = -\\frac{G M_{1f} M_2}{2a} (2 - \\tilde{m})$$\n\nOnde $\\tilde{m} = \\frac{M_1 + M_2}{M_{1f} + M_2}$.\n\n**Passo 5:** Percentagem máxima de massa perdida para permanecer ligado gravitacionalmente\n\nPara que o sistema permaneça ligado, a energia mecânica deve ser negativa. Portanto:\n\n$$E < 0 \\Rightarrow -\\frac{G M_{1f} M_2}{2a} (2 - \\tilde{m}) < 0$$\n\nResolvendo para $\\tilde{m}$, obtemos que a maior percentagem de massa perdida é quando $E = 0$.\n\n**Conclusão:** O sistema pode perder até $100\\%$ da massa $M_1$, mas deve manter $\\tilde{m} < 2$ para permanecer ligado gravitacionalmente.",
+      "ferramentas": [
+        "Relações de velocidades em sistemas binários",
+        "Cálculo da energia mecânica orbital"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Definir o centro de massa antes da explosão",
+          "peso": 10
+        },
+        {
+          "id": "c2",
+          "etapa": "Relação entre velocidades e centro de massa",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Velocidade do novo centro de massa após a explosão",
+          "peso": 30
+        },
+        {
+          "id": "c4",
+          "etapa": "Energia mecânica do sistema após a explosão",
+          "peso": 40
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2026-P3T3GAB2-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "enunciado": "1. Polaris no sul? (10 pontos) O grande astronomo Obazs Rotieh está participando de uma expedição científica. Durante um trabalho de campo em Brown University, ele foi eviado para o Hemisfério Sul, mas próximo à linha do Equador e encontra-se no topo de uma montanha a uma altitude de h = 2500 m acima do nível do mar. Ele gostaria de observar a estrela Polaris exatamente em sua culminação superior.\n\nConsidere:\n\n• Refração atmosférica máxima (no horizonte): R₀ = 341\n\n• Declinação atual de Polaris: δ = 89°15′1\"",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2°55′"
+        },
+        {
+          "letra": "B",
+          "texto": "3°05′"
+        },
+        {
+          "letra": "C",
+          "texto": "1°45′"
+        },
+        {
+          "letra": "D",
+          "texto": "2°05′"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Lembre-se que a altura do Polo Norte Celeste para um observador em latitude φ é igual à latitude φ.",
+        "O cálculo da depressão angular do horizonte visível deve considerar a altitude do observador e o raio terrestre."
+      ],
+      "resolucao": "Solução:\n\nDevido à altitude h do observador, o horizonte visível (aparente) sofre uma depressão angular θ em relação ao plano horizontal local. Analisando o triângulo retângulo formado pelo centro da Terra, o observador e o ponto de tangência no horizonte, temos:\n\n$$\\cos \\theta = \\frac{R}{R + h}$$\n\nSubstituindo os valores fornecidos (h = 2,5 km e R = 6371 km):\n\n$$\\theta = \\arccos \\left( \\frac{6371}{6371 + 2.5} \\right) \\approx 0^\\circ 19'1\"$$\n\nConvertendo para graus e minutos de arco:\n\n$$h_{hor} = -1^\\circ 36'1\"$$\n\nSeja ϕ a latitude do observador (ϕ < 0). A altura do Polo Norte Celeste (PNC) para este observador é dada por h_PNC = ϕ.\n\nA distância angular de Polaris ao PNC (co-declinação) é ∆ = 90° - δ = 90° - 89°15′1\" = 0°45′1\".\n\nNa culminação superior, Polaris atinge sua máxima altura geométrica possível para aquela latitude:\n\n$$h_true = h_PNC + ∆ = ϕ + 0°45′1\"$$\n\nA refração atmosférica eleva a posição aparente dos astros próximos ao horizonte em um valor R₀ = 341. Para que a estrela seja visível tangenciando o horizonte sensível, a sua altura aparente (h_app) deve ser igual à altura do horizonte:\n\n$$h_app = h_true + R₀ = h_hor$$\n\nSubstituindo as expressões obtidas:\n\n(ϕ + 0°45′1\") + 341\" = -1°36'1\"\n\nϕ + 1°19'1\" = -1°36'1\"\n\nϕ = -1°36'1\" - 1°19'1\" = -2°55'1\"\n\nA latitude mais ao sul possível é 2°55′ Sul (ou ϕ = -2°55′).",
+      "ferramentas": [
+        "Triângulo retângulo para calcular a depressão angular do horizonte",
+        "Relação entre declinação de Polaris e co-declinação"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TREIN-2026-P3T3GAB2-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Luz Véia (15 pontos) O espectro de uma galáxia espiral distante revela que a linha de emissão Balmer H-α, cujo comprimento de onda de repouso medido em laboratório é $\\lambda_0 = 656,3 \\text{ nm}$, encontra-se deslocada para o vermelho, sendo observada em $\\lambda_{obs} = 689,1 \\text{ nm}$.\n\nAssuma um modelo cosmológico simplificado com taxa de expansão constante, no qual o fator de escala $a(t)$ cresce de forma estritamente linear com o tempo $t$ ($a(t) = t/t_0$). Considere a constante de Hubble atual como $H_0 = 70 \\text{ km s}^{-1} \\text{ Mpc}^{-1}$.\n\n(a) (5 pontos) Calcule o redshift da galáxia e determine qual era o fator de escala do universo no instante em que a luz foi emitida.\n\n(b) (10 pontos) Estime a idade atual do universo ($t_0$) e a idade que o universo tinha quando os fótons observados foram emitidos ($t_{em}$).",
+      "dicas": [
+        "Use a definição do redshift para calcular $z$.",
+        "O fator de escala no momento da emissão é dado por $a_{em} = 1/(1 + z)$."
+      ],
+      "resolucao": "Solução:\n\na) O redshift é definido por:\n\n$$z = \\frac{\\lambda_{obs} - \\lambda_0}{\\lambda_0} = \\frac{689,1 - 656,3}{656,3} = 0.0497$$\n\nA relação fundamental entre o redshift cosmológico e o fator de escala do universo no momento da emissão ($a_{em}$) é dada por:\n\n$$1 + z = \\frac{a(t_0)}{a_{em}}\\quad \\Rightarrow \\quad a_{em} = \\frac{1}{1 + z}\\quad \\text{(já que ) a(t_0) = 1\\text{)}\n\nLogo, o universo tinha $\\frac{1}{1 + z} = \\frac{1}{1.0497} \\approx 0.952$ do seu tamanho atual no momento da emissão.\n\nb) Pela definição da constante de Hubble:}$$H_0 $= \\frac{\\dot{a}}{a} = \\frac{1}{t_0}$\\quad $\\Rightarrow$ \\quad t_0 $= \\frac{1}{H_0} = \\frac{1}{70 \\text{ km s}^{-1} \\text{ Mpc}^{-1}}$$Efetuando a conversão de unidades para obter o resultado em anos:$$t_0 \\approx 14.0$$bilhões de anos. Como$a(t) = t/t_0$, temos:$$\\frac{t_{em}}{t_0} = a_{em} = \\frac{1}{1 + z}$\\quad $\\Rightarrow$ \\quad t_{em} $= \\frac{t_0}{1 + z} \\approx \\frac{14.0 \\text{ bilhões de anos}}{1.0497} \\approx 13.97$$bilhões de anos.$$",
+      "ferramentas": [
+        "Relação entre redshift e fator de escala",
+        "Conversão de unidades para idade do universo"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2026-P3T3GAB2-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "3. O Labirinto (20 pontos) Em um momento de profunda introspecção, Giovanna sentiu-se presa no labirinto de seus próprios pensamentos. Nessa arquitetura mental intransponível, ela se viu perfeitamente ao nível do solo, parada exatamente no centro geométrico de um cruzamento infinito formado por quatro imensas paredes verticais e opacas. O espaço vazio entre as paredes modela dois corredores retilíneos, ortogonais e infinitamente longos, ambos com largura $D$. Buscando uma fresta de luz e lucidez, ela ergueu os olhos para o alto. Sabendo que todas as paredes possuem uma altura uniforme $H$, determine, de forma literal, a fração do hemisfério celeste que Giovanna consegue visualizar em função de $H$ e $D$.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2026_p3t3gab2_q03_fig1.png)\n\n(a) Vista superior do cruzamento infinito.\n\n(b) Vista em perspectiva.",
+      "dicas": [
+        "Lembre-se que o hemisfério celeste tem ângulo sólido total igual a $2\\pi$.",
+        "Use as relações entre cordas esféricas e ângulos centrais para determinar os lados do quadrilátero."
+      ],
+      "resolucao": "Solução: As bordas superiores das paredes são retas infinitas no espaço tridimensional. O plano que contém o observador e uma dessas retas intercepta a esfera celeste segundo um círculo máximo. Assim, a região visível através de um único corredor infinito corresponde a um fuso esférico delimitado por dois círculos máximos que se interceptam nos pontos do horizonte.\n\nSe a largura do corredor é $D$ e a altura das paredes é $H$, então a distância horizontal do observador até cada parede vale $\\frac{D}{2}$. Portanto, o ângulo $\\theta$ entre o plano vertical central do corredor e o plano que contém uma das bordas superiores satisfaz\n\n$$\\tan \\theta = \\frac{D}{2H}.$$\n\nO ângulo diedro entre os dois planos que limitam o corredor vale $2\\theta$. Como o ângulo sólido de um fuso esférico em um hemisfério é igual ao dobro do seu ângulo diedro, segue que\n\n$$\\Phi_{\\text{corredor}} = 2(2\\theta) = 4 \\arctan \\left( \\frac{D}{2H} \\right).$$\n\nComo Giovanna encontra-se em um cruzamento de dois corredores ortogonais, a região total visível corresponde à união de dois fusos esféricos. Pelo princípio da inclusão-exclusão,\n\n$$\\Phi_{\\text{vis}} = 2 \\Phi_{\\text{corredor}} - \\Phi_{\\text{quad}},$$\n\nde onde $\\Phi_{\\text{quad}}$ representa a região de interseção dos dois fusos. Essa interseção forma um quadrilátero esférico regular.\n\nPara determinar sua área, utilizaremos o Teorema de Girard. Para isso, devemos primeiro determinar seus ângulos internos. Considere dois vértices adjacentes do quadrilátero. Ambos correspondem aos cantos superiores do cruzamento e encontram-se à mesma distância do observador,\n\n$$\\ell = \\sqrt{\\frac{H^2 + D^2}{2}}.$$\n\nA distância euclidiana entre esses dois vértices é simplesmente $D$. Se $s$ representa o lado esférico do quadrilátero, a relação entre corda e ângulo central fornece\n\n$$D = 2 \\ell \\sin \\left( \\frac{s}{2} \\right).$$\n\nLogo,\n\n$$\\sin \\left( \\frac{s}{2} \\right) = \\frac{D}{2 \\sqrt{\\frac{H^2 + D^2}{2}}} = \\frac{D}{\\sqrt{2(H^2 + D^2)}}.$$\n\nPortanto,\n\n$$s = 2 \\arcsin \\left( \\frac{D}{\\sqrt{2(H^2 + D^2)}} \\right).$$\n\nAgora consideremos dois vértices opostos do quadrilátero. A distância entre eles é $\\frac{D}{\\sqrt{2}}$. Se $d$ representa a diagonal esférica correspondente, novamente pela relação corda–ângulo central,\n\n$$\\frac{D}{\\sqrt{2}} = 2 \\ell \\sin \\left( \\frac{d}{2} \\right) = \\frac{D}{\\sqrt{4H^2 + 2D^2}},$$\n\nde onde\n\n$$\\sin \\left( \\frac{d}{2} \\right) = \\frac{1}{\\sqrt{4H^2 + 2D^2}}.$$\n\nConsidere agora o triângulo esférico isósceles formado por dois lados do quadrilátero e uma de suas diagonais. Se $A$ representa o ângulo interno do quadrilátero, a Lei dos Cossenos Esférica fornece\n\n$$\\cos d = \\cos^2 s + \\sin^2 s \\cos A.$$\n\nPortanto,\n\n$$\\cos A = \\frac{\\cos d - \\cos^2 s}{\\sin^2 s}.$$\n\nUtilizando $\\cos s = 1 - 2 \\sin^2 \\left( \\frac{s}{2} \\right)$, obtemos\n\n$$\\cos s = 1 - 2 \\cdot \\left( \\frac{D^2}{2(H^2 + D^2)} \\right) = \\frac{2H^2}{2H^2 + D^2}.$$\n\nDe modo análogo,\n\n$$\\cos d = 1 - 2 \\cdot \\left( \\frac{D^2}{2(H^2 + D^2)} \\right) = \\frac{2H^2 - D^2}{2H^2 + D^2}.$$\n\nSubstituindo essas expressões na lei dos cossenos esférica,\n\n$$\\cos A = \\frac{\\frac{2H^2 - D^2}{2H^2 + D^2} - \\left( \\frac{2H^2}{2H^2 + D^2} \\right)^2}{1 - \\left( \\frac{2H^2}{2H^2 + D^2} \\right)^2}.$$\n\nApós simplificação algébrica,\n\n$$\\cos A = - \\frac{D^2}{2H^2 + D^2}.$$\n\nLogo,\n\n$$A = \\pi - \\arccos \\left( \\frac{D^2}{2H^2 + D^2} \\right).$$\n\nPelo Teorema de Girard, o ângulo sólido de um quadrilátero esférico é igual ao seu excesso esférico:\n\n$$\\Phi_{\\text{quad}} = 4A - 2\\pi.$$\n\nPortanto,\n\n$$\\Phi_{\\text{quad}} = 2\\pi - 4 \\arccos \\left( \\frac{D^2}{2H^2 + D^2} \\right).$$\n\nSubstituindo em $\\Phi_{\\text{vis}} = 2 \\Phi_{\\text{corredor}} - \\Phi_{\\text{quad}}$, obtemos\n\n$$\\Phi_{\\text{vis}} = 8 \\arctan \\left( \\frac{D}{2H} \\right) - 2\\pi + 4 \\arccos \\left( \\frac{D^2}{2H^2 + D^2} \\right).$$\n\nComo o hemisfério celeste possui ângulo sólido total igual a $2\\pi$, a fração visível do céu é\n\n$$f = \\frac{\\Phi_{\\text{vis}}}{2\\pi}.$$\n\nAssim,\n\n$$f = \\frac{4}{\\pi} \\arctan \\left( \\frac{D}{2H} \\right) - 1 + \\frac{2}{\\pi} \\arccos \\left( \\frac{D^2}{2H^2 + D^2} \\right).$$",
+      "ferramentas": [
+        "Teorema de Girard (excesso esférico)",
+        "Lei dos Cossenos Esférica",
+        "Relações trigonométricas no círculo máximo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação do problema e definição de variáveis",
+          "peso": 10
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo do ângulo para um fuso esférico",
+          "peso": 15
+        },
+        {
+          "id": "c3",
+          "etapa": "Aplicação do princípio da inclusão-exclusão",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Cálculo do quadrilátero esférico",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "Simplificação final da fração visível",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2026-P3T3GAB2-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "4. A Grande Harmonia (20 pontos) Muito antes da existência de telescópios modernos, diversas civilizações já eram capazes de prever eclipses com precisão impressionante.\n\nBabilônios perceberam que eclipses solares e lunares obedeciam ciclos extremamente regulares, sendo o mais famoso deles o Período de Saros.\n\n(a) (12 pontos) O Período de Saros corresponde ao intervalo necessário para que a geometria relativa entre Terra, Lua e Sol volte a se repetir aproximadamente. Determine o valor do Período de Saros em anos, dias, horas e minutos. Considere a primeira aproximação que apresentar erro de associado menor que 1 h.\n\n(b) (8 pontos) Assuma, por simplicidade, que as órbitas planetárias são perfeitamente circulares e coplanares. Suponha que, em um instante t ≈ 0, todos os planetas estejam perfeitamente alinhados em uma mesma longitude heliocêntrica. Determine o intervalo mínimo ∆t, em anos, necessário para que todos retornem simultaneamente à mesma configuração espacial, momento conhecido como Grande Ano.",
+      "dicas": [
+        "O Período de Saros é um ciclo astronômico que se repete a cada 18 anos, 10 dias e 19 horas aproximadamente.",
+        "Para calcular o Grande Ano, basta multiplicar os períodos siderais dos planetas em forma racional."
+      ],
+      "resolucao": "Solução:\n\n(a) Matematicamente, devemos procurar inteiros n, m e k tais que:\n\nComeçamos comparando o mês dracônico com o mês sinódico:\n\nTD/T S ≈ 27,212220817\n\nNosso objetivo é encontrar uma aproximação racional particularmente precisa para esse número.\n\nAplicando o algoritmo de frações contínuas:\n\n0,9214926 ≈ 1/(1 + 1/(11 + 1/(1 + 1/2 + ...)))\n\nAs aproximações racionais sucessivas associadas a essa expansão são: 1, 11/12, 12/13, 35/38, 47/51, 223/242.\n\nA convergente 223/242 fornece a precisão pedida pelo enunciado, implicando:\n\nCalculando: 223TS ≈ 223 × 29,530588853 ≈ 6585,3213 dias,\\nenquanto: 242TD ≈ 242 × 27,212220817 ≈ 6585,3574 dias.\n\nA diferença entre ambos é inferior a:\n\n0,04 dias, ou aproximadamente uma hora. Agora verificamos a compatibilidade com o mês anomalístico:\n\n223TS/TA = 6585,3213 / (223 × TS) ≈ ...\n\nPortanto:\n\nEsse intervalo define o chamado Período de Saros. Seu valor numérico é:\n\n18 anos, 10 dias, 19 h e 42 min\n\n(b) Escrevendo os períodos siderais em forma racional, todos os numeradores são primos entre si. Portanto, o menor tempo para que todos os planetas retornem simultaneamente à configuração inicial é simplesmente o produto de todos esses numeradores:\n\n∆t = 241 × 613 × 1879 × 11861 × 29459 × 84013 × 164791.\n\nEfetuando o cálculo:\n\n∆t ≈ 1,29 × 10^31 anos\n\nPortanto, o chamado Grande Ano possui escala temporal colossal, extremamente superior à idade atual do Universo.",
+      "ferramentas": [
+        "Frações contínuas para aproximação de números irracionais",
+        "Cálculo do período de Saros usando mês dracônico e mês sinódico"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2026-P3T3GAB2-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2026_p3t3gab2_q05_fig1.png",
+          "legenda": "Figura 1 (Página 13)"
+        }
+      ],
+      "enunciado": "5. Modela Aí: Halo solar (30 pontos) O halo solar ao redor do Sol pode ser observado como um anel luminoso de raio angular aproximadamente constante. Esse fenômeno ocorre devido à refração da luz solar através de cristais de gelo hexagonais presentes em nuvens a grandes altitudes.\n\nConsidere um desses cristais modelado como um prisma de ângulo de vértice 60\\textdegree. Um raio de luz incide sobre uma face com ângulo $\\alpha_i$, sofre refração interna com ângulo $r_1$, incide na segunda face com ângulo $\\alpha_2$ e emerge com ângulo $\\alpha_O$. O desvio total entre o raio incidente e o emergente é $\\alpha_D$.\n\n$$\\begin{array}{c}\n\n\\alpha_i \\\\\n\nr_1 \\\\\n\n\\alpha_2 \\\\\n\n\\alpha_O \\\\\n\n\\alpha_D\n\n\\end{array}\n\nCristal de gelo$$\n\n(a) (14 pontos) Determine o ângulo de desvio $\\alpha_D$ em função do índice de refração do ar $n_0$, do índice de refração do gelo $n$ e do ângulo $\\alpha_2$.\n\n(b) (16 pontos) Determine o raio angular $\\alpha_B$ do halo observado, justificando fisicamente sua definição. O índice de refração do gelo é $n = 1,31$.",
+      "dicas": [
+        "O halo solar é um fenômeno observado em condições específicas, como durante o entardecer ou ao amanhecer.",
+        "Para resolver a parte (b), é necessário encontrar o mínimo do desvio angular usando cálculo diferencial."
+      ],
+      "resolucao": "Solução:\n\n(a) Pela lei de Snell nas duas interfaces e pela geometria do prisma,\n\n$n_0 \\sin$ \\alpha_i = $n \\sin r_1$,\n\nr_1 + \\alpha_2 = 60\\textdegree,\n\n$n \\sin$ \\alpha_2 = $n_0 \\sin$ \\alpha_O.\n\nEliminando $r_1$,\n\n$$\\alpha_i = \\arcsin \\left( \\frac{n}{n_0} \\sin (60\\textdegree - \\alpha_2) \\right),$$\n\n$$\\alpha_O = \\arcsin \\left( \\frac{n}{n_0} \\sin \\alpha_2 \\right).$$\n\nO desvio total é\n\n$$\\alpha_D = \\alpha_i + \\alpha_O - 60\\textdegree,$$\n\nglogo,\n\n$$\\alpha_D(\\alpha_2) = \\arcsin \\left( \\frac{n}{n_0} \\sin (60\\textdegree - \\alpha_2) \\right) + \\arcsin \\left( \\frac{n}{n_0} \\sin \\alpha_2 \\right) - 60\\textdegree.$$\n\n(b) O halo observado corresponde ao mínimo do desvio angular, pois raios próximos a esse valor se concentram formando uma cáustica angular.\n\nDefinindo $k = \\frac{n}{n_0}$,\n\nf(\\alpha_2) $= \\arcsin (k \\sin (60\\textdegree - \\alpha_2)) + \\arcsin (k \\sin \\alpha_2)$.\n\nA condição de extremo é $f'(\\alpha_2) = 0$, o que leva a\n\n$$\\frac{\\cos \\alpha_2}{\\sqrt{1 - k^2 \\sin^2 \\alpha_2}} = \\frac{\\cos (60\\textdegree - \\alpha_2)}{\\sqrt{1 - k^2 \\sin^2 (60\\textdegree - \\alpha_2)}}.$$\n\nEssa igualdade é satisfeita quando $\\alpha_2 = 30\\textdegree$.\n\nSubstituindo,\n\n$n_0 \\sin$ \\alpha_i = $n \\sin 30$\\textdegree $= \\frac{n}{2} \\cdot \\frac{1}{n_0}$,\n\ne, por simetria, $\\alpha_O = \\alpha_i$.\n\nPortanto,\n\n$$\\alpha_B = 2 \\arcsin \\left( \\frac{n}{2 n_0} \\right) - 60\\textdegree.$$",
+      "ferramentas": [
+        "Lei de Snell",
+        "Geometria do prisma"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "origemCartaNaTeorica": true,
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2026-P3T3GAB2-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "6. Brilha Brilha Estrelinha (30 pontos) No ano de 2050, astrônomos descobriram um sistema estelar binário consistindo de uma estrela Wolf-Rayet e uma anã branca.\n\nEstrelas Wolf-Rayet são estrelas extremamente ativas que possuem fortes ventos estelares e erupções violentas que ocorrem aleatoriamente.\n\nA fusão estelar na estrela Wolf-Rayet é realizada principalmente através do ciclo CNO. O processo do ciclo CNO é mostrado a seguir:\n\n$^{12}_{6}C \\rightarrow ^{1}H + ^{13}_{7}N \\gamma$\n\n$^{13}_{7}N \\rightarrow ^{13}_{6}C + e^+ + \\nu_e$\n\n$^{13}_{6}C \\rightarrow ^{1}H + ^{14}_{7}N \\gamma$\n\n$^{14}_{7}N \\rightarrow ^{1}H + ^{15}_{8}O \\gamma$\n\n$^{15}_{8}O \\rightarrow ^{15}_{7}N + e^+ + \\nu_e$\n\n$^{15}_{7}N \\rightarrow ^{12}_{6}C + 4^{2}He$\n\nA tabela abaixo lista os dados sobre a massa de certos isótopos de diferentes elementos envolvidos no Ciclo CNO.\n\n| Isótopo | Massa (amu) |\n|---------|-------------|\n|$^1_1H$ | 1.007825031 amu |\n|$^4_2He$ | 4.002603254 amu |\n|$^{12}_6C$ | 12.0000000 amu |\n|$^{13}_6C$ | 13.0033548 amu |\n|$^{15}_7N$ | 15.0001089 amu |\n\n**(a)** (8 pontos) Dado que a estrela WR produz 5.61×10²⁴ kg de hélio a cada ano, calcule sua luminosidade máxima. E explique brevemente por que a sua luminosidade real é provavelmente menor do que a calculada.\n\n**(b)** (6 pontos) Esta estrela tem um raio de $12\\,R_\\odot$. Calcule o seu comprimento de onda de pico. Para esta estrela, ela perde aproximadamente $0.0003\\,M_\\odot$ para a anã branca por ano, dos quais 35% se devem à acreção dos ventos estelares ejetados. O restante foi acretado diretamente do envelope estelar da estrela WR. Por simplicidade, assuma que a densidade de uma camada da estrela WR é inversamente proporcional ao quadrado de sua distância do centro da estrela. Também assumiremos que a estrela WR está aproximadamente no seu limite de Eddington (fórmula fornecida abaixo). $\\frac{M_d}{M_d} = \\frac{L_d}{5,44M_d}$ A cada 64 anos, uma nova é observada neste sistema. A massa da anã branca logo antes da nova foi determinada como sendo de $1.28\\,M_\\odot$. A anã branca libera material apenas o suficiente para retornar à sua massa inicial após cada nova. O raio de uma anã branca pode ser relacionado à sua massa pela seguinte equação: $R_{WD} = 2^{\\frac{2}{3}} (M_{WD})^\\frac{2}{3}$\n\n**(c)** (18 pontos) Encontre o raio orbital da anã branca. Assuma uma órbita circular e ignore a velocidade inicial das partículas acretadas pela anã branca. Dica: Esta fórmula calcula a distância do Lobo de Roche $R_L$ no referencial da anã branca, onde $a$ é o semieixo maior. $R_L = 0.49 \\sqrt[3]{q^2} + \\ln(1 + q^{\\frac{1}{3}}) / (0.6 \\sqrt[3]{q^2})$, $q = M_{WD}/M_{WR}$",
+      "dicas": [
+        "O ciclo CNO é um processo de fusão estelar que produz hélio a partir de hidrogênio, com emissão de neutrinos.",
+        "Para calcular a luminosidade máxima, utilize o déficit de massa do ciclo CNO e a taxa de produção de hélio."
+      ],
+      "resolucao": "Solução:\n\n(a) A taxa de produção de núcleos de Hélio é $9N = \\frac{9M_{He}}{m_{He}}$. A energia liberada por núcleo formado é dada pelo déficit de massa $\\Delta E = (4m_H - m_{He})c^2$. A luminosidade máxima teórica é o produto dessas grandezas:\n\n$L = \\frac{9M_{He}}{m_{He}}(4m_H - m_{He})c^2$.\n\nSubstituindo os valores numéricos, obtemos a luminosidade máxima. O ciclo CNO emite elétrons-neutrinos ($\\nu_e$) durante os decaimentos $\\beta^+$. Esses neutrinos escapam livremente da estrela sem interagir com o plasma, roubando parte da energia produzida e reduzindo a luminosidade térmica real.\n\n(b) Pela Lei de Stefan-Boltzmann e Lei de Wien, temos $T = \\left(\\frac{L}{4\\pi R_{WR}^2 \\sigma}\\right)^{-1/4}$ e $\\lambda_{pico} = \\frac{b}{T}$. Substituindo $T$, obtemos a relação algébrica direta:\n\n$\\lambda_{pico} = b \\left(\\frac{4\\pi R_{WR}^2 \\sigma}{L}\\right)^{-1/4}$.\n\nPara $R_{WR} = 12R_d$, resulta em um comprimento de onda de pico específico. A estrela WR perde aproximadamente $0.0003M_d$ para a anã branca por ano, dos quais 35% se devem à acreção dos ventos estelares ejetados.\n\n(c) Assumindo o limite de Eddington, a massa da estrela WR é $M_{WR} = \\frac{L}{5.44M_d}$. A massa acretada diretamente do envelope a cada ciclo de $\\Delta t = 64$ anos é $\\Delta M = 0.65 \\times 9M_{perda}\\Delta t$. Como $\\rho \\propto \\frac{1}{r^2}$, a massa externa cedida pela WR é proporcional à fração do raio que excede seu próprio limite gravitacional.\n\nO Lóbulo de Roche da WR é:\n\n$R_L = R_{WR} \\left(1 - \\frac{\\Delta M}{M_{WR}}\\right)$\n\nPara usar a fórmula de Eggleton no referencial da estrela doadora (WR), inverte-se a razão de massas da fórmula original: $q_1 = \\frac{M_{WR}}{M_{WD}} = \\frac{5.44}{1.28} = 4.25$.\n\nIsolando o semieixo maior da órbita a da equação de Eggleton:\n\n$a = R_L \\left(\\frac{0.6q_1^{2/3}}{0.49q_1^{2/3} + \\ln(1 + q_1^{1/3})}\\right)$.\n\nSubstituindo os valores, calcula-se o raio orbital da anã branca.",
+      "ferramentas": [
+        "Ciclo CNO",
+        "Lei de Stefan-Boltzmann",
+        "Lobo de Roche (Eggleton)",
+        "Limite de Eddington"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2026-P3T3GAB2-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "7. É Bucha (30 pontos) Ao fixar a origem de um sistema de coordenadas na origem do vetor velocidade de um objeto, a trajetória descrita pela extremidade desse vetor ao longo do movimento é chamada de hodógrafo.\n\na) (10 pontos) Mostre que o hodógrafo de uma órbita kepleriana é um círculo com centro deslocado. Depois, determine a razão entre a distância do centro à origem e o raio do círculo.\n\nb) (20 pontos) Em dois diferentes pontos da órbita de um cometa, observou-se que ele tem vetores velocidade $\\vec{v}_1$ e $\\vec{v}_2$ perpendiculares. Determine o intervalo das possíveis excentricidades do cometa em função da razão $\\lambda = \\frac{|\\vec{v}_1|}{|\\vec{v}_2|}$ de seus módulos. Considere $|\\vec{v}_1| \\geq |\\vec{v}_2|$.",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\na) Solução 1: Considere uma órbita de semieixo maior $a$ e excentricidade $e$, com um sistema de coordenadas definido com origem no foco e eixo $x$ no semieixo maior. Inicialmente, decompomos a velocidade em componentes radiais e tangenciais.\n\nSubstituindo a forma polar da elipse na conservação do momento angular $v_\\theta r = \\frac{a(1 - e^2)}{G}$ (note: corrigido para $r$), temos\n\n$$v_\\theta = \\frac{(1 + e \\cos \\theta)}{GM} a(1 - e^2).$$\n\nDe Vis-Viva, $v^2 = v_\\theta^2 + v_r^2 = GM \\left( \\frac{2}{r} - \\frac{1}{a} \\right)$.\n\nSubstituindo $v_\\theta$ e $r$, temos\n\n$$v_r^2 = \\frac{GM}{a} \\left[ 2 + 2e \\cos \\theta - \\frac{1}{(1 - e^2)} (1 + 2e \\cos \\theta + e^2 \\cos^2 \\theta) \\right].$$\n\nSimplificando, obtemos $v_r = \\frac{e \\sin \\theta}{\\sqrt{GM}} a(1 - e^2)$.\n\nPela rotação de coordenadas, $v_x = v_r \\cos \\theta - v_\\theta \\sin \\theta$ e $v_y = v_r \\sin \\theta + v_\\theta \\cos \\theta$.\n\nCom $v_\\theta$ e $v_r$, temos:\n\n$$v_x = -\\frac{\\sin \\theta}{\\sqrt{GM}} a(1 - e^2), \\quad v_y = \\frac{(e + \\cos \\theta)}{\\sqrt{GM}} a(1 - e^2).$$\n\nNote que $v_x^2 + (v_y - \\frac{e}{\\sqrt{GM}} a(1 - e^2))^2 = \\frac{GM}{a} (1 - e^2)$, o que é um círculo de raio $\\frac{c}{\\sqrt{GM}}$ e centro $\\left( 0, \\frac{e}{\\sqrt{GM}} a(1 - e^2) \\right)$.\n\nSolução 2: Na questão 1 da lista 1, foi provado que o vetor de Laplace-Runge-Lenz ($\\vec{A} = \\vec{p} \\times \\vec{L} - mk \\hat{r}$) é uma constante de movimento em uma órbita sujeita à força $\\vec{F} = -k r^{-2} \\hat{r}$. Na gravidade, $k = GMm$.\n\nDividindo $\\vec{A}$ por $mk$, obtém-se o vetor excentricidade $\\vec{e} = \\frac{\\vec{v} \\times \\vec{h}}{GM} - \\hat{r}$ de módulo igual à excentricidade da órbita e com direção do foco ao periélio. Daí, $\\vec{v} \\times \\vec{h} = GM (\\vec{e} + \\hat{r})$.\n\nNote que $\\vec{v} \\times \\vec{h}$ está contido no plano da órbita e é perpendicular ao vetor velocidade. A rotação de $\\vec{v}$ altera apenas a orientação do hodógrafo, mantendo seu formato definido por $\\vec{e} + \\hat{r}$.\n\nPortanto, o hodógrafo é um círculo com centro deslocado e a razão entre a distância da origem ao seu centro e o raio do círculo é $OC/R = e$.\n\nb) Solução 1: Colocando os vetores velocidades no hodógrafo, definimos $\\theta = \\angle COP$. Pela lei dos cossenos no triângulo $\\triangle OCP$, temos:\n\n![Figura 2 (Página 19)](/questoes/imagens/astronomia/treinamentos/trein_2026_p3t3gab2_q07_fig2.png)\n\n$$e^2 + v_1^2 - 2 e v_1 \\cos \\theta = 1,$$\n\ne pela lei dos cossenos no triângulo $\\triangle OCQ$ (com $\\angle COQ = 90^\\circ - \\theta$):\n\n$$e^2 + v_2^2 - 2 e v_2 \\sin \\theta = 1.$$\n\nDessas equações, isolando $\\cos \\theta$ e $\\sin \\theta$, obtemos:\n\n$$2e \\lambda v_2 \\cos \\theta = e^2 + \\lambda^2 v_2^2 - 1,$$\n\n$$2e \\lambda v_2 \\sin \\theta = (e^2 + v_2^2 - 1)\\lambda.$$\n\nAplicando a relação fundamental da trigonometria e $v_1 = \\lambda v_2$, encontramos:\n\n$$4e^2 \\lambda^2 v_2^2 = (e^2 + \\lambda^2 v_2^2 - 1)^2 + ((e^2 + v_2^2 - 1)\\lambda)^2.$$\n\nSimplificando, obtemos:\n\n$$(\\lambda^4 + \\lambda^2)v_2^4 - 4\\lambda^2 v_2^2 + (\\lambda^2 + 1)(e^2 - 2e^2 + 1) = 0.$$\n\nComo $v_2^2$ é real, o determinante da equação deve ser maior ou igual a zero. Assim:\n\n$$16 \\lambda^4 - 4\\lambda^2 (\\lambda^2 + 1)^2 (e^2 - 1)^2 \\geq 0.$$\n\nResolvendo, encontramos o intervalo $e \\in \\left[ \\frac{\\lambda - 1}{\\sqrt{\\lambda^2 + 1}}, \\frac{\\lambda + 1}{\\sqrt{\\lambda^ 2 + 1}} \\right]$.\n\nSolução 2: A questão pode ser resolvida geometricamente usando a desigualdade de Ptolomeu. Em um quadrilátero $OCPQ$ do hodógrafo, temos:\n\n$$e \\cdot \\sqrt{v_1^2 + v_2^2} + v_2 \\geq v_1,$$\n\ne\n\n$$v_2 + v_1 \\geq e \\cdot \\sqrt{v_1^2 + v_2^2}.$$\n\nIsso resulta no mesmo intervalo $e \\in \\left[ \\frac{\\lambda - 1}{\\sqrt{\\lambda^2 + 1}}, \\frac{\\lambda + 1}{\\sqrt{\\lambda^2 + 1}} \\right]$.\n\n![Figura 1 (Página 19)](/questoes/imagens/astronomia/treinamentos/trein_2026_p3t3gab2_q07_fig1.png)",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2026-P3T3GAB2-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m1-cap03",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "8. Modela Aí: Efeito Estufa Discreto (35 pontos) Considere um planeta esférico de raio $R$ cuja superfície comporta-se como um corpo negro perfeito. A atmosfera é modelada por $N$ cascas esféricas concêntricas, infinitamente finas, numeradas de baixo para cima. O sistema recebe uma potência estelar total constante $L_0$ distribuída sobre todo o topo da atmosfera. A interação da radiação com cada casca depende da banda espectral considerada. Na banda solar, cada casca possui transmissividade $t_S$, refletividade $r_S$ e absorvidade $a_S$, satisfazendo\n\n$t_S + r_S + a_S = 1$.\n\nAssuma que nenhuma casca emite radiação nesta banda. Na banda térmica, cada casca possui transmissividade $t_T$, refletividade $r_T$ e absorvidade $a_T$, satisfazendo\n\n$t_T + r_T + a_T = 1$.\n\nAs cascas encontram-se em equilíbrio termodinâmico local. Além disso, toda emissão térmica é isotrópica.\n\n**(a)** (13 pontos) Defina a emissividade geométrica do sistema $\\epsilon_{geo}$ como a razão entre a potência térmica que escapa para o espaço e a potência térmica emitida pela superfície planetária. Determine uma expressão fechada para $\\epsilon_{geo}$ em função de $N$, $t_T$, $r_T$ e $a_T$.\n\n**(b)** (18 pontos) Defina o albedo geométrico do sistema $A_{geo}$ como a razão entre a potência estelar refletida para o espaço e a potência incidente $L_0$. Determine uma expressão para $A_{geo}$ em função, mesmo que implicitamente, de $N$, $t_S$, $r_S$ e $a_S$.\n\n**(c)** (4 pontos) Em equilíbrio radiativo global, determine a temperatura da superfície planetária $T$ em função de $L_0$, $R$, $\\epsilon_{geo}$ e $A_{geo}$.",
+      "dicas": [
+        "Use equações de recorrência para resolver o problema de cascas."
+      ],
+      "resolucao": "Solução:\n\n(a) Seja $T^{\\prime}_i$ a potência térmica propagando-se para cima na região imediatamente acima da casca $i$, e $T^{\\prime}_i$ a potência térmica propagando-se para baixo nessa mesma região. A superfície planetária emite uma potência térmica total $L_{sup}$, de modo que $T^{\\prime}_0 = L_{sup}$. Além disso, não existe radiação térmica incidente do espaço, logo $T^{\\prime}_N = 0$.\n\n![Figura 2 (Página 25)](/questoes/imagens/astronomia/treinamentos/trein_2026_p3t3gab2_q08_fig2.png)\n\n![Figura 1 (Página 22)](/questoes/imagens/astronomia/treinamentos/trein_2026_p3t3gab2_q08_fig1.png)\n\nConsidere uma casca arbitrária $i$. A potência térmica incidente sobre ela provém de baixo ($T^{\\prime}_{i-1}$) e de cima ($T^{\\prime}_i$). Como a absorvidade térmica da casca é $a_T$, a potência absorvida vale\n\n$$E_i = a_T \\left( T^{\\prime}_{i-1} + T^{\\prime}_i \\right)$$.\n\nPelo equilíbrio termodinâmico local, a potência total emitida pela casca também é $E_i$. Como a emissão térmica é isotrópica, metade dessa potência é emitida para cada lado. A potência ascendente imediatamente acima da casca é então composta pela radiação ascendente transmitida através da casca, pela radiação descendente refletida pela casca e pela parcela da emissão térmica dirigida para cima. Portanto,\n\n$$T^{\\prime}_i = t_T T^{\\prime}_{i-1} + r_T T^{\\prime}_i + \\frac{E_i}{2}$$.\n\nDe modo análogo, a potência descendente imediatamente abaixo da casca é composta pela radiação descendente transmitida através da casca, pela radiação ascendente refletida pela casca e pela parcela da emissão térmica dirigida para baixo. Assim,\n\n$$T^{\\prime}_{i-1} = t_T T^{\\prime}_i + r_T T^{\\prime}_{i-1} + \\frac{E_i}{2}$$.\n\nSubstituindo a expressão de $E_i$,\n\n$$T^{\\prime}_i = t_T T^{\\prime}_{i-1} + r_T T^{\\prime}_i + \\frac{a_T}{2} (T^{\\prime}_{i-1} + T^{\\prime}_i)$$,\n\n$$T^{\\prime}_{i-1} = r_T T^{\\prime}_{i-1} + t_T T^{\\prime}_i + \\frac{a_T}{2} (T^{\\prime}_{i-1} + T^{\\prime}_i)$$.\n\nDefinindo $\\alpha = t_T + a_T/2$ e $\\beta = r_T + a_T/2$, obtemos\n\n$$T^{\\prime}_i = \\alpha T^{\\prime}_{i-1} + \\beta T^{\\prime}_i$$,\n\n$$T^{\\prime}_{i-1} = \\beta T^{\\prime}_{i-1} + \\alpha T^{\\prime}_i$$.\n\nDa primeira equação,\n\n$$T^{\\prime}_i = T^{\\prime}_{i-1} - \\frac{\\alpha}{\\beta} T^{\\prime}_{i-1}$$.\n\nSubstituindo na segunda,\n\n$$T^{\\prime}_{i-1} = \\frac{\\alpha}{\\beta} T^{\\prime}_i + \\left( \\beta - \\frac{\\alpha^2}{\\beta} \\right) T^{\\prime}_{i-1}$$.\n\nAplicando a mesma relação ao índice $i+1$,\n\n$$T^{\\prime}_i = \\frac{\\alpha}{\\beta} T^{\\prime}_{i+1} + \\left( \\beta - \\frac{\\alpha^2}{\\beta} \\right) T^{\\prime}_i$$.\n\nIgualando as duas expressões para $T^{\\prime}_i$,\n\n$$T^{\\prime}_{i-1} - \\frac{\\alpha}{\\beta} T^{\\prime}_{i-1} = \\frac{\\alpha}{\\beta} T^{\\prime}_{i+1} + \\left( \\beta - \\frac{\\alpha^2}{\\beta} \\right) T^{\\prime}_i$$.\n\nMultiplicando por $\\beta$ e rearranjando,\n\n$$\\alpha T^{\\prime}_{i+1} - (1 + \\alpha^2 - \\beta^2) T^{\\prime}_i + \\alpha T^{\\prime}_{i-1} = 0$$.\n\nComo $\\alpha + \\beta = t_T + r_T + a_T = 1$, segue que\n\n$$1 + \\alpha^2 - \\beta^2 = 1 + (\\alpha - \\beta)(\\alpha + \\beta) = 1 + \\alpha - \\beta = 2\\alpha$$.\n\nLogo, a equação de recorrência simplifica-se para:\n\n$$T^{\\prime}_{i+1} - 2 T^{\\prime}_i + T^{\\prime}_{i-1} = 0$$.\n\nA equação característica é $\\lambda^2 - 2 \\lambda + 1 = 0$ (ou $(\\lambda - 1)^2 = 0$). A solução geral é\n\n$$T^{\\prime}_i = A + B i$$.\n\nSubstituindo na expressão de $T^{\\prime}_i$,\n\n$$T^{\\prime}_i = \\left( A + B i \\right) - \\frac{\\alpha}{\\beta} (A + B(i-1))$$\n\n$$= A(1 - \\frac{\\alpha}{\\beta}) + B(i - \\frac{\\alpha}{\\beta}(i-1))$$\n\n$$= A \\beta + B i (1 - \\frac{\\alpha}{\\beta}) + B \\frac{\\alpha}{\\beta}$$.\n\nUsando o fato de que $1 - \\alpha = \\beta$, temos:\n\n$$T^{\\prime}_i = A \\beta + B i \\beta + B \\frac{\\alpha}{\\beta}$$\n\n$$= A + B i + B \\frac{\\alpha}{\\beta}$$.\n\nComo não há radiação térmica incidente do espaço ($T^{\\prime}_N = 0$),\n\n$$A + B N + B \\frac{\\alpha}{\\beta} = 0$$.\n\nAlém disso, a radiação na superfície é a própria emissão planetária ($T^{\\prime}_0 = L_{sup}$), logo\n\n$$A = L_{sup}$$.\n\nPortanto, isolando $B$:\n\n$$L_{sup} + B \\left( N + \\frac{\\alpha}{\\beta} \\right) = 0$$\n\n$$B = - \\frac{L_{sup}}{N + \\frac{\\alpha}{\\beta}}$$.\n\nA potência que escapa para o espaço é $T^{\\prime}_N$:\n\n$$T^{\\prime}_N = L_{sup} + B N = L_{sup} - \\frac{L_{sup} N}{N + \\frac{\\alpha}{\\beta}}$$\n\n$$= L_{sup} \\left( 1 - \\frac{N}{N + \\frac{\\alpha}{\\beta}} \\right) = L_{sup} \\cdot \\frac{\\alpha / \\beta}{N + \\alpha / \\beta}$$\n\n$$= L_{sup} \\cdot \\frac{\\alpha}{\\alpha + N \\beta}$$.\n\nPela definição, $\\epsilon_{geo} = T^{\\prime}_N / L_{sup}$, portanto, substituindo as definições de $\\alpha$ e $\\beta$,\n\n$$\\epsilon_{geo} = \\frac{t_T + a_T/2}{t_T + a_T/2 + N (r_T + a_T/2)}$$.",
+      "ferramentas": [
+        "Radiação & Fotometria"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2026-P3T3GAB2-Q00",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m3-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Aplicando a segunda recorrência para a camada do topo ($i = 1$),\n\n$$S_0 = r S_0 + t S_1$$\n\nSubstituindo e lembrando que $S_0 = L_0$,\n\n$$L_{\\text{ref}} = r S L_0 + t S$$\n\nPor outro lado, isolando $S_1$ na primeira recorrência,\n\n$$S_1 = \\frac{S_0 - t S_0}{r S}.$$\n\nSubstituindo e lembrando que $S_0 = L_0$,\n\n$$L_{\\text{ref}} = r S L_0 + t S$$\n\nSabemos que a solução no índice 1 é\n\n$$S_1 = A\\lambda^+ + B\\lambda^-.$$\n\nLogo,\n\n$$L_{\\text{ref}} = r S L_0 + t S$$\n\nSubstituindo as expressões obtidas para $A$ e $B$,\n\n$$L_{\\text{ref}} = L_0 \\frac{(r S + t S)(\\lambda^+ - t) - Q(\\lambda^- - t)}{1 - Q},$$\n\nFinalmente,\n\n$$A_{\\text{geo}} = \\frac{L_{\\text{ref}}}{L_0} = \\frac{(r S + t S)(\\lambda^+ - t) - Q(\\lambda^- - t)}{1 - Q},$$\n\nonde\n\n$$\\lambda^+ = 1 + \\sqrt{(t_S)^2 - r^2} + a / \\left[(1 + (t_S)^2 - r^2)^2 - 4(t_S)^2\\right] / (2 t_S),$$\n\n$$Q = \\frac{\\lambda_N^{-1}(\\lambda^+ - t)}{\\lambda_N^{-1} - (\\lambda^- - t)}.$$",
+      "dicas": [
+        "Revise os conceitos de Astrofísica Estelar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "A questão apresenta um problema de astrofísica estelar envolvendo equilíbrio radiativo global. A resolução completa deve considerar os seguintes passos:\n\n1. **Análise do modelo de recorrência**: O problema descreve uma camada do topo ($i = 1$) com duas equações recursivas que relacionam as variáveis $S_0$ e $S_1$. Substituindo $S_0 = L_0$, obtemos a expressão para $L_{\\text{ref}}$ em termos das constantes $r$, $t$, $S$ e $L_0$.\n\n2. **Solução da equação de recorrência**: A solução no índice 1 é dada por $S_1 = A\\lambda^+ + B\\lambda^-$, onde $\\lambda^+$ e $\\lambda^-$ são raízes da equação característica. Substituindo $A$ e $B$ nas expressões obtidas para $L_{\\text{ref}}$ permite simplificar a relação final para $A_{\\text{geo}}$ (a fração de luz refletida).\n\n3. **Cálculo das variáveis críticas**: As fórmulas para $\\lambda^+$, $\\lambda^-$ e $Q$ são derivadas da solução da equação recursiva. O termo $Q$ depende do índice $N$ e das raízes $\\lambda^+$ e $\\lambda^-$, garantindo que a expressão seja consistente com o modelo de equilíbrio radiativo.\n\n4. **Aplicação ao equilíbrio radiativo global**: Em equilíbrio radiativo, a potência absorvida ($L_{\\text{abs}}$) deve ser igual à potência emitida para o espaço ($L_{\\text{emit}}$). A expressão final para $A_{\\text{geo}}$ é utilizada para calcular a fração de luz refletida em termos das variáveis físicas do sistema.\n\n5. **Interpretação física**: O valor de $A_{\\text{geo}}$ representa a eficiência da reflexão estelar, influenciando diretamente o equilíbrio energético entre absorção e emissão radiante.",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2026-P3T3GAB2-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "9. A Volta de Henri Lebesgue (50 pontos) Lebesgue está novamente irado. Após corrigir mais uma pilha de exercícios nos quais o Universo era tratado como sendo composto por apenas uma única componente cosmológica, sua paciência finalmente se esgotou.\n\nSegundo ele, a humanidade tornou-se excessivamente confortável com aproximações e simplificações. Tomado pela fúria, Lebesgue jurou destruir o Universo utilizando a arma mais poderosa já concebida: uma mudança arbitrária de sistema de coordenadas seguida por uma integral imprópria mal comportada. Contudo, durante os preparativos para o apocalipse, ele tentou resolver exatamente a equação de Friedmann contendo matéria, radiação, curvatura e energia escura. Poucas horas depois, encontrava-se soterrado sob integrais elípticas incompletas, funções elípticas de Jacobi, funções ℘de Weierstrass e outras monstruosidades analíticas que nem mesmo ele desejava corrigir em uma prova.\n\nReconhecendo que talvez algumas aproximações tenham seu valor, Lebesgue decidiu dar uma última chance ao Universo. Para convencê-lo a poupar a existência, você deverá resolver o problema que ele considera digno de um cosmólogo: a evolução de um Universo contendo simultaneamente matéria, radiação e curvatura espacial.\n\nAo longo desta questão, assuma que o Universo pode ser tratado newtonianamente como homogêneo, isotrópico e de dotado com fator de escala a(t). Defina ainda H = 9a a e a densidade crítica atual ρc como a densidade que produziria um universo espacialmente plano no instante presente e os parâmetros cosmológicos\n\ni “ ρi,0 /ρc .\n\n**(a)** (11 pontos) Partindo da conservação da energia, deduza a equação de Friedmann na forma H2 = H2 0 (φr a4 + φm a3 + φΛ + φk a2). Mostre também que os parâmetros cosmológicos satisfazem uma relação de fechamento no instante atual. A partir deste ponto, considere φΛ = 0. Definindo o tempo conforme por dη = dt /a.\n\n**(b)** (13 pontos) Considere agora apenas o caso de um universo plano. Prove que apηq pode ser escritos como: apηq = a (φr H0 η + φm 4 H2 0 η2). Além disso, assumindo a normalização apt0q = 1, determine explicitamente a idade atual do Universo em função de H0, φr e φm. Dado: ∫ dx /√(x + a) = √(x + a) + C.\n\n**(c)** (13 pontos) Considere agora apenas o caso de um universo fechado. Prove que apηq pode ser escrito como: apηq = (φm /2(−φk)) \" 1 − cospH0 a − φk ηq )c (φr − φk sinpH0 a − φk ηq). Além disso, mostre que a expansão não pode prosseguir indefinidamente e determine o fator de escala máximo amax atingido durante a evolução cosmológica. Em seguida, obtenha, mesmo que em função de variáveis auxiliares, o tempo total de vida total T do Universo, desde o Big Bang até o Big Crunch. Deixe sua resposta em função dos parâmetros cosmológicos φi. Dado: ∫ dx /√(a2 − x2) = arcsin(x/a) + C.\n\n**(d)** (13 pontos) Considere agora apenas um universo aberto. Prove que apηq pode ser escrito como: apηq = (φm /2|φk|) cosh(H0 a |φk| η) − (φr /|φk|) sinh(H0 a |φk| η). Além disso, calcule a distância coletiva percorrida por um fóton em um intervalo de tempo infinitesimal dt.",
+      "dicas": [
+        "A equação de Friedmann para universos fechados e abertos é essencial para resolver este problema.",
+        "O uso da definição do tempo conforme dη = dt /a simplifica a análise da evolução do Universo."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "semGabarito": true,
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2026-P3T3GAB2-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2026_p3t3gab2_q10_fig1.png",
+          "legenda": "Figura 1 (Página 39)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2026_p3t3gab2_q10_fig2.png",
+          "legenda": "Figura 2 (Página 40)"
+        }
+      ],
+      "enunciado": "10. Modela Ai: Reações Nucleares (60 pontos)\n\nBiBucha, depois de passar horas infinitas sendo forçado a estudar química, teve uma ideia aparentemente maníaca: tentar usar reações nucleares para modelar a evolução térmica de estrelas reais. Apesar da ideia soar inicialmente como uma heresia termodinâmica duvidosa, a física nuclear estelar realmente controla quase toda a evolução de estrelas de baixa massa. O equilíbrio entre colapso gravitacional, transporte radiativo e produção de energia por fusão nuclear determina a estrutura interna, estabilidade e tempo de vida dessas estrelas. O objetivo deste problema será desenvolver um modelo extremamente simplificado, e propositalmente pouco realista, para investigar como reações nucleares podem influenciar a evolução térmica de uma estrela de baixa massa ao longo do tempo.\n\nModele inicialmente o núcleo estelar como uma esfera homogênea composta de gás ideal e isotérmica de raio $R_c$, massa $M_c$, densidade uniforme $\\rho_c$ e temperatura uniforme $T_c$. Suponha ainda que a estrela seja composta inicialmente apenas por hidrogênio ionizado e que toda a produção energética nuclear ocorra exclusivamente através da cadeia pp-I.\n\nConsidere as seguintes reações nucleares dessa cadeia, onde os valores entre colchetes indicam a escala de tempo $\\tau$ da respectiva reação:\n\n$${}^1\\text{H} + {}^1\\text{H} \\xrightarrow{k_1} {}^2\\text{H} + \\square + \\square \\quad [\\tau_1 = 7{,}0 \\times 10^9\\text{ anos}]$$\n\n$$\\square + \\square \\xrightarrow{k_2} \\square + \\square + 5{,}5\\text{ MeV} \\quad [\\tau_2 = 1{,}4\\text{ segundos}]$$\n\n$${}^3\\text{He} + \\square \\xrightarrow{k_3} {}^4\\text{He} + \\square + 12{,}9\\text{ MeV} \\quad [\\tau_3 = 2{,}4 \\times 10^6\\text{ anos}]$$\n\nAlém disso, considere o processo de aniquilação subsequente:\n\n$$\\square + \\square \\longrightarrow 2\\gamma + 1{,}2\\text{ MeV}$$\n\n**(a)** (4 pontos) Complete as reações nucleares acima e determine a reação global líquida da cadeia pp-I na forma\n\n$$4\\,{}^1\\text{H} + \\square \\longrightarrow {}^4\\text{He} + \\square + \\square + Q$$\n\ne determine o valor aproximado de $Q$ em $\\text{MeV}$.\n\n**(b)** (6 pontos) Considere as densidades numéricas $n_1(t)$, $n_2(t)$, $n_3(t)$ e $n_4(t)$, correspondentes respectivamente a ${}^1\\text{H}$, ${}^2\\text{H}$, ${}^3\\text{He}$ e ${}^4\\text{He}$. Determine explicitamente as expressões para todas essas densidades numéricas em função do tempo e das constantes cinéticas $k_1$, $k_2$ e $k_3$. Obtenha também a expressão da luminosidade nuclear total $L_{pp}(t)$ em função de $Q$, das constantes cinéticas e de $R_c$.\n\nO núcleo não está isolado, mas envolvido por um envelope estelar esférico espesso de massa desprezível frente à massa do núcleo. Suponha que o transporte de energia nesse envelope ocorra exclusivamente por difusão radiativa, de modo que a estrutura térmica do envelope seja descrita por\n\n$$\\frac{dT}{dr} = -\\frac{3\\kappa \\rho L}{16\\pi a c r^2 T^3},$$\n\nonde $L$ representa a luminosidade transportada através da camada de raio $r$, $a$ é a constante da radiação e $\\kappa$ é a opacidade do plasma estelar. Considere ainda que a opacidade siga a lei de Kramers, $\\kappa = \\kappa_0 \\rho T^{-7/2}$.\n\n**(c)** (8 pontos) Desprezando pressão e temperatura superficiais frente aos valores centrais, mostre que a luminosidade transportada pelo envelope satisfaz\n\n$$L = \\alpha T_c^{17/2} P_c^{-2},$$\n\ne determine a constante $\\alpha$ em função de $M_c$.\n\n**(d)** (4 pontos) Determine a expressão para $R_c$ em função de $T_c$ e $M_c$. Justifique cuidadosamente as relações utilizadas.\n\nConsiderações quânticas associadas ao tunelamento Coulombiano, combinadas com a distribuição de velocidades de Maxwell–Boltzmann do plasma estelar, permitem mostrar que a taxa efetiva da reação inicial da cadeia pp pode ser aproximada por\n\n$$k_1 = A T^{-2/3} e^{-B/T^{1/3}},$$\n\nonde $A$ e $B$ são constantes positivas.\n\n**(e)** (20 pontos) Utilizando os resultados anteriores, prove que a evolução térmica do núcleo pode ser escrita na forma\n\n$$\\frac{dT}{dt} = \\gamma T^{1/2} - \\beta \\frac{T^{-11/3} e^{-B/T^{1/3}}}{\\left(1 + n_0 A t\\,T^{-2/3} e^{-B/T^{1/3}}\\right)^2}$$\n\ne determine explicitamente as constantes $\\beta$ e $\\gamma$ em função de $M_c$, $Q$, $\\kappa_0$ e $A$.\n\n**(f)** (6 pontos) Defina as variáveis adimensionais\n\n$$\\theta = \\frac{T}{B^3}, \\quad \\tau = \\frac{\\gamma}{B^{3/2}} t.$$\n\nA partir da equação diferencial térmica obtida no item anterior, mostre que a evolução do núcleo pode ser escrita na forma adimensional\n\n$$\\frac{d\\theta}{d\\tau} = \\theta^{1/2} - \\Lambda \\frac{\\theta^{-11/3} e^{-\\theta^{-1/3}}}{\\left[1 + \\Theta\\,\\tau\\,\\theta^{-2/3} e^{-\\theta^{-1/3}}\\right]^2}.$$\n\nDetermine explicitamente as constantes adimensionais $\\Lambda$ e $\\Theta$ em função de $A$, $B$, $n_0$, $\\beta$ e $\\gamma$.\n\nA solução numérica dessa equação diferencial para diversas condições iniciais de temperatura da estrela jovem, fixada uma massa no núcleo, resulta nos seguintes gráficos.\n\n**(g)** (12 pontos) Com base no comportamento obtido para as soluções da equação adimensional e nos gráficos fornecidos, faça o que se pede:\n\n(i) explicite três previsões físicas principais fornecidas pelo modelo para a evolução térmica do núcleo estelar;\n\n(ii) discuta se tais previsões são qualitativamente compatíveis com estrelas do tipo solar reais;\n\n(iii) identifique três fenômenos físicos relevantes para a estrutura e evolução estelar que não são adequadamente descritos pelo modelo desenvolvido;\n\n(iv) associe cada uma dessas limitações às hipóteses simplificadoras adotadas ao longo da modelagem.",
+      "dicas": [
+        "Revise os conceitos de Astrofísica Estelar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n**(a)** O preenchimento das reações nucleares segue diretamente das leis de conservação de carga elétrica, número bariônico e número leptônico. Na primeira reação, dois prótons produzem um núcleo de deutério. Como a carga total inicial vale $+2$ e o deutério possui carga $+1$, deve ocorrer emissão de um pósitron $e^+$. Além disso, o pósitron possui número leptônico $-1$, exigindo simultaneamente a emissão de um neutrino eletrônico $\\nu_e$ para conservar o número leptônico total.\n\nAssim:\n\n$${}^1\\text{H} + {}^1\\text{H} \\xrightarrow{k_1} {}^2\\text{H} + e^+ + \\nu_e$$\n\nNa segunda reação, o deutério captura um próton formando hélio-3. O excesso energético é emitido na forma de um fóton gama:\n\n$${}^2\\text{H} + {}^1\\text{H} \\xrightarrow{k_2} {}^3\\text{He} + \\gamma + 5{,}5\\text{ MeV}$$\n\nNa terceira reação, dois núcleos de hélio-3 fundem produzindo um núcleo de hélio-4 e dois prótons livres:\n\n$${}^3\\text{He} + {}^3\\text{He} \\xrightarrow{k_3} {}^4\\text{He} + 2\\,{}^1\\text{H} + 12{,}9\\text{ MeV}$$\n\nOs pósitrons produzidos aniquilam-se rapidamente com elétrons do plasma:\n\n$$e^+ + e^- \\longrightarrow 2\\gamma + 1{,}2\\text{ MeV}$$\n\nPara que a terceira reação ocorra uma vez, as duas primeiras devem ocorrer duas vezes. Somando todas as equações, os núcleos intermediários e os pósitrons cancelam-se, resultando em:\n\n$$4\\,{}^1\\text{H} + 2e^- \\longrightarrow {}^4\\text{He} + 2\\nu_e + 6\\gamma + Q$$\n\nA energia total liberada é:\n\n$$Q = 2(5{,}5) + 12{,}9 + 2(1{,}2) \\implies Q = 26{,}3\\text{ MeV}$$\n\n**(b)** A evolução temporal das abundâncias nucleares é descrita pelas equações cinéticas:\n\n$$\\frac{dn_1}{dt} = -k_1 n_1^2 - k_2 n_1 n_2 + k_3 n_3^2$$\n\n$$\\frac{dn_2}{dt} = \\frac{1}{2} k_1 n_1^2 - k_2 n_1 n_2$$\n\n$$\\frac{dn_3}{dt} = k_2 n_1 n_2 - k_3 n_3^2$$\n\n$$\\frac{dn_4}{dt} = \\frac{1}{2} k_3 n_3^2$$\n\nComo as escalas de tempo satisfazem $\\tau_2 \\ll \\tau_3 \\ll \\tau_1$, as espécies intermediárias entram rapidamente em equilíbrio secular. Assim, $\\frac{dn_2}{dt} \\approx 0$ e $\\frac{dn_3}{dt} \\approx 0$.\n\nDa segunda equação segue $n_2 = \\frac{k_1}{2k_2} n_1$, enquanto da terceira obtemos $n_3 = n_1 \\sqrt{\\frac{k_1}{2k_3}}$.\n\nSubstituindo essas relações na equação de $n_1$:\n\n$$\\frac{dn_1}{dt} = -k_1 n_1^2$$\n\nSeparando variáveis e integrando de $n_0$ a $n_1$:\n\n$$\\int_{n_0}^{n_1} \\frac{dn_1}{n_1^2} = -k_1 \\int_0^t dt \\implies n_1(t) = \\frac{n_0}{1 + n_0 k_1 t}$$\n\nAs abundâncias intermediárias tornam-se:\n\n$$n_2(t) = \\frac{k_1}{2k_2} \\frac{n_0}{1 + n_0 k_1 t} \\quad \\text{e} \\quad n_3(t) = \\sqrt{\\frac{k_1}{2k_3}} \\frac{n_0}{1 + n_0 k_1 t}$$\n\nUsando conservação do número total de núcleons ($n_0 = n_1 + 4n_4$), segue que:\n\n$$n_4(t) = \\frac{n_0^2 k_1 t}{4(1 + n_0 k_1 t)}$$\n\nA luminosidade nuclear total é dada por $L_{pp} = Q V_c \\frac{dn_4}{dt}$, com $V_c = \\frac{4}{3}\\pi R_c^3$. Portanto:\n\n$$L_{pp} = Q \\left(\\frac{4}{3}\\pi R_c^3\\right) \\left(\\frac{1}{4} k_1 n_1^2\\right) \\implies L_{pp}(t) = \\frac{\\pi}{3} Q R_c^3 k_1 \\frac{n_0^2}{(1 + n_0 k_1 t)^2}$$\n\n**(c)** Reescrevemos inicialmente a equação do transporte radiativo em termos da pressão. Dividindo a equação do gradiente térmico pela equação do equilíbrio hidrostático $\\frac{dP}{dr} = -\\frac{G M_c \\rho}{r^2}$:\n\n$$\\frac{dT}{dP} = \\frac{dT/dr}{dP/dr} = \\frac{3\\kappa_0 \\rho L}{16\\pi a c G M_c T^{13/2}}$$\n\nAgora utilizamos a equação de estado do gás ideal $P = \\frac{\\rho k_B T}{\\mu m_H}$, ou equivalentemente $\\rho = \\frac{\\mu m_H}{k_B}\\frac{P}{T}$. Substituindo na equação diferencial anterior:\n\n$$\\frac{dT}{dP} = \\frac{3\\kappa_0 \\mu m_H L}{16\\pi a c G M_c k_B} \\frac{P}{T^{15/2}}$$\n\nSeparando variáveis e integrando desde a superfície estelar ($P \\approx 0, T \\approx 0$) até o centro ($P_c, T_c$):\n\n$$\\int_0^{T_c} T^{15/2}\\,dT = \\frac{3\\kappa_0 \\mu m_H L}{16\\pi a c G M_c k_B} \\int_0^{P_c} P\\,dP \\implies \\frac{2}{17} T_c^{17/2} = \\frac{3\\kappa_0 \\mu m_H L}{16\\pi a c G M_c k_B} \\frac{P_c^2}{2}$$\n\nIsolando a luminosidade:\n\n$$L = \\left(\\frac{64\\pi a c G M_c k_B}{51 \\kappa_0 \\mu m_H}\\right) T_c^{17/2} P_c^{-2} \\implies \\alpha = \\frac{64\\pi a c G M_c k_B}{51 \\kappa_0 \\mu m_H}$$\n\n**(d)** Como o modelo assume uma esfera homogênea suportada pela pressão térmica de um gás ideal monoatômico, podemos aplicar diretamente o Teorema do Virial escalar:\n\n$$2K + \\Omega = 0$$\n\nA energia potencial gravitacional de uma esfera homogênea vale $\\Omega = -\\frac{3}{5}\\frac{G M_c^2}{R_c}$, enquanto a energia cinética térmica total do gás é $K = \\frac{3}{2} N k_B T_c$, com $N = \\frac{M_c}{\\mu m_H}$. Aplicando o Teorema do Virial:\n\n$$2\\left[\\frac{3}{2}\\left(\\frac{M_c}{\\mu m_H}\\right) k_B T_c\\right] - \\frac{3}{5}\\frac{G M_c^2}{R_c} = 0 \\implies \\frac{3 M_c k_B T_c}{\\mu m_H} = \\frac{3}{5}\\frac{G M_c^2}{R_c}$$\n\nIsolando o raio do núcleo:\n\n$$R_c = \\frac{G M_c \\mu m_H}{5 k_B T_c}$$\n\n**(e)** Inicialmente, a evolução térmica do núcleo é governada pela primeira lei da termodinâmica:\n\n$$\\frac{dQ}{dt} = L_{pp} - L = \\frac{dU}{dt} + P\\frac{dV}{dt}$$\n\nPara um gás ideal monoatômico homogêneo, $U = \\frac{3}{2} N k_B T$ ($N = \\frac{M_c}{\\mu m_H}$), logo $\\frac{dU}{dt} = \\frac{3}{2} N k_B \\frac{dT}{dt}$. Do item anterior, $R_c = \\frac{G M_c \\mu m_H}{5 k_B T}$, de modo que $V \\propto R_c^3 \\propto T^{-3} \\implies \\frac{dV}{dt} = -\\frac{3V}{T}\\frac{dT}{dt}$. Usando $P = \\frac{N k_B T}{V}$:\n\n$$P\\frac{dV}{dt} = \\left(\\frac{N k_B T}{V}\\right)\\left(-\\frac{3V}{T}\\frac{dT}{dt}\\right) = -3 N k_B \\frac{dT}{dt}$$\n\nSubstituindo na primeira lei:\n\n$$L_{pp} - L = \\frac{3}{2} N k_B \\frac{dT}{dt} - 3 N k_B \\frac{dT}{dt} = -\\frac{3}{2} N k_B \\frac{dT}{dt} \\implies \\frac{dT}{dt} = \\frac{2\\mu m_H}{3 M_c k_B}(L - L_{pp})$$\n\nPara a luminosidade radiativa, $P_c = \\frac{\\rho_c k_B T}{\\mu m_H}$ com $\\rho_c = \\frac{M_c}{\\frac{4}{3}\\pi R_c^3} \\propto T^3 \\implies P_c \\propto T^4$, de modo que $L = \\alpha T^{17/2} P_c^{-2} \\propto T^{17/2} T^{-8} = T^{1/2}$. Substituindo a relação hidrostática e $R_c(T)$:\n\n$$L = \\frac{1024 \\pi^3 a c G^7 M_c^6 \\mu^9 m_H^9}{2689453125\\,\\kappa_0 k_B^9} T^{1/2}$$\n\nPara a produção nuclear, combinando $L_{pp}(t) = \\frac{\\pi}{3} Q R_c^3 k_1 \\frac{n_0^2}{(1 + n_0 k_1 t)^2}$ com $k_1 = A T^{-2/3} e^{-B/T^{1/3}}$ e $R_c^3 = \\left(\\frac{G M_c \\mu m_H}{5 k_B T}\\right)^3$:\n\n$$L_{pp} = \\frac{\\pi Q A G^3 M_c^3 \\mu^3 m_H^3 n_0^2}{375\\,k_B^3} \\frac{T^{-11/3} e^{-B/T^{1/3}}}{\\left(1 + n_0 A t\\,T^{-2/3} e^{-B/T^{1/3}}\\right)^2}$$\n\nInserindo ambas as expressões na equação térmica global:\n\n$$\\frac{dT}{dt} = \\gamma T^{1/2} - \\beta \\frac{T^{-11/3} e^{-B/T^{1/3}}}{\\left(1 + n_0 A t\\,T^{-2/3} e^{-B/T^{1/3}}\\right)^2}$$\n\ncom:\n\n$$\\beta = \\frac{2\\pi Q A G^3 M_c^2 \\mu^4 m_H^4 n_0^2}{1125\\,k_B^4} \\quad \\text{e} \\quad \\gamma = \\frac{2048\\pi^3 a c G^7 M_c^5 \\mu^8 m_H^8}{8068359375\\,\\kappa_0 k_B^{10}}$$\n\n**(f)** Introduzindo as variáveis adimensionais $\\theta = \\frac{T}{B^3}$ e $\\tau = \\frac{\\gamma}{B^{3/2}} t$ (isto é, $T = B^3\\theta$ e $t = \\frac{B^{3/2}}{\\gamma}\\tau$):\n\n$$\\frac{dT}{dt} = B^3 \\frac{d\\theta}{d\\tau}\\frac{d\\tau}{dt} = \\gamma B^{3/2}\\frac{d\\theta}{d\\tau}$$\n\nSubstituindo as dependências térmicas ($T^{1/2} = B^{3/2}\\theta^{1/2}$, $T^{-11/3} = B^{-11}\\theta^{-11/3}$, $e^{-B/T^{1/3}} = e^{-\\theta^{-1/3}}$ e $t T^{-2/3} = \\frac{\\tau}{\\gamma B^{1/2}}\\theta^{-2/3}$):\n\n$$\\gamma B^{3/2}\\frac{d\\theta}{d\\tau} = \\gamma B^{3/2}\\theta^{1/2} - \\beta B^{-11} \\frac{\\theta^{-11/3} e^{-\\theta^{-1/3}}}{\\left[1 + \\frac{n_0 A}{\\gamma B^{1/2}}\\tau \\theta^{-2/3} e^{-\\theta^{-1/3}}\\right]^2}$$\n\nDividindo toda a equação por $\\gamma B^{3/2}$:\n\n$$\\frac{d\\theta}{d\\tau} = \\theta^{1/2} - \\frac{\\beta}{\\gamma B^{25/2}} \\frac{\\theta^{-11/3} e^{-\\theta^{-1/3}}}{\\left[1 + \\frac{n_0 A}{\\gamma B^{1/2}}\\tau \\theta^{-2/3} e^{-\\theta^{-1/3}}\\right]^2}$$\n\nPortanto:\n\n$$\\Lambda = \\frac{\\beta}{\\gamma B^{25/2}} \\quad \\text{e} \\quad \\Theta = \\frac{n_0 A}{\\gamma B^{1/2}}$$\n\n**(g)**\n\n**(i)** Três previsões físicas principais do modelo:\n1. **Fase inicial de aquecimento gravitacional:** para estrelas iniciadas abaixo da temperatura de equilíbrio, a perda radiativa domina sobre a geração nuclear, fazendo o núcleo contrair e aquecer rapidamente.\n2. **Regime de equilíbrio térmico duradouro (platô) com lento aquecimento:** a produção nuclear compensa quase exatamente as perdas radiativas (termostato estelar); conforme o hidrogênio é consumido, a temperatura sobe gradualmente para sustentar a taxa de fusão.\n3. **Ruptura tardia do equilíbrio:** ao esgotar-se o hidrogênio, o núcleo perde sustentação térmica, sofre nova contração gravitacional e entra em rápido aquecimento final.\n\n**(ii)** Compatibilidade qualitativa com estrelas do tipo solar:\nAs previsões são qualitativamente compatíveis: a contração inicial reproduz a fase de pré-sequência principal (Kelvin–Helmholtz); o longo platô corresponde à Sequência Principal (queima de hidrogênio pela cadeia pp); o lento aquecimento acompanha o aumento gradual da luminosidade solar; e a ruptura final reflete o colapso do núcleo após a exaustão do hidrogênio central rumo ao ramo das gigantes vermelhas.\n\n**(iii)** Três fenômenos físicos relevantes não descritos adequadamente pelo modelo:\n1. O modelo permite iniciar em temperaturas arbitrariamente altas e resfriar até o equilíbrio, além de não capturar a turbulência de zonas convectivas em estrelas jovens.\n2. O equilíbrio na Sequência Principal possui inclinação excessiva e não há transições abruptas ligadas à ignição de novos ciclos ou queima em casca.\n3. A temperatura cresce indefinidamente no regime final sem estabilização por pressão de degenerescência eletrônica ou ignição do hélio.\n\n**(iv)** Associação das limitações às hipóteses simplificadoras:\n- Condições iniciais arbitrárias e ausência de convecção decorrem de ignorar o processo de formação estelar e assumir transporte puramente radiativo no envelope (ignorando o critério de Schwarzschild).\n- O comportamento simplificado do termostato e a ausência de queima em casca decorrem da redução da nucleossíntese apenas à cadeia pp-I e da hipótese de núcleo homogêneo e isotérmico.\n- O crescimento ilimitado de $T$ decorre de assumir gás ideal clássico em qualquer regime (ignorando degenerescência eletrônica) e excluir novos canais de fusão (como o processo triplo-alfa).",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2024-INDSOL-B01-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Pregunta 1\n\nDescriba la contribuição de Aristóteles y Ptolomeo a la cosmología y explica cómo sus ideas influenciaron la visão do universo durante a Edade Media. ¿Qué evidências levaram finalmente a aceitação do modelo heliocéntrico proposto por Copérnico?\n\n**Nota:** A prova foi traduzida para o português brasileiro natural e técnico, mantendo os termos científicos corretamente interpretados.",
+      "dicas": [
+        "Lembre-se que Aristóteles e Ptolomeu contribuíram para modelos geocêntricos, não heliocêntricos.",
+        "O modelo heliocêntrico foi proposto por Copérnico em 1543; antes disso, o modelo geocêntrico era predominante."
+      ],
+      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)\n\nResposta:\n\n1. **Contribuição de Aristóteles**: Aristóteles propôs um modelo cosmológico baseado em esferas perfeitas e imutáveis, onde cada estrela e planeta se movia ao longo de uma órbita circular uniforme. Sua teoria da Terra como centro do universo (geocentrismo) foi influenciada por observações práticas e filosóficas, mas não tinha explicação para os movimentos aparentes dos planetas.\n\n2. **Contribuição de Ptolomeu**: Ptolomeu aprimorou o modelo geocêntrico com um sistema de epiciclos (órbitas circulares dentro de órbitas circulares), que permitiu prever os movimentos aparentes dos planetas com maior precisão. Seu trabalho, *Almagesto*, foi fundamental para a astronomia medieval.\n\n3. **Influência na Edade Media**: Durante a Edade Média, o modelo de Ptolomeu foi amplamente aceito em Europa por causa da sua precisão e do uso de textos clássicos gregos traduzidos no século VIII. A visão heliocêntrica de Copérnico não era conhecida até o século XVI.\n\n4. **Evidências para o modelo heliocêntrico**: As observações astronômicas do século XV, como os movimentos anômalos dos planetas (ex: Marte), e a descoberta da precessão solar por Tycho Brahe levaram à aceitação do modelo heliocêntrico proposto por Copérnico em 1543. A teoria de Copérnico explicou melhor os movimentos aparentes dos planetas sem necessidade de epiciclos.",
+      "ferramentas": [
+        "História da astronomia",
+        "Modelos cosmológicos"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2024-INDSOL-B02-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Pergunta 2\n\nExplique brevemente as posições dos cientistas sobre a origem do universo e a natureza das nebulosas espirais. Como a resolução deste debate mudou nossa compreensão do universo? Qual é a importância desse evento no ponto de vista epistemológico?",
+      "dicas": [
+        "Lembre-se dos principais cientistas envolvidos na discussão sobre a origem do universo e nebulosas espirais (Einstein, Hubble).",
+        "Analise como as observações de expansão do universo influenciaram o modelo do Big Bang."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos analisar as contribuições dos cientistas que discutiram a origem do universo e a natureza das nebulosas espirais. A principal controvérsia envolveu os modelos cosmológicos propostos por diferentes escolas de pensamento.\n\n1. **Posições dos Cientistas**:\n\n   - **Einstein**: Propôs a teoria da relatividade geral, que incluiu a ideia de um universo estático. No entanto, após as observações do movimento cósmico, ele modificou sua visão para permitir uma expansão do universo.\n\n   - **Hubble**: Observou que galáxias estão se afastando umas das outras, indicando que o universo está em expansão. Sua lei de Hubble estabelece a relação entre a velocidade de recessão e a distância.\n\n   - **Eddington**: Apoiou a ideia de um universo dinâmico, influenciado por modelos teóricos da época.\n\n2. **Resolução do Debate**:\n\n   A resolução deste debate ocorreu com o estudo das nebulosas espirais e as observações de Hubble em 1929, que confirmaram a expansão do universo. Isso levou à formulação da teoria do Big Bang.\n\n3. **Impacto na Compreensão do Universo**:\n\n   A descoberta da expansão do universo alterou drasticamente nossa visão cósmica: o universo não é estático, mas em constante expansão desde um estado inicial quente e denso (Big Bang). Isso redefiniu a noção de tempo e espaço.\n\n4. **Importância Epistemológica**:\n\n   Este evento foi crucial para estabelecer uma base científica para o estudo da cosmologia moderna, demonstrando como observações empíricas podem validar teorias complexas. Além disso, mostrou a importância de revisar modelos teóricos com base em evidências astronômicas.",
+      "ferramentas": [
+        "Teoria da Relatividade Geral de Einstein",
+        "Lei de Hubble"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2024-INDSOL-B03-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2024_indsol_b03_q01_fig1.png",
+          "legenda": "Figura 1 (Página 1)"
+        }
+      ],
+      "enunciado": "Venus é um dos planetas interiores do Sistema Solar, o que significa que nunca se vê muito longe do Sol no céu.\n\nConsidere as distâncias médias dos planetas ao Sol, mostradas na Tabela 1.\n\nTabela 1: Distâncias médias dos planetas ao Sol.\n\nPlaneta\tDistância média (UA)\n\nMercurio\t0.4\n\nVenus\t0.7\n\nTierra\t1.0\n\nMarte\t1.5\n\nJúpiter\t5.2\n\nSaturno\t9.5\n\nUrano\t19.2\n\nNeptuno\t30.1\n\nDetermine:",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução Problema 1\n\n![Figura 3 (Página 2)](/questoes/imagens/astronomia/internacionais/olaa_2024_indsol_b03_q01_fig3.png)\n\n![Figura 2 (Página 2)](/questoes/imagens/astronomia/internacionais/olaa_2024_indsol_b03_q01_fig2.png)\n\na) Na elongação máxima, temos que $\\sin(\\epsilon_{max}) = \\frac{0.7}{1.0} = 0.7$, de onde $\\epsilon_{max} \\approx 44.43^\\circ$.\n\nb) O tempo para Venus voltar a estar na mesma elongação é seu período sinódico:\n\n$$S = \\frac{1}{\\frac{1}{T_{Venus}} - \\frac{1}{T_{Tierra}}}$$\n\nA partir da terceira lei de Kepler, estimamos que $T_{Venus} \\approx 0.62$ anos.\n\nc) Após a pôr do Sol.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2024-INDSOL-B04-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Problema 2\n\nEl cúmulo de las Pléyades contiene $N = 230$ estrelas. Suponha que cada estrela tenha a massa do Sol e que a separação entre cada par de estrelas seja, em média, igual a dois parsecs.",
+      "dicas": [
+        "Use a fórmula da energia potencial gravitacional para pares de estrelas",
+        "O teorema do virial relaciona energia cinética e energia potencial"
+      ],
+      "resolucao": "Solução Problema 2\n\nSeja $M$ a massa do Sol.\n\na) Cada par de estrelas contribui para uma quantidade $-G M^2 / R$ na energia potencial promédia, com $R = 2 \\text{ pc}$. Somando as contribuições de cada par se obtém:\n\n$$\\langle U \\rangle = -\\frac{G M^2 N (N - 1)}{2 R}.$$\n\nb) A energia cinética total é\n\n$K = \\frac{1}{2} M v^2 N$, por isso usando o teorema do virial:\n\nv^2 $= \\frac{G M (N - 1)}{R} \\approx 496 \\text{ m/s}$.\n\nc) A velocidade de escape é\n\n$v_e = \\sqrt{\\frac{2 G M N}{R}} \\approx 995 \\text{ m/s}$.",
+      "ferramentas": [
+        "Cálculo de energia potencial gravitacional",
+        "Aplicação do teorema do virial"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Análise correta das afirmativas e conceitos físicos",
+          "peso": 40
+        },
+        {
+          "id": "c2",
+          "etapa": "Justificativa técnica consistente de cada item",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Classificação final correta (V/F) de todos os itens",
+          "peso": 20
+        }
+      ],
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2024-INDSOL-B05-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2024_indsol_b05_q03_fig1.png",
+          "legenda": "Figura 1 (Página 4)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2024_indsol_b05_q03_fig2.png",
+          "legenda": "Figura 2 (Página 5)"
+        }
+      ],
+      "enunciado": "Problema 3\n\nUn evento muy importante en la historia de la astronomía fue la utilización de los tránsitos de Venus de 1761 y 1769 para medir la distancia entre el Sol y la Tierra. La razón por la cual el tránsito de Venus puede utilizarse para estimar esta distancia es porque, desde dos puntos diferentes en la Tierra, la silueta de Venus en el Sol se estaría proyectando en dos lugares diferentes. Lograr medir esta diferencia angular de paralaje sería la clave para poder medir la distancia entre el Sol y la Tierra.\n\nPara iniciar, vamos a suponer que los centros del Sol, Venus y la Tierra se encuentran colineales, y que las órbitas de Venus y la Tierra son circulares.\n\nFigura 1: Esquema do paralaje simplificado.\n\nSi bien esto suona muy sencillo, en la realidad esto resulta ser mucho más complicado debido a que la Tierra no es lo suficientemente grande como para que esta diferencia en la posición de la silueta de Venus sea apreciable a simple vista. Por este motivo, lo que se mide es el tiempo que le toma a Venus cruzar el Sol desde ambos puntos en la Tierra. Si bien la diferencia angular entre ambas siluetas no es apreciable, la diferencia temporal en atravesar el Sol sí es algo medible y se puede utilizar para encontrar el valor del ángulo α en la Figura 1.\n\nFigura 2: Diagrama de los tránsitos de Venus vistos desde los puntos A y B en la Tierra.\n\nLa Figura 2 representa los dos tránsitos de Venus, de radio $r$, en el Sol de radio $R$. Visto desde A, la silueta hace una ruta de longitud $l_A'$ desde el extremo $A_1'$ hasta $A_2'$. En cambio, visto desde B, la ruta aparente va desde $B_1'$ hasta $B_2'$ y es de longitud $l_B'$. Como se puede apreciar en la Figura 2, el ángulo $\\angle POA_2'$ es de $\\theta$, mientras que el ángulo $\\angle POB_2'$ tiene un valor de $\\theta + \\delta$, donde $\\delta$ es aproximación cos $\\delta \\approx 1$.\n\n**(a)** Se o ponto A está a uma latitude de $30^\\circ$N e o ponto B a uma latitude de $30^\\circ$S, calcule a distância $D$. Suponha que ambos os pontos estejam na mesma longitude e que o raio da Terra seja de 6371 km.\n\n**(b)** Mostre que a distância $d$ entre as trajetórias na Figura 2 satisfaz $d \\approx (R - r) \\sin \\theta \\sin \\delta$.\n\n**(c)** Mostre que a diferença de tempo $\\Delta t$ entre as trajetórias satisfaz $v \\Delta t \\approx 2(R - r) \\cos \\theta \\sin \\delta$, onde $v$ é a velocidade da silhueta de Venus.\n\n**(d)** Demonstre que, partindo dos resultados anteriores, $d \\approx (R - r) \\sin^2 \\theta \\frac{\\Delta t}{t_A'}$, onde $t_A'$ é o tempo que leva a silhueta de Venus para percorrer a trajetória vista desde A. Isso nos permite relacionar $d$ com o raio do Sol, o raio de Venus e quantidades medíveis na Terra como o ângulo $\\theta$ e os tempos de trânsito. O próximo obstáculo é não ter (na época) medidas claras do raio do Sol e do raio de Venus. Se assumirmos que os ângulos que fazem o Sol e Venus na céu estão a mesma distância da Terra, conclua que $\\alpha \\approx (\\theta_S - \\theta_V) \\sin^2 \\theta \\frac{\\Delta t}{t_A'}$, onde $\\theta_S$ e $\\theta_V$ são os diâmetros angulares do Sol e Venus no céu, respectivamente.\n\n**(e)** Com a ajuda da Tabela 2, dê uma estimativa da distância entre a Terra e o Sol em quilômetros. Tabela 2: Dados importantes para a estimativa da distância entre a Terra e o Sol. $T_V$ e $T_T$ são os períodos orbitais de Venus e a Terra, respectivamente. | Dados\n\n| Valores |  |\n| --- | --- |\n|  | $\\theta_S$ |\n| 950 s |  |\n| $\\theta_V$ | 28.8 |\n| s |  |\n| $\\theta$ | 56.23° |\n|  | $t_A'$ |\n| 19790.5 s |  |\n| $t_B'$ | 529 |\n| s |  |\n| $T_V$ | 224.70 |\n| dias |  |\n| $T_T$ | 365.2563 dias |",
+      "dicas": [
+        "O paralaje angular é uma técnica clássica para medir distâncias estelares, mas aqui é aplicado a um modelo simplificado do trânsito de Venus.",
+        "Para resolver problemas envolvendo o Sol e planetas, use sempre os valores de raio orbital e períodos orbitais fornecidos na tabela."
+      ],
+      "resolucao": "Solução Problema 3\n\na) Como é a mesma latitud para o Norte e para o Sul, e se encontram na mesma longitude, conclui-se facilmente que $D = 2R_T \\sin 30^\\circ = R_T = 6371$ km.\n\nb) Lame os $h_A$ ao cateto vertical do triângulo na Figura 2 que faz um ângulo de $\\theta$, e $h_B$ ao triângulo com ângulo de $\\theta + \\delta$. De isso, conclui-se que\n\n$$d = h_A - h_B = (R - r) \\cos \\theta - (R - r) \\cos(\\theta + \\delta).$$\n\nDe aqui, simplifica-se a expressão e aplica-se a aproximação do cos $\\delta$,\n\nd ≈ $(R - r) \\sin \\theta \\sin \\delta$\n\nc) As distâncias $l_A'$ e $l_B'$ cumpram que $l_A' = v t_A'$ e $l_B' = v t_B'$. Ao mesmo tempo, pode-se dizer que\n\n$$l_A' = 2(R - r) \\sin \\theta,$$\n\n$$l_B' = 2(R - r) \\sin(\\theta + \\delta).$$\n\nPor isso, pode-se dizer que\n\n$$v(t_B' - t_A') = 2(R - r)(\\sin(\\theta + \\delta) - \\sin \\theta),$$\n\nv $\\Delta$t ≈ $2(R - r) \\sin \\delta \\cos \\theta$.\n\nd) Do resultado anterior, pode-se dizer que\n\n$$\\sin \\delta \\approx \\frac{v \\Delta t}{2(R - r) \\cos \\theta}.$$\n\nEvaluando este resultado na resposta do inciso a), obtém-se que\n\nd ≈ $\\frac{(R - r) \\sin^2 \\theta}{\\cos \\theta}$ $\\frac{\\Delta t}{t_A'}$.\n\ne) Com os dados obtidos, pode-se obter o valor de $\\alpha$ diretamente,\n\n$$\\alpha \\approx (950' - 28.8') \\sin^2(56.23^\\circ) \\frac{1}{\\cos(56.23^\\circ)} \\frac{529}{19790.5} \\approx 30.61'$$.\n\nUma vez que se tem o valor de $\\alpha$, pode-se dizer que\n\n$$\\sin \\left( \\frac{\\alpha}{2} \\right) = \\frac{D}{2(d_{ST} - d_{SV})}.$$\n\nCom a terceira lei de Kepler, temos que\n\n$$\\left( \\frac{T_V}{T_T} \\right)^2 = \\left( \\frac{d_{SV}}{d_{ST}} \\right)^3,$$\n\nde onde\n\n$$d_{SV} = \\left( \\frac{224.70}{365.2563} \\right)^{2/3} d_{ST} \\approx 0.723 d_{ST}.$$\n\nPor isso,\n\n$$\\sin \\left( \\frac{\\alpha}{2} \\right) \\approx \\frac{D}{2(0.277 d_{ST})},$$\n\ne, finalmente,\n\n$d_{ST}$ $\\approx \\frac{6371 \\text{ km}}{2(0.277) \\sin \\left( \\frac{30.61'}{2} \\right)} \\approx 1.550 \\times 10^8 \\text{ km}$.\n\n![Figura 3 (Página 6)](/questoes/imagens/astronomia/internacionais/olaa_2024_indsol_b05_q03_fig3.png)",
+      "ferramentas": [
+        "Trigonometria esférica para calcular distâncias angulares",
+        "Lei da Gravitação Universal (terceira lei de Kepler) para relacionar períodos orbitais com distâncias"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2024-INDSOL-B06-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2024,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Problema 4\n\nEdwin Hubble fue clave en transformar nuestra comprensión del universo. En la década de 1920, descubrió que el universo se extiende mucho más allá de la Vía Láctea al observar galaxias distantes. Más importante aún, descubrió que estas galaxias se alejan unas de otras, lo que llevó a la formulación de la ley de Hubble, que establece que cuanto más lejos está una galaxia, más rápido se aleja. Este hallazgo fue la primera evidencia clara de que el universo se está expandiendo, lo que revolucionó la cosmología moderna y apoyó la idea del Big Bang como origen del universo.\n\nFigura 1: La \"Relación entre la Velocidad y la Distancia entre Nebulosas Extragalácticas\" original, creada por Edwin Hubble y publicada en las Actas de la Academia Nacional de Ciencias el 15 de marzo de 1929 (3) 168-173; https://doi.org/10.1073/pnas.15.3.168\n\nEstimaciones modernas ubican el valor de la constante de Hubble entre 67,7 y 74,0 (km/s)/Mpc.\n\nEl Observatorio Vera V. Rubin detectará millones de supernovas en galaxias anfitrionas que están mucho más lejos y son menos brillantes que las galaxias que se han investigado hasta ahora.\n\nFigura 2: Relación \"velocidad vs distancia\" a partir de observaciones del Vera C. Rubin [Adaptado de https://rubinobservatory.org/es/education/investigations / https://expandinguniverse.netlify.app/es/]\n\nAnalice el gráfico anterior y comente.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2024_indsol_b06_q04_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2024_indsol_b06_q04_fig2.png)",
+      "dicas": [
+        "O gráfico da Figura 2 mostra uma relação linear entre velocidade e distância, indicando que a expansão do universo é acelerada.",
+        "Os dados atuais (Figura 2) mostram que galaxias mais distantes têm maior velocidade de recesão, confirmando a lei de Hubble."
+      ],
+      "resolucao": "A relação entre velocidade e distância observada no gráfico da Figura 2 é uma representação direta da Lei de Hubble. A constante de Hubble $H_0$ é calculada como $\\frac{v}{d}$, onde $v$ é a velocidade recesão e $d$ é a distância.\n\nOs dados atuais do Observatório Vera C. Rubin indicam que galaxias mais distantes têm maior velocidade de recesão (com um aumento linear), o que confirma a expansão acelerada do universo. A constante de Hubble atualmente está estimada entre 67,7 e 74,0 $\\frac{km}{s}/Mpc$.\n\nA análise sugere que os dados atuais são consistentes com as medições históricas de Hubble, mas mostram uma expansão mais rápida para galaxias muito distantes, indicando possíveis acelerações na expansão do universo.",
+      "ferramentas": [
+        "Lei de Hubble: $v = H_0 \\cdot d$",
+        "Unidade da constante de Hubble: $\\frac{km}{s}/Mpc$"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2024-INDSOL-B07-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2024,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap01",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Problema 5\n\nEn la astronomía extragaláctica se han encontrado múltiples relaciones que nos permiten intuir propiedades de diferentes tipo de galaxia. Para las de tipo temprano, tenemos por ejemplo la relación radio luminosidad:\n\nlog10 R25 = −0,249MB −4,00\n\nque relaciona la magnitud absoluta de la banda B y el radio donde se tiene un brillo superficial de 25 mag · arcseg−2, y la relación Tully Fisher que cambia para diferentes tipos de galaxias tipo temprano. Para sistemas Sa,\n\nMB = 3,15 −9,95log10(vmax),\n\npara sistemas Sb,\n\nMB = 2,71 −10,2log10(vmax),\n\ny para sistemas Sc,\n\nMB = 3,31 −11,0log10(vmax).\n\nNGC 2997 es una galaxia espiral no barrada tipo Sc, localizada en la constelación Antlia y descubierta en 1793. Tiene una magnitud absoluta máxima de −12,6 y se supondrá que este valor corresponde a la banda–B.\n\na. Determine el radio del disco donde el nivel superficial de brillo es 25 mag · arcseg−2.\n\nb. Ecompilers/gcc/gnu/5.4.0stime la velocidad de rotación de esta galaxia.\n\nc. ¿Cuál es la rapidez angular de la galaxia?",
+      "dicas": [
+        "Lembre-se que a relação radio-luminosidade é aplicável para galaxias do tipo Sc.",
+        "Certifique-se de usar a magnitud absoluta correta (MB = -12,6) na fórmula."
+      ],
+      "resolucao": "Solución Problema 5\n\na. Considere:\n\nlog10 R25 = −0,249MB −4,00.\n\nSustituyendo valores y despejando:\n\nR25 = 0,137 kpc.\n\nb. La relación de Tully-Fisher es:\n\nMB = 3,31 −11,0log10(vmax).\n\nSustituyendo valores:\n\nvmax = 27,950 km/s.\n\nc. La velocidad angular es ω = v/R, usando los valores anteriores, usando la conversão correta entre parséc y kilómetros:\n\n$$\\omega = 6,612 × 10^18 rad/s.$$",
+      "ferramentas": [
+        "Relação radio-luminosidade: log₁₀ R₂₅ = −0.249 M_B − 4.00",
+        "Relação Tully-Fisher para galaxias do tipo Sc: M_B = 3.31 − 11.0 log₁₀(v_max)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Aplicação da relação radio-luminosidade para calcular R25",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Uso correto da relação Tully-Fisher para determinar vmax",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Cálculo da velocidade angular com conversão adequada de unidades",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
+    }
+  ]
+}

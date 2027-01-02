@@ -1,0 +1,77 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2023-2023L4GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "1. Idade do Universo (10 pontos) Considere um universo curvo contendo apenas matéria, isto é, $\\Omega_0 > 1$ e $\\kappa = +1$.\n\n**(a)** Escreva a equação de Friedmann para esse universo em função de $\\Omega_0$ (parâmetro de densidade), $a$ (fator de escala), $H(t) \\equiv \\dot{a}/a$ e $H_0$ (constante de Hubble).\n\n**(b)** Mostre que a idade atual desse universo pode ser escrita da forma:\n\n$$H_0 t_0 = \\frac{\\Omega_0}{2(\\Omega_0 - 1)^{3/2}}\\cos^{-1}\\left(\\frac{2 - \\Omega_0}{\\Omega_0}\\right) + \\frac{1}{1 - \\Omega_0}$$\n\nUse que $\\int (1 - x^2)^{1/2}\\,dx = \\frac{1}{2}\\left[x(1 - x^2)^{1/2} + \\sin^{-1} x\\right] + C$.",
+      "dicas": [
+        "Use a equação de Friedmann para universo curvo com apenas matéria (Φ₀ > 1).",
+        "A idade do universo é calculada integrando a equação H(t) = da/dt."
+      ],
+      "resolucao": "**Solução:**\n\n**(a)** A equação de Friedmann geral pode ser escrita da seguinte maneira:\n\n$$H(t)^2 = \\frac{8\\pi G}{3c^2}\\epsilon(t) - \\frac{\\kappa c^2}{R_0^2 a(t)^2}$$\n\nAlém disso, podemos relacionar $\\kappa$, $R_0$, $\\Omega_0$ e $H_0$ da seguinte maneira:\n\n$$\\frac{\\kappa}{R_0^2} = \\frac{H_0^2}{c^2}(\\Omega_0 - 1)$$\n\nUtilizando essa relação na equação de Friedmann, dividindo os dois lados por $H_0^2$ e usando que a densidade de energia crítica atual é $\\epsilon_{c,0} = \\frac{3c^2 H_0^2}{8\\pi G}$:\n\n$$\\frac{H(t)^2}{H_0^2} = \\frac{\\epsilon(t)}{\\epsilon_{c,0}} + \\frac{1 - \\Omega_0}{a(t)^2}$$\n\nComo esse universo é composto apenas por matéria, temos $\\epsilon(t) = \\epsilon_m = \\epsilon_{m,0}/a^3$. Portanto, obtém-se:\n\n$$\\frac{H(t)^2}{H_0^2} = \\frac{\\Omega_0}{a^3} + \\frac{1 - \\Omega_0}{a^2}$$\n\n**(b)** Usando $H(t) \\equiv \\dot{a}/a$, podemos reescrever a equação anterior como:\n\n$$\\frac{\\dot{a}^2}{H_0^2} = \\frac{\\Omega_0}{a} + (1 - \\Omega_0) \\implies \\frac{1}{H_0}\\frac{da}{dt} = \\left[\\frac{\\Omega_0}{a} + (1 - \\Omega_0)\\right]^{1/2}$$\n\n$$H_0\\,dt = \\frac{da}{\\left[\\frac{\\Omega_0}{a} + (1 - \\Omega_0)\\right]^{1/2}} \\implies H_0 t_0 = \\int_0^1 \\frac{da}{\\left[\\frac{\\Omega_0}{a} + (1 - \\Omega_0)\\right]^{1/2}}$$\n\nRealizando manipulações algébricas:\n\n$$H_0 t_0 = \\Omega_0^{-1/2}\\int_0^1 \\frac{a^{1/2}}{\\left[1 - \\frac{\\Omega_0 - 1}{\\Omega_0}a\\right]^{1/2}}\\,da$$\n\nFazendo a substituição $u = \\left[1 - \\frac{\\Omega_0 - 1}{\\Omega_0}a\\right]^{1/2}$, temos $a = \\frac{\\Omega_0}{\\Omega_0 - 1}(1 - u^2)$ e $da = -2\\frac{\\Omega_0}{\\Omega_0 - 1}u\\,du$. Quando $a = 0$, $u = 1$; quando $a = 1$, $u = \\Omega_0^{-1/2}$. Portanto:\n\n$$H_0 t_0 = -2\\Omega_0(\\Omega_0 - 1)^{-3/2}\\int_1^{\\Omega_0^{-1/2}} (1 - u^2)^{1/2}\\,du = 2\\Omega_0(\\Omega_0 - 1)^{-3/2}\\int_{\\Omega_0^{-1/2}}^1 (1 - u^2)^{1/2}\\,du$$\n\nUtilizando a integral dada no enunciado, obtemos:\n\n$$H_0 t_0 = \\Omega_0(\\Omega_0 - 1)^{-3/2}\\left[\\frac{\\pi}{2} - \\frac{1}{\\Omega_0^{1/2}}\\left(\\frac{\\Omega_0 - 1}{\\Omega_0}\\right)^{1/2} - \\sin^{-1}\\frac{1}{\\Omega_0^{1/2}}\\right]$$\n\nUsando as identidades trigonométricas $\\frac{\\pi}{2} - \\sin^{-1} x = \\cos^{-1} x$ e $\\cos^{-1} x = \\frac{1}{2}\\cos^{-1}(2x^2 - 1)$ (com $x = \\Omega_0^{-1/2}$ e $2x^2 - 1 = \\frac{2 - \\Omega_0}{\\Omega_0}$):\n\n$$H_0 t_0 = \\frac{\\Omega_0}{2(\\Omega_0 - 1)^{3/2}}\\cos^{-1}\\left(\\frac{2 - \\Omega_0}{\\Omega_0}\\right) + \\frac{1}{1 - \\Omega_0}$$",
+      "ferramentas": [
+        "Equações de Friedmann para universos curvos",
+        "Integração de funções racionais"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2023-2023L4GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "3. (15 pontos)\n\nEssa questão é separada em duas partes independentes. Na primeira parte, é explorado o cálculo da distância comóvel de um astro em um certo redshift. Na segunda parte, é analisada a possibilidade de observarmos a luz de galáxias que se afastam de nós com vrec ą c.\n\nParte I\n\n**(a)** Mostre que a distância comóvel $r$ até um astro atualmente observado com redshift $z$ pode ser calculada através da equação: $r = d_H(t_0) \\int_{0}^{z} \\frac{dz_1}{E(z_1)}$, em que $d_H(t_0)$ é a distância de Hubble atual (definida como sendo $d_H(t_0) = c/H_0$) e $E(z) = \\sqrt{\\Omega_r,0(1 + z)^4 + \\Omega_m,0(1 + z)^3 + \\Omega_k,0(1 + z)^2 + \\Omega_\\Lambda,0}$.\n\n**(b)** A partir da equação acima, mostre que a distância comóvel $r$ de um objeto observado atualmente a um redshift cosmológico $z > 1$ é dada por: $H_0 \\cdot \\left(1 - \\frac{1 + q_0}{2} z\\right)$ em que $q_0$ é o parâmetro de desaceleração atual. Lembre-se que o parâmetro de desaceleração $q = 1/2 (\\Omega_m,0 + 2\\Omega_r,0 - 2\\Omega_\\Lambda,0)$.\n\n**(c)** Qual é a condição suficiente e necessária imposta ao parâmetro de desaceleração $q$ para que a distância comóvel entre um pulso de luz emitido em nossa direção e a esfera de Hubble esteja diminuindo em um dado instante? Ainda que essa distância comóvel esteja sempre diminuindo, é possível que o raio de luz não adentre a esfera de Hubble, visto que essa distância pode estar se aproximando assintoticamente a um certo valor. Entretanto, podemos garantir que ela adentrará se for requerido que a distância está diminuindo aceleradamente.\n\n**(d)** Qual a condição suficiente e necessária imposta a $\\ddot{H}$ (segunda derivada temporal do parâmetro de Hubble) para que a taxa de variação da distância comóvel entre o pulso de luz e a esfera de Hubble esteja diminuindo em um dado instante? Expresse essa condição em função de $\\ddot{H}$ e $q$. A partir disso, encontre uma condição suficiente para $\\ddot{H}$ apenas em função de $H$.",
+      "dicas": [
+        "A equação da distância comóvel é fundamental na cosmologia para relacionar o redshift e a distância observada.",
+        "O parâmetro de desaceleração $q_0$ determina como a expansão do universo está se comportando no presente."
+      ],
+      "resolucao": "Solução:\n\n(a) Pela primeira equação de Friedmann:\n\n$$H^2 = \\frac{8\\pi G}{3c^2} (\\Omega_r,0 a^{-4} + \\Omega_m,0 a^{-3} + \\Omega_k,0 a^{-2} + \\Omega_\\Lambda,0)$$\n\nMas $a = 1/(1+z)$, logo:\n\n$$H/H_0 = \\sqrt{\\Omega_r,0(1 + z)^4 + \\Omega_m,0(1 + z)^3 + \\Omega_k,0(1 + z)^2 + \\Omega_\\Lambda,0}$$\n\nPortanto:\n\n$$r = c \\int_{t_0}^{t_e} dt = \\frac{c}{H_0} \\int_{z(pt_0)}^{z(pt_e)} \\frac{-dz}{E(z)} = \\frac{c}{H_0} \\int_{0}^{z} \\frac{dz_1}{E(z_1)}$$\n\n(b) Substituindo $E(z)$ para o caso de universo plano ($\\Omega_k,0 = 0$), temos:\n\n$$E(z) = \\sqrt{\\Omega_r,0(1 + z)^4 + \\Omega_m,0(1 + z)^3 + \\Omega_\\Lambda,0}$$\n\nPara $z > 1$, a equação simplifica para:\n\n$$r = \\frac{c}{H_0} \\left[ z - \\frac{1 + q_0}{2} z^2 \\right] = H_0 \\cdot \\left(1 - \\frac{1 + q_0}{2} z\\right)$$\n\n(c) A condição para que a distância comóvel entre o pulso de luz e a esfera de Hubble esteja diminuindo é $q > -1$.\n\n(d) Para $\\ddot{H}$, a condição suficiente é $\\ddot{H} < -\\frac{1}{8} H^3$.",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2023-2023L4GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "4. Parker Solar Probe (15 pontos)\n\nA Parker Solar Probe (PSP) é uma sonda espacial da NASA lançada em 12 de agosto de 2018 com a missão de fazer observações da coroa externa do Sol. O design da missão PSP usa assistências de gravidade repetidas em Vênus para diminuir gradualmente sua periélio orbital para atingir uma altitude final (acima da superfície solar) de aproximadamente 8,5 raios solares.\n\nNo final da questão, o gráfico da fig. 2 mostra a distância heliocêntrica do PSP ao longo de sua missão.\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l4ga_q04_fig1.png)\n\n**Termos da figura:** Semi-eixo maior (Semimajor axis); Distância (Distance); Periélio (Perihelion); Afélio (Aphelion); Vênus (Venus); Sonda (Probe);\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l4ga_q04_fig2.png)\n\n**Termos da figura:** Distância heliocêntrica (Heliocentric distance); Dias (Days); Periélio (Perihelion); Afélio (Aphelion); Velocidade (Velocity);\n\n**Termos da figura:** Gráfico de velocidade heliocêntrica (Heliocentric velocity graph); Dias (Days); Velocidade (Velocity);\n\n**Termos da figura:** Tabela de sobrevoos (Flyby table); Dias (Days); Distância heliocêntrica (Heliocentric distance); Velocidade (Velocity).\n\n**(a)** A partir do gráfico fornecido, construa uma tabela mostrando os dias da missão em que a PSP passou por seus afélios e periélios, as distâncias de periélio e afélio e suas velocidades durante as passagens.\n\n**(b)** Determine v1_8 em relação a Vênus em termos de outros parâmetros dados na questão.\n\n**(c)** Determine a velocidade heliocêntrica de PSP v1_8,d após o sobrevoo em termos de outros parâmetros dados na questão.\n\n**(d)** Negligenciando a atmosfera de Vênus, qual a mínima distância crítica, rcrit_mn , que PSP teria se fosse capturada na órbita de Vênus, falhando na sua missão de estudar o sol? Considere Vênus como um ponto.\n\n**(e)** Quantas vezes a PSP sobrevoou Vênus durante o período analisado pelo conjunto de dados disponível?\n\n**(f)** O primeiro sobrevoo de Vênus ocorreu em 03/10/2018. Construa uma tabela indicando as datas dos sobrevoos subsequentes e a diferença ∆v da velocidade heliocêntrica de PSP.\n\n**(g)** A velocidade de PSP (em relação ao Sol) logo após o lançamento era de 17 km/s. Em papel milimetrado, esboce a curva da velocidade de PSP. Indique claramente as marcações do eixo y e a mudança na velocidade de Vênus em cada sobrevoo.",
+      "dicas": [
+        "Use o gráfico da distância heliocêntrica para identificar os dias dos periélios e afélios",
+        "O parâmetro de impacto b é a distância perpendicular à sonda quando está longe de Vênus"
+      ],
+      "resolucao": "Solução:\n\n(a) Da conservação de energia e de momento angular, temos que para qualquer ponto da órbita a velocidade é dada por\n\n$$v = \\sqrt{\\frac{GM}{d} \\left(2 r - \\frac{1}{a}\\right)}$$\n\nSendo $r_{pi}$ e $r_a$ a distância ao sol nos momentos de periélio e afélio, respectivamente,\n\ntemos que $a_i = (r_{pi} + r_a)/2$. Com isso e com os dados do gráfico, podemos construir as seguintes tabelas.\n\n| Dia | Periélio | Dist. periélio ($10^7$ m) | Vel. periélio (km/s) |\n|-----|----------|---------------------------|----------------------|\n| 86 | 2,50     | 94,9                      |\n| 237| 2,50     | 94,9                      |\n| ... | ...      | ...                       | ...                  |\n| Dia | Afélio   | Dist. afélio ($10^8$ m) | Vel. afélio (km/s) |\n|-----|----------|---------------------------|----------------------|\n| 160 | 1,40     | 16,9                      |\n| ... | ...      | ...                       | ...                  |\n| (b) Considerando a massa da sonda desprezível, temos por simetria da hipérbole que descreve a órbita no referencial de Vênus que $|v'_8| = |v_8|$. |\n\n(c) Da velocidade relativa, temos que $\\vec{v}_{1,8,d} = \\vec{v} + \\vec{v}_{18}$\n\nUsando a regra do paralelogramo e sabendo que o ângulo entre $\\vec{v}_{18}$ e $\\vec{v}$ é $180^\\circ - \\theta$, temos\n\n$\\vec{v}_{1,8,d} = \\sqrt{v_2^2 + v_{18}^2 + 2 v_2 v_{18}\\cos(180^\\circ - \\theta)}$\n\n| Do item anterior, $|v_{18}| = |v_8|$. Logo, $\\vec{v}_{1,8,d} = \\sqrt{v_2^2 + v_8^2 - 2 v_2 v_8\\cos(\\theta)}$. |\n\n(d) Na situação crítica, a velocidade da sonda é a velocidade de escape, isto é,\n\n$v_c = \\sqrt{\\frac{2GM}{r_{crit}}}$\n\nUma vez que o momento angular se conserva,\n\n$b v_8 = r_{crit} v_c$\n\nPortanto\n\n$r_{crit} = \\frac{b^2 v_8^2}{2GM}$\n\n(e) Após interagir com Vênus, a sonda tem sua velocidade no afélio modificada. Analisando o gráfico, percebemos que a velocidade no afélio muda cinco vezes. Portanto a sonda sobrevoou Vênus cinco vezes durante o período analisado.\n\n(f) O primeiro sobrevoo ocorreu no dia 52 da missão, a uma distância de aproximadamente $r = 1,15 \\times 10^8$ km. Sendo assim, os sobrevoos subsequentes ocorreram nessa linha horizontal e causaram mudanças no afélio da órbita (ou do periélio). Os sobrevoos estão marcados por pontos pretos na figura abaixo.\n\nEles ocorrem nos dias 53, 500, 700, 930 e 1155 (aproximadamente) desde o começo da missão.\n\nChamaremos de $a_i$ o semi-eixo maior da órbita que a sonda teria se não tivesse interagido com Vênus na i-ésima vez e $a'_i$ o semi-eixo maior após a interação. Logo, a partir do segundo sobrevoo, o $\\Delta v_i$ da sonda será dado por\n\n$\\Delta v_i = \\sqrt{\\frac{GM}{d} \\left(2 r - \\frac{1}{a'_i}\\right)} - \\sqrt{\\frac{GM}{d} \\left(2 r - \\frac{1}{a_i}\\right)}$\n\nOnde os valores aproximados de $a_i$ e $a'_i$ são os da tabela abaixo:\n\n| i | $a_i (10^8$ km) | $a'_i (10^8$ km) |\n|---|------------------|--------------------|\n| 2 | 0,83             | 0,75               |\n| 3 | 0,75             | 0,69               |\n| ... | ...              | ...                |\n\nAs datas dos sobrevoos estão na tabela a seguir, juntamente com seus respectivos $\\Delta v$.\n\n| i | Data          | $\\Delta v (km/s)$ |\n|---|----------------|--------------------|\n| 2 | 26/12/2019    | -3,2                |\n| ... | ...            | ...                 |\n\nAntes do primeiro sobrevoo, o semi-eixo maior da órbita era $a = \\frac{d}{2} (\\sqrt{GM})$ e após, o semi-eixo maior era 0,83 $\\times 10^{11}$ m. Logo, de modo análogo para o primeiro sobrevoo, $\\Delta v = -2,1 km/s$.\n\n(g) A figura a seguir é um exemplo de gráfico esperado.\n\n![Figura 4 (Página 15)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l4ga_q04_fig4.png)\n\n![Figura 3 (Página 14)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2023_2023l4ga_q04_fig3.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    }
+  ]
+}

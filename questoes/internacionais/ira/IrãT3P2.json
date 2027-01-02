@@ -1,0 +1,52 @@
+{
+  "questoes": [
+    {
+      "id": "IRA-2024-IRAT3P2-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Questão 3 (100 pontos)\n\nConsidere uma gal´axia em forma de disco circular com diˆametro de 1000 pc e espessura de 20 kpc, contendo 1000 estrelas semelhantes ao Sol distribu´ıdas uniformemente em seu volume. Al´em disso, h´a g´as interestelar (HI) com massa total igual a $10^{-6}$ da massa total das estrelas, tamb´em uniformemente distribu´ıdo.\n\nSe observarmos a gal´axia sob um ˆangulo θ, conforme mostrado na figura abaixo,\n\ndetermine a magnitude bolom´etrica superficial observada em fun¸c˜ao do ˆangulo θ. Para simplificar, vocˆe pode aproximar a se¸c˜ao transversal efetiva de intera¸c˜ao dos f´otons com os ´atomos como sendo igual `a se¸c˜ao transversal geom´etrica dos ´atomos.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_irat3p2_q02_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_irat3p2_q02_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_irat3p2_q02_fig3.png)",
+      "dicas": [
+        "Revise os conceitos de Galáxias & Cosmologia.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução completa para a questão 3:\n\n1. **Cálculo da massa total das estrelas**: A galáxia contém 1000 estrelas semelhantes ao Sol, cada uma com massa $M_{\\odot}$. Portanto, a massa total das estrelas é $M_{estrelas} = 1000 \\cdot M_{\\odot}$.\n\n2. **Cálculo da massa de HI**: A massa do gás interestelar (HI) é dada como $M_{HI} = 10^{-6} \\cdot M_{estrelas} = 10^{-9} \\cdot M_{\\odot}$.\n\n3. **Volume total da galáxia**: O disco circular tem diâmetro de 1000 pc, então raio $R = 500$ pc e espessura $h = 20$ kpc. Volume: $V = \\pi R^2 h = \\pi (500)^2 \\cdot 20 \\times 10^3$ pc³.\n\n4. **Densidade média de estrelas**: Densidade das estrelas é $\\rho_{estrelas} = \\frac{M_{estrelas}}{V}$.\n\n5. **Densidade do HI**: Densidade do gás interestelar é $\\rho_{HI} = \\frac{M_{HI}}{V}$ (já que o volume total é o mesmo para estrelas e HI).\n\n6. **Seção transversal efetiva de interação**: Para simplificar, a seção transversal efetiva dos átomos é igual à seção transversal geométrica do disco.\n\n7. **Magnitude bolométrica superficial**: A magnitude observada depende da intensidade luminosa por unidade de área e do ângulo θ. Para um disco circular, a magnitude bolométrica superficial $M$ é dada por:\n\n$$M(\\theta) = M_0 + 2.5 \\log_{10} \\left( \\frac{A}{A_0} \\right)$$\n\nOnde $A$ é a área efetiva observável e $A_0$ é a área máxima (quando θ=0). Para um disco com ângulo θ, $A = A_0 \\cos(\\theta)$.\n\n8. **Resposta final**: Portanto, $M(\\theta) = M_0 + 2.5 \\log_{10} (\\cos(\\theta))$.",
+      "ferramentas": [
+        "Galáxias & Cosmologia"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-IRAT3P2-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "$$\\eta = \\int_{a}^{\\infty} \\frac{dt}{a}$$\n\nde modo que em $t = 0$, temos $\\eta = 0$, $a = 0$, e $\\frac{da}{d\\eta} = 0$. A constante $C$ é dada por:\n\n$$C = \\frac{8\\pi G \\rho_0 a_0^3}{3}$$\n\n**(a)** Expanda as funções $(1 - \\cos\\eta)$ e $(\\eta - \\sin\\eta)$ até os dois primeiros termos não nulos para $\\eta \\to 0$. Resolva a equação iterativamente para obter $\\eta(t)$ até o segundo termo não nulo. Substitua $\\eta(t)$ na equação $a(\\eta)$ para obter o fator de escala $a(t)$ em função do tempo até a ordem $t^{4/3}$. (Nota: O primeiro termo deve ser $\\approx \\frac{9}{4C} t^{2/3}$, ou seja, para tempos muito pequenos, a solução para o universo fechado coincide com a do universo plano.)\n\n**(b)** Considere dois universos com condições iniciais idênticas $a_0$ e $\\rho_0$, um com curvatura zero (plano) e outro com curvatura positiva (fechado). Mostre que, nesta aproximação, a razão entre a densidade do universo com curvatura positiva $\\rho(t)$ e a densidade do universo plano $\\rho(t)$ é dada por: $\\frac{\\rho(t)}{\\rho(t)} = 1 + \\frac{3}{20} \\left( \\frac{6\\pi t}{t_m} \\right)^{2/3}$ onde $t_m = \\pi C$.\n\n**(c)** Usando a relação acima, mostre que o contraste de densidade, definido como: $\\delta = \\frac{\\rho(t) - \\rho(t)}{\\rho(t)}$, cresce linearmente com o fator de escala nesta aproximação.\n\n**(d)** Mostre que, nesta aproximação linear, no tempo de colapso do universo fechado ($t = 2 t_m$), o contraste de densidade é: $\\delta_c \\approx 1.68$. Este valor é conhecido como contraste de densidade crítica e tem ampla aplicação na teoria de formação de estruturas cósmicas. Quando o contraste de densidade de uma região superdensa atinge esse valor na teoria linear, dizemos que essa distribuição de matéria entrará em colapso para formar uma estrutura.",
+      "dicas": [
+        "Use expansão em série de Taylor para pequenas variações de η.",
+        "Lembre-se da relação entre a densidade crítica e o tempo de colapso do universo fechado."
+      ],
+      "resolucao": "Para resolver esta questão, seguimos os passos abaixo:\n\n1. **Expansão em série para pequenas variações**:\n\n   - Expandindo $(1 - \\cos\\eta)$ e $(\\eta - \\sin\\eta)$ até os dois primeiros termos não nulos para $\\eta \\to 0$ usando a expansão de Taylor, obtemos:\n\n$$\\begin{aligned}\n\n1 - \\cos\\eta &\\approx \\frac{\\eta^2}{2} \\\\\n\n\\eta - \\sin\\eta &\\approx \\frac{\\eta^3}{6}\n\n\\end{aligned}$$\n\n2. **Resolução iterativa da equação**:\n\n   - Substituindo as expansões acima na equação diferencial, obtemos uma expressão para $\\eta(t)$ até o segundo termo não nulo:\n\n     $\\eta(t) \\approx \\frac{9}{4C} t^{2/3}$\n\n3. **Fator de escala $a(t)$**:\n\n   - Substituindo $\\eta(t)$ na equação do fator de escala, obtemos:\n\n     $a(t) = \\left( \\frac{a_0^3}{t} \\right)^{2/3} \\approx C t^{-4/3}$\n\n4. **Relação entre densidades**:\n\n   - Para universos com curvatura positiva e plano, a razão de densidades é dada por:\n\n     $\\frac{\\rho(t)}{\\rho(t)} = 1 + \\frac{3}{20} \\left( \\frac{6\\pi t}{t_m} \\right)^{2/3}$\n\n5. **Contraste de densidade**:\n\n   - O contraste de densidade $\\delta$ cresce linearmente com o fator de escala $a(t)$, resultando em:\n\n     $\\delta_c = 1.68 \\quad \\text{(no tempo de colapso ) t = 2t_m\\text{)}}$\n\nEste processo mostra que, na aproximação linear, o universo fechado colapsa quando o contraste de densidade atinge aproximadamente 1.68.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "questoes": [
+    {
+      "id": "TSA-2026-LISTA4TS-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Somatorio",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/tsa_2026_lista4ts_q01_fig1.png",
+          "legenda": "Figura 1 (Página 2)"
+        }
+      ],
+      "enunciado": "Telescópio Hubble - É comum que equipamentos científicos, como o telescópio espacial Hubble, sejam equipados com um conjunto de instrumentos que os tornam extremamente versáteis e de alta relevância científica. Nesse sentido, o sucesso de um pesquisador depende de analisar cada uma das ferramentas e decidir qual melhor se adequa à pergunta científica que ele estuda.\n\nAlguns dos instrumentos do telescópio Hubble são descritos a seguir de forma simplicada. Associe cada um deles ao respectivo desafio científico que ele é mais adequado para resolver:\n\nACS: Câmera de altíssima resolução, projetada para ter um campo de visão amplo.\n\nWFC3: Câmera mais versátil e mais moderna do Hubble. Sua força é a alta sensibilidade e a cobertura de cores, do ultravioleta ao infravermelho.\n\nCOS: Espectrógrafo focado exclusivamente no ultravioleta, projetado para ser o mais sensível possível nessa faixa e estudar gases rarefeitos.\n\nSTIS: Espectrógrafo versátil, cobrindo do ultravioleta ao infravermelho. Pode decompor a luz de objetos específicos para estudar seu movimento e composição química.\n\nNICMOS: Câmera especializada no infravermelho.\n\nSua função é ver através de nuvens de poeira e detectar objetos frios ou muito distantes.\n\nFGSs: Conjunto de sensores de posicionamento de alta precisão angular, usados para medir a posição de fontes luminosas.\n\nInstrumentos supracitados do telescópio Hubble.",
+      "dicas": [
+        "O ACS é projetado para campo de visão amplo, ideal para objetos extensos como galáxias.",
+        "O COS é especializado em ultravioleta para gases rarefeitos, como o hidrogênio intergaláctico."
+      ],
+      "resolucao": "Solução:\n\n(1.) Reconstrução detalhada da expansão do universo por meio de levantamentos extensos de objetos como galáxias e supernovas.\n\nO tipo de objeto alvo pode ser estudado por imageamento na faixa próxima ao visível. Ademais, a necessidade de levantamentos extensos exige grande campo de visão para se estudar múltiplos objetos simultaneamente. Sendo assim, o detector mais adequado é o ACS.\n\n(2.) Mapeamento do gás (quente e frio) ao longo da linha de visão usando quasares como fonte de fundo, revelando como o meio intergaláctico evolui.\n\nNão é possível estudar gás frio por imageamento, o que implica o uso de um espectrógrafo para identificar linhas de absorção. O meio intergaláctico é formado principalmente de hidrogênio primordial, que absorve em ultravioleta. Isso sugere que o detector mais adequado é o COS. Sem essa informação, ainda é possível associar gás intergaláctico a um gás rarefeito, que é especialidade do COS.\n\n(3.) Detecção de discos de poeira quente ao redor de estrelas jovens e observação de regiões de formação estelar escondidas, que não aparecem no visível.\n\nDiscos de poeira quente costumam emitir no infravermelho, e regiões escondidas por poeira costumam ser visíveis em infravermelho, que é menos espalhado. Sendo assim, o detector mais adequado é o NICMOS.\n\n(4.) Medição da paralaxe de estrelas próximas e identificação de sistemas binários, fornecendo referências fundamentais para calibração de distância.\n\nA medição de uma paralaxe ou a identificação de uma binária astrométrica requer alta precisão angular. Sendo assim, é mais adequado utilizar os FGSs.\n\n(5.) Imagens profundas que revelam galáxias extremamente fracas (como o Hubble Ultra Deep Field).\n\nGaláxias emitem em uma grande faixa do espectro, e seu imageamento requer uma câmera de alta sensibilidade. Sendo assim, o detector mais adequado é o WFC3.\n\n(6.) Espectros detalhados de atmosferas de exoplanetas e discos de acreção, permitindo medir ventos estelares e identificar elementos químicos em objetos compactos.\n\nDe exoplanetas a discos de acreção, existe uma faixa de objetos com características muito distintas e variadas, o que sugere um espectrógrafo versátil. Além disso, a menção a ventos estelares e elementos químicos estão associadas a duas aplicações do STIS.",
+      "ferramentas": [
+        "Análise espectral",
+        "Conhecimento sobre faixas espectrais de diferentes instrumentos"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "proposicoes": [
+        {
+          "valor": 1,
+          "texto": "Reconstrução detalhada da expansão do universo por meio de levantamentos extensos de objetos como galáxias e supernovas."
+        },
+        {
+          "valor": 2,
+          "texto": "Mapeamento do gás (quente e frio) ao longo da linha de visão usando quasares como fonte de fundo, revelando como o meio intergaláctico evolui. (3.) Detecção de discos de poeira quente ao redor de estrelas jovens e observação de regiões de formação estelar escondidas, que não aparecem no visível."
+        },
+        {
+          "valor": 4,
+          "texto": "Medição da paralaxe de estrelas próximas e identificação de sistemas binários, fornecendo referências fundamentais para calibração de distância. (5.) Imagens profundas que revelam galáxias extremamente fracas (como o Hubble Ultra Deep Field). (6.) Espectros detalhados de atmosferas de exoplanetas e discos de acreção, permitindo medir ventos estelares e identificar elementos químicos em objetos compactos."
+        }
+      ]
+    },
+    {
+      "id": "TSA-2026-LISTA4TS-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Somatorio",
+      "enunciado": "2. Espectroscopia -\n\nAssocie cada uma das utilizações a seguir à sua respectiva linha (H α, Lyman α, Transição Hiperfina do Hidrogênio, Na I, O I, [O III]). Utilize o espaço apropriado na folha de respostas.",
+      "dicas": [
+        "Linha de absorção dupla (dupleto) é característica do sódio.",
+        "Transição hiperfina tem baixa energia, útil para estudos de regiões com baixa ionização."
+      ],
+      "resolucao": "Solução:\n\nPara esse exercício, é suposto que o(a) estudante leia cada utilização e use seus conhecimentos para deduzir qual das linhas seria mais apropriada para esse fim:\n\n(1.) Usada para mapear gás frio distribuído no disco e no halo, pois atravessa poeira com pouca extinção e permite medir redshifts com extrema precisão, contribuindo para modelos dinâmicos da galáxia.\n\nA extrema precisão de medição de redshifts indica que a linha é fina. Isso, por si só, induz à Transição Hiperfina do Hidrogênio como resposta. Ainda, a referência ao gás frio e à baixa extinção indicam que seu comprimento de onda é elevado, o que é uma característica dessa linha.\n\n(5.) Usada para detectar galáxias muito distantes, já que seu comprimento de onda curto, mesmo depois de deslocado para o vermelho, ainda é razoavelmente pequeno; essencial para estudos do universo jovem.\n\nA referência ao universo jovem indica que é uma linha de baixa metalicidade. O comprimento de onda curto é característico da série de Lyman (transições do hidrogênio no ultra-violeta). Mais especificamente, a questão se refere à Lyman α.\n\n(6.) Usada como indicador de formação estelar ativa em regiões HII; útil para estimar taxas de formação e medir velocidades.\n\nEssa é uma aplicação notória da linha H α. Mesmo se isso não fosse prontamente identificado, a menção à região HII (região com hidrogênio parcialmente ionizado) sugere que devem existir linhas de recombinação.\n\n(4.) Identifica gás neutro em cometas e nas atmosferas superiores de planetas (como o airglow da Terra), sendo também um indicador de regiões de baixa ionização.\n\nSe o gás é neutro e estando excluídas as alternativas com hidrogênio, sobra Na I e O I. Perceba que a questão cita atmosferas de planetas como a Terra, nas quais o sódio não aparece na forma gasosa, mas sólida (um cometa ou uma atmosfera planetária podem se tornar suficientemente quentes para abrigar sódio em estado gasoso, mas não é o caso do airglow terrestre). Sendo assim, a questão se refere à linha de O I.\n\n(3.) Linha de absorção dupla (dupleto) muito proeminente, usada para estudar tanto atmosferas de estrelas frias (como o Sol) quanto o gás interestelar frio.\n\nA linha de dupleto é característica do sódio. Sem essa informação, ainda é possível conduzir um raciocínio análogo ao item anterior. Espera-se que principalmente o sódio, como metal alcalino, não tenha uma energia de ionização tão alta, e por conta disso, é necessário um ambiente mais frio para existir em estado neutro. No meio interestelar ou em atmosferas estelares, o sódio aparece na forma gasosa. Portanto, a alternativa se refere à linha de Na I.\n\n(2.) Sinal forte de ambientes de baixa densidade com excitação alta, como nebulosas planetárias.\n\nAmbientes de excitação alta e baixa densidade são ideais para as chamadas \"linhas proibidas\". Enquanto as emissões comuns dependem de processos praticamente instantâneos (na ordem de nanossegundos), as linhas proibidas passam por processos que demoram segundos, minutos ou até horas. Para que o sistema não se desestabilize e a emissão venha a ocorrer, o átomo deve ficar muito tempo sem ser perturbado (por exemplo, por uma colisão), o que é característica de ambientes extremamente pouco densos, como nebulosas planetárias. As linhas proibidas são indicadas por colchetes, como em [O III]. Mesmo sem essa informação, a única linha de elemento altamente ionizado nas alternativas é a de [O III].",
+      "ferramentas": [
+        "Espectroscopia",
+        "Transições atômicas"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "proposicoes": [
+        {
+          "valor": 1,
+          "texto": "Usada para mapear gás frio distribuído no disco e no halo, pois atravessa poeira com pouca extinção e permite medir redshifts com extrema precisão, contribuindo para modelos dinâmicos da galáxia."
+        },
+        {
+          "valor": 2,
+          "texto": "Sinal forte de ambientes de baixa densidade com excitação alta, como nebulosas planetárias. (3.) Linha de absorção dupla (dupleto) muito proeminente, usada para estudar tanto atmosferas de estrelas frias (como o Sol) quanto o gás interestelar frio."
+        },
+        {
+          "valor": 4,
+          "texto": "Identifica gás neutro em cometas e nas atmosferas superiores de planetas (como o airglow da Terra), sendo também um indicador de regiões de baixa ionização. (5.) Usada para detectar galáxias muito distantes, já que seu comprimento de onda curto, mesmo depois de deslocado para o vermelho, ainda é razoavelmente pequeno; essencial para estudos do universo jovem. (6.) Usada como indicador de formação estelar ativa em regiões HII; útil para estimar taxas de formação e medir velocidades."
+        }
+      ]
+    },
+    {
+      "id": "TSA-2026-LISTA4TS-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Somatorio",
+      "enunciado": "3. Quimera - Um estudante colhia espectros estelares para seu estudo, quando se deparou com o seguinte resultado:\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista4ts_q03_fig1.png)\n\nCom base na imagem e em seus conhecimentos, marque a soma das assertivas corretas.",
+      "dicas": [
+        "As absorções em hélio são típicas de atmosferas quentes, enquanto as moleculares ocorrem em atmosferas frias.",
+        "O padrão de dois picos indica um sistema binário com estrelas de temperaturas muito diferentes."
+      ],
+      "resolucao": "Solução:\n\n(1.) O resultado parece contraintuitivo, pois absorções em Hélio são típicas de atmosferas estelares frias, enquanto absorções moleculares são características de atmosferas estelares quentes.\n\nFalso. Hélio é uma linha muito energética típica de atmosferas estelares quentes, enquanto as absorções moleculares, que só existem em temperaturas suficientemente baixas para compor tar ligações interatômicas, são características de atmosferas frias, como estrelas vermelhas.\n\n(2.) O padrão de dois picos aponta que a estrela, na verdade, pode ser um sistema binário.\n\nVerdadeiro. O padrão de dois picos aponta a existência de dois objetos com luz própria, ou seja, um sistema binário.\n\n(4.) Se realmente for um binário, a estrela mais quente provavelmente deve ser um objeto compacto, possivelmente em degenerescência.\n\nVerdadeiro. A diferença entre temperaturas de pico das duas estrelas é muito considerável. Em um binário comum, a estrela quente estaria ofuscando completamente o brilho da estrela fria. A comparação de luminosidades nos revela que deve existir, também, uma diferença grande de raio. Isso evidencia que a estrela quente provavelmente deve ser muito pequena, como uma anã branca, por exemplo.\n\n(8.) Se não houvesse o padrão em dois picos, seria possível que as absorções em Hélio ocorressem em manchas estelares, enquanto as absorções moleculares, na cromosfera.\n\nFalso. A diferença de temperatura para linhas de hélio e água é grande demais para desconfiar de regiões distintas numa mesma estrela. Além disso, as manchas solares são regiões mais frias, enquanto a cromosfera é uma região mais quente, o que inviabiliza a lógica aplicada.\n\n(16.) Se não houvesse o padrão em dois picos, poderíamos esperar que as absorções moleculares ocorressem por momentos curtos e periódicos.\n\nVerdadeiro. Poderia se tratar de um planeta orbitando uma anã branca, por exemplo, com as absorções moleculares surgindo quando a luz da estrela é filtrada pela atmosfera planetária.\n\n(32.) Se não houvesse o padrão em dois picos, poderíamos esperar que as absorções de hélio mudassem de posição após seis meses, com as absorções moleculares em uma posição fixa.\n\nVerdadeiro. Esse fenômeno refletiria a possibilidade das linhas moleculares surgirem da própria atmosfera da Terra. Nesse caso, apenas as linhas de hélio estariam sujeitas à variação de velocidade na órbita da Terra.",
+      "ferramentas": [
+        "Análise espectral",
+        "Sistemas binários"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "proposicoes": [
+        {
+          "valor": 1,
+          "texto": "O resultado parece contraintuitivo, pois absorções em Hélio são típicas de atmosferas estelares frias, enquanto absorções moleculares são características de atmosferas estelares quentes."
+        },
+        {
+          "valor": 2,
+          "texto": "O padrão de dois picos aponta que a estrela, na verdade, pode ser um sistema binário."
+        },
+        {
+          "valor": 4,
+          "texto": "Se realmente for um binário, a estrela mais quente provavelmente deve ser um objeto compacto, possivelmente em degenerescência."
+        },
+        {
+          "valor": 8,
+          "texto": "Se não houvesse o padrão em dois picos, seria possível que as absorções em Hélio ocorressem em manchas estelares, enquanto as absorções moleculares, na cromosfera."
+        },
+        {
+          "valor": 16,
+          "texto": "Se não houvesse o padrão em dois picos, poderíamos esperar que as absorções moleculares ocorressem por momentos curtos e periódicos."
+        },
+        {
+          "valor": 32,
+          "texto": "Se não houvesse o padrão em dois picos, poderíamos esperar que as absorções de hélio mudassem de posição após seis meses, com as absorções moleculares em uma posição fixa."
+        }
+      ],
+      "gabaritoSoma": 54
+    },
+    {
+      "id": "TSA-2026-LISTA4TS-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Somatorio",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/tsa_2026_lista4ts_q04_fig1.png",
+          "legenda": "Figura 1 (Página 7)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/barra/tsa_2026_lista4ts_q04_fig2.png",
+          "legenda": "Figura 2 (Página 8)"
+        }
+      ],
+      "enunciado": "Nebulosas - As nebulosas são uma classe ampla de objetos astronômicos, com diversas cores e formatos diretamente associados à origem e aos mecanismos físicos por trás desses objetos. A seguir, são representadas três nebulosas distintas. Com base nas imagens e em seus conhecimentos, assinale a soma das afirmações corretas.\n\nNebulosa A\n\nNebulosa B\n\nNebulosa C",
+      "dicas": [
+        "Nebulosas planetárias são formadas por material expelido de estrelas evoluídas",
+        "As nebulosas de emissão têm cores distintas devido a diferentes elementos químicos"
+      ],
+      "resolucao": "Solução: Vamos avaliar cada uma das afirmações em ordem:\n\n(1.) As nebulosas B e C, diferentemente da nebulosa A, devem apresentar fortes linhas de emissão.\n\nA mistura de cores nas nebulosas B e C são indícios de uma mistura de emissões atômicas de diversos elementos químicos, o mesmo processo que cria os fogos de artifício. Isso não é visível na nebulosa A.\n\n(2.) A coloração azulada nas nebulosas A e B surgem do mesmo processo físico. Já o azul da nebulosa C vem de um processo físico distinto.\n\nFalso. Como supracitado, o azul das nebulosas B e C vem de um mesmo processo físico. No caso da nebulosa B, a presença de estrelas por perto indica que ela deve ser aquecida por radiação até começar a emitir. A nebulosa C, como veremos no próximo item, é uma nebulosa planetária, quente o suficiente para emitir por si mesma.\n\nJá a nebulosa A, diferente das outras, não emite significativamente. Pela presença das estrelas próximas e do tom azulado, provavelmente é iluminada por espalhamento da luz.\n\n(4.) Diferente das nebulosas A e C, a nebulosa B surgiu de material expelido de uma única estrela.\n\nFalso. A priori, o padrão de simetria da nebulosa C parece sugerir que ela foi a única formada pela ejeção de material de uma única estrela. Reconhecer que a nebulosa C é uma nebulosa planetária, por si só, invalida a alternativa. Por completude, vale citar que a nebulosa B também surgiu de material ejetado por uma única estrela, e supõe-se que a interação gravitacional com outros objetos tenha distorcido os padrões de simetria que esperaríamos encontrar.\n\n(8.) Provavelmente, a estrela no centro da nebulosa C é uma gigante azul.\n\nFalso. Embora pareça esbranquiçado, o objeto no centro da nebulosa C é uma anã branca, o resquício da estrela que formou a nebulosa.\n\n(16.) A nebulosa B pode ser um berçário estelar.\n\nCorreto. A presença de gás quente indica que houve formação de estrelas massivas na região, as quais esquentaram o gás por radiação.\n\n(32.) Uma imagem em raios X revela mais informação sobre a nebulosa A, em comparação com as nebulosas B e C.\n\nFalso. A Nebulosa A é uma nuvem de poeira fria que apenas reflete a luz, não havendo processos de alta energia para gerar raios X. Em contraste, as nebulosas B e C contêm ventos estelares muito rápidos que colidem com o gás ao redor, criando ondas de choque que aquecem o plasma a milhões de graus, fazendo com que brilhem intensamente em raios X.",
+      "ferramentas": [
+        "Análise espectral para identificar elementos químicos em nebulosas",
+        "Classificação das nebulosas por origem (planetária, de emissão, reflexo)"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true,
+      "proposicoes": [
+        {
+          "valor": 1,
+          "texto": "As nebulosas B e C, diferentemente da nebulosa A, devem apresentar fortes linhas de emissão."
+        },
+        {
+          "valor": 2,
+          "texto": "A coloração azulada nas nebulosas A e B surgem do mesmo processo físico. Já o azul da nebulosa C vem de um processo físico distinto."
+        },
+        {
+          "valor": 4,
+          "texto": "Diferente das nebulosas A e C, a nebulosa B surgiu de material expelido de uma única estrela."
+        },
+        {
+          "valor": 8,
+          "texto": "Provavelmente, a estrela no centro da nebulosa C é uma gigante azul."
+        },
+        {
+          "valor": 16,
+          "texto": "A nebulosa B pode ser um berçário estelar."
+        },
+        {
+          "valor": 32,
+          "texto": "Uma imagem em raios X revela mais informação sobre a nebulosa A, em comparação com as nebulosas B e C."
+        }
+      ],
+      "gabaritoSoma": 16
+    },
+    {
+      "id": "TSA-2026-LISTA4TS-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Somatorio",
+      "enunciado": "5. Luas - Observe as figuras abaixo. Elas são fotografias no infravermelho de duas luas do sistema solar.\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista4ts_q05_fig1.png)\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista4ts_q05_fig2.png)\n\nCom base nas imagens e em seus conhecimentos, assinale a soma das alternativas corretas.",
+      "dicas": [
+        "Análise das características de atividade geológica em luas do sistema solar.",
+        "Relação entre padrões infravermelhos e processos vulcânicos ou tectônicos."
+      ],
+      "resolucao": "Solução: (1.) A estrutura de pontilhados aquecidos na lua A sugere atividade vulcânica.\n\nVerdadeiro. Esse padrão é típico de magma quente escapando por pontos fixos do manto.\n\n(2.) As listras quentes na lua B sugerem material aquecido escapando por fraturas mecânicas (rachaduras) concentradas numa região mais frágil.\n\nVerdadeiro. A concentração de calor em ranhuras ao invés de uma distribuição mais uniforme é indicativo de que essa foi a região que cedeu à pressão, criando trincas na direção em que a superfície sólida era mais frágil.\n\n(4.) A lua A deve ter uma estrutura interna menos viscosa do que a lua B.\n\nFalso. O padrão de rachaduras sugere que o líquido interno se comporta como um macaco hidráulico, pressionando o gelo e, por ter baixa viscosidade, forçando seu caminho para cima através da rachadura mais fraca.\n\nJá o padrão pontilhado são assinatura de plumas de convecção. Em um líquido de alta viscosidade, a propagação do calor por condução é ineficiente, e o mecanismo predominante é a convecção, na qual ilhas de calor sobem lentamente pelo manto e perfuram a crosta em locais específicos.\n\n(8.) A lua A provavelmente está submetida a uma atração gravitacional mais intensa que a lua B.\n\nVerdadeiro. Os padrões da lua A estão associados a fenômenos como vulcanismo ativo, enquanto os da lua B estão associados a fenômenos como gêiseres. A escala de energia da atividade geológica da lua A é maior, o que indica que as forças de maré atuantes sobre ela também são, e consequentemente a atração gravitacional a qual ela está submetida.\n\n(16.) Crateras de impacto na lua A devem ser mais comuns na região com a maior densidade de pontos quentes.\n\nFalso. Regiões com mais pontos quentes apresentam maior atividade vulcânica, o que significa que sua superfície está sendo frequentemente redesenhada pelo magma que escapa dos vulcões. Assim, a tendência é que um impacto de cratera dure muito mais tempo onde há menos pontos brilhantes.\n\n(32.) Provavelmente, encontraremos um anel sobre a órbita da lua B.\n\nVerdadeiro. O escape de material aquecido pelas fissuras provavelmente será arremessado pela pressão interna, formando gêiseres. Parte desse material escapará a atração gravitacional da lua, formando um anel sobre sua órbita.",
+      "ferramentas": [
+        "Análise de padrões infravermelhos para identificar atividade geológica",
+        "Conceito de convecção em corpos celestes"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "proposicoes": [
+        {
+          "valor": 1,
+          "texto": "A estrutura de pontilhados aquecidos na lua A sugere atividade vulcânica."
+        },
+        {
+          "valor": 2,
+          "texto": "As listras quentes na lua B sugerem material aquecido escapando por fraturas mecânicas (rachaduras) concentradas numa região mais frágil."
+        },
+        {
+          "valor": 4,
+          "texto": "A lua A deve ter uma estrutura interna menos viscosa do que a lua B."
+        },
+        {
+          "valor": 8,
+          "texto": "A lua A provavelmente está submetida a uma atração gravitacional mais intensa que a lua B."
+        },
+        {
+          "valor": 16,
+          "texto": "Crateras de impacto na lua A devem ser mais comuns na região com a maior densidade de pontos quentes."
+        },
+        {
+          "valor": 32,
+          "texto": "Provavelmente, encontraremos um anel sobre a órbita da lua B."
+        }
+      ],
+      "gabaritoSoma": 43
+    },
+    {
+      "id": "TSA-2026-LISTA4TS-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Somatorio",
+      "enunciado": "Teia Cósmica\n\nA imagem abaixo mostra uma simulação computacional da chamada teia cósmica, a maior estrutura do universo em larga escala. Com base na imagem e em seus conhecimentos, assinale a soma das alternativas corretas.\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista4ts_q07_fig1.png)",
+      "dicas": [
+        "As regiões mais densas (nós) são onde se formam grupos e aglomerados.",
+        "Perturbações iniciais de densidade foram ampliadas pela gravidade, não reduzidas."
+      ],
+      "resolucao": "(1.) Verdadeiro. Os pontos mais brilhantes (nós) representam as maiores concentrações de massa. Regiões com mais matéria são mais favoráveis à formação de estruturas ligadas gravitacionalmente, como grupos e aglomerados.\n\n(2.) Verdadeiro. Se pequenas perturbações fossem minimizadas pela ação do tempo, esperaríamos um universo que se homogeneizou, mas o observado na imagem é justamente o contrário: um universo heterogêneo. Podemos pensar que uma região de maior densidade no universo primordial exercia maior influência gravitacional do que sua vizinhança, favorecendo o acúmulo de matéria e não a sua dissipação.\n\n(4.) Falso. As fotos do sistema solar e da Via Láctea são artificiais porque não conseguimos sair do sistema solar ou da Via Láctea para fotografar de fora. Já a teia cósmica é completamente possível de se observar mesmo estando dentro dela, dado que ela é uma estrutura em macroescala que permeia todo o universo... (continua na solução completa)\n\n(8.) Correto. Enquanto a gravidade atua para colapsar filamentos, diminuindo o tamanho dos vazios entre eles, a expansão atua distanciando esses filamentos, favorecendo que os vazios entre eles se expandam.\n\n(16.) Falso. Conforme discutido na última alternativa, existem dois processos que contrabalançam forças para colapsar ou repelir os filamentos... (continua na solução completa)\n\n(32.) Falso. Embora a baixa temperatura seja uma condição necessária para a formação estelar, também é necessária a presença de matéria. As regiões dos nós são as mais ricas em matéria, portanto em galáxias e em berçários estelares.",
+      "ferramentas": [
+        "Teoria da Formação de Estruturas Cosmológicas",
+        "Estrutura em Grande Escala do Universo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "proposicoes": [
+        {
+          "valor": 1,
+          "texto": "A presença de pontos brilhantes condensados nos encontros entre filamentos indica regiões de maior densidade, onde a formação de grupos e aglomerados é favorecida."
+        },
+        {
+          "valor": 2,
+          "texto": "No início da evolução cósmica, é provável que pequenas perturbações de densidade foram ampliadas, e não reduzidas, pela ação da gravidade."
+        },
+        {
+          "valor": 4,
+          "texto": "As fotos do sistema solar e da Via Láctea, como apresentadas a seguir, são sempre artificiais. Pelo mesmo motivo, fotos da teia cósmica, como a mostrada no início, precisam vir de simulações computacionais. ![](/questoes/imagens/astronomia/barra/tsa_2026_lista4ts_q07_fig2.png)"
+        },
+        {
+          "valor": 8,
+          "texto": "A expansão acelerada tende a aumentar a distância entre filamentos ao longo do tempo, contribuindo para que grandes vazios permaneçam vazios em vez de colapsarem gravitacionalmente."
+        },
+        {
+          "valor": 16,
+          "texto": "A existência das paredes e filamentos sugerem um universo em estado de equilíbrio estacionário, após uma evolução lenta e cumulativa, ao invés de um universo relativamente jovem e em processo de evolução."
+        },
+        {
+          "valor": 32,
+          "texto": "As regiões mais vazias tendem a ser mais frias, o que favorece o colapso de nuvens moleculares, formando novas estrelas. Sendo assim, espera-se que elas apresentem maior taxa de formação estelar."
+        }
+      ],
+      "gabaritoSoma": 11
+    },
+    {
+      "id": "TSA-2026-LISTA4TS-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "8. Espectro de Galáxia (Barra 2021) Determine a luminosidade, em watts, de uma galáxia com inclinação $i = 0^\\circ$, magnitude aparente $m = 18,2$ e cujo espectro está representado na figura abaixo. Desconsidere os efeitos relativísticos.\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista4ts_q08_fig1.png)",
+      "dicas": [
+        "Use a fórmula do redshift para calcular $z$ com base no comprimento de onda da linha espectral Hα.",
+        "Aplicar a Lei de Hubble para obter a distância própria e ajustar com o fator de correção por redshift."
+      ],
+      "resolucao": "Solução:\n\nA partir da imagem podemos ver que o comprimento de onda da linha espectral $H_\\alpha$ é $7200 \\text{ \\AA}$.\n\nCom essa informação em mãos e usando o $\\lambda_{H_\\alpha}^0 = 6560 \\text{ \\AA}$ podemos usar a fórmula do redshift para calcular o $z$:\n\n$$z = \\frac{\\lambda - \\lambda_0}{\\lambda_0} = \\frac{7200 - 6560}{6560} = 0,097561$$\n\nSubstituindo $z$ na equação abaixo temos que:\n\n$$z = \\frac{v}{c} \\Rightarrow v = z \\cdot c = 29268 \\text{ km/s}$$\n\nSabendo disso podemos substituir a velocidade na Lei de Hubble e obter a distância:\n\n$$v = H_0 \\cdot D \\Rightarrow D = \\frac{v}{H_0} = 431,686 \\text{ Mpc}$$\n\nAgora resta apenas calcular a magnitude absoluta pelo módulo da distância e com isso calcular a luminosidade:\n\n$$m - M = 5 \\log D - 5 \\Rightarrow 18,2 - M = 5 \\log (431,686 \\cdot 10^6) - 5$$\n\nResolvendo para $M$:\n\n$$M = -19,9758$$\n\nPara calcular a luminosidade usamos a relação entre magnitude absoluta e luminosidade:\n\n$$M - M_{\\odot} = -2,5 \\log \\left( \\frac{L}{L_{\\odot}} \\right) \\Rightarrow L = 3,12 \\times 10^{36} \\text{ W}$$\n\nNa prática, não podemos substituir a distância própria no módulo da distância, pois o redshift diminui o fluxo (aumenta o comprimento de onda da luz diminuindo sua energia) que chega na Terra. Para contornarmos esse problema, define-se a distância de luminosidade como sendo a distância própria multiplicada por um fator de correção $z + 1$, já que, dessa forma, levamos em consideração o efeito causado pelo redshift.",
+      "ferramentas": [
+        "Redshift",
+        "Lei de Hubble"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "temRubricaOficial": false
+    }
+  ]
+}

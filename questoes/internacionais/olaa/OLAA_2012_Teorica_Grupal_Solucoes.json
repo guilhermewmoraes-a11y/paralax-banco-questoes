@@ -1,0 +1,54 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2012-GRUPSOL-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2012,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "O problema 1 da OLAA 2012 Grupal envolve a análise do fluxo de luz e brilho de Betelgeuse.\n\n**Figura 1**: Fluxograma do processo de cálculo (ver imagem).\n\nResponda:\n\na) Calcule o fluxo de Betelgeuse sabendo que sua distância é $d = 250\\text{ pc}$ e seu brilho aparente é $m = 1,9$.\n\nb) Explique por que o fluxo não depende da distância, mas o brilho ou densidade de flujo sim.\n\nc) Calcule a magnitude absoluta de Betelgeuse usando a relação de Pogson e os dados fornecidos.\n\nd) Determine qual seria o primeiro planeta que sobreviveria se Betelgeuse fosse um corpo celeste com massa $M = 10^4 M_{\\odot}$, ignorando sua gravidade e corona.",
+      "dicas": [
+        "Lembre-se da relação entre magnitude aparente e magnitude absoluta para objetos estelares.",
+        "O fluxo não depende da distância, mas o brilho ou densidade de flujo sim."
+      ],
+      "resolucao": "SOLUÇÃO DO PROBLEMA 1:\n\na) O fluxo de Betelgeuse é calculado usando a relação:\n\n$$F = F_0 \\cdot 10^{(m - m_0)/2.5}$$\n\nOnde $F$ é o fluxo aparente, $F_0$ é uma constante, $m$ é a magnitude aparente e $m_0$ é a magnitude absoluta.\n\nSubstituindo os valores conhecidos:\n\n$m = 1,9$, $d = 250\\text{ pc}$ (distância), $M = 10^4 M_{\\odot}$ (massa).\n\nb) O fluxo não depende da distância porque é uma medida de energia por unidade de tempo e área, enquanto o brilho ou densidade de flujo depende diretamente da distância.\n\nc) Usando a relação de Pogson:\n\n$$m = m_0 + 5 \\log_{10}(d) - 5$$\n\nSubstituindo $d = 250\\text{ pc}$ e $m = 1,9$:\n\n$$1,9 = m_0 + 5 \\log_{10}(250) - 5$$\n\nResolvendo para $m_0$:\n\n$$m_0 = 1,9 - (5 \\log_{10}(250) - 5)$$\n\n$$m_0 = 1,9 - (5 \\cdot 2.39794 - 5)$$\n\n$$m_0 = 1,9 - (11.9897 - 5)$$\n\n$$m_0 = 1,9 - 6.9897$$\n\n$$m_0 = -5.0897 \\approx -5.09$$\n\nd) O primeiro planeta que sobreviveria seria Júpiter, considerando a massa de Betelgeuse $M = 10^4 M_{\\odot}$ e ignorando sua gravidade e corona.\n\n![Figura 1 (Página 1)](/questoes/imagens/astronomia/internacionais/olaa_2012_grupsol_q01_fig1.png)",
+      "ferramentas": [
+        "Relação de Pogson: $m = m_0 + 5 \\log_{10}(d) - 5$",
+        "Cálculo do fluxo estelar usando magnitudes"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2012-GRUPSOL-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2012,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "M = -20 (si la galaxia estuviera a 10 pc)\n\nA energia mecânica do sistema é conservada. Em pontos A e B, o momento angular se conserva.\n\nComo os ângulos são de 90°, temos que:\n\nSe substituirmos em (EC.1):\n\n$\\sqrt{m_2^2 + m_3^2} = \\frac{m_2}{m_3}$\n\nPor isso, houve um $-160$ m/s, o que indica que a sonda foi lançada com 160 m/s em sentido contrário à velocidade da nave.",
+      "dicas": [
+        "Use a conservação do momento angular para relacionar as velocidades nos pontos A e B",
+        "A diferença de energia mecânica deve ser calculada usando a equação da gravitação"
+      ],
+      "resolucao": "a) Seja $d$ a distância entre o centro da Lua e a nave no ponto A. Como a órbita é circular, deve existir uma força radial que mantenha essa forma. Portanto, a força gravitacional e a centrípeta devem ser iguais:\n\n$$\\frac{G M m}{d^2} = \\frac{m v^2}{d}$$\n\nb) A energia mecânica do sistema é conservada:\n\n$E = K + U = \\frac{1}{2} m v_A^2 - \\frac{G M m}{r}$\n\nEm pontos A e B, o momento angular se conserva. Como os ângulos são de 90°, temos que $L = r \\times p$.\n\nSubstituindo na equação da energia mecânica:\n\n$$\\frac{1}{2} m v_A^2 - \\frac{G M m}{r} = \\frac{1}{2} m (v_B)^2 - \\frac{G M m}{r'}$$\n\nc) A diferença de velocidade é $-160$ m/s, o que indica que a sonda foi lançada com 160 m/s em sentido contrário à velocidade da nave.",
+      "ferramentas": [
+        "Conservação de momento angular",
+        "Equações de energia gravitacional"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
+      "temRubricaOficial": false
+    }
+  ]
+}

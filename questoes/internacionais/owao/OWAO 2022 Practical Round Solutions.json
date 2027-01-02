@@ -1,0 +1,46 @@
+{
+  "questoes": [
+    {
+      "id": "OWAO-2022-OWAO2022-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2022,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "enunciado": "Cluster Próximo\n\nOs dados descritos abaixo referem-se a um dos clusters galácticos próximos (Eftekhari et al., 2022):\n\n• $\\alpha, \\delta$ são as coordenadas equatoriais da galaxia,\n\n• $R_e$ é o raio efetivo da galaxia,\n\n• $M_{r,e}$ é a magnitude absoluta no banda $r$ dentro do raio efetivo,\n\n• $\\mu_{r,e}$ é a brilho médio superficial no banda $r$ dentro do raio efetivo medido em magnitudes por quadrado de arcosegundo,\n\n• $q$ é a razão de eixos da projeção da galaxia no plano do céu.\n\nDetermine os seguintes parâmetros do cluster galáctico:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "the coordinates of the center of the cluster"
+        },
+        {
+          "letra": "B",
+          "texto": "the constellation where the center of the cluster is located"
+        },
+        {
+          "letra": "C",
+          "texto": "the distance to the cluster"
+        },
+        {
+          "letra": "D",
+          "texto": "the linear dimensions of the cluster in the plane of the sky in $\\alpha$ and $\\delta$ directions"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Use um gráfico para encontrar o centro do cluster calculando tanto as médias quanto os medianos das coordenadas",
+        "O Cluster Fornax é o segundo cluster galáctico mais próximo"
+      ],
+      "resolucao": "Solução:\n\na) Para determinar o centro do cluster, plotamos a distribuição das galaxias inicialmente:\n\n-38\n\n-37\n\n-36\n\n-35\n\n-34\n\n-33\n\n51.5 52 52.5 53 53.5 54 54.5 55 55.5 56 56.5\n\n$\\delta (deg)$\n\n$\\alpha (deg)$\n\n$(\\alpha_{av}, \\delta_{av})$\n\n$(\\alpha_{me}, \\delta_{me})$\n\nO gráfico mostra que a galaxia com a menor ascensão right está situada em uma distância considerável de outros objetos, portanto suas coordenadas irão significativamente deslocar a estimativa do centro do cluster ao calcularmos a média aritmética:\n\n$\\alpha_{av} = 54.33^\\prime\\prime$,\n\n$\\delta_{av} = -35.22^\\prime\\prime$.\n\nSeria mais correto calcular os valores medians das coordenadas, em vez da média. Após ordenarmos as arrays, calculamos a soma dos elementos centrais (já que o número de galaxias é par):\n\n$\\alpha_{me} = 54.22^\\prime\\prime$,\n\n$\\delta_{me} = -35.11^\\prime\\prime$.\n\nb) As coordenadas do centro pertencem ao Fornax. A tabela fornecida contém dados sobre as galaxias do Cluster Fornax, o segundo cluster galáctico mais próximo.\n\nc) Como a brilho superficial, raio efetivo e razão de eixos são fornecidos, podemos determinar a magnitude aparente de cada galaxia. A área da projeção elíptica da galaxia no plano do céu é $\\pi R_e^2 q$. A magnitude aparente dentro do raio efetivo é:\n\n$m_{r,e} = \\mu_{r,e} - 2.5 \\log_10 (\\pi R_e^2 q)$.\n\nEm seguida, obtemos a distância às galaxias com base nas magnitudes aparente e absoluta. O cluster está longe do plano galáctico, portanto ignoramos a extinção interestelar:\n\n$m_{r,e} = M_{r,e} - 5 + 5 \\log_10 (d)$.\n\nComo estimativa da distância ao cluster, tomamos o valor médio: $d = 20.0$ Mpc.\n\nNota. A estimativa atual da distância do Cluster Fornax é de 19,7 Mpc.\n\nd) Como a galaxia com a menor ascensão right ainda pertence ao cluster, deve ser considerada ao estimar o tamanho do cluster. Observamos que a dimensão angular no sentido $\\alpha$ também depende da declinação do cluster:\n\n$d_\\alpha = (\\alpha_{max} - \\alpha_{min}) \\cos(\\delta_{me}) = (56.4931^\\prime\\prime - 51.6043^\\prime\\prime) \\cdot \\cos(-35.11^\\prime\\prime) = 4.0^\\prime\\prime$.\n\nA dimensão angular no sentido $\\delta$ é:\n\n$d_\\delta =$ \\delta_{max} - \\delta_{min} = -34.2387^\\prime\\prime + 37.1278^\\prime\\prime = 2.9^\\prime\\prime$.$\n\nAs dimensões lineares são:\n\n$D_\\alpha = d \\cdot 2 \\tan(d_\\alpha / 2) = 1.7$ Mpc,\n\n$D_\\delta = d \\cdot 2 \\tan(d_\\delta / 2) = 1.2$ Mpc.\n\n![Figura 1 (Página 9)](/questoes/imagens/astronomia/internacionais/owao_2022_owao2022_q05_fig1.png)",
+      "ferramentas": [
+        "Cálculo de média e mediana para coordenadas celestes",
+        "Relação entre magnitude aparente, magnitude absoluta e distância (equação de distancia)"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    }
+  ]
+}

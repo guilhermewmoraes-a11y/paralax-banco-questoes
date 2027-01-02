@@ -1,0 +1,59 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2021-GABARITO-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "7. O astrônomo Luiz está analisando as principais curvas de um sistema binário de estrelas cujo período é de 37,834 dias e fluxo total é $F_T \\approx 1,09648 \\times 10^{-12} F_d$.\n\nVamos encontrar certos parâmetros do sistema encontrados por Luiz.\n\nPara os seguintes itens, não será necessário calcular o raio de cada estrela e considere que o plano orbital do binário possui inclinação $i = 90^\\circ$ e as órbitas são circulares.\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2021_gabarito_q07_fig1.png)\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2021_gabarito_q07_fig2.png)\n\n**(a)** Determine a massa de cada componente, em massas solares.\n\n**(b)** A partir da curva de luz, o que se pode dizer sobre os raios das estrelas?\n\n**(c)** Determine a magnitude aparente de cada estrela.\n\n**(d)** Determine a razão entre as suas temperaturas.",
+      "dicas": [
+        "Use a terceira lei de Kepler para encontrar as massas do sistema binário.",
+        "A inclinação orbital é 90°, então o sistema está em face direta (eclipses completos)."
+      ],
+      "resolucao": "Solução:\n\na) Para encontrar as massas, use a terceira lei de Kepler e conhecimento de centro de massa.\n\nSabe-se da terceira lei de Kepler:\n\n$P^2 = \\frac{4\\pi^2}{M_1 + M_2} a^3$\n\nEm anos, UA e massas solares temos:\n\n$M_1 + M_2 = \\frac{a^3}{P^2}$\n\nO semi-eixo maior $a$ refere-se à órbita relativa das estrelas, isto é, com uma delas imóvel.\n\nSabemos:\n\n$a = r_1 + r_2$\n\nSendo $r_1$ e $r_2$ os semi-eixos maiores das órbitas individuais de cada estrela. Como tais trajetórias são circulares, podemos prosseguir como o adiante.\n\n![Figura 3 (Página 17)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2021_gabarito_q07_fig3.png)\n\nOs semi-eixos maiores das órbitas individuais de cada estrela será, após devidas conversões de unidades:\n\n$r_1 = \\frac{v_1 P}{2\\pi} = 0,13458$ UA;\n\n$r_2 = \\frac{v_2 P}{2\\pi} = 0,09668$ UA\n\nAgora encontramos a soma das massas do sistema:\n\n$M_1 + M_2 = \\left(r_1 + r_2\\right)^3 / P^2$\n\n$= (0,13458 + 0,09668)^3 / (37,834/365,2564)^2$\n\n$= 1,1527 M_d$\n\nDe centro de massa, equacionando a posição do centro de massa, temos:\n\n$0 = M_1 r_1 - M_2 r_2$\n\nSubstituindo o resultado anterior:\n\n$M_1 + \\frac{r_1}{r_2} (M_1) = 1,1527 M_d$\n\n$M_1 = \\frac{0,48}{1 + r_1/r_2} M_d = 0,48 M_d$\n\n$M_2 = 0,67 M_d$\n\nb) Não há parâmetros (fluxos aproximadamente constantes) nos mínimos, portanto, cada estrela é eclipsada quase que completamente pela outra a cada vez. Isso só acontece se ambos os raios das estrelas forem maiores do que o raio da sombra projetada pelo outro corpo.\n\nc) Seja 1 a estrela não eclipsada no primeiro mínimo e 2 a estrela não eclipsada no segundo mínimo.\n\nDa curva de luz, obtemos $F_1 = 0,6784 \\times F_T$ e $F_2 = 0,5098 \\times F_T$.\n\nComparando com o Sol:\n\n$m_1 = m_d + 2,5 \\log\\left(\\frac{F_d}{F_1}\\right)$\n\n$m_1 = -26,7 + 2,5 \\log\\left(\\frac{F_d}{0,6784 \\times F_T}\\right)$\n\n$m_1 = 3,62$\n\n$m_2 = m_d + 2,5 \\log\\left(\\frac{F_d}{F_2}\\right)$\n\n$m_2 = -26,7 + 2,5 \\log\\left(\\frac{F_d}{0,5098 \\times F_T}\\right)$\n\n$m_2 = 3,93$\n\nd) Primeiramente, para encontrar a razão entre as temperaturas, vamos relacionar os fluxos:\n\n$\\frac{F_1}{F_2} = \\frac{L_1 / (4\\pi d^2)}{L_2 / (4\\pi d^2)} = \\left(\\frac{T_1}{T_2}\\right)^4 \\frac{R_1^2}{R_2^2}$\n\nPelo explicado no item b), podemos fazer:\n\n$\\frac{T_1}{T_2} = \\sqrt[4]{\\frac{F_1 R_2^2}{F_2 R_1^2}} = \\sqrt[4]{\\frac{0,6784}{0,5098}} = 1,074$\n\n$\\frac{T_2}{T_1} = 0,931$\n\n![Figura 4 (Página 18)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2021_gabarito_q07_fig4.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2021-GABARITO-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2021_gabarito_q08_fig1.png",
+          "legenda": "Figura 1 (Página 19)"
+        }
+      ],
+      "enunciado": "8. Em 21 de junho de 2020, foi poss\\u00EDvel observar um eclipse solar parcial nas Filipinas. A imagem abaixo representa o in\\u00E7\\u00ADo do fen\\u00F4meno `as 15h 01min do hor\\u00A1rio local.\n\nConsidere, para os itens a seguir, que o di\\u00E2metro angular da Lua \\u2032e igual ao do Sol no momento da imagem:\n\n(a) Calcule a magnitude do eclipse no momento da captura da imagem. A magnitude do eclipse \\u2013e definida como sendo a fra\\u00E7\\u00E3o do di\\u00E2metro do Sol que est\\u00A1 sendo eclipsado.\n\nExplique sucintamente todas as medidas e constru\\u00E7\\u00F5es geom\\u00E9tricas utilizadas.\n\n(b) Estime a varia\\u00E7\\u00E3o de magnitude aparente do Sol $\\Delta m$ causada pelo eclipse no momento da imagem. Desconsidere, para fins de aproxima\\u00E7\\u00E3o, o efeito de escurecimento de borda do Sol (limb darkening).\n\nObs: Voc\\u00EA poder\\u00E1 utilizar um software ou uma r\\u00E9gua para fazer quaisquer medi\\u00E7\\u00F5es necess\\u00E1rias na imagem.",
+      "dicas": [
+        "Use a construção geométrica para encontrar o centro do Sol na imagem.",
+        "Calcule o raio do disco solar e a distância entre as extremidades da pequena ocultação."
+      ],
+      "resolucao": "Solu\\u00E7ao:\n\n(a) Primeiramente, faremos a seguinte constru\\u00E7\\u00E3o com a imagem dada:\n\nA figura acima nos serviu para encontrarmos o centro do Sol. Para isso, foram cons-\\u00FAtuadas dois segmentos de retas paralelas no interior do disco solar.\n\nAp\\u00F3s isso, as extremidades dos segmentos foram ligadas em X. A intersec\\u00E7\\u00E3o central encontrada ser\\u00A1 aproximadamente o centro da circunfer\\u00EAncia. Uma outra constru\\u00E7\\u00E3o para a obten\\u00E7\\u00E3o do centro aproximado pode ser feita de diversas outras formas. Desde que bem explicadas (e corretas), todas as ideias ser\\u00E3o consideradas.\n\nAp\\u00F3s isso, partindo do centro encontrado, medimos o raio do disco $R \\approx 1139, 07$ e a dist\\u00E2ncia entre as extremidades da pequena oculta\\u00E7\\u00E3o $D \\approx 565, 75$. (dimens\\u00F5es em uma escala arbitr\\u00E1ria)\n\nPrecisamos encontrar o $x$ da figura abaixo, de modo que a magnitude do eclipse no momento da imagem ser\\u00A1 dada por $F = \\frac{x}{2R}$\n\n![Figura 3 (Página 20)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2021_gabarito_q08_fig3.png)\n\nPelo Teorema de Pitagoras, podemos escrever:\n\n$$\\left(R - x\\right)^2 + \\left(\\frac{D}{2}\\right)^2 = R^2$$\n\n$x = 2R - \\sqrt{4R^2 - D^2}$\n\n$F = \\frac{x}{2R} = \\frac{71,37}{2 \\cdot 1139,07} \\approx 0,031$\n\n(b) Podemos associar a magnitude aparente com a \\u00E1rea vis\\u00EDvel do Sol. Desse modo, precisamos calcular a \\u00E1rea $A$ da figura acima. Equacionando:\n\n$A = A_{arco} - A_{triangulo} = R^2 \\cdot \\arcsin\\left(\\frac{D}{2R}\\right) - \\frac{(R - x)}{2} \\cdot D$\n\nPortanto, teremos a seguinte express\\u00E3o para a varia\\u00E7\\u00E3o de magnitude:\n\n$$\\Delta m = -2,5 \\log_{10}\\left(\\frac{A_{total} - A}{A_{total}}\\right)$$\n\nSabendo que $A_{total} = \\pi R^2$, encontramos o seguinte valor para a varia\\u00E7\\u00E3o de magnitude:\n\n$\\Delta m \\approx 7,2 \\cdot 10^{-3}$\n\n![Figura 2 (Página 20)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2021_gabarito_q08_fig2.png)",
+      "ferramentas": [
+        "Teorema de Pitágoras",
+        "Função arcseno"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    }
+  ]
+}

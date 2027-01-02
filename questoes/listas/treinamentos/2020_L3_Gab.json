@@ -1,0 +1,127 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2020-2020L3GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l3ga_q01_fig1.png",
+          "legenda": "Figura 1 (Página 6)"
+        }
+      ],
+      "enunciado": "Nuvem quase estranha - Resolução\n\nLista 3\n\n(a) Do enunciado, sabemos que a relação entre as extinções é proporcional a −1, 33:\n\n$$\\frac{AB}{AV} = \\left(\\frac{\\lambda_B}{\\lambda_V}\\right)^{-1,33} = 1, 305$$\n\n(b) Antes de Sirius adentrar a nuvem, temos:\n\n$$(B - V) = (B - V)_0 + AB_0 - AV_0$$\n\nEm que o termo $AB_0 - AV_0$ refere-se à extinção interestelar.\n\nApós entrar na nuvem:\n\n$$(B - V)_f = (B - V)_0 + AB_0 - AV_0 + AB - AV$$\n\nNa qual os termos $AB - AV$ referem-se à extinção causada pela nuvem. Subtraindo-se as equações, temos:\n\n$$(B - V)_f = (B - V) + AB - AV = AB - AV$$\n\nAqui, já usamos o fato de que $(B-V)$ é $0, 00m$. Sabemos também que $(B-V)_f = 1, 23m$, índice de cor de Arcturus. No item a), calculamos a razão $AB/AV$, da qual obtemos que $AB = 1, 305 AV$. Isso leva a:\n\n$$AV = \\frac{1, 23}{0, 305} = 4, 03m$$\n\n$$mV = mV_0 + AV = 2, 57m$$\n\n(c) Do item anterior, $AB = 1, 305 AV = 5, 26m$. Do enunciado, $mB_0 = -1, 46m$. Logo:\n\n$$mB = mB_0 + AB = -1, 46m + 5, 26m = 3, 80m$$",
+      "dicas": [
+        "Lembre-se que a extinção fotométrica é medida em magnitudes (m) e que o índice de cor $(B-V)$ é uma diferença entre as magnitudes blue e visual.",
+        "A relação $AB/AV = 1,305$ permite calcular os valores absolutos da extinção usando o índice de cor conhecido do Arcturus."
+      ],
+      "resolucao": "A questão aborda o cálculo de magnitudes fotométricas em um contexto de extinção interestelar e nuvem estranha.\n\n**Passo 1: Entendimento do problema**\n\nO enunciado descreve uma situação onde Sirius está se aproximando de uma nuvem estranha que causa extinções fotométricas. A relação entre as extinções $AB$ e $AV$ é dada por:\n\n$$\\frac{AB}{AV} = \\left(\\frac{\\lambda_B}{\\lambda_V}\\right)^{-1,33} = 1, 305$$\n\n**Passo 2: Cálculo da extinção interestelar (item a)**\n\nA relação $AB/AV = 1, 305$ permite calcular os valores de $AB$ e $AV$ para um objeto com índice de cor conhecido. No caso do Arcturus ($B-V=1,23m$), temos:\n\n$$AV = \\frac{1, 23}{0, 305} = 4, 03m$$\n\n**Passo 3: Cálculo da magnitude visual (item b)**\n\nA magnitude visual $m_V$ é calculada como:\n\n$$mV = mV_0 + AV = 2, 57m$$\n\n**Passo 4: Cálculo da magnitude blue (item c)**\n\nPara calcular a magnitude blue ($m_B$), usamos a relação:\n\n$$mB = mB_0 + AB = -1, 46m + 5, 26m = 3, 80m$$\n\n**Conclusão**: Os valores calculados são $AV=4,03m$, $m_V=2,57m$ e $m_B=3,80m$.",
+      "ferramentas": [
+        "Relação de extinção fotométrica: $\\frac{AB}{AV} = \\left(\\frac{\\lambda_B}{\\lambda_V}\\right)^{-1,33}$",
+        "Cálculo da magnitude com extinção: $m = m_0 + E$"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Entendimento do problema e identificação das variáveis",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo da extinção visual (item b)",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Cálculo da magnitude visual (item b)",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Cálculo da magnitude blue (item c)",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "LTREIN-2020-2020L3GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap02",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Estrelas em Extinção - Resolução\n\nLista 3\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l3ga_q02_fig1.png)\n\nA primeira equação necessária é: $m = m_0 + k \\sec z$. A segunda equação trata-se da equação de Pogson aplicada a uma estrela de magnitude 0 e à estrela observada: $m - 0 = -2,5 \\log (F/F_0)$. Igualando-se as expressões obtidas para $m$: $m_0 + k \\sec z = -2,5 \\log (F/F_0)$ ⇔ $2,5 \\log F + m_0 = 2,5 \\log F_0 - k \\sec z$. Quaisquer variações dessa equação são aceitas.\n\nA tabela abaixo contém os valores que deveriam ser utilizados para construção do gráfico, seguindo a ordem da tabela 1. As duas últimas colunas representam os dados a serem plotados:\n\nDistância zenital (°) | $m_0$ | $F$ | $\\sec z$ | $m_0 + 2,5 \\log F$\n45,75 | 0,03 | 5373 | 1,433 | 9,36\n23,86 | 1,25 | 1777 | 1,093 | 9,37\n55,94 | 0,08 | 4885 | 1,786 | 9,30\n49,89 | 0,03 | 4892 | 1,552 | 9,25\n28,04 | 1,25 | 1900 | 1,133 | 9,45\n52,33 | 0,08 | 4653 | 1,636 | 9,25\n68,98 | 0,85 | 1802 | 2,788 | 8,99\n36,43 | 1,25 | 1601 | 1,243 | 9,26\n44,67 | 0,08 | 5598 | 1,406 | 9,45\n60,65 | 0,85 | 2032 | 2,040 | 9,12\n44,57 | 1,25 | 1482 | 1,404 | 9,18\n36,60 | 0,08 | 5369 | 1,246 | 9,40\n52,82 | 0,85 | 2044 | 1,655 | 9,13\n\n**(a)** A primeira equação necessária é: $m = m_0 + k \\sec z$. A segunda equação trata-se da equação de Pogson aplicada a uma estrela de magnitude 0 e à estrela observada: $m - 0 = -2,5 \\log (F/F_0)$. Igualando-se as expressões obtidas para $m$: $m_0 + k \\sec z = -2,5 \\log (F/F_0)$ ⇔ $2,5 \\log F + m_0 = 2,5 \\log F_0 - k \\sec z$. Quaisquer variações dessa equação são aceitas.\n\n**(b)** A tabela abaixo contém os valores que deveriam ser utilizados para construção do gráfico, seguindo a ordem da tabela 1. As duas últimas colunas representam os dados a serem plotados: Distância zenital (°) | $m_0$ | $F$ | $\\sec z$ | $m_0 + 2,5 \\log F$ 45,75 | 0,03 | 5373 | 1,433 | 9,36 23,86 | 1,25 | 1777 | 1,093 | 9,37 55,94 | 0,08 | 4885 | 1,786 | 9,30 49,89 | 0,03 | 4892 | 1,552 | 9,25 28,04 | 1,25 | 1900 | 1,133 | 9,45 52,33 | 0,08 | 4653 | 1,636 | 9,25 68,98 | 0,85 | 1802 | 2,788 | 8,99 36,43 | 1,25 | 1601 | 1,243 | 9,26 44,67 | 0,08 | 5598 | 1,406 | 9,45 60,65 | 0,85 | 2032 | 2,040 | 9,12 44,57 | 1,25 | 1482 | 1,404 | 9,18 36,60 | 0,08 | 5369 | 1,246 | 9,40 52,82 | 0,85 | 2044 | 1,655 | 9,13\n\n**(c)** Para o coeficiente angular $a$, teremos: $a = \\frac{N P_{xy} - P_x P_y}{N P_x^2 - (P_x)^2}$. Sabendo que $N = 13$ (número de medições), realizamos os cálculos e chegamos em $a = -0,2482$. Agora, para o coeficiente linear $b$: $b = \\frac{P_x^2 P_y - P_x P_{xy}}{N P_x^2 - (P_x)^2}$. Realizando os cálculos novamente, chega-se em $b = 9,660$. Agora, calcularemos as incertezas desses coeficientes. Para isso, primeiramente precisamos calcular a incerteza relacionada às medições de $y$, que pode ser estimada pela seguinte equação: $\\sigma_y = \\sqrt{\\frac{1}{N-2} \\sum_{i=1}^{N} (y_i - \\bar{y})^2}$.",
+      "dicas": [
+        "A equação de Pogson relaciona magnitude e fluxo, essencial para estrelas em extinção.",
+        "O gráfico deve ser construído com a distância zenital vs. $m_0 + 2,5 \\log F$ para analisar a relação linear."
+      ],
+      "resolucao": "Para resolver esta questão, seguimos os passos abaixo:\n\n1. **Identificação da equação de Pogson**: A equação de Pogson é $m - m_0 = -2,5 \\log (F/F_0)$, onde $m$ é a magnitude aparente, $m_0$ é a magnitude intrínseca, $F$ é o fluxo e $F_0$ é o fluxo padrão.\n\n2. **Relação com extinção**: A equação da extinção em termos de magnitude é $m = m_0 + k \\sec z$, onde $k$ é uma constante e $z$ é a distância zenital (ângulo entre o observador e a estrela).\n\n3. **Construção do gráfico**: Utilizamos os valores da tabela para plotar $\\sec z$ vs. $m_0 + 2,5 \\log F$. Os dados fornecidos permitem calcular o coeficiente angular ($a$) e linear ($b$) da reta de tendência.\n\n4. **Cálculo dos parâmetros**: Com $N = 13$, calculamos:\n\n   - Coeficiente angular: $a = \\frac{N P_{xy} - P_x P_y}{N P_x^2 - (P_x)^2} = -0,2482$\n\n   - Coeficiente linear: $b = \\frac{P_x^2 P_y - P_x P_{xy}}{N P_x^2 - (P_x)^2} = 9,660$.\n\n5. **Incerteza**: A incerteza na variável dependente ($y$) é calculada usando a fórmula $\\sigma_y = \\sqrt{\\frac{1}{N-2} \\sum_{i=1}^{N} (y_i - \\bar{y})^2}$.\n\nPortanto, o gabarito correto é **C**.",
+      "ferramentas": [
+        "Equação de Pogson para estrelas em extinção",
+        "Análise linear com mínimos quadrados"
+      ],
+      "capituloRelacionado": "M3 · Cap. 02 — Extinção e Módulo de Distância",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2020-2020L3GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "A equação da reta de regressão linear é dada por $\\sigma_y = \\sqrt{\\frac{1}{N-2} \\sum_{i=1}^{N} (y_i - b - a \\cdot x)^2}$, onde $a$ e $b$ são os coeficientes da reta. As incertezas para os coeficientes são calculadas como:\n\n$$\\sigma_a = \\frac{\\sigma_y}{\\sqrt{N}} \\approx 0,05$$\n\n$$\\sigma_b = \\frac{\\sigma_y}{\\sqrt{\\sum x_i^2}} \\approx 0,09$$\n\nPortanto, os coeficientes com incertezas são:\\na = -0,25 ± 0,05\\nb = 9,66 ± 0,09\n\nObs: as incertezas podem ser estimadas pelo método gráfico ou por outro método estatístico que seja condizente.\n\n(d) A partir do item a), obtemos $a = -k$, isto é, $k$ é o coeficiente angular:\\nk = (0,25 ± 0,05) magnitudes\n\n(e) Para calcularmos o valor da magnitude de Júpiter, basta que usemos a função encontrada no item c). Teremos então:\n\n$$2,5 \\cdot \\log F + m_0 = 2,5 \\cdot \\log F_0 - k \\sec z$$\n\n$$2,5 \\cdot \\log F + m_0 = 9,66 - 0,25 \\sec z$$\\nm_0 = 9,66 - 0,25 \\sec z - $2,5 \\cdot \\log F$\n\nDesse modo, podemos substituir os valores de $F$ e $\\sec z$ e encontrar a magnitude de Júpiter para cada observação. Esses resultados podem ser escritos na seguinte tabela:\n\nSérie | m_0\n\n1 | -2,44\n\n2 | -2,31\n\n3 | -2,24\n\n4 | -2,24\n\nPara encontrarmos um valor aproximado para a magnitude de Júpiter na ausência de atmosfera, basta que calculemos a média dos valores. Teremos então:\n\n$$m_0 = \\frac{1}{4} \\sum_{i=1}^{4} m_i$$\n\nRealizando o cálculo acima, encontramos:\\nm_0 ≈ -2,3",
+      "dicas": [
+        "Lembre-se que a regressão linear é usada para modelar relações entre variáveis em astronomia, especialmente para calcular magnitudes estelares.",
+        "A média dos valores observados fornece uma estimativa da magnitude de Júpiter na ausência de atmosfera."
+      ],
+      "resolucao": "A questão aborda a análise de incertezas em regressão linear e sua aplicação para calcular magnitudes estelares. O objetivo é determinar a magnitude aparente de Júpiter na ausência de atmosfera.\n\n**Passo 1: Entendimento do problema**\n\nA equação da reta de regressão linear é dada por $\\sigma_y = \\sqrt{\\frac{1}{N-2} \\sum_{i=1}^{N} (y_i - b - a \\cdot x)^2}$, onde $a$ e $b$ são os coeficientes da reta. As incertezas para os coeficientes são calculadas como:\n\n$$\\sigma_a = \\frac{\\sigma_y}{\\sqrt{N}} \\approx 0,05$$\n\n$$\\sigma_b = \\frac{\\sigma_y}{\\sqrt{\\sum x_i^2}} \\approx 0,09$$\n\n**Passo 2: Cálculo da magnitude de Júpiter**\n\nPara calcular a magnitude aparente $m_0$ de Júpiter na ausência de atmosfera, utilizamos a equação:\n\n$$m_0 = 9,66 - 0,25 \\sec z - 2,5 \\cdot \\log F$$\n\nSubstituindo os valores observados para $F$ e $\\sec z$, obtemos as magnitudes:\n\n- Série 1: $m_0 = -2,44$\n\n- Série 2: $m_0 = -2,31$\n\n- Série 3: $m_0 = -2,24$\n\n- Série 4: $m_0 = -2,24$\n\n**Passo 3: Cálculo da média das magnitudes**\n\nPara encontrar o valor aproximado de $m_0$ na ausência de atmosfera (sem variação devido a atmosfera), calculamos a média dos valores obtidos:\n\n$$m_0 = \\frac{1}{4} (-2,44 - 2,31 - 2,24 - 2,24) = \\frac{-9,23}{4} = -2,3$$\n\n**Conclusão**: A magnitude aparente de Júpiter na ausência de atmosfera é aproximadamente $-2,3$.",
+      "ferramentas": [
+        "Análise de incertezas em regressão linear",
+        "Cálculo da média para eliminar efeitos ambientais"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Etapa 1",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Etapa 2",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Etapa 3",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Etapa 4",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    }
+  ]
+}

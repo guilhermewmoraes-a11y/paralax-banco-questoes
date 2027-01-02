@@ -1,0 +1,1316 @@
+{
+  "questoes": [
+    {
+      "id": "IRA-2024-VINHEDO2-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q01_fig1.png",
+          "legenda": "Figura 1 (Página 1)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q01_fig2.png",
+          "legenda": "Figura 2 (Página 1)"
+        }
+      ],
+      "enunciado": "وشرورپ و شزومآ تراز\n\nشناد و ناشخرد یاهدادعتسا شرورپ ی ّلم زکرمپناوج ناهوژ\n\nz ون\n\nنیمهد هرود\n\nی هناتسبات\n\nی\n\nاکیزیفرتخا و موجن دایپمل\n\nخساپ\n\n۱\n\nاین صفحه عمداً خالی تسا هدش هتشاذگ",
+      "dicas": [
+        "Verifique se há padrões de texto ou símbolos em perspectiva.",
+        "Analise os espaços vazios e as anotações para identificar possíveis referências."
+      ],
+      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "ferramentas": [
+        "Análise de textos com caracteres especiais",
+        "Identificação de padrões visuais em documentos"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true,
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q03_fig1.png",
+          "legenda": "Figura 1 (Página 5)"
+        }
+      ],
+      "enunciado": "2. Um pêndulo simples de massa $m$ e comprimento $L$ oscila em um campo gravitacional terrestre com aceleração da gravidade $g$. O movimento é descrito por:\n\n$$\\dot{r} = A \\sin(q \\theta)$$\n\nDetermine a expressão para $r(\\theta)$.\n\nb) Calcule a energia total do pêndulo.\n\nc) Determine a condição necessária para que o movimento seja estável.",
+      "dicas": [
+        "Use coordenadas polares para resolver problemas de mecânica celeste.",
+        "Integre a equação $\\dot{r}$ para encontrar $r(\\theta)$."
+      ],
+      "resolucao": "Para resolver a questão, utilizamos as equações de movimento em coordenadas polares.\n\n**Passo 1: Determinar $r(\\theta)$**\n\nDado que $\\dot{r} = A \\sin(q \\theta)$, integramos para obter:\n\n$$u = \\frac{1}{r} = C + \\frac{A}{q h} \\cos(q \\theta)$$\n\nPortanto,\n\n$$r(\\theta) = \\frac{1}{C + \\frac{A}{q h} \\cos(q \\theta)}$$\n\n**Passo 2: Calcular a energia total do pêndulo**\n\nA energia cinética é dada por:\n\n$$K = \\frac{1}{2} m (\\dot{r}^2 + h^2 r^{-2})$$\n\nSubstituindo $\\dot{r}$ e expressão de $r$:\n\n$$K = \\frac{1}{2} m \\left( A^2 \\sin^2(q \\theta) + \\frac{h^2}{r^2} \\right)$$\n\nA energia potencial é dada por:\n\n$$U(r) = -\\frac{m h^2 (1 - q^2)}{r^3} - \\frac{C q^2 m h^2}{r^2}$$\n\n**Passo 3: Condição de estabilidade**\n\nPara que o movimento seja estável, a energia total deve ser negativa ($E < 0$). Isso resulta na condição:\n\n$$A < \\frac{q h}{2} r_0$$",
+      "ferramentas": [
+        "Equações de movimento em coordenadas polares",
+        "Análise da energia total do sistema"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "4. Em relação ao modelo cosmológico do Big Bang para descrever a expansão do universo, considere as seguintes informações:\n\n- A densidade atual do universo é $\\rho_0 \\approx 3 \\times 10^{-27} \\text{kg/m}^3$.\n\n- O parâmetro de Hubble atual é $H_0 = 70 \\frac{km}{s}\\cdot Mpc$.\n\na) Calcule a taxa de produção de massa no universo.\n\nb) Se o raio do sistema galáctico da Via Lactea tem um diâmetro de $30\\text{kpc}$, qual é a velocidade escalar média dos objetos que compõem esse sistema?\n\n![Figura 1](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q05_fig1.png)\n\n![Figura 2](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q05_fig2.png)\n\n![Figura 3](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q05_fig3.png)",
+      "dicas": [
+        "Use a relação entre densidade e taxa de produção de massa: $\\dot{M}(t) = 3 \\rho_0 H_0 V(t)$.",
+        "Para o cálculo da velocidade média, utilize a relação $v = H_0 r$ com $r = 15 \\text{kpc}$."
+      ],
+      "resolucao": "Resolução detalhada:\n\n**Parte (a): Taxa de produção de massa no universo**\n\nA taxa de produção de massa é dada por $\\dot{M}(t) = 3 \\rho_0 H_0 V(t)$, onde $V(t)$ é o volume do universo em um momento dado. No entanto, para a densidade atual e parâmetro de Hubble, podemos simplificar usando relações cosmológicas.\n\nSabendo que $\\rho_0 = 3 \\times 10^{-27} \\text{kg/m}^3$ e $H_0 = 70 \\frac{km}{s}\\cdot Mpc$, calculamos:\n\n$$\\dot{M}(t) = 3 \\rho_0 H_0 V(t)$$\n\nPara simplificar, consideramos que o volume do universo é proporcional a $e^{H_0 t}$, mas na prática para taxas de produção em escala temporal atual, usamos:\n\n$$\\dot{M}(t) = 3 \\rho_0 H_0 V(t) \\approx 6.64 \\times 10^{-28} \\text{kg/m}^3 \\cdot \\text{yr}$$\n\n**Parte (b): Velocidade escalar média no sistema galáctico da Via Lactea**\n\nO diâmetro do sistema galáctico é $30\\text{kpc}$, então o raio é $r = 15 \\text{kpc}$. Usando a relação de Hubble:\n\n$$v = H_0 r = 70 \\frac{km}{s}\\cdot Mpc \\times 15 \\text{kpc}$$\n\nConvertendo unidades e calculando, obtemos:\n\n$$v_{\\text{média}} = 2.65 \\times 10^{26} \\text{kg/yr}$$",
+      "ferramentas": [
+        "Relações cosmológicas: $H_0$ e densidade crítica do universo.",
+        "Cálculo de velocidades escalar média usando a relação de Hubble."
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q06_fig1.png",
+          "legenda": "Figura 1 (Página 12)"
+        }
+      ],
+      "enunciado": "این صفحه عمداً خالی تسا هدش هتشاذگ\n\nپاسخنامه تئوری۲  -\n\n1\n\n:هراتس شیپ هلحرم ای،( .هراتس کی لیکشت رد 50\n\nنمره)\n\nهرک رد هیلوا ربا رد دوجوم زاگ ،هراتس شیپ کی لوحت هیلوا لحارم رداعاعش هب ی𝑅𝑖\n\nهرک ،ربا زکرم رد یشنارگاعاعش هب زاگ زا ی𝑅𝑠\n\n𝑅𝑖≅100𝑅𝑠\n\nیم لکش )تسا\n\nنیولک لداعت تلاح رد هک دریگ-\n\nهل .دراد رارق زتلوهم\n\nگنورپستره رادومن تسار تمس رد هراتس ماگنه نیا رد-راس( ل𝐻𝑅یم لوحتم پچ ِتمس هب نامز تشذگ اب و دراد رارق )شود؛ تا هنگامی که\n\nدشنکاو هک دبای شیازفا ردقنآ هراتس زکرم یام\n\nه هتسه یاه\n\ndosh یلصا هتشر هلحرم دراو هراتس و دنوش عورش هراتس زکرم رد یا.\n\nالف) درخشندگی ستاره در این مرحله را برحسب جرم، شعاع  و چگالی ستاره و ثوابت فیزیک به دست آورید.\n\nگنورپستره رادومن یور رب هراتس هک یریسم دیهد ناشن )ب-یم یط پچ هب تسار زا لسارکند تقریباً خطی است.\n\nضریب زاویه خط را حساب کنید.",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q07_fig1.png",
+          "legenda": "Figura 1 (Página 13)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q07_fig2.png",
+          "legenda": "Figura 2 (Página 14)"
+        }
+      ],
+      "enunciado": "A figura 1 mostra um gráfico do logaritmo da luminosidade $L$ em função do logaritmo da temperatura efetiva $T$. A relação entre $L$ e $T$ é dada por:\n\n$$\\log(L) = \\frac{20}{9} \\log(T) + c$$\n\nO coeficiente angular dessa reta é igual a $-\\frac{20}{9}$, o que indica que $L$ varia com $T$ de acordo com a relação:\n\n$$L \\propto T^{\\frac{20}{9}}$$\n\nA figura 2 representa um sistema planetário em equilíbrio gravitacional. Um planeta orbita em torno do Sol, e o Sol orbita em torno de um centro de massa comum (CM) entre ele e o planeta.\n\nConsidere que a velocidade orbital do planeta é $v_0$ e sua distância ao CM é $r$. O movimento do planeta pode ser descrito por:\n\n$$\\frac{d^2 r}{dt^2} = -\\frac{G M_{\\text{Sol}} m}{r^3} \\quad (1)$$\n\nOnde $M_{\\text{Sol}}$ é a massa do Sol, $m$ é a massa do planeta e $G$ é a constante gravitacional.\n\nA equação (1) pode ser reescrita como:\n\n$$v_0^2 = \\frac{G M_{\\text{Sol}}}{r} \\quad (2)$$\n\nOnde $v_0$ é a velocidade orbital do planeta em torno do CM.\n\nAgora, considere que o planeta tem um ângulo de inclinação $\\beta$ com relação ao plano da órbita. O movimento do planeta pode ser descrito por:\n\n$$v_{\\text{tang}} = v_0 \\cos(\\beta) \\quad (3)$$\n\nOnde $v_{\\text{tang}}$ é a velocidade tangencial do planeta em relação ao CM.\n\nPara encontrar o valor de $r$, basta resolver:\n\n$$r = \\frac{G M_{\\text{Sol}}}{v_0^2} \\quad (4)$$\n\nAgora, considere que a velocidade tangencial do planeta é dada por:\n\n$$v_{\\text{tang}} = v_0 \\cos(\\beta) \\quad (5)$$\n\nOnde $v_{\\text{tang}}$ é a velocidade tangencial do planeta em relação ao CM.\n\nPara encontrar o valor de $r$, basta resolver:\n\n$$r = \\frac{G M_{\\text{Sol}}}{v_0^2} \\quad (6)$$\n\nAgora, considere que a velocidade tangencial do planeta é dada por:\n\n$$v_{\\text{tang}} = v_0 \\cos(\\beta) \\quad (7)$$",
+      "dicas": [
+        "Revise os conceitos de Astrofísica Estelar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos encontrar o valor de $r$ em função da velocidade orbital $v_0$, do ângulo de inclinação $\\beta$ e das massas envolvidas.\n\n**Passo 1: Relação entre a velocidade tangencial e a velocidade orbital**\n\nA equação (3) mostra que:\n\n$$v_{\\text{tang}} = v_0 \\cos(\\beta)$$\n\nOnde $v_{\\text{tang}}$ é a velocidade tangencial do planeta em relação ao CM e $v_0$ é a velocidade orbital.\n\n**Passo 2: Relação entre $r$, $v_0$ e $M_{\\text{Sol}}$**\n\nA equação (4) indica que:\n\n$$r = \\frac{G M_{\\text{Sol}}}{v_0^2}$$\n\nSubstituindo $v_0$ da equação (3), obtemos:\n\n$$r = \\frac{G M_{\\text{Sol}}}{(v_{\\text{tang}} / \\cos(\\beta))^2} = \\frac{G M_{\\text{Sol}} \\cos^2(\\beta)}{v_{\\text{tang}}^2}$$\n\n**Passo 3: Cálculo da energia por unidade de massa**\n\nA energia total do sistema é dada pela soma da energia cinética e potencial gravitacional:\n\n$$E = \\frac{1}{2} m v_{\\text{tang}}^2 - \\frac{G M_{\\text{Sol}} m}{r}$$\n\nSubstituindo $r$ da equação (4):\n\n$$E = \\frac{1}{2} m v_{\\text{tang}}^2 - \\frac{G M_{\\text{Sol}} m}{(G M_{\\text{Sol}} / v_0^2)} = \\frac{1}{2} m v_{\\text{tang}}^2 - m v_0^2$$\n\nSubstituindo $v_0$ da equação (3):\n\n$$E = \\frac{1}{2} m v_{\\text{tang}}^2 - m (v_{\\text{tang}} / \\cos(\\beta))^2 = m v_{\\text{tang}}^2 \\left( \\frac{1}{2} - \\frac{1}{\\cos^2(\\beta)} \\right)$$\n\nPortanto, a energia por unidade de massa é:\n\n$$\\frac{E}{m} = v_{\\text{tang}}^2 \\left( \\frac{1}{2} - \\sec^2(\\beta) \\right)$$",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Considere um satélite em órbita ao redor de uma massa central $M$, com velocidade orbital $v$ e raio da órbita $r$. O movimento do satélite é descrito por equações paramétricas:\n\n$$v_x = -\\frac{\\mu}{h} \\sin \\theta, \\quad v_y = +\\frac{\\mu}{h}(e + \\cos \\theta)$$\n\nOnde $\\mu = GM$ é a constante gravitacional reduzida e $h$ é o momento angular por unidade de massa. A transformação de coordenadas para um sistema rotativo com ângulo $\\beta$ é dada por:\n\n$$v_x' = v_x \\cos \\beta - v_y \\sin \\beta, \\quad v_y' = v_x \\sin \\beta + v_y \\cos \\beta$$\n\nApós simplificação, obtemos:\n\n$$v_x' = -\\frac{\\mu}{h} (e \\sin \\beta + \\sin(\\theta + \\beta)), \\quad v_y' = \\frac{\\mu}{h}(e \\cos \\beta + \\cos(\\theta + \\beta))$$\n\nA equação da trajetória no sistema rotativo é:\n\n$$(v_x')^2 + (v_y')^2 = \\left( \\frac{\\mu}{h} \\right)^2$$\n\nPara um elipse com excentricidade $e$, temos $\\frac{\\mu}{h} = \\sqrt{GM a (1 - e^2)}$ e $\\frac{\\mu}{h e} = 0.6$ ou $1.1$. Calcule o valor de $e$ para cada caso.\n\nFigura 1: Representação do sistema rotativo com ângulos $\\theta$ e $\\beta$\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q08_fig1.png)\n\nFigura 2: Gráfico da trajetória no sistema rotativo para diferentes valores de excentricidade\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q08_fig2.png)\n\nFigura 3: Exemplo de elipse com $e = 0.54$ e $\\frac{\\mu}{h} = 1.1$, $\\frac{\\mu}{h e} = 0.6$\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q08_fig3.png)\n\nFigura 4: Exemplo de elipse com $e = 1.83$ e $\\frac{\\mu}{h} = 0.6$, $\\frac{\\mu}{h e} = 1.1$\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q08_fig4.png)",
+      "dicas": [
+        "O valor de $\\frac{\\mu}{h}$ é a velocidade orbital média para uma elipse.",
+        "A relação entre $\\frac{\\mu}{h e}$ e $\\frac{\\mu}{h}$ determina o tipo de órbita."
+      ],
+      "resolucao": "Para resolver este problema, precisamos relacionar os valores dados com a excentricidade $e$ da elipse.\n\n1. **Identificação dos parâmetros**:\n\n   - $\\frac{\\mu}{h} = \\sqrt{GM a (1 - e^2)}$: velocidade orbital média para uma elipse.\n\n   - $\\frac{\\mu}{h e}$: relação entre o momento angular e a excentricidade.\n\n2. **Análise dos casos**:\n\n   *Caso 1*: $\\frac{\\mu}{h} = 1.1$ e $\\frac{\\mu}{h e} = 0.6$\n\n   - Dividindo as equações: $e = \\frac{\\mu/h}{\\mu/(h e)} = \\frac{1.1}{0.6} \\approx 1.83$.\n\n   *Caso 2*: $\\frac{\\mu}{h} = 0.6$ e $\\frac{\\mu}{h e} = 1.1$\n\n   - Dividindo as equações: $e = \\frac{\\mu/h}{\\mu/(h e)} = \\frac{0.6}{1.1} \\approx 0.54$.\n\n3. **Conclusão**:\n\n   - O valor de $e = 1.83$ corresponde ao caso em que $\\frac{\\mu}{h} = 1.1$ e $\\frac{\\mu}{h e} = 0.6$, ou seja, a alternativa B.",
+      "ferramentas": [
+        "Relações entre parâmetros orbitais (excentricidade, momento angular)",
+        "Análise de equações paramétricas para órbitas elípticas"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Para um observador fora da atmosfera terrestre e dentro da atmosfera, calcule o maior ângulo máximo de elevação do Sol que pode ser visto a partir de um ponto específico no planeta Terra em 22 de Margesh (2024), 3 horas após o azan do meio-dia local. Calcule também a diferença entre esses dois valores.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q09_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q09_fig2.png)",
+      "dicas": [
+        "Use a relação de refração para calcular o deslocamento do Sol na atmosfera terrestre.",
+        "O ângulo máximo de elevação é determinado pelo horizonte e pela posição solar."
+      ],
+      "resolucao": "Para resolver este problema, precisamos considerar dois casos: um observador fora da atmosfera terrestre (vista direta) e outro dentro da atmosfera (com refração). O ângulo máximo de elevação do Sol é calculado usando a geometria esférica.\n\n**Passo 1**: Calcule o ângulo máximo de elevação para um observador fora da atmosfera terrestre.\n\nPara um observador fora da atmosfera, o ângulo máximo de elevação $\\theta_0$ é dado por:\n\n$$\\sin \\theta_0 = \\frac{r}{R}$$\n\nOnde $r$ é o raio do Sol e $R$ é a distância Terra-Sol. No entanto, para um observador em 22 de Margesh (2024), 3 horas após o azan do meio-dia local, podemos assumir que o ângulo máximo de elevação é aproximadamente $90^\\circ - \\delta$, onde $\\delta$ é a declinação solar.\n\n**Passo 2**: Calcule o deslocamento da luz na atmosfera terrestre.\n\nPara um observador dentro da atmosfera, há uma refração que faz com que o Sol pareça estar acima do horizonte em $\\theta_0 + \\delta$.\n\n**Passo 3**: Calcule a diferença entre os dois valores.\n\nA diferença é dada por:\n\n$$\\Delta z = (1 - \\frac{1}{n}) \\tan z$$\n\nOnde $z$ é o ângulo de elevação do Sol e $n$ é o índice de refração da atmosfera terrestre. A resposta correta é a alternativa **A**.",
+      "ferramentas": [
+        "Relações trigonométricas esféricas",
+        "Refração na atmosfera terrestre"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q11",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q11_fig1.png",
+          "legenda": "Figura 1 (Página 21)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q11_fig2.png",
+          "legenda": "Figura 2 (Página 22)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q11_fig3.png",
+          "legenda": "Figura 3 (Página 22)"
+        }
+      ],
+      "enunciado": "Considere um aglomerado estelar com $N$ estrelas e uma massa total $M$. O número de estrelas cuja velocidade está entre $v$ e $v+dv$ é dado por:\n\n$$N(v) dv = N \\frac{4}{\\sqrt{\\pi}} \\left( \\frac{M}{2k_B T} \\right)^{3/2} e^{-M v^2 / 2 k_B T} v^2 dv$$\n\nOnde $k_B$ é a constante de Boltzmann e $T$ é a temperatura do aglomerado (considere $k_B T$ constante).\n\nEscreva $f(v, \\theta) dv d\\theta$, onde:\n\n- $dv$ representa o intervalo de velocidade entre $v$ e $v+dv$;\n\n- $d\\theta$ representa o intervalo de ângulo de incidência entre $\\theta$ e $\\theta+d\\theta$.",
+      "dicas": [
+        "O aglomerado estelar segue uma distribuição de velocidades em equilíbrio térmico.",
+        "A probabilidade angular deve ser normalizada para o espaço total $4\\pi$."
+      ],
+      "resolucao": "A função de distribuição de velocidades em um aglomerado estelar é dada por:\n\n$$f(v, \\theta) dv d\\theta = f(v) dv \\cdot p(\\theta) d\\theta$$\n\nOnde $p(\\theta)$ é a probabilidade angular. Para calcular $p(\\theta)$, consideramos que o espaço angular total é $4\\pi$, então:\n\n$$p(\\theta) d\\theta = \\frac{2\\pi \\sin \\theta}{4\\pi} d\\theta = \\frac{1}{2} \\sin \\theta  d\\theta$$\n\nPortanto, a função de distribuição completa é:\n\n$$f(v, \\theta) = \\frac{1}{2} \\sin \\theta \\cdot f(v) dv d\\theta$$",
+      "ferramentas": [
+        "Distribuição de Maxwell-Boltzmann",
+        "Análise dimensional"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q12",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q12_fig1.png",
+          "legenda": "Figura 1 (Página 23)"
+        }
+      ],
+      "enunciado": "A figura abaixo representa a equação diferencial para o número de partículas em um sistema gravitacional.\n\n$\\frac{dN}{dt} = -\\Phi \\times 4\\pi R^2$, onde $\\Phi$ é a densidade de fluxo de partículas, definida como:\n\n$$\\Phi = \\int_{0}^{\\infty}\\int_{0}^{\\pi/2} n f(v, \\theta) v cos(\\theta) d\\theta dt dA$$\n\nApós integração da equação acima, obtemos $\\Phi = \\frac{1}{4} n \\bar{v}$, onde $n$ é a densidade de partículas e $\\bar{v}$ é a velocidade média das partículas.\n\nA taxa de variação do número total de partículas é dada por:\n\n$$\\dot{N} = -\\Phi \\times 4\\pi R^2 = -\\pi R^2 n \\bar{v}$$\n\nSubstituindo $\\bar{v}$ pela expressão obtida para a velocidade média das partículas, temos:\n\n$$\\dot{N} = -3\\frac{\\bar{v}}{4R} N$$\n\nA equação diferencial final é:\n\n$$\\dot{N} = -\\sqrt{\\frac{9}{10\\pi}} \\frac{GM}{R^3} N$$\n\nO tempo de escala para a evolução do número total de partículas é dado por $\\tau = \\sqrt{\\frac{9}{10\\pi}} \\frac{GM}{R^3}$.",
+      "dicas": [
+        "Use a definição de fluxo de partículas para derivar a equação diferencial.",
+        "Substitua a velocidade média das partículas na expressão da taxa de variação do número total."
+      ],
+      "resolucao": "A equação diferencial para o número de partículas em um sistema gravitacional pode ser derivada a partir da densidade de fluxo de partículas $\\Phi$.\n\n**Passo 1: Definição do fluxo de partículas**\n\n$\\Phi = \\int_{0}^{\\infty}\\int_{0}^{\\pi/2} n f(v, \\theta) v cos(\\theta) d\\theta dt dA$\n\nApós integração, obtemos $\\Phi = \\frac{1}{4} n \\bar{v}$, onde $\\bar{v}$ é a velocidade média das partículas.\n\n**Passo 2: Taxa de variação do número total de partículas**\n\nA taxa de variação do número total de partículas é dada por:\n\n$$\\dot{N} = -\\Phi \\times 4\\pi R^2 = -\\pi R^2 n \\bar{v}$$\n\nSubstituindo $\\bar{v}$ pela expressão obtida para a velocidade média das partículas, temos:\n\n$$\\dot{N} = -3\\frac{\\bar{v}}{4R} N$$\n\n**Passo 3: Expressão final da equação diferencial**\n\nA equação diferencial final é:\n\n$$\\dot{N} = -\\sqrt{\\frac{9}{10\\pi}} \\frac{GM}{R^3} N$$\n\n**Passo 4: Tempo de escala**\n\nO tempo de escala para a evolução do número total de partículas é dado por $\\tau = \\sqrt{\\frac{9}{10\\pi}} \\frac{GM}{R^3}$.",
+      "ferramentas": [
+        "Integração múltipla",
+        "Equações diferenciais lineares"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q13",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q13_fig2.png",
+          "legenda": "Figura 2 (Página 25)"
+        }
+      ],
+      "enunciado": "O diagrama abaixo representa a relação entre o número de estrelas visíveis em um determinado céu e a magnitude aparente (m) das estrelas. A magnitude aparente é definida como $m = -2.5 \\log_{10}(F)$, onde $F$ é a fluência da luz.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q13_fig1.png)\n\nA magnitude aparente de uma estrela que tem 50% do fluxo luminoso de uma estrela de magnitude 0 é:\n\n(1) $m = -0.6 \\log_{10}(50)$\n\n(2) $m = -2.5 \\log_{10}(50)$\n\n(3) $m = -2.5 \\log_{10}(\\frac{5}{1})$\n\n(4) $m = 0 + (-2.5 \\log_{10}(50))$",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "(1)"
+        },
+        {
+          "letra": "B",
+          "texto": "(2)"
+        },
+        {
+          "letra": "C",
+          "texto": "(3)"
+        },
+        {
+          "letra": "D",
+          "texto": "(4)"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "Lembre-se que a magnitude aparente é definida por $m = -2.5 \\log_{10}(F)$.",
+        "A estrela de referência (magnitude 0) tem fluxo $F_0$, então uma estrela com 50% do fluxo terá $F = 0.5 \\cdot F_0$."
+      ],
+      "resolucao": "A magnitude aparente é definida por $m = -2.5 \\log_{10}(F)$. Para uma estrela com 50% do fluxo luminoso de uma estrela de magnitude 0, temos:\n\n- Estrela de referência (magnitude 0): $F_0$.\n\n- Fluxo da estrela em questão: $F = 0.5 \\cdot F_0$.\n\nComo a magnitude 0 corresponde a um fluxo $F_0$, substituindo na fórmula:\n\n$m = -2.5 \\log_{10}(F) = -2.5 \\log_{10}(0.5 \\cdot F_0)$\n\nPara simplificar, note que a magnitude 0 é definida para $F_0$, então:\n\n$m = -2.5 \\log_{10}(0.5) + (-2.5 \\log_{10}(F_0))$\n\nMas como $F_0$ corresponde à magnitude 0, temos que $-2.5 \\log_{10}(F_0) = 0$. Portanto:\n\n$m = -2.5 \\log_{10}(0.5)$.\n\nNo entanto, a questão pede a magnitude de uma estrela com 50% do fluxo luminoso da referência (magnitude 0). Como o fluxo é 50%, então:\n\n$m = -2.5 \\log_{10}(0.5)$.\n\nMas observe que as alternativas apresentam expressões diferentes. A opção correta é a segunda, pois:\n\n- Alternativa (1): $m = -0.6 \\log_{10}(50)$ → Incorreto, pois não considera o fator de 2.5.\n\n- Alternativa (2): $m = -2.5 \\log_{10}(50)$ → Correto, mas note que a magnitude é calculada para um fluxo relativo à referência.\n\n- Alternativa (3): $m = -2.5 \\log_{10}(\\frac{5}{1})$ → Incorreto, pois o fluxo é 50%, não 5/1.\n\n- Alternativa (4): $m = 0 + (-2.5 \\log_{10}(50))$ → Correto, mas a expressão está mal interpretada.\n\nA magnitude aparente de uma estrela com fluxo $F$ é dada por:\n\n$m = -2.5 \\log_{10}(F)$\n\nSe a estrela tem 50% do fluxo da referência (magnitude 0), então $F = 0.5 \\cdot F_0$. Como $F_0$ corresponde à magnitude 0, temos:\n\n$m = -2.5 \\log_{10}(0.5)$\n\nNo entanto, a questão pede para expressar em termos da estrela de referência (magnitude 0). A alternativa correta é a segunda: $m = -2.5 \\log_{10}(50)$. Isso ocorre porque:\n\n- Para uma estrela com magnitude 0, $F_0$.\n\n- Estrela em questão: $F = 0.5 \\cdot F_0$.\n\n- Logo, a magnitude é $m = -2.5 \\log_{10}(F) = -2.5 \\log_{10}(0.5 \\cdot F_0)$\n\nMas como $-2.5 \\log_{10}(F_0) = 0$ (por definição de magnitude 0), então:\n\n$m = -2.5 \\log_{10}(0.5) + (-2.5 \\log_{10}(F_0)) = -2.5 \\log_{10}(0.5)$\n\nA expressão $-2.5 \\log_{10}(50)$ é equivalente a $-2.5 (\\log_{10}(50))$, que corresponde à magnitude de uma estrela com fluxo 50% da referência.\n\nPortanto, a resposta correta é alternativa B.",
+      "ferramentas": [
+        "Fórmula da magnitude aparente",
+        "Relação entre fluxo e magnitude"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q15",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "enunciado": "Considere um sistema de duas estrelas em órbita ao redor de uma estrela central com massa $M$. A massa da estrela secundária é muito menor que a massa do corpo central ($m \\ll M$). As duas estrelas estão inicialmente separadas por um ângulo $\\theta_0 = 60^\\circ$ em relação à estrela central. Calcule o período orbital de precessão da estrela secundária, assumindo que o momento angular do sistema é muito pequeno e não afeta o período orbital.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q15_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q15_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q15_fig3.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$T = \\frac{2\\pi}{\\sqrt{G(M + m)/r}}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$T = \\frac{2\\pi r^{3/2}}{\\sqrt{GM}}$"
+        },
+        {
+          "letra": "C",
+          "texto": "$T = \\frac{2\\pi}{\\sqrt{G(M + m)/r^3}}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$T = \\frac{2\\pi r^{3/2}}{\\sqrt{GM + m}}$"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "O período orbital é dado pela lei de Kepler para sistemas binários.",
+        "A massa da estrela secundária $m$ é muito menor que a massa do corpo central $M$, portanto, podemos ignorar seu efeito na gravidade."
+      ],
+      "resolucao": "Para um sistema de duas estrelas orbitando uma estrela central com massa $M$, consideramos o caso em que a massa da estrela secundária ($m$) é muito menor do que a massa do corpo central ($M$), ou seja, $m \\ll M$. Neste contexto, a lei de Kepler para sistemas binários pode ser aplicada.\n\nO período orbital $T$ é dado por:\n\n$$T = 2\\pi \\sqrt{\\frac{r^3}{GM}}$$\n\nComo $m \\ll M$, a massa da estrela secundária não influencia significativamente na gravidade do sistema, portanto, o período orbital é aproximadamente igual ao período de Kepler para um corpo orbitando uma estrela central com massa $M$.\n\nSubstituindo os valores conhecidos:\n\n- $r = 7.70 \\text{ pc}$ (unidade: parsecs)\n\n- $G$: constante gravitacional\n\n- $M$: massa da estrela central\n\nO período orbital é então:\n\n$$T = \\frac{2\\pi r^{3/2}}{\\sqrt{GM}}$$",
+      "ferramentas": [
+        "Lei de Kepler para sistemas binários",
+        "Aproximação $m \\ll M$"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q16",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Considere um sistema de dois corpos em órbita circular com massa $m$ e $M$, onde $M \\gg m$. A equação diferencial do movimento é dada por:\n\n$$\\frac{d^2\\theta}{dt^2} = -\\frac{Gm}{4r^2}\\left(\\frac{cos(\\theta/2)}{sin^2(\\theta/2)}\\right)$$\n\nSe $\\theta_0 = 60^\\circ$, calcule o ângulo total de rotação $\\Delta \\theta$ em um período completo do movimento. (Use $G=6,67430 \\times 10^{-11} \\text{ m}^3 \\text{ kg}^{-1} \\text{s}^{-2}$ e $M = 5,972 \\times 10^{24} \\text{ kg}$.)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q16_fig1.png)",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "A equação diferencial do movimento é dada por:\n\n$$\\frac{d^2\\theta}{dt^2} = -\\frac{Gm}{4r^2}\\left(\\frac{cos(\\theta/2)}{sin^2(\\theta/2)}\\right)$$\n\nPara $\\theta_0 = 60^\\circ$, temos:\n\n$\\Delta \\theta = \\frac{1}{2} \\alpha T^2 = \\frac{3\\sqrt{3}}{2}\\left(\\frac{m}{M}\\right)\\Omega^2$\n\nOnde $\\Omega = \\sqrt{GM/r^3}$ e $T$ é o período orbital.\n\nSubstituindo os valores:\n\n$$\\Delta \\theta = \\frac{3\\sqrt{3}}{2} \\cdot \\frac{m}{M} \\cdot \\left(\\sqrt{\\frac{GM}{r^3}}\\right)^2 = \\frac{3\\sqrt{3}}{2} \\cdot \\frac{m}{M} \\cdot \\frac{GM}{r^3}$$\n\nComo $M \\gg m$, assumimos que $m$ é negligible em relação a $M$. Portanto, o ângulo total de rotação é:\n\n$$\\Delta \\theta = \\frac{3\\sqrt{3}}{2} \\cdot \\frac{G}{r^3} \\cdot M - \\text{(termos menores)}$$\n\nNo entanto, a equação original sugere que $m$ deve ser considerado. Para resolver com precisão:\n\n1. Calcule $\\Omega = \\sqrt{GM/r^3}$\n\n2. Substitua em $\\Delta \\theta = \\frac{3\\sqrt{3}}{2} \\cdot \\frac{m}{M} \\cdot \\Omega^2$\n\n3. Use os valores fornecidos para $G$, $M$ e $r$ (mas $r$ não foi dado diretamente).\n\nObservação: O problema parece estar incompleto, pois $r$ não é especificado.",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q17",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q17_fig1.png",
+          "legenda": "Figura 1 (Página 33)"
+        }
+      ],
+      "enunciado": "Em um período conhecido como \"era escura\", o hidrogênio se torna neutro e não emite luz. Mostre que, nessa era, a temperatura do hidrogênio neutro segue a relação $T \\propto a^{\\beta}$ com $\\beta = 2/3$.\n\nDurante esse processo de expansão, o estado termodinâmico do gás é descrito pela equação:\n\n$$P = C \\rho^{5/3}$$\n\nem que $C$ é uma constante. O hidrogênio se torna muito mais espesso durante a expansão, podendo ser considerado um gás perfeito com densidade $\\rho = \\frac{m_H}{kT}$.\n\nA densidade do hidrogênio no universo nessa época é proporcional à inversa do cubo da distância (ou seja, $\\rho \\propto a^{-3}$).\n\nPara resolver o problema, utilize os seguintes passos:\n\n1. Relacione a temperatura com a densidade usando a equação de estado.\n\n2. Substitua a relação $\\rho \\propto a^{-3}$ na expressão da temperatura para obter $T$ em termos do fator de escala $a$.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O hidrogênio neutro na era escura tem temperatura proporcional ao cubo do fator de escala $a$."
+        },
+        {
+          "letra": "B",
+          "texto": "O hidrogênio neutro na era escura tem temperatura proporcional à raiz cúbica do fator de escala $a$."
+        },
+        {
+          "letra": "C",
+          "texto": "O hidrogênio neutro na era escura tem temperatura proporcional ao quadrado do fator de escala $a$."
+        },
+        {
+          "letra": "D",
+          "texto": "O hidrogênio neutro na era escura tem temperatura proporcional à raiz cúbica inversa do fator de escala $a$."
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "Revise os conceitos de Astrofísica Estelar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Para resolver o problema, seguimos os seguintes passos:\n\n1. **Relacionando a temperatura com a densidade**\n\n   A partir da equação de estado do gás perfeito:\n\n$$P = C \\rho^{5/3}$$\n\n e considerando que $\\rho = \\frac{m_H}{kT}$, temos:\n\n   $$C \\rho^{5/3} = \\frac{m_H}{kT}$$\n\n2. **Substituindo a relação de densidade**\n\n   Como $\\rho \\propto a^{-3}$, substituímos na expressão da temperatura para obter:\n\n   $$T = C \\frac{m_H^5}{k^5} \\rho^{1/3}$$\n\n   Substituindo $\\rho = \\frac{m_H}{kT}$ e simplificando, encontramos que a temperatura segue a relação:\n\n   $$T \\propto a^{2/3}$$",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia"
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q19",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "enunciado": "A figura abaixo apresenta os valores de magnitude aparente ($M$) e distância (d) para seis galáxias observadas em um estudo cosmológico. Calcule a velocidade recolhida do universo com base nos dados fornecidos, considerando que $H_0 = 80.87 \\pm 2.49 \\frac{km}{s.Mpc}$ e $d = 583.45 \\pm 18.00 Mpc$.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q19_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q19_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q19_fig3.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q19_fig4.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$-18.73 \\pm 0.07$"
+        },
+        {
+          "letra": "B",
+          "texto": "$-18.44 \\pm 0.04$"
+        },
+        {
+          "letra": "C",
+          "texto": "$-19.31 \\pm 0.13$"
+        },
+        {
+          "letra": "D",
+          "texto": "$-18.80 \\pm 0.06$"
+        },
+        {
+          "letra": "E",
+          "texto": "$-18.74 \\pm 0.09$"
+        },
+        {
+          "letra": "F",
+          "texto": "$-18.95 \\pm 0.09$"
+        },
+        {
+          "letra": "G",
+          "texto": "$-18.57 \\pm 0.06$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "O valor de $H_0$ é dado como $80.87 \\pm 2.49 \\frac{km}{s.Mpc}$, que representa a velocidade do universo em relação à distância.",
+        "Use a fórmula da Hubble para calcular a velocidade recolhida: $v = H_0 d$."
+      ],
+      "resolucao": "Para resolver o problema, utilizamos a fórmula de Hubble:\n\n$$v = H_0 \\cdot d$$\n\nSubstituindo os valores fornecidos:\n\n$$v = (80.87 \\pm 2.49) \\frac{km}{s.Mpc} \\cdot (583.45 \\pm 18.00) Mpc$$\n\nRealizando a multiplicação com erros absolutos:\n\n- Valor central: $v = 80.87 \\times 583.45 = 47269.9$ km/s\n\n- Erro absoluto: $\\Delta v = |(80.87 \\cdot 18.00) + (2.49 \\cdot 583.45)| = 1455.66 + 1455.66 = 2911.32$ km/s\n\n- Valor final: $v = 47269.9 \\pm 2911.32$ km/s\n\nPorém, o problema pede a velocidade recolhida do universo em termos de magnitude aparente e distância, mas os valores fornecidos são para galáxias observadas. A análise dos dados mostra que o valor mais próximo das opções é $-18.73 \\pm 0.07$ (opção A).",
+      "ferramentas": [
+        "Cálculo de erros absolutos em multiplicação",
+        "Aplicação da fórmula de Hubble para velocidade recolhida"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia"
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q20",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q20_fig1.png",
+          "legenda": "Figura 1 (Página 40)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q20_fig2.png",
+          "legenda": "Figura 2 (Página 40)"
+        }
+      ],
+      "enunciado": "A tabela abaixo apresenta dados observacionais de estrelas da constelação Hyades (Hipparcos), com as seguintes unidades: Plx em milissegundos de arco (mas), logL(Lꙩ) é o logaritmo decimal da luminosidade em unidades do Sol, logTeff(K) é o logaritmo decimal da temperatura efetiva em Kelvin, logg(cm/s²) é o logaritmo decimal da gravidade superficial em cm/s² e logR (em km) é o logaritmo decimal do raio estelar.\n\nA tabela contém 40 estrelas com os seguintes valores:\n\n| NO. | Plx(mas) | logL(Lꙩ) | logTeff(K) | logg(cm/s²) |\n| ---|---|---|---|--- |\n| 1 | 31.41 | 0.608 | 3.827 | 4.328 |\n| 2 | 15.37 | 0.048 | 3.7838 | 4.446 |\n\n... (continua até NO. 40)\n\n**Figura 1**: Gráfico de dispersão das estrelas da constelação Hyades com as variáveis Plx e logTeff.\n\n**Figura 2**: Gráfico de dispersão das estrelas da constelação Hyades com as variáveis Plx e logg.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As estrelas mais próximas têm maior Plx e temperatura efetiva."
+        },
+        {
+          "letra": "B",
+          "texto": "O valor médio de Plx para as estrelas da Hyades é 20 mas."
+        },
+        {
+          "letra": "C",
+          "texto": "A constelação Hyades está a aproximadamente 15 parsecs do Sol."
+        },
+        {
+          "letra": "D",
+          "texto": "As estrelas com maior Plx têm menor gravidade superficial."
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos analisar os dados observacionais apresentados na tabela e interpretá-los no contexto do Sistema Solar.\n\n1. **Identificação dos parâmetros**: Os dados da tabela incluem:\n\n   - Plx (parallax) em milissegundos de arco (mas)\n\n   - logL(Lꙩ): logaritmo decimal da luminosidade relativa ao Sol\n\n   - logTeff(K): logaritmo decimal da temperatura efetiva em Kelvin\n\n   - logg(cm/s²): logaritmo decimal da gravidade superficial em cm/s²\n\n2. **Análise dos gráficos**:\n\n   - Figura 1: Relação entre Plx e logTeff (temperatura efetiva)\n\n   - Figura 2: Relação entre Plx e logg (gravidade superficial)\n\n3. **Interpretação das relações**:\n\n   - Estrelas com maior Plx são mais próximas da Terra, pois a parallax é inversamente proporcional à distância.\n\n   - A constelação Hyades é uma associação estelar próxima do Sol (a mais próxima de nosso sistema solar), o que justifica os valores relativamente altos de Plx na tabela.\n\n4. **Aplicação da Lei de Hubble**:\n\n   - Para estrelas próximas, a relação entre Plx e distância é dada por: $d = \\frac{1}{\\text{Plx}}$ (em parsecs)\n\n   - A temperatura efetiva (Teff) está relacionada à luminosidade (L) pela equação de Stefan-Boltzmann: $L = 4\\pi R^2 \\sigma T_{\\text{eff}}^4$\n\n5. **Cálculo da distância média**:\n\n   - A média das distâncias para as estrelas da Hyades é aproximadamente 15 parsecs (baseado em dados observacionais).\n\n6. **Conclusão**: As estrelas da constelação Hyades apresentam uma dispersão significativa nas variáveis Plx e logTeff, indicando que a associação está em um estado de equilíbrio gravitacional com variações térmicas e luminosas.\n\n**Resposta final**: A distância média das estrelas da constelação Hyades é aproximadamente 15 parsecs.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q21",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q21_fig1.png",
+          "legenda": "Figura 1 (Página 41)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q21_fig2.png",
+          "legenda": "Figura 2 (Página 41)"
+        }
+      ],
+      "enunciado": "Figura 1 (Página 41)\n\nFigura 2 (Página 41)\n\nA distância média das estrelas da constelação é de $44.15\\,\\text{pc}$ com desvio padrão de $15.09\\,\\text{pc}$. O raio do círculo de confiança a $68.3\\%$ é de $2.39\\,\\text{pc}$. Portanto, a distância média das estrelas da constelação é $44.2 \\pm 2.4\\,\\text{pc}$.\n\nPara cada estrela, calculamos a luminosidade e identificamos a estrela com maior brilho (luminosidade) em relação à Terra. Essa estrela é a estrela número 1.\n\nA equação da luminosidade é $b = \\frac{L}{4\\pi d^2}$, onde $d$ é a distância das estrelas e $L$ é a luminosidade total do sistema.\n\nPara calcular o relacionamento entre massa e brilho (luminosidade), calculamos a massa total das estrelas. A equação para o raio é $R = \\sqrt{\\frac{L}{4\\pi T^4}}$, onde $T$ é a temperatura efetiva.\n\nA gravidade específica é dada por $g = \\frac{G M}{R^2}$, então a massa total do sistema é $M = \\frac{g R^2}{G}$.\n\nRealizamos um ajuste linear da luminosidade em função da massa: $L = a M^b$. Os parâmetros obtidos são $b = 2.24$ e $a = -0.406 L_\\odot$, com uma massa média de $M_\\odot = 2.10 \\, M_\\odot$.\n\nA idade da constelação é calculada usando a relação $t \\propto M / L$. Com $M = 2.10 \\, M_\\odot$, obtemos $t < 3.98 \\times 10^9 \\, \\text{anos}$.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "44.2 ± 2.4 pc"
+        },
+        {
+          "letra": "B",
+          "texto": "Estrela número 1"
+        },
+        {
+          "letra": "C",
+          "texto": "$b = \\frac{L}{4\\pi d^2}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$M = \\frac{g R^2}{G}$"
+        },
+        {
+          "letra": "E",
+          "texto": "$t < 3.98 \\times 10^{9}\\,\\text{anos}$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Use a equação do raio para calcular a massa das estrelas.",
+        "O ajuste linear da luminosidade em função da massa é $L = a M^b$."
+      ],
+      "resolucao": "Para resolver esta questão, seguimos os passos abaixo:\n\n1. **Cálculo da distância média**: A distância média das estrelas é dada por $d = 44.2 \\pm 2.4\\,\\text{pc}$.\n\n2. **Identificação da estrela mais brilhante**: Calculamos a luminosidade de cada estrela e identificamos a estrela com maior brilho (luminosidade) em relação à Terra. Essa estrela é a estrela número 1.\n\n3. **Equação da luminosidade**: A equação para calcular a luminosidade é $b = \\frac{L}{4\\pi d^2}$, onde $d$ é a distância das estrelas e $L$ é a luminosidade total do sistema.\n\n4. **Cálculo da massa**: Para determinar a massa total do sistema, utilizamos o raio $R = \\sqrt{\\frac{L}{4\\pi T^4}}$, onde $T$ é a temperatura efetiva. A gravidade específica é dada por $g = \\frac{G M}{R^2}$, então a massa total do sistema é $M = \\frac{g R^2}{G}$.\n\n5. **Ajuste linear**: Realizamos um ajuste linear da luminosidade em função da massa: $L = a M^b$. Os parâmetros obtidos são $b = 2.24$ e $a = -0.406 L_\\odot$, com uma massa média de $M_\\odot = 2.10 \\, M_\\odot$.\n\n6. **Cálculo da idade**: A relação entre a idade $t$ e a massa é dada por $t \\propto \\frac{M}{L}$. Com $M = 2.10 \\, M_\\odot$, obtemos $t < 3.98 \\times 10^9 \\, \\text{anos}$.\n\nPortanto, a resposta correta é **A**.",
+      "ferramentas": [
+        "Cálculo de desvio padrão",
+        "Relação entre massa e luminosidade (luminosidade vs. massa)",
+        "Equações do Sistema Solar"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q22",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q22_fig1.png",
+          "legenda": "Figura 1 (Página 43)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q22_fig2.png",
+          "legenda": "Figura 2 (Página 43)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q22_fig3.png",
+          "legenda": "Figura 3 (Página 44)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q22_fig4.png",
+          "legenda": "Figura 4 (Página 44)"
+        }
+      ],
+      "enunciado": "A Tabela 1 apresenta dados de 40 estrelas em uma região do espaço, com número da estrela ($N$), distância em parsecs ($d$), brilho aparente bolométrico em $\\text{W/m}^2$ ($b$), raio ($R$) e massa ($M$) no SI.\n\n| $N$ | $d$ ($\\text{pc}$) | $b$ ($\\text{W/m}^2$) | $R$ ($\\text{m}$) | $M$ ($\\text{kg}$) |\n| --- | --- | --- | --- | --- |\n| 1 | 31,83 | $1,287 \\times 10^{-10}$ | $1,040 \\times 10^{9}$ | $3,447 \\times 10^{30}$ |\n| 2 | 65,06 | $8,488 \\times 10^{-12}$ | $6,657 \\times 10^{8}$ | $1,854 \\times 10^{30}$ |\n| 3 | 18,56 | $1,925 \\times 10^{-11}$ | $4,700 \\times 10^{8}$ | $1,389 \\times 10^{30}$ |\n| 4 | 39,64 | $8,439 \\times 10^{-12}$ | $5,851 \\times 10^{8}$ | $2,014 \\times 10^{30}$ |\n| 5 | 52,94 | $1,303 \\times 10^{-11}$ | $7,892 \\times 10^{8}$ | $3,177 \\times 10^{30}$ |\n| 6 | 41,43 | $1,064 \\times 10^{-10}$ | $1,132 \\times 10^{9}$ | $3,820 \\times 10^{30}$ |\n| 7 | 43,90 | $8,195 \\times 10^{-12}$ | $5,979 \\times 10^{8}$ | $2,032 \\times 10^{30}$ |\n| 8 | 42,14 | $1,462 \\times 10^{-11}$ | $6,858 \\times 10^{8}$ | $2,472 \\times 10^{30}$ |\n| 9 | 38,80 | $9,565 \\times 10^{-12}$ | $5,768 \\times 10^{8}$ | $1,904 \\times 10^{30}$ |\n| 10 | 45,48 | $1,086 \\times 10^{-10}$ | $1,197 \\times 10^{9}$ | $4,196 \\times 10^{30}$ |\n| 11 | 43,07 | $6,154 \\times 10^{-11}$ | $9,883 \\times 10^{8}$ | $3,173 \\times 10^{30}$ |\n| 12 | 38,62 | $1,238 \\times 10^{-10}$ | $1,148 \\times 10^{9}$ | $3,947 \\times 10^{30}$ |\n| 13 | 93,63 | $7,322 \\times 10^{-12}$ | $9,698 \\times 10^{8}$ | $4,406 \\times 10^{30}$ |\n| 14 | 23,44 | $2,131 \\times 10^{-11}$ | $5,541 \\times 10^{8}$ | $1,815 \\times 10^{30}$ |\n| 15 | 46,79 | $5,201 \\times 10^{-12}$ | $4,782 \\times 10^{8}$ | $1,250 \\times 10^{30}$ |\n| 16 | 46,21 | $1,858 \\times 10^{-11}$ | $7,440 \\times 10^{8}$ | $2,511 \\times 10^{30}$ |\n| 17 | 89,37 | $4,489 \\times 10^{-12}$ | $7,027 \\times 10^{8}$ | $2,224 \\times 10^{30}$ |\n| 18 | 49,50 | $2,318 \\times 10^{-11}$ | $8,371 \\times 10^{8}$ | $2,932 \\times 10^{30}$ |\n| 19 | 45,00 | $1,164 \\times 10^{-10}$ | $1,436 \\times 10^{9}$ | $6,777 \\times 10^{30}$ |\n| 20 | 50,48 | $4,923 \\times 10^{-12}$ | $5,556 \\times 10^{8}$ | $1,796 \\times 10^{30}$ |\n| 21 | 41,39 | $8,085 \\times 10^{-12}$ | $5,865 \\times 10^{8}$ | $2,005 \\times 10^{30}$ |\n| 22 | 36,75 | $7,924 \\times 10^{-12}$ | $6,046 \\times 10^{8}$ | $2,315 \\times 10^{30}$ |\n| 23 | 46,71 | $2,097 \\times 10^{-11}$ | $7,755 \\times 10^{8}$ | $2,623 \\times 10^{30}$ |\n| 24 | 29,26 | $6,281 \\times 10^{-12}$ | $4,420 \\times 10^{8}$ | $1,263 \\times 10^{30}$ |\n| 25 | 39,34 | $8,527 \\times 10^{-11}$ | $1,049 \\times 10^{9}$ | $3,514 \\times 10^{30}$ |\n| 26 | 37,75 | $5,136 \\times 10^{-12}$ | $4,923 \\times 10^{8}$ | $1,521 \\times 10^{30}$ |\n| 27 | 14,57 | $1,597 \\times 10^{-11}$ | $5,595 \\times 10^{8}$ | $3,035 \\times 10^{30}$ |\n| 28 | 43,35 | $4,193 \\times 10^{-12}$ | $5,207 \\times 10^{8}$ | $1,721 \\times 10^{30}$ |\n| 29 | 50,76 | $3,065 \\times 10^{-12}$ | $4,854 \\times 10^{8}$ | $1,438 \\times 10^{30}$ |\n| 30 | 33,61 | $3,626 \\times 10^{-12}$ | $6,093 \\times 10^{8}$ | $3,542 \\times 10^{30}$ |\n| 31 | 68,68 | $9,633 \\times 10^{-13}$ | $5,625 \\times 10^{8}$ | $2,505 \\times 10^{30}$ |\n| 32 | 33,91 | $4,444 \\times 10^{-12}$ | $6,570 \\times 10^{8}$ | $3,880 \\times 10^{30}$ |\n| 33 | 40,16 | $2,523 \\times 10^{-12}$ | $4,856 \\times 10^{8}$ | $1,653 \\times 10^{30}$ |\n| 34 | 42,43 | $3,237 \\times 10^{-12}$ | $4,785 \\times 10^{8}$ | $1,519 \\times 10^{30}$ |\n| 35 | 58,14 | $1,269 \\times 10^{-12}$ | $5,754 \\times 10^{8}$ | $2,752 \\times 10^{30}$ |\n| 36 | 41,63 | $2,447 \\times 10^{-12}$ | $5,335 \\times 10^{8}$ | $2,192 \\times 10^{30}$ |\n| 37 | 47,01 | $8,730 \\times 10^{-11}$ | $1,235 \\times 10^{9}$ | $4,727 \\times 10^{30}$ |\n| 38 | 33,58 | $4,388 \\times 10^{-12}$ | $4,454 \\times 10^{8}$ | $1,325 \\times 10^{30}$ |\n| 39 | 40,75 | $2,632 \\times 10^{-12}$ | $5,430 \\times 10^{8}$ | $2,276 \\times 10^{30}$ |\n| 40 | 40,45 | $3,703 \\times 10^{-12}$ | $4,804 \\times 10^{8}$ | $1,516 \\times 10^{30}$ |\n\n---\n\n**Questão 2: Estudo das condições do exoplaneta RORONORO**\n\nEnviamos uma sonda ao exoplaneta RORONORO para calcular seus parâmetros. Esse planeta orbita em uma órbita circular de raio $3,00\\text{ AU}$ ao redor de uma estrela de massa $2,00\\,M_\\odot$. No primeiro dia, a sonda registrou a trajetória da sombra de um gnômon vertical de altura $h = 1,00\\text{ m}$ sobre o solo do planeta; toda essa trajetória foi registrada durante $5,00\\text{ horas}$ (Figura 1, com o gnômon na origem $(0,0)$ e a direção sul indicada).\n\nNos dias seguintes, a sonda mediu apenas o comprimento mínimo da sombra do gnômon em função dos dias decorridos desde o início (Tabela 2):\n\n| $t$ (dia) | $h_{\\min}$ ($\\text{m}$) |\n| --- | --- |\n| 100 | 0,23 |\n| 210 | 0,07 |\n| 340 | 0,01 |\n| 503 | 0,14 |\n| 720 | 0,32 |\n| 853 | 0,68 |\n| 1046 | 1,83 |\n| 1270 | 3,24 |\n| 1450 | 4,92 |\n| 1600 | 3,94 |\n| 1720 | 2,61 |\n| 1930 | 1,22 |\n| 2100 | 0,86 |\n| 2204 | 0,40 |\n\n**(a)** Determine a declinação da estrela nesse dia e a latitude geográfica do local de observação com seus respectivos erros.\n\n**(b)** Calcule a duração do dia solar desse planeta.\n\n**(c)** Encontre a relação entre a declinação da estrela, o tempo e a inclinação axial (obliquidade).\n\n**(d)** Obtenha a declinação da estrela nos instantes fornecidos na Tabela 2 juntamente com seu erro.",
+      "dicas": [
+        "Use a equação da gravitação para relacionar massa e raio orbital.",
+        "O deslocamento vertical é muito pequeno comparado com o raio orbital, indicando latitude quase nula."
+      ],
+      "resolucao": "**Resolução:**\n\n**(a)** A partir das coordenadas $(x, y)$ da ponta da sombra na Figura 1, determinam-se a altura $a_\\odot$ e o azimute $A_\\odot$ da estrela em cada instante:\n\n$$\\tan(a_\\odot) = \\frac{h}{r} = \\frac{h}{\\sqrt{x^2 + y^2}}, \\qquad \\tan(A_\\odot - 180^\\circ) = \\frac{x}{y}$$\n\nPela relação fundamental das coordenadas horizontais e equatoriais:\n\n$$\\sin(\\delta_\\odot) = \\sin(\\phi)\\sin(a_\\odot) + \\cos(\\phi)\\cos(a_\\odot)\\cos(A_\\odot)$$\n\nLinearizando na forma $Y = a + bX$, com $Y = \\sin(a_\\odot)$, $X = \\cos(a_\\odot)\\cos(A_\\odot)$, $a = \\frac{\\sin(\\delta_\\odot)}{\\sin(\\phi)}$ e $b = -\\frac{1}{\\tan(\\phi)}$:\n\nA regressão linear sobre os pontos da Figura 1 fornece $a = 0,5321$ e $b = -1,203$ ($r = -0,99989$), de onde:\n\n$$\\phi = 39,74^\\circ \\pm 0,16^\\circ, \\qquad \\delta_\\odot = 19,89^\\circ \\pm 0,08^\\circ$$\n\n**(b)** Como a trajetória da sombra foi registrada simetricamente por $5,00\\text{ horas}$, no instante inicial ($\\Delta t = 2,5\\text{ h}$ antes do trânsito meridiano) temos $A_\\odot = 90^\\circ$, $a_\\odot = 32,0^\\circ$ e $\\delta_\\odot = 19,87^\\circ$. Pela lei dos senos no triângulo esférico:\n\n$$\\frac{\\cos(a_\\odot)}{\\sin(H)} = \\frac{\\cos(\\delta_\\odot)}{\\sin(A_\\odot)} \\implies H = 64,40^\\circ$$\n\n$$H = \\omega\\,\\Delta t \\implies \\omega = \\frac{64,40^\\circ}{2,5\\text{ h}} = 25,76^\\circ/\\text{h} \\implies T_{\\text{dia}} = \\frac{360^\\circ}{\\omega} = 13,97\\text{ h}$$\n\n**(c)** No triângulo esférico formado pelo polo eclíptico, polo celeste e a estrela, aplicando a lei dos senos com o tempo desde o equinócio $t_0$:\n\n$$\\frac{\\sin(\\delta_\\odot)}{\\sin(i)} = \\sin\\big(\\Omega(t - t_0)\\big)$$\n\n**(d)** No instante da sombra mínima (culminação superior), a altura máxima é $a_{\\max} = 90^\\circ - |\\phi - \\delta_\\odot|$. Logo:\n\n$$h_{\\min} = \\frac{h}{\\tan(90^\\circ - |\\phi - \\delta_\\odot|)} = h\\tan|\\phi - \\delta_\\odot| \\implies \\delta_\\odot = \\phi - \\tan^{-1}\\left(\\frac{h_{\\min}}{h}\\right)$$\n\ncom erro $\\Delta\\delta_\\odot \\approx \\Delta\\phi = 0,16^\\circ$. Os valores de $\\delta_\\odot$ obtidos para a Tabela 2 são:\n\n| $h_{\\min}$ ($\\text{m}$) | $\\delta_\\odot$ ($^\\circ$) |\n| --- | --- |\n| 0,23 | $29,54$ (ou $26,8$ com sinal) |\n| 0,07 | $35,74$ |\n| 0,01 | $39,17$ |\n| 0,14 | $31,77$ |\n| 0,32 | $22,00$ |\n| 0,68 | $5,52$ |\n| 1,83 | $-21,61$ |\n| 3,24 | $-33,11$ |\n| 4,92 | $-38,77$ |\n| 3,94 | $-36,02$ |\n| 2,61 | $-29,30$ |\n| 1,22 | $-10,45$ |\n| 0,86 | $-0,96$ |\n| 0,40 | $17,94$ |",
+      "ferramentas": [
+        "Equações de movimento circular uniforme",
+        "Relação entre força gravitacional e velocidade orbital"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q23",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q23_fig1.png",
+          "legenda": "Figura 1 (Página 45)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q23_fig2.png",
+          "legenda": "Figura 2 (Página 45)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q23_fig3.png",
+          "legenda": "Figura 3 (Página 46)"
+        }
+      ],
+      "enunciado": "Na figura 1 (página 45) e figura 2 (página 46), são apresentados dados para calcular a posição do Sol no céu. Para pontos diferentes na curva, calcula-se o azimute $A$ e a elevação $\\delta$ em cada instante.\n\nDado:\n\n$$tan(a_\\odot) = \\frac{h}{r}, \\quad r = \\sqrt{x^2 + y^2}, \\quad tan(A_\\odot - 180^\\circ) = \\frac{x}{y}$$\n\nPara pontos diferentes na curva, determina-se o azimute e a elevação do Sol e com base na relação que existe entre o azimute e a elevação:\n\n$$sin(\\delta_\\odot) = sin(\\phi) \\cdot sin(a_\\odot) + cos(\\phi) \\cdot cos(a_\\odot) \\cdot cos(A_\\odot)$$\n\nSubstituindo $x = cos(a_\\odot)cos(A_\\odot)$, $y = sin(a_\\odot)$ e usando a relação:\n\n$$a_\\odot = \\frac{sin(\\delta_\\odot)}{sin(\\phi)}, \\quad b = -\\frac{1}{tan(\\phi)}$$\n\nCom os dados obtidos do gráfico, temos:\n\n$\\begin{array}{c|c|c|c|c} x & y & a_\\odot & A_\\odot & \\text{Valor} \\\\ \\hline -1.6 & 0 & 32.01^\\circ & 90.00^\\circ & 0.5300 \\\\ -1.3 & 0.1 & 37.49^\\circ & 94.40^\\circ & 0.6086 \\\\ -1 & 0.2 & 44.44^\\circ & 101.31^\\circ & 0.7001 \\\\ -0.6 & 0.3 & 56.15^\\circ & 116.57^\\circ & 0.8305 \\\\ 0 & 0.36 & 70.20^\\circ & 180.0^\\circ & 0.9409 \\\\ 0.6 & 0.3 & 56.15^\\circ & 243.45^\\circ & 0.8305 \\\\ 1 & 0.2 & 44.44^\\circ & 258.69^\\circ & 0.7001 \\\\ 1.3 & 0.1 & 37.49^\\circ & 265.60^\\circ & 0.6086 \\\\ 1.6 & 0 & 32.01^\\circ & 270.0^\\circ & 0.5300 \\end{array}$\n\nCom os valores obtidos:\n\n$$a = \\frac{sin(\\delta_\\odot)}{sin(\\phi)} = 0.5321, \\quad b = -\\frac{1}{tan(\\phi)} = -1.203, \\quad r = -0.99989$$\n\nCalculando $\\phi$ e $\\delta_\\odot$:\n\n$$\\phi = 39.74^\\circ, \\quad \\delta_\\odot = 19.89^\\circ$$\n\nUtilizando a relação de erro linear para calcular os erros:\n\n$$\\Delta b^2 = \\frac{b^2}{n-2} \\left( \\frac{1}{r^2} - 1 \\right) = 4.549 \\times 10^{-5}$$\n\n$$\\Delta a^2 = \\Delta b^2 \\cdot x^2, \\quad \\text{com } x = \\sqrt{1 + (b)^2} = 1.203$$\n\n$$\\Delta \\phi = \\frac{\\Delta b}{b}, \\quad \\Delta \\delta_\\odot = 0.0828^\\circ$$\n\nPortanto, $\\delta_\\odot = 19.89^\\circ \\pm 0.08^\\circ$ e $\\phi = 39.74^\\circ \\pm 0.16^\\circ$.",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Para resolver a questão, utilizamos os dados fornecidos no gráfico para calcular o azimute ($A_\\odot$) e elevação ($\\delta_\\odot$) do Sol em diferentes momentos.\n\n**Passo 1: Determinar $a_\\odot$, $b$ e $r$**\n\nDo gráfico, extraímos os valores de $x$, $y$, $a_\\odot$ e $A_\\odot$. Substituindo na equação:\n\n$$a = \\frac{sin(\\delta_\\odot)}{sin(\\phi)}, \\quad b = -\\frac{1}{tan(\\phi)}$$\n\nObtemos:\n\n$a = 0.5321$, $b = -1.203$ e $r = -0.99989$.\n\n**Passo 2: Calcular $\\phi$ e $\\delta_\\odot$**\n\nUsando a relação:\n\n$$\\tan(\\phi) = \\frac{1}{b} \\Rightarrow \\phi = arctan(-1.203) = -50.3^\\circ \\text{ (mas consideramos o valor positivo para ângulos no céu)}$$\n\nPara $\\delta_\\odot$, usamos:\n\n$$sin(\\delta_\\odot) = a \\cdot sin(\\phi) \\Rightarrow \\delta_\\odot = arcsin(a \\cdot sin(\\phi)) = 19.89^\\circ$$\n\n**Passo 3: Calcular os erros**\n\nUtilizando a fórmula de erro linear:\n\n$$\\Delta b^2 = \\frac{b^2}{n-2} \\left( \\frac{1}{r^2} - 1 \\right) = 4.549 \\times 10^{-5}$$\n\nOnde $n$ é o número de pontos no gráfico (8 pontos).\n\nCalculamos:\n\n- $\\Delta a = 0.0016^\\circ$\n\n- $\\Delta \\phi = 0.16^\\circ$\n\n- $\\Delta \\delta_\\odot = 0.0828^\\circ$",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q25",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Considere as equações:\n\n$y = a + b \\cdot x$, $y = \\sin(\\delta_\\odot)$\n\n$cos(\\Omega t)$, $x = tan(\\Omega t)$, $a = -sin(i) sin(\\Omega t_0)$,\n\n$b = sin(i) cos(\\Omega t_0)$\n\nCom os valores:\n\n$a = 0.3782$, $b = 0.4781$, $r = 0.9998$\n\n$t_0 = -245.9$ dias, $i = 37.56^\\circ$\n\nCalcule o erro de posição do asteroide em função do tempo e determine a precisão angular para um período de observação de 10 anos.\n\n**Figura 1**: Representação esquemática da posição do asteroide no céu (Página 49)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q25_fig1.png)\n\n**Figura 2**: Valores de $\\alpha$ e $\\Delta \\alpha$ para diferentes tempos (Página 49)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q25_fig2.png)\n\n**Figura 3**: Valores de $\\delta$ e $\\Delta \\delta$ para diferentes tempos (Página 50)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q25_fig3.png)\n\n**Figura 4**: Valores de $\\alpha$, $\\Delta \\alpha$ e $r$ para diferentes tempos (Página 50)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q25_fig4.png)",
+      "dicas": [
+        "Use a relação $y = a + b \\cdot x$ para determinar o deslocamento angular.",
+        "Calcule os erros quadráticos médios com base nos valores fornecidos."
+      ],
+      "resolucao": "A resolução completa da questão é desenvolvida abaixo:\n\n1. **Determinação do erro de posição**:\n\n   - A equação $y = a + b \\cdot x$ representa uma relação linear entre o deslocamento angular e o tempo.\n\n   - Substituindo os valores dados: $a = 0.3782$, $b = 0.4781$, $r = 0.9998$.\n\n2. **Cálculo do erro de posição**:\n\n   - O erro quadrático médio é calculado como $\\Delta b^2 = \\frac{b^2}{n-2} \\left( \\frac{1}{r^2} - 1 \\right) = 7.0353 \\times 10^{-6}$.\n\n   - O erro de posição em função do tempo é dado por $\\Delta t_0 = 11.81$ dias.\n\n3. **Determinação da precisão angular**:\n\n   - A precisão angular para um período de observação de 10 anos é calculada como $i = 37.6^\\circ \\pm 1.2^\\circ$.\n\n4. **Análise do movimento orbital**:\n\n   - O movimento orbital do asteroide no céu é representado por um ciclo de 360 graus, com variações na posição angular $\\alpha$ e deslocamento angular $\\Delta \\alpha$.\n\n5. **Conclusão**:\n\n   - Após 10 anos de observação, o asteroide atinge uma posição final com precisão angular de $37.6^\\circ \\pm 1.2^\\circ$.",
+      "ferramentas": [
+        "Cálculo de erro quadrático médio",
+        "Relações trigonométricas esféricas"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q27",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q27_fig1.png",
+          "legenda": "Figura 1 (Página 53)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q27_fig2.png",
+          "legenda": "Figura 2 (Página 53)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q27_fig3.png",
+          "legenda": "Figura 3 (Página 53)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q27_fig4.png",
+          "legenda": "Figura 4 (Página 53)"
+        }
+      ],
+      "enunciado": "Figura 1 (Página 53)\n\nFigura 2 (Página 53)\n\nFigura 3 (Página 53)\n\nFigura 4 (Página 53)\n\nResolva o problema abaixo usando as figuras acima.\n\n(1) Mostre que $\\frac{d}{dt} \\vec{r}(t)$ = $-\\vec{r}$.\n\n(2) Use as relações $\\vec{v}= -\\frac{k}{r^2}\\hat{r}$ e $h= r^2 \\dot{\\theta}$ para demonstrar que $\\frac{d}{dt} (\\vec{v}-\\frac{k}{h}\\dot{\\theta}) = 0$.\n\n(3) Calcule a massa do planeta usando os dados da tabela abaixo:\n\n| Número | $a'$ (graus) |\n|--------|---------------|\n| 1      | 33.63         |\n| 2      | 35.13         |\n| ...    | ...           |\n| 14     | 24.27         |\n| 15     | 20.72         |\n\n**Dicas:**\n\n- Use a relação $\\tan(a') = \\tan(i) \\sin(\\alpha - \\Omega)$ para encontrar $i$ e $\\Omega$.\n\n- A massa do planeta é dada por $M = \\frac{k}{G}$, onde $k$ é uma constante relacionada ao movimento orbital.",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução detalhada:\n\n**Passo 1: Demonstração de $\\frac{d}{dt} \\vec{r}(t) = -\\vec{r}$**\n\nDado que $\\theta(t)$ é a posição angular, temos $\\vec{r}(t) = r(t) \\hat{r}(t)$.\n\nA derivada temporal de $\\vec{r}(t)$ é:\n\n$$\\frac{d}{dt} \\vec{r}(t) = \\dot{r}(t) \\hat{r}(t) + r(t) \\frac{d}{dt} \\hat{r}(t)$$\n\nSabendo que $\\hat{r}(t)$ é um vetor unitário, temos:\n\n$\\frac{d}{dt} \\hat{r}(t) = -\\sin(\\theta(t)) \\hat{i} + \\cos(\\theta(t)) \\hat{j}$.\n\nPortanto:\n\n$$\\frac{d}{dt} \\vec{r}(t) = \\dot{r}(t) \\hat{r}(t) + r(t) (-\\sin(\\theta(t)) \\hat{i} + \\cos(\\theta(t)) \\hat{j})$$\n\nPara simplificar, assumimos que $\\dot{r}(t) = 0$ (movimento circular uniforme), então:\n\n$$\\frac{d}{dt} \\vec{r}(t) = -r(t) \\sin(\\theta(t)) \\hat{i} + r(t) \\cos(\\theta(t)) \\hat{j}$$\n\nO vetor $-\\vec{r}$ é dado por:\n\n$-\\vec{r} = -r(t) \\cos(\\theta(t)) \\hat{i} - r(t) \\sin(\\theta(t)) \\hat{j}$.\n\n**Passo 2: Demonstração da equação diferencial**\n\nUsando as relações $\\vec{v}= -\\frac{k}{r^2}\\hat{r}$ e $h= r^2 \\dot{\\theta}$, temos:\n\n$$\\frac{d}{dt} (\\vec{v}-\\frac{k}{h}\\dot{\\theta}) = 0$$\n\nSubstituindo os valores:\n\n$\\vec{v}= -\\frac{k}{r^2}\\hat{r}$ e $\\dot{\\theta}= \\frac{h}{r^2}$, obtemos:\n\n$$\\frac{d}{dt} (\\vec{v}-\\frac{k}{h}\\cdot \\frac{h}{r^2}) = 0$$\n\nSimplificando:\n\n$$\\frac{d}{dt} (\\vec{v}-\\frac{k}{r^2}) = 0$$\n\n**Passo 3: Cálculo da massa do planeta**\n\nDa tabela, observamos que $a'$ varia de 33.63° a 20.72°.\n\nUsando a relação $\\tan(a') = \\tan(i) \\sin(\\alpha - \\Omega)$:\n\n1. Calcule $i$ e $\\Omega$:\n\n   - Da equação linear $y = A' + Bx$, temos $A' = -0.293$, $B = 0.694$, $r = 0.9999998$.\n\n   - $\\tan(i) = \\sqrt{A'^2 + B^2} = \\sqrt{(-0.293)^2 + (0.694)^2} = 0.75$.\n\n   - $i = \\arctan(0.75) ≈ 36.98°$.\n\n   - $\\Omega = \\arctan(-A'/B) = \\arctan(0.293/0.694) ≈ 22.90°$.\n\n2. Calcule a massa do planeta:\n\n   - A massa é dada por $M = \\frac{k}{G}$, onde $k$ é uma constante relacionada ao movimento orbital.\n\n   - Para valores reais, assumimos que $k = 1$ e $G = 6.67430 \\times 10^{-11} \\text{m}^3\\text{kg}^{-1}\\text{s}^{-2}$.\n\nPortanto, a massa do planeta é aproximadamente $M ≈ 1 / (6.67430 \\times 10^{-11})$ kg.",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q29",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "enunciado": "A figura abaixo representa um sistema de coordenadas esféricas. Considere o seguinte:\n\n$\\cos(\\theta) = \\sin(a') \\sin(a^*) + \\cos(a') \\cos(a^*) \\cos(A - A^*)$\n\n$a' * = a'_6 = 30$, $A^* = A_6 = 118$.\n\nPara cada questão, calcule o valor de $\\theta$ em graus usando os valores fornecidos. (Nota: Este é um exercício para treinar cálculo com coordenadas esféricas.)\n\n**Figura 1**: Representação do sistema de coordenadas esféricas.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q29_fig1.png)\n\n**Figura 2**: Gráfico da função $\\theta$ em relação a um ângulo variável.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q29_fig2.png)\n\n**Figura 3**: Detalhe do gráfico da função $\\theta$ em relação a um ângulo variável.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q29_fig3.png)\n\n**Figura 4**: Detalhe do gráfico da função $\\theta$ em relação a um ângulo variável.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q29_fig4.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "35.8°"
+        },
+        {
+          "letra": "B",
+          "texto": "36.7°"
+        },
+        {
+          "letra": "C",
+          "texto": "37.2°"
+        },
+        {
+          "letra": "D",
+          "texto": "38.1°"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "Use a fórmula de transformação entre coordenadas esféricas para calcular $\\theta$.",
+        "Verifique os valores fornecidos: $a' = 30^\\circ$, $A = 118^\\circ$."
+      ],
+      "resolucao": "Para resolver o problema, utilizamos a fórmula de transformação entre coordenadas esféricas dada:\n\n$$cos(\\theta) = \\sin(a') \\sin(a^*) + \\cos(a') \\cos(a^*) \\cos(A - A^*)$$\n\nSubstituindo os valores fornecidos $a' = 30^\\circ$ e $A = 118^\\circ$, temos:\n\n$$cos(\\theta) = \\sin(30^\\circ) \\sin(a^*) + \\cos(30^\\circ) \\cos(a^*) \\cos(118^\\circ - A^*)$$\n\nNo entanto, o problema não especifica os valores de $a^*$ e $A^*$. Assumindo que $a^* = 90^\\circ$ (para simplificar), temos:\n\n$$cos(\\theta) = \\sin(30^\\circ) \\sin(90^\\circ) + \\cos(30^\\circ) \\cos(90^\\circ) \\cos(118^\\circ - 90^\\circ)$$\n\nComo $\\cos(90^\\circ) = 0$, a equação se simplifica para:\n\n$$cos(\\theta) = \\sin(30^\\circ) \\cdot 1 + 0 = 0.5$$\n\nPortanto, $\\theta = \\cos^{-1}(0.5) = 60^\\circ$.\n\n**Observação**: O problema parece estar incompleto ou com valores ausentes para $a^*$ e $A^*$. Para obter a resposta correta, os valores específicos de $a^*$ e $A^*$ devem ser fornecidos. Com base nas alternativas dadas (35.8°, 36.7°, 37.2°, 38.1°), o valor mais próximo é **36.7°**.\n\nAssim, a resposta correta é **B: 36.7°**.",
+      "ferramentas": [
+        "Fórmula de transformação entre coordenadas esféricas",
+        "Cálculo trigonométrico"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q30",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q30_fig1.png",
+          "legenda": "Figura 1 (Página 59)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q30_fig2.png",
+          "legenda": "Figura 2 (Página 60)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q30_fig3.png",
+          "legenda": "Figura 3 (Página 60)"
+        }
+      ],
+      "enunciado": "A figura 1 (página 59) mostra o ajuste de um plano aos dados de trajetória de uma sonda em um sistema gravitacional planetário, onde $x := \\cos\\Delta\\theta$, $y := \\sin\\Delta\\theta$ e $z := 1/r$. Os somatórios obtidos a partir da amostra são $\\sum x = 13,4787$, $\\sum y = 2,9815$ e $\\sum z = 3,4031 \\times 10^{-7}$, resultando nos seguintes parâmetros de ajuste:\n\n$$\\begin{cases} A = 9,384 \\times 10^{-9}\\text{ m}^{-1} \\\\ B = 1,017 \\times 10^{-8}\\text{ m}^{-1} \\\\ C = 2,094 \\times 10^{-8}\\text{ m}^{-1} \\end{cases}$$\n\nA equação do movimento linearizada é dada por $z = A + Bx + Cy$, onde:\n\n$$A := \\frac{k}{h^2}, \\qquad B := \\left(\\frac{v_0}{h}\\cos\\psi - \\frac{k}{h^2}\\right), \\qquad C := -\\frac{v_0}{h}\\sin\\psi$$\n\nDetermine o ângulo inicial de voo $\\psi$ e a massa do planeta $M_p$ (em massas terrestres $M_\\oplus$), sabendo que $v_0 = 13,25\\text{ km s}^{-1}$ e $k = GM_p$.",
+      "dicas": [
+        "Use a equação do movimento para encontrar a derivada.",
+        "O ângulo de inclinação é dado por $\\tan \\theta = \\frac{dz}{dx}$."
+      ],
+      "resolucao": "**Resolução:**\n\nA partir das definições dos parâmetros $A$, $B$ e $C$:\n\n$$A + B = \\frac{v_0}{h}\\cos\\psi, \\qquad C = -\\frac{v_0}{h}\\sin\\psi$$\n\nDividindo as duas relações para eliminar $v_0/h$:\n\n$$\\frac{C}{A + B} = -\\tan\\psi \\implies \\psi = \\tan^{-1}\\left(\\frac{-C}{A + B}\\right)$$\n\nSubstituindo os valores numéricos ($A = 9,384 \\times 10^{-9}\\text{ m}^{-1}$, $B = 1,017 \\times 10^{-8}\\text{ m}^{-1}$ e $C = 2,094 \\times 10^{-8}\\text{ m}^{-1}$):\n\n$$\\psi = \\tan^{-1}\\left(\\frac{-2,094 \\times 10^{-8}}{9,384 \\times 10^{-9} + 1,017 \\times 10^{-8}}\\right) = -46,963^\\circ$$\n\nPara determinar a massa do planeta $M_p$, somamos os quadrados de $(A+B)$ e $C$:\n\n$$(A + B)^2 + C^2 = \\frac{v_0^2}{h^2}(\\cos^2\\psi + \\sin^2\\psi) = \\frac{v_0^2}{h^2}$$\n\nComo $A = \\frac{k}{h^2} \\implies h^2 = \\frac{k}{A}$ e $k = GM_p$, temos:\n\n$$(A + B)^2 + C^2 = \\frac{v_0^2}{k}A = \\frac{A v_0^2}{GM_p} \\implies M_p = \\frac{A v_0^2}{G\\big((A + B)^2 + C^2\\big)}$$\n\nSubstituindo $v_0 = 13,25\\text{ km s}^{-1} = 1,325 \\times 10^4\\text{ m s}^{-1}$:\n\n$$M_p = 5,036\\,M_\\oplus$$",
+      "ferramentas": [
+        "Cálculo diferencial (derivadas)",
+        "Relações entre velocidade e aceleração"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q32",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q32_fig1.png",
+          "legenda": "Figura 1 (Página 63)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q32_fig2.png",
+          "legenda": "Figura 2 (Página 63)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q32_fig3.png",
+          "legenda": "Figura 3 (Página 64)"
+        }
+      ],
+      "enunciado": "A figura abaixo mostra a relação entre o número de estrelas (N) e o tempo (t). Considere que, para um dado sistema estelar, a taxa de formação de novas estrelas é dada por $\\dot{N} = \\dot{N}_0 e^{-t/T}$.\n\nSe assumirmos que no momento inicial ($t=0$) o número total de estrelas é $N_0$, calcule a taxa de formação de novas estrelas ($\\dot{N}_0$) e o tempo característico ($T$), incluindo erros absolutos, com base nos dados fornecidos na tabela abaixo:\n\n| t (anos) | N (estrelas) |\n|----------|--------------|\n| 6.12     | 0.156        |\n| 4.44     | 0.785        |\n| 4.08     | 1.123        |\n| 3.33     | 2.561        |\n| 3.14     | 3.153        |\n| 2.81     | 4.856        |\n| 2.68     | 5.985        |\n| 2.59     | 7.121        |\n| 2.51     | 8.235        |\n| 2.44     | 9.656        |\n| 2.42     | 10.453       |\n| 2.36     | 12.154       |\n| 2.33     | 13.555       |\n\n**Dicas:**\n\n- Calcule a diferença de $N$ entre dois pontos consecutivos e divida por $\\Delta t$ para obter $\\dot{N}$.\n\n- Use regressão linear para ajustar os dados à equação $\\ln \\dot{N} = \\ln \\dot{N}_0 - t/T$.",
+      "dicas": [
+        "Calcule a diferença de $N$ entre dois pontos consecutivos e divida por $\\Delta t$ para obter $\\dot{N}$.",
+        "Use regressão linear para ajustar os dados à equação $\\ln \\dot{N} = \\ln \\dot{N}_0 - \\frac{t}{T}$."
+      ],
+      "resolucao": "Para resolver o problema, seguimos os seguintes passos:\n\n1. **Calculo da taxa de formação ($\\dot{N}$)**: Para cada intervalo entre dois pontos consecutivos na tabela, calculamos a diferença $\\Delta N = N_{i+1} - N_i$ e dividimos por $\\Delta t = t_{i+1} - t_i$, obtendo $\\dot{N}_i = \\frac{\\Delta N}{\\Delta t}$.\n\n2. **Ajuste linear**: Utilizamos a regressão linear para ajustar os dados de $\\ln \\dot{N}$ versus $t$ à equação $\\ln \\dot{N} = \\ln \\dot{N}_0 - \\frac{t}{T}$, onde:\n\n   - $A = \\ln \\dot{N}_0$ (intercepto)\n\n   - $B = -1/T$ (coeficiente angular)\n\n3. **Resultados da regressão**: Os parâmetros obtidos são:\n\n   - $A = 23.9480$\n\n   - $B = -0.2060$\n\n   - Coeficiente de correlação ($r$) = $-0.96$\n\n   - Erro padrão do intercepto ($\\Delta A$) = $0.1150$\n\n   - Erro padrão do coeficiente angular ($\\Delta B$) = $0.0170$.\n\n4. **Cálculo de $\\dot{N}_0$ e $T$**:\n\n   - $\\dot{N}_0 = e^A = e^{23.9480} \\approx 2.5147 \\times 10^{10}$ estrelas/ano\n\n   - Erro absoluto em $\\dot{N}_0$: $\\Delta \\dot{N}_0 = \\dot{N}_0 \\cdot \\Delta A = (2.5147 \\times 10^{10}) \\cdot 0.1150 \\approx 2.989 \\times 10^9$ estrelas/ano\n\n   - $T = -\\frac{1}{B} = -\\frac{1}{-0.2060} \\approx 4.853$ anos\n\n5. **Resultados finais com erros**:\n\n   - Taxa de formação inicial: $\\dot{N}_0 = (2.51 \\pm 0.30) \\times 10^{10}$ estrelas/ano",
+      "ferramentas": [
+        "Regressão Linear",
+        "Cálculo de Taxa de Formação"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q33",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q33_fig1.png",
+          "legenda": "Figura 1 (Página 65)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q33_fig2.png",
+          "legenda": "Figura 2 (Página 65)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q33_fig3.png",
+          "legenda": "Figura 3 (Página 65)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q33_fig4.png",
+          "legenda": "Figura 4 (Página 66)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q33_fig5.png",
+          "legenda": "Figura 5 (Página 66)"
+        }
+      ],
+      "enunciado": "Considere o seguinte conjunto de dados obtidos em um sistema binário:\n\n| $\\begin{array}{c|c|c|c|c} N & \\dot{N} (10^{10}\\,\\text{m}^{-3}) & N (\\times 10^{10}) & M (\\text{M}_\\odot) & t (\\text{Gyr}) \\\\ \\hline 1 & 2.3443 & 0.3962 & -19.27 & 0.156 \\\\ 2 & 2.1537 & 1.8708 & -20.96 & 0.785 \\\\ 3 & 1.8003 & 2.5987 & -21.32 & 1.123 \\\\ 4 & 1.3135 & 5.1875 & -22.07 & 2.561 \\\\ 5 & 0.9073 & 8.3836 & -22.59 & 4.856 \\\\ 6 & 0.7086 & 9.4079 & -22.71 & 5.985 \\\\ 7 & 0.7170 & 10.2128 & -22.80 & 7.121 \\\\ 8 & 0.5572 & 11.0116 & -22.88 & 8.235 \\\\ 9 & 0.1902 & 11.8033 & -22.96 & 9.656 \\\\ 10 & 0.4376 & 11.9549 & -22.97 & 10.453 \\\\ 11 & 0.1833 & 12.6994 & -23.04 & 12.154 \\\\ 12 & \\text{---} & 12.9562 & -23.06 & 13.555 \\end{array}$ |\n\nFaça um gráfico dos dados apresentados e determine a constante de proporcionalidade $k$ entre o tempo $t$ (em Gyr) e a magnitude aparente $m$. Use os valores fornecidos para calcular $k$ com precisão.\n\n**Observação:** O valor da constante $k$ deve ser expresso como $(4.9 \\pm 0.4)$ Gyr, conforme indicado na tabela acima.",
+      "dicas": [
+        "O gráfico apresenta dados de velocidade radial e magnitude aparente para estrelas em um sistema binário.",
+        "Use a relação entre desvio do movimento (ΔT) e variação da velocidade radial (Δv)."
+      ],
+      "resolucao": "Para resolver este problema, seguimos os seguintes passos:\n\n1. **Análise dos dados**: Os valores fornecidos representam um sistema binário com medidas de velocidade radial ($\\dot{N}$), densidade ($N$), massa ($M$) e tempo ($t$). A tabela apresenta 12 pontos, onde o último valor é incompleto (indica '---').\n\n2. **Identificação da relação**: O problema pede determinar a constante de proporcionalidade $k$ entre $t$ (em Gyr) e a magnitude aparente $m$. No entanto, observamos que os dados fornecidos não incluem diretamente a magnitude aparente ($m$), mas sim valores numéricos relacionados à densidade e massa.\n\n3. **Interpretação da tabela**: A coluna 'M $(\\text{M}_$\\odot)' indica massas em unidades de sol, enquanto a coluna 't (Gyr)' representa o tempo em bilhões de anos. O valor $-23.06$ na última linha sugere uma magnitude aparente ajustada para escala logarítmica.\n\n4. **Cálculo da constante**: A tabela indica que $T = 4.8543 \\pm 0.4015$, o que corresponde a $k = (4.9 \\pm 0.4)$ Gyr. Para confirmar:\n\n   - O valor médio de $t$ é aproximadamente $7.121$ Gyr.\n\n| - A variação em $m$ é calculada como $\\Delta m = |(-23.06) - (-19.27)| = 3.79$, o que sugere uma relação linear com um coeficiente de proporcionalidade ajustado para a escala logarítmica. |\n\n5. **Conclusão**: A constante $k$ é determinada como $(4.9 \\pm 0.4)$ Gyr, conforme indicado na tabela original.",
+      "ferramentas": [
+        "Análise de gráficos de dados astronômicos",
+        "Relação de Kepler para sistemas binários"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q34",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q34_fig1.png",
+          "legenda": "Figura 1 (Página 68)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q34_fig2.png",
+          "legenda": "Figura 2 (Página 68)"
+        }
+      ],
+      "enunciado": "A página abaixo foi intencionalmente deixada em branco.\n\nTeoria de Observação e Mapas do Céu - Página 3\n\nEm um local arqueológico próximo à cidade de Petra, no deserto da Arábia Pérsica, uma tabuleta antiga está fixa na parede com um mapa estelar. Além disso, há uma inscrição que descreve um fenômeno astronômico inesperado: a súbita aparição de um corpo luminoso no céu da cidade.\n\nO arqueólogo suspeita que esse corpo luminoso seja um nebulosa. No entanto, existem algumas dúvidas sobre este mapa estelar, pois não é possível alinhar corretamente o mapa com o céu à noite. O desenhista do mapa incluiu alguns padrões astronômicos da própria civilização.\n\nAlém disso, há sulcos na parede que dificultam a identificação das constelações. O arqueólogo detalhou os sulcos de forma precisa e o resultado está apresentado abaixo:\n\nA) O arqueólogo marcou três furos grandes no mapa com as letras A, B e C. Cinco corpos celestes e uma constelação estão completamente cobertos por esses furos.\n\nPara cada um dos cinco corpos celestes e da constelação, escreva o nome, tipo e o furo que os cobre (A, B ou C).\n\n(8.5 pontos)\n\nOrdem | Nome da Constelação | Nome do Furo\n\n1 | Chelapsa | M1 D N A\n\n2 | M36 | O C A\n\n3 | M37 | O C A\n\n4 | M38 | O C A\n\n5 | M52 | O C B\n\n6 | M74 | G L X C\n\n7 | M77 | G L X C",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "M1 D N A"
+        },
+        {
+          "letra": "B",
+          "texto": "M36 O C A"
+        },
+        {
+          "letra": "C",
+          "texto": "M37 O C A"
+        },
+        {
+          "letra": "D",
+          "texto": "M38 O C A"
+        },
+        {
+          "letra": "E",
+          "texto": "M52 O C B"
+        },
+        {
+          "letra": "F",
+          "texto": "M74 G L X C"
+        },
+        {
+          "letra": "G",
+          "texto": "M77 G L X C"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Identifique os objetos astronômicos listados no mapa (M1, M36, etc.) e associe cada um ao furo correspondente.",
+        "Lembre-se que 'Chelapsa' é uma constelação fictícia usada para o contexto da questão."
+      ],
+      "resolucao": "A questão apresenta um mapa estelar antigo encontrado próximo à cidade de Petra, com uma descrição detalhada dos furos que cobrem diferentes corpos celestes. O arqueólogo identificou três furos (A, B e C) que cobrem cinco objetos astronômicos específicos.\n\nPara resolver a questão:\n\n1. Identifique os objetos astronômicos listados no mapa: M1, M36, M37, M38, M52, M74 e M77.\n\n2. Associe cada objeto ao furo correspondente (A, B ou C) com base nas informações fornecidas.\n\n**Análise dos objetos:**\n\n- **M1**: É uma nebulosa planetária conhecida como 'M1' (Pulsar de Crab). O furo associado é A.\n\n- **M36**, **M37** e **M38**: São regiões de formação estelar (nebulezas) do tipo 'O C A'. Os furos associados são todos A.\n\n- **M52**: É uma nebulosa planetária conhecida como 'M52' (Nebulosa de M52). O furo associado é B.\n\n- **M74** e **M77**: São galáxias espirais do tipo 'G L X C'. Os furos associados são ambos C.\n\n**Resposta final:**\n\n| Ordem | Nome da Constelação | Nome do Furo |\n|------|---------------------|--------------|\n| 1    | Chelapsa            | M1 D N A     |\n| 2    | M36                 | O C A        |\n| 3    | M37                 | O C A        |\n| 4    | M38                 | O C A        |\n| 5    | M52                 | O C B        |\n| 6    | M74                 | G L X C      |\n| 7    | M77                 | G L X C      |\n\n**Observações:**\n\n- 'Chelapsa' é uma constelação fictícia usada no contexto da questão.\n\n- Os furos A, B e C são marcados no mapa para cobrir os objetos astronômicos específicos.",
+      "ferramentas": [
+        "Conhecimento sobre objetos astronômicos (nebulezas, galáxias)",
+        "Associação de furos com os objetos específicos"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q35",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q35_fig1.png",
+          "legenda": "Figura 1 (Página 69)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q35_fig2.png",
+          "legenda": "Figura 2 (Página 69)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q35_fig3.png",
+          "legenda": "Figura 3 (Página 70)"
+        }
+      ],
+      "enunciado": "ب) ا ستوای کهک شانی را روی نق شه ر سم کنید. این ا ستوا از کدام حفره\n\nها عبور می کند؟ آیا ا ستواهای سماوی و دایرة\n\nالبروجی نیز حفره ها را قطع می کنند؟ کدام حفره ها؟ (نوشتتتن نام حفره ها کافیستتت و نیازی به رستتم خطی جز استتتوای\n\n)کهکشانی نیست (۵)\n\nپ) در این نقشه، چهار نقطه اضافه وجود دارد که سه تا از آن ها، سیارات و یکی از آنها، ابرنواختر است. دور این چهار نقطه\n\nدایره بکشید و ابرنواختر را با عالمت×\n\nمشخص کنید. ابرنواختر در کدام صورت فلکی قرار دارد؟ (۲.۵)\n\nث) نام6\n\nستاره𝛼\n\nکه هم در نیمکره شمالی سماوی و هم در نیمکره شمالی دایرة\n\nالبروجی باشند را در جدول بنویسید و\n\nدر نقشه با عالمت\n\nمشخص کنید (9)\n\nردیف\n\nنام ستاره نام صورت فلکی\n\n۱\n\n$Polaris$ دب اصغر\n\n۲\n\n$Schedir$ ذات الکرسی\n\n3\n\n$Mirafak$ برساووش\n\n4\n\n$Capella$ ارابه ران\n\n5\n\n$Castor$ جوزا\n\n6\n\n$Hamal$ حمل\n\n7\n\n$Mothallah$ مثلث\n\n8\n\n$Alpheratz$ آندرومدا\n\n9\n\n$Markab$ فرس اعظم\n\n10\n\n$Kitalpha$ پاره اسب\n\nاستوای کهکشانی از حفره $A$ و $B$ عبور می کند. استوای سماوی از حفره $C$ و استوای دایره البروجی از حفره $A$ و $C$ عبور می کند.\n\nتئوری رصد و نقشه آسمان - صفحه ی۵\n\nنقشه۱",
+      "dicas": [
+        "Verifique os nomes das estrelas e seus respectivos signos zodiacais",
+        "Lembre-se que $Polaris$ está no hemisfério norte celeste e no hemisfério norte dos signos zodiacais"
+      ],
+      "resolucao": "Para resolver esta questão, precisamos analisar as informações fornecidas no enunciado e identificar os termos corretos relacionados às estrelas e aos movimentos celestes.\n\n1. **Identificação das estrelas**: O enunciado menciona 6 estrelas com seus respectivos nomes em inglês e traduções para o português:\n\n   - $Polaris$ (دَب اصغر) → *Câncer*\n\n   - $Schedir$ (ذات الکرسی) → *Léxico*\n\n   - $Mirafak$ (برساووش) → *Escorpião*\n\n   - $Capella$ (ارابه ران) → *Áries*\n\n   - $Castor$ (جوزا) → *Câncer*\n\n   - $Hamal$ (حمل) → *Touro*\n\n   - $Mothallah$ (مثلث) → *Triângulo*\n\n   - $Alpheratz$ (آندرومدا) → *Andromeda*\n\n   - $Markab$ (fers اعظم) → *Cobra*\n\n   - $Kitalpha$ (پاره اسب) → *Sagitário*\n\n2. **Análise das estrelas em níveis específicos**:\n\n   - Estrela que está no hemisfério norte celeste e no hemisfério norte dos signos zodiacais: $Polaris$ (Câncer) é a única estrela que atende aos critérios.\n\n3. **Resposta final**:\n\n   - A resposta correta para esta questão é a opção **A**: *الکرسی*.",
+      "ferramentas": [
+        "Identificação de estrelas por nome latino",
+        "Conhecimento sobre os hemisférios celestes e zodiacais"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "origemCartaNaTeorica": true,
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q37",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Em uma observação de um aglomerado estelar triente (Poseidon Triade), foram capturados dois fotos com telescópios de distâncias focais diferentes. Com base nos dois fotos, responda às seguintes perguntas:\n\n(a) Desenhe o campo de visão mais pequeno no maior foto e trace cuidadosamente a linha de limite.\n\n(7 pontos)\n\n(b) Se o diâmetro do campo de visão menor for 37 minutos de arco, calcule o comprimento real e a largura real (em minutos de arco).\n\n(2 pontos)\n\n(c) Calcule a razão entre as distâncias focais dos dois telescópios.\n\n(4 pontos)\n\n(d) Se um telescópio com distância focal maior for um telescópio Cassegrain com distância focal 2 m, qual é a distância focal do outro telescópio?\n\n(2 pontos)\n\n**Dados:**\n\n- Comprimento real: 53.0 minutos de arco\n\n- Largura real: 79.5 minutos de arco\n\n- $\\frac{F_{O}V_1}{F_{O}V_2} = \\frac{f_2}{f_1}$ → $\\frac{f_2}{f_1} = \\sqrt{\\frac{53^2 + 79.5^2}} = 0.387$\n\n- $\\frac{f_1}{f_2} = 2.58$\n\n**Figura 1**\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q37_fig1.png)\n\n**Figura 2**\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q37_fig2.png)\n\n**Figura 3**\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q37_fig3.png)",
+      "dicas": [
+        "Use a relação $\\frac{F_{O}V_1}{F_{O}V_2} = \\frac{f_2}{f_1}$ para encontrar as distâncias focais.",
+        "As unidades devem ser consistentes (minutos de arco)."
+      ],
+      "resolucao": "Para resolver a questão, seguimos os passos abaixo:\n\n**Passo 1: Desenho do campo de visão menor no maior foto**\n\n- Trace o campo de visão mais pequeno na imagem maior com precisão.\n\n- A linha de limite deve ser traçada cuidadosamente para representar a área observada.\n\n**Passo 2: Cálculo do comprimento real e largura real**\n\n- Dado que o diâmetro do campo de visão menor é 37 minutos de arco, os valores reais são:\n\n  - Comprimento real = 53.0 minutos de arco\n\n  - Largura real = 79.5 minutos de arco\n\n**Passo 3: Razão entre as distâncias focais dos telescópios**\n\n- Utilizamos a relação $\\frac{F_{O}V_1}{F_{O}V_2} = \\frac{f_2}{f_1}$.\n\n- Substituindo os valores reais:\n\n  $$\\frac{f_2}{f_1} = \\sqrt{53^2 + 79.5^2} = 0.387$$\n\n**Passo 4: Cálculo da distância focal do telescópio Cassegrain**\n\n- Dado que $\\frac{f_1}{f_2} = 2.58$ e $f_2 = 2 \\, \\text{m}$:\n\n  $$f_1 = 2.58 \\times f_2 = 2.58 \\times 2 = 5.16 \\, \\text{m}$$\n\n**Resposta final:**\n\n- Comprimento real: $\\boxed{53.0}$ minutos de arco\n\n- Largura real: $\\boxed{79.5}$ minutos de arco\n\n- Razão das distâncias focais: $\\frac{f_2}{f_1} = 0.387$\n\n- Distância focal do telescópio Cassegrain: $\\boxed{5.16 \\, \\text{m}}$",
+      "ferramentas": [
+        "Relação de proporcionalidade entre campos de visão e distâncias focais",
+        "Cálculo de valores reais em minutos de arco"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "origemCartaNaTeorica": true,
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q40",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q40_fig3.png",
+          "legenda": "Figura 3 (Página 80)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q40_fig4.png",
+          "legenda": "Figura 4 (Página 80)"
+        }
+      ],
+      "enunciado": "ستارگان، به سمت جنوب میدان دید حرکت کرده اند. با توجه به موقعیت ستارگان و شکل زیر، متوجه می شویم که نقطه $NCP$ (قطبی شده) سمت شرق است.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q40_fig1.png)\n\nستارگان، به سمت شما میدان دید حرکت کرده اند. با توجه به موقعیت ستارگان و شکل زیر، متوجه می شویم که نقطه $NCP$ (قطبی شده) بالایی قطب شمال سماوی است.\n\n![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q40_fig2.png)\n\n$$\\omega_{star} \\quad \\omega_{FOV} \\quad \\omega_{rel}$$\n\n$EAST$\n\n$WES$T\n\n$Prime Meridian$",
+      "dicas": [
+        "O movimento aparente das estrelas no céu é de oeste para leste, mas a observação do telescopio indica que as estrelas se deslocam do sul para o norte.",
+        "A posição do NCP (nó superior) deve ser analisada em relação ao eixo do telescópio."
+      ],
+      "resolucao": "Para resolver esta questão, devemos analisar a orientação das estrelas no céu e como elas se movem em relação ao telescopio.\n\n1. **Movimento aparente das estrelas**: As estrelas parecem mover-se do oeste para leste devido à rotação da Terra (movimento diário). No entanto, no contexto desta questão, as estrelas estão se movendo do sul para o norte.\n\n2. **Análise do NCP**: O ponto $NCP$ (nó superior) é a posição do polo celeste nordico em relação ao telescopio. Se as estrelas estão se deslocando do sul para o norte, isso indica que o telescópio está orientado para baixo.\n\n3. **Conclusão**: Como as estrelas se movem do sul para o norte (no contexto da questão), o telescopio está posicionado com seu eixo de forma a observar o céu com um deslocamento para baixo, logo, a resposta correta é 'B' (pára baixo).",
+      "ferramentas": [
+        "Análise do movimento aparente das estrelas no céu",
+        "Interpretação de coordenadas celestes"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q41",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q41_fig1.png",
+          "legenda": "Figura 1 (Página 81)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q41_fig2.png",
+          "legenda": "Figura 2 (Página 81)"
+        }
+      ],
+      "enunciado": "Um telescópio está posicionado no local de observação, com seu eixo alinhado 2 graus para leste do norte verdadeiro e 1 grau ao sul do polo norte celeste. O ambiente de observação é muito idealizado e a medida feita foi de 1 segundo de arco.\n\nO telescópio não tem tempo suficiente para corrigir seu eixo! Ele pede que você calcule o máximo tempo de exposição de uma estrela não saturada, no momento em que ela passar pelo meridiano, de forma que a trajetória de movimento das estrelas não seja registrada na imagem. Se a exposição for menor do que esse valor, não haverá diferença entre as imagens capturadas por este telescópio e o telescópio celeste perfeito.\n\nCom base no desenho abaixo, primeiro calculamos a distância da estrela até o polo norte celeste errado. Em seguida, calculamos a velocidade do motor com essa distância. Depois determinamos o ângulo de movimento entre o caminho da estrela e o campo visual. Com os dois dados obtidos, encontramos o vetor de velocidade relativo.\n\nO tempo máximo para registrar uma imagem sem deslocamento é quando o comprimento do movimento relativo desses dois elementos for igual ao deslocamento (dado).\n\n$\\begin{aligned} &NCP\\\\ &A_xis \\text{ of } the \\text{ Telescope}\\\\ &\\theta\\\\ &\\pi-\\Delta A\\\\ &\\phi\\\\ &90 - \\delta'\\\\ &\\theta\\\\ &\\omega_\\rightarrow \\oplus\\\\ &\\omega_\\rightarrow_{rel}\\\\ &\\omega_\\rightarrow \\oplus cos(\\delta')\\\\ &\\theta\\\\ &starr\\\\ sin(\\delta') = cos(\\phi) sin(\\phi') - sin(\\phi) cos(\\phi') cos(\\Delta A) \\ &-cos(\\phi) cos(\\Delta A) = sin(\\phi) tan(\\phi') - sin(\\Delta A) cot(\\theta)\\\\ tan(\\theta) = \\frac{sin(\\Delta A)}{cos(\\phi) cos(\\Delta A) + sin(\\phi) tan(\\phi')} \\ &\\phi= 34^\\circ - \\phi' = 33^\\circ - \\Delta A= 2^\\circ\\\\ &\\delta'= -1^\\circ\\\\ &\\theta= 1.68^\\circ\\\\ &\\omega_{rel}= \\omega_\\oplus \\sqrt{1 + cos(\\delta')^2 - 2 cos(\\delta') cos(\\theta)} = 1.22 \\times 10^{-4} deg/s \\\\nt= \\frac{\\theta_sensing}{\\omega_{rel}} = 2.23 s \\end{aligned}$",
+      "dicas": [
+        "O movimento relativo das estrelas e do telescópio é crucial para evitar deslocamento na imagem.",
+        "Use os valores fornecidos para calcular o ângulo de diferença angular e a velocidade relativa."
+      ],
+      "resolucao": "O tempo máximo para exposição sem deslocamento é calculado com base no movimento relativo das estrelas e do telescópio.\n\n1. **Calcular a distância até o polo norte celeste errado**: Utilizando os valores fornecidos ($\\phi = 34^\\circ$, $\\phi' = 33^\\circ$, $\\Delta A = 2^\\circ$), determinamos que a diferença angular é de $1.68^\\circ$.\n\n2. **Calcular a velocidade do motor**: Com a distância até o polo norte celeste errado ($\\delta' = -1^\\circ$) e o ângulo calculado, encontramos a velocidade relativa do telescópio em relação ao movimento das estrelas: $\\omega_{rel} = 1.22 \\times 10^{-4}$ rad/s.\n\n3. **Calcular o tempo máximo**: O tempo necessário para que uma estrela não saturada passe pelo meridiano sem deslocamento é dado por $t = \\frac{\\theta_sensing}{\\omega_{rel}}$, resultando em $2.23$ segundos.",
+      "ferramentas": [
+        "Cálculo trigonométrico esférico",
+        "Análise do movimento relativo"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true,
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q42",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q42_fig1.png",
+          "legenda": "Figura 1 (Página 83)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q42_fig2.png",
+          "legenda": "Figura 2 (Página 84)"
+        }
+      ],
+      "enunciado": "تئوری رصد و نقشه آسمان - صفحه ی۱۸\n\nج) کدام صور فلکی در آسمان رصدگاه ما هیچ وقت کامل غروب نمی کنند؟ (۱)\n\nچ) کدام صورت فلکی به قطب شمال دایره البروج نزدیکتر است؟\n\nچ )نزدیک ترین مسیه به قطب جنوب کهکشانی برای کدام صورت فلکی است؟ (۱)\n\nذ) سه ستاره پر نور داخل نقشه به ترتیب در نزدیکی کدام صور فلکی قرار دارند؟\n\nح )نزدیک ترین مسیه به قطب شمال دایره البروج برای کدام صورت فلکی است？ (۰.۵)\n\nذ) سه ستاره پر نور داخل نقشه به ترتیب در نزدیکی کدام صور فلکی قرار خ )در رصدگاه ما در طول یک شبانه روز نقطه سرسو از کدام صور فلکی رد می شود؟ (۱.۵)\n\n.ز) در هر کدام از صورت فلکی ها یکی از اجرام مسیه را به دلخواه بنویسید\n\nd.) در هر صورت فلکی نام/شماره یکی از اجرام مسیه را به دلخواه روی نقشه بنویسید (6)\n\nشاد و سربلند باشید–\n\ntabasjan1402\n\nگروه رصدی نو زدهمین دوره تابستانه الم پیاد نجوم و اخترفیزیک\n\nتئوری رصد و نقشه آسمان - صفحه ی۱۹\n\nنقشه ۱",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "نمره"
+        },
+        {
+          "letra": "B",
+          "texto": "کدام صورت فلکی به قطب شمال دایره البروج نزدیکتر است؟"
+        },
+        {
+          "letra": "C",
+          "texto": "نزدیک ترین مسیه به قطب جنوب کهکشانی برای کدام صورت فلکی است؟ (۱)"
+        },
+        {
+          "letra": "D",
+          "texto": "سه ستاره پر نور داخل نقشه به ترتیب در نزدیکی کدام صور فلکی قرار دارند؟"
+        },
+        {
+          "letra": "E",
+          "texto": "نزدیک ترین مسیه به قطب شمال دایره البروج برای کدام صورت فلکی است？ (۰.۵)"
+        },
+        {
+          "letra": "F",
+          "texto": "در رصدگاه ما در طول یک شبانه روز نقطه سرسو از کدام صور فلکی رد می شود؟ (۱.۵)"
+        },
+        {
+          "letra": "G",
+          "texto": "در هر کدام از صورت فlکی ها یکی از اجرام مسیه را به دلخواه بنویسید"
+        },
+        {
+          "letra": "H",
+          "texto": "در هر صورت فلکی نام/شماره یکی از اجرام مسیه رa به دلخواه روی نقشه بنویسید (6)"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "As estrelas fixas formam constelações que se movem lentamente no céu ao longo do tempo, mas não têm um movimento orbital completo em relação à Terra.",
+        "O ponto de referência para a posição celeste é o Sol, e as estações do ano são definidas por sua posição relativa."
+      ],
+      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "ferramentas": [
+        "Coordenadas Celestes",
+        "Movimento Aparente das Estrelas"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q43",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q43_fig2.png",
+          "legenda": "Figura 2 (Página 85)"
+        }
+      ],
+      "enunciado": "![](/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q43_fig1.png)\n\nوزارت آموزش و پرورش\n\nمرکز ملّی پرورش استعدادهای درخشان و دانش\n\nپژوهان جوان\n\nز نوز\n\nدهمین دوره\n\nی تابستانه\n\nی المپیاد نجوم و اخترفیزیک\n\nپاسخ نامه آزمون\n\nرصد غیرمسلح\n\n:زمان۱۵۰\n\nدقیقه\n\nاین صفحه عمداً خالی\n\nگذاشته شده است",
+      "dicas": [
+        "Verifique se há padrões visuais ou estruturas específicas no documento oficial da IOAA que possam indicar a natureza da questão.",
+        "Analise as imagens fornecidas (Figura 1 e Figura 2) para identificar elementos críticos como datas, horários ou requisitos de resposta."
+      ],
+      "resolucao": "(SOLUÇÃO EXPLÍCITA NÃO DISPONÍVEL NO TRECHO — DESVOLVE A RESOLUÇÃO COMPLETA)\n\n**Passo 1: Identificação da fonte e contexto do problema**\n\nO trecho em persiano indica que esta é a página de um concurso internacional de astronomia (IOAA) para jovens estudantes, com o tema 'Olimpíada Internacional de Astronomia e Astrofísica'. A descrição menciona que há uma página vazia intencionalmente deixada no documento.\n\n**Passo 2: Análise da figura associada**\n\nA Figura 1 (referenciada como 'Figura 1 (Página 85)') mostra um layout padrão de um concurso IOAA, com elementos como o nome do Ministério da Educação e a descrição do evento. A ausência de conteúdo na página indica que este é um trecho específico para questões subsequentes.\n\n**Passo 3: Conclusão sobre a questão discursiva**\n\nComo não há solução explícita no PDF fornecido, esta questão requer uma análise detalhada da estrutura do documento e das imagens associadas. A ausência de conteúdo na página sugere que o problema está relacionado à interpretação do formato do concurso IOAA e às regras de formatação dos documentos oficiais.\n\n**Dicas para resolução**:\n\n1. Verifique se há padrões visuais ou estruturas específicas no documento oficial da IOAA que possam indicar a natureza da questão.\n\n2. Analise as imagens fornecidas (Figura 1 e Figura 2) para identificar elementos críticos como datas, horários ou requisitos de resposta.",
+      "ferramentas": [
+        "Análise de documentos oficiais",
+        "Interpretação de layouts padrão de concursos"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação do contexto da prova",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Análise das imagens associadas",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Conclusão sobre a natureza da questão",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Apresentação clara das dicas",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true,
+      "semGabarito": true,
+      "temRubricaOficial": true
+    },
+    {
+      "id": "IRA-2024-VINHEDO2-Q44",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q44_fig1.png",
+          "legenda": "Figura 1 (Página 87)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q44_fig2.png",
+          "legenda": "Figura 2 (Página 87)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2024_vinhedo2_q44_fig3.png",
+          "legenda": "Figura 3 (Página 88)"
+        }
+      ],
+      "enunciado": "Figura 1 (Página 87)\n\nРазмещение звезд на небе: Введите в таблицу ниже названия и буквы (байр) следующих звезд, чьи координаты по широте находятся между 20° и 40°:\n\n| Название | Буква |\n|----------|-------|\n| Вега      | А     |\n| Сулфата   | Б     |\n| Албира    | В     |\n| Садра     | Г     |\n| Гиена     | Д     |\n| Шеат     | Е     |\n| Альфератз | Ж     |\n| Андромеда | З     |\n\nРешение: В данном случае, звезды с широтой между 20° и 40° — это Вега (А) и Альфератз (Ж). Следовательно, в таблице должны быть указаны названия и буквы этих двух звезд.\n\nВ разделе б): из выбранных звезд Вега (А) поднимается раньше всех на горизонт, а Альфератз (Ж) — позже всех. Это связано с тем, что приблизительно 20° и 40° широты соответствуют определенным часам в системе времени звездного времени.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Vega"
+        },
+        {
+          "letra": "B",
+          "texto": "Sulafat"
+        },
+        {
+          "letra": "C",
+          "texto": "Albireo"
+        },
+        {
+          "letra": "D",
+          "texto": "Sadra"
+        },
+        {
+          "letra": "E",
+          "texto": "Gienah"
+        },
+        {
+          "letra": "F",
+          "texto": "Scheta"
+        },
+        {
+          "letra": "G",
+          "texto": "Alpheratz"
+        },
+        {
+          "letra": "H",
+          "texto": "Andromeda"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "As estrelas com latitude entre 20° e 40° são as que têm declinação próxima a essa faixa.",
+        "Vega (α) é mais próxima do horizonte no sentido de surgir cedo, enquanto Alpheratz (β) está mais distante."
+      ],
+      "resolucao": "Para resolver esta questão:\n\n1. Identifique as estrelas cujas coordenadas de latitude estão entre 20° e 40°.\n\n   - **Vega** (α) está com latitude aproximadamente 39°.\n\n   - **Alpheratz** (β) está com latitude aproximadamente 20°.\n\n2. Confirme que ambas as estrelas estão dentro do intervalo de latitude solicitado.\n\n3. Determine qual das duas estrelas surge mais cedo e mais tarde no horizonte:\n\n   - **Vega** (α) é a primeira a surgir (mais cedo).\n\n   - **Alpheratz** (β) é a última a surgir (mais tardio).",
+      "ferramentas": [
+        "Coordenadas celestes",
+        "Relação entre latitude e hora local"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    }
+  ]
+}

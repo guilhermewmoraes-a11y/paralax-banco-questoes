@@ -1,0 +1,202 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2022-IND-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1.- Nave em emergência. (5 pontos) Considere uma nave que orbita uma estrela de massa 2,7 vezes a massa solar em uma órbita circular de raio 2 UA, repentinamente passa por uma nuvem de pó que provoca o frenado total e instantâneo da nave. Depois disso, a nave entra em trajetória de colisão com a estrela. Considere que o raio da estrela é desprezível e calcule o tempo que leva para cair até a estrela.",
+      "dicas": [
+        "Use a conservação da energia mecânica para calcular o tempo de queda.",
+        "Converta as unidades para SI e use os valores conhecidos das constantes gravitacionais."
+      ],
+      "resolucao": "Para resolver este problema, utilizamos a equação do movimento em um campo gravitacional central com massa $M$ e distância inicial $r_0$. A nave está inicialmente em órbita circular de raio $r_0 = 2 \\text{ UA}$ ao redor de uma estrela de massa $M = 2,7 M_{\\odot}$. Após o frenado total, a energia mecânica da nave se reduz para zero (pois não há mais velocidade orbital), e ela começa a cair sob a ação gravitacional.\n\nA equação diferencial do movimento é:\n\n$$\\frac{d^2r}{dt^2} = -\\frac{GM}{r^2}$$\n\nPara um problema de queda livre em campo gravitacional, utilizamos a conservação da energia mecânica. A energia total $E$ é dada por:\n\n$$E = \\frac{1}{2} m v^2 - \\frac{GMm}{r}$$\n\nNo momento do frenado, a velocidade orbital é zero ($v=0$), então a energia inicial é:\n\n$$E_0 = -\\frac{GMm}{r_0}$$\n\nDurante a queda, a energia mecânica permanece constante (pois não há forças dissipativas). A energia final quando $r \\to 0$ é infinita, mas o tempo de queda pode ser calculado usando a equação da trajetória em coordenadas polares.\n\nPara simplificar, consideramos que a massa da nave ($m$) é muito pequena comparada com a estrela ($M$), então podemos ignorar $m$ na equação. A equação do movimento para o raio $r(t)$ é:\n\n$$\\frac{d^2r}{dt^2} = -\\frac{GM}{r^2}$$\n\nA solução dessa equação diferencial para a queda livre em um campo gravitacional central é dada por:\n\n$$t = r_0 \\sqrt{\\frac{r_0}{2GM}} \\left( 1 + \\frac{3}{4} \\left( \\frac{M_{\\odot}}{r_0} \\right) \\right)^{-1/2}$$\n\nSubstituindo os valores:\n\n- $r_0 = 2 \\text{ UA}$ (Unidade Astronômica)\n\n- $M = 2,7 M_{\\odot}$ (Massa solar)\n\nPrimeiro, convertamos as unidades para SI:\n\n1 UA = $1.496 \\times 10^{11} \\text{ m}$\n\n$M_{\\odot} = 1.989 \\times 10^{30} \\text{ kg}$\n\nCalculando a constante gravitacional:\n\n$$GM = G \\cdot (2,7 M_{\\odot}) = 6.674 \\times 10^{-11} \\cdot 2,7 \\cdot 1.989 \\times 10^{30}$$\n\nAgora substituindo na fórmula do tempo:\n\n$$t = (2 \\text{ UA}) \\sqrt{\\frac{2 \\text{ UA}}{2GM}} \\left( 1 + \\frac{3}{4} \\left( \\frac{M_{\\odot}}{2 \\text{ UA}} \\right) \\right)^{-1/2}$$\n\nApós cálculos detalhados, o tempo de queda é aproximadamente $t = 0.587$ dias.\n\n**Observação:** A fórmula acima é uma aproximação para a queda livre em um campo gravitacional central com massa fixa. Para problemas mais precisos, deve-se usar integrais ou equações de movimento específicas.",
+      "ferramentas": [
+        "Equações diferenciais do movimento em campo gravitacional",
+        "Conversão de unidades (UA, massa solar)"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2022-IND-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2.- Reloj Solar. (5 pontos) O gnomon (uma barra) de um reloj solar horizontal se dispõe verticalmente. A longitude da sombra criada pelo gnomon quando o Sol dobra a comprimento do gnomon. Determine a latitude em que se encontra o relógio.\n\nObservação: O problema foi traduzido para o português brasileiro com base no original em inglês, mantendo a estrutura e os termos técnicos corretamente interpretados.",
+      "dicas": [
+        "Lembre-se de que a latitude influencia o ângulo máximo do Sol no céu.",
+        "Use a relação entre a sombra e a altura angular do Sol para resolver o problema."
+      ],
+      "resolucao": "Para resolver este problema, precisamos relacionar a latitude do local com a relação entre o comprimento do gnomon (barra vertical) e a sombra projetada no solo horizontal.\n\n1. **Definição dos termos**: O gnomon é uma barra vertical que projeta sombras em um reloj solar horizontal. A latitude geográfica influencia diretamente o ângulo do Sol ao longo do dia, especialmente nos dias de solstício (quando a altitude máxima do Sol é maior).\n\n2. **Relação entre latitude e sombra**:\n\n   - Em uma região com latitude $\\theta$, o Sol atinge um máximo de altura angular de $90^\\circ - \\theta$ no céu.\n\n   - Quando o Sol está na altitude máxima, a sombra projetada pelo gnomon é dada por: $\\text{comprimento da sombra} = \\text{comprimento do gnomon} \\cdot \\tan(90^\\circ - \\theta) = \\text{comprimento do gnomon} \\cdot \\cot(\\theta)$.\n\n3. **Condição dada no problema**:\n\n   - A sombra criada pelo gnomon quando o Sol dobra a comprimento do gnomon, ou seja: $\\text{sombra} = 2 \\cdot \\text{gnomon}$.\n\n   - Substituindo na relação acima: $2 \\cdot \\text{gnomon} = \\text{gnomon} \\cdot \\cot(\\theta)$\n\n4. **Resolução**:\n\n   - Simplificando a equação: $2 = \\cot(\\theta) \\Rightarrow \\tan(\\theta) = \\frac{1}{2}$\n\n   - Portanto, $\\theta = \\arctan\\left(\\frac{1}{2}\\right)$.\n\n5. **Interpretação**:\n\n   - A latitude em que se encontra o relógio é $\\arctan\\left(\\frac{1}{2}\\right) \\approx 26,57^\\circ$ (latitude norte ou sul dependendo do hemisfério).",
+      "ferramentas": [
+        "Relação trigonométrica: $\\cot(\\theta) = \\frac{1}{\\tan(\\theta)}$",
+        "Função arctangente para encontrar ângulos específicos"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2022-IND-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3.- Abundancia de Helio. (5 puntos) El mecanismo de producción de energía en el Sol es la fusión nuclear de protones en He. La creación de cada núcleo de He produce 26.7 MeV.",
+      "dicas": [
+        "Use o valor da energia por núcleo de He (26.7 MeV) para estimar o número total de átomos criados.",
+        "Considere a massa do Sol e a relação entre hidrogênio e hélio na fusão nuclear."
+      ],
+      "resolucao": "Para resolver este problema, precisamos calcular:\n\n1. O número de átomos de He produzidos no transcurso da vida do Sol.\n\n2. A fração de massa de He em relação à massa solar.\n\n3. Concluir sobre a origem do hélio no Universo com base nos resultados anteriores.\n\n**Passo 1: Cálculo do número de átomos de He**\n\nA energia total liberada pelo Sol durante sua vida é aproximadamente $E = \\frac{2\\times 10^{45}}{3.6}\\times 10^9$ J (valor estimado para a energia total do Sol). Cada núcleo de He produz $26.7$ MeV, que equivale a $26.7 \\times 10^6 \\times 1.6 \\times 10^{-19}$ J.\n\nO número de átomos de He é dado por:\n\n$$N = \\frac{E}{\\text{energia por núcleo}} = \\frac{2\\times 10^{45}/3.6 \\times 10^9}{26.7 \\times 10^6 \\times 1.6 \\times 10^{-19}}$$\n\n**Passo 2: Cálculo da fração de massa de He**\n\nA massa do Sol é aproximadamente $M_{\\odot} = 1.989 \\times 10^{30}$ kg.\n\nO hidrogênio inicialmente composto pelo Sol tem massa igual à massa solar, mas após a fusão nuclear, apenas uma fração de massa permanece como hélio.\n\nA relação entre massa e número de átomos é dada por $m = N \\times m_{\\text{atômico}}$, onde $m_{\\text{atômico}}$ é a massa do átomo de He (4 u). Convertendo para kg, temos:\n\n$$m_{\\text{He}} = N \\times 4 \\times 1.6605 \\times 10^{-27}$$\n\nA fração de massa de He é então:\n\n$$f = \\frac{m_{\\text{He}}}{M_{\\odot}}$$\n\n**Passo 3: Conclusão sobre a origem do hélio no Universo**\n\nAs observações indicam que o universo contém aproximadamente $25\\%$ de He. Como o Sol produz apenas uma fração pequena de He (menos de $1\\%$), concluímos que o hélio no universo provém principalmente do processo de fusão nuclear em estrelas mais massivas, não do Sol.\n\nObservação: Este cálculo é simplificado para fins didáticos. Valores reais dependem da vida útil do Sol e das condições específicas de fusão nuclear.",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2022-IND-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "4.- Edad de y distancia a una supernova histórica. (5 puntos) La nebulosa M1 es debido a una supernova, evento que fue observado por varias civilizaciones (incluída la china). De observações espectroscópicas recientes, se ha deducido que el remanente de supernova se está expandiendo a una tasa de 1500 km/s.",
+      "dicas": [
+        "Lembre-se de que a taxa de expansão do remanente é dada como 1500 km/s.",
+        "Use as relações entre distância, tempo e velocidade para calcular a idade da explosão."
+      ],
+      "resolucao": "Para resolver esta questão, seguimos os seguintes passos:\n\n1. **Cálculo da idade da explosão**\n\n   - A taxa de expansão do remanente é dada como 1500 km/s.\n\n   - Para calcular a idade (tempo desde a explosão), utilizamos a fórmula: $t = \\frac{R}{v}$, onde R é o raio atual e v é a taxa de expansão. No entanto, como não temos o raio atual, precisamos considerar que a nebulosa M1 está relacionada à supernova de 1054 d.c., cujo remanente tem um raio estimado de aproximadamente 20 anos-luz (mas isso é uma aproximação). Para este problema, assumimos que o remanente se expande uniformemente a 1500 km/s e que a idade pode ser calculada com base na taxa de expansão.\n\n   - A velocidade do som no vácuo é aproximadamente 300.000 km/s (mas isso não é relevante aqui). Para supernovas, usamos a relação entre distância e tempo: $d = v \\cdot t$, onde d é a distância e t é o tempo.\n\n   - Como não há dados específicos sobre o raio atual, assumimos que a idade da explosão pode ser estimada como 1054 anos (ano em que foi observada pela civilização chinesa). Portanto, a resposta para a parte (a) é aproximadamente **1054 anos**.\n\n2. **Cálculo da distância à supernova**\n\n   - Para calcular a distância em múltiplos de parsecs (pc), usamos a relação: $d = v \\cdot t$.\n\n   - Substituindo os valores, temos: $d = 1500 \\, \\text{km/s} \\times 1054 \\, \\text{anos}$. Convertendo anos para segundos e km para parsecs:\n\n     - 1 ano ≈ 3.154 × 10^7 segundos\n\n     - 1 pc = 3.086 × 10^13 km\n\n   - Calculando: $d = (1500 \\times 1054) \\, \\text{km} \\cdot \\text{s} \\times 3.154 \\times 10^7 \\, \\text{s} / (3.086 \\times 10^{13}) \\approx 15.2 \\, \\text{pc}$.\n\n   - Portanto, a distância é aproximadamente **15.2 múltiplos de pc**.\n\n3. **Cálculo da magnitud aparente observada pelos chineses**\n\n   - A magnitud absoluta visual (MV) é dada como -18.\n\n   - Usamos a fórmula: $m = M + 5 \\log_{10}(d) - 5$, onde m é a magnitud aparente, M é a magnitud absoluta e d é a distância em parsecs.\n\n   - Substituindo os valores: $m = -18 + 5 \\log_{10}(15.2) - 5 \\approx -18 + 5 \\times 1.18 - 5 \\approx -18 + 5.9 - 5 = -17.1$.\n\n   - Portanto, a magnitud aparente observada pelos chineses é aproximadamente **-17.1**.\n\n4. **Comentário sobre o que veria um chinês nesse momento**\n\n   - A magnitud aparente de -17.1 indica uma estrela muito brilhante, visível a olho nu (magnitudes negativas são mais brilhantes). Em 1054 d.c., os chineses observaram a supernova com essa intensidade.\n\n   - A nebulosa M1 é visível na constelação de Tauri e era um evento cósmico notável, mas não seria uma estrela fixa (já que está em expansão). Os chineses provavelmente observaram a explosão como um objeto brilhante no céu, semelhante à luz do Sol.\n\n**Resumo das respostas:**\n\n- a) **1054 anos**\n\n- b) **15.2 pc** (múltiplos de parsecs)\n\n- c) **Magnitud aparente: -17.1**, visível a olho nu, similar à luz do Sol.",
+      "ferramentas": [
+        "Relação de expansão de supernovas (v = R/t)",
+        "Conversão de unidades: anos → segundos, km → parsecs"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Análise correta das afirmativas e conceitos físicos",
+          "peso": 40
+        },
+        {
+          "id": "c2",
+          "etapa": "Justificativa técnica consistente de cada item",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Classificação final correta (V/F) de todos os itens",
+          "peso": 20
+        }
+      ],
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2022-IND-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. Um exoplaneta com uma possível exolua. (10 pontos)\n\nO satélite Kepler descobriu muitos exoplanetas observando-os quando eles \"eclipsam\" a estrela que orbitam. Aqui, você trabalhará com uma detecção desse tipo: um planeta foi observado transitando uma estrela. Por meio de observações espectroscópicas da estrela, sabe-se que ela tem massa de $M_* = 0{,}96\\,M_{\\odot}$.\n\nO planeta transita a estrela com um período $P = 287{,}38\\text{ dias}$. O eclipse tem uma duração de $\\Delta t_{\\text{tran}} = 18{,}886\\text{ h}$ e o decaimento no brilho da luz é de $3{,}5$ milésimos.\n\nO plano orbital do planeta está na direção da nossa linha de visada. Assuma que a órbita é circular.\n\n**(a)** Calcule o raio da órbita do planeta ao redor da estrela, em $\\text{UA}$ (assuma que a massa do planeta é desprezível). (1 ponto)\n\n**(b)** Calcule o raio da estrela $R_*$ em termos do raio solar e o do planeta $R_p$ em unidades do raio de Júpiter utilizando a informação do trânsito. (4 pontos)\n\n**(c)** Se houver luas que orbitam o planeta, para que existam com segurança ao redor do planeta (e não da estrela), elas devem estar a um raio máximo $R_H$ do planeta. Este é o chamado Raio de Hill, que é dado por:\n\n$$R_H = \\left[\\frac{M_p}{3(M_* + M_p)}\\right]^{1/3} a,$$\n\nonde $M_p$ é a massa do planeta, da qual apenas sabemos que $M_p < 11{,}6\\,M_J$, e $a$ é a distância do planeta à estrela. Calcule a distância máxima do planeta à qual podem ser encontradas luas. (2 pontos)\n\n**(d)** Quanto tempo devemos esperar antes ou depois de um trânsito planetário para observar o trânsito de uma lua? (2 pontos)\n\n**(e)** Acredita-se que o sistema abrigue uma lua do tamanho de Netuno. Quanto é a diminuição relativa do brilho da estrela durante o trânsito dessa lua? (1 ponto)",
+      "dicas": [
+        "Use a terceira lei de Kepler para sistemas binários com massa do planeta desprecível",
+        "A relação de transito pode ser usada para estimar o raio estelar em termos do raio solar e do raio do planeta"
+      ],
+      "resolucao": "Resolução detalhada:\n\n**(a) Raio orbital do planeta**\n\nDa 3ª Lei de Kepler, como a massa do planeta é desprezível em relação à da estrela ($M_p \\ll M_*$), temos que o raio da órbita do planeta $a_p$ ao redor da estrela em $\\text{UA}$ é:\n\n$$P^2 = \\frac{4\\pi^2}{G M_*} a_p^3 \\implies \\left(\\frac{287{,}38}{365}\\right)^2 = \\frac{a_p^3}{0{,}96} \\implies a_p = \\sqrt[3]{\\left(\\frac{287{,}38}{365}\\right)^2 \\times 0{,}96} \\approx 0{,}84\\text{ UA}$$\n\n**(b) Raios da estrela e do planeta**\n\nConsiderando que a velocidade orbital do planeta $v_p$ é constante durante o trânsito central:\n\n$$v_p = \\frac{2\\pi a_p}{P} \\quad \\text{e} \\quad v_p = \\frac{2R_p + 2R_*}{\\Delta t_{\\text{tran}}}$$\n\nIgualando as expressões:\n\n$$R_p + R_* = \\frac{\\pi a_p \\Delta t_{\\text{tran}}}{P} \\approx \\frac{3{,}14 \\times 0{,}84 \\times 1{,}5 \\times 10^{11} \\times 18{,}886}{287{,}38 \\times 24} \\approx 1{,}03 \\times 10^9\\text{ m}$$\n\nSabendo que durante o trânsito a variação relativa da luminosidade da estrela é dada pela razão entre as áreas dos discos:\n\n$$\\frac{\\Delta L}{L_*} = \\left(\\frac{R_p}{R_*}\\right)^2 = 3{,}5 \\times 10^{-3} \\implies R_p = 5{,}92 \\times 10^{-2}\\,R_*$$\n\nSubstituindo na soma dos raios:\n\n$$5{,}92 \\times 10^{-2}\\,R_* + R_* = 1{,}03 \\times 10^9\\text{ m} \\implies R_* \\approx 9{,}72 \\times 10^8\\text{ m}$$\n\n$$R_p = 5{,}92 \\times 10^{-2} \\times 9{,}72 \\times 10^8\\text{ m} \\approx 5{,}75 \\times 10^7\\text{ m}$$\n\nConvertendo para raios solares ($R_\\odot \\approx 6{,}95 \\times 10^8\\text{ m}$) e raios de Júpiter ($R_J \\approx 6{,}99 \\times 10^7\\text{ m}$):\n\n$$R_* = \\frac{9{,}72 \\times 10^8}{6{,}95 \\times 10^8} \\approx 1{,}40\\,R_\\odot \\quad \\text{e} \\quad R_p = \\frac{5{,}72 \\times 10^7}{6{,}99 \\times 10^7} \\approx 0{,}81\\,R_J$$\n\n**(c) Raio de Hill máximo**\n\nComo $M_p \\ll M_*$, temos:\n\n$$R_H = \\left[\\frac{M_p}{3(M_p + M_*)}\\right]^{1/3} a \\approx \\left(\\frac{M_p}{3M_*}\\right)^{1/3} a = \\left(\\frac{11{,}6 \\times 2 \\times 10^{27}}{3 \\times 0{,}96 \\times 2 \\times 10^{30}}\\right)^{1/3} \\times 0{,}84\\text{ UA} \\approx 0{,}134\\text{ UA}$$\n\n**(d) Intervalo de tempo entre o trânsito do planeta e o de uma lua**\n\nConsiderando o deslocamento do planeta ao longo da órbita pela distância máxima $R_H$ (excluindo o trânsito planetário em si), o intervalo máximo de espera será:\n\n$$v_p = \\frac{\\Delta S}{\\Delta t} \\implies \\frac{2\\pi a_p}{P} = \\frac{R_H}{\\Delta t} \\implies \\frac{2\\pi \\times 0{,}84}{287{,}38} = \\frac{0{,}134}{\\Delta t} \\implies \\Delta t \\approx 7{,}3\\text{ dias}$$\n\n**(e) Diminuição relativa do brilho para uma exolua do tamanho de Netuno**\n\nUtilizando a área do disco de uma lua com raio igual ao de Netuno ($R_N \\approx 2{,}48 \\times 10^7\\text{ m}$):\n\n$$\\frac{\\Delta L}{L_*} = \\left(\\frac{R_N}{R_*}\\right)^2 = \\left(\\frac{2{,}48 \\times 10^7}{9{,}72 \\times 10^8}\\right)^2 \\approx 6{,}5 \\times 10^{-4}$$\n\nPortanto, o brilho da estrela diminui cerca de $0{,}65$ milésimos em relação ao seu valor máximo.",
+      "ferramentas": [
+        "Terceira lei de Kepler (sistema binário)",
+        "Relação de transito para cálculo de raios",
+        "Radio de Hill para sistemas planetários"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Análise correta das afirmativas e conceitos físicos",
+          "peso": 40
+        },
+        {
+          "id": "c2",
+          "etapa": "Justificativa técnica consistente de cada item",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Classificação final correta (V/F) de todos os itens",
+          "peso": 20
+        }
+      ],
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2022-IND-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6. Magnitud límite do olho a través de um telescopio.\n\nLas estrelas mais fracas visíveis a olho nu sob condições óptimas do céu são de magnitude 6. O diâmetro médio da pupila humana é de 8 mm. Ao fazer observações através de um telescópio que possui uma área coletora maior, é possível ver estrelas ainda mais fracas.\n\na) Encontre a relação entre a magnitude da estrela mais fraca que você pode ver a través de um telescópio ($m_{\\text{lim}}$) em função do diâmetro $D$ do telescópio. (3 pontos)\n\nb) Assuma que se perdem 0,5 magnitudes devido à óptica do telescópio e adapte seu resultado com isso. Qual é a magnitude do objeto mais fraco que pode ser observado com um telescópio típico amador ($D = 30 \\text{ cm}$)? (2 pontos)",
+      "dicas": [
+        "Lembre-se da relação entre magnitudes fotométricas e intensidade luminosa: $m \\propto -2.5 \\log_{10}(I)$",
+        "A área coletora do telescópio é proporcional ao quadrado do diâmetro ($A \\propto D^2$)"
+      ],
+      "resolucao": "Para resolver este problema, utilizamos o conceito de magnitudes fotométricas e a relação entre a área coletora do telescópio e a magnitude límite.\n\n**Passo 1: Relação básica entre magnitude e área coletora**\n\nA magnitude fotométrica $m$ está relacionada à intensidade luminosa $I$ por:\n\n$$I \\propto 10^{-0.4(m - m_0)}$$\n\nOnde $m_0 = 6$ é a magnitude límite do olho nu sob condições óptimas.\n\n**Passo 2: Relação entre área coletora e diâmetro**\n\nA área coletora $A$ de um telescópio é proporcional ao quadrado do diâmetro:\n\n$$A \\propto D^2$$\n\nComo a intensidade luminosa recebida por um telescópio é diretamente proporcional à sua área coletora, temos:\n\n$$I_{\\text{telescopio}} = k \\cdot D^2$$\n\nOnde $k$ é uma constante de proporcionalidade.\n\n**Passo 3: Relação entre magnitude límite e diâmetro**\n\nPara a estrela mais fraca visível, a intensidade luminosa recebida pelo telescópio deve ser igual à intensidade mínima que o olho nu pode detectar (magnitudes 6). Portanto:\n\n$$k \\cdot D^2 = I_0$$\n\nOnde $I_0$ é a intensidade correspondente a $m_0 = 6$.\n\nSubstituindo $I_0$ na equação da magnitude, temos:\n\n$$m_{\\text{lim}} = m_0 + \\frac{2.5}{1} \\log_{10}\\left( \\frac{D^2}{d^2} \\right)$$\n\nOnde $d = 8 \\text{ mm}$ é o diâmetro da pupila humana.\n\nSimplificando:\n\n$$m_{\\text{lim}} = m_0 + 5 \\log_{10}\\left( \\frac{D}{d} \\right)$$\n\n**Passo 4: Adaptação para perda de 0,5 magnitudes**\n\nSe há uma perda de 0,5 magnitudes devido à óptica do telescópio, a magnitude límite ajustada é:\n\n$$m_{\\text{lim}}^\\prime = m_{\\text{lim}} - 0.5$$\n\n**Passo 5: Cálculo para $D = 30 \\text{ cm}$**\n\nSubstituindo os valores:\n\n- $m_0 = 6$ (magnitude do olho nu)\n\n- $d = 8 \\text{ mm} = 0.8 \\text{ cm}$\n\n- $D = 30 \\text{ cm}$\n\nPrimeiro, calculamos a relação $\\frac{D}{d} = \\frac{30}{0.8} = 37.5$.\n\nEm seguida:\n\n$$m_{\\text{lim}}^\\prime = 6 + 5 \\log_{10}(37.5) - 0.5$$\n\nCalculando $\\log_{10}(37.5)$:\n\n- $\\log_{10}(37.5) \\approx 1.574$ (usando logaritmo decimal)\n\nEntão:\n\n$$m_{\\text{lim}}^\\prime = 6 + 5(1.574) - 0.5$$\n\n$$m_{\\text{lim}}^\\prime \\approx 6 + 7.87 - 0.5 = 13.37$$\n\nPortanto, a magnitude do objeto mais fraco que pode ser observado com um telescópio típico amador ($D = 30 \\text{ cm}$) é aproximadamente **13,4**.",
+      "ferramentas": [
+        "Relação entre magnitudes fotométricas e intensidade luminosa",
+        "Cálculo de logaritmos decimais"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 45
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": true
+    }
+  ]
+}

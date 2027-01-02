@@ -1,0 +1,434 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2020-2020P2GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "1. (Massa de Aglomerados de Gal´axias Observados em Raio-X - 12 pontos) Na prova do ano passado, calculamos a massa do aglomerado de Coma usando o teorema do virial para gal´axias do aglomerado. O teorema do virial relaciona a energia cin´etica `a energia potencial gravitacional do aglomere\n\ndo, assim o movimento das gal´axias reflete a massa total do aglomerado. Como o astrof´ısico Fritz Zwicky percebeu, essa massa total ´e muito maior do que a massa medida atrav´es da luminosidade das gal´axias que s˜ao membros do aglomerado, indicando que existe uma massa \"invis´ıvel\" ou faltante. Uma boa parte dessa massa faltante ´e, a agora famosa e ex´otica, mat´eria escura. Mas um outro bom bocado dessa massa faltante ´e feita de mat´eria bariˆonica, mas invis´ıvel `a fotometria tradicional no ´optico. Uma dessas componentes est´a em estrelas desgarradas que comp˜oem a luz difusa ou luz intra-aglomerados, cujo brilho superficial ´e t˜ao fraco – imagine um punhado de estrelas salpicado no volume de um aglomerado – que apenas mais recentemente come¸cou a ser observada de forma corriqueira. A outra componente bariˆonica invis´ıvel ´e o g´as quente dentro do aglomerado. Provavelmente produzido por explos˜oes de supernovas nas gal´axias e material ejetado pelo n´ucleos ativos de gal´axias. Esse g´as ´e t˜ao quente que emite no raio-X. Da mesma forma que o movimento de gal´axias \"pesa\"o aglomerado, o movimento dos el´etrons no g´as quente intra-aglomerado, sua energia cin´etica e brilho associado tamb´em pode \"pesar\"o aglomere\n\ndo.\n\nConsiderando que o aglomerado de gal´axias de Coma ´e uma esfera de hidrogˆenio ionizado de raio 3 Mpc, temperatura $8,8 \\times 10^7$ K, luminosidade de raio-X $L_X = 5 \\times 10^{44}$ erg s$^{-1}$ e dado que a densidade de luminosidade ´e dada por $L_{\\text{vol}} = 1,42 \\times 10^{-27} n_e^2 T^{1/2}$ erg s$^{-1}$ cm$^{-3}$, onde $n_e$ ´e a densidade num´erica de el´etrons livres e $T$ ´e a temperatura do g´as.\n\n(a) (3 pontos) Expresse a luminosidade de raio-X do g´as em termos da densidade de luminosidade.\n\n(b) (3 pontos) Calcule a densidade de el´etrons livre.\n\n(c) (3 pontos) Estime a massa do aglomerado em massas solares usando a massa do hidrogˆenio como referˆencia ($m_H = 1,673534 \\times 10^{-24}$ g; $M_{\\text{Sol}} = 1,989 \\times 10^{33}$ g; $1$ pc $= 3,0857 \\times 10^{18}$ cm).\n\n(d) (3 pontos) Compare a massa calculada acima com a massa estimada atrav´es da luminosidade das gal´axias ($1,5 \\times 10^{13} M_{\\text{d}}$), ela ´e maior ou menor?",
+      "dicas": [
+        "Lembre-se de que o aglomere\n\ndo é uma esfera, então use fórmula do volume esférica",
+        "A densidade numérica $n_e$ está relacionada à luminosidade por $L_{\\text{vol}} = 1,42 \\times 10^{-27} n_e^2 T^{1/2}$"
+      ],
+      "resolucao": "Solution:\n\n(a)\n\nConsiderando o g´as quente do aglomerado como uma esfera de hidrogˆenio ionizado podemos escrever que:\n\n$$L_X = \\frac{4}{3}\\pi R^3 L_{\\text{vol}}$$\n\n(b)\n\nIsolando $n_e$ na express˜ao do item anterior e substituindo os valores:\n\n$$n_e = \\frac{d}{3L_X} \\cdot \\frac{1,42 \\times 10^{-27} \\cdot T^{1/2}}{4\\pi R^3}$$\n\n$n_e = 1,06 \\times 10^{-4}$ cm$^{-3}$\n\n(c)\n\nMultiplicando a densidade num´erica $n_e$ pelo volume da esfera de g´as e pela massa do ´atomo de Hidrogˆenio, j´a que para cada el´etron no g´as quente, existe um pr´oton associado a ele, podemos calcular:\n\n$$M_{\\text{g\"as}} = \\frac{4}{3}\\pi R^3 n_e m_H$$\n\n$M_{\\text{g\"as}} = 2,96 \\times 10^{14} M_d$\n\n(d)\n\nA massa do g´as quente intra-aglomerado ´e bem maior que a massa estimada atrav´es da luz vis´ıvel.",
+      "ferramentas": [
+        "Fórmula do volume esférica: $V = \\frac{4}{3}\\pi R^3$",
+        "Relação entre densidade numérica de elétrons e luminosidade: $L_{\\text{vol}} = 1,42 \\times 10^{-27} n_e^2 T^{1/2}$"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Expressão da luminosidade em termos de densidade de luminosidade",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo da densidade numérica de elétrons livres",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Estimação da massa do aglomerado em massas solares",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Comparação com a massa estimada por luminosidade das galáxias",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Espectroscopia e Evolução Estelar",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020P2GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. (As Coordenadas - 12 pontos) No dia 21 de mar\\u00e7o `as 0:00 UTC Lais e Katarine decidiram fazer observa\\u00e7oes astron\\u00f3micas na regi\\u00e3o do polo geogr\\u00e1fico norte. Lais posicionou-se exatamente no polo e Katarine ficou em um local com latitude igual a 89\\u00b0N e longitude igual a 0\\u00b0. Uma estrela estava a uma altura de 89\\u00b0 tanto para Katarine quanto para Lais nesse momento. Quais s\\u00e3o as coordenadas equatoriais universais dessa estrela?\n\nImportante: Existem duas respostas poss\\u00edveis para essa quest\\u00e3o. O aluno deve apresentar as duas respostas para obter a pontua\\u00e7ao completa.",
+      "dicas": [
+        "Lembre-se que a altura de uma estrela é igual à sua declinação menos a latitude do observador (ou vice-versa).",
+        "No dia 21 de março, o Sol está no meridiano oposto ao Meridiano de Greenwich."
+      ],
+      "resolucao": "Solution:\n\nSe a estrela estiver a 1\\u207b do z\\u00eanite tanto para Lais quanto para Katarine, ela deve estar exatamente no z\\u00eanite para um observador que estiver a 1\\u207b das duas astr\\u00f3nomas.\n\nComo esse observador estiver a 1\\u207b do polo norte, sua latitude é igual a 89\\u00b0N.\n\n• Os pontos P1 e P2 s\\u00f5o as poss\\u00edveis localiza\\u00e7oes de um observador para o qual a estrela em quest\\u00e3o estaria no z\\u00eanite no instante dessa observa\\u00e7ao.\n\n• Como todos os lados do tri\\u00e2ngulo correspondem a arcos de 1\\u00b0, o tri\\u00e2ngulo é equil\\u00e1tero e seus õngulos internos s\\u00f3o iguais a 60\\u00b0.\n\n• Contudo, o tri\\u00e2ngulo é esf\\u00e9rico e n\\u00e3o plano, os õngulos internos s\\u00f3o um pouco maiores que 60\\u00b0. Dessa forma, o valor obtido para os õngulos internos com a lei dos cossenos para tri\\u00e2ngulos esf\\u00e9ricos é de 60.0025\\u00b0.\n\n• Dessa forma, os dois valores poss\\u00edveis para a longitude do observador s\\u00f3o \\lambda_1 = 60\\u00b0E e \\lambda_2 = 60\\u00b0W.\n\n• É conveniente converter esses valores para horas. Portanto, \\lambda_1 = 4h e \\lambda_2 = 4h (mas com direcoes opostas).\n\nAgora, é poss\\u00edvel encontrar as coordenadas equatoriais universais da estrela. Como ela estiver no z\\u00eanite para um observador com latitude de 89\\u00b0N, sua declina\\u00e7ao é igual a 89\\u00b0N.\n\nPara obter a ascens\\u00e3o reta, é necessario considerar que em 21 de mar\\u00e7o, a ascens\\u00e3o reta do Sol é igual a 0h. Como o Sol estiver no meridiano oposto ao meridiano local para um observador no Meridiano de Greenwich, a ascens\\u00e3o reta que corresponde a esse meridiano local é igual a 12h.\n\nAgora, é poss\\u00edvel obter os dois valores poss\\u00edveis para a ascens\\u00e3o reta:\n\n\\alpha_1 = 12h + \\lambda_1 = 12h - 4h = 8h\n\n\\alpha_2 = 12h + \\lambda_2 = 12h + 4h = 16h\n\nDessa forma, as poss\\u00edveis coordenadas equatoriais universais da estrela s\\$u00e3o \\delta = 89$\\u00b0N $e \\alpha = 8h ou \\delta = 89$\\u00b0N $e \\alpha = 16h$.$\n\n![Figura 1 (Página 3)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p2ga_q02_fig1.png)",
+      "ferramentas": [
+        "Triângulo esférico para calcular posições astronômicas",
+        "Relação entre latitude e declinação (altura da estrela)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificar que a estrela está no zênite para um observador com latitude 89°N",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular as duas possíveis longitudes do observador (60°E e 60°W)",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Converter as longitudes para horas (4h e -4h) e determinar a ascensão reta",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Apresentar corretamente as duas coordenadas equatoriais universais",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020P2GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "3. (Exoplaneta - 12 pontos) Um exoplaneta foi descoberto orbitando uma estrela E, da sequência principal, que encontra-se a 310 anos-luz de distância da Terra. Estudos anteriores sobre essa estrela mostraram que sua temperatura efetiva era cerca de 7350 K.\n\nO exoplaneta foi descoberto a partir do método de trânsito. Notou-se que o fluxo da estrela, que era de $3,\\;76 \\cdot 10^8$ W/m² quando o exoplaneta não estava na frente, diminuía um centésimo durante o trânsito.\n\nEncontre o raio do planeta em km.",
+      "dicas": [
+        "Use a relação entre o fluxo da estrela e o raio para encontrar $R_E$.",
+        "O decréscimo de um centésimo do fluxo corresponde à área ocultada pelo planeta."
+      ],
+      "resolucao": "Para determinar a relação entre os raios do planeta e da estrela utilizaremos o decréscimo do fluxo durante o trânsito.\n\nSabemos que o fluxo diminui cerca de um centésimo do fluxo total da estrela. Esse valor corresponde ao fluxo da área da estrela que foi ocultada pelo planeta, portanto possui o mesmo tamanho do planeta.\n\nSendo $F_0$ o fluxo total da estrela, $d$ a distância da estrela à Terra, $R_p$ o raio do exoplaneta e $R_E$ o raio da estrela:\n\n$$\\frac{1}{100} F_0 = \\frac{4\\pi R^2_p \\sigma T_{eff}^4}{4\\pi d^2}$$\n\nSabendo que $F_0 = \\frac{4\\pi R_E^2 \\sigma T_{eff}^4}{4\\pi d^2}$, temos:\n\n$$R_p = \\frac{R_E}{10}$$\n\nAgora precisamos encontrar o valor de $R_E$ para substituir na relação anterior.\n\nTemos as informações do fluxo total da estrela que chega na Terra, a distância dela até nós e sua temperatura. Basta substituir na expressão para o fluxo e encontraremos o valor desejado.\n\n$$F_0 = \\frac{4\\pi R_E^2 \\sigma T_{eff}^4}{4\\pi d^2} \\Rightarrow R_E = \\sqrt[3]{\\frac{F_0 d^2}{\\sigma T_{eff}^4}}$$\n\nSubstituindo os valores:\n\n$R_E = \\sqrt[3]{\\frac{(3,76 \\cdot 10^8) (2,93 \\cdot 10^{18})^2}{5,67 \\cdot 10^{-8} (7350)^4}} = 4,42 \\cdot 10^7$ km\n\nPortanto:\n\n$R_p = \\frac{R_E}{10} = 4,42 \\cdot 10^6$ km",
+      "ferramentas": [
+        "Relação de fluxo estelar com raio e temperatura",
+        "Cálculo da distância angular"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificar a relação entre o decréscimo do fluxo e o raio do planeta",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular o raio da estrela usando os dados fornecidos",
+          "peso": 60
+        },
+        {
+          "id": "c3",
+          "etapa": "Aplicar a relação encontrada para encontrar o raio do planeta",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020P2GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "4. (Petstars - 12 pontos) Carrit é um astrônomo com muita experiência em observação noturna.\n\nEle conseguiu identificar um sistema formado por 3 estrelas, nomeando-as Francis, Luke e Hulk.\n\nSabendo que o mínimo fluxo possível proveniente do sistema é $1,41 \\times 10^{-5} \\text{ W/m}^2$, que as estrelas Luke e Hulk são iguais, e que o raio de Francis é o dobro do raio de Luke, qual é a temperatura de Hulk?\n\nDados:\n\n$T_{\\text{Francis}} = 20000 \\text{ K}$\n\n$R_{\\text{Luke}} = 7,50 \\times 10^{10} \\text{ m}$\n\nDistância do sistema $= 100 \\text{ pc}$",
+      "dicas": [
+        "O fluxo mínimo ocorre quando as estrelas Luke e Hulk eclipsam Francis sem eclipsarem entre si.",
+        "Use a relação de proporcionalidade do fluxo com a área visível da estrela para calcular o fluxo total."
+      ],
+      "resolucao": "Solution:\n\nPrimeiramente, é válido observar que o caso em que o fluxo é mínimo acontece quando as estrelas Luke e Hulk estão eclipsando Francis ao mesmo tempo, e elas não eclipsam entre si. A seguir, segue a demonstração de que esse é o caso de fluxo mínimo:\n\nSuponha que a temperatura de Luke e Hulk seja maior que a temperatura de Francis. Então, o fluxo total é maior ou igual a:\n\n$F_{\\text{min}} \\geq \\frac{R^2_{\\text{Francis}}}{d^2} \\sigma T^4_{\\text{Francis}} = 2,14 \\times 10^{-5}$\n\nAbsurdo!\n\nPortanto, a temperatura de Luke e Hulk é com certeza menor que $20000 \\text{ K}$.\n\nSuponha agora que na situação de mínimo, Luke e Hulk eclipsam Francis e elas também eclipsam entre si. Definimos então a temperatura de Hulk e Francis. Agora, se as estrelas tiverem dispostas de maneira que elas eclipsam Francis, e não eclipsam entre si, o novo fluxo será menor do que o antigo. Ou seja, o antigo não era mínimo. Absurdo! Então, com certeza o caso de mínimo acontece como dito anteriormente.\n\nVamos então calcular, nessa situação, o fluxo de cada uma dessas estrelas. Como o fluxo é proporcional à área visível da estrela, temos:\n\n• Para Francis, como está sendo eclipsada pelas duas outras estrelas, sua área visível será a sua área total menos a área das duas outras estrelas.\n\n$F_{\\text{Francis}} = \\frac{R^2_{\\text{Francis}}}{d^2} \\sigma T^4_{\\text{Francis}} \\times \\left(1 - \\frac{R^2_{\\text{Luke}} + R^2_{\\text{Hulk}}}{R^2_{\\text{Francis}}}\\right)$\n\n• Como Hulk e Luke não estão sendo eclipsadas, podemos calcular normalmente o fluxo delas.\n\n$F_{\\text{Luke}} = F_{\\text{Hulk}} = \\frac{R^2_{\\text{Luke}}}{d^2} \\sigma T^4_{\\text{Luke}}$\n\nA soma desses fluxos é o que foi observado por Carrit. Portanto, utilizando os valores do enunciado:\n\n$1,41 \\times 10^{-5} \\text{ W/m}^2 = F_{\\text{Francis}} + F_{\\text{Luke}} + F_{\\text{Hulk}} = \\frac{R^2_{\\text{Luke}}}{d^2} \\sigma (2T^4_{\\text{Francis}} + 2T^4_{\\text{Luke}})$\n\nResolvendo, obtemos $T_{\\text{Luke}} = T_{\\text{Hulk}} = 15000 \\text{ K}$",
+      "ferramentas": [
+        "Cálculo de fluxo estelar (Ley de Stefan-Boltzmann)",
+        "Análise de eclipses em sistemas trinários"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação do caso mínimo",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo do fluxo de Francis com eclipses",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Relacionamento entre as estrelas e resolução",
+          "peso": 40
+        },
+        {
+          "id": "c4",
+          "etapa": "Verificação da coerência física",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020P2GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "5. (Satélite - 12 pontos) Katarine, realizando um projeto de sua universidade, lança um satélite cuja órbita final é circular de raio $r_1 = 0,70 \\text{ UA}$ ao redor do Sol, no mesmo plano da órbita terrestre e translação no mesmo sentido que o de nosso planeta. A sonda emite luzes de sinalização com comprimento de onda de laboratório $\\lambda_0 = 550 \\text{ nm}$. Assuma que a órbita da Terra também seja circular e determine o maior desvio $\\Delta\\lambda$ da luz emitida pelo satélite quando medido pela universitária.",
+      "dicas": [
+        "Lembre-se que a velocidade orbital de um corpo em órbita circular é dada por $v = \\sqrt{GM/r}$.",
+        "O desvio Doppler máximo ocorre quando o ângulo entre as direções das velocidades radiais é zero."
+      ],
+      "resolucao": "Solution:\n\nDa equação de Desvio Doppler:\n\n$$\\Delta\\lambda = \\frac{v_r}{c} \\lambda_0$$\n\nConsidere o esquema abaixo para um instante genérico:\n\nPodemos calcular a velocidade radial relativa $v_r$:\n\n$$v_r = v_1 \\cos \\beta - v_2 \\cos \\epsilon$$\n\nAinda do triângulo dado, encontra-se a relação entre $\\beta$ e $\\epsilon$:\n\n$$\\gamma = 90^\\circ - \\beta$$\n\n$$\\frac{r_1}{r_2} = \\cos \\beta$$\n\nDe modo que a expressão para a velocidade radial será:\n\n$$v_r = \\left( v_1 - v_2 \\frac{r_1}{r_2} \\right) \\cos \\beta$$\n\nO valor máximo dessa expressão ocorre quando $\\beta = 0^\\circ$. Retomando-se o desvio $\\Delta\\lambda$:\n\n$$\\Delta\\lambda_{\\text{max}} = \\frac{\\lambda_0}{c} \\left( v_1 - v_2 \\frac{r_1}{r_2} \\right)$$\n\nComo as órbitas são circulares:\n\n$$v_1 = \\sqrt{\\frac{GM}{r_1}} = 35,6 \\text{ km/s}$$\n\n$$v_2 = \\sqrt{\\frac{GM}{r_2}} = 29,8 \\text{ km/s}$$\n\nAssim, $\\Delta\\lambda_{\\text{max}} = 0,027 \\text{ nm}$\n\n![Figura 1 (Página 6)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p2ga_q05_fig1.png)",
+      "ferramentas": [
+        "Equação de Kepler para órbitas circulares",
+        "Desvio Doppler relativo"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Aplicar a equação do desvio Doppler para calcular o desvio máximo da luz emitida pelo satélite.",
+          "peso": 35
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular as velocidades orbitais das órbitas terrestre e do satélite usando a relação de Kepler (órbita circular).",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Determinar o valor máximo da expressão para $ v_r $, considerando que as órbitas são circulares e no mesmo plano.",
+          "peso": 35
+        },
+        {
+          "id": "c4",
+          "etapa": "Realizar os cálculos numéricos finais com precisão adequada para obter o desvio máximo $ \\Delta\\lambda_{\\text{max}} $.",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020P2GA-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020p2ga_q06_fig1.png",
+          "legenda": "Figura 1 (Página 7)"
+        }
+      ],
+      "enunciado": "6. (Procura pela Galáxia mais Distante - 30 pontos) Em 2020, o Telescópio Espacial Hubble (HST) completou 30 anos em órbita. Uma de suas observações mais emblemáticas foi a imagem do Campo Profundo do Hubble (em inglês, Hubble Deep Field) que registrou cerca de 3 mil galáxias muito distantes por volta de redshift z ≈ 6. Redshift (z), ou desvio padrão para o vermelho, é a quantidade relacionada a velocidade de afastamento da galáxia por conta da expansão do universo, descoberta por Edwin Hubble, e cuja fórmula é dada por: z = (λm - λr)/λr; onde temos o comprimento de onda medido λm e em repouso λr. A atualização do HST com uma nova câmera que observa nos comprimentos de onda mais longos do infravermelho, possibilitou explorar o universo ainda mais distante, encontrando a galáxia mais distante até hoje, GN-z11, em z ≈ 11,09, através da medida de uma quebra no contínuo de seu espectro no comprimento de onda em 1,47 micrômetros.",
+      "dicas": [
+        "Lembre-se que o redshift z é definido como z = (λm - λr)/λr, onde λm é o comprimento de onda medido e λr é o comprimento de onda em repouso.",
+        "A expansão do universo não implica que a luz viaje mais rápido do que a velocidade da luz, mas sim que a distância entre objetos aumenta com o tempo."
+      ],
+      "resolucao": "a) Usando a fórmula z = (λm - λr)/λr onde z = 11,09 e λm = 1,47 µm, podemos reescrever como\n\n$$\\lambda r = \\lambda m / (1 + z) = 1,47.10^-6 / (1 + 11,09) = 1,21588.10^-7 ≈ 1216 Å$$\n\nb) Utilizando a mesma fórmula:\n\n– Para o filtro em 6000 Å, o redshift é de 3,93\n\n– Para o filtro em 8000 Å, o redshift é de 5,58\n\nc) A resposta está na expansão do universo, que aumentou a distância da galáxia no tempo em que sua luz levou para chegar até nós.\n\nd) Desconsiderando que muitos dos objetos são invisíveis por não estarem na faixa de comprimento de onda do instrumento (visível) e a baixa representatividade do universo local de um campo minúsculo escolhido para explorar o universo distante, podemos multiplicar o número de galáxias pelo número de áreas que cabem no céu, ou 3000 por 24000000, o que resulta em 72 bilhões de galáxias. Curiosamente, o Legacy Survey of Space and Time do Observatório Vera Rubin no Chile vai observar cerca de 20 bilhões de galáxias em cerca de metade do céu, pois ainda não alcança a mesma profundidade do HUDF.",
+      "ferramentas": [
+        "Fórmula do redshift: z = (λm - λr)/λr",
+        "Conversão de unidades: 1 micrômetro = 10^4 Angstroms"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Análise correta das afirmativas e conceitos físicos",
+          "peso": 40
+        },
+        {
+          "id": "c2",
+          "etapa": "Justificativa técnica consistente de cada item",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Classificação final correta (V/F) de todos os itens",
+          "peso": 20
+        }
+      ],
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020P2GA-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap01",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "7. (Brilho Superficial - 35 pontos) A distribuição de diminuição de brilho superficial de uma galáxia espiral é dada por $I(r)=I_0e^{-r/a}$, em que $I(r)$ é o brilho superficial (luminosidade por unidade de área a certa distância $r$ do centro da galáxia) e $a$ é uma constante de escala. A partir da relação anterior, pode-se encontrar por integração a luminosidade total do disco galáctico, $2\\pi I_0 a^2$. Certa galáxia com brilho superficial satisfazendo a relação anterior tem constante de escala $a = 6, 0 \\text{ kpc}$ e luminosidade na banda B de $L_B = 2, 5 \\times 10^{10} L_{\\odot}$.\n\n(a) (5 pontos) Deduza uma expressão para $r$ em termos de $a$, $I(r)$ (em unidades de $L_{\\odot}/\\text{pc}^2$) e $L$.\n\n(b) (20 pontos) Formule uma expressão para conversão do brilho superficial em unidades de $\\text{mag}/\\text{arcsec}^2$ para $L_{\\odot}/\\text{pc}^2$ e mostre que tal grandeza é independente da distância até o observador. A expressão deve depender apenas da magnitude absoluta $M_B^{\\odot}$ do Sol na banda B.\n\n(c) (10 pontos) O Raio de Holmberg $R_H$ é definido como a distância no disco galáctico desde o centro em que o brilho superficial é $26, 5 \\text{ mag}/\\text{arcsec}^2$, para a banda B. Encontre $R_H$ para a galáxia em questão. Use, se necessário, que $M_B^{\\odot}=5, 44 \\text{ mag}$.",
+      "dicas": [
+        "Lembre-se que a luminosidade total do disco galáctico é dada por $L_B = 2\\pi I_0 a^2$.",
+        "Use as relações de magnitude e brilho superficial para converter unidades."
+      ],
+      "resolucao": "Solution:\n\n(a) Podemos rearranjar a expressão da diminuição e isolar $r$:\n\n$$I(r)=I_0e^{-r/a} \\Rightarrow r = a \\cdot \\ln\\left(\\frac{I_0}{I(r)}\\right)$$\n\nDa luminosidade total na banda B, temos que:\n\n$$I_0=\\frac{L_B}{2\\pi a^2}$$\n\nPortanto, a relação pedida é:\n\n$$r = a \\cdot \\ln\\left(\\frac{L_B}{2\\pi I(r) a^2}\\right)$$\n\n(b) A primeira relação importante de se relembrar é\n\n$$m_B - \\mu_B = -2,5 \\log \\Phi_a$$\n\nsendo $\\mu$ o brilho superficial, em $\\text{mag}/\\text{arcsec}^2$ e $\\Phi_a$ o ângulo sólido, em $\\text{arcsec}^2$. Do módulo de distância, e usando os dados do Sol:\n\n$$m_B - M_B = 5 \\log d - 5$$\n\n$$M_B - M_B^{\\odot} = -2,5 \\log \\left(\\frac{L_B}{L_{\\odot}}\\right)$$\n\nO brilho superficial $I(r)$, em unidades de $L_{\\odot}/\\text{pc}^2$, relaciona-se com a área emissora (em $\\text{pc}^2$) e a luminosidade:\n\n$$I(r)=\\frac{L_B}{A} \\Rightarrow A=\\frac{L_B}{I(r)}$$\n\nPara converter-se $\\Phi$, que está em unidades de $\\text{sr}$, para $\\Phi_a$, basta lembrar-se que $1 \\text{ rad}=206265 \\text{ arcsec}$, de modo que:\n\n$$\\Phi = \\Phi_a \\cdot (206265)^2$$\n\nAssim,\n\n$$5 \\log d - 5 + M_B^{\\odot} - 2,5 \\log \\left(\\frac{L_B}{L_{\\odot}}\\right) = -2,5 \\log \\left(\\frac{L_B}{I(r)} \\cdot (206265)^2 \\right)$$\n\nIsolando-se $I(r)$:\n\n$$I(r) \\left(L_{\\odot}/\\text{pc}^2\\right) = 10^{(0,4(M_B^{\\odot}-\\mu_B)+2.572)} = 4,254 \\times 10^8 \\times 10^{0,4(M_B^{\\odot}-\\mu_B)}$$\n\nNote que, de fato, a expressão independe da distância ao observador.\n\n(c) Do item anterior:\n\n$$I(r) \\left(L_{\\odot}/\\text{pc}^2\\right) = 4,254 \\times 10^8 \\times 10^{0.4(5,44-26,5)} = 1,6025$$\n\nDa relação encontrada no item (a):\n\n$$R_H = 6,0 \\times 10^3 \\cdot \\ln\\left(\\frac{2,5 \\times 10^{10}}{2\\pi \\cdot 1,6025 \\cdot (6,0 \\times 10^3)^2}\\right)$$",
+      "ferramentas": [
+        "Relação entre brilho superficial e luminosidade: $I(r) = L_B / A$",
+        "Conversão do ângulo sólido em unidades de arcsec²"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 12
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 12
+        },
+        {
+          "id": "c4",
+          "etapa": "4",
+          "peso": 51
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020P2GA-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "8. (Guerras Cósmicas - 35 pontos) Shell e Nathan são imperadores supremos de planetas em dois sistemas estelares inimigos. A distância entre os planetas equivale a 15,0 anos-luz. Um dia, após séculos de guerras, Shell decidiu lançar um ataque para destruir Nathan de uma vez por todas. Para isso, Shell decidiu voar em sua nave mais poderosa, que pode atingir uma velocidade de $0,750c$ e acelerar quase instantaneamente, para utilizar sua arma mais poderosa no planeta de Nathan.\n\n(a) (10 pontos) Shell começa a preparar sua arma assim que a nave sai do seu planeta. Considerando que Shell precisa estar com a arma pronta assim que ele chegar no planeta de Nathan, quanto tempo ele pode demorar para preparar a arma?\n\nA arma de Shell atira um composto radioativo extremamente tóxico. O tempo de meia-vida desse composto é igual a 12, 25 milissegundos e a razão entre a quantidade na amostra em função do tempo e a quantidade inicial é descrita por uma função exponencial na base e (número de Euler) cujo expoente é negativo e diretamente proporcional ao tempo. A arma de Shell é capaz de atirar esse composto a uma taxa de $158\\text{ mol/s}$ e a uma velocidade de $0,300c$.\n\nImportante: O tempo de meia vida corresponde ao intervalo de tempo necessário para que a amostra seja reduzida pela metade.\n\nShell estaciona sua nave imediatamente acima da atmosfera do planeta de Nathan, que possui uma espessura de $706\\text{ km}$, e mira no palácio de Nathan, localizado no nível do mar.\n\n(b) (10 pontos) As defesas do palácio de Nathan conseguem resistir a um ataque de no máximo $112\\text{ mol/s}$. Dessa forma, Nathan consegue sobreviver ao ataque de Shell?\n\n(c) (15 pontos) Caso Shell não tivesse estacionado a nave e atirasse em movimento logo acima da atmosfera do planeta, Nathan teria sobrevivido ao ataque? Nesse caso, $0,300c$ seria a velocidade relativa entre o tiro e a nave movendo-se a $0,750c$.",
+      "dicas": [
+        "Use a dilatação temporal para calcular o tempo próprio da nave",
+        "A meia-vida do composto radioativo é usada para determinar a taxa exponencial"
+      ],
+      "resolucao": "Solution: (a) Shell precisa ter sua arma pronta até estar no planeta de Nathan, a uma distância $D$, então, no máximo, o tempo para prepará-la é o de viagem até o planeta inimigo.\n\nOs eventos do problema, \"nave de Shell sai do planeta de Shell\" e \"nave de Shell chega ao planeta de Nathan\", acontecem na mesma posição espacial para o referencial da nave, então o intervalo de tempo entre eles para Shell é o tempo próprio dos eventos. Já para um observador no planeta de largada, os eventos acontecem com uma separação espacial, então o intervalo de tempo $\\Delta t$ medido por esse observador e o intervalo de tempo $\\Delta\\tau$ medido por Shell estão relacionados da seguinte maneira (dilatação temporal):\n\n$$\\Delta t = \\gamma \\Delta\\tau$$\n\nSendo o fator gamma: $\\gamma = 1 / \\sqrt{1 - v^2/c^2}$, em que $v$ é a velocidade da nave no referencial do mencionado observador no planeta de largada.\n\nCom $v = 0,750c$ e $D = 15\\text{ anos-luz}$ temos que:\n\n$$\\Delta\\tau = \\frac{\\Delta t}{\\gamma} = \\frac{D / v}{\\gamma} = \\frac{15\\text{ anos-luz} / 0,75\\text{ ano-luz/ano}}{\\gamma} = \\frac{20\\text{ anos}}{\\gamma}$$\n\nAssim, $\\Delta\\tau = 13,2\\text{ anos}$.\n\n(b) Primeiramente, vamos encontrar a taxa do composto no tiro da arma de Shell em função do tempo no referencial do composto. Seja $n$ a taxa, $n_0 = 158\\text{ mol/s}$ a taxa no tempo $t = 0\\text{ s}$ e $t_{1/2} = 12,25\\text{ ms}$ a meia-vida do composto. Pelo enunciado, sabe-se que $n(t)/n_0 = e^{-kt}$ e quando $t = t_{1/2}$ teremos $n(t) = n_0 / 2$, então:\n\n$$n(t) = n_0 \\cdot 2^{-t/t_{1/2}}$$\n\nA partir da expressão acima basta encontrarmos o tempo de viagem $t_b$, no referencial do tiro, entre a nave e o palácio de Nathan e verificar se $112 < n(t_b)$ ou $112 > n(t_b)$.\n\nRepete-se o raciocínio feito em (a), com a distância $h = 706\\text{ km}$, e tem-se:\n\n$$t_b = \\frac{h}{v} / \\sqrt{1 - v^2/c^2} = \\frac{706\\text{ km}}{0.3c} \\cdot \\sqrt{1 - (0.3)^2}$$\n\nFinalmente:\n\n$$n(t_b) = 158 \\cdot 2^{-t_b/t_{1/2}} = 158 \\cdot 2^{-7,4883} \\approx 112\\text{ mol/s}.$$\n\nNathan consegue sobreviver ao ataque de Shell.\n\n(c) Para encontrarmos a velocidade do tiro no referencial de Nathan, basta fazer a soma relativística direta da velocidade do tiro e da velocidade da nave que movem-se no mesmo sentido. Faz-se:\n\n$$V = \\frac{u + v}{1 + uv/c^2} \\quad \\text{ou} \\quad \\beta_{\\text{res}} = \\frac{\\beta_1 + \\beta_2}{1 + \\beta_1\\beta_2}$$\n\nAssim, a velocidade do tiro $V$ para Nathan será:\n\n$$V = \\frac{0.75c + 0.3c}{1 + (0.75)(0.3)} = \\frac{1.05c}{1.225} \\approx 0.857c$$\n\nRepetindo o raciocínio usado em (b) para o tempo de viagem $t_c$ tem-se:\n\n$$t_c = \\frac{h}{v} / \\sqrt{1 - v^2/c^2} = \\frac{706\\text{ km}}{0.857c} \\cdot \\sqrt{1 - (0.857)^2}$$\n\nFinalmente:\n\n$$n(t_c) = 158 \\cdot 2^{-t_c/t_{1/2}} = 158 \\cdot 2^{-1,415} \\approx 36\\text{ mol/s}.$$\n\nNesta situação, Nathan não sobreviveria ao ataque de Shell.",
+      "ferramentas": [
+        "Relatividade especial (transformações de Lorentz)",
+        "Funções exponenciais com base e"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular o tempo próprio da nave para a distância de 15 anos-luz",
+          "peso": 40
+        },
+        {
+          "id": "c2",
+          "etapa": "Determinar a taxa do composto radioativo no referencial do tiro",
+          "peso": 33
+        },
+        {
+          "id": "c3",
+          "etapa": "Comparar a taxa com o limite de resistência das defesas (112 mol/s)",
+          "peso": 27
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020P2GA-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "9. (Densidade é Tudo - 60 pontos)\n\nA Primeira Equação de Friedmann é a essência de toda a cosmologia. Contudo, outra equação vital para o desenvolvimento dessa ciência é a Equação de Fluidos. Com ela, é possível relacionar o fator de escala $a(t)$ com as densidades de energia $\\epsilon_0(t)$ das componentes de certo Universo. Ela surge principalmente a partir do fato de podermos escrever a pressão de certa componente como função de sua densidade de energia: $P = \\omega \\cdot \\epsilon$, onde $\\omega$ é um fator adimensional.\n\n(a) (12 pontos) A dedução dessa equação parte da premissa da expansão do Universo ser um fenômeno conservativo. Considerando que o Universo é uma esfera de raio próprio dado por $R(t) = a(t) \\cdot r$ e que o fenômeno de expansão/contração dele se dá de maneira adiabática, prove que podemos escrever, para uma certa componente, que:\n\n$$9\\epsilon + 3\\frac{9a}{a}(1 + \\omega)\\epsilon = 0$$\n\nOnde os pontos acima de cada variável significam a sua primeira derivada em relação ao tempo. Utilize a Primeira Lei da Termodinâmica.\n\n(b) (8 pontos) A partir da equação acima, mostre que a densidade de energia de cada componente é dada por:\n\n$$\\epsilon_\\omega(a) = \\epsilon_{\\omega,0} \\cdot a^{-3(1+\\omega)}$$\n\nOnde $\\epsilon_{\\omega,0}$ é a densidade de energia atualmente (para $a = 1$). Se necessário, utilize que:\n\n$$\\frac{9\\epsilon}{\\epsilon} = -3\\frac{9a}{a} \\quad \\text{para } \\epsilon \\propto a^n$$\n\n(c) (8 pontos) Encontre o valor de $\\omega_{rad}$ para radiação e o valor de $\\omega_{mat}$ para matéria não relativística. Para um fóton, lembre-se que $E = \\frac{hc}{\\lambda}$ e para matéria não relativa, $v \\ll c$.\n\n(d) (6 pontos) Uma forma muito comum de representar a constante cosmológica na Primeira Equação de Friedmann é interpretá-la como uma densidade de energia $\\epsilon_\\Lambda = \\frac{c^2}{8\\pi G \\Lambda}$. Com base nisso, encontre o valor de $\\omega_\\Lambda$ para a densidade de energia advinda da constante cosmológica.\n\n(e) (12 pontos) Encontre os intervalos de fator de escala $a$ da dominância para cada uma das componentes do nosso universo: matéria, radiação e energia escura (energia associada à constante cosmológica). A dominância de uma componente ocorre quando sua densidade de energia é maior do que todas as outras. Considere os seguintes parâmetros cosmológicos para o nosso universo:\n\nMatéria: $\\Phi_m,0 = 0,30$\n\nRadiação: $\\Phi_r,0 = 8,4 \\times 10^{-5}$\n\nEnergia escura: $\\Phi_\\Lambda,0 = 0,70$\n\nLembre-se que os possíveis valores para o fator de escala são: $a \\in [0, +\\infty)$\n\n(f) (14 pontos) A Primeira Equação de Friedmann é dada por:\n\n$$\\left(\\frac{9a}{a}\\right)^2 = \\frac{8\\pi G}{3c^2} \\epsilon - \\frac{k c^2}{R_0^2 a^2}$$\n\nPara esse item, considere que nosso universo é plano ($k = 0$). Uma aproximação usada para facilitar a interpretação do comportamento de $a(t)$ é considerar que apenas a componente dominante é responsável pela densidade de energia do universo (dado por $\\epsilon$ na equação acima) em cada intervalo de fator de escala calculado no item (e). Sua tarefa nesse item é calcular $a(t)$ para cada um dos seguintes intervalos: Universo dominado pela radiação e Universo dominado pela matéria. Dê suas respostas em função de $\\Phi_m,0$, $\\Phi_r,0$, $H_0$ (constante de Hubble atualmente) e $t$. Deixe sua resposta em formato analítico (e não numérico).",
+      "dicas": [
+        "Lembre-se que a expansão adiabática implica não haver troca de calor, portanto $\\dot{Q} = 0$.",
+        "O fator de escala $a(t)$ é definido como o raio próprio do universo em relação à sua dimensão atual ($a=1$)."
+      ],
+      "resolucao": "Solução:\n\n(a)\n\nPrimeiramente, vamos calcular a taxa de variação de volume com o tempo:\n\n$V = \\frac{4\\pi}{3} (a r)^3$\n\n$\\frac{dV}{dt} = 4\\pi r^3 a^2 \\dot{a}$\n\nAinda, a densidade de energia pode ser escrita como:\n\n$\\epsilon = \\frac{E}{V} = \\frac{3E}{4\\pi r^3}$\n\nOnde $E$ é a energia total. Portanto, a taxa de variação da energia por tempo é dada por:\n\n$\\dot{E} = 4\\pi r^3 \\epsilon a^2 \\dot{a}$\n\nUtilizando a primeira lei da termodinâmica, como a expansão/contração ocorre de maneira adiabática, ou seja, não há troca de calor, tem-se:\n\n$\\dot{E} = -P \\cdot \\frac{dV}{dt}$\n\nSubstituindo $P = \\omega \\epsilon$, obtemos:\n\n$4\\pi r^3 \\epsilon a^2 \\dot{a} + \\omega \\epsilon \\cdot 4\\pi r^3 a^2 \\dot{a} = 0$\n\nRearranjando os termos da equação, chegamos em:\n\n$a \\dot{\\epsilon} + 3(1+\\omega) \\epsilon \\dot{a} = 0$",
+      "ferramentas": [
+        "Primeira Lei da Termodinâmica: $dE = \\delta Q - P dV$",
+        "Relação entre densidade de energia e fator de escala para componentes cosmológicas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Aplicar a Primeira Lei da Termodinâmica para expansão adiabática",
+          "peso": 42
+        },
+        {
+          "id": "c2",
+          "etapa": "Relacionar taxa de variação do volume com fator de escala $a(t)$",
+          "peso": 17
+        },
+        {
+          "id": "c3",
+          "etapa": "Expressão da densidade de energia em termos de energia total e raio próprio",
+          "peso": 41
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Espectroscopia e Evolução Estelar",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020P2GA-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020p2ga_q10_fig1.png",
+          "legenda": "Figura 1 (Página 17)"
+        }
+      ],
+      "enunciado": "10. (Sistema αVir - 80 pontos) Um dos sistemas binários mais famosos é o da estrela Spica, αVir, localizado na constelação de Virgem. As estrelas que o compõem possuem massas da mesma ordem de grandeza e descrevem órbitas elípticas em torno do centro de massa.\n\nNa imagem acima, vemos as órbitas individuais de cada uma das estrelas para um referencial em repouso em relação ao baricentro do conjunto.\n\nNathan e Shell, diante dessas informações, decidiram medir alguns parâmetros do sistema em questão e determinar a massa de cada componente. Nathan mede a paralaxe do baricentro Π = 11,90 mas, o período orbital P = 4,01 dias e a inclinação do plano da órbita i = 66,00. Shell, enquanto isso, consegue obter a separação angular máxima S = 1,68 mas entre as componentes e a mínima s = 1,31 mas. Além disso, traça a curva de velocidades radiais e determina a velocidade do centro de massa vrCM = -1,70 km/s e a velocidade radial da estrela de menor massa em seu apoastro vr2min = +165,48 km/s. Ambos também concluem que os eixos maiores das órbitas do sistema são ortogonais à linha de visada.\n\nObservação: a unidade mas é equivalente, em português, a milissegundos de arco.\n\n(a) (5 pontos) Determine a distância do sistema até a Terra em pc.\n\n(b) (5 pontos) Encontre a energia mecânica total do sistema em termos de m1, m2, r1, r2, v1, v2 (velocidades orbitais de cada estrela) e a constante da gravitação universal G.\n\nAo lidar com sistemas binários, é conveniente a análise da órbita relativa, isto é, a órbita que uma estrela descreve em relação à outra, que, em geral, é a da estrela de menor massa no referencial da mais massiva.\n\n(c) (20 pontos) Reescreva a equação do item anterior a partir dos parâmetros r = r1 + r2, µ = m1m2/(m1 + m2) (massa reduzida), v (velocidade não nula de uma das estrelas na órbita relativa) e M = m1 + m2. Sugestão: aplique uma abordagem vetorial para as velocidades, separe-nas em suas componentes horizontais e verticais para um caso genérico.\n\n(d) (10 pontos) Calcule o semi-eixo maior da órbita relativa do sistema, em UA, e a soma das massas das componentes em $M_\\odot$.\n\n(e) (5 pontos) Expresse o semi-eixo maior a da órbita relativa em função dos semi-eixos maiores das órbitas individuais a1 e a2 e determine a excentricidade da órbita relativa.\n\n(f) (20 pontos) Mostre algebricamente que as excentricidades e1 e e2 das órbitas individuais são iguais e, em seguida, da mesma maneira, mostre que a excentricidade da órbita relativa é igual às individuais.\n\n(g) (15 pontos) Encontre as massas m1 e m2 das componentes em $M_\\odot$.",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solution:\n\n(a)\n\nA distância em parsec será simplesmente:\n\n$$d = 1/Π = 1/(11,90 × 10⁻^3) = 84,03 pc$$\n\n(b)\n\nA energia mecânica E pedida será simplesmente a soma das energias cinéticas individuais com a potencial do par:\n\n$$E = m₁v₁^2/2 + m₂v₂^2/2 - Gm₁m₂/(r₁ + r₂)$$\n\n(c)\n\nSeparamos as velocidades em suas componentes horizontais e verticais: ⃗v₁ = (v₁ₓ, v₁ᵧ) ⃗v₂ = (v₂ₓ, v₂ᵧ) ⃗v = (vₓ, vᵧ)\n\nDa definição de centro de massa, temos:\n\n$$m₁⃗v₁ + m₂⃗v₂ = (m₁ + m₂)⃗v_CM$$\n\nPara o referencial em questão, em repouso em relação ao baricentro do sistema, ⃗v_CM = ⃗0 = (0, 0), então:\n\nm₁v₁ₓ = -m₂v₂ₓ\n\nm₁v₁ᵧ = -m₂v₂ᵧ\n\nvₓ = v₂ₓ - v₁ₓ; (para y é análogo)\n\n-É possível separar também a energia cinética para cada eixo, já que:\n\n$$v₂^2 = v₂ₓ^2 + v₂ᵧ^2; v₁^2 = v₁ₓ^2 + v₁ᵧ^2; v₂^2 = v₂ₓ^2 + v₂ᵧ^2$$\n\nFazemos então:\n\n$$E = m₁v₁^2/2 + m₂v₂^2/2 - Gm₁m₂/(r₁ + r₂)$$\n\n$$= m₁v₁ₓ^2/2 + m₁v₁ᵧ^2/2 + m₂v₂ₓ^2/2 + m₂v₂ᵧ^2/2 - Gm₁m₂/(r₁ + r₂)$$\n\n$$E = m₁/2 × (m₂/(m₁ + m₂))^2 vₓ^2 + m₂/2 × (m₁/(m₁ + m₂))^2 vₓ^2 + ... - GMµ/r$$\n\n$$E = µvₓ^2/2 + µvᵧ^2/2 - GMµ/r$$\n\n$$E = µ/2 (vₓ^2 + vᵧ^2) - GMµ/r$$\n\n$$E = µ/2 (v^2 - 2GM/r)$$\n\n(d)\n\nO semi-eixo maior da órbita relativa é a distância média entre as estrelas que pode ser expressa simplesmente pela média aritmética entre a separação máxima e mínima entre elas:\n\n$$a = (S + s)/2 × \\pi /180 × 3600 × 1/(Π) × 180 × 3600/\\pi$$\n\n= (1,31 + 1,68)/2 × 11,90\n\na = 0,1256 UA\n\nPara encontrar a soma das massas basta aplicar a terceira lei de Kepler:\n\n$$P² = (4\\pi ²)/(G) × (m₁ + m₂)a³$$\n\nm₁ + m₂ = $16,44\\,M_\\odot$\n\n(e)\n\nFaremos a demonstração de três fatos que serão extremamente úteis para a resolução dos próximos itens: (i) a excentricidade das órbitas individuais é a mesma; (ii) a órbita relativa também é elíptica, com excentricidade igual às das órbitas individuais; (iii) o semi-eixo maior é a soma dos semi-eixos maiores.\n\n(i) Para que a posição do baricentro não mude em relação às órbitas, as estrelas sempre estarão em posições equivalentes nas órbitas individuais. Isto é, quando 1 estiver no periastro de sua órbita, 2 também estará. Usando esse argumento, para o periastro e apoastro:\n\nM₁a₁(1 - e₁) = M₂a₂(1 - e₂)\n\nM₁a₁(1 + e₁) = M₂a₂(1 + e₂)\n\nDividindo-se uma equação pela outra:\n\ne₁ = e₂\n\n(ii) e (iii) Usando a equação polar das órbitas individuais, tomando como base a figura:\n\nTomemos a posição da estrela 2 em relação à estrela 1. O vetor da posição relativa ⃗r = ⃗r₂ - ⃗r₁ pode ser expresso em coordenadas polares:\n\n$$⃗r₁ = -a₁(1-e)²/(1+e cos \\theta ) ⃗r₂ = a₂(1-e)²/(1+e cos \\theta )$$\n\n1 + e cos θ ⃗r\n\n$$1 + e cos \\theta ⃗r + a₁(1 - e)²/(1 + e cos \\theta ) ⃗r = (a₁ + a₂)(1 - e)²/(1 + e cos \\theta ) ⃗r$$\n\nChegamos, portanto, em outra equação polar de elipse com parâmetros:\n\nar = a₁ + a₂\n\ner = e = e₁ = e₂\n\nque descreve a órbita relativa das estrelas.\n\nDo ponto de separação máxima:\n\ns = (S + s)/2 = 0,124\n\n(f)\n\nA demonstração foi feita no item e).\n\n(g)\n\nO semi-eixo maior da órbita 2 pode ser facilmente calculado lembrando-se da definição da Segunda Lei de Kepler. Seja o ponto B da figura abaixo o apoastro da estrela 2. Após um intervalo de tempo ∆t muito pequeno, a estrela atinge a posição C, percorrendo uma distância ∆S = v₂apo∆t.\n\nDa Segunda Lei de Kepler:\n\n$$v₂apo × ∆t / (a₂(1 + e)²/2) = \\pi a₂b²/T$$\n\n$$v₂apo²(1 - e²)/2 = \\pi a₂²/(T)$$\n\n$$v₂apo = v₂min - v_CM sin i$$\n\n= 165,48 + 1,70 / sin(66,0°)\n\n= 183,00 km/s\n\n$$Assim, a₂ = 1,143 × 10^1^0 m = 7,62 × 10⁻^2 UA e a₁ = 4,94 × 10⁻^2 UA.$$\n\nDa soma das massas obtida anteriormente, e da definição do centro de massa:\n\nm₁ + m₂ = 16,44\n\n$$m₁ × 4,94 × 10⁻^2 = m₂ × 7,62 × 10⁻^2$$\n\nm₁ = $9,97\\,M_\\odot$ e m₂ = $6,47\\,M_\\odot$\n\n![Figura 2 (Página 21)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p2ga_q10_fig2.png)\n\n![Figura 3 (Página 22)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020p2ga_q10_fig3.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": false
+    }
+  ]
+}

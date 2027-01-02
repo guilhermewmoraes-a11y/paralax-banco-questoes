@@ -1,0 +1,108 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2026-GRUP-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2026,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Q1. Massa de um Aglomerado de Galáxias (8 pontos)\n\nOs aglomerados de galáxias são agrupamentos que contêm desde centenas até milhares de galáxias ligadas gravitacionalmente. O objetivo deste problema é estimar a massa do aglomerado\n\nde galáxias Abell 2029 utilizando os dados fornecidos na Tabela 2. Para todos os cálculos, adote\n\numa constante de Hubble $H_0 = 70 \\text{ km s}^{-1}\\text{ Mpc}^{-1}$.\n\nNome da Galáxia\n\nVr (km s$^{-1}$)\n\nSDSS J151003.96+052105.7 | 25364\n\nSDSS J150913.19+054424.2 | 23098\n\nSDSS J151004.78+054606.7 | 225954\n\nSDSS J150848.78+055911.0 | 23432\n\nSDSS J151050.54+054539.5 | 24570\n\nSDSS J150921.93+054252.3 | 24962\n\nSDSS J151059.84+051626.4 | 23062\n\nSDSS J150954.51+053706.3 | 65682\n\nSDSS J151056.62+052659.5 | 24099\n\nSDSS J151045.50+054543.1 | 23178\n\nSDSS J151005.85+053427.2 | 23110\n\nSDSS J151032.18+060732.2 & 22047",
+      "dicas": [
+        "Use a lei de Hubble-Lemaître para relacionar velocidade de recessão com distância.",
+        "Calcule a média das velocidades radiais após remover as galáxias que não pertencem ao aglomerado.",
+        "A dispersão isotrópica implica que $\\langle v^2 \\rangle = 3 \\sigma_r^2$ para o teorema do virial."
+      ],
+      "resolucao": "Solução:\n\n(a) As galáxias de nome SDSS J151004.78+054606.7 e SDSS J150954.51+053706.3, com\n\nvelocidades radiais de $V_r = 225954 \\text{ km s}^{-1}$ e $V_r = 65682 \\text{ km s}^{-1}$, respectivamente,\n\nfazem parte do fundo de galáxias que não pertencem a Abell 2029.\n\nAs velocidades radiais de SDSS J151004.78+054606.7 e SDSS J150954.51+053706.3 estão muito acima da velocidade radial das outras galáxias [22047 km s$^{-1}$, 25364 km s$^{-1}$].\n\n(b) Excluem-se as duas galáxias que não pertencem ao aglomerado ($V_r = 225954$ e $65682 \\text{ km s}^{-1}$), de modo que são utilizadas as $N = 10$ galáxias membro.\n\nToma-se a velocidade do aglomera\n\ndo Abell 2029 como a média (ou outras medidas de tendência central) das velocidades radiais das galáxias membro, porque a média elimina o movimento interno das galáxias e deixa a velocidade do aglomerado como um todo, que é a que segue a lei de Hubble-Lemaître.\n\nA soma é obtida como $25364+24570+23062+24099+23110+23098+23432+24962+$\n\n$23178 + 22047 = 236922$.\n\n$\\bar{v} = \\frac{1}{N}\\sum_{i=1}^{N} v_i$\n\n$\\bar{v} = \\frac{236922 \\text{ km s}^{-1}}{10}$\n\n$\\bar{v} = 2,37 \\times 10^4 \\text{ km s}^{-1}$.\n\n(c) Segundo a lei de Hubble-Lemaître, a velocidade de recessão é proporcional à distância,\n\nv_rec = $H_0 d$, portanto:\n\nd = $\\frac{v_{rec}}{H_0}$ = $\\frac{2,37 \\times 10^4 \\text{ km s}^{-1}}{70 \\text{ km s}^{-1}\\text{ Mpc}^{-1}}$\n\n$d = 339 \\text{ Mpc}$.\n\nA distância a Abell 2029 é de cerca de $339 \\text{ Mpc}$.\n\n(d) O desvio para o vermelho não relativístico é:\n\nz = $\\frac{v}{c}$\n\n$z = \\frac{2,37 \\times 10^4 \\text{ km s}^{-1}}{3,0 \\times 10^5 \\text{ km s}^{-1}}$\n\n$z = 0.079$.\n\n(e) Seja $M$ a massa total dinâmica do aglomerado e suponhamos que as galáxias são\n\ntraçadoras do campo de velocidades de toda a massa do aglomerado, de modo que sua\n\ndispersão de velocidades é representativa do sistema completo.\n\nEnergia cinética. As velocidades peculiares são os desvios em relação à velocidade\n\ndo aglomerado, como estabelecido no enunciado do problema, de modo que a energia\n\ncinética total é\n\n$K = \\frac{1}{2} M \\langle v^2 \\rangle$, onde $\\langle v^2 \\rangle$ é a média do quadrado da rapidez peculiar tridimensional.\n\nIsotropia. A velocidade peculiar tem três componentes:\n\n$\\langle v^2 \\rangle = \\langle v_x^2 \\rangle + \\langle v_y^2 \\rangle + \\langle v_z^2 \\rangle$.\n\nComo a dispersão é isotrópica, as três direções são idênticas e a componente radial (ao\n\nlongo da linha de visada) é uma delas:\n\n$\\langle v_x^2 \\rangle = \\langle v_y^2 \\rangle = \\langle v_z^2 \\rangle = \\sigma_r^2 = \\Rightarrow \\langle v^2 \\rangle = 3 \\sigma_r^2$, onde $\\sigma_r^2 = \\langle (V_r - \\bar{V}_r)^2 \\rangle$ é a dispersão das velocidades radiais em relação à velocidade do aglomerado. Portanto,\n\n$K \\approx \\frac{3}{2} M \\sigma_r^2$.\n\nTeorema do virial. Substituindo $K$ e $U = -\\frac{GM^2}{R}$ em $2K + U = 0$:\n\n$2(\\frac{3}{2} M \\sigma_r^2) - \\frac{GM^2}{R} \\approx 0$\n\n$3 M \\sigma_r^2 \\approx \\frac{GM^2}{R}$.\n\nDividindo por $M$ e isolando:\n\n$M = \\frac{3 \\sigma_r^2 R}{G}$\n\n(f) A dispersão é o desvio padrão das velocidades radiais em relação à média:\n\n$\\sigma = \\sqrt{\\frac{\\sum_{i=1}^{N}(v_i - \\bar{v})^2}{N-1}}$\n\n$\\sigma = \\sqrt{\\frac{9,471 \\times 10^6}{9}} \\approx 1,03 \\times 10^3 \\text{ km s}^{-1}$\n\nSubstituindo ($\\sigma^2 \\approx 1,05 \\times 10^6 \\text{ km}^2 \\text{s}^{-2}$):\n\n$M \\approx \\frac{3 (1,05 \\times 10^6 \\text{ km}^2 \\text{s}^{-2}) (1,97 \\text{ Mpc})}{4,30 \\times 10^{-9} \\text{ Mpc km}^2 \\text{s}^{-2} \\text{M}^{-1}}$ $\\approx 6,2 \\times 10^{15} \\text{ M}$\n\n$M \\approx 1,4 \\times 10^{15} \\text{ M}\\odot$.\n\n(g) A razão massa-luminosidade\n\n$\\frac{M}{L} \\approx \\frac{1,4 \\times 10^{15} \\text{ M}\\odot}{5 \\times 10^{12} L_\\odot}$\n\n$\\frac{M}{L} \\approx 280$\n\nAo comparar os resultados para Abell 2029 com um valor típico para populações\n\nestelares, observa-se que a razão massa-luminosidade do aglomerado é entre uma\n\ne duas ordens de grandeza maior.\n\nIsso indica que a massa dinâmica do aglomera\n\ndo não pode ser explicada apenas com a matéria luminosa (estrelas das galáxias). A maior parte da massa corresponde a matéria escura e, em menor medida, a gás quente (intra-cluster medium).",
+      "ferramentas": [
+        "Lei de Hubble-Lemaître",
+        "Teorema do virial",
+        "Análise de dispersão isotrópica"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2026-GRUP-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Q2. Eichu e o começo do ano (12 pontos)\n\nNos montes do leste do Paraguai vivem há séculos os mbyá-guarani, um dos povos guaranis cujo território se estende até a província de Misiones, na Argentina, e o sul do Brasil. Como muitos povos que vivem da terra, os guaranis aprenderam a ler o céu como um calendário. O Sol (Kuaray), a Lua (Jachy) e as estrelas lhes indicam quando preparar a terra, quando semear e quando se reunir para celebrar na opy, a casa cerimonial.\n\nUm dos astros mais importantes desse calendário é um pequeno grupo de estrelas muito juntas que em guarani se chama Eichu, e que nós conhecemos como as Plêiades. Seu nome é o de uma vespa que produz mel, porque nessas estrelas amontoadas se vê um enxame.\n\nDurante uma época do ano, Eichu está tão perto de Kuaray no céu que a claridade do dia a oculta. Seu retorno, o nascer helíaco, é o primeiro dia em que ela volta a ser vista nascendo no leste pouco antes do amanhecer; para os guaranis, anunciava a chegada do inverno e o começo de um novo ciclo do ano. Do mesmo modo, o ocaso helíaco é o último dia em que ela pode ser vista se pondo no oeste depois do anoitecer.\n\nOs estudantes da OLAA, reunidos em Atyrá (latitude φ = −25,3°), vão determinar o início do ano dos Mbya com base em Eichu. As coordenadas de Eichu são α = 3h47m e δ = +24,1°.\n\nIgnore a refração atmosférica. Suponha que a ascensão reta de Kuaray aumenta de maneira uniforme ao longo do ano, a partir de α⊙= 0h em 21 de março. Utilize a convenção NESO para o azimute\n\n(a) (2 pontos) Calcule a altura máxima que Eichu atinge sobre o horizonte de Atyrá. Para qual ponto cardeal é preciso olhar nesse momento?\n\n(b) (2,5 pontos) Calcule o azimute pelo qual Eichu nasce e quantas horas ela permanece acima do horizonte a cada dia. Explique por que esse tempo é menor que 12 horas.\n\n(c) (3,5 pontos) Suponha que Eichu pode ser vista ao amanhecer somente se nascer pelo menos 1 hora antes de Kuaray e que, nas datas próximas ao seu nascer helíaco, Kuaray e Eichu nascem com o mesmo ângulo horário. Estime a data do nascer helíaco de Eichu visto de Atyrá.\n\n(d) (2 pontos) Com o mesmo critério e a mesma aproximação, estime durante quantos dias por ano Eichu não pode ser vista, isto é, quanto tempo passa entre seu ocaso helíaco e seu nascer helíaco.\n\n(e) (2 pontos) Pela precessão dos equinócios, a ascensão reta das estrelas aumenta lentamente com o tempo, à razão de uma volta completa a cada 25 800 anos. Em que data aproximada ocorria o nascer helíaco de Eichu há 2000 anos? Um calendário baseado em Eichu se mantém sincronizado com as estações ao longo dos séculos?",
+      "dicas": [
+        "Use as fórmulas para altura máxima e azimute de um astro no céu",
+        "Lembre-se que o tempo sideral local é a ascensão reta do astro menos o ângulo horário de nascimento"
+      ],
+      "resolucao": "Solução:\n\n(a) Na culminação, a distância zenital de Eichu é |φ −δ| = |-25,3°−24,1°| = 49,4°.\n\nEntão\n\nhmax = 90°−49,4°⇒\n\nhmax ≈40,6°\n\nComo Eichu tem declinação norte e Atyrá está no hemisfério sul, Eichu passa pelo meridiano ao norte do zênite: culmina para o norte.\n\n(b) Azimute de nascimento:\n\ncos A = sin 24,1° / cos 25,3° = 0,408 / 0,904 = 0,452 ⇒\n\nA ≈63°\n\nisto é, Eichu nasce cerca de 27°ao norte do leste (para o ENE).\n\nÂngulo horário de nascimento:\n\ncos H0 = −tan(−25,3°) tan 24,1°= 0,473 × 0,447 = 0,211 ⇒H0 ≈77,8°= 5,19 h\n\nEichu está acima do horizonte desde H = −H0 até H = +H0:\n\n2H0 ⇒\n\n≈10,4 h\n\nÉ menor que 12 h porque Eichu está no hemisfério celeste norte e o observador no sul: menos da metade do seu círculo diário fica acima do horizonte (cos H0 > 0, logo H0 < 90°= 6 h).\n\n(c) Um astro nasce quando o tempo sideral local vale α −H0. Se o Sol e Eichu nascem com o mesmo ângulo horário H0, Eichu nasce antes do Sol uma quantidade de tempo igual a α⊙−α. A condição para vê-la ao amanhecer é\n\n$$\\alpha ⊙−\\alpha ≥1h ⇒\\alpha ⊙≥4h47m = 287 min$$\n\nA ascensão reta do Sol aumenta 24 h em um ano:\n\n24 × 60 min / 365,25 dias ≈3,94 min/dia\n\nA partir de 21 de março são necessários\n\n287 / 3,94 ≈73 dias ⇒\n\nnascimento helíaco por volta de 2 de junho\n\n(d) Eichu se põe quando o tempo sideral local vale α + H0, e o Sol quando vale α⊙+ H0. Para vê-la depois do anoitecer, ela deve se pôr pelo menos 1 h depois do Sol: α−α⊙≥\n\n1h, isto é, α⊙≤2h47m = 167 min, o que ocorre até 167/3,94 ≈42 dias depois de 21\n\nde março: o ocaso helíaco é por volta de 2 de maio.\n\nEichu não pode ser vista enquanto |α⊙−α| < 1h, um intervalo de 2 h de ascensão reta do Sol:\n\n120 min / 3,94 min/dia ⇒\n\n≈30 dias\n\ndesde o ocaso helíaco (começo de maio) até o nascimento helíaco (começo de junho).\n\n(e) Em 2000 anos, a ascensão reta de Eichu aumentou\n\n$$∆\\alpha = 2000 / 25 800 × 24 h ≈1,86 h ≈1h52m$$\n\nHá 2000 anos, então, α ≈1h55m, e o nascimento helíaco ocorria quando α⊙≈2h55m = 175 min:\n\n175 / 3,94 ≈44 dias depois de 21 de março ⇒\n\npor volta de 4 de maio\n\ncerca de 28 dias antes que hoje.\n\nAs estações dependem da posição do Sol em relação aos equinócios, enquanto um calendário baseado em Eichu segue as estrelas.\n\nPela precessão, não se mantém sincronizado: o nascimento helíaco se desloca em relação às estações cerca de 28 dias a cada 2000 anos (aproximadamente 1 dia a cada 70 anos). Há 2000 anos, Eichu reaparecia em pleno outono.",
+      "ferramentas": [
+        "Cálculo da altitude máxima (hmax = 90° - |φ - δ|)",
+        "Fórmula para azimute: cos A = sin δ / cos φ",
+        "Relação entre ascensão reta e tempo sideral"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular a altura máxima de Eichu em Atyrá",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Determinar o azimute do nascer e tempo acima do horizonte",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Estimar a data do nascer helíaco com base na diferença de ascensão reta",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular o número de dias sem visibilidade de Eichu",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "Analisar a precessão dos equinócios e sincronização com as estações",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2026-GRUP-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Q4. O sistema planetário OLAA-2026-1 (13 pontos)\n\nA estrela OLAA-2026-1 a é uma anã laranja de tipo espectral K2V. A análise fotométrica e espectroscópica da estrela revelou a presença de dois planetas, OLAA-2026-1 b e OLAA-2026-1 c, que transitam a mesma estrela. Ambos apresentam trânsitos centrais e suas órbitas são circulares ($e \\approx 0$). As massas planetárias são muito menores que a massa estelar ($M_p \\ll M_\\star$).\n\nA Figura 1 mostra as curvas de luz de um trânsito de cada planeta, em dois painéis separados, com o fluxo normalizado em função do tempo desde o centro do trânsito. A Figura 2 mostra as curvas de velocidade radial da estrela em função do tempo, com um painel para as contribuições individuais de cada planeta e outro para o sinal observado.\n\nAs figuras têm grades calibradas: na Figura 1, cada divisão maior de fluxo é de $0{,}005$ e cada divisão maior de tempo é de $0{,}02\\text{ dias}$; na Figura 2, cada divisão maior de velocidade radial é de $2\\text{ m s}^{-1}$ e cada divisão maior de tempo é de $2\\text{ dias}$. As divisões menores permitem ler valores intermediários.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2026_grup_q04_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2026_grup_q04_fig2.png)\n\n**(a)** (2,5 pontos) Determine qual dos dois planetas tem maior densidade média e calcule a razão $\\rho_b/\\rho_c$. Justifique sua resposta.\n\n**(b)** (2,5 pontos) Determine a razão dos raios de Hill $R_{H,b}/R_{H,c}$. Justifique sua resposta.\n\n**(c)** (2,5 pontos) Que valor deveria ter a razão de massas $M_b/M_c$ para que ambos os planetas tivessem a mesma densidade média? Compare com o valor obtido em (a).\n\n**(d)** (3,0 pontos) Determine a densidade média da estrela OLAA-2026-1 a, $\\rho_\\star$. Justifique sua resposta.\n\n**(e)** (2,5 pontos) Na grade da Figura 3, desenhe o diagrama de eventos do sistema OLAA-2026-1 para o intervalo $0 \\leq t \\leq 22\\text{ dias}$. Cada trânsito é representado por uma barra vertical: a extremidade inferior em $\\delta = 0$, a extremidade superior no valor da profundidade de trânsito correspondente, e a posição horizontal no instante do centro do trânsito. Distinga os planetas b e c por cor ou estilo de linha, de acordo com a legenda pré-impressa. Considere que o primeiro trânsito do planeta b ocorreu em $t = 1{,}00\\text{ d}$ e o do planeta c em $t = 3{,}00\\text{ d}$.",
+      "dicas": [
+        "Use as profundidades de trânsito para encontrar a relação entre os raios dos planetas",
+        "Utilize as amplitudes de velocidade radial e os períodos orbitais para determinar a relação das massas",
+        "A densidade média da estrela pode ser calculada usando apenas o período orbital e a duração do trânsito"
+      ],
+      "resolucao": "Solução:\n\n**(a) Razão das densidades médias**\n\nDo painel superior da Figura 2 leem-se os períodos orbitais:\n\n$$P_b = 4{,}00\\text{ dias}, \\quad P_c = 16{,}0\\text{ dias}$$\n\nDa Figura 1 leem-se as profundidades dos trânsitos:\n\n$$\\delta_b = 0{,}0100, \\quad \\delta_c = 0{,}00500$$\n\nDo painel superior da Figura 2 leem-se as amplitudes de velocidade radial:\n\n$$K_b = 10{,}0\\text{ m s}^{-1}, \\quad K_c = 6{,}00\\text{ m s}^{-1}$$\n\n**Raios relativos:** Da definição de profundidade de trânsito:\n\n$$\\delta = \\left(\\frac{R_p}{R_\\star}\\right)^2 \\implies R_p = R_\\star\\sqrt{\\delta}$$\n\nAo formar o quociente entre os dois planetas, o raio estelar $R_\\star$ se cancela:\n\n$$\\frac{R_b}{R_c} = \\frac{R_\\star\\sqrt{\\delta_b}}{R_\\star\\sqrt{\\delta_c}} = \\sqrt{\\frac{\\delta_b}{\\delta_c}} = \\sqrt{\\frac{0{,}0100}{0{,}00500}} \\approx 1{,}41$$\n\n**Massas relativas:** Da fórmula da semiamplitude de velocidade radial:\n\n$$K = \\left(\\frac{2\\pi G}{P}\\right)^{1/3} \\frac{M_p}{M_\\star^{2/3}} \\implies M_p = K M_\\star^{2/3} \\left(\\frac{P}{2\\pi G}\\right)^{1/3}$$\n\nAo formar o quociente entre os dois planetas, a massa estelar $M_\\star$ se cancela:\n\n$$\\frac{M_b}{M_c} = \\frac{K_b}{K_c} \\left(\\frac{P_b}{P_c}\\right)^{1/3} = \\frac{10{,}0}{6{,}00} \\left(\\frac{4{,}00}{16{,}0}\\right)^{1/3} \\approx 1{,}05$$\n\n**Razão das densidades:** A densidade média é $\\rho = \\frac{M_p}{\\frac{4}{3}\\pi R_p^3}$. Ao formar o quociente entre os dois planetas, os fatores $\\frac{4\\pi}{3}$ se cancelam:\n\n$$\\frac{\\rho_b}{\\rho_c} = \\frac{M_b/M_c}{(R_b/R_c)^3} = \\frac{1{,}05}{(1{,}41)^3} \\approx 0{,}371$$\n\nComo $\\rho_b/\\rho_c < 1$, o planeta **c** tem maior densidade média.\n\n**(b) Razão dos raios de Hill**\n\nO raio de Hill é $R_H = a\\left(\\frac{M_p}{3M_\\star}\\right)^{1/3}$. Para a mesma estrela, ao formar o quociente:\n\n$$\\frac{R_{H,b}}{R_{H,c}} = \\frac{a_b}{a_c}\\left(\\frac{M_b}{M_c}\\right)^{1/3}$$\n\nPela terceira lei de Kepler, $a \\propto P^{2/3}$, de modo que:\n\n$$\\frac{a_b}{a_c} = \\left(\\frac{P_b}{P_c}\\right)^{2/3} = \\left(\\frac{4{,}00}{16{,}0}\\right)^{2/3} \\approx 0{,}397$$\n\nUsando a razão de massas obtida em (a):\n\n$$\\frac{R_{H,b}}{R_{H,c}} = 0{,}397 \\cdot (1{,}05)^{1/3} \\approx 0{,}403$$\n\n**(c) Igualdade de densidades**\n\nPara que ambos os planetas tivessem a mesma densidade média, deve-se cumprir $\\rho_b = \\rho_c \\implies \\frac{M_b}{M_c} = \\left(\\frac{R_b}{R_c}\\right)^3$. Usando o valor de $R_b/R_c$ obtido em (a):\n\n$$\\left(\\frac{R_b}{R_c}\\right)^3 = (1{,}41)^3 \\approx 2{,}83$$\n\nO valor real de $M_b/M_c$ obtido em (a) é $1{,}05$, que é menor que $2{,}83$. Portanto, o planeta b é menos massivo do que precisaria ser para ter a mesma densidade que c; em outras palavras, b é menos denso que c.\n\n**(d) Densidade média da estrela**\n\nDa duração do trânsito central, $T_{14} \\approx \\frac{P}{\\pi}\\frac{R_\\star}{a} \\implies R_\\star = \\frac{a\\pi T_{14}}{P}$.\n\nA terceira lei de Kepler estabelece $a^3 = \\frac{G M_\\star P^2}{4\\pi^2} \\implies a = \\left(\\frac{G M_\\star P^2}{4\\pi^2}\\right)^{1/3}$.\n\nSubstituindo $a$ na expressão de $R_\\star$ e elevando ao cubo:\n\n$$R_\\star^3 = a^3\\left(\\frac{\\pi T_{14}}{P}\\right)^3 = \\frac{G M_\\star P^2}{4\\pi^2} \\cdot \\frac{\\pi^3 T_{14}^3}{P^3} = \\frac{G M_\\star \\pi T_{14}^3}{4P}$$\n\nA densidade média da estrela é:\n\n$$\\rho_\\star = \\frac{M_\\star}{\\frac{4}{3}\\pi R_\\star^3} = \\frac{3 M_\\star}{4\\pi \\cdot \\frac{G M_\\star \\pi T_{14}^3}{4P}} = \\frac{3P}{G\\pi^2 T_{14}^3}$$\n\nDa Figura 1 leem-se as durações dos trânsitos:\n\n$$T_{14,b} = 0{,}100\\text{ dias}, \\quad T_{14,c} = 0{,}160\\text{ dias}$$\n\nPara o planeta b, com $P_b$ e $T_{14,b}$ em segundos:\n\n$$\\rho_\\star = \\frac{3 \\cdot 4{,}00 \\times 86400}{6{,}67 \\times 10^{-11}\\,\\pi^2\\,(0{,}100 \\times 86400)^3} \\approx 2{,}44 \\times 10^3\\text{ kg m}^{-3} = 2{,}44\\text{ g cm}^{-3}$$\n\nPara o planeta c:\n\n$$\\rho_\\star = \\frac{3 \\cdot 16{,}0 \\times 86400}{6{,}67 \\times 10^{-11}\\,\\pi^2\\,(0{,}160 \\times 86400)^3} \\approx 2{,}38 \\times 10^3\\text{ kg m}^{-3} = 2{,}38\\text{ g cm}^{-3}$$\n\nAmbos os valores são consistentes dentro da aproximação $T_{14} \\approx \\frac{P}{\\pi}\\frac{R_\\star}{a}$ utilizada.\n\n**(e) Diagrama de eventos**\n\nCom os períodos e profundidades obtidos ($P_b = 4{,}00\\text{ d}$, $P_c = 16{,}0\\text{ d}$, $\\delta_b = 0{,}0100$, $\\delta_c = 0{,}00500$) e os primeiros trânsitos em $t_{b,0} = 1{,}00\\text{ d}$ e $t_{c,0} = 3{,}00\\text{ d}$, os instantes de trânsito no intervalo $0 \\le t \\le 22\\text{ dias}$ são:\n\n- **Planeta b:** $t = 1,\\; 5,\\; 9,\\; 13,\\; 17,\\; 21\\text{ dias}$ (6 trânsitos, barras verticais até $\\delta_b = 0{,}0100$).\n- **Planeta c:** $t = 3,\\; 19\\text{ dias}$ (2 trânsitos, barras verticais até $\\delta_c = 0{,}00500$).",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    }
+  ]
+}

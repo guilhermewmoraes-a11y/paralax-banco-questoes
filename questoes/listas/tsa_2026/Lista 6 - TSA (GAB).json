@@ -1,0 +1,200 @@
+{
+  "questoes": [
+    {
+      "id": "TSA-2026-LISTA6TS-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "1. A Grande Aposta (Seletivas 2020)\n\nJuventino e Carrit estão, cada um em sua nave, em uma órbita circular em torno da Terra cujo raio é igual ao diâmetro do nosso planeta ($2R$). Eles decidem então apostar uma corrida: quem chegar primeiro à superfície da Terra, vence. Carrit opta por uma transferência de Hohmann com perigeu na superfície do planeta. Juventino escolhe aplicar um impulso de modo que sua nave fique com velocidade nula em relação à Terra e caia em direção ao planeta. Calcule o tempo de viagem de cada um e conclua: quem venceu a corrida?",
+      "dicas": [
+        "Lembre-se que uma transferência de Hohmann é um tipo específico de transferência orbital que utiliza dois impulso para mover entre órbitas circulares.",
+        "Para elipses degeneradas, o semi-eixo menor tende a zero e a área percorrida se reduz a um segmento de reta."
+      ],
+      "resolucao": "Solução:\n\nPrimeiramente, calcularemos o tempo de viagem de Carrit usando a Segunda Lei de Kepler. Para tanto, ele percorre metade da elipse de transferência:\n\nNotamos que o semieixo maior da órbita de transferência é $a = \\frac{2R + R}{2} = \\frac{3R}{2}$. Sendo $b$ o semieixo menor da elipse e $T$ o período, temos:\n\n$$\\frac{\\pi a b}{T} = \\frac{\\pi a b / 2}{\\Delta t}$$\n\nOu seja, o tempo de viagem é metade do período da órbita. Da Terceira Lei de Kepler, em que $M$ é a massa da Terra:\n\n$$\\frac{T^2}{a^3} = \\frac{4\\pi^2}{GM} \\iff T = 2{,}60\\text{ horas}$$\n\nLogo, $\\Delta t_{\\text{Carrit}} = \\frac{T}{2} = 1{,}30\\text{ hora}$.\n\nNo caso de Juventino, usaremos o conceito de elipse degenerada. O caminho de sua nave até a superfície pode ser considerado uma elipse com excentricidade tendendo a $1$ (um segmento de reta pode ser interpretado como uma elipse de excentricidade tendendo a $1$). Teríamos, então, uma elipse de semieixo maior $a = R$ (eixo maior igual a $2R$).\n\nSe a elipse é degenerada, $b \\to 0$ e o arco percorrido até a superfície corresponde a um quarto da área da elipse mais a área de um triângulo retângulo de base $a$ e altura $b$:\n\n$$\\frac{\\pi a b}{T} = \\frac{\\pi a b / 4 + ab / 2}{\\Delta t} \\iff \\Delta t = \\frac{T(\\pi + 2)}{4\\pi}$$\n\nDa Terceira Lei de Kepler, analogamente para $a = R$:\n\n$$\\frac{T^2}{a^3} = \\frac{4\\pi^2}{GM} \\iff T = 1{,}41\\text{ horas}$$\n\nTemos, por fim:\n\n$$\\begin{cases} \\Delta t_{\\text{Carrit}} = 1{,}30\\text{ hora} \\\\ \\Delta t_{\\text{Juventino}} = 0{,}58\\text{ hora} \\end{cases}$$\n\n**Juventino vence a corrida!**",
+      "ferramentas": [
+        "Segunda Lei de Kepler",
+        "Terceira Lei de Kepler"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TSA-2026-LISTA6TS-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "2. Movimentos Orbitais (Barra 2022) Um satélite é lançado e colocado em uma órbita geocêntrica circular, de raio r = 18600 km. Com base nisso, responda os seguintes itens:\n\n(a) Deseja-se, primeiramente, alterar o plano da órbita do satélite, mantendo seu formato inalterado. Calcule o módulo do impulso ∆v, em m/s, necessário para se alterar a inclinação da órbita em ∆i = 30°.\n\n(b) Considere que o satélite realizou o impulso do item a). Queremos, agora, alterar o formato da órbita do satélite de circular para elíptica. Para isso, aplica-se em um ponto qualquer de sua órbita um impulso radial instantâneo de valor ∆v1 = 2200 m/s. Determine, com cálculos, se isso cumprirá o objetivo, e calcule o semieixo maior da órbita final, em metros.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6544"
+        },
+        {
+          "letra": "B",
+          "texto": "2100"
+        },
+        {
+          "letra": "C",
+          "texto": "3879"
+        },
+        {
+          "letra": "D",
+          "texto": "5127"
+        }
+      ],
+      "gabarito": "D",
+      "dicas": [
+        "Use a relação entre velocidade orbital e raio para calcular v0.",
+        "O impulso radial altera apenas o módulo da velocidade, não sua direção."
+      ],
+      "resolucao": "Solução:\n\n(a) Sendo r o raio da órbita circular, podemos primeiramente calcular a velocidade orbital inicial v0:\n\nv0 $= \\sqrt{\\frac{GM}{r}} (1)$\n\nAgora, veja que, para alterar apenas a inclinação orbital do satélite, é necessário aplicar um impulso cujo único efeito seja rotacionar a direção do seu vetor velocidade instantânea em ∆i = 30°. Como o módulo das velocidades iniciais e finais será o mesmo, podemos representar a situação com 3 vetores: $\\vec{v}_0$, \\; $\\Delta v$, \\; $\\vec{v}_f$.\n\nPortanto, para calcularmos o ∆v podemos aplicar uma simples lei dos cossenos:\n\n$\\Delta v = 2v_0 \\sin$(15°) (2)\n\n(b) Primeiro, perceba que como no item a) apenas a inclinação orbital foi modificada, apenas a inclinação orbital foi modificada, e a velocidade orbital v0 é a mesma que já foi calculada. Então, como o impulso será radial, precisamos fazer uma soma vetorial da velocidade inicial v0 com o impulso $\\Delta v_1$ para encontrar o módulo da velocidade final v. Pelo teorema de Pitágoras:\n\nv $= \\sqrt{v_0^2 + (\\Delta v_1)^2} (3)$\n\nPara verificar se a órbita final realmente será elíptica, analisamos a energia mecânica do satélite:\n\nE_m $= \\frac{v^2}{2} - \\frac{GMm}{r} (4)$\n\nPara que a órbita seja elíptica, E_m < 0. Logo, devemos ter:\n\nv $< \\sqrt{\\frac{2GMm}{r}} = \\sqrt{2}v_0 (5)$\n\nInserindo os valores, temos 5127 < 6544, confirmando a nossa hipótese de que a órbita final é realmente elíptica, e portanto o objetivo será cumprido. Igualando a energia mecânica total à energia da órbita elíptica, temos:\n\n$\\frac{v^2}{2} - \\frac{GMm}{r} = -\\frac{GMm}{2a} (6)$\n\nPodemos desenvolver tal expressão para chegar em:\n\na $= \\frac{1}{2}\\left(r - \\frac{v^2}{GMm}\\right) (7)$",
+      "ferramentas": [
+        "Lei dos cossenos",
+        "Teorema de Pitágoras"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "TSA-2026-LISTA6TS-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. JuvenSat (Barra 2022) O exímio astrônomo Juventino passa parte do seu tempo livre fabricando satélites. Recentemente, Juventino colocou um satélite caseiro de 30 kg em uma órbita terrestre. Contudo, por falhas técnicas no lançamento, o satélite saiu do trajeto desejado. Por isso, Juventino mediu os valores mostrados na tabela a seguir para estudar a nova órbita do satélite. Os dois valores correspondem à órbita real do satélite, não à desejada por Juventino.\n\nVelocidade Angular Tangencial ($4,51 \\times 10^{-3}$ rad/s)\n\nVelocidade Radial (m/s)\n\n$4,51 \\times 10^{-3}$\n\n$0,00$\n\n$2,30 \\times 10^{-3}$\n\n$0,00$\n\nConsidere apenas o efeito gravitacional da Terra no satélite.\n\nOs valores de velocidade angular fornecidos têm como referencial o centro da Terra. Juventino já fez as correções necessárias para levar em consideração a rotação do planeta, então não há necessidade de se preocupar com isso.\n\n**(a)** Determine o tipo de órbita desse satélite (circular, elíptica, parabólica ou hiperbólica). Justifique a sua resposta.\n\n**(b)** Utilizando a conservação do momento angular, determine a excentricidade dessa órbita.\n\n**(c)** Determine o semieixo maior dessa órbita em metros.\n\n**(d)** Calcule a energia mecânica total do satélite em Joules.",
+      "dicas": [
+        "Lembre-se que em uma órbita circular, todas as velocidades angulares são iguais.",
+        "A conservação do momento angular é essencial para resolver problemas de órbitas elípticas."
+      ],
+      "resolucao": "Solução:\n\n(a) Em dois momentos distintos, o satélite tem uma velocidade radial nula. Isso só é possível em órbitas circulares ou elípticas. Como as velocidades são diferentes nesses dois pontos, a órbita é elíptica.\n\n(b) Utilizando a conservação do momento angular:\n\nLperigeu = Lapogeu\n\nmvprp = mvara\n\n$$\\omega pr2 = \\omega ar2$$\n\na\n\n$$\\omega p/\\omega a = (1 + e)/(1 - e)$$\n\n$$(4,51 × 10^{-3})/(2,30 × 10^{-3}) = (1 + e)/(1 - e)$$\n\n1,40 - 1,40e = 1 + e\n\n2,40e = 0,40\n\ne = 0,167\n\n(c) Utilizando a Equação vis-viva e tomando o perigeu como referência:\n\n$$v^2_p = GM(2/r - 1/a)$$\n\n$$(ap1 - eq\\omega p)^2 = GM(2/(ap1 - eq) - 1/a)$$\n\n$$a^3(p1 - eq)\\omega p^2 = GM(2(1 - e) - 1)/(a(1 - e))$$\n\n$$a = [GM / (p1 - eq)\\omega p^2] * [(1 + e)/(1 - e)]$$\n\nSubstituindo os valores:\n\n$$a = [6,67 × 10^{-11} × 5,72 × 10^{24} / ((1 - 0,167) × (4,51 × 10^{-3})^2)] * [(1 + 0,167)/(1 - 0,167)]$$\n\n$$a = 4,99 × 10^7 m$$\n\n(d) É possível determinar a energia total de uma órbita elíptica com a seguinte fórmula:\n\nE = -GMm/(2a)\n\n$$E = -(6,67 × 10^{-11} × 5,72 × 10^{24} × 30)/(2 × 5,43 × 10^7)$$\n\n$$E = -1,15 × 10^8 J$$",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TSA-2026-LISTA6TS-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/barra/tsa_2026_lista6ts_q04_fig1.png",
+          "legenda": "Figura 1 (Página 6)"
+        }
+      ],
+      "enunciado": "4. Don’t Look Up (Barra 2022) O filme \"Não Olhe Para Cima\" (Netflix, 2021) conta a história de Randall Mindy (Leonardo DiCaprio) e Kate Dibiasky (Jennifer Lawrence), dois astrônomos que fazem uma descoberta surpreendente: um cometa colidirá com a Terra! O desenvolvimento da narrativa mostra, de maneira cômica, o desafio enfrentado pelos cientistas para conciliar os holofo-tes dos noticiários, a tentativa de convencer um público cético dos perigos associados à descoberta e a busca por uma forma de superar, com o uso de tecnologia, essa ameaça à humanidade.\n\nNo início do longa-metragem, o Dr. Mindy analisa os dados de posição do cometa, a fim de se determinar os parâmetros de sua órbita, bem como a sua trajetória. Os cálculos indicam que o intervalo de tempo entre a detecção desse objeto e seu impacto na superfície terrestre é de ∆t ≈ 6 meses. Outra informação descoberta é que o cometa é originário da Nuvem de Oort, uma região nos confins do Sistema Solar (depois de Urano e Netuno) e supostamente ocupada por bilhões de objetos que orbitam o Sol.\n\nFigura 1: Sequência de imagens que mostra o cometa, já com a coma presente.\n\nFonte: Don’t Look Up. Direção: Adam McKay. Produção: Hyperobject Industries. Estados Unidos: Netflix, 2021. 1 DVD (138 min).\n\nCom base nas informações acima, e assumindo que a órbita da Terra ao redor do Sol seja circular de raio 1 UA, responda as questões.\n\n**(a)** Calcule o semi-eixo maior da órbita do cometa, em UA. Assuma que o objeto possui afélio na Nuvem de Oort a uma distância de d ≈ 35.000 UA do Sol.\n\n**(b)** Calcule o período orbital do cometa, em anos.\n\n**(c)** Calcule a excentricidade da órbita do cometa. Como se pode ver na imagem do início da questão, o cometa foi avistado pelos cientistas no exato instante em que há a formação de coma: o cometa atinge uma distância ao Sol suficiente para que a sua superfície de gelo sublime. Considere que o cometa rotaciona rapidamente e que, quando sua temperatura atinge T ≈ 150 K, o gelo presente em sua superfície começa a sublimar, formando a nuvem de gás característica da coma.\n\n**(d)** Com base nos dados acima, calcule a distância do cometa ao Sol, em UA, a partir do instante em que a coma se iniciou e o mesmo foi avistado. Considere que o albedo da superfície do objeto é dado por A ≈ 0,05.\n\n**(e)** Encontre a velocidade do cometa em relação ao Sol no momento em que foi avistado, em km/s. Ainda, para os itens abaixo, considere que a órbita do cometa esteja contida na Eclíptica e que o objeto descoberto translade ao redor do Sol no mesmo sentido que a Terra. Ademais, assuma que a distância angular entre o Sol e o cometa, no momento da primeira detecção, seja θ ≈ 120′.\n\n**(f)** Calcule o ângulo, em graus, entre a Terra e o cometa, quando vistos a partir do Sol, no momento da primeira detecção.\n\n**(g)** Faça um desenho da situação incluindo: o cometa e a Terra no momento da detecção; o Sol; a Terra no momento do impacto; e as órbitas dos objetos.\n\n**(h)** Calcule o periélio do cometa, em UA.",
+      "dicas": [
+        "O semi-eixo maior da órbita pode ser calculado usando a relação entre afélio e periélio.",
+        "Para calcular o período orbital, utilize a Terceira Lei de Kepler com unidades astronômicas."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 2 (Página 8)](/questoes/imagens/astronomia/barra/tsa_2026_lista6ts_q04_fig2.png)\n\n![Figura 3 (Página 9)](/questoes/imagens/astronomia/barra/tsa_2026_lista6ts_q04_fig3.png)\n\n![Figura 4 (Página 9)](/questoes/imagens/astronomia/barra/tsa_2026_lista6ts_q04_fig4.png)",
+      "ferramentas": [
+        "Relação de Kepler para órbitas elípticas",
+        "Cálculo da excentricidade usando afélio e periélio"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "semGabarito": true,
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TSA-2026-LISTA6TS-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "5. Nuvem de Oort (Barra 2023) A Nuvem de Oort, nomeada em homenagem ao astrônomo holandês Jan Oort, é um conceito teórico de uma nuvem de planetesimais que supostamente cerca o Sol a distâncias que variam de $r_1 \\approx 2000$ UA a $r_2 \\approx 200000$ UA.\n\nSuponha que uma missão pretenda enviar uma sonda nas redondezas da Nuvem de Oort em uma órbita elíptica, para que ela retorne à Terra. Para isso, ela será lançada, a partir do repouso, a uma distância $R = 1,0$ UA do Sol com uma velocidade $v = v_{esc} - \\delta v$, em que $0 < \\delta v < v_{esc} = \\frac{GM}{R}$.\n\nEssa velocidade de lançamento será direcionada perpendicularmente ao vetor posição da sonda com origem no Sol.\n\nPara os itens abaixo, mantenha em sua resposta apenas os termos de primeira ordem da razão $q = \\frac{\\delta v}{v_{esc}}$.\n\n**(a)** Encontre uma expressão para o semieixo maior da órbita em função de R e da razão $q = \\frac{\\delta v}{v_{esc}}$.\n\n**(b)** Encontre uma expressão para a excentricidade da órbita em função da razão $q$.\n\n**(c)** Encontre os respectivos valores de $\\delta v$, em m/s, para que o afélio da órbita seja igual a $r_1$ e a $r_2$. Para cada um desses afélios, calcule a precisão necessária, em m/s, na velocidade de lançamento $v$ para que o afélio da sonda seja atingido com uma precisão de 100 UA. Dica: Para encontrar a precisão da velocidade, substitua o afélio por $r_a \\approx 100$ UA (em que $r_a = x \\cdot 1$, em que $x$ é um número real).",
+      "dicas": [
+        "Para encontrar a precisão da velocidade, substitua o afélio por $r_a \\approx 100$ UA (em que $r_a = x \\cdot 1$, em que $x$ é um número real).",
+        "Use apenas termos de primeira ordem para simplificar os cálculos."
+      ],
+      "resolucao": "Solução:\n\n\\na) Igualando a energia de uma órbita elíptica com a energia da sonda no instante do lançamento:\n\n$E = -\\frac{GMm}{2a} = \\frac{1}{2}m(v_{esc} - \\delta v)^2 - \\frac{GMm}{R}$\n\nSimplificando e desprezando termos de segunda ordem:\n\n$-\\frac{GM}{a} = v^2_{esc} - 2v_{esc}\\delta v - \\frac{2GM}{R}$\n\nPortanto:\n\n$a = \\frac{4q}{1 + 4q} R$\\nb) Como a velocidade é perpendicular ao vetor posição, a sonda se encontrará inicialmente no periélio. Portanto:\n\n$e = \\sqrt{1 - \\left(\\frac{R}{a}\\right)^2}$\n\nSubstituindo o resultado do item anterior:\n\n$e = \\sqrt{1 - \\left(\\frac{R}{\\frac{4q}{1 + 4q} R}\\right)^2} = \\sqrt{1 - \\left(\\frac{1 + 4q}{4q}\\right)^2}$\\nc) Sendo $r_a$ o afélio da órbita, temos:\n\n$r_a = a(1 + e)$\n\nComo $r_a = R$, então:\n\n$R = \\frac{4q}{1 + 4q} R (1 + e)$\n\nPara $r_a = r_1 = 2000$ UA, obtemos $\\delta v_1 = 10$ m/s e para $r_a = r_2 = 200000$ UA, temos $\\delta v_2 = 0.1$ m/s .\n\nA velocidade $v$ é:\n\n$v = v_{esc} - \\frac{R}{2r_a} v_{esc}$\n\nAgora, para obtermos a precisão da velocidade tomaremos $v = v \\pm \\Delta v$ e $r_a = r_a \\pm \\Delta r_a$, em que $\\Delta v$ e $\\Delta r_a$ são as respectivas precisões de $v$ e $r_a$ (neste caso, $\\Delta r_a = 100$ UA).\n\n$v \\pm \\Delta v = v_{esc} - \\frac{R}{2(r_a \\pm \\Delta r_a)} v_{esc}$\n\nSubstituindo $r_a = r_a + \\Delta r_a$, obtemos:\n\n$\\Delta v = \\frac{R v_{esc}}{2 r_a^2} \\Delta r_a$\n\nLogo, as respectivas precisões necessárias são de:\n\nPara $r_1$: $\\Delta v_1 = 0.001$ m/s e para $r_2$: $\\Delta v_2 = 0.00001$ m/s.",
+      "ferramentas": [
+        "Energia mecânica de órbita elíptica",
+        "Relação entre afélio, periélio e excentricidade"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TSA-2026-LISTA6TS-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "6. DART (Barra 2023) Em novembro de 2021, a NASA lançou o veículo espacial da missão\n\nDART (Double Asteroid Redirection Test, da sigla em inglês), cujo objetivo era testar um método\n\nde defesa planetária contra os denominados \"NEOs\" (Near-Earth Objects ou Objetos Próximos\n\nda Terra). O veículo foi desenvolvido de modo a se mensurar o quanto ele conseguiria alterar a\n\nórbita de um asteroide diante de uma colisão.\n\nPara tanto, o alvo escolhido foi Dimorphos, satélite natural do asteroide 65803 Didymos, com o\n\nqual forma um sistema binário. Com uma órbita ao redor do Sol de excentricidade $e$ = 0,384 e semi-eixo maior $a$ = 1,644 UA, o sistema não oferecia risco ao nosso planeta. No dia 26 de\n\nsetembro de 2022, a missão foi concluída com sucesso! De acordo com a NASA, a colisão foi capaz\n\nde reduzir em 33 minutos o período sideral de translação de Dimorphos ao redor de Didymos.\n\nConsidere, para efeitos de aproximação, que todas as órbitas em questão são coplanares à Eclíptica.\n\nAdemais, pode-se aproximar que a excentricidade da órbita de Dimorphos ao redor de Didymos\n\né $e$ = 0,384. Dados:\n\n- Massa de Dimorphos: $1,33 \\times 10^9$ kg\n\n- Massa de Didymos: $5,40 \\times 10^{11}$ kg\n\n- Massa de DART: 535 kg\n\n- Período sideral de translação de Dimorphos ao redor de Didymos (antes da colisão): 11h55min\n\n- Distância entre Didymos e o Sol no momento da colisão: 1,046 UA\n\n- Longitude eclíptica geocêntrica do sistema no momento da colisão: $36^\\circ 111'$\n\n**(a)** Calcule a distância, em unidades astronômicas, entre o sistema binário e a Terra no momento em que DART atinge o sistema.\n\n**(b)** Determine o diâmetro mínimo, em metros, que um telescópio deveria ter para resolver a separação angular entre Dimorphos e Didymos, quando vistos da Terra, no instante imediatamente anterior à colisão. Considere que as observações seriam feitas na banda da luz visível ($\\lambda$ = 550 nm).\n\n**(c)** Com base nos dados fornecidos, calcule a velocidade, em km/s, do veículo espacial DART em um momento imediatamente anterior à colisão, com relação a 65803 Didymos. Considere que esta velocidade é paralela e de sentido oposto à velocidade de Dimorphos com relação a Didymos. Considere a colisão totalmente inelástica.\n\n**(d)** Calcule a nova excentricidade de Dymorphos - em sua órbita ao redor de 65803 Didymos - após a colisão.\n\n**(e)** Nas proximidades de sua oposição no dia 16 de junho de 2.020, Didymos possuía uma magnitude visual de +19,01, quando o mesmo se encontrava a uma distância de 1,72 UA do Sol. Sabendo de tal fato, calcule a magnitude visual de Didymos no dia da colisão - antes da mesma ocorrer. Desconsidere quaisquer fontes de extinção e possíveis influências do satélite de Didymos. A magnitude visual de um asteroide sólido de rocha pode ser definida como: $m = g + 5 \\log d_T (\\text{UA}) + 5 \\log d_s (\\text{UA}) - 2,5 \\log p$, onde $d_T$ é sua distância até a Terra, $d_s$, sua distância até o Sol, $p$, a fração da metade visível do objeto sendo iluminada pelo Sol, e $g$ uma constante.",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n(a) Considerando-se a geometria do sistema,\n\n![Figura 1 (Página 13)](/questoes/imagens/astronomia/barra/tsa_2026_lista6ts_q06_fig1.png)\n\nSabe-se, primeiramente, que se trata de uma data muito próxima ao Equinócio de Setembro, que ocorre no dia 23. Assim, com boa aproximação, pode-se dizer que a longitude eclíptica do Sol no momento da colisão\n\n$\\lambda_d = 180^\\circ$\n\nDesse modo, o ângulo de elongação $\\Delta \\lambda$ do sistema de asteroides é\n\n$\\Delta \\lambda = \\lambda_d - \\lambda_s = 180^\\circ - 36^\\circ 111' = 143^\\circ 49'$\n\nUtilizando-se lei dos cossenos,\n\nd^2 = d^2 - (a cos $\\Delta \\lambda$)d + (a^2 - d^2)\n\n... [restante da solução omitida por ser uma questão objetiva]\n\n![Figura 2 (Página 15)](/questoes/imagens/astronomia/barra/tsa_2026_lista6ts_q06_fig2.png)\n\n![Figura 3 (Página 16)](/questoes/imagens/astronomia/barra/tsa_2026_lista6ts_q06_fig3.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TSA-2026-LISTA6TS-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "TSA",
+      "ano": 2026,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "7. Tully-Fisher (Seletivas 2022) A equação de Tully-Fisher é uma correlação empírica entre a espessura da linha de hidrogênio de 21 cm e a luminosidade para cada tipo de galáxia. Esse resultado é equivalente a uma correlação geral entre a massa bariônica e a velocidade terminal, chamada de Relação Bariônica de Tully-Fisher (BTFR). O resultado abre margem à discussão sobre a existência de matéria escura.\n\nSegundo uma corrente chamada Dinâmica Newtoniana Modificada (MOND), não existe matéria escura, e, para longas distâncias as centro galáctico, a aceleração gravitacional efetiva assume a forma:\n\ng_{$\\text{eff}$} $= \\sqrt{g_N \\cdot a_0}$\n\nEm que $g_N$ é a gravidade newtoniana comum e $a_0$ é uma constante determinada empiricamente.\n\nObserve o gráfico a seguir, com base nele, justifique, com cálculos, se a MOND é condizente com a BTFR:\n\n![](/questoes/imagens/astronomia/barra/tsa_2026_lista6ts_q07_fig1.png)",
+      "dicas": [
+        "Revise os conceitos de Galáxias & Cosmologia.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\nPrimeiramente, estimaremos os coeficientes da reta que se ajusta ao plot logarítmico:\n\n$\\log \\left( \\frac{M_b}{M_d} \\right) = 4 \\cdot \\log \\left( \\frac{V_f}{V_0} \\right) + 1.8$\n\nEm que $V_0 = 1 \\, \\text{km.s}^{-1}$.\n\nSendo assim:\n\n$M_b = 60 \\cdot \\left( \\frac{V_f}{V_0} \\right)^4$\n\nObservamos que os dados fornecidos estabelecem uma relação:\n\n$M_b \\propto V_f^4$\n\nEm segundo lugar, analisaremos a previsão da MOND. Sabemos que a aceleração centrípeta é igual à aceleração gravitacional:\n\n$a_{cp} = g_{\\text{MOND}} = \\sqrt{g_N \\cdot a_0}$\n\n$\\frac{V_f^2}{r} = \\sqrt{g_N \\cdot a_0}$\n\n$\\frac{V_f^2}{r} = \\frac{G M_b}{r^2} \\cdot \\frac{a_0}{V_f^2}$\n\n$M_b = \\frac{1}{G a_0} V_f^4$\n\nComo podemos observar, a MOND é consistente com a BTFR.",
+      "ferramentas": [
+        "Galáxias & Cosmologia"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    }
+  ]
+}

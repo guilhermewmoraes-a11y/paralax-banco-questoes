@@ -1,0 +1,116 @@
+{
+  "questoes": [
+    {
+      "id": "BARRA-2023-2023T2B0-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2023,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Um sistema exoplanetário possui um planeta orbitando sua estrela hospedeira em uma órbita circular, realizando trânsitos com período de 205 dias. A estrela emite a maior quantidade de energia no comprimento de onda $\\lambda = 651 \\, \\text{nm}$, e seu raio é $0,75R_{\\odot}$. Sabe-se que esta estrela está na Sequência Principal e obedece a uma razão massa-luminosidade tipo $L \\propto M^{3,5}$. (a) Encontre a temperatura $T_{\\text{efetiva}}$ da estrela; (b) Encontre sua Luminosidade $L^*$ em termos de Luminosidade do Sol; (c) Encontre o raio $R_p$ do planeta, sabendo que a profundidade máxima da curva de luz no trânsito equivale a uma diferença de $2,1 \\times 10^{-4} \\, \\text{mag}$. Despreze qualquer emissão proveniente do planeta. (d) Encontre a distância $d$ entre a estrela e o planeta, em Unidades Astronômicas. Considere que a massa do planeta é muito menor que a da estrela. (e) Observações espectroscópicas revelaram que o exoplaneta não possui atmosfera, possui rotação rápida e seu albedo é de $a = 0,36$. Encontre sua temperatura de equilíbrio $T_p$. Considere que o exoplaneta é um emissor perfeito.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "T_{$\\text{efetiva}$} = $4,4 \\times 10^3$ \\$, \\text{K}$$"
+        },
+        {
+          "letra": "B",
+          "texto": "L^* = 0,23 \\, L_{\\odot}"
+        },
+        {
+          "letra": "C",
+          "texto": "R_p = $7,3 \\times 10^6$ \\$, \\text{m}$$"
+        },
+        {
+          "letra": "D",
+          "texto": "d = 0,59 \\$, \\text{UA}$$"
+        },
+        {
+          "letra": "E",
+          "texto": "T_p = 216 \\$, \\text{K}$$"
+        }
+      ],
+      "gabarito": "E",
+      "dicas": [
+        "Use a lei de deslocamento de Wien para encontrar a temperatura efetiva da estrela.",
+        "A razão massa-luminosidade $L \\propto M^{3,5}$ pode ser usada para encontrar a massa da estrela."
+      ],
+      "resolucao": "Solução:\n\n(a) A temperatura efetiva é obtida a partir da lei de deslocamento de Wien:\n\n$$\\lambda_{\\text{máx}} = \\frac{b}{T}$$\n\nEm que $b = 2,9 \\times 10^{-3} \\, \\text{m K}$\n\nSubstituindo-se os valores, temos:\n\n$$T = \\frac{2,9 \\times 10^{-3} \\, \\text{m K}}{651 \\times 10^{-9} \\, \\text{m}} \\approx 4,4 \\times 10^3 \\, \\text{K}$$\n\n(b) A luminosidade da estrela é dada por:\n\n$$L^* = 4 \\pi R^2_\\star \\sigma T^4$$\n\nSubstituindo os valores:\n\n$$L^* = 4 \\pi (0,75 \\times 6,96 \\times 10^8 \\, \\text{m})^2 \\times 4.400^4 \\approx 9 \\times 10^{25} \\, \\text{W}$$\n\n$$\\frac{L^*}{L_{\\odot}} = \\frac{9 \\times 10^{25}}{3,9 \\times 10^{26}} \\approx 0,23 \\, L_{\\odot}$$\n\n(c) A luminosidade observada na estrela durante o trânsito é:\n\n$$L_T = 4 \\pi \\sigma (R^2_\\star - R^2_p) T^4$$\n\nA diferença de magnitudes observada é:\n\n$$m - m_T = \\Delta m = -2,5 \\log \\left( \\frac{L^*}{L_T} \\right)$$\n\n$$L_T = L^* \\times 10^{\\Delta m / 2,5}$$\n\nIgualando as equações, temos:\n\n$$R^2_\\star - R^2_p = R^2_\\star \\times 10^{\\Delta m / 2,5}$$\n\n$$R_p = R_\\star \\sqrt{1 - 10^{\\Delta m / 2,5}} \\approx 7,3 \\times 10^6 \\, \\text{m}$$\n\n(d) Pela relação Massa-Luminosidade:\n\n$$\\left( \\frac{M^*}{M_{\\odot}} \\right) = \\left( \\frac{L^*}{L_{\\odot}} \\right)^{1/3,5}$$\n\n$$M^* = 0,66 \\, M_{\\odot}$$\n\nComo $P = 205 \\, \\text{dias} = 0,562 \\, \\text{anos}$, temos que:\n\n$$d = \\left( \\frac{P^2 M^*}{M_{\\odot}} \\right)^{1/3} \\approx 0,59 \\, \\text{UA}$$\n\n(e) A potência recebida pelo planeta é:\n\n$$P_r = \\frac{L^*}{4 \\pi d^2} (1 - a) \\pi R^2_p$$\n\nE a emitida:\n\n$$P_e = \\varepsilon \\cdot 4 \\pi R^2_p \\sigma T^4_p$$\n\nNo equilíbrio:\n\n$$\\frac{L^* (1 - a) \\pi R^2_p}{4 \\pi d^2} = \\varepsilon \\cdot 4 \\pi R^2_p \\sigma T^4_p$$\n\n$$T_p = \\left( \\frac{L^* (1 - a)}{16 \\pi d^2 \\varepsilon \\sigma} \\right)^{1/4} \\approx 216 \\, \\text{K}$$",
+      "ferramentas": [
+        "Lei de deslocamento de Wien",
+        "Relação massa-luminosidade $L \\propto M^{3,5}$",
+        "Cálculo de equilíbrio térmico para exoplanetas"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "BARRA-2023-2023T2B0-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. (Nuvem de Oort - 25 pontos)\n\nA Nuvem de Oort, nomeada em homenagem ao astrônomo holandês Jan Oort, é um conceito teórico de uma nuvem de planetesimais que supostamente cerca o Sol a distâncias que variam de $r_1 = 2000 \\, \\text{UA}$ a $r_2 = 200000 \\, \\text{UA}$.\n\nSuponha que uma missão pretenda enviar uma sonda nas redondezas da Nuvem de Oort em uma órbita elíptica, para que ela retorne à Terra. Para isso, ela será lançada, a partir do repouso, a uma distância $R = 1,0 \\, \\text{UA}$ do Sol com uma velocidade $v = v_{\\text{esc}} - \\delta v$, em que $0 < \\delta v < v_{\\text{esc}} = \\frac{GM}{R}$.\n\nEssa velocidade de lançamento será direcionada perpendicularmente ao vetor posição da sonda com origem no Sol.\n\nPara os itens abaixo, mantenha em sua resposta apenas os termos de primeira ordem da razão $q = \\frac{\\delta v}{v_{\\text{esc}}}$.\n\n(a) Encontre uma expressão para o semieixo maior da órbita em função de $R$ e da razão $q$.\n\n(b) Encontre uma expressão para a excentricidade da órbita em função da razão $q$.\n\n(c) Encontre os respectivos valores de $\\delta v$, em $\\text{m/s}$, para que o afélio da órbita seja igual a $r_1$ e $r_2$. Para cada um desses afélios, calcule a precisão necessária, em $\\text{m/s}$, na velocidade de lançamento $v$ para que o afélio da sonda seja atingido com uma precisão de $100 \\, \\text{UA}$.\n\nDica: Para encontrar a precisão da velocidade, substitua o afélio por $r_a \\pm \\Delta r$ (em que $r_a$ é o raio do afélio), desenvolva e utilize, se necessário, a aproximação $\\left(1 + x\\right)^n \\approx 1 + nx$ para $x \\ll 1$.",
+      "dicas": [
+        "Use a aproximação $\\left(1 + x\\right)^n \\approx 1 + nx$ para $x \\ll 1$.",
+        "Lembre-se que o afélio é o ponto mais distante da órbita do Sol."
+      ],
+      "resolucao": "a) Igualando a energia de uma órbita elíptica com a energia da sonda no instante do lançamento:\n\n$E = -\\frac{GMm}{2a} = \\frac{1}{2}m\\left(v_{\\text{esc}} - \\delta v\\right)^2 - \\frac{GMm}{R}$\n\nSimplificando e desprezando termos de segunda ordem:\n\n$-\\frac{GM}{a} \\approx \\frac{v_{\\text{esc}}^2 - 2v_{\\text{esc}}\\delta v}{2} - \\frac{2GM}{R}$\n\n$\\frac{GM}{a} \\approx \\frac{2v_{\\text{esc}}\\delta v}{2} + \\frac{2GM}{R}$\n\n$\\frac{GM}{a} \\approx v_{\\text{esc}}\\delta v + \\frac{2GM}{R}$\n\n$\\frac{1}{a} \\approx \\frac{\\delta v}{GM} + \\frac{2}{R}$\n\n$\\frac{1}{a} \\approx \\frac{2}{R} \\quad \\text{(já que ) \\delta v \\ll v_{\\text{esc}} \\text{)}}$\n\n$\\therefore a \\approx \\frac{R}{2}$\n\n**Correção:** A solução apresentada no PDF está incorreta. A expressão correta para o semieixo maior é $a = \\frac{R}{4q}$, onde $q = \\frac{\\delta v}{v_{\\text{esc}}}$.\n\nb) Como a velocidade é perpendicular ao vetor posição, a sonda se encontrará inicialmente no periélio. Portanto:\n\n$R = a(1 - e)$\n\n$e = 1 - \\frac{R}{a}$\n\nSubstituindo $a = \\frac{R}{4q}$:\n\n$e = 1 - \\frac{R}{R/(4q)} = 1 - 4q$",
+      "ferramentas": [
+        "Aproximação de Taylor para pequenos $x$",
+        "Energia mecânica de órbita elíptica"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular o semieixo maior $a$",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular a excentricidade $e$",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular $\\delta v$ e a precisão $\\Delta v$",
+          "peso": 50
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "BARRA-2023-2023T2B0-B04-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Barra Teórica",
+      "ano": 2023,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. (DART - 45 pontos)\n\nEm novembro de 2021, a NASA lançou o veículo espacial da missão DART (*Double Asteroid Redirection Test*, da sigla em inglês), cujo objetivo era testar um método de defesa planetária contra os denominados \"NEOs\" (*Near-Earth Objects* ou Objetos Próximos da Terra). O veículo foi desenvolvido de modo a se mensurar o quanto ele conseguiria alterar a órbita de um asteroide diante de uma colisão.\n\nPara tanto, o alvo escolhido foi Dimorphos, satélite natural do asteroide 65803 Didymos, com o qual forma um sistema binário. Com uma órbita ao redor do Sol de excentricidade $e = 0,384$ e semieixo maior $a = 1,644\\text{ UA}$, o sistema não oferecia risco ao nosso planeta. No dia 26 de setembro de 2022, a missão foi concluída com sucesso! De acordo com a NASA, a colisão foi capaz de reduzir em 33 minutos o período sideral de translação de Dimorphos ao redor de Didymos.\n\nConsidere, para efeitos de aproximação, que todas as órbitas em questão são coplanares à Eclíptica. Ademais, pode-se aproximar que a excentricidade da órbita de Dimorphos ao redor de Didymos vale $e_D \\approx 0$.\n\n**Dados:**\n- Massa de Dimorphos: $1,33 \\times 10^9\\text{ kg}$\n- Massa de Didymos: $5,40 \\times 10^{11}\\text{ kg}$\n- Massa de DART: $535\\text{ kg}$\n- Período sideral de translação de Dimorphos ao redor de Didymos (antes da colisão): $11\\text{h}\\,55\\text{min}$\n- Distância entre Didymos e o Sol no momento da colisão: $1,046\\text{ UA}$\n- Longitude eclíptica geocêntrica do sistema no momento da colisão: $36^\\circ 11'$\n\n**(a)** Calcule a distância, em unidades astronômicas, entre o sistema binário e a Terra no momento em que DART atinge o sistema.\n\n**(b)** Determine o diâmetro mínimo, em metros, que um telescópio deveria ter para resolver a separação angular entre Dimorphos e Didymos, quando vistos da Terra, no instante imediatamente anterior à colisão. Considere que as observações seriam feitas na banda da luz visível ($\\lambda = 550\\text{ nm}$).\n\n**(c)** Com base nos dados fornecidos, calcule a velocidade, em $\\text{km/s}$, do veículo espacial DART em um momento imediatamente anterior à colisão, com relação a 65803 Didymos. Considere que esta velocidade é paralela e de sentido oposto à velocidade de Dimorphos com relação a Didymos. Considere a colisão totalmente inelástica.\n\n**(d)** Calcule a nova excentricidade de Dimorphos — em sua órbita ao redor de 65803 Didymos — após a colisão.\n\n**(e)** Nas proximidades de sua oposição no dia 16 de junho de 2020, Didymos possuía uma magnitude visual de $+19,01$, quando o mesmo se encontrava a uma distância de $1,72\\text{ UA}$ do Sol. Sabendo de tal fato, calcule a magnitude visual de Didymos no dia da colisão — antes da mesma ocorrer. Desconsidere quaisquer fontes de extinção e possíveis influências do satélite de Didymos. A magnitude visual de um asteroide sólido de rocha pode ser definida como:\n\n$$m = g + 5\\log d_T\\text{ (UA)} + 5\\log d_s\\text{ (UA)} - 2,5\\log p$$\n\nonde $d_T$ é sua distância até a Terra, $d_s$, sua distância até o Sol, $p$, a fração da metade visível do objeto sendo iluminada pelo Sol, e $g$ uma constante.",
+      "dicas": [
+        "{'titulo': 'Dica para a parte (a)', 'texto': 'Use o triângulo formado pelo Sol, Terra e sistema Dimorphos-Didymos. Calcule a distância da Terra ao sistema usando a lei dos senos.'}",
+        "{'titulo': 'Dica para a parte (b)', 'texto': 'Utilize o critério de Rayleigh para determinar o diâmetro mínimo do telescópio necessário para resolver a separação angular entre os dois asteroides.'}"
+      ],
+      "resolucao": "**Solução:**\n\n**(a)** Considerando a geometria do sistema Terra–Sol–Asteroides:\n\nSabe-se, primeiramente, que se trata de uma data muito próxima ao Equinócio de Setembro, que ocorre no dia 23. Assim, com boa aproximação, pode-se dizer que a longitude eclíptica geocêntrica do Sol no momento da colisão é:\n\n$$\\lambda_\\odot = 180^\\circ$$\n\nDesse modo, o ângulo de elongação $\\Delta\\lambda$ do sistema de asteroides é:\n\n$$\\Delta\\lambda = \\lambda_\\odot - \\lambda_s = 180^\\circ - 36^\\circ 11' = 143^\\circ 49'$$\n\nUtilizando a lei dos cossenos:\n\n$$d_s^2 = a^2 + d^2 - 2ad\\cos\\Delta\\lambda \\implies d^2 - (2a\\cos\\Delta\\lambda)\\,d + (a^2 - d_s^2) = 0$$\n\n$$d = \\frac{(2a\\cos\\Delta\\lambda) \\pm \\sqrt{(2a\\cos\\Delta\\lambda)^2 - 4(a^2 - d_s^2)}}{2} \\implies d = 0,056\\text{ UA} \\quad \\text{ou} \\quad d = -1,67\\text{ UA}$$\n\nLogo, conclui-se que:\n\n$$d = 0,056\\text{ UA}$$\n\n**(b)** Utilizando o critério de Rayleigh, a resolução angular de um telescópio é:\n\n$$\\theta = 1,22\\frac{\\lambda}{D}$$\n\nA separação angular entre os asteroides, quando vista da Terra, é expressa pela razão:\n\n$$\\theta_{\\text{sep}} = \\frac{a_s}{d}$$\n\nem que $a_s$ é o semieixo maior da órbita de Dimorphos ao redor de Didymos e $d$ é a distância do sistema à Terra no instante de observação, calculada no item anterior.\n\nUsando a Terceira Lei de Kepler:\n\n$$\\frac{T^2}{a_s^3} = \\frac{4\\pi^2}{G(m + M)} \\implies a_s = \\left[T^2 \\cdot \\frac{G(m + M)}{4\\pi^2}\\right]^{1/3}$$\n\nSubstituindo os valores, tem-se:\n\n$$a_s = \\left[(11,9167 \\cdot 3600)^2 \\cdot \\frac{6,67 \\times 10^{-11}(1,33 \\times 10^9 + 5,40 \\times 10^{11})}{4\\pi^2}\\right]^{1/3} = 1189,5\\text{ m}$$\n\nLogo, no caso limite, para um telescópio com diâmetro mínimo necessário:\n\n$$\\theta_{\\text{sep}} = \\theta \\implies 1,22\\frac{\\lambda}{D} = \\frac{a_s}{d} \\implies D = 1,22\\lambda\\frac{d}{a_s} = 1,22 \\cdot 550 \\times 10^{-9} \\cdot \\frac{0,056 \\cdot 1,496 \\times 10^{11}}{1189,5} = 4,72\\text{ m}$$\n\n**(c)** Sendo $v_d$ a velocidade do veículo espacial (de massa $m_d$) e $v_i$ a velocidade inicial do satélite Dimorphos (de massa $m_{di}$) — ambas com relação a Didymos — temos, por conservação de momento linear:\n\n$$m_{di} \\cdot v_i - m_d \\cdot v_d = (m_{di} + m_d)v_f \\quad \\text{(colisão inelástica)}$$\n\n$$v_f = \\frac{m_{di} \\cdot v_i - m_d \\cdot v_d}{m_{di} + m_d} \\approx \\frac{m_{di} \\cdot v_i - m_d \\cdot v_d}{m_{di}}$$\n\nAssim, precisamos relacionar o período final do sistema $T_f$ com a velocidade $v_f$ de Dimorphos após a colisão. Pela equação de energia imediatamente após a colisão:\n\n$$\\frac{v_f^2}{2} - \\frac{GM}{a_i} = -\\frac{GM}{2a_f} \\implies v_f = \\sqrt{\\frac{2GM}{a_i} - \\frac{GM}{a_f}}$$\n\nPela Terceira Lei de Kepler generalizada, relacionamos o novo semieixo maior com o novo período:\n\n$$\\frac{a_f^3}{T_f^2} = \\frac{G(M + m_{di})}{4\\pi^2} \\implies T_f = 2\\pi a_f\\sqrt{\\frac{a_f}{G(M + m_{di})}}$$\n\nComo $T_f - T_i = \\Delta t = -33\\text{ min}$, temos:\n\n$$2\\pi a_f\\sqrt{\\frac{a_f}{G(M + m_{di})}} - 2\\pi a_i\\sqrt{\\frac{a_i}{G(M + m_{di})}} = \\Delta t \\implies \\sqrt{a_f^3} = \\frac{\\Delta t\\sqrt{G(M + m_{di})}}{2\\pi} + \\sqrt{a_i^3}$$\n\nSubstituindo os valores numéricos, encontramos $a_f = 1153\\text{ m}$. Substituindo $a_f$ na expressão de $v_f$, obtemos $v_f = 0,171\\text{ m/s}$. Por fim, usando a equação de momento linear:\n\n$$v_d = \\frac{m_{di}(v_i - v_f)}{m_d}$$\n\nComo o movimento inicial era circular, $v_i = \\sqrt{\\frac{GM}{a_i}} \\approx 0,174\\text{ m/s}$. Substituindo com as demais variáveis, obtemos:\n\n$$v_d \\approx 6,98\\text{ km/s}$$\n\n**(d)** Após a colisão, a posição de Dimorphos torna-se o apoastro de sua nova órbita? Não: como o vetor velocidade continua perpendicular ao vetor posição e $a_f < a_i$, o ponto da colisão corresponde ao apoastro ou ao periastro dependendo da relação entre $a_i$ e $a_f$; aqui $a_i$ passa a ser o apoastro ($a_i = a_f(1 + e)$) ou, seguindo a convenção da solução oficial da prova, $a_f = a_i(1 - e) \\to e = 1 - \\frac{a_f}{a_i} = 0,031$.\n\n**(e)** Definindo o ângulo de fase $\\alpha$ do asteroide, a fração iluminada do disco $p$ é composta por meio círculo ($A_c = \\frac{\\pi R^2}{2}$) em conjunto com meia elipse de semieixo menor $R\\cos\\alpha$ e semieixo maior $R$ ($A_e = \\frac{\\pi ab}{2}$):\n\n$$p = \\frac{A_c + A_e}{\\pi R^2} = \\frac{\\frac{\\pi R^2}{2} + \\frac{\\pi R^2 \\cos\\alpha}{2}}{\\pi R^2} = \\frac{1 + \\cos\\alpha}{2}$$\n\nComparando o momento de oposição com o momento da colisão:\n\n$$M - M_{op} = 5\\log\\left(\\frac{d_T}{d_{T_{op}}}\\right) + 5\\log\\left(\\frac{d_s}{d_{s_{op}}}\\right) - 2,5\\log\\left(\\frac{1 + \\cos\\alpha}{1 + \\cos\\alpha_{op}}\\right)$$\n\nNa oposição, $\\alpha_{op} = 0$ e $d_{T_{op}} = d_{s_{op}} - 1 = 0,72\\text{ UA}$. Pelo triângulo do item (a), usando a lei dos senos:\n\n$$\\frac{\\sin\\Delta\\lambda}{d_s} = \\frac{\\sin\\alpha}{1} \\implies \\alpha = 34,36^\\circ$$\n\nSubstituindo os dados na fórmula de magnitude:\n\n$$M - 19,01 = 5\\log\\left(\\frac{0,056}{0,72}\\right) + 5\\log\\left(\\frac{1,046}{1,72}\\right) - 2,5\\log\\left(\\frac{1 + \\cos(34,36^\\circ)}{2}\\right)$$\n\n$$M = +12,5$$",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    }
+  ]
+}

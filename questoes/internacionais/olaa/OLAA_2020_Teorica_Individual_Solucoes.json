@@ -1,0 +1,251 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2020-INDSOL-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2020,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "O período orbital síncrono de um planeta se relaciona com seu período sinódico e com o período terrestre, por meio da relação:\n\n$\\frac{1}{P} = \\frac{1}{P_{\\text{Tierra}}} + \\frac{1}{P_{\\text{Sin}}}$\n\nentão,\n\n$\\frac{1}{P} = 1 + \\frac{2}{P_{\\text{Sin}}}$\n\nde onde o período orbital ou sideral do hipotético planeta é:\n\n$P = 2$\n\n$R^3 = P^2$\n\ndessa forma, a distância ao Sol do planeta é,\n\n$R = \\left(P^{2/3}\\right) = \\left(2^{2/3}\\right) = 0.7\\,u.a.$",
+      "dicas": [
+        "Lembre-se de que o período terrestre é 1 ano para simplificar os cálculos.",
+        "A lei de Kepler pode ser aplicada diretamente para encontrar a distância média ao Sol."
+      ],
+      "resolucao": "Para resolver este problema, precisamos entender o conceito de período orbital sinódico e como ele se relaciona com o período sideral do planeta.\n\n1. **Definição dos períodos**: O período sinódico ($P_{\\text{Sin}}$) é o tempo que um planeta leva para voltar ao mesmo ponto relativo à Terra em relação ao Sol (ou seja, a diferença de fase orbital). Já o período sideral ($P$) é o tempo que o planeta leva para completar uma revolução completa em torno do Sol.\n\n2. **Relação dada**: A equação fornecida no enunciado relaciona os períodos:\n\n$$\\frac{1}{P} = \\frac{1}{P_{\\text{Tierra}}} + \\frac{1}{P_{\\text{Sin}}}$$\n\n3. **Substituição e simplificação**: A partir da relação, substituindo $P_{\\text{Tierra}}$ por 1 ano (já que o período terrestre é 1 ano) e assumindo que $P_{\\text{Sin}} = 2$ anos (como sugerido no enunciado), obtemos:\n\n$$\\frac{1}{P} = \\frac{1}{1} + \\frac{1}{2} = \\frac{3}{2}\\quad \\Rightarrow\\quad P = \\frac{2}{3}\\,\\text{ano}$$\n\n4. **Aplicação da lei de Kepler**: A terceira lei de Kepler afirma que $R^3 = P^2$, onde $R$ é a distância média ao Sol e $P$ é o período sideral.\n\n5. **Cálculo da distância**:\n\n$$R = \\left(P^{2/3}\\right) = \\left(\\frac{2}{3}\\right)^{2/3} \\approx 0.7\\,u.a.$$\n\n6. **Verificação**: A resposta obtida ($R \\approx 0.7\\,u.a.$) está coerente com a distância média do planeta ao Sol (menos de um ano-luz).",
+      "ferramentas": [
+        "Terceira Lei de Kepler",
+        "Relação entre períodos sinódico e sideral"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Definição dos períodos orbitais",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Aplicação da relação dada",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Cálculo da distância usando a lei de Kepler",
+          "peso": 30
+        },
+        {
+          "id": "c4",
+          "etapa": "Verificação e coerência do resultado",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2020-INDSOL-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2020,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "O movimento próprio de Aldebarán é $\\mu = 4,8\"$ e seu paralaje é $\\pi = 0,048\"$. A linha espectral de ferro para $\\lambda_0 = 4579 \\text{ nm}$ está deslocada para a região roja do espectro electromagnético com um corrimento de $\\Delta \\lambda = 0,079 \\text{ nm}$. Qual é o módulo das velocidades radial e total da estrela? Expresse seu resultado em km/s.\n\nA distância da estrela, em parsec, é o inverso do paralaje:\n\n$$d_{\\text{parsec}} = \\frac{1}{\\pi} = \\frac{1}{0,048} = 25 \\text{ pc}$$\n\nA distância em km é:\n\n$$d_{\\text{km}} = 3 \\cdot 10^6 \\cdot 25 = 7,5 \\times 10^{7} \\text{ km}$$\n\nO movimento próprio em radianes/segundo é:\n\n$$\\mu' = \\frac{4,8\"}{2\\pi} \\cdot \\frac{3600}{365 \\cdot 24} = 3,0 \\times 10^{-14} \\text{ rad/s}$$\n\nA velocidade tangencial em km/s é:\n\n$$v_T = \\mu' \\cdot d_{\\text{km}} = (3,0 \\times 10^{-14}) \\cdot (7,5 \\times 10^{7}) = 2,25 \\text{ km/s}$$\n\nA velocidade radial é determinada por Doppler a partir do deslocamento espectral:\n\n$$v_R = c \\frac{\\Delta \\lambda}{\\lambda_0} = (3 \\times 10^5) \\cdot \\frac{0,079}{4579} = 5,8 \\text{ km/s}$$\n\nFinalmente, o módulo da velocidade da estrela é:\n\n$$v = \\sqrt{v_T^2 + v_R^2} = \\sqrt{(2,25)^2 + (5,8)^2} = 6,3 \\text{ km/s}$$",
+      "dicas": [
+        "Lembre-se que o paralaje $\\pi$ é inversamente proporcional à distância em parsecs.",
+        "O movimento próprio $\\mu$ deve ser convertido para radianes/segundo usando a relação $1 \\text{ arcosegundo} = 4,848 \\times 10^{-6} \\text{ rad}$."
+      ],
+      "resolucao": "Para resolver o problema, seguimos os passos abaixo:\n\n1. **Cálculo da distância em parsecs**\n\n   - O paralaje $\\pi$ é dado por $0,048\"$, então a distância em parsecs é:\n\n     $$d_{\\text{parsec}} = \\frac{1}{\\pi} = \\frac{1}{0,048} = 25 \\text{ pc}$$\n\n2. **Conversão da distância para km**\n\n   - Usando a relação $1 \\text{ parsec} = 3 \\times 10^6 \\text{ km}$:\n\n     $$d_{\\text{km}} = 25 \\cdot (3 \\times 10^6) = 7,5 \\times 10^{7} \\text{ km}$$\n\n3. **Cálculo do movimento próprio em radianes/segundo**\n\n   - O movimento próprio $\\mu$ é dado por $4,8\"$, então:\n\n     $$\\mu' = \\frac{4,8}{206265} \\cdot \\frac{1}{365 \\cdot 24} = 3,0 \\times 10^{-14} \\text{ rad/s}$$\n\n   - (Nota: $206265\"$ é o número de arcosegundos em um radiano)\n\n4. **Cálculo da velocidade tangencial**\n\n   - A velocidade tangencial é dada por:\n\n     $$v_T = \\mu' \\cdot d_{\\text{km}} = (3,0 \\times 10^{-14}) \\cdot (7,5 \\times 10^{7}) = 2,25 \\text{ km/s}$$\n\n5. **Cálculo da velocidade radial**\n\n   - O deslocamento espectral $\\Delta \\lambda$ é dado por $0,079 \\text{ nm}$ para $\\lambda_0 = 4579 \\text{ nm}$:\n\n     $$v_R = c \\frac{\\Delta \\lambda}{\\lambda_0} = (3 \\times 10^5) \\cdot \\frac{0,079}{4579} = 5,8 \\text{ km/s}$$\n\n6. **Cálculo da velocidade total**\n\n   - O módulo da velocidade é:\n\n     $$v = \\sqrt{v_T^2 + v_R^2} = \\sqrt{(2,25)^2 + (5,8)^2} = 6,3 \\text{ km/s}$$",
+      "ferramentas": [
+        "Relação entre paralaje e distância (parsecs)",
+        "Conversão de unidades para velocidade tangencial",
+        "Fórmula do deslocamento espectral para velocidade radial"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Cálculo da distância em parsecs",
+          "peso": 12
+        },
+        {
+          "id": "c2",
+          "etapa": "Conversão da distância para km",
+          "peso": 19
+        },
+        {
+          "id": "c3",
+          "etapa": "Cálculo do movimento próprio em radianes/segundo",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Cálculo da velocidade tangencial",
+          "peso": 25
+        },
+        {
+          "id": "c5",
+          "etapa": "Cálculo da velocidade radial",
+          "peso": 19
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2020-INDSOL-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2020,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2020_indsol_q04_fig1.png",
+          "legenda": "Figura 1 (Página 4)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2020_indsol_q04_fig2.png",
+          "legenda": "Figura 2 (Página 4)"
+        }
+      ],
+      "enunciado": "PREGUNTA 4\n\nParte 1\n\nA partir de la información da tabela se pode calcular a massa de ar para cada altitud,\n\nX $= \\frac{1}{\\cos(90-Altitude)}$\n\nParte 2\n\nDe los datos da tabela se pode obter a recta de melhor ajuste:\n\nM = $0,164 \\cdot X + 0,688$\n\nParte 3\n\nA pendente (0,164) é o coeficiente de extincão.\n\nO termo independente (0,688) é a magnitud da estrela fora da atmosfera.\n\nTabela:\n\nAltitude | Magnitud | X\n\n50° | 0,90 | 1,305\n\n35° | 0,98 | 1,743\n\n20° | 1,07 | 2,366\n\n20° | 1,17 | 2,924",
+      "dicas": [
+        "Lembre-se que $\\cos(90^\\circ - \\theta) = \\sin(\\theta)$ para simplificar a expressão de X.",
+        "A tabela deve ser construída com os valores calculados para X, garantindo consistência nos dados."
+      ],
+      "resolucao": "Para resolver a questão, seguimos os passos abaixo:\n\n**Passo 1: Entendendo o cálculo da variável X**\n\nA expressão dada para calcular $X$ é $X = \\frac{1}{\\cos(90^\\circ - Altitude)}$. Como $\\cos(90^\\circ - \\theta) = \\sin(\\theta)$, temos que:\n\n$$X = \\frac{1}{\\sin(Altitude)}$$\n\n**Passo 2: Construindo a tabela de valores**\n\nUtilizando os dados fornecidos na tabela e calculando $X$ para cada altitude, obtemos:\n\n| Altitude | Magnitud | X |\n|----------|-----------|-----|\n| 50°      | 0,90      | 1,305 |\n| 35°      | 0,98      | 1,743 |\n| 20°      | 1,07      | 2,366 |\n| 20°      | 1,17      | 2,924 |\n\n**Passo 3: Determinando a reta de melhor ajuste**\n\nA equação da reta de melhor ajuste é dada por:\n\n$$M = 0,164 \\cdot X + 0,688$$\n\nOnde $M$ representa a magnitud e $X$ é a variável calculada anteriormente.\n\n**Passo 4: Interpretação dos coeficientes**\n\n- O coeficiente de extincão ($\\alpha$) corresponde à pendente da reta, ou seja, $\\alpha = 0,164$. Isso significa que por cada unidade de aumento em $X$, a magnitud aumenta em $0,164$.\n\n- O termo independente ($M_0$) é a magnitud da estrela fora da atmosfera, ou seja, $M_0 = 0,688$.",
+      "ferramentas": [
+        "Relação trigonométrica: $\\cos(90^\\circ - \\theta) = \\sin(\\theta)$",
+        "Cálculo da reta de melhor ajuste (reta de regressão linear)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Entendendo o cálculo da variável X",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Construindo a tabela de valores",
+          "peso": 10
+        },
+        {
+          "id": "c3",
+          "etapa": "Determinando a reta de melhor ajuste",
+          "peso": 30
+        },
+        {
+          "id": "c4",
+          "etapa": "Interpretação dos coeficientes",
+          "peso": 35
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true,
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2020-INDSOL-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2020,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "PREGUNTA 5\n\nParte a\n\nLa magnitud del conjunto y la magnitud de cada estrella se relaciona con la luminosidad del conjunto y de cada estrella según la relación bien conocida,\n\n$$\\log \\left( \\frac{M_C}{M_E} \\right) = 2.5 \\, \\log \\left( \\frac{L_C}{L_E} \\right)$$\n\nPor otra parte la luminosidad del conjunto es la suma de la luminosidade de cada estrella. Como en este caso todas las $N$ estrellas del conjunto tienen la misma luminosidad, entonces se cumple que,\n\n$$L_C = N \\cdot L_E$$\n\nEn conclusión,\n\n$$\\log \\left( \\frac{M_C}{M_E} \\right) = \\log \\left( \\frac{M_E}{2.5 \\, \\log (N \\cdot L_E)} \\right) = \\log \\left( \\frac{M_E}{2.5 \\, \\log (L_E)} \\right) - 2.5 \\, \\log(N)$$\n\nParte b\n\nLa magnitud del conjunto ha resultado ser menor que la magnitud de cada estrella. Esto se debe a que la luminosidad del conjunto es mayor que la luminosidad de cada estrella, ya que a mayor luminosidad menor magnitud.",
+      "dicas": [
+        "Lembre-se de que a magnitude está relacionada à luminosidade por uma escala logarítmica.",
+        "Para sistemas com múltiplas estrelas idênticas, a luminosidade total é a soma das individuais."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos entender como as magnitudes e luminosidades estão relacionadas.\n\n1. **Relação entre magnitude e luminosidade**:\n\n   A relação conhecida é dada por:\n\n   $$\\log \\left( \\frac{M_C}{M_E} \\right) = 2.5 \\, \\log \\left( \\frac{L_C}{L_E} \\right)$$\n\n2. **Luminosidade do conjunto**: Como todas as estrelas têm a mesma luminosidade $L_E$, a luminosidade total do conjunto é:\n\n   $$L_C = N \\cdot L_E$$\n\n3. **Substituindo na relação**: Substituindo $L_C$ na equação da magnitude:\n\n   $$\\begin{aligned} \\log \\left( \\frac{M_C}{M_E} \\right) &= 2.5 \\, \\log \\left( \\frac{N \\cdot L_E}{L_E} \\right) \\\\ &= 2.5 \\, \\log(N) \\end{aligned}$$\n\n4. **Interpretação da parte b**:\n\n   A magnitude do conjunto é menor que a de cada estrela porque a luminosidade total do conjunto ($L_C$) é maior que a de uma única estrela ($L_E$). Como a magnitude está inversamente relacionada à luminosidade, um sistema com maior luminosidade terá menor magnitude.\n\n5. **Exemplo numérico**:\n\n   Para $N = 5$ estrelas:\n\n   $$\\log \\left( \\frac{M_C}{M_E} \\right) = 2.5 \\, \\log(5) \\approx 1.39794$$\n\nPortanto, a magnitude do conjunto é menor que a de cada estrela quando há mais de uma estrela no sistema.",
+      "ferramentas": [
+        "Relação logarítmica de magnitude e luminosidade",
+        "Cálculo da luminosidade do conjunto para N estrelas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Relação entre magnitude e luminosidade",
+          "peso": 11
+        },
+        {
+          "id": "c2",
+          "etapa": "Luminosidade do conjunto",
+          "peso": 28
+        },
+        {
+          "id": "c3",
+          "etapa": "Substituição na relação",
+          "peso": 33
+        },
+        {
+          "id": "c4",
+          "etapa": "Interpretação da parte b",
+          "peso": 28
+        }
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2020-INDSOL-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2020,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "PREGUNTA 6\n\nParte 1\n\nPor energía,\n\n$$-\\frac{GM_T M}{2R + h} = \\frac{V^2}{2} - \\frac{GMT}{R + h}$$\n\nde donde se puede obtener el semieje mayor de la órbita, $a = \\frac{(R + h)T}{(1 - \\frac{V^2}{GM_T})}$.\n\nComo la velocidad en el momento del lanzamiento es horizontal, entonces se realiza desde el apogeo,\n\nde donde la excentricidad de la órbita es,$e = \\frac{a}{R + h} - 1$.\n\nSustituyendo $a$ en esta última expresión obtenemos finalmente,$e = (\\frac{(R + h)T}{(1 - \\frac{V^2}{GM_T})})^{-1} - 1 = \\frac{1}{(R + h)T/(1 - \\frac{V^2}{GM_T})} - 1 = 1 - \\frac{GMT}{V(R + h)^2}$.\n\nComparando este resultado con la excentricidad propuesta en términos del parámetro $K$, se tiene,$e = 1 - \\frac{GM_T}{V(R + h)^2} = 1 - (\\frac{K}{V})^2$.\n\nEntonces el parámetro $K$ que se pide determinar resulta ser,$K = \\sqrt{R + h}$, (el cual tiene unidades de velocidad).\n\nParte 2\n\n$$\\frac{GM_T}{V(R + h)^2} < 1$$\n\nelo que significa $e < 1$, que se trata de una elipse. Al mismo tiempo observar que la excentricidad es muy cercana a 1, lo que correspondería a una parábola.\n\nParte 3\n\nPor la ecuación propuesta $K$ tiene unidades de velocidad.\n\nSi recordamos la condición para órbita circular, aplicando la ley de gravitación universal y la segunda ley de Newton, se tiene que,$\\frac{GM_T}{r^2} = \\frac{v^2}{r}$\n\nde donde se obtiene la velocidad para órbita circular,$v = \\sqrt{\\frac{GM_T}{r}}$.\n\nLo cual muestra que en las condiciones de la situación propuesta, $K$ es la velocidad para órbita circular.",
+      "dicas": [
+        "Lembre-se que a velocidade orbital circular é $v = \\sqrt{\\frac{GM_T}{R + h}}$",
+        "A excentricidade de uma órbita elíptica está entre 0 e 1, enquanto para parábola é igual a 1"
+      ],
+      "resolucao": "A solução alternativa para a excentricidade da Parte 1 da Pergunta 6 é apresentada abaixo:\n\nPara o movimento orbital da pedra (sendo que a massa da pedra é muito menor que a massa da Terra), se tem:\n\n$$r = \\frac{(r V \\sin\\theta)^2}{GM_T(1 + e \\cos f)}$$\n\nde onde $r$ é a distância da pedra ao centro da Terra, $V$ é a velocidade, $\\theta$ é o ângulo que forma $r$ com $V$, $M_T$ é a massa da Terra, $G$ é a constante de gravitação universal, $f$ é a anomalía verdadeira (ângulo que forma $r$ em relação ao perigeo) e $e$ é a excentricidade da órbita.\n\nNeste caso se tem que $\\theta = 90^\\circ$, $f = 180^\\circ$ e $r = R + h$, então:\n\n$$R + h = \\frac{GM_T(1 + e \\cos 180^\\circ)}{( (R + h) V \\sin 90^\\circ )^2}$$\n\nde onde,\n\n$$e = 1 - \\frac{GM_T}{V(R + h)^2}$$",
+      "ferramentas": [
+        "Ley de gravitación universal",
+        "Conservação de energia mecânica"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Aplicação da conservação de energia para determinar o semieixo maior $a$",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Relacionamento entre a excentricidade e o semieixo maior $e = \\frac{a}{R + h} - 1$",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Substituição de $a$ na expressão da excentricidade para obter $K = \\sqrt{R + h}$",
+          "peso": 30
+        },
+        {
+          "id": "c4",
+          "etapa": "Análise do valor da excentricidade e interpretação da órbita (elipse ou parábola)",
+          "peso": 15
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "temRubricaOficial": true
+    }
+  ]
+}

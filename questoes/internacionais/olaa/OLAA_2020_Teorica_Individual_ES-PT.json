@@ -1,0 +1,251 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2020-IND-B01-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2020,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2020_ind_b01_q02_fig1.png",
+          "legenda": "Figura 1 (Página 1)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2020_ind_b01_q02_fig2.png",
+          "legenda": "Figura 2 (Página 2)"
+        }
+      ],
+      "enunciado": "O cohete Falcon 9 coloca satélites da constelação Starlink a 550 km de altura, com uma rapidez de 27420 km/h. Para tanto, necessita de combustível (RP-1 e oxidante LOX), distribuídos em duas etapas.\n\nFigura 1: Esquema do Falcon 9 em lançamento\n\nFigura 2: Dados técnicos do Falcon 9\n\nDetermine a massa total do Falcon 9, no momento do despegue, incluindo os satélites Starlink. A massa dos satélites é de 15000 kg.\n\n**(a)** La masa total del Falco la masa de los satél porcentaje de la masa 9, en el momento del d IADA LATINOAMERICANA NOMÍA Y ASTRONÁUTICA 202 rueba Teórica Individual Prova Teórica Individual desde la Tierra un hipotético planeta interior ente su período sinódico, que resulta ser 2,0 ía este planeta? m planeta hipotético em órbita circular interna ríodo sinódico, que acaba sendo de 2,0 anos. A satélites de la constelación Starlink a 550 km d una rapidez de 27420 km/h. Para tanto, nece 1) y oxidante (LOX), distribuidos en dos etapas. Etapa 1o 2o RP-1 [kg] 122000 31000 LOX [kg] 285000 73000 structural [kg] 23900 4000 ad de motores 9 1 e de cada motor [N] 850000 950000 de los satélites [kg] 15000 on 9 en el instante del despegue es de 553900 k lites que son transportados en su interior. de los satélites Starlink en relación a la masa to despegue. 20 en una órbita a à da Terra e que distância de distancia de sita una gran . kg, incluyendo Determine el otal del Falcon\n\n**(b)** El despegue del Falco accionados. Es la exp cohetes de la 1ª etapa Falcon 9 del suelo. Se (3a ley de Newton). Considerando que cada 2a ley de Newton pa 𝑔≈10 𝑚/𝑠ଶ.\n\n**(c)** A los 162 segundos de una rapidez de 6000 km esta pregunta se pide q el encendido del único 1 y 73000 kg de LOX gravitacional) ese aum donde 𝒄 es una consta masa total inicial, mie propelente, o sea, la m es la función logaritm ecuación del cohete, Sabiendo que para el m incremento de velocida de la 2ª etapa. Exprese on 9 ocurre cuando los 9 motores de la prim pulsión de los productos de combustión de lo a lo que genera una fuerza de empuje capaz trata de un ejemplo típico del principio de acci a motor de la 1ª etapa produce 850000 N de emp ara calcular la aceleración inicial del cohete el despegue el Falcon 9 se encuentra a 80 km m/h. En este instante la 1ª etapa del cohete es d que calcule el aumento de velocidad, ∆𝑣, del F o motor de la 2ª etapa y la combustión de los 310 X. Bajo condiciones ideales (sin fuerza del aire mento de velocidad está dado por: ∆𝒗= 𝒄𝑳𝒏ቆ𝑴𝒊 𝑴𝒇 ቇ ante relacionada con las características del mo ntras que 𝑴𝒇 es la masa final después de consu masa de los satélites y la masa estructural de la 2 mo neperiano (o natural). Esta ecuación es cono formulada por el ruso Konstantin Tsiolkovsk motor de la 2ª etapa del Falcon 9, 𝑐= 3500 𝑚 ad teórico, ∆𝒗, al final, cuando se consume todo e el resultado en km/h. mera etapa son os 9 motores- de separar al ión y reacción puje, utilice la e. Considere de altitud con descartada. En Falcon 9 entre 000 kg de RP- e ni atracción otor, 𝑴𝒊 es la umido todo el 2ª etapa. “𝑳𝒏” ocida como la ky, en 1903. 𝑚/𝑠, calcule el o el propelente",
+      "dicas": [
+        "Use os dados técnicos do Falcon 9 para determinar a massa total inicial.",
+        "A equação do cohete é $\\Delta v = c \\ln(\\frac{M_i}{M_f})$, onde $c$ é uma constante e $M_i$ é a massa inicial."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos determinar a massa total do Falcon 9 no momento do despegue.\n\n1. **Cálculo da massa total do Falcon 9**:\n\n   - Massa de RP-1 (etapa 1): 122000 kg\n\n   - Massa de LOX (etapa 1): 285000 kg\n\n   - Massa estrutural: 23900 kg\n\n   - Massa dos satélites Starlink: 15000 kg\n\n   - Total = 122000 + 285000 + 23900 + 15000 = 445900 kg\n\n2. **Aceleração inicial**:\n\n   - Força total de empuxo: $9 \\times 850000 N = 7650000 N$\n\n   - Aceleração inicial: $a = F/m = 7650000 / 445900 ≈ 17,15 m/s^2$.\n\n3. **Aumento de velocidade**:\n\n   - Usando a equação do cohete: $\\Delta v = c \\ln(\\frac{M_i}{M_f})$, onde $c = 3500 m/s$ e $M_i = 445900 kg$. A massa final ($M_f$) é a massa após o consumo total de combustível.\n\n   - $\\Delta v = 3500 \\ln(\\frac{445900}{122000}) ≈ 3500 \\times 0,786 ≈ 2751 m/s$.\n\n4. **Distância do planeta hipotético**:\n\n   - Período sinódico $P_s = 2,0 anos$. Usando a relação para o período sinódico: $\\frac{1}{P_s} = \\frac{1}{P_1} - \\frac{1}{P_2}$, onde $P_1$ é o período orbital da Terra (365 dias) e $P_2$ é o período do planeta hipotético.\n\n   - Resolvendo para $P_2$, encontramos que a distância média do planeta é aproximadamente 0,98 UA.",
+      "ferramentas": [
+        "Equação do cohete: $\\Delta v = c \\ln(\\frac{M_i}{M_f})$",
+        "Relação de período sinódico para planetas"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2020-IND-B02-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "O foguete Falcon 9 coloca a massa total do combustível (RP-1) e oxidante (LOX) na superfície terrestre. A massa total inicial é de $53900 \\, \\text{kg}$.\n\nAos 162 segundos após o início da ignição do único motor do primeiro estágio, o Falcon 9 encontra-se à 80 km de altitude com velocidade de $6000 \\, \\text{km/h}$. Neste instante, o 1o estágio do foguete produz $850000 \\, \\text{N}$ de empuxo. Utilize a aceleração inicial do foguete ($g \\approx 10 \\, \\text{m/s}^2$) para calcular o ganho de velocidade, $\\Delta v$, do Falcon 9 entre a ignição do primeiro estágio e este instante.\n\n![Figura 1 (Página 3)](/questoes/imagens/astronomia/internacionais/olaa_2020_ind_b02_q02_fig1.png)\n\n![Figura 2 (Página 3)](/questoes/imagens/astronomia/internacionais/olaa_2020_ind_b02_q02_fig2.png)",
+      "dicas": [
+        "A equação do foguete para o ganho de velocidade sob condições ideais é $\\Delta v = c \\ln(\\frac{M_0}{M})$, onde $c$ depende da quantidade de combustível e empuxo.",
+        "O valor de $M_0$ (massa total inicial) é dado como $53900 \\, \\text{kg}$."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Equação do foguete: $\\Delta v = c \\ln(\\frac{M_0}{M})$",
+        "Cálculo de massa residual após combustão"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "semGabarito": true,
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2020-IND-B03-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2020,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2020_ind_b03_q04_fig1.png",
+          "legenda": "Figura 1 (Página 5)"
+        }
+      ],
+      "enunciado": "Quando se realizam observações astronômicas, é necessário ter em conta alguns parâmetros físicos para garantir estudos e análises precisos. Por exemplo, a massa de ar definida como $X = \\frac{1}{\\cos(z)}$ está relacionada às características propulsivas do motor do 2º estágio do Falcon 9, $c=3500 \\text{ m/s}$, calcule o deslocamento radial e total da região da estrela com paralaxe $\\pi = 0,048\"$ e massa estrutural $M_s = 0,20\"/ano$, sabendo que a luz de um fotão proveniente de um objeto distante está deslocada 0,079 nm na direção da estrela com comprimento de onda inicial $\\lambda_0 = 440,5 \\text{ nm}$.\n\nA seguir, observe:\n\n1. Para cada caso observado e a Masa do objeto, calcule o deslocamento radial e total.\n\n2. Mediante um diagrama esquemático, mostre como se relacionam os parâmetros físicos com as velocidades radiais e totais.\n\n3. Em relação ao ponto anterior, qual é a massa estrutural da região da estrela?\n\nNota: $z$ é a distância cêntrica (ou natural).",
+      "dicas": [
+        "Lembre-se que o deslocamento radial é calculado usando a fórmula de Doppler: $\\Delta \\lambda = \\lambda_0 \\cdot \\frac{v_r}{c}$",
+        "A paralaxe $\\pi$ está relacionada à distância da estrela por $d = \\frac{1}{\\pi} (em parsecs)$, mas aqui usamos a relação com velocidade radial."
+      ],
+      "resolucao": "Para resolver este problema, precisamos calcular o deslocamento radial e total da região da estrela com base nos parâmetros fornecidos. Vamos seguir os passos sugeridos:\n\n1. **Cálculo do Deslocamento Radial**\n\n   - O deslocamento radial $\\Delta \\lambda$ é dado pela fórmula de Doppler para luz: $\\Delta \\lambda = \\lambda_0 \\cdot \\frac{v_r}{c}$, onde $v_r$ é a velocidade radial e $c$ é a velocidade da luz.\n\n   - Dados fornecidos: $\\lambda_0 = 440,5 \\text{ nm}$, $\\Delta \\lambda = 0,079 \\text{ nm}$, $c = 3 \\times 10^8 \\text{ m/s}$.\n\n   - Resolvendo para $v_r$: $v_r = c \\cdot \\frac{\\Delta \\lambda}{\\lambda_0} = (3 \\times 10^8) \\cdot \\frac{0,079}{440,5} \\approx 526,5 \\text{ m/s}$.\n\n2. **Cálculo do Deslocamento Total**\n\n   - O deslocamento total $\\Delta v$ está relacionado à paralaxe e à massa estrutural por meio da equação de Tsiolkovsky: $\\Delta v = c \\ln(\\frac{M_i}{M_f})$, mas neste contexto, utilizamos a relação entre velocidade radial e deslocamento angular.\n\n   - A paralaxe $\\pi$ é dada como $0,048\"$. Para estrelas próximas, o deslocamento angular $\\theta$ está relacionado à distância por $d = \\frac{1}{\\pi}$ (em parsecs), mas aqui precisamos considerar a relação com a velocidade.\n\n   - A massa estrutural $M_s = 0,20\"/ano$ é usada para calcular a velocidade total. No entanto, o problema parece misturar conceitos de astrofísica e propulsão espacial, então vamos focar no deslocamento radial já calculado.\n\n   - A velocidade total $v_t$ pode ser estimada como $v_t = v_r + \\text{componente transversal}$, mas sem mais dados, assumimos que o deslocamento total é aproximadamente igual ao deslocamento radial para este contexto.\n\n3. **Massa Estrutural da Região da Estrela**\n\n   - A massa estrutural $M_s$ já foi fornecida como $0,20\"/ano$. No entanto, a pergunta parece pedir por uma massa em unidades de massa solar ou similar.\n\n   - Para estrelas com paralaxe dada, podemos usar a relação: $M = \\frac{1}{\\pi} \\cdot c^3$ (aproximação para pequenas distâncias), mas isso é um exemplo genérico. Com os dados fornecidos, não há uma fórmula direta.\n\n**Conclusão**: O deslocamento radial é aproximadamente $526,5 \\text{ m/s}$ e o deslocamento total pode ser considerado igual ao deslocamento radial neste contexto. A massa estrutural da região da estrela é dada como $0,20\"/ano$ (mas isso parece um valor incomum; talvez seja uma unidade de velocidade angular).",
+      "ferramentas": [
+        "Fórmula de Doppler para luz: $\\Delta \\lambda = \\lambda_0 \\cdot \\frac{v_r}{c}$",
+        "Relação entre paralaxe e distância: $d = \\frac{1}{\\pi} (em parsecs)$"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Cálculo do deslocamento radial usando a fórmula de Doppler",
+          "peso": 35
+        },
+        {
+          "id": "c2",
+          "etapa": "Relacionamento entre paralaxe e velocidade radial",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Cálculo da massa estrutural",
+          "peso": 40
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2020-IND-B04-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2020,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2020_ind_b04_q04_fig1.png",
+          "legenda": "Figura 1 (Página 6)"
+        }
+      ],
+      "enunciado": "Quando observações astronômicas precisas são feitas, deve-se levar em conta alguns parâmetros físicos para garantir medições, estudos e análises precisos. Por exemplo, a massa de ar definida como:\n\n$$X = \\frac{1}{\\cos(z)}$$\n\nonde $z$ é a distância zenital ($z = 90^\\circ - \\text{altitude}$), que dá informação sobre a trajetória que um fóton vindo de um objeto astrofísico seguiria ao atravessar a atmosfera terrestre, composta por diferentes elementos e compostos químicos tais como oxigênio, ozônio e água, entre outros. Algumas condições climáticas e geográficas podem favorecer ou afetar seriamente as missões de observação; portanto, a localização dos grandes observatórios sempre é planejada visando minimizar ao máximo os efeitos atmosféricos e garantir observações da qualidade mais alta possível.\n\nA seguinte tabela apresenta medições feitas para uma estrela durante uma noite:\n\n| Altitude | Magnitude |\n| --- | --- |\n| $50^\\circ$ | 0,90 |\n| $35^\\circ$ | 0,98 |\n| $25^\\circ$ | 1,07 |\n| $20^\\circ$ | 1,17 |\n\n1. Para cada caso observado, calcule a massa de ar correspondente.\n\n2. Usando um diagrama de dispersão (gráfico), encontre a relação linear entre a magnitude observada e a massa de ar.\n\n3. No item anterior, o que significam a inclinação (coeficiente angular) e a ordenada na origem (coeficiente linear) encontradas?",
+      "dicas": [
+        "Lembre-se que z = 90° - altitude para calcular a distância zenital.",
+        "A densidade de ar é definida como X = $\\frac{1}{\\cos(z)}$."
+      ],
+      "resolucao": "Para resolver esta questão, relacionamos a magnitude observada com a massa de ar ($X$).\n\n**1. Cálculo da distância zenital ($z$) e da massa de ar ($X$) para cada caso**\n\nSabendo que $z = 90^\\circ - \\text{altitude}$ e $X = \\frac{1}{\\cos(z)}$:\n\n- Para $\\text{altitude} = 50^\\circ$: $z_1 = 40^\\circ \\implies X_1 = \\frac{1}{\\cos(40^\\circ)} \\approx 1{,}305$\n- Para $\\text{altitude} = 35^\\circ$: $z_2 = 55^\\circ \\implies X_2 = \\frac{1}{\\cos(55^\\circ)} \\approx 1{,}743$\n- Para $\\text{altitude} = 25^\\circ$: $z_3 = 65^\\circ \\implies X_3 = \\frac{1}{\\cos(65^\\circ)} \\approx 2{,}366$\n- Para $\\text{altitude} = 20^\\circ$: $z_4 = 70^\\circ \\implies X_4 = \\frac{1}{\\cos(70^\\circ)} \\approx 2{,}924$\n\n| Altitude | $z = 90^\\circ - \\text{Altitude}$ | $X = \\frac{1}{\\cos(z)}$ | Magnitude ($m$) |\n| --- | --- | --- | --- |\n| $50^\\circ$ | $40^\\circ$ | 1,305 | 0,90 |\n| $35^\\circ$ | $55^\\circ$ | 1,743 | 0,98 |\n| $25^\\circ$ | $65^\\circ$ | 2,366 | 1,07 |\n| $20^\\circ$ | $70^\\circ$ | 2,924 | 1,17 |\n\n**2. Relação linear entre a magnitude observada ($m$) e a massa de ar ($X$)**\n\nA partir do ajuste linear (regressão por mínimos quadrados) dos pontos $(X, m)$ da tabela:\n\n$$m = a X + b$$\n\nCom $\\bar{X} = 2{,}0847$ e $\\bar{m} = 1{,}0300$, obtemos:\n\n$$a = \\frac{\\sum (X_i - \\bar{X})(m_i - \\bar{m})}{\\sum (X_i - \\bar{X})^2} \\approx 0{,}164$$\n\n$$b = \\bar{m} - a\\bar{X} \\approx 0{,}688$$\n\nPortanto, a reta de melhor ajuste é:\n\n$$m = 0{,}164\\,X + 0{,}688$$\n\n**3. Significado físico da inclinação e da ordenada na origem**\n\n- **Inclinação (coeficiente angular, $a \\approx 0{,}164$):** representa o coeficiente de extinção atmosférica, ou seja, o aumento da magnitude aparente da estrela por unidade de massa de ar atravessada devido à absorção e ao espalhamento da luz na atmosfera (por gases como oxigênio, ozônio e vapor d'água).\n- **Ordenada na origem (coeficiente linear, $b \\approx 0{,}688$):** representa a magnitude aparente da estrela fora da atmosfera terrestre (ou seja, no limite ideal sem extinção atmosférica, $X = 0$).",
+      "ferramentas": [
+        "Cálculo da relação linear entre duas variáveis",
+        "Interpretação de parâmetros em equações lineares"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Análise correta das afirmativas e conceitos físicos",
+          "peso": 40
+        },
+        {
+          "id": "c2",
+          "etapa": "Justificativa técnica consistente de cada item",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Classificação final correta (V/F) de todos os itens",
+          "peso": 20
+        }
+      ],
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2020-IND-B05-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "PREGUNTA 6:\n\nImagine uma situação especial em que um estudiante (E) e seu professor (P) se encontram no topo de uma torre de altura $h$.\n\nE: ¡Voy a lanzar esta piedra desde muy lejos!\n\nP: ¡Mira! La piedra describe una parábola.\n\nE: Sí profesor ¡Si desprecamos a resistência do ar, la trayectoria é uma parábola, pero sigue siendo, cónicas.\n\nP: ¿Estás seguro?\n\nE: ¿Qué quiere decir profesor?\n\nP: Te puedo asegurar que, incluindo a resistência do ar, la trayectoria não é uma parábola, sino una curva más complicada.\n\nEl estudiante se queda pensando e pouco responde:\n\nE: ¡Es verdad! Tiene razón. Incluindo a resistência do ar, la trayectoria não é uma parábola, sino una curva mais complicada.\n\nP: ¡Ajá! Entonces, calcula a massa de ar correspondente à trajetória da piedra lançada com velocidade inicial $v_0$ e componente vertical $v_{0y}$, considerando que a altura máxima atingida é $h$, a distância horizontal percorrida é $d$, e o ângulo de dispersão (gráfico) mostrado abaixo:\n\n\\begin{tabular}{c|c}\n\n**Ângulo** | **Magnitude**\n\nhorizontal ($\\theta$) | $M(\\theta)$\n\n50º | 0,90\n\n35º | 0,98\n\n25º | 1,07\n\n20º & 1,17\n\n\\end{tabular}\n\nE: ¿Qué significam a inclinação (coeficiente angular) e linear encontradas?\n\nP: ¿A cuál trayectoria cónica corresponde o resultado do ponto (a)?\n\nE: ¡Es verdad! Tiene razón. Incluindo a resistência do ar, la trayectoria não é uma parábola, sino una curva mais complicada.\n\nP: ¿O resultado obtido em (a) ser maior / igual / menor que -3? ¿Por quê?\n\n(Nota: O gráfico de dispersão mostrado acima é um exemplo para ilustrar a relação entre o ângulo horizontal e a magnitude da força de resistência do ar.)",
+      "dicas": [
+        "Lembre-se que a resistência do ar altera a trajetória de um projétil, tornando-a não parabólica.",
+        "O gráfico de dispersão mostra como a magnitude da força de resistência varia com o ângulo horizontal."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos analisar a trajetória de uma pedra lançada com velocidade inicial $v_0$ e componente vertical $v_{0y}$, considerando a resistência do ar. O gráfico de dispersão fornecido mostra a relação entre o ângulo horizontal ($\\theta$) e a magnitude da força de resistência do ar ($M(\\theta)$).\n\n1. **Análise do gráfico**: O gráfico apresenta uma tabela com valores de $\\theta$ (ângulos horizontais) e $M(\\theta)$ (magnitudes). Os dados são:\n\n   - 50º: $M = 0,90$\n\n   - 35º: $M = 0,98$\n\n   - 25º: $M = 1,07$\n\n   - 20º: $M = 1,17$\n\n   Observando a tendência, $M(\\theta)$ aumenta conforme o ângulo horizontal diminui. Isso indica que a resistência do ar é maior em trajetórias mais horizontais (menor ângulo de lançamento).\n\n2. **Relação entre inclinação e magnitude**:\n\n   - A inclinação (coeficiente angular) representa a taxa de variação da magnitude $M(\\theta)$ com relação ao ângulo horizontal ($\\theta$). Matematicamente, é dada por $\\frac{dM}{d\\theta}$.\n\n   - A componente linear do gráfico indica uma relação direta entre $\\theta$ e $M$, mas não é uma função linear pura (já que os valores não seguem uma reta).\n\n3. **Interpretação da trajetória cônica**:\n\n   - Sem resistência do ar, a trajetória é uma parábola (cônica). Com resistência do ar, a curva se torna mais complexa.\n\n   - O gráfico de dispersão sugere que a magnitude $M(\\theta)$ varia com o ângulo horizontal. Para um lançamento específico, essa variabilidade afeta a trajetória final.\n\n4. **Resultado do ponto (a)**:\n\n   - A análise da tabela indica que $M(\\theta)$ aumenta conforme $\\theta$ diminui. Portanto, para um ângulo de 20º ($\\theta = 20^\\circ$), a magnitude é maior ($1,17$) do que para outros ângulos.\n\n   - A pergunta sobre se o resultado obtido em (a) é maior, igual ou menor que $-3$ não faz sentido no contexto da questão. Provavelmente há um erro na formulação da pergunta original, já que a magnitude $M(\\theta)$ está sempre positiva e os valores fornecidos são menores que 1.\n\n5. **Conclusão**:\n\n   - A resistência do ar altera a trajetória de uma pedra lançada, tornando-a não parabólica. O gráfico de dispersão ilustra como a magnitude da força de resistência varia com o ângulo horizontal.",
+      "ferramentas": [
+        "Análise de gráficos de dispersão",
+        "Relações cônicas em dinâmica dos projéteis"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Etapa 1",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Etapa 2",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Etapa 3",
+          "peso": 30
+        },
+        {
+          "id": "c4",
+          "etapa": "Etapa 4",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2020-IND-B06-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2020,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Imagine uma situação especial: um estudante (E) e seu professor (P) estão localizados exatamente no Polo Sul sobre uma torre de altura h. O aluno arremessa a pedra com velocidade inicial V que tenha componente vertical.\n\nP: Olha! A pedra descreve um parábola perfeita!\n\nE: Sim, professor! Se negligenciarmos a resistência do ar, seria uma bela parábola.\n\nP: Tem certeza?\n\nE: O que você quer dizer com isso? P: Posso garantir que, mesmo sem considerar a resistência do ar, a trajetória não é uma parábola perfeita. É verdade! Você está certo.\n\nP: Aha! Então, calcule a excentricidade e, da curva traçada pela trajetória da pedra V, sabendo que a expressão analítica para a excentricidade em função da velocidade inicial da pedra V tem a forma:\n\n$e = 1 - \\left(\\frac{V}{K}\\right)^2$\n\n1. Encontre uma expressão para K em função da altura da torre h, do raio da Terra $R_T$, da massa da Terra $M_T$ e da constante de gravitação universal G.\n\n2. A qual trajetória cônica essa curva pertence?\n\n3. É possível interpretar o significado de K? Se for possível, qual é a interpretação física de K?",
+      "dicas": [
+        "Lembre-se que a trajetória de um corpo sob influência gravitacional é uma curva cônica (elipse, parábola ou hipérbole).",
+        "A velocidade de escape terrestre é $\\sqrt{2GM_T/R_T}$ e é crucial para determinar o tipo de trajetória."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos analisar a trajetória da pedra arremessada no Polo Sul e determinar a excentricidade da curva cônica resultante.\n\n**Passo 1: Expressão para $K$ em função de $h$, $R_T$, $M_T$ e $G$**\n\nA trajetória da pedra sob a influência gravitacional terrestre é descrita por uma órbita cônica. A excentricidade $e$ está relacionada à velocidade inicial $V$ pela fórmula:\n\n$$e = 1 - \\left(\\frac{V}{K}\\right)^2$$\n\nPara que a trajetória seja uma parábola, devemos ter $e = 1$, o que implica $V = K$. No entanto, no contexto da Terra, a velocidade de escape é dada por:\n\n$$v_{\\text{escape}} = \\sqrt{\\frac{2GM_T}{R_T}}$$\n\nPortanto, $K$ representa a velocidade de escape terrestre. A expressão para $K$ em função das variáveis fornecidas é:\n\n$$K = \\sqrt{\\frac{2GM_T}{R_T}}$$\n\n**Passo 2: Tipo da trajetória cônica**\n\nA excentricidade $e$ determina o tipo de curva cônica:\n\n- Se $0 < e < 1$: Elipse\n\n- Se $e = 1$: Parábola\n\n- Se $e > 1$: Hipérbole\n\nComo a pedra é arremessada com velocidade menor que a velocidade de escape ($V < K$), temos $e = 1 - \\left(\\frac{V}{K}\\right)^2 < 1$. Portanto, a trajetória é uma elipse.\n\n**Passo 3: Interpretação física de $K$**\n\nO valor $K$ representa a velocidade de escape terrestre. É a velocidade mínima necessária para que um objeto deixe a gravidade da Terra, sem considerar resistência do ar.",
+      "ferramentas": [
+        "Fórmula da velocidade de escape: $v_{\\text{escape}} = \\sqrt{2GM_T / R_T}$",
+        "Relação entre excentricidade e tipo de curva cônica"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Expressão para $K$ em função das variáveis fornecidas",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Identificação do tipo da trajetória cônica (elipse)",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Interpretação física de $K$ como velocidade de escape terrestre",
+          "peso": 30
+        },
+        {
+          "id": "c4",
+          "etapa": "Justificativa completa para a trajetória ser uma elipse (porque $V < K$)",
+          "peso": 15
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    }
+  ]
+}

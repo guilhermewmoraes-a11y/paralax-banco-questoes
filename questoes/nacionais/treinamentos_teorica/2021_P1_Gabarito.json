@@ -1,0 +1,358 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2021-2021P1GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "1. (5 pontos) Um estranho objeto parecido com uma bola de beisebol est´a rapidamente em queda livre em rota de colisão com a cabe¸ca do nosso cosmonauta favorito: Bismarck.\n\nEle admira desatento a paisagem do planeta sem atmosfera Jamn-19b sem notar o objeto não identificado.\n\nSeu amigo Bruno Pizza, atento, olha para cima e percebe o corpo estranho. Ent˜ao, prontamente, alerta Bismarck da amea¸ca e ambos d˜ao alguns passos e se safam.\n\nConsidere que o diˆametro de uma bola de beisebol ´e 7,4 cm, que no momento descrito a abertura da pupila de Bruno era de 6 mm, que ele enxerga apenas em 550 nm e que sua vis˜ao ´e saud´avel.\n\nQual foi a distˆancia entre os olhos de Bruno e a bola no momento em que ela tornou-se vis´ıvel como um corpo extenso?",
+      "dicas": [
+        "Lembre-se da fórmula de resolução angular para o olho humano: $\\theta_{\\text{min}} = 1.22 \\frac{\\lambda}{D}$",
+        "Converta todas as unidades para metros antes de realizar os cálculos."
+      ],
+      "resolucao": "Solu¸cão: Seja $\\lambda$ o comprimento de onda da vis˜ao de Bruno, $D$ a abertura da sua pupila, $d$ o diˆametro da bola e $S$ a distˆancia requisitada a ser encontrada.\n\nVamos encontrar a resoluca¸cão angular do olho de Bruno:\n\n$$\\theta_{\\text{min},Bruno} = 1.22 \\frac{\\lambda}{D}$$\n\nPara a bola de beisebol come¸car a ser vista por Bruno, seu tamanho angular deve ser $\\theta_{\\text{min}}$, assim:\n\n$$\\tan(\\theta_{\\text{min}}) = \\frac{d}{S}$$\n\nPortanto:\n\n$$S = \\frac{D d}{1.22 \\lambda}$$\n\nPor fim, substituindo os valores dados, obtemos:\n\n$$S = 660 \\text{ m}$$",
+      "ferramentas": [
+        "Fórmula da resolução angular (RA)",
+        "Conversão de unidades"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação do problema",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Aplicação da fórmula da resolução angular",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Relação entre tamanho angular e distância",
+          "peso": 30
+        },
+        {
+          "id": "c4",
+          "etapa": "Substituição dos valores e cálculo final",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2021-2021P1GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. (10 pontos) Considere um sistema binário a 20,0 pc da Terra em que as duas estrelas possuem órbitas circulares com diâmetros angulares aparentes de 1,50\" e 0,500\". Devido ao deslocamento Doppler, para um observador no plano orbital do sistema binário o comprimento de onda central da linha Hα da estrela de menor massa atinge um valor máximo de 656,330 nm. Considere que o comprimento de onda da linha Hα equivale a 656,281 nm quando medido em laboratório. Calcule o período orbital do sistema, em anos.",
+      "dicas": [
+        "O diâmetro angular aparente é usado para calcular o raio orbital com a distância ao sistema.",
+        "A diferença de comprimento de onda (Δλ) permite determinar a velocidade via Efeito Doppler."
+      ],
+      "resolucao": "Solução:\n\nO aumento no comprimento de onda ocorre por conta do Efeito Doppler. Dessa forma, é possível calcular a velocidade que causou a variação por meio da seguinte expressão:\n\n$$v/c = \\Delta \\lambda /\\lambda 0$$\n\n$$v = 3 × 10^8 * (656.330 - 656.281) / 656.281$$\n\n$$v = 0,049 * 3 × 10^8 / 656.281$$\n\n$$v = 2,24 × 10^4 m/s$$\n\nConsiderando que a estrela de menor massa deve ter o maior raio orbital:\n\n$$r = \\theta * d$$\n\nr = 0,750 * 20\n\nr = 15 UA\n\n$$r = 2,244 × 10^12 m$$\n\nCom base na velocidade e no raio orbital, é possível determinar o período do sistema:\n\n$$v = 2\\pi r / T$$\n\n$$T = 2\\pi r / v$$\n\n$$T = 2\\pi * 2,244 × 10^12 / 2,24 × 10^4$$\n\n$$T = 6,3 × 10^8 s$$\n\nT = 20 anos",
+      "ferramentas": [
+        "Efeito Doppler para espectroscopia estelar",
+        "Relação entre período orbital e velocidade orbital"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2021-2021P1GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap01",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "3. (10 pontos) A gal´axia RG - 118, quando vista por n´os da Terra, aparenta ter um formato el´ıptico com semieixo maior de $18\"$ e $b = 0,71$. Essa gal´axia tem brilho superficial de $20,2 \\text{ mag} \\cdot \\text{arcsec}^{-2}$ e magnitude absoluta $M_g = -19$.\n\n(a) (7 pontos) Calcule a distˆancia, em Mpc, at´e a gal´axia.\n\n(b) (3 pontos) A gal´axia na verdade tem formato de disco, mas n´os a vemos com formato el´ıptico devido a uma inclina¸c˜ao dela com rela¸c˜ao `a nossa linha de visada. Calcule o ˆangulo, em graus, entre o vetor normal `a superf´ıcie de RG - 118 e a nossa linha de visada.",
+      "dicas": [
+        "Lembre-se que o brilho superficial é dado por $m_g - \\mu = -2,5 \\log_{10}(A)$.",
+        "O módulo de distância para galáxias é $m_g - M_g = 5 \\log_{10}(D) - 5$."
+      ],
+      "resolucao": "Solução:\n\n(a) A área da elipse é $A = \\pi ab$. Então:\n\n$A = \\pi \\cdot 0,71 \\cdot 18^2 = 722,7 \\text{ arcsec}^2$\n\nSeja o brilho superficial $m_g - \\mu = -2,5 \\log_{10}(A)$\n\n$\\Rightarrow m_g = -2,5 \\log_{10}(A) + \\mu = 13,1$\n\nPelo módulo da distância:\n\n$m_g - M_g = 5 \\log_{10}(D) - 5$\n\n$13,1 - (-19) = 5 \\log_{10}(D) - 5$\n\n(b) Do esquema acima, pode-se concluir que:\n\n$\\cos \\theta = \\frac{b}{a}$\n\n![Figura 1 (Página 6)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q03_fig1.png)",
+      "ferramentas": [
+        "Fórmula da área da elipse",
+        "Relação entre brilho superficial e magnitude aparente"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Cálculo da área da elipse",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Aplicação do brilho superficial para encontrar $m_g$",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Uso do módulo de distância para calcular a distância em Mpc",
+          "peso": 40
+        },
+        {
+          "id": "c4",
+          "etapa": "Cálculo do ângulo de inclinação usando $\\cos \\theta = b/a$",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2021-2021P1GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap02",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "4. (10 pontos) O exoplaneta C410 orbita a curiosa estrela 4LC1D75 em uma trajetória elíptica com parâmetro $\\lambda$ = $3 - \\sqrt{2}$, em que $\\lambda$ é a razão entre o periélio e o afélio desta órbita. No momento em que a anomalia verdadeira é $\\theta_0 = 45^\\circ$, a velocidade do exoplaneta é $v_0$. Com base no texto acima, resolva os itens a seguir.\n\n(a) (4 pontos) Qual a velocidade $v_1$ de C410 quando esse passar pelo semi-eixo menor de sua órbita, em função de $v_0$?\n\nA partir de estudos mais cuidadosos, percebeu-se que o vetor posição que liga a estrela ao exoplaneta percorre um ângulo $\\Delta \\theta_0$ em um intervalo de tempo $\\Delta t$ quando C410 está na posição $\\theta_0$. A fim de saber qual ângulo $\\alpha$ o vetor velocidade fazia com o vetor posição nesta configuração, o movimento de C410 foi também estudado no momento em que ele estava passando pelo eixo menor de sua órbita, descrito pela anomalia verdadeira $\\theta_1$.\n\n(b) (6 pontos) Sabendo que o vetor posição de C410 percorreu um ângulo $\\Delta \\theta_1$ na posição $\\theta_1$ em um mesmo intervalo de tempo $\\Delta t$, determine $\\alpha$.\n\nDados: $\\Delta \\theta_0 = 1121,5672$ e $\\Delta \\theta_1 = 019,05262$.",
+      "dicas": [
+        "Lembre-se que a anomalia verdadeira é um parâmetro angular da órbita elíptica.",
+        "Use as equações polares para calcular os valores de r no periélio e afélio."
+      ],
+      "resolucao": "Solução:\n\n(a) Usaremos primeiro o fator $\\lambda$ fornecido pela questão.\n\nDa equação polar da elipse,\n\nobtemos:\n\nr = $\\frac{a(1 - e^2)}{(1 + e)}$\n\nrp = $\\frac{ap(1 - e)}{1}$\n\nra = $\\frac{ap(1 + e)}{1}$\n\nSegundo a questão, $\\lambda$ = rp/ra, portanto:\n\n$\\frac{ap(1 - e)}{ap(1 + e)}$ = $3 - \\sqrt{2}$\n\nRacionalizando:\n\ne = $\\frac{\\sqrt{2}}{2}$\n\nNovamente, fazendo uso da equação polar, vem:\n\nr_0 = $a(1 - (\\frac{\\sqrt{2}}{2})^2) / (1 + \\cos 45^\\circ)$\n\nDa equação da energia da órbita elíptica, podemos escrever a velocidade da maneira abaixo. Para $v_0$, substituímos o valor de r_0 encontrado acima; para a velocidade no semi-eixo menor, iremos usar r = a.\n\nv = $\\frac{c}{2GM} \\left( \\frac{1}{r} - 1 \\right)$\n\nPara $v_0$:\n\nv_0 = $\\frac{b^2}{2GM} (3a - 1) = \\frac{5GM}{a}$\n\nPara a velocidade no semi-eixo menor ($v_1$):\n\nv_1 = $\\frac{b^2}{2GM} (a - 1/2) = \\frac{GM}{a}$\n\nFinalmente, chegamos a: $v_1 = \\sqrt{5}/5 v_0$.\n\n(b) Esquema proposto no item (b):\n\nFigura 1: Situação do problema\n\nComo o planeta percorre setores em tempos iguais, podemos dizer, pela Segunda Lei de Kepler, que as áreas varridas pelo vetor posição são iguais. Para pequenos ângulos percorridos, temos:\n\n$\\frac{1}{2}r^2 \\Delta \\theta / \\Delta t = L/2m = v r \\sin \\beta$\n\nDessa forma, como $\\sin(\\beta_1) = \\sin 45^\\circ = \\sqrt{2}/2$ (vide figura), e temos os valores de r_1 = a, r_0 = a/3 e v_0 = $\\sqrt{5}v_1$, vem:\n\n$r_1 \\Delta \\theta_1 / v_1 \\sin 45^\\circ = r_0 \\Delta \\theta_0$\n\nSubstituindo os valores fornecidos, obtemos: $\\alpha = 71^\\circ 45',8132$.\n\n![Figura 1 (Página 8)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q04_fig1.png)",
+      "ferramentas": [
+        "Equação polar da elipse",
+        "Segunda Lei de Kepler"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular o parâmetro $\\lambda$ e determinar a excentricidade $e$",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Determinar a velocidade no semi-eixo menor em função da velocidade inicial",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Aplicar a Segunda Lei de Kepler para encontrar o ângulo $\\alpha$",
+          "peso": 50
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 02 — Triângulo de Posição e Trigonometria Esférica",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2021-2021P1GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "5. (15 pontos) Bruno habita um planeta que orbita a estrela Shojiro-42. Ele, sempre muito curioso,\n\ndecidiu plotar o analema de sua estrela, obtendo a seguinte imagem:\n\nBruno, contudo, se esqueceu de adotar uma escala para a abcissa de seu gráfico, responsível por representar a equação do tempo. Assim, ajude-o nessa tarefa e encontre o módulo do maior valor possível da equação do tempo, em minutos, no planeta de Bruno.\n\nConsidere que um dia estelar no planeta de Bruno possui 24h e note que a excentricidade de sua órbita é nula.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q05_fig1.png)",
+      "dicas": [
+        "O gráfico é simétrico porque a órbita do planeta é circular (excentricidade nula).",
+        "A obliquidade da órbita pode ser determinada diretamente da declinação máxima no gráfico."
+      ],
+      "resolucao": "Solução: Pelo gráfico, é possível saber a obliquidade da órbita ϵ ≈ 30′ e a declinação da estrela no momento de maior módulo da equação do tempo (o gráfico é simétrico - a órbita é circular).\n\nSabemos que:\n\nET = (Ascensão reta do Sol Médio) − (Ascensão reta do Sol Verdadeiro)\n\nSendo α a ascensão reta do Sol Verdadeiro e ωt a ascensão reta do Sol Médio:\n\n$$ET = \\omega \\Delta t − \\alpha$$\n\nPodemos então desenhar o seguinte triângulo esférico sabendo que a velocidade angular do Sol Verdadeiro na Eclíptica é igual à velocidade do Sol Médio no Equador:\n\nPela lei dos senos e lei dos cossenos:\n\n$$sen(\\omega \\Delta t)/sen(\\alpha ) = sen(90° − \\delta )/sen(90° − ϵ) = cos(\\delta )/cos(ϵ)$$\n\n$$cos(\\omega \\Delta t) = cos(\\delta )·cos(\\alpha )$$\n\n$$sen(\\delta ) = sen(\\omega t)·sen(ϵ)$$\n\nA partir das equações acima, podemos chegar em:\n\n$$sen(\\omega t) = sen(\\delta )/sen(ϵ)$$\n\n$$sen(\\alpha ) = tan(\\delta )/tan(ϵ)$$\n\nSubstituindo na equação do tempo:\n\nET = arcsen[sen(δ)/sen(ϵ)] − arcsen[tan(δ)/tan(ϵ)]\n\nSubstituindo e convertendo para minutos, teremos:\n\nEsse problema poderia ser realizado sem a extração da informação da declinação no gráfico seguindo as seguintes possíveis alternativas de solução:\n\nMétodo sem cálculo\n\nPrimeiro, é importante notar, a partir do gráfico, que o módulo da máxima declinação é 30′, o que implica que a obliquidade do planeta será ϵ ≈ 30′.\n\nAinda, a equação do tempo é zero nos pontos de declinação nula e máxima (ou mínima), o que implica que o sol médio e verdadeiro possuem ascensão reta coincidentes nesses pontos, como é de se esperar de uma órbita circular.\n\nAssim, o sol médio - que se move com velocidade constante sob o equador do planeta - possui o mesmo módulo de velocidade angular que o sol verdadeiro - que se move com velocidade constante no plano da eclíptica. Sabemos que a equação do tempo é dada pela diferença entre a ascensão reta do Sol Médio e o Sol Verdadeiro. Assim, partindo do ponto de declinação nula (momento em que ambos são coincidentes), a velocidade angular em ascensão reta do Sol Médio começa maior que a do Sol Verdadeiro, aumentando o valor da equação do tempo.\n\nContudo, a partir de um ponto, a velocidade em ascensão reta do Sol Verdadeiro se torna maior, causando uma diminuição do valor da equação do tempo, até que ela se torne zero novamente no ponto de declinação máxima.\n\nConcluimos, então, que os pontos onde ocorre o maior módulo da equação do tempo, teremos uma velocidade em ascensão reta do Sol Médio igual a do Sol Verdadeiro.\n\nVamos, então, calcular a declinação do Sol Verdadeiro nos pontos em que esse fenômeno ocorre\n\nPrimeiramente, é necessário desenhar a seguinte figura:\n\nUtilizando a lei dos senos:\n\n$$sen(x)/sen(90° − \\varepsilon ) = sen(90°)/sen( 90° − \\delta )$$\n\n$$sen(x) = cos(\\varepsilon )/cos(\\delta )$$\n\nÉ possível decompor a velocidade angular do Sol verdadeiro em dois componentes utilizando o ângulo x.\n\nUm desses componentes é a velocidade angular em declinação.\n\nJá o outro componente deve ser dividido pelo cosseno da declinação para obter a velocidade angular em ascensão reta. Portanto:\n\n$$\\omega \\alpha = \\omega ·sen(x)/cos(\\delta )$$\n\nSubstituindo a expressão para o seno de x nessa fórmula:\n\n$$\\omega \\alpha = \\omega ·cos(\\varepsilon )/cos²(\\delta )$$\n\nConsiderando que nos pontos em questão a velocidade angular em ascensão reta do Sol verdadeiro é igual à velocidade angular do Sol médio, que é igual à velocidade angular total:\n\n$$\\omega \\alpha = \\omega ·cos(\\varepsilon )/cos²(\\delta )$$\n\n$$\\omega = \\omega ·cos(\\varepsilon )/cos²(\\delta )$$\n\n$$cos²(\\delta ) = cos(\\varepsilon )$$\n\n$$cos(\\delta ) = √[cos(\\varepsilon )]$$\n\nPortanto, teremos que para δ > 0, cos(δ) = √[cos(ϵ)]. Agora, precisamos calcular a equação do tempo para esse ponto:\n\nET = (Ascensão reta do Sol Médio) − (Ascensão reta do Sol Verdadeiro)\n\n$$ET = \\omega \\Delta t − \\alpha$$\n\nUtilizando Lei dos Senos e Lei dos Cossenos:\n\n$$sen(\\omega \\Delta t)/sen(\\alpha ) = sen(90° − \\delta )/sen(90° − ϵ) = cos(\\delta )/cos(ϵ)$$\n\n$$cos(\\omega \\Delta t) = cos(\\delta )·cos(\\alpha )$$\n\nDas equações acima: tan(ωΔt) = tan(α)·cos(ϵ)\n\nAssim:\n\nET = arctan[tan(α)/cos(ϵ)] − α\n\nDas Lei dos Cossenos novamente:\n\n$$sen(\\delta ) = [1 − cos(ϵ)] / 2 = sen(\\omega \\Delta t)·sen(ϵ)$$\n\n$$sen(\\omega \\Delta t) = [1 − cos(ϵ)] / (2·sen(ϵ))$$\n\nCom algumas operações trigonométricas, descobrimos que tan(ωΔt) = 1/√[cos(ϵ)] e, portanto tan(α) = √[cos(ϵ)]. Por fim:\n\nETmax = arctan[1/√[cos(ϵ)]] − arctan[√[cos(ϵ)]]\n\nSubstituindo ϵ ≈ 30′ e convertendo para minutos:\n\nETmax = 16,5 min\n\n![Figura 2 (Página 10)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q05_fig2.png)\n\n![Figura 3 (Página 11)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q05_fig3.png)\n\n![Figura 4 (Página 12)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q05_fig4.png)",
+      "ferramentas": [
+        "Triângulo esférico para relações entre ângulos e velocidades angulares",
+        "Lei dos senos e lei dos cossenos aplicadas ao triângulo esférico"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificar a obliquidade da órbita (ϵ ≈ 30′) do gráfico",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "Relacionar o módulo máximo da equação do tempo com a condição de velocidades angulares iguais no triângulo esférico",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular a declinação máxima usando as leis trigonométricas e substituir na fórmula da equação do tempo",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Realizar a conversão final para minutos (ETmax = 16,5 min)",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2021-2021P1GA-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "6. (30 pontos) O método mais comum para localizar o polo celeste Sul é prolongar o eixo maior do Cruzeiro do Sul (Crux) 4,5 vezes a partir de Gacrux (γ Cru).\n\n(a) (15 pontos) Para determinar a precisão desse método, calcule o ângulo entre o polo celeste Sul verdadeiro e o polo celeste determinado pelo Cruzeiro do Sul.\n\n(b) (10 pontos) O número 4,5 é uma aproximação que funciona suficientemente bem para determinar o polo celeste Sul. Contudo, essa não é a melhor aproximação possível. Calcule o valor pelo qual o eixo maior do Cruzeiro do Sul deve ser prolongado para obter a posição mais próxima do polo celeste Sul.\n\n(c) (5 pontos) Qual é o ângulo entre o polo celeste Sul verdadeiro e o polo celeste determinado pelo Cruzeiro do Sul para o valor obtido no item anterior?\n\nDados:\n\n$$Acrux (\\alpha Cru): \\delta = −63°13′, \\alpha = 12h27min48s$$\n\n$$Gacrux (\\gamma Cru): \\delta = −57°14′, \\alpha = 12h32min21s$$",
+      "dicas": [
+        "Use a lei dos cossenos esférica para calcular os ângulos entre as estrelas Acrux e Gacrux.",
+        "Para determinar o valor ideal de prolongamento, utilize a fórmula das quatro partes com ε = 90°."
+      ],
+      "resolucao": "Solução:\n\n(a) Primeiramente, é importante desenhar os seguintes triângulos esféricos:\n\nCom a lei dos cossenos, é possível calcular o valor de θ:\n\n$$cosp\\theta q = cosp90° + \\delta _Aq ˚ cosp90° + \\delta _Gq + sinp90° + \\delta _Aq ˚ sinp90° + \\delta _Gq ˚ cosp∆\\alpha q$$\n\n$$cosp\\theta q = sinp\\delta _Aq ˚ sinp\\delta _Gq + cosp\\delta _Aq ˚ cosp\\delta _Gq ˚ cosp∆\\alpha q$$\n\n$$cosp\\theta q = sinp−63°13′q ˚ sinp−57°14′q + cosp−63°13′q ˚ cosp−57°14′q ˚ cosp1.1375°q$$\n\n$$cosp\\theta q = 0.9945$$\n\nθ = arccosp0.9945q\n\n$$\\theta = 6°01′1\"$$\n\nUtilizando novamente a lei dos cossenos, é possível calcular o valor de β:\n\n$$cosp90° + \\delta _Gq = cosp90° + \\delta _Aq ˚ cosp\\theta q + sinp90° + \\delta _Aq ˚ sinp\\theta q ˚ cosp\\beta q$$\n\n$$−sinp\\delta _Gq = −sinp\\delta _Aq ˚ cosp\\theta q + cosp\\delta _Aq ˚ sinp\\theta q ˚ cosp\\beta q$$\n\n$$cosp\\beta q = −sinp\\delta _Gq + sinp\\delta _Aq ˚ cosp\\theta q / (cosp\\delta _Aq ˚ sinp\\theta q)$$\n\n$$cosp\\beta q = −sinp−57°14′q + sinp−63°13′q ˚ cosp6°01′1\"q / (cosp−63°13′q ˚ sinp6°01′1\"q)$$\n\n$$cosp\\beta q = −0,9947$$\n\nβ = arccosp−0,9947q\n\n$$\\beta = 174°07′1\"$$\n\nVale ressaltar que utilizar a lei dos senos para calcular o valor de β geraria uma ambiguidade, pois seria impossível determinar se o ângulo estaria no primeiro quadrante ou no segundo quadrante.\n\nPor último, a lei dos cossenos também pode ser usada para calcular o valor de γ:\n\n$$cosp\\gamma q = cosp4.5 ˚ \\theta q ˚ cosp\\delta _A + 90°q + sinp4.5 ˚ \\theta q ˚ sinp\\delta _G + 90°q ˚ cosp180° − \\beta q$$\n\n$$cosp\\gamma q = −cosp4.5 ˚ \\theta q ˚ sinp\\delta _Aq − sinp4.5 ˚ \\theta q ˚ cosp\\delta _Gq ˚ cosp\\beta q$$\n\n$$cosp\\gamma q = −cosp4.5 ˚ 6°01′1\"q ˚ sinp−63°13′q − sinp4.5 ˚ 6°01′1\"q ˚ cosp−63°13′q ˚ cosp174°07′1\"$$\n\n$$cosp\\gamma q = 0.9989$$\n\nγ = arccosp0.9989q\n\n$$\\gamma = 2°41′1\"$$\n\nO ângulo entre o polo real e o polo determinado com base no Cruzeiro do Sul equivale a 2°41′1\".\n\n(b) Nesse caso, o ângulo ε deve ser igual a 90°. Portanto, utilizando a fórmula das quatro partes, é possível determinar o valor do novo ângulo entre A e PCS’, que será chamado de ϕ:\n\n$$cospϕq ˚ cosp180° − \\beta q = sinpϕq ˚ cotp\\delta _A + 90°q − sinp180° − \\beta q ˚ cotpϵq$$\n\n$$−cospϕq ˚ cosp\\beta q = sinpϕq ˚ cotp\\delta _A + 90°q − sinp\\beta q ˚ cotp90°q$$\n\n$$tanpϕq = −cosp\\beta q ˚ tan\\delta _A + 90°q$$\n\n$$anpϕq = −cosp\\beta q ˚ tan\\delta _A + 90°q$$\n\n\tanpϕq = 0.5021\n\nϕ = arctanp0.5021q\n\nϕ = 26°41′1\"\n\nA última etapa desse item é calcular a razão entre ϕ e θ:\n\n$$r = ϕ / \\theta$$\n\nr = 26°41′1\" / 6°01′1\"\n\nr = 4,44\n\nO valor ideal para o prolongamento seria 4,44.\n\n(c) Utilizando a lei dos senos é possível determinar o novo valor de γ:\n\n$$sinp\\delta _A + 90°q / sinp90°q = sinp\\gamma q / sinp180° − \\beta q$$\n\n$$sinp\\gamma q = cosp\\delta _Aq ˚ sinp\\beta q$$\n\n$$sinp\\gamma q = cosp−63°13′q ˚ sinp174°07′1\"$$\n\n$$sinp\\gamma q = 0,04624$$\n\nγ = arcsinp0,04624q\n\n$$\\gamma = 2°39′1\"$$\n\n![Figura 1 (Página 15)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q06_fig1.png)",
+      "ferramentas": [
+        "Lei dos cossenos esférica",
+        "Fórmula das quatro partes"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular θ (ângulo entre Acrux e Gacrux)",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular β (ângulo no triângulo esférico)",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular γ (ângulo entre polo celeste Sul verdadeiro e o determinado pelo Cruzeiro do Sul)",
+          "peso": 30
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2021-2021P1GA-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q07_fig1.png",
+          "legenda": "Figura 1 (Página 19)"
+        }
+      ],
+      "enunciado": "7. (30 pontos) O gráfico abaixo mostra a frequência de rotação do Pulsar da Vela (PSR J0835-4510) ao longo do tempo. Considere que esse comportamento é válido para todos os pulsares do Universo e que a taxa de variação de período se mantém constante após o Dia Juliano 59200 e é igual à variação média de período entre as datas 58600 e 59200.\n\nFigura 1: Mudanças na frequência de rotação do Pulsar da Vela em função do tempo. Fonte: Science Results. Hawkesbury Radio Astronomy Observatory - Vela Pulsar Observations. Disponível em: http://hawkrao.joataman.net/pulsar/science/index.html. Acesso em: 17/01/2021.\n\nCom base nos seus conhecimentos sobre pulsares e da análise do gráfico acima, julgue as afirmações abaixo. Justifique cada afirmativa e apresente os cálculos realizados. Cada item vale 3, 75 pontos.\n\nVerdadeiro\n\nFalso\n\n1. O gráfico sugere que as estrelas mais rápidas são as mais novas.\n\n2. A taxa de variação média de período do pulsar no tempo entre 58600 e 59200 é aproximadamente 0, 20 s/ano, em módulo.\n\n3. A taxa de variação de frequência de rotação do pulsar no tempo é aproximadamente 4, 87 × 10⁻⁴ Hz/ano, em módulo.\n\n4. O aumento no período de rotação está diretamente ligado à perda de energia cinética via radiação síncrotron.\n\n5. A causa da regularidade dos pulsos de energia de um pulsar é o movimento orbital dele.\n\n6. As variações de período de um Pulsar costumam ser regulares. Mas, no gráfico é possível notar uma irregularidade, conhecida, também pelo nome \"glitch\".\n\n7. Após 59200, o pulsar ainda terá 1, 15 × 10⁴ anos de vida.\n\n8. Considerando que o momento angular é conservado durante as contrações, na data 59200 o raio da estrela é capaz de variar 1, 10 cm caso haja uma mudança no período de 1, 95 × 10⁻⁶ s",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\nPara solucionar essa questão, iremos analisar cada item separadamente.\n\n1. Verdadeiro.\n\nO gráfico sugere que, conforme o tempo passa, menor a frequência de rotação de uma estrela - portanto, mais lenta ela é. Assim, é esperado que estrelas com maior velocidade de rotação sejam mais novas.\n\n2. Falso.\n\nAnalisando o gráfico, podemos determinar a frequência e o período de rotação para os dois anos estabelecidos. A imagem abaixo será utilizada para a solução do item (2) e (3).\n\nFigura 2: A coordenada exata de cada ponto foi determinada com auxílio de um programa de computador - como o aluno possui apenas réguas em mãos, uma margem de erro de 5% nos valores fornecidos será aceita.\n\nCom isso, obtemos a variação média do período do pulsar entre as datas 58600 e 59200:\n\n$\\Delta P / \\Delta t = (1/11.18451 - 1/11.18531) * (365 dias)/$ano / (59200 - 58600) = 3,89 × 10⁻⁶ s/ano\n\n3. Verdadeiro.\n\nUtilizando os dados da figura, obtemos:\n\n$\\Delta f / \\Delta t =$ (-8 × 10⁻⁴)/600 = -4,87 × 10⁻⁴ Hz/ano\n\nNote que, conforme previsto em teoria, a frequência de rotação tende a diminuir, visto que a estrela de nêutrons perde energia ao longo do tempo.\n\nPor consequência, a variação de frequência é negativa, enquanto a de período é positiva.\n\n4. Verdadeiro\n\nSegundo um trecho da Wikipedia, \"Pulsares são estrelas de nêutrons que, em virtude de seu intenso campo magnético (da ordem de 10⁸ T), transformam a energia rotacional em energia eletromagnética. A medida que o pulsar gira, seu intenso campo magnético induz um enorme campo elétrico na sua superfície. Este campo elétrico é suficiente para arrancar partículas carregadas da superfície, na sua maioria elétrons, que por sua vez fluem para a magnetosfera onde são acelerados. Estes elétrons acelerados emitem radiação síncrotron em um feixe estreito ao longo das linhas do campo magnético.\" - fonte: Pulsar. Wikipedia. Disponível em https://pt.wikipedia.org/wiki/Pulsar. Acesso em: 17/01/2021.\n\nEsse trecho, baseado no livro Astronomy and Astrophysics, Stephen A. Gregory; Michael Zeilik (1998), é mais que suficiente para a compreensão do porquê o item ser verdadeiro.\n\n5. Falso\n\nPrimeira Argumentação: Assuma que a regularidade dos pulsos de energia seja por causa do movimento orbital da estrela. Sendo assim, a equação da órbita elíptica deveria ser válida:\n\nE = -GMm/(2a)\n\nPerceba que, conforme a energia é dissipada via radiação síncrotron, o valor de a deve diminuir, visto que G, M e m são constantes, pois E tende a ficar mais negativo. No entanto, pela Terceira Lei de Kepler, T² = ka³ - sendo assim, T também deve diminuir. Note, porém, que, segundo o gráfico da questão, o período aumenta.\n\nDessa forma, conclui-se que a regularidade das pulsos não é devido ao movimento orbital da estrela.\n\nSegunda Argumentação: Pelas informações disponíveis em literatura, é possível afirmar que a principal causa da regularidade de pulsos é a rotação das estrelas de nêutrons. No item 4 há uma possibilidade de explicação do mecanismo por trás dessa forma de perda de energia. Para essa argumentação, seria necessário explicar também o mecanismo, para que fosse clarificado o porquê dele ser mais influente do que o efeito do movimento orbital.\n\n6. Verdadeiro.\n\nEmbora variações de período em pulsares sejam regulares, um glitch pode ser observado no Dia Juliano Modificado 58515 no Pulsar da Vela.\n\n7. Verdadeiro.\n\nComeçaremos a solução desse item diferenciando a equação da energia cinética rotacional no tempo.\n\n$$E = (1/2)I\\omega ²$$\n\n$$dE/dt = I\\omega d\\omega /dt$$\n\nPodemos isolar o valor de Iω em (4) e substituir em (5). Obtemos, assim:\n\n$$(1/E)dE/dt = 2\\omega d\\omega /dt$$\n\nNesse ponto, podemos proceder de duas formas, que serão exploradas separadamente. Utilizaremos a expressão de ω para analisar como sua variação no tempo se relaciona com a mudança de período e frequência.\n\n$$\\omega = 2\\pi /P = 2\\pi f$$\n\nPrimeira forma: Análise pela mudança de período. A questão diz que podemos considerar a taxa dP/dt praticamente constante no tempo, então iremos usar desse fato inicialmente:\n\n$$\\omega = -2\\pi /(P²) dP/dt = -\\omega /P dP/dt$$\n\nDessa forma, vem que:\n\n(1/E)dE/dt = -2/P dP/dt\n\nSegunda Forma: Análise pela mudança de frequência.\n\n$$d\\omega /dt = 1/f df/dt$$\n\nPodemos escrever, então:\n\n(1/E)dE/dt = f/2 df/dt\n\nVeja que as duas respostas nos fornecem o mesmo resultado - de fato, a taxa de variação de período no tempo é praticamente constante.\n\n8. Falso.\n\nConsiderando que o momento angular é conservado, vem:\n\n$$(5MR²)(2\\pi /P₀) = (2/5MR²)(f₂\\pi /P_f)$$\n\n$$P₀/(P_f) = ((R₀ + \\Delta R)/R₀)²$$\n\n$$1 + \\Delta P/P₀ = 1 + 2\\Delta R/R₀$$\n\n$$\\Delta P/P₀ = 1,95 × 10⁻⁶ / (8,94 × 10⁻²)$$\n\n$$\\Delta R = R₀/2 * (\\Delta P/P₀) = 1,10 cm$$\n\n![Figura 2 (Página 20)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q07_fig2.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2021-2021P1GA-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q08_fig1.png",
+          "legenda": "Figura 1 (Página 24)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q08_fig2.png",
+          "legenda": "Figura 2 (Página 24)"
+        }
+      ],
+      "enunciado": "8. (40 pontos) Uma categoria relativamente recente no âmbito aeroespacial é a de CubeSats, satélites em formato de cubo, cujas dimensões são da ordem de alguns centímetros.\n\nAo planejar a missão de um CubeSat, um dos fatores essenciais é determinar a energia solar que pode ser coletada ao longo de uma órbita, sendo dois parâmetros importantes: o período de tempo em que o satélite está exposto à radiação solar (chamado de período iluminado) e a orientação dos painéis fotovoltaicos em relação aos raios solares.\n\nPara fins de aproximação, considere que, ao entrar na região de umbra da Terra, o CubeSat não coleta potência solar. Despreze os efeitos da atmosfera terrestre em seus cálculos.\n\n(a) Orientação do satélite\n\n(b) Painel fotovoltaico\n\na) (8 pontos) Para um projeto de sua universidade, Katarine lançou um CubeSat em uma órbita circular de baixa altitude, a apenas h ≈ 500 km acima da superfície de nosso planeta. Sabendo que a órbita possui inclinação nula em relação ao plano da Ecliptica, determine o período iluminado desse satélite, em minutos.\n\nb) (18 pontos) Giovanna também lançará um CubeSat, com parâmetros orbitais semelhantes aos daquele projetado por Katarine, exceto pela inclinação orbital de ε ≈ 60′ em relação ao plano da Ecliptica. Sabe-se também que a linha dos nodos dessa órbita é sempre perpendicular à direção Sol-Terra e que, ao passar pelo nodo ascendente, o satélite está se afastando do Sol. Assim, determine o período iluminado para tal configuração, em minutos.\n\nPara os projetos de ambas as universitárias, o satélite manterá sua orientação constante em relação ao Sol, definida pelo ângulo φ, conforme as imagens abaixo. O eixo x indica a direção de incidência dos raios solares, qual não varia ao longo do tempo.\n\nc) (9 pontos) Obtenha a expressão para a energia E coletada pelo painel solar ao longo de uma órbita em função do fluxo solar Fd, do ângulo φ, da área da placa fotovoltaica A e de sua eficiência η; e do período iluminado ∆t.\n\nd) (5 pontos) Calcule o valor de E, em kJ, para as situações dos itens b) e c). Considere A ≈ 0,1 m² e η ≈ 16% para ambos os CubeSats, mas φK ≈ 45′ para o de Katarine e φG ≈ 50′ para o de Giovanna.",
+      "dicas": [
+        "Lembre-se de que a região de umbra da Terra é um cilindro quando a órbita está inclinada em relação ao plano da Ecliptica.",
+        "Para calcular o período iluminado, é necessário determinar qual fração do ciclo orbital o satélite está fora da umbra."
+      ],
+      "resolucao": "Solução:\n\na) Para determinar o período iluminado, basta encontrar o intervalo de tempo em que o satélite não está na região de umbra. No caso da primeira órbita, conforme o esquema abaixo, a região de umbra é delimitada pelas retas r1 e r2.\n\nDesse modo, ao percorrer 360°−2α, o satélite estará em seu período iluminado. Assim,\n\n$$\\sin \\alpha = \\frac{R}{R + h} = \\frac{6,38 \\times 10^6}{6,38 \\times 10^6 + 500 \\times 10^3}$$\n\nO período da órbita é determinado pela Terceira Lei de Kepler:\n\n$$T = \\frac{2\\pi \\sqrt{(R + h)^3}}{\\sqrt{GM}} = 5677,39 \\text{s} = 1,577 \\text{horas}$$\n\nPor fim, o período iluminado $\\Delta t_i$ será:\n\n$$\\Delta t_i = \\frac{360^\\circ - 2\\alpha}{360^\\circ} T = 0,981 \\text{hora} = 58,9 \\text{minutos}$$\n\nb) Para o caso da órbita inclinada, deve-se levar em conta o fato de a umbra ser um cilindro.\n\nAssim, esquematiza-se, sendo o centro do sistema de coordenadas fixo na Terra e a direção x sempre paralela aos raios solares. A região interior ao cilindro é a zona de umbra.\n\nAssim, enquanto o CubeSat estiver dentro do cilindro de umbra, não estará em seu período iluminado. Antes de se iniciar os cálculos, deve-se verificar se, de fato, o satélite adentra a região de umbra.\n\nPara tanto, toma-se o ponto de maior altitude, H, em relação à Ecliptica:\n\n$$H = (R + h) \\sin \\varepsilon = 5,96 \\times 10^6 \\text{m} < R$$\n\nLogo, a condição é atendida. Esquematicamente,\n\nas coordenadas do satélite em um ponto qualquer de sua órbita são definidas como abaixo. Por praticidade, usa-se $r = R + h$.\n\n$$(x(\\theta), y(\\theta), z(\\theta)) = (r \\sin \\theta \\cos \\varepsilon, r \\sin \\theta \\sin \\varepsilon, r \\cos \\theta)$$\n\nPara estar dentro do cilindro de umbra, a condição é:\n\n$$y^2(\\theta) + z^2(\\theta) \\leq R^2$$\n\nEm termos dos ângulos $\\theta$ e $\\varepsilon$:\n\n$$(r \\sin \\theta \\sin \\varepsilon)^2 + (r \\cos \\theta)^2 \\leq R^2$$\n\nDada a simetria do problema e a garantia de que o ponto de maior altitude em relação à Ecliptica encontra-se dentro da umbra, pode-se encontrar apenas o ângulo limite $\\theta$:\n\n$$(r \\sin \\theta \\sin \\varepsilon)^2 + (r \\cos \\theta)^2 = R^2$$\n\nUsando a relação fundamental $\\cos^2 \\theta = 1 - \\sin^2 \\theta$, tem-se:\n\n$$r^2 \\sin^2 \\theta \\sin^2 \\varepsilon + r^2 (1 - \\sin^2 \\theta) = R^2$$\n\n$$\\sin \\theta = \\frac{1}{r} \\sqrt{r^2 - R^2} \\cdot \\frac{1}{\\sin \\varepsilon}$$\n\nPor fim, o período iluminado $\\Delta t_1$ será:\n\n$$\\Delta t_1 = \\frac{180^\\circ + 2\\theta}{360^\\circ} T = 1,213 \\text{hora} = 72,8 \\text{minutos}$$\n\nc) Primeiramente, é necessário obter a área projetada da placa na direção dos raios solares. Assim, da figura do enunciado,\n\n$$A_P = A \\sin \\phi$$\n\né a área efetiva de coleta de radiação solar. Desprezando-se a variação do Fluxo Solar ao longo de uma órbita, tem-se:\n\n$$E = \\eta F_d A \\sin \\phi \\Delta t$$\n\nd) A constante solar é, dos valores da Tabela de Constantes,\n\n$$F_d = \\frac{3,83 \\times 10^{26}}{4\\pi (1,496 \\times 10^{11})^2} = 1355 \\text{W/m}^2$$\n\nAgora, basta substituir os valores:\n\n$E_K = 0,16 \\cdot 1355 \\cdot 0,1 \\cdot \\sin 45^\\circ \\cdot 58,9 \\cdot 60 = 54,2 \\text{kJ}$\n\ne, para o de Giovanna,\n\n$E_G = 0,16 \\cdot 1355 \\cdot 0,1 \\cdot \\sin 50^\\circ \\cdot 72,8 \\cdot 60 = 72,5 \\text{kJ}$\n\n![Figura 3 (Página 24)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q08_fig3.png)\n\n![Figura 4 (Página 25)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q08_fig4.png)\n\n![Figura 5 (Página 26)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q08_fig5.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Determinar o período iluminado para a órbita circular (Katarine)",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Determinar o período iluminado para a órbita inclinada (Giovanna)",
+          "peso": 50
+        },
+        {
+          "id": "c3",
+          "etapa": "Obter a expressão da energia coletada em função dos parâmetros",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular os valores numéricos para ambas as situações",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2021-2021P1GA-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "10. (80 pontos) O uso de velas solares tem grande relevância em modelos teóricos de propulsão. Em meados da década de 1990 foi proposto um método que permite que uma nave espacial equipada com velas solares atinja velocidades de cruzeiro capazes de escapar do sistema solar a velocidades muito maiores do que as atingidas por outros métodos de propulsão avançados, como propulsão nuclear.\n\nNesse problema, analisaremos alguns modelos de propulsão com o objetivo final de escapar do sistema solar. Para isso, considere que em todas as situações de lançamento - a partir da Terra - é dia de solstício e que tais lançamentos ocorrem à meia noite.\n\n(a) (5 pontos) Qual a mínima velocidade, em km/s, de que uma nave espacial precisa (em relação à superfície do ponto de lançamento) para que se adquira uma órbita final heliocêntrica,\n\nlançada:\n\ni. do polo Norte?\n\nii. da linha do Equador?\n\nDesconsidere qualquer força exercida pela atmosfera na nave espacial.\n\n(b) (10 pontos) Calcule a velocidade mínima necessária, em km/s, que um satélite deve ter (em relação à superfície do ponto de lançamento) para que escape do campo gravitacional solar, sendo lançado a partir da linha do Equador.\n\n(c) (10 pontos) Uma nave espacial é lançada da Terra a partir do Equador de modo que adquira uma órbita heliocêntrica aproximadamente circular de raio R = 1 UA. A partir do momento em que passa por sua posição de periélio, o satélite gera um impulso responsável por aumentar sua velocidade em 10%, realizando isso a cada revolução. Após quantas dessas propulsões no periélio o satélite escapará do campo gravitacional solar e adquirirá uma órbita aberta?\n\n(d) (10 pontos) Calcule a razão q (0 < q < 1) entre a eficiência dos dois métodos acima (do item b e do item c). Considere que a eficiência é definida como sendo o somatório dos impulsos ∆v (variação de velocidade a cada propulsão) utilizados desde o lançamento da Terra até que se atinja o objetivo final - escapar do campo gravitacional solar.\n\nAgora, analisaremos um modelo de propulsão fazendo uso de uma vela solar. Considere que uma nave espacial foi lançada em uma órbita solar quase circular com um raio de 1 UA. Uma vela solar perfeitamente refletora foi implantada nela, de modo que ficasse constantemente voltada para o Sol, reduzindo a força central inicialmente exercida na nave espacial em 2%.\n\n(e) (10 pontos) Considerando o exposto acima e sabendo que a massa da superfície refletora corresponde a 5% da massa total do sistema que compõe a nave, calcule a densidade superficial (em g/m²) da vela.\n\nNo curso de seu movimento, esta vela se fechou instantaneamente assim que o aparelho atingiu o afélio de sua órbita, sendo reaberta no periélio, repetindo esse ciclo a cada revolução.\n\n(f) (30 pontos) Quantas revoluções completas ao redor do Sol - a partir do momento em que a vela foi fechada pela primeira vez - essa nave espacial fará antes que sua excentricidade fique maior ou igual a 1 e essa saia do sistema solar em uma órbita aberta? A interação do aparelho com todos os corpos, exceto o Sol e seus fótons, deve ser desprezada. Não é necessário considerar o efeito de Poynting-Robertson - isto é, desconsidere o torque exercido pela força da radiação.\n\n(g) (5 pontos) Calcule a distância da nave espacial até o centro do Sol (em UA) no momento da última vez em que a vela é reaberta.",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n(a) Para que a nave espacial orbite o Sol ela deve ser capaz de escapar da atração gravitacional da Terra, possuindo velocidade mínima relativa à Terra igual à velocidade de escape para um corpo na superfície terrestre.\n\nVesc $= \\sqrt{\\frac{2GM_\\text{Terra}}{R_\\text{Terra}}}$ ≈ 11,2 km/s\n\nAssim, a velocidade para o primeiro caso é 11,2 km/s.\n\nPara o caso do Equador é necessário considerar a rotação da Terra, que fornecerá um incremento de velocidade à nave espacial. Como a Terra está em uma situação de solstício, à meia noite sua velocidade de rotação no Equador será paralela à sua velocidade de translação, conforme mostrado no esquema abaixo:\n\nA velocidade será então, nesta situação, a velocidade do primeiro caso menos a velocidade de rotação da Terra (V_R)\n\nV_R $= \\frac{2\\pi}{T_\\text{Terra}} R_\\text{Terra}$ ≈ 0,47 km/s\n\nOnde T_Terra é o período de rotação da Terra.\n\nAssim, a velocidade mínima deste caso é igual a 10,7 km/s\n\n(b) A velocidade de escape para uma órbita heliocêntrica de raio 1 UA é simplesmente:\n\nV_esc $= \\sqrt{\\frac{2GM_\\text{Sol}}{R}} = \\sqrt{2} V$_{$\\text{Terra}$} ≈ 42,1 km/s\n\nPrimeiramente, a nave precisa escapar do campo gravitacional terrestre, de modo que:\n\nV_f^2 = V_i^2 $- \\frac{GM_\\text{Terra}}{R_\\text{Terra}}$\n\nEm relação ao Sol, a velocidade do satélite deve ser $\\sqrt{2} V$_{$\\text{Terra}$}. Assim, em relação à Terra, teremos que V_f = $(\\sqrt{2}-1$) V_{$\\text{Terra}$}. Substituindo na equação acima, encontramos que V_1 = 16,7 km/s. Ainda, como o objeto é lançado no equador, precisamos entrar no referencial do ponto de lançamento, de modo que:\n\nV_lançamento = V_1 - V_R ≈ 16,2 km/s\n\n(c) A velocidade da órbita inicial é v_0 $= \\sqrt{\\frac{GM_{\\text{Sol}}}{R}}$. Note que mesmo após os impulsos, o periélio se manterá constante em R = 1 UA.\n\nA velocidade v_N após N impulsos é dada por:\n\n$$v_N = (1,1)^N v_0$$\n\nQuando isso chegar na velocidade de escape do sistema Solar, v_e $= \\sqrt{\\frac{2GM_{\\text{Sol}}}{R}}$, o satélite ficará com uma órbita aberta. Assim, nessa situação:\n\n(1,1)^N v_0 $= \\sqrt{\\frac{2GM_{\\text{Sol}}}{R}}$\n\nCom isso, obtemos N ≈ 3,63. Como N é inteiro, o resultado final é N = 4.\n\n(d) Para a segunda situação, usaremos quatro impulsos, como calculado no item anterior. Cada variação de velocidade será dada por:\\$n\\Delta v_N = (1,1)$^N - (1,1)^{N-1} $\\times v_0$$onde N ∈ {1, 2, 3, 4}. Precisamos também somar a velocidade de escape inicial da Terra, do item a, 10,7 km/s. Somando todas as variações de velocidade, vários termos serão cancelados, de forma que a variação total fica$$\\Delta v_2 = 10,7$$km/s + (1,1^4 - 1) v_0 ≈ 24,5 km/s. A variação para o primeiro método, como calculado no item b, é$$\\Delta v_1 = 16,2$$km/s. Com esses dois valores, q$$= \\frac{\\Delta v_1}{\\Delta v_2}$$≈ 0,661 (e) Para uma placa totalmente refletora e que fica constantemente voltada para o Sol, teremos uma pressão de radiação dada por: P_{rad}$$= \\frac{2F_d}{c}$$Assim, podemos escrever a seguinte equação para a força: F_{rad}$$= \\frac{2L_d}{4\\pi r^2 c} \\times A = 0,02 \\times \\frac{GM_{tot}}{r^2} = \\frac{GM_{sol} m_{vela}}{50 r^2}$$Temos que m_{vela} = 5%$$\\times m_{tot} = \\frac{m_{tot}}{20}$$. Assim:$$\\frac{L_d}{4\\pi r^2 c} \\times A = \\frac{GM_{sol} m_{vela}}{5 r^2}$$\\sigma = \\frac{m_{vela}}{A} = \\frac{5 L_d}{4 \\pi G M_{sol} c}$$Substituindo os valores acima, encontramos:\\$$n\\sigma$$≈ 3,8 g/m²$$\n\n![Figura 1 (Página 35)](/questoes/imagens/astronomia/treinamentos/trein_2021_2021p1ga_q10_fig1.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    }
+  ]
+}

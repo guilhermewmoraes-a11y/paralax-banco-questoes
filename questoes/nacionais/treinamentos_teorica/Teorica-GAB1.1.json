@@ -1,0 +1,223 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2026-TEORICAG-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "1. Trânsito (10 pontos) A curva de magnitude aparente de uma estrela hipotética foi recolhida durante um trânsito de dois de seus planetas (Figura 1). Determine a razão entre o raio do planeta maior e do menor.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2026_teoricag_q01_fig1.png)",
+      "dicas": [
+        "Use a equação de Pogson para relacionar a magnitude aparente com o brilho.",
+        "O aumento na magnitude corresponde à diferença de áreas entre os planetas e a estrela."
+      ],
+      "resolucao": "Solução:\n\nComparando o primeiro aumento de magnitude (causado apenas pela área do maior planeta) com o brilho total da estrela, tem-se:\n\n$M_2 - M_1 = -2.5 \\log_{10}\\left(\\frac{R_2^2 - r_2^2}{R_2^2}\\right)$ \\quad $\\Rightarrow$ \\quad $\\frac{r_1}{R} = 0,3$\n\nNovamente, comparando o segundo aumento de magnitude (causado pela área dos dois planetas), tem-se:\n\n$M_3 - M_1 = -2.5 \\log_{10}\\left(\\frac{R_2^2 - r_2^2 - r_1^2}{R_2^2}\\right)$ \\quad $\\Rightarrow$ \\quad $\\frac{r_2}{R} = 0,13$\n\nAssim:\n\n$\\frac{r_1}{r_2} = \\frac{0.3}{0.13} \\approx 2.3$",
+      "ferramentas": [
+        "Equação de Pogson (relaciona magnitude aparente e brilho)",
+        "Relações geométricas entre áreas em trânsitos"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2026-TEORICAG-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. A Revanche de Aghnar (15 pontos) Corram! O dia chegou! A ditadura metababarônica retornou! Após escapar por um triz do ataque que destruiu a nave de seu pai, o\n\nMetabarão Othon, Aghnar fugiu para as sombras do espaço. Anos se passaram, e agora\n\nele está de volta com um plano ainda mais ousado. Utilizando uma tecnologia ancestral\n\nde manipulação gravitacional, ele decide atacar a Terra, achatando-a de forma extrema\n\npara testar os limites da sobrevivência terrestre. O resultado é um planeta em formato elipsoidal oblato, com excentricidade $e = 0,6$.\n\nDurante os testes, uma base de monitoramento na cidade de Cassilândia (MS) começa a registrar discrepâncias entre dois conceitos distintos de latitude:\n\n• Latitude astronômica $\\phi_A$: definida como o ângulo entre a vertical local e o plano do equador;\n\n• Latitude geográfica $\\phi_G$: definida como o ângulo entre o plano do equador e o segmento de reta que liga o centro do planeta ao ponto da superfície (nesta caso, Cassilândia).\n\nSabendo que a cidade mede uma latitude astronômica $\\phi_A = -19^\\circ$, determine a diferença $\\Delta = \\phi_G - \\phi_A$ entre a latitude geográfica e a latitude astronômica de Cassilândia.\n\nDica: Fórmula da derivada implícita da elipse:\n\n$$\\frac{dy}{dx} = -\\frac{b^2}{a^2}\\cdot \\frac{x}{y}$$",
+      "dicas": [
+        "Fórmula da derivada implícita da elipse: $\\frac{dy}{dx} = -\\frac{b^2}{a^2}\\cdot \\frac{x}{y}$"
+      ],
+      "resolucao": "Solução: Para a resolução dessa questão, devemos considerar a seguinte geometria:\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2026_teoricag_q02_fig1.png)\n\nLegenda:\n\n• $\\phi_A$: latitude astronômica\n\n• $\\phi_G$: latitude geográfica (geocêntrica)\n\n• $x,y$: coordenadas cartesianas de Cassilândia no plano do meridiano local.\n\n• $i$: inclinação da reta tangente à elipse no ponto.\n\nA inclinação da reta tangente à elipse em um ponto $(x, y)$ é dada por:\n\n$$\\tan(i) = -\\frac{b^2}{a^2}\\cdot \\frac{x}{y}$$\n\nPela geometria da figura, temos:\n\n$|\\phi_A| = 90^\\circ - i$\n\n$\\tan(|\\phi_A|) = \\cot(i)$\n\nLogo,\n\n$$\\tan(|\\phi_A|) = \\frac{1}{\\tan(i)} = -\\frac{a^2}{b^2}\\cdot \\frac{y}{x}$$\n\nPor outro lado, pela definição geométrica da latitude geográfica (geocêntrica):\n\n$\\tan(|\\phi_G|) = -\\frac{y}{x}$\n\nSubstituindo:\n\n$$\\tan(\\phi_A) = \\frac{a^2}{b^2} \\cdot \\tan(\\phi_G)$$\n\nRearranjando:\n\n$$\\tan(\\phi_G) = \\frac{b^2}{a^2} \\cdot \\tan(\\phi_A)$$\n\nComo $b^2 = a^2(1 - e^2)$, segue que:\n\n$$\\tan(\\phi_G) = (1 - e^2) \\cdot \\tan(\\phi_A)$$\n\nPara $e = 0,6$, temos:\n\n$1 - e^2 = 1 - 0,36 = 0,64$\n\nPortanto:\n\n$$\\tan(\\phi_G) = 0,64 \\cdot \\tan(\\phi_A)$$\n\nSubstituindo $\\phi_A = -19^\\circ$ e calculando, obtemos:\n\n$$\\Delta = \\phi_G - \\phi_A = \\arctan(0,64 \\cdot \\tan(-19^\\circ)) + 19^\\circ \\approx -8,52^\\circ$$\n\n![Figura 2 (Página 6)](/questoes/imagens/astronomia/treinamentos/trein_2026_teoricag_q02_fig2.png)",
+      "ferramentas": [
+        "Geometria de elipses",
+        "Relações trigonométricas no contexto de coordenadas cartesianas"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Etapa 1",
+          "peso": 33
+        },
+        {
+          "id": "c2",
+          "etapa": "Etapa 2",
+          "peso": 33
+        },
+        {
+          "id": "c3",
+          "etapa": "Etapa 3",
+          "peso": 34
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2026-TEORICAG-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "3. Luís com sono de novo (15 pontos) Após mais uma noite mal dormida (como de costume), Luís, conhecido por observar o céu mesmo lutando contra o sono, montava seu fiel telescópio artesanal feito de MDF no quintal de casa. Ao apontá-lo para o horizonte, algo lhe chamou a atenção: a poluição luminosa proveniente de uma cidade próxima não parecia distribuída uniformemente no céu, mas apresentava um máximo bem definido em uma certa direção angular. Intrigado, Luís decidiu modelar o fenômeno utilizando apenas refração geométrica.\n\nConsidere a Terra como uma esfera de raio R e modele a atmosfera como um meio óptico isotrópico cujo índice de refração depende apenas da distância r ao centro da Terra, segundo a lei\n\n$$n(r) = n_0 \\left(\\frac{R}{r}\\right)^p$$\n\ncom $n_0 > 1$ e $p > 1$ constantes. Despreze efeitos de espalhamento, absorção e extinção: a luz propaga-se apenas por refração geométrica.\n\nUma cidade localizada ao nível do solo emite luz artificial durante a noite. Um raio luminoso parte da cidade na superfície da terra, formando um ângulo $\\psi_0$ com a direção radial local.\n\na) (7 pontos) Demonstre a conservação da seguinte quantidade ao longo da propagação do raio em um meio radial:\n\n$$n(r) r \\sin \\psi = \\text{constante}$$\n\nonde $\\psi(r)$ é o ângulo entre a direção do raio e a direção radial local.\n\nb) (8 pontos) Para o índice de refração dado no enunciado, determine o raio máximo $r_{\\max}$ atingido por um raio lançado com ângulo inicial $\\psi_0$; em função de $p$, $R$ e $\\psi_0$; e determine o ângulo máximo $\\theta_{\\max}$ acima do horizonte a partir do qual um raio ainda não escapa da atmosfera, em função de $R$, $p$ e $H$ a altura efetiva da atmosfera.",
+      "dicas": [
+        "Use a lei de Snell para refração geométrica no meio radial.",
+        "Considere o triângulo formado pelas camadas atmosféricas para aplicar a lei dos senos."
+      ],
+      "resolucao": "Solução:\n\na) Observe o diagrama a seguir.\n\n```\n\nψ\n\nr\n\ndr\n\nr\n\nn\n\nn + dn\n\nθ\n\nα\n\n```\n\nComo a normal é radial, aplica-se Snell na passagem entre as duas camadas:\n\n$$n sin ψ = (n + \\delta n) sin \\alpha.$$\n\nUsando o triângulo r, r + dr com os ângulos opostos θ e 180° - α, temos a lei dos senos:\n\n$$sin \\theta (r + \\delta r) = r sin \\alpha.$$\n\nSubstituindo sin α:\n\n$$sin \\theta (r + \\delta r)(n + \\delta n) = r n sin ψ$$\n\nA expressão anterior mostra que a quantidade $n(r) r \\sin \\psi$ é a mesma imediatamente antes e imediatamente depois de atravessar uma camada. Portanto, ao longo de toda a trajetória no meio radial,\n\nn(r) $r \\sin \\psi = \\text{constante}$.\n\nb) Para o índice de refração dado no enunciado, temos:\n\nsin ψ = 1.\n\nn_0 $R^{p-1}$ (R / $r_{\\max}$)^{p-1} = sin ψ_0.\n\nPortanto,\n\n$r_{\\max}$ = R (sin \\psi_0)^{1/(1-p)}.\n\nPara o raio não escapar da atmosfera, exige-se $r_{\\max} \\leq R + H$. Usando o resultado anterior:\n\nn_0 $R^{p-1}$ (R / (R + H))^{p-1} = sin ψ_0.\n\nSe θ é a elevação acima do horizonte, então $θ = π/2 - \\psi_0$ e $sin \\psi_0 = cos θ$. Assim,\n\n$$\\theta_{\\max} = arccos \\left( \\frac{R}{R + H} \\right)^{p-1}.$$",
+      "ferramentas": [
+        "Lei de Snell",
+        "Lei dos senos"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "origemCartaNaTeorica": true,
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2026-TEORICAG-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "4. Pressão de Radiação (20 pontos) Considere um sistema composto pela estrela Buchius e um planeta que a orbita, denominado Haalanus. Devido à sua própria emissão de radiação térmica, o planeta sofre um efeito dissipativo associado à pressão de radiação, que resulta em uma força tangencial oposta ao seu movimento orbital. Observe que estamos estudando somente a influência da radiação do próprio planeta sobre o seu movimento, e desconsiderando a radiação da estrela.\n\nSe, em determinado momento, a estrela observa o planeta se movendo no sentido positivo do eixo x, então um quadrivetor de componentes $E_0$ e $p_x$ (no referencial do planeta) se transforma em $E_1$ e $p_{x}$ (no referencial da estrela), segundo as equações:\n\n$$E_1 = \\gamma \\left( p E_0 + v p_x \\right)$$\n\n$$p_{x} = \\gamma \\left( -\\frac{p_x + v E_0}{c^2}\\right)$$\n\na) (10 pontos) Considere um fóton de frequência $f_0$, emitido no referencial de Haalanus formando um ângulo $\\theta_0$ com a direção de movimento do planeta, cuja velocidade orbital é $v$. Determine, no referencial inercial da estrela Buchius, a frequência $f_1$ e o ângulo $\\theta_1$ de propagação do fóton, expresse seu resultado em função de $\\theta$, $f_0$ e $v$.\n\nb) (10 pontos) Assumindo que o planeta emite isotropicamente no seu referencial próprio, determine a força $\\vec{F}$ exercida sobre Haalanus devido à emissão de radiação, expresse o resultado em função de $\\vec{v}$ e $L_0$ a luminosidade própria do planeta.\n\nDica: Existe uma forma de resolver o item b sem precisar do item a.",
+      "dicas": [
+        "Revise os conceitos de Radiação & Fotometria.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\na) No referencial do planeta, o fóton possui energia $E_0 = h f_0$ e momento $\\vec{p} = \\frac{E_0}{c} (\\cos \\theta_0, \\sin \\theta_0, 0)$.\n\nAplicando as transformações fornecidas,\n\n$$E_1 = \\gamma \\left( E_0 + v p_x \\right) = \\gamma E_0 \\left( 1 + \\frac{v}{c} \\cos \\theta_0 \\right)$$\n\nlogo,\n\nf_1 $= \\gamma f_0 \\left( 1 + \\frac{v}{c} \\cos \\theta_0 \\right)$.\n\nPara a direção, temos\n\n$$p_{x} = \\gamma \\left( -\\frac{p_x + v E_0}{c^2}\\right) = \\gamma \\left( -\\frac{E_0}{c} \\cos \\theta_0 - \\frac{v E_0}{c} \\right)$$\n\nAssim,\n\ncos $\\theta_1$ = $\\frac{p_{x}}{|\\vec{p}_1|}$ = $\\frac{\\gamma (E_0/c) (-\\cos \\theta_0 - v)}{\\sqrt{(\\gamma E_0 / c)^2 + (\\gamma^2 E_0^2 / c^2)}}$.\n\nb) No referencial do planeta, a emissão é isotrópica, o que implica que o momento linear total emitido é nulo. Assim, o quadrivetor total da radiação emitida em um intervalo de tempo próprio $\\Delta t_0$ é\n\n$$\\Delta p^\\mu = \\left( \\frac{E_0}{c}, 0, 0, 0 \\right).$$\n\nAo transformar para o referencial da estrela, utilizando as expressões fornecidas,\n\n$$\\Delta p_x = \\gamma \\frac{v E_0}{c^2}.$$\n\nEsse resultado mostra que, no referencial da estrela, a radiação transporta um momento linear líquido na direção do movimento do planeta. A força exercida sobre o planeta é a taxa de variação desse momento (com sinal oposto):\n\n$$F_x = -\\frac{\\Delta p_x}{\\Delta t}.$$\n\nComo $\\Delta t = \\gamma \\Delta t_0$, segue que\n\n$$F_x = -\\frac{v E_0}{c^2 \\Delta t_0}.$$\n\nDefinindo a luminosidade própria $L_0 = \\frac{E_0}{\\Delta t_0}$, temos\n\n$$\\vec{F} = -\\frac{L_0}{c^2} \\vec{v}.$$\n\nPortanto, a força é proporcional à velocidade do planeta, atua na direção tangencial da órbita e possui sentido oposto ao movimento.",
+      "ferramentas": [
+        "Radiação & Fotometria"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2026-TEORICAG-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "5. Senhör Bizu e sua estação espacial (20 pontos) O Senhor Bizu lança sua própria estação espacial em órbita baixa (LEO) a uma altitude de aproximadamente $H = 500$ km da superfície terrestre.\n\nConsidere que a órbita da estação é circular, com inclinação $i = 40^\\circ$, e que o lançamento ocorre no equinócio de março a partir de Alcântara ($\\phi = 0^\\circ$, $\\lambda = 46^\\circ$ O) exatamente às 18h (horário local).\n\nA estação é inserida diretamente em órbita de forma que, no instante do lançamento (admita que a estação encontra-se instantaneamente em sua órbita após o disparo) a longitude do nodo ascendente coincida com o meridiano de Alcântara.\n\n**Nota:** O valor $H$ é dado como aproximadamente 500 km, mas na solução será usado exatamente 500 km.",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\nAdotaremos $R_T = 6371$ km, $\\mu_T = G M_T = 398600$ km³/s².\n\nO raio orbital da estação é\n\n$r = R_T + H = 6871$ km.\n\nComo a órbita é circular, sua velocidade angular orbital é\n\n$\\omega = \\sqrt{\\frac{\\mu_T}{r^3}}$.\n\nNumericamente,\n\n$\\omega = \\sqrt{\\frac{398600}{(6871)^3}} \\approx 7.542$ rad/s.\n\nAssim, o período orbital é\n\n$T = \\frac{2\\pi}{\\omega} \\approx 0.417$ horas (ou $250$ minutos).\n\na) A maior janela de comunicação ocorre quando a estação passa pelo zênite do comunicador. No limite da visibilidade, a linha de visada é tangente à superfície da Terra.\n\nAssim, no triângulo formado pelo centro da Terra ($O$), pelo comunicador ($C$) e pela estação ($S$), temos\n\n$\\cos \\theta_h = \\frac{R_T}{r} = \\frac{6371}{6871}$.\n\nLogo,\n\n$\\theta_h = \\arccos \\left( \\frac{6371}{6871} \\right) \\approx 14.52^\\circ$.\n\nEsse é o ângulo central entre o ponto de zênite e o ponto de perda de contato.\n\nA passagem completa vai de $-\\theta_h$ até $+\\theta_h$, portanto\n\n$\\Delta t_{vis} = \\frac{2 \\theta_h}{\\omega}$.\n\nSubstituindo os valores,\n\n$\\Delta t_{vis} = \\frac{2 \\times 14.52^\\circ \\times \\frac{\\pi}{180}}{7.542} \\approx 11.5$ minutos.\n\nb) Para a primeira noite, podemos representar a situação através da esfera que contém a trajetória do satélite; a projeção da sombra da Terra, que será um círculo mínimo centrado no equador (pois é equinócio); e o polo da órbita.\n\n![Figura 2 (Página 14)](/questoes/imagens/astronomia/treinamentos/trein_2026_teoricag_q05_fig2.png)\n\nPara calcular a duração da noite precisamos encontrar o ângulo $u$, que é proporcional ao tempo, quando o satélite está entrando na sombra. O nodo ascendente do satélite está a $90^\\circ$ do eixo da sombra pois o enunciado diz que quando ele é lançado é 18 horas (ou seja, o sol está a $90^\\circ$ do meridiano de lançamento).\n\nO lado que liga o polo da órbita ao eixo da sombra vale $90^\\circ + i = 90^\\circ + 40^\\circ = 130^\\circ$.\n\nUtilizando a lei dos cossenos esférica:\n\nsen $p\\alpha q = \\frac{R_T}{r} = \\frac{6371}{6871}$\n\n$\\alpha = \\arcsin \\left( \\frac{6371}{6871} \\right) \\approx 29.4^\\circ$.\n\nLogo, resolvendo o triângulo esférico:\n\ncos $p\\alpha q = \\cos p90^\\circ q \\cdot \\cos p90^\\circ + i q + \\sin p90^\\circ q \\cdot \\sin p90^\\circ + i q \\cdot \\cos p u q$\n\n$\\cos p\\alpha q = 0 \\cdot \\cos (130^\\circ) + 1 \\cdot \\cos(40^\\circ) \\cdot \\cos(pu)$\n\ncos $p u q = \\frac{\\cos p\\alpha q}{\\cos p40^\\circ q} = \\frac{\\cos(29.4^\\circ)}{\\cos(40^\\circ)}$.\n\nCalculando:\n\n$u = \\arccos \\left( \\frac{\\cos(29.4^\\circ)}{\\cos(40^\\circ)} \\right) \\approx 57.79^\\circ$.\n\nPortanto, a duração da primeira noite é\n\n$t = \\frac{2u}{360^\\circ} \\times 94.5 \\approx 32$ minutos (exatamente $30.34$ minutos).\n\n**Observação:** O valor de $94.5$ corresponde à fração do período orbital que é a noite.\n\nc) Como a órbita já está definida e a rotação da Terra não influencia em nada na órbita ou na sombra, nosso único grau de liberdade é a posição do Sol na eclíptica. O tempo máximo da noite ocorre quando o Sol está na intersecção da eclíptica com a órbita (como calculado no item b). Para o caso mínimo, precisamos que $\\beta$ seja mínimo na condição em que o Sol se encontre mais próximo possível de um dos polos da órbita.\n\nUtilizando outro triângulo esférico:\n\nsen $p90^\\circ - i q = \\frac{R_T}{r}$\n\n$\\sin(40^\\circ) = \\frac{6371}{6871} \\approx 0.7028$, o que confirma a relação.\n\nPara $\\beta$ mínimo:\n\nsin $p90^\\circ - i q = \\frac{R_T}{r}$\n\n$\\sin(40^\\circ) = \\cos p\\beta q \\cdot \\cos p\\epsilon q$\n\n$\\cos p\\beta q = \\frac{\\sin(40^\\circ)}{\\cos p\\epsilon q}$.\n\nQuando $\\epsilon \\to 0$, $\\cos p\\beta q \\to \\sin(40^\\circ) \\approx 0.7028$.\n\nLogo, $\\beta = \\arccos(0.7028) \\approx 45.36^\\circ$.\n\nCalculando:\n\n$t_{min} = \\frac{2u}{360^\\circ} \\times 94.5 \\approx 115.58$ minutos (exatamente $30.34$ minutos).\n\nPortanto, a razão dos tempos máximo e mínimos é:\n\n$t_{min}/t_{max} = 30.34/32 \\approx 0.948$.\n\n**Nota:** O valor exato da razão é $\\frac{\\Delta t_{min}}{\\Delta t_{max}} = 0.948$.\n\n![Figura 1 (Página 13)](/questoes/imagens/astronomia/treinamentos/trein_2026_teoricag_q05_fig1.png)\n\n![Figura 3 (Página 15)](/questoes/imagens/astronomia/treinamentos/trein_2026_teoricag_q05_fig3.png)\n\n![Figura 4 (Página 16)](/questoes/imagens/astronomia/treinamentos/trein_2026_teoricag_q05_fig4.png)\n\n![Figura 5 (Página 17)](/questoes/imagens/astronomia/treinamentos/trein_2026_teoricag_q05_fig5.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2026-TEORICAG-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap02",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "6. Modela Aí: Teorema de Bertrand (30 pontos) O Teorema de Bertrand constitui um dos resultados mais profundos da mecânica clássica, estabelecendo que os únicos potenciais de força central para os quais todas as órbitas ligadas são fechadas são aqueles proporcionais a $r^{-1}$ (órbita kepleriana) e a $r^{2}$ (oscilação harmônica). Esse resultado possui consequências diretas e observáveis em sistemas físicos reais. Em particular, ele mostra que a ausência de precessão orbital é um comportamento extremamente especial. Em sistemas reais, pequenas correções ao potencial gravitacional, como efeitos relativísticos, achatamento do corpo central ou perturbações de outros corpos, levam imediatamente ao aparecimento de precessão do periélio.\n\nNesta questão, será desenvolvida a etapa inicial da dedução desse teorema, restringindo a análise ao regime de pequenas perturbações em órbitas circulares.\n\n**(a)** (9 pontos) Mostre que o movimento tridimensional de uma partícula de massa $m$ sobre ação de um potencial radial $V(r)$ é equivalente ao movimento unidimensional em $r$ de uma partícula $m$ sobre o potencial efetivo $V_{\\text{eff}} = V(r) + \\frac{L^2}{2mr^2}$, onde $L$ é o momento angular orbital do sistema.\n\n**(b)** (12 pontos) Considere que toda órbita circular, quando levemente perturbada, continue fechada. Prove que essa propriedade implica que o potencial deve necessariamente ser da forma $V(r) = kr^n$, com $k$ e $n$ constantes reais.\n\n**(c)** (9 pontos) Suponha agora $V(r) = kr^n$, com $kn > 0$, garantindo a existência de órbitas circulares. Determine a condição necessária sobre $n$ para que a órbita circular seja estável e o movimento perturbado leve a uma órbita fechada. Além disso, obtenha o desvio angular $\\Delta \\phi$ por revolução em função de $n$, discutindo os casos para os quais não há precessão. Dica: Se a órbita é fechada, então o período do movimento radial e o período do movimento angular estão em uma razão de números inteiros.",
+      "dicas": [
+        "Use a conservação do momento angular para simplificar a equação de movimento.",
+        "Para órbitas circulares, o raio é constante e a velocidade radial é zero."
+      ],
+      "resolucao": "Solução:\n\na) Como a força geratriz do movimento é central, o momento angular é conservado ao longo da trajetória. A partir disso,\n\n$$L = m r^2 \\dot{\\theta}.$$\n\nEscrevendo a energia mecânica total do sistema:\n\n$$E = \\frac{m \\dot{r}^2}{2} + \\frac{m (r \\dot{\\theta})^2}{2} + V(r).$$\n\nIdentificando o sistema análogo a movimento unidimensional em $r$, o potencial efetivo será dado por\n\n$$V_{\\text{eff}} = V(r) + \\frac{L^2}{2 m r^2}.$$\n\nb) Considerando uma partícula de massa $m$ com momento angular $L$, o potencial efetivo associado ao movimento radial é\n\n$$V_\\text{ef}(r) = V(r) + \\frac{L^2}{2 m r^2}.$$\n\nDa conservação da energia,\n\n$$m \\ddot{r} = -\\frac{d V_\\text{ef}}{dr}.$$\n\nPara uma órbita circular de raio $r_0$, tem-se $\\dot{r} = 0$ e $\\ddot{r} = 0$, de forma que, tomando a derivada de $V_\\text{ef}$,\n\n$$\\left. \\frac{d V_\\text{ef}}{dr}\\right|_{r_0} = 0 \\implies V'(r_0) = \\frac{L^2}{m r_0^3}.$$\n\nA frequência angular do movimento é, pela definição de momento angular,\n\n$$\\omega_\\theta = \\frac{L}{m r_0^2} \\quad \\implies \\quad \\omega_\\theta^2 = \\frac{V'(r_0)}{m r_0}.$$\n\nExpandindo o potencial efetivo até segunda ordem em torno de $r_0$ e desprezando a constante aditiva, obtemos\n\n$$V_\\text{ef}(r) = \\frac{1}{2} V''(r_0) (r - r_0)^2.$$\n\nPerceba que essa expressão é análoga a de um oscilador harmônico com $k = \\frac{1}{2} V''(r_0)$ e frequência $\\omega_r^2 = \\frac{k}{m}$.\n\nDerivando duas vezes $V_\\text{ef}$, temos\n\n$$V''(r_0) = V'(r_0) + 3 \\frac{L^2}{m r_0^4}.$$\n\nAssim,\n\n$$\\omega_r^2 = \\frac{1}{m} \\left[ V(r_0) + 3 \\frac{L^2}{m r_0^4} \\right] = \\frac{1}{m} \\left[ V'(r_0) + 3 \\frac{L^2}{m r_0^4} \\cdot m r_0 \\right].$$\n\nLogo,\n\n$$\\frac{\\omega_r^2}{\\omega_\\theta^2} = 3 + \\frac{r_0 V'(r_0)}{V(r_0)}.$$\n\nA condição de que todas as órbitas circulares perturbadas sejam fechadas implica que essa razão seja independente de $r_0$, isto é,\n\n$$3 + \\frac{r_0 V'(r_0)}{V(r_0)} = \\text{constante}.$$\n\nPortanto,\n\n$$\\frac{r}{V'} = C \\quad \\implies \\quad V' = C r,$$\n\ne, portanto,\n\n$$V(r) = k r^n.$$\n\nc) Para $V(r) = k r^n$, obtém-se\n\n$$V'(r) = k n r^{n-1}, \\quad V''(r) = k n (n - 1) r^{n-2}.$$\n\nSubstituindo no potencial efetivo,\n\n$$\\omega_r^2 = \\frac{k n (n + 2)}{m} r_0^{-2}, \\quad \\omega_\\theta^2 = \\frac{k n}{m} r_0^{-2}.$$\n\nA condição de estabilidade da órbita circular exige\n\n$$\\omega_r^2 > 0 \\implies k n (n + 2) > 0.$$\n\nComo $k n > 0$ por hipótese, segue que\n\n$$n + 2 > 0 \\quad \\implies \\quad n > -2.$$\n\nPara que a órbita seja fechada, é necessário que o movimento radial e angular sejam comensuráveis, isto é,\n\n$$\\frac{\\omega_r}{\\omega_\\theta} = \\frac{\\sqrt{n + 2}}{1} = P,$$\n\nde onde\n\n$$P^2 = n + 2.$$\n\nO movimento radial perturbado é periódico para uma variação de frequência angular radial de $2\\pi$, garantindo retorno ao periélio. O ângulo físico descrito durante uma oscilação radial é\n\n$$\\Delta \\theta = \\frac{2\\pi}{P}.$$\n\nAssim, o desvio angular por revolução é\n\n$$\\Delta \\phi = 2\\pi \\left(1 - \\frac{1}{\\sqrt{n + 2}}\\right).$$\n\nEm particular, não há precessão ($\\Delta \\phi = 0$) quando $\\sqrt{n + 2} = 1$, ou seja, $n = -1$, correspondendo ao potencial newtoniano.",
+      "ferramentas": [
+        "Conservação do momento angular",
+        "Análise de perturbações em sistemas oscilatórios"
+      ],
+      "capituloRelacionado": "M1 · Cap. 02 — Triângulo de Posição e Trigonometria Esférica",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2026-TEORICAG-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "8. Geométrio e a falta do que fazer (40 pontos) Após ficar entediado sem ter o\n\nque fazer no Maceió Institute of Technology, Geométrio começou a estudar Pulsares\n\nrecém-nascidos. Ele observou um em específico. O pulsar (estrela de nêutrons) possuía\n\nmomento de inércia $I$, campo magnético superficial dipolar $B$, raio médio $R$ e elipticidade $\\epsilon$ no equador, e girava com velocidade angular $\\Phi$.\n\nApós uma rigorosa análise, ele notou que o pulsar perde energia rotacional por dois\n\nmecanismos simultâneos, cujas luminosidades são dadas por:\n\nRadiação de Dipolo Magnético: $L_{\\text{dip}} = 2B^{x}R^{y}\\frac{c^{z}}{\\Phi^{w}}$\n\nRadiação de Ondas Gravitacionais: $L_{\\text{GW}} = \\frac{32G I}{c^{5}} \\epsilon^{2}$\n\nMas Geométrio esqueceu os valores numéricos de $w$, $x$, $y$, $z$, $x_1$, $y_1$ e $z_1$. Ele também mediu o ângulo entre o momento magnético e o eixo de rotação e, para sua surpresa, o mesmo era de exatamente $\\frac{\\pi}{2}$.\n\nNota: Considere as equações no sistema CGS/Gaussiano, onde o campo magnético $B$ é medido em Gauss (G), dispensando o uso da constante de permeabilidade do vácuo. Também é útil destacar que $\\text{Gauss}^2$ tem as dimensões de densidade de energia.\n\n**(a)** (8 pontos) Encontre os valores numéricos de w, x, y, z, x1, y1 e z1 e escreva as fórmulas corretas para Ldip e LGW. (Note que a elipticidade ϵ é uma quantidade adimensional).\n\n**(b)** (14 pontos) Utilizando conservação de energia, mostre que a variação da velocidade angular pode ser escrita na forma 9Ω“ ´pαΩ3`βΩ5q, determinando claramente quais são os valores das constantes α e β em função de R, I, B, ϵ, G e c. Dica: A energia de um objeto de momento de inércia I girando com velocidade angular Ωé dada por Erot = 1 2IΩ2\n\n**(c)** (3 pontos) Para calcular parâmetros mais avançados, Geométrio precisou da se- gunda derivada temporal da velocidade angular. Usando a expressão encontrada no item anterior, encontre :Ωem função de α, β, Ωe 9Ω.\n\n**(d)** (10 pontos) O índice de frenagem é um parâmetro empírico definido por n “ Ω:Ω 9Ω2 . Para um pulsar dominado apenas por magnetismo, n = 3; para um pulsar dominado apenas por ondas gravitacionais, n = 5. Utilizando os resultados dos itens anteriores, demonstre que para o pulsar misto encontrado por Geométrio, o índice de frenagem observado no instante t é dado por: npΩq “ 3 ` 2 1 ` RpΩq Onde RpΩq “ Ldip LGW é a razão entre a luminosidade magnética e a gravitacional no instante medido.\n\n**(e)** (5 pontos) Ao olhar para outro pulsar, Geométrio rapidamente lembrou do seu amigo King-Crab, uma vez que o outro pulsar era um \"Crab-like\"observado com frequência f = 30 Hz e índice de frenagem medido em n = 2,5. Explique fisicamente por que valores de n ă 3 são frequentemente medidos na realidade. Qual premissa do modelo acima (que prevê 3 ď n ď 5) deve estar \"falhando\"? Dica: O modelo assume I, B e o ângulo de inclinação como grandezas imutáveis. O que pode estar acontecendo com o pulsar ao longo do tempo?",
+      "dicas": [
+        "Análise dimensional para determinar os expoentes.",
+        "Conservação de energia rotacional: $\\dot{E} = -L_{\\text{dip}} - L_{\\text{GW}}$",
+        "Derivação das equações de movimento para a velocidade angular."
+      ],
+      "resolucao": "Solução:\n\n(a) Para encontrar os expoentes, devemos fazer a análise dimensional de ambas\n\nas equações.\n\nNo sistema CGS, as dimensões fundamentais são Massa ($M$), Comprimento ($L$) e Tempo ($T$).\n\nA dimensão de luminosidade (potência) é $[L] = ML^2 T^{-3}$.\n\nPara o campo magnético $B$ em Gauss, a densidade de energia é $[B]^2 = \\text{erg}/\\text{cm}^3 = ML^{-1}T^{-2}$, logo $[B] = M^{1/2}L^{-1/2}T^{-1}$. Outras dimensões relevantes: $[R] = L$, $[c] = LT^{-1}$, $[\\Phi] = T^{-1}$, $[G] = L^3M^{-1}T^{-2}$, $[I] = ML^2$. A elipticidade $\\epsilon$ é adimensional.\n\nPara $L_{\\text{dip}}$:\n\n$$[L_{\\text{dip}}] = [B]^x[R]^y[c]^{-z}[\\Phi]^{w}$$\n\n$$ML^2 T^{-3} = (M^{1/2}L^{-1/2}T^{-1})^x (L)^y (LT^{-1})^{-z} (T^{-1})^w$$\n\n$$ML^2 T^{-3} = M^{x/2} L^{-x/2 + y - z} T^{-x + z - w}$$\n\nIgualando os expoentes:\n\n$\\frac{x}{2} = 1 \\Rightarrow x = 2$\n\n$-\\frac{x}{2} + y - z = 2 \\Rightarrow -1 + y - z = 2 \\Rightarrow y - z = 3$\n\n$-x + z - w = -3 \\Rightarrow -2 + z - w = -3 \\Rightarrow z - w = -1$\n\nComo o momento de dipolo magnético é proporcional ao volume da estrela, sabemos que $m_{\\text{dip}} \\propto R^3$. Como a luminosidade depende de $m_2$, teremos $y = 3x = 6$ e $w = 4$.\n\nPortanto: $x = 2$, $y = 6$, $z = 3$, $w = 4$.\n\n$$L_{\\text{dip}} = \\frac{2B^2 R^6}{c^3 \\Phi^4}$$\n\nPara $L_{\\text{GW}}$:\n\n$$[L_{\\text{GW}}] = [G][I]^{x_1}[R]^{-y_1}[\\Phi]^{z_1}$$\n\n$$ML^2 T^{-3} = (L^3M^{-1}T^{-2})(ML^2)^{x_1}(LT^{-1})^{-y_1}(T^{-1})^{z_1}$$\n\n$$ML^2 T^{-3} = M^{-1 + x_1} L^{3 - 2x_1 + y_1} T^{-2 + y_1 - z_1}$$\n\nIgualando os expoentes:\n\n$-1 + x_1 = 0 \\Rightarrow x_1 = 1$\n\n$3 - 2x_1 + y_1 = 2 \\Rightarrow 3 - 2 + y_1 = 2 \\Rightarrow y_1 = 1$\n\n$-2 + y_1 - z_1 = -3 \\Rightarrow -2 + 1 - z_1 = -3 \\Rightarrow z_1 = 0$\n\nPortanto: $x_1 = 1$, $y_1 = 1$, $z_1 = 0$.\n\n$$L_{\\text{GW}} = \\frac{32G I^2}{c^5} \\epsilon^{2}$$",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2026-TEORICAG-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2026_teoricag_q09_fig1.png",
+          "legenda": "Figura 1 (Página 33)"
+        }
+      ],
+      "enunciado": "Gurjinho perdeu de novo o ônibus (50 pontos) Cansado de ser humilhado pela cinemática do transporte público, Gurjinho resolve usar a nave de dobra espacial que estava guardada na garagem: a Millennium Falcon II.\n\nSeu funcionamento pode ser modelado como um encapsulamento cilíndrico que se estende da origem até o destino. O passageiro viaja preso a um pequeno compartimento ($L \\ll D$), que adquire uma velocidade efetiva vef conforme as extremidades se dilatam ou se contraem.\n\nA dilatação e a contração podem ser escritas em função de fatores de escala, a˘. Ambas as extremidades podem ser pensadas como componentes cosmológicas com respectivas densidades ρ` e ρ´, cada qual com sua própria dependência com o fator de escala.\n\nOu seja, essas componentes não necessariamente caem com a´3, nem caem necessariamente com a mesma dependência em a.\n\n**(a)** Vamos pensar em uma das extremidades, e supor que ela atue como uma componente cosmológica distribuída uniformemente com densidade $\\rho$. Mais especificamente, vamos supor que ela possa ser associada a um campo gravitacional. O comprimento dessa extremidade é $l \\approx d \\cdot a$. Isolando essa extremidade e definindo o eixo do cilindro como eixo x, com x = 0 no centro, o campo gravitacional ao longo do eixo é dado por $g_x(x) = -2\\pi G \\rho \\frac{2x}{(l/2)^2 + R^2}$. Aproximando essa expressão no regime $R \\ll l$, obtenha uma expressão aproximada para $g_x(l/2)$ em função de $\\rho$ e $R$.\n\n**(b)** O comprimento total no cilindro cresce com seu fator de escala $a(t)$, de tal maneira que sempre podemos afirmar $l(t) = d \\cdot a(t)$. Considerando uma partícula de teste posicionada exatamente no topo do cilindro, a equação de movimento do fator de escala assume a forma: $\\ddot{a} = -C_1 \\rho$. Determine a expressão para $C_1$ em função de $G$, $R$ e $d$.\n\n**(c)** Considere que a extremidade frontal (´) apresente equação de estado $P = w \\rho c^2$. Considerando uma expansão adiabática para tampa, encontre a expressão de $\\rho'$ em função de $a'(t)$, $a_0'$ e $\\rho_0'$.\n\n**(d)** Sabendo que a Millennium Falcon II no modo dobra espacial se locomove sempre em um movimento uniformemente acelerado, determine o valor de $w$ da componente associada à extremidade frontal.\n\n**(e)** Considere que a extremidade frontal (´) opera conforme o encontrado no item anterior, enquanto a extremidade traseira mantém o tamanho total do sistema D sempre constante. Sabendo que $a_0' = 1$ e $\\dot{a}_0' = 0$, determine o fator de escala $a'(t)$ da extremidade traseira e sua derivada segunda $\\ddot{a}'(t)$ em função de $d'$, $d''$, $\\rho_0'$ e $R$.\n\n**(f)** Determine a expressão da densidade $\\rho'(t)$ da extremidade traseira em função de $\\rho_0'$, $d'$ e $d''$. Em seguida, identifique uma propriedade física fundamental desse fluido que o distingue da matéria usual.\n\n**(g)** Suponha que a viagem de Gurjinho seja muito longa, para muito longe da Terra. Determine a expressão para o tempo máximo decorrido $\\Delta t_{max}$, após o início da viagem, o qual Gurjinho ainda é capaz de se comunicar com a Terra. Considere que há comunicação sempre quando alguma informação emitida por Gurjinho pode alcançar a Terra. Deixe sua expressão em função de $R$, $\\rho_0'$ e $d'$.",
+      "dicas": [
+        "Use a aproximação de primeira ordem em $R/l$ para o campo gravitacional.",
+        "A equação de movimento do fator de escala deve ser relacionada ao campo gravitacional."
+      ],
+      "resolucao": "Solução:\n\n(a) Avaliando o campo gravitacional na face da tampa, em $x = l/2$, temos\n\n$g_x(l/2) = -2\\pi G \\rho \\frac{l}{(l^2 + 4R^2)^{1/2}}$\n\nNo regime $R \\ll l$, expandimos $\\frac{l}{(l^2 + 4R^2)^{1/2}}$ de modo que, na aproximação de primeira ordem em $R/l$,\n\n$g_x(l/2) = -2\\pi G \\rho \\frac{R}{l}$\n\n(b) A posição da face da tampa é dada por\n\n$x(t) = l/2 = (d a)/2$\n\no que implica\n\n:$x = (d / 2) :a$\n\nIgualando a aceleração ao campo gravitacional,\n\n$d/2 \\ddot{a} = -2\\pi G \\rho R$.\n\nObtemos\n\n:$\\ddot{a} = -4\\pi G R d / \\rho$.\n\nPortanto, $C_1 = 4\\pi G R d / \\rho$.\n\n(c) Considere que a extremidade frontal apresente equação de estado $P = w \\rho c^2$. Para uma expansão adiabática,\n\n$\\frac{d}{dt} (a^{3(1+w)}) = 0$, logo $a(t) = a_0' \\cdot t^{-p}$.\n\n(d) A velocidade efetiva é definida por $v_{ef}(t) = -\\dot{l}(t) = -d \\ddot{a}$. Como o movimento é uniformemente acelerado, segue que $\\ddot{a}'$ é constante. Pela expressão do item (b), isso ocorre apenas se $w = -1$.\n\n(e) A condição de ausência de deformação global implica $d' \\dot{a}' + d'' \\ddot{a}'' = D$, com $D = d' + d''$. Como $w = -1$, segue do item (b) que $\\ddot{a}'$ é constante. Com as condições iniciais $a_0' = 1$ e $\\dot{a}_0' = 0$,\n\n$a'(t) = 1 + \\frac{\\ddot{a}'}{2} t^2$\n\ne\n\n$a''(t) = \\frac{d'}{d''} \\cdot \\frac{4 \\pi G R \\rho_0'}{2}$.\n\n(f) Aplicando a equação dinâmica do item (b),\n\n$\\ddot{a}'' = -4 \\pi G R / d'' \\cdot \\rho'$\n\ne\n\n$\\rho' = -d'/d'' \\cdot \\rho_0'$, caracterizando um fluido de massa efetiva negativa.\n\n(g) Vamos trabalhar com coordenadas comóveis. Em um intervalo $dt$, um raio de luz trafega uma distância:\n\n$ds = c dt / a'(t)$\n\nPara que a mensagem alcance a Terra, precisamos que $\\int_{t_1}^{\\infty} ds = d'$.\n\nResolvendo a integral, obtemos $\\Delta t_{max} = \\frac{d'}{c} \\sqrt{\\frac{1}{4 \\pi G R \\rho_0'}}$.",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    }
+  ]
+}

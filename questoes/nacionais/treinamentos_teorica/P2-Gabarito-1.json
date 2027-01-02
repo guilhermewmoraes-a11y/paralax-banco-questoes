@@ -1,0 +1,319 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2025-P2GABARI-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "1. Gurjão no gurjiverso (5 pontos) Em um dia normal para o padrão das seletivas, Gurjão vai ao mercado e acaba caindo em um universo paralelo onde as constantes cosmológicas assumem valores diferentes do universo em que vivemos. Intrigado, ele decide reviver um experimento clássico: Gurjão observa algumas galáxias e constrói o gráfico de sua velocidade radial em função da distância, conforme a figura abaixo. Determine a constante de Hubble para esse universo e explique brevemente seu método de estimativa.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q01_fig1.png)\n\nFigura 1: Dispersão de velocidade radial em função da distância para diferentes galáxias. Os dados são fictícios e específicos para o contexto da questão.",
+      "dicas": [
+        "Use a relação $H = \\frac{v}{d}$ para estimar a constante de Hubble.",
+        "O ajuste linear deve passar pela origem e dividir os pontos na metade."
+      ],
+      "resolucao": "Solução:\n\nA constante de Hubble é o coeficiente angular da reta de melhor ajuste. A resolução esperada é o ajuste da reta em alguma posição que passe pela origem e divida os pontos experimentais na metade.\n\n$$H \\approx 64 \\, \\text{km/s/Mpc}$$\n\njunto aos limites aceitos, o que corresponde à faixa de valores $58 \\leq H \\leq 70$ km/s/Mpc.\n\n![Figura 2 (Página 5)](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q01_fig2.png)",
+      "ferramentas": [
+        "Regressão linear",
+        "Análise de dispersão"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2025-P2GABARI-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. De olho no tucano (10 pontos) Depois de frustrações com um dobsoniano, Larissa decidiu investir em seu novo telescópio: um newtoniano f/7 de 15cm de abertura, no qual acoplou uma matriz CCD com 4 µm de largura de pixel e eficiência quântica de η = 0,80.\n\n(a) (5 pontos) Estime a contagem de fótons lidos ao se apontar o telescópio para 47 Tucanae (m = 4,91 mag) por um tempo ∆t = 60 s. Considere o visível centrado em 500 nm.\n\n(b) (5 pontos) Estime a quantidade de pixels ocupados pelo aglomerado, sabendo que seu diâmetro angular é de 43,8’.",
+      "dicas": [
+        "Revise os conceitos de Radiação & Fotometria.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n(a) Encontramos o fluxo do objeto ao compará-lo com o Sol:\n\n$$F = L_\\odot / (4\\pi d²) × 10^(p(m_d - m)) {2.5} = 3,11 × 10^-10 W/m²$$\n\nA energia, portanto, é dada por:\n\n$$E = F × \\pi × D²/4 × ∆t = 3,3 × 10^-10 J$$\n\nA energia do fóton é calculada por:\n\n$$\\varepsilon = hc / \\lambda = 3,6 × 10^-19 J$$\n\nA contagem estimada de fótons, portanto:\\nn = E / (ε η) = 7,3 × 10^8\n\n(b) Se o telescópio é f/7 com 15cm, então sua distância focal é 1,05 m. O diâmetro do objeto no CCD, portanto, é:\n\n$$L = \\theta × f = 0,013 m$$\n\nA estimativa da quantidade de pixels é encontrada pela área da projeção sobre a área de um pixel:\\nnM = (π L² / 4) / l² = 8,3 × 10^6",
+      "ferramentas": [
+        "Radiação & Fotometria"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2025-P2GABARI-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "3. Cosmologia Bantu (15 pontos) Ao longo da história, diferentes povos construíram cada qual sua forma particular de enxergar o universo. A cosmologia tradicional dos povos bantu é particularmente interessante pois apresenta uma série de paralelos com entendimentos de cosmologia física modernos.\n\nPara os bantu, o universo é resultado de uma força de fogo primordial [Kalûnga], a qual emergiu do vazio e originou toda a matéria num estado de magma e gás. O processo de resfriamento [nghodolo] deixa para trás estruturas sólidas e coesas, como planetas e luas. Ainda, a força primordial é responsável pela expansão contínua do universo [dingodingo dia mpiaya yayalanga].\n\nVamos tentar modelar um universo cuja expansão é causada pelo efeito de uma chama. Considere que o universo tenha uma certa densidade de energia $\\rho_{ptq}$ em um instante $t$, manifestada na forma de radiação.\n\nDepois de um intervalo $\\Delta t$, a chama terá emitido uma energia $\\Delta \\varepsilon$ conforme a radiação de um corpo negro, ou seja, proporcional a um fator de área e a um fator de temperatura à quarta, $\\Delta \\varepsilon_{emitida} = k T^4 \\cdot A$, onde $k$ é uma constante.\n\nA densidade de energia, portanto, segue $\\Delta \\rho_{emitida} = k T^4 \\cdot \\frac{dA}{dt}$ (correção: $\\Delta \\rho_{emitida} = C a^{-5}$).\n\nDetermine o valor de $A$ a partir do qual o universo está em expansão acelerada, em função de $\\rho$, $a$ e $G$.\n\nDado: Equação de Friedmann-Lemaítre em função da densidade de energia\n\n$$H^2 = \\frac{8\\pi G \\rho}{3}$$",
+      "dicas": [
+        "Lembre-se que a densidade de radiação varia como $a^{-4}$, então sua variação é proporcional a $a^{-5}$.",
+        "A expansão acelerada ocorre quando a taxa de variação da densidade de energia é positiva ($\\Delta \\rho > 0$)."
+      ],
+      "resolucao": "Solução: A variação de densidade de energia deve considerar tanto a variação de energia da radiação pré-existente quanto a energia emitida:\n\n$\\Delta \\rho = \\rho \\cdot \\left( \\frac{a}{a + \\Delta a} \\right)^4 - \\left( \\rho + A \\cdot \\Delta t \\cdot a^{-5} \\right) \\cdot \\left( \\frac{1}{a + \\Delta a} \\right)$\n\nPara que a expansão seja acelerada, $\\Delta \\rho > 0$:\n\n$A \\cdot \\Delta t \\cdot a^{-5} > 4 \\cdot \\rho \\cdot \\Delta a / a$\n\n$A > 4 \\cdot \\rho \\cdot a^5 \\cdot \\frac{\\Delta a}{\\Delta t} \\cdot \\frac{1}{a}$\n\n$A > 4 \\cdot \\rho \\cdot a^5 \\cdot \\left( \\frac{\\Delta a}{\\Delta t} \\cdot \\frac{1}{a} \\right)$\n\nComo $\\frac{\\Delta a}{\\Delta t} \\cdot \\frac{1}{a}$ é a definição de $H$, temos:\n\n$A > 4 \\cdot \\rho \\cdot a^5 \\cdot H$\n\nSubstituindo $H = \\sqrt{\\frac{8\\pi G \\rho}{3}}$:\n\n$A > 4 \\cdot \\rho \\cdot a^5 \\cdot \\sqrt{\\frac{8\\pi G \\rho}{3}}$",
+      "ferramentas": [
+        "Equação de Friedmann-Lemaítre para universos dominados por radiação",
+        "Aproximação binomial para pequenas variações $\\frac{a}{a + \\Delta a} \\approx (1 - \\Delta a / a)$"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Considerar que $\\rho_{rad} = k T^4 \\cdot A$ (constante de proporcionalidade)",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular a variação da densidade de radiação pré-existente usando aproximação binomial",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Aplicar a condição para expansão acelerada $\\Delta \\rho > 0$",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Relacionar $\\frac{\\Delta a}{\\Delta t} \\cdot \\frac{1}{a}$ com $H$ (taxa de expansão)",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "Substituir $H = \\sqrt{\\frac{8\\pi G \\rho}{3}}$ na expressão final",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2025-P2GABARI-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "4. Chicago (15 pontos)\n\nUalype mora na cidade de Chicago ($\\phi \\approx 41^\\circ 52'1\"$ N, $85^\\circ 40'1\"$ O) e adora assistir ao nascer do Sol todos os dias.\n\nEstime a razão entre a duração do nascer do Sol mais longo e do nascer do Sol mais curto que Ualype pode observar ao longo do ano. Considere que o nascer do Sol começa quando o primeiro ponto do disco do Sol toca o horizonte e termina no instante em que todos os pontos do Sol deixam de tocar o horizonte.\n\nIgnore a refração atmosférica e fique à vontade para realizar aproximações coerentes.",
+      "dicas": [
+        "Use a relação trigonométrica para altura do Sol: $sen h = sen \\phi sen \\delta + cos \\phi cos \\delta cos H$.",
+        "O nascer do Sol ocorre quando o centro do Sol atinge alturas de $\\pm \\theta_d$, onde $\\theta_d$ é o raio angular do disco solar."
+      ],
+      "resolucao": "Solução:\n\n(a) A figura a seguir corresponde a uma representação geométrica do problema.\n\n![Figura 1 (Página 8)](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q04_fig1.png)\n\nO raio angular do disco do Sol na esfera celeste pode ser representado por $\\theta_d$. O nascer do Sol começa quando a altura do centro do Sol corresponde a $-\\theta_d$ e termina quando o centro do Sol atinge uma altura de $\\theta_d$.\n\nA seguinte expressão relaciona a altura $h$, o ângulo horário $H$, a declinação do Sol $\\delta$ e a latitude $\\phi$:\n\n$$sen h = sen \\phi sen \\delta + cos \\phi cos \\delta cos H$$\n\nConsiderando o Sol na posição logo após seu nascer, $h = \\theta_d$ e $H = H_{nsc} + \\Delta H$, sendo $\\Delta H$ a variação do ângulo horário do Sol com respeito ao ângulo horário do nascimento do Sol ($H_{nsc}$), obtém-se\n\n$$sen \\theta_d = sen \\phi sen \\delta + cos \\phi cos \\delta (cos H_{nsc} cos \\Delta H - sen H_{nsc} sen \\Delta H)$$\n\n$$\\theta_d = sen \\phi sen \\delta + cos \\phi cos \\delta (cos H_{nsc} - sen H_{nsc}\\Delta H)$$\n\nDe forma semelhante, considerando o Sol na posição logo antes de seu nascer, $h = -\\theta_d$ e $H = H_{nsc} - \\Delta H$, e obtém-se de forma semelhante\n\n$$-\\theta_d = sen \\phi sen \\delta + cos \\phi cos \\delta (cos H_{nsc} + sen H_{nsc}\\Delta H)$$\n\nSubtraindo as duas equações obtidas e dividindo ambos os lados por 2,\n\n$$\\theta_d = -cos \\phi cos \\delta sen H_{nsc}\\Delta H.$$\n\nAlém disso, a seguinte relação é válida para o nascer do Sol e para o pôr do Sol:\n\n$$cos H_{nsc} = -tan \\phi tan \\delta$$\n\nUtilizando a identidade fundamental da trigonometria e considerando que o Sol nasce a leste do meridiano local e portanto o ângulo horário nesse momento é negativo:\n\n$$sen H_{nsc} = -\\frac{tan \\phi tan \\delta}{1 - tan^2 \\phi tan^2 \\delta}$$\n\nDessa forma, é possível obter a seguinte expressão:\n\n$$\\theta_d = |\\Delta H| cos \\phi cos \\delta / (1 - tan^2 \\phi tan^2 \\delta)$$\n\n$\\Delta H = \\theta_d / (cos \\phi cos \\delta) * (1 - tan^2 \\phi tan^2 \\delta)$\n\nO tempo de duração do nascer do Sol é dado por:\n\n$$\\Delta t = 2 \\theta_d / (\\omega cos \\phi cos \\delta) * (1 - tan^2 \\phi tan^2 \\delta)$$\n\nNote que $\\delta = 0$ corresponde ao menor valor possível para o termo $sen^2 \\delta$. Dessa forma, essa declinação resulta no maior valor possível no denominador e consequentemente no nascer do Sol mais curto. Da mesma forma, as declinações de $\\delta = \\pm 23^\\circ 27'1\"$ correspondem ao maior valor possível para o termo $sen^2 \\delta$ dentro do intervalo das possíveis declinações do Sol. Nesse caso, o denominador é o menor possível e portanto o nascer do Sol é o mais longo nesse caso.\n\nA razão entre a duração do nascer do Sol mais longo e do nascer do Sol mais curto é a seguinte:\n\n$$\\frac{\\Delta t_{max}}{\\Delta t_{min}} = \\frac{1}{\\sqrt{1 - sec^2 \\phi sen^2 23^\\circ 27'1\"}} = 1,183$$",
+      "ferramentas": [
+        "Relações trigonométricas esféricas",
+        "Cálculo de declinação solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "4",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "5",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2025-P2GABARI-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "6. Modelo de Comprimento de Mistura (20 pontos)\n\nNessa questão, vamos estudar o Modelo de Comprimento de Mistura (em inglês, Mixing Length Theory, MLT), que é uma teoria para modelar a convecção estelar. Nesse modelo, considera-se que a convecção se dá pelo movimento de pacotes de matéria do interior estelar que possuem temperatura T_1 próxima a temperatura ambiente T do meio em que está situada. Dessa forma, o pacote de fluido, que está mais quente que o meio, se desloca um comprimento para cima devido apenas à força de empuxo, e após um deslocamento vertical l característico, esse pacote se mistura com o meio externo. Nesse modelo, considera-se que as constantes físicas do problema são aproximadamente constantes, uma vez que o deslocamento l é muito menor que os comprimentos característicos da estrela.\n\nEsse modelo, apesar de aproximado, é capaz de explicar a predominância do transporte de calor por radiação ou convecção em determinadas regiões da estrela\n\n**(a)** (6 pontos) A constante $Q$ representa como o material do meio varia de densidade com mudanças pequenas de temperatura, e é definida como $Q = \\frac{\\Delta \\rho}{\\Delta T}$. Expresse a aceleração $a$ do pacote de matéria de temperatura $T_1$ envolto em um meio de temperatura $T$ utilizando a constante $Q$ e a aceleração da gravidade $g$ no local de formação desse pacote de matéria. Dica:\n\n**(b)** (4 pontos) Nos casos de maior eficiência de convecção no MLT, a troca de calor entre o meio e o pacote ao longo de sua subida é mínima, de forma que o processo de subida pode ser considerado adiabático. Assim, com respeito, respectivamente, ao meio e ao pacote, define-se as constantes $\\beta$ e $\\beta_1$, que representam as variações de temperatura ao longo da subida do pacote na atmosfera (na direção $z$), como $\\beta = \\frac{\\Delta T}{\\Delta z}$ e $\\beta_1 = \\frac{\\Delta T_1}{\\Delta z}$ adiabático. Expresse como a diferença $(T_1 - T)$ varia conforme o tempo ($\\frac{\\Delta (T_1 - T)}{\\Delta t}$), em função da velocidade de subida do pacote, $v = \\frac{\\Delta z}{\\Delta t}$, e das constantes $\\beta$ e $\\beta_1$.\n\n**(c)** (6 pontos) Unindo as equações dos itens anteriores, é possível chegar na seguinte expressão. Determine a constante $C$. $\\frac{\\Delta a}{\\Delta t} = C \\cdot v$ onde $a = \\frac{\\Delta v}{\\Delta t}$ e $v = \\frac{\\Delta z}{\\Delta t}$\n\n**(d)** (4 pontos) Para que haja convecção, é esperado que o pacote de massa possa subir indefinidamente (até que se atinja o comprimento $l$), sem ficar preso em um movimento oscilatório. Determine os valores de $C$ para que haja convecção, em seguida, determine a relação entre $\\beta$ e $\\beta_1$ para isso ocorrer.",
+      "dicas": [
+        "Use as definições das constantes físicas do modelo MLT para relacionar variações de temperatura com deslocamentos verticais.",
+        "A equação da aceleração deve ser expressa em termos de $Q$, $g$ e a diferença de temperaturas $T_1 - T$."
+      ],
+      "resolucao": "Solução:\n\n(a) A força de empuxo, somada à força peso é dada por\n\n$F = \\rho V g - m g$\n\nA aceleração é dada então por\n\n$a = \\frac{F}{m} = \\frac{\\rho V}{m} g - g = \\left( \\frac{\\rho}{\\rho_1} - 1 \\right) g = \\frac{\\rho - \\rho_1}{\\rho_1} g$.\n\nPara transformar a relação que depende de $\\rho$ e $\\rho_1$ em uma que depende de $T$ e $T_1$, usamos a constante\n\n$Q = \\frac{\\Delta \\rho}{\\Delta T}$.\n\nSendo $\\Delta \\rho$ e $\\Delta T$ duas variações pequenas quaisquer de suas variáveis. Assim, tomando $\\Delta \\rho = \\rho - \\rho_1$ e $\\Delta T = T - T_1$, substituímos na equação para aceleração e obtemos\n\n$a = Q \\frac{T_1 - T}{T_1} g$.\n\nSabendo também que $T$ e $T_1$ são muito próximos, podemos fazer que\n\n$\\frac{T_1 - T}{T_1} = \\left( 1 + \\frac{T_1 - T}{T_1} \\right) \\left( 1 - \\frac{T_1 - T}{T_1} \\right)^{-1} - 1 \\approx 1$.\n\nDessa forma, também é válido, e até mais útil, que\n\n$a = Q \\frac{T_1 - T}{T} g$.\n\n(b) Queremos determinar $\\frac{\\Delta (T_1 - T)}{\\Delta t}$.\n\nPelas definições apresentadas, temos que\n\n$\\beta - \\beta_1 = -\\frac{\\Delta (T - T_1)}{\\Delta z}$,\n\nmultiplicando ambos os lados pela velocidade $v = \\frac{\\Delta z}{\\Delta t}$\n\n$v(\\beta - \\beta_1) = -\\frac{\\Delta (T - T_1)}{\\Delta z} \\cdot \\frac{\\Delta z}{\\Delta t} = -\\frac{\\Delta (T - T_1)}{\\Delta t}$\n\nAssim chegamos em\n\n$\\frac{\\Delta (T_1 - T)}{\\Delta t} = -v(\\beta_1 - \\beta)$.\n\n(c) Tomando a expressão final do item (a), podemos fazer sua diferença em respeito ao tempo, chegado em\n\n$\\frac{\\Delta a}{\\Delta t} = Q g \\frac{T_1 - T}{T^2} \\cdot \\frac{\\Delta T}{\\Delta t}$\n\nSubstituindo $\\frac{\\Delta (T_1 - T)}{\\Delta t} = -v(\\beta_1 - \\beta)$, temos\n\n$\\frac{\\Delta a}{\\Delta t} = -Q g \\frac{T_1 - T}{T^2} v (\\beta_1 - \\beta)$.\n\n(d) Analisando a equação do item anterior, percebemos que esta possui caráter de um MHS para $v$, caso $C < 0$. Dessa forma, como pelo MLT é necessário que o pacote possa subir indefinidamente até se atingir o comprimento de mistura $l$, o movimento não pode ser um MHS. De fato,\n\nse $C > 0$, isso não ocorrerá, e assim haverá convecção (e ainda a função $v(t)$ terá caráter exponencial). Ademais, sabendo que $g > 0$ e $Q > 0$ (uma vez que $\\frac{\\Delta \\rho}{\\Delta T} < 0$ para gases), concluímos que\n\n$\\beta_1 < \\beta$.\n\nObservação: Apesar do gabarito tratar todas as diferenças das variáveis como finitas, raciocínios coerentes que utilizem $\\frac{\\Delta X}{\\Delta Y} = \\frac{dX}{dT}$ e assim utilizando as propriedades correspondentes do cálculo diferencial, devem ser aceitos.",
+      "ferramentas": [
+        "Modelo de Comprimento de Mistura (MLT)",
+        "Força de empuxo",
+        "Relações entre variações de temperatura e deslocamentos verticais"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2025-P2GABARI-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "7. Poeira no Alto Espaço (25 pontos)\n\nHemétrio está em uma aventura no espaço! Em um sistema bem distante permeado por poeira, ele descreve uma órbita circular de raio $R$ em torno do buraco negro pLO-11 de massa $M$ e de raio bem pequeno. Repentinamente, sua tecnologia dá uma pane e um estouro faz com que a nave se distancie ligeiramente do buraco negro. Hemétrio percebe que a nave começa a fazer um Movimento Harmônico Simples na direção radial (tomando pLO-11 como origem). Qual é o período desse movimento, sabendo que a poeira remanescente da formação do sistema tem densidade $\\rho$? A imagem é apenas ilustrativa.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q07_fig1.png)",
+      "dicas": [
+        "Suponha uma massa pontual $m$ girando em torno de um ponto $P$ com velocidade angular $\\omega$ e distância $r$. Ao ir para o referencial girante da massa, surge uma força $mr \\omega^2$ na mesma direção e sentido do vetor que vai de $P$ para $m$.",
+        "Use a aproximação binomial para expressões como $(1 + x)^n$ quando $|x|$ é pequeno."
+      ],
+      "resolucao": "Solução: Seja $r$ a distância da espaçonave ao centro do buraco negro em um instante qualquer. pLO-11 sentirá uma força gravitacional equivalente à feita pelo buraco negro e pela poeira que está dentro da superfície gaussiana (imaginária) esférica de raio $r$. Sabemos que toda camada esférica de poeira com raio maior do que $r$ não fará força resultante. Uma vez que o raio do buraco negro é pequeno, a massa de poeira que faz força resultante será $M_{\\text{poeira}} = \\frac{4}{3}\\pi \\rho r^3$. Logo, podemos calcular a força gravitacional como:\n\n$$F = -Gm\\left(M + M_{\\text{poeira}}\\right)\\frac{1}{r^2} = -\\frac{Gm}{r^2}\\left(M + \\frac{4}{3}\\pi \\rho r^3\\right) = -\\frac{GMm}{r^2} - \\frac{4}{3}\\pi G m \\rho r$$\n\nOnde o sinal de menos é apenas para dizer que a força é para dentro. Uma vez que a nave se distanciou apenas um pouco do buraco negro, é lícito utilizar o fato de que $r = R + x$ sempre, onde $|x| \\ll R$. Daí:\n\n$$F = -\\frac{GMm}{(R+x)^2} - \\frac{4}{3}\\pi G m \\rho (R+x) = -\\frac{GMm}{R^2}\\left(1 + \\frac{x}{R}\\right)^{-2} - \\frac{4}{3}\\pi G m \\rho (R+x)$$\n\nUtilizando a aproximação binomial para $|x/R| \\ll 1$, temos:\n\n$$F = -\\frac{GMm}{R^2}\\left(1 - \\frac{2x}{R}\\right) - \\frac{4}{3}\\pi G m \\rho (R+x) = -\\frac{GMm}{R^2} + \\frac{2GMm x}{R^3} - \\frac{4}{3}\\pi G m \\rho R - \\frac{4}{3}\\pi G m \\rho x$$\n\nPerceba que $F$, que está na direção radial, será a soma da força centrípeta $-mr\\omega^2$ (que está para dentro) com a componente que faz o raio da órbita variar $a$, onde $a = \\frac{d}{dt}\\left(\\frac{dr}{dt}\\right)$ e $\\Delta t$ é bem pequeno. O mesmo resultado é alcançado ao olharmos para o referencial não-inercial de Hemétrio, onde teríamos a centrífuga $m r \\omega^2$. Aplicando a Segunda Lei de Newton no referencial inercial do buraco negro:\n\n$$ma - m(R+x)\\omega^2 = -\\frac{GMm}{R^2} + \\frac{2GMm x}{R^3} - \\frac{4}{3}\\pi G m \\rho R - \\frac{4}{3}\\pi G m \\rho x$$\n\nPerceba que não sabemos quem é $\\omega$. No início, a velocidade era $v_0 = \\sqrt{\\frac{GM}{R^2}}$ (a velocidade orbital para um buraco negro de massa $M$ em órbita circular de raio $R$). Logo, a velocidade angular inicial era $\\omega_0 = \\frac{v_0}{R} = \\sqrt{\\frac{GM}{R^3}}$. Usando a conservação do momento angular, já que a força resultante é radial e não há torque, podemos facilmente achar $\\omega$:\n\n$$L = m R^2 \\omega_0 = m (R+x)^2 \\omega \\implies \\omega^2 = \\omega_0^2 \\left(1 + \\frac{x}{R}\\right)^{-2} \\approx \\omega_0^2 \\left(1 - \\frac{2x}{R}\\right)$$\n\nSubstituindo $\\omega^2$ na expressão que encontramos a partir da Segunda Lei de Newton, temos:\n\n$$a - (R+x)\\omega^2 = -\\frac{GM}{R^2} + \\frac{2GM x}{R^3} - \\frac{4}{3}\\pi G \\rho R - \\frac{4}{3}\\pi G \\rho x$$\n\nSubstituindo $\\omega^2$:\n\n$$a - (R+x)\\left(\\omega_0^2 - 2x \\omega_0^2 / R\\right) = -\\frac{GM}{R^2} + \\frac{2GM x}{R^3} - \\frac{4}{3}\\pi G \\rho R - \\frac{4}{3}\\pi G \\rho x$$\n\nSimplificando:\n\n$$a - (R+x)\\omega_0^2 + 2x \\omega_0^2 = -\\frac{GM}{R^2} + \\frac{2GM x}{R^3} - \\frac{4}{3}\\pi G \\rho R - \\frac{4}{3}\\pi G \\rho x$$\n\nUma vez que $x$ é pequeno em comparação com $R$, podemos desprezar o termo com $x^2$. Finalmente:\n\n$$a + 3x \\omega_0^2 = x\\left(\\frac{2GM}{R^3} - \\frac{4}{3}\\pi G \\rho\\right)$$\n\nDaí, a equação do movimento é $a = -k x$, onde:\n\n$$k = 3 \\omega_0^2 - \\left(\\frac{2GM}{R^3} - \\frac{4}{3}\\pi G \\rho\\right) = \\frac{3GM}{R^3} - \\frac{2GM}{R^3} + \\frac{4}{3}\\pi G \\rho = \\frac{GM}{R^3} + \\frac{4}{3}\\pi G \\rho$$\n\nPortanto, o período do movimento harmônico simples é:\n\n$$T = 2\\pi \\sqrt{\\frac{1}{k}} = 2\\pi \\sqrt{\\frac{R^3}{GM + \\frac{4}{3}\\pi G \\rho R^3}}$$",
+      "ferramentas": [
+        "Aproximação Binomial",
+        "Conservação do Momento Angular"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Encontrar a expressão para a força gravitacional $F(r)$",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Aplicar $r = R + x$ com $|x| \\ll R$",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Substituir $r = R+x$ na expressão de $F(r)$ e utilizar a aproximação binomial para chegar em uma força na forma linear $ax + b$ corretamente",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Chegar em $F = ma - mr\\omega^2$",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "Perceber que $\\omega_0 = \\sqrt{\\frac{GM}{R^3}}$",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2025-P2GABARI-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q08_fig1.png",
+          "legenda": "Figura 1 (Página 20)"
+        }
+      ],
+      "enunciado": "8. Jan e o Caminho de Leite (40 pontos)\n\nAo longo de mais ou menos oito décadas, diversos astrônomos se dedicam ao estudo das características\n\nda nossa própria galáxia. Em especial, à determinação da massa da Via Láctea, que foi um problema que trouxe reflexões a respeito de sua morfologia e composição, impulsionando pesquisas em nossa vizinhança cósmica. Em 1927, o astrônomo Jan Oort foi o pioneiro na formulação de um modelo para descrição da dinâmica galática, provando não apenas que nossa galáxia rotaciona, mas que seu movimento é diferencial, ou seja, análogo ao de um fluido rotacionando.\n\nAo longo desta questão, iremos explorar de maneira intuitiva e divertida algumas ideias por trás do trabalho de Oort. Para isso, iremos considerar que as camadas paralelas ao plano da Via Láctea estão em equilíbrio hidrostático e que o Sol e sua vizinhança (d ! r0) estejam em órbita circular em torno do centro galático.\n\nFigura 1: Esquematização fora de escala da geometria proposta.\n\n(a) (10 pontos) Escreva a velocidade relativa de uma estrela qualquer da vizinhança solar em relação ao Sol (componentes radial, vrad e tangencial vtan), em função da velocidade angular da estrela (ω) e do Sol (ω0), das distâncias do Sol (r0) e ao centro galático (CG), da estrela ao Sol e da longitude galática da estrela (l).\n\n(b) Agora, vamos determinar as constantes de Oort A e B, relacionadas à velocidade radial e tangencial da estrela observada no referencial do Sol, respectivamente.\n\nDessa forma, considere pequenas variações na distância da estrela ao centro galático, ∆r, e que a velocidade angular das estrelas da vizinhança solar varie linearmente com r em torno dos parâmetros solares pr0, ω0q até pr, ωq, onde ω0 é a velocidade angular do Sol em relação ao CG.\n\nI. (5 pontos) Mostre que a velocidade radial da estrela em relação ao Sol pode ser escrita como vr = Ad sin 2l e, a partir disso, determine A.\n\nII. (5 pontos) Mostre que a velocidade tangencial em relação ao Sol pode ser escrita como vθ = vr cot 2l + Bd e, a partir disso, determine B.\n\n(c) (10 pontos) Com o modelo desenvolvido até aqui, mostre que:\n\nA $= \\frac{1}{2}\\left(\\frac{v_0}{r_0} - \\frac{∆v}{∆r}\\right$)\n\ne\n\nB = $-\\frac{1}{2}\\left(\\frac{v_0}{r_ 0} + \\frac{∆v}{∆r}\\right$)\n\n(d) (5 pontos) Com base nas ideias trabalhadas, responda verdadeiro (V) ou falso (F) para as sentenças abaixo. Justifique.\n\nI. A e B podem ser definidos em qualquer estrela da galáxia.\n\nII. A descreve um efeito de vorticidade, enquanto B descreve o cisalhamento no disco galático nas proximidades do Sol.\n\nIII. As constantes de Oort podem ser trabalhadas com diferentes modelos orbitais de gases e estrelas em torno do CG.\n\nIV. O método desenvolvido até aqui pode definir globalmente as constantes de Oort dada uma estrela de referência.\n\nV. Os efeitos de braços espirais e barras da galáxia são desprezados ao não assumirmos um potencial gravitacional axissimétrico.\n\n(e) (5 pontos) O desenvolvimento cauteloso do modelo de Oort nos permite encontrar a densidade do disco galático. Contudo, regimentos hierárquicos levam esse importantíssimo desenvolvimento para fora do nosso escopo. Então, escreva a densidade do disco galático e as constantes de Oort em função da velocidade angular do Sol ω0. Para isso, considere o resultado encontrado por Jan Oort: \\rho_0 $= \\frac{A^2 - B^2}{2\\pi G}$.",
+      "dicas": [
+        "Lembre-se de que o modelo de Oort é aplicado para estrelas no disco galático.",
+        "As constantes A e B são definidas localmente, não globalmente."
+      ],
+      "resolucao": "Solução:\n\n(a) Com a expressão obtida no item anterior (IV), temos:\\nvr = (ω - ω0)r0 sin l.\n\nUsando o fato de ω ser linear e que nas vizinhanças solares d ! r0,\n\nω - ω0 $= \\frac{∆ω}{∆r}(r - r0)$\\npd ! r0q\n\nω - ω0 = $-\\frac{∆ω}{∆r}d$ cos l\\nvr = $-\\frac{1}{2}\\frac{∆ω}{∆r}r0 d$ sin 2l\n\nDe imediato, A = $-\\frac{1}{2}\\frac{∆ω}{∆r}r0$\n\n(b) I. Com a expressão obtida no item anterior (V), temos:\\nvθ = (ω - ω0)r0 cos l - ωd.\n\nUsando o fato de ω ser linear e que nas vizinhanças solares d ! r0, aplicamos os mesmos resultados para velocidade radial.\\nvθ = $-\\frac{∆w}{∆r}r0 d$ cos^2(l) - ωd\\nvθ = $-\\frac{∆w}{∆r}r0 d \\left(\\frac{1 + cos 2l}{2}\\right) -$ ωd\\nvθ = $-\\frac{1}{2}\\frac{∆w}{∆r}r0 d$ cos 2l $- \\left(\\frac{1}{2}\\frac{∆w}{∆r}r0 +$ ω$\\right$)d\n\nDe imediato, B = $-\\left(\\frac{1}{2}\\frac{∆w}{∆r}r0 +$ ω$\\right$)\n\n(c) Para obtermos A e B em função de ∆v, podemos olhar para o modelo linear,\n\nω - ω0 $= \\frac{∆ω}{∆r}(r - r0)$,\\ne notar que ω1 = v1/r1.\n\nSendo assim, vamos manipular o coeficiente angular para escrevê-lo em função de ∆v/∆r , v0 e $r0. \\frac{∆ω}{∆r} = \\frac{v}{r} - \\frac{v_0}{r_0}$\n\nConsiderando que v = v0 + ∆v e r = r0 + ∆r, temos:\n\n$\\frac{∆ω}{∆r} = \\frac{r_0 ∆v - v_0 ∆r}{r^2_0 ∆r}$\n\nComo ∆r é muito pequeno, desprezamos o termo de segunda $ordem. \\frac{∆ω}{∆r} = \\frac{1}{r_0}\\frac{∆v}{∆r} - \\frac{v_0}{r^2_0}$\n\nSubstituindo em A e B:\n\nA $= \\frac{1}{2}\\left(\\frac{v_0}{r_0} - \\frac{∆v}{∆r}\\right$)\\ne\n\nB = $-\\frac{1}{2}\\left(\\frac{v_0}{r_0} + \\frac{∆v}{∆r}\\right$)\n\n![Figura 2 (Página 22)](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q08_fig2.png)",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2025-P2GABARI-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q09_fig1.png",
+          "legenda": "Figura 1 (Página 28)"
+        }
+      ],
+      "enunciado": "Davi está amando seu tempo no curso de física da USP (φD “ 23,5614° S, λD “ 46,7308° O), principalmente as aulas de mecânica newtoniana. Andando perto do Conjunto Residencial da USP, Davi encontrou Gohu, que estava tentando vender uma suposta pipa mágica, estranhamente grande e pesada, capaz de fazer um movimento perpétuo que não é afetado por forças externas.\n\nObviamente, Davi não acreditou em Gohu, mas propôs um experimento para garantir que a pipa mágica é uma farsa (ou falhar miseravelmente).\n\nPara isso, contou com seus amigos Jurgão, que está em São José dos Campos (φJ “ 23,1688° S, λJ “ 45,0711° O), e Odraude, que está na Unicamp (φO “ 22,8184° S, λO “ 47,0647° O). Ambos estão em seus quartos, a uma altura h = 500 m do solo. Para esta questão, considere:\n\ni) A terra é esférica (não plana), mas não gira;\n\nii) Todos os personagens conseguem enxergar a pipa e medir sua posição a todo instante;\n\niii) Para um observador na Terra, o azimute do ponto cardeal norte é A = 0° e cresce no sentido leste.\n\nParte A - Modelagem Matemática Ideal\n\nSuponha que, a partir da posição de Gohu e Davi, a pipa mágica parta com uma velocidade constante v = 25 m/s e altura constante h = 500 m em relação ao solo, tendo destino final nas mesmas coordenadas do quarto de Odraude. Para chegar lá, a pipa deve fazer a sucessão de dois movimentos:\n\ni) Chegar no arco de círculo maior que liga Odraude e Jurgão no menor tempo possível t “ t1;\n\nii) Se dirigir para onde Jurgão está.\n\nSabendo disso:\n\n**(a)** (15 pontos) Encontre o valor de t1 em minutos.\n\n**(b)** (10 pontos)Encontre uma expressão que diga como Jurgão supostamente enxergará o azimute da pipa (em função apenas do tempo t), para t ą t1.\n\n**(c)** (20 pontos) Encontre uma expressão que diga como Jurgão supostamente enxergará o azimute da pipa (em função apenas do tempo t), para t ă t1. Parte B - Encarando a Realidade Seja π o plano que contém o círculo maior em que estão Odraude e Jurgão e α o plano que contém a trajetória que a pipa faria idealmente enquanto t ă t1. Quando o experimento foi iniciado, Davi escutou o barulho de motores, percebendo que a suposta pipa é, na verdade, um drone! Usando suas turbinas, o drone-pipa subiu para a altura h = 500 m. Ainda assim, logo quando começou a se mover com sua velocidade de módulo constante v = 25 m/s na direção prevista (sempre no plano α e perpendicular à vertical do drone), o drone-pipa começou a também ir para o lado por causa de um vento repentino! Ele estava sendo empurrado pelo vento com uma força de módulo constante. Esta força sempre está paralela ao plano π e perpendicular à vertical do drone-pipa. Vale notar que ele manteve seu movimento com altura constante. Com a ação do vento, a pipa foi parar onde Odraude estava! Na imagem abaixo, O representa Odraude, J representa Jurgão, D representa a posição de Davi, onde o drone-pipa inicia seu movimento. O círculo máximo pontilhado representa a trajetória que o drone-pipa faria em t ă t1 e a curva que liga D à O (que não é, necessariamente, um arco de círculo máximo) é a trajetória real do drone-pipa. Perceba a velocidade inicial v = 25 m/s e a força F do vento.\n\n**(d)** (25 pontos) Expresse como Jurgão aproximadamente enxergou o azimute da pipa em função apenas do tempo t. Dica: Se necessário, desenhe um diagrama de corpo livre para o drone-pipa, utilizando triângulos esféricos para descrever a direção e sentido das forças.",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\na) Sejam O, D, J, P e PN pontos que representem, respectivamente, as posições de Odraude, Davi, Jurgão, da pipa quando t “ t1 e o Polo Norte. Daí, pode-se representar:\n\nPerceba que α é a distância angular que a pipa deverá percorrer, com raio R`h, em que R é o raio da Terra. Pode-se prosseguir para encontrar-se as distâncias angulares x, y e z aplicando a lei dos cossenos no triângulo esférico que liga o polo norte e os respectivos pares de pontos.\n\nPor exemplo:\n\ncos x “ sin |φO| sin |φJ| + cos |φO| cos |φJ| cospλO - λJq\n\ncos y “ sin |φJ| sin |φD| + cos |φJ| cos |φD| cospλJ - λDq\n\ncos z “ sin |φD| sin |φO| + cos |φD| cos |φO| cospλD - λOq\n\nx = 1,8683°\n\ny = 1,5734°\n\nz = 0,8039°\n\nLogo, observando a figura 1, pode-se calcular θ com a lei dos cossenos:\n\n$$cos y = cos x cos z + sin x sin z cos \\theta$$\n\n$$cos \\theta = (cos y - cos x cos z) / (sin x sin z)$$\n\n$$\\theta = 56,429°$$\n\nPor fim, aplicando a lei dos senos no triângulo esférico que liga O, D e o ponto em que a pipa estará quando t “ t1, tem-se:\n\n$$sin z / sin 90° = sin \\alpha / sin \\theta$$\n\n$$\\alpha = 0,6698° = 0,0117 rad$$\n\nDaí, fica claro como calcular t1:\n\n$$t1 = (R + h) * \\alpha / v$$\n\n![Figura 2 (Página 28)](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q09_fig2.png)\n\n![Figura 3 (Página 29)](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q09_fig3.png)\n\n![Figura 4 (Página 30)](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q09_fig4.png)\n\n![Figura 5 (Página 30)](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q09_fig5.png)\n\n![Figura 6 (Página 31)](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q09_fig6.png)",
+      "ferramentas": [
+        "{'nome': 'Triângulo Esférico', 'descricao': 'Utilizado para calcular distâncias angulares entre pontos na superfície terrestre.'}",
+        "{'nome': 'Lei dos Cossenos', 'descricao': 'Aplicada no triângulo esférico para encontrar ângulos e distâncias angulares.'}"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2025-P2GABARI-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2025,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Ruído Misterioso (80 pontos)\n\nAs Ejeções de Massa Coronal (EMC) são grandes erupções de plasma ocasionadas por alterações e perturbações locais no campo magnético coronal, caracterizadas pela ejeção de gases da coroa solar em altíssimas temperaturas. Quando essa matéria expelida se espalha pelo Sistema Solar, ela é chamada de tempestade solar. Esse evento representa uma grande preocupação para nós, pois sua interação com o campo magnético terrestre pode ocasionar intensas tempestades geomagnéticas, o que seria extremamente prejudicial aos sistemas de comunicação e distribuição elétrica.\n\nVisando prever esses eventos, a Heliofísica dispõe de diversos métodos de observação solar para prever a possibilidade de ocorrência de uma tempestade geomagnética. Dentre eles, temos a observação direta com sondas, como o STEREO A (Solar TErrestrial RElations Observatory), acoplado com diversos tipos de detectores CCD. Observe abaixo um registro de frames de uma EMC feito pelo detector da STEREO A.\n\n![Figura 1](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q10_fig1.png)\n\n![Figura 2](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q10_fig2.png)\n\n![Figura 3](/questoes/imagens/astronomia/treinamentos/trein_2025_p2gabari_q10_fig3.png)\n\nFigura 4: Frames de uma EMC registrada pela STEREO A no dia 1 de setembro de 2014. Partindo da esquerda, temos um frame do início da EMC, um obtido uma hora depois e outro de 6 horas depois. No decorrer do tempo, a imagem começa a ser preenchida por grânulos brancos, indicando regiões de pixeis saturados.\n\nDados: $m_{\\pi^0} = 134.98 \\text{ MeV}/c^2$ e $m_p = 938.27 \\text{ MeV}/c^2$\n\nAmax = arccos $\\left( -\\frac{2p_π^0 c^2 m_p}{...} \\right)$\n\n**(a)** (5 pontos) Explique sucintamente por que os pixeis está granulando com pixeis saturados e qual o tipo de partícula predominantemente responsável por esse efeito.\n\n**(b)** (10 pontos) Em meio a tempestade de partículas ejetadas, diversas interações entre partículas ocorrem. Dentre elas, uma interação muito interessante, observada por um referencial inercial, é a de um próton de alta energia com um próton em repouso, criando um méson π0 entre outras partículas, por interação nuclear forte. Suponha que o π0 segue na mesma direção da velocidade inicial do próton e que a quantidade de partículas gerada é a mínima suficiente para obedecer às condições de contorno e as leis físicas que envolvem o problema. $p \\rightarrow p + \\pi^0$. Escreva a interação completa e a esquematize.\n\n**(c)** (25 pontos) Por mais que não seja uma partícula fundamental, o méson π0 é extremamente importante para a física, em estudos como quebras espontâneas de simetria, simetrias isospin, decaimentos anômalos e outras coisas divertidíssimas. Sendo assim, vamos supor que a STEREO A fosse equipada com um detector na faixa dos raios γ de altas energias. Suponha a ocorrência de um decaimento anômalo no qual um méson π0 gera dois fótons de mesma frequência, $\\pi^0 \\rightarrow \\gamma + \\gamma$, conhecido por anomalia de Adler-Bell-Jackiw. Determine a velocidade $v_{\\pi^0}$ do píon em função da frequência $\\nu$ dos fótons em seu referencial, além de constantes físicas. Para isso suponha que os fótons são detectados radialmente e, portanto, apenas efeitos relativísticos radiais precisam ser considerados.\n\n**(d)** (25 pontos) A compreensão da natureza fundamental da matéria depende fortemente dos estudos em torno das interações entre partículas. Para a compreensão desses fenômenos em laboratório, feixes de partículas são acelerados em velocidade próximas da velocidade para gerar colisões semelhantes as que ocorrem no espaço. Sendo assim, determine a velocidade do próton do item anterior em termos da velocidade da luz $c$, do momento do píon $p_{\\pi^0}$, da amplitude de espalhamento $A$ (ângulo de abertura das partículas geradas), da frequência da radiação detectada $\\nu$ e de constantes fundamentais.\n\n**(e)** (15 pontos) Mostre que a amplitude de espalhamento máxima $A_{max}$ da colisão é dada pelo resultado abaixo e encontre a velocidade limite do $\\pi^0$ associada a esse valor. $A_{max} = \\arccos \\left( -\\frac{2p_π^0 c^2 m_p}{...} \\right)$",
+      "dicas": [
+        "Revise os conceitos de Carta Celeste & Observação.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Carta Celeste & Observação"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "origemCartaNaTeorica": true,
+      "semGabarito": true,
+      "temRubricaOficial": false
+    }
+  ]
+}

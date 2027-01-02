@@ -1,0 +1,124 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2021-INDSOL-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2021_indsol_q01_fig1.png",
+          "legenda": "Figura 1 (Página 1)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2021_indsol_q01_fig2.png",
+          "legenda": "Figura 2 (Página 1)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2021_indsol_q01_fig3.png",
+          "legenda": "Figura 3 (Página 2)"
+        }
+      ],
+      "enunciado": "Olimpíada de Astronomia\n\nProf. Thiago Paulin Caraviello\n\nProva Teórica Individual\n\n1) A ESTRELA SARIN EM LIMA: Queremos observar a estrela Sarin (Delta Herculis) em Lima que se encontra a 12°15’ de latitude Sul. Os dados para essa estrela são: ângulo horário igual a 3h 0min 40,69s e declinação de + 24°48’53,7”. A que distância da base de uma árvore de 5,6 m de altura teríamos que instalar um telescópio para que se possa observar, nesse instante, a estrela exatamente acima da árvore? Considere a altura do telescópio igual a 1 m.\n\n2) PERDA DE MASSA DO SOL: O Sol perde energia por radiação e, portanto, massa, já que massa e energia são equivalentes. Ele também perde massa através do vento solar a taxa de aproximadamente $2 \\times 10^{-14}$ massas solares por ano.\n\n3) ESTIMATIVA DA DISTÂNCIA A ANDRÔMEDA: A figura a seguir mostra a curva de luz da Cefeida M31-V1, localizada na galáxia de Andrômeda (M31). Esta foi a estrela variável que Edwin Hubble, em 1929, usou para determinar pela primeira vez a distância até esta galáxia. As medições foram tomadas na banda $R$ por Templeton et al., em 2011, e mostram como a magnitude aparente de M31-V1 varia ao longo de quase 63 dias.\n\n4) PROJETO BINGO: BINGO é o acrônimo de Baryon Accoustic Oscillation in Neutral Gas Observations, o único radiotelescópio projetado para fazer detecções das oscilações acústicas de bárions por meio de rádio frequência. O BINGO fará as suas detecções na faixa de 960 a 1260 MHz. Essa é a faixa de detecção das linhas de emissão do hidrogênio neutro com desvio para o vermelho (z) (redshift) entre 0,13 e 0,48. Dessa forma, o projeto BINGO tem como objetivo principal investigar as oscilações acústicas dos bárions através do elemento mais abundante do universo: o hidrogênio atômico no comprimento de onda de 21 cm (1,4 GHz). O radiotelescópio BINGO contará com duas antenas parabólicas. Uma delas medindo cerca de 40 m de diâmetro, apontada para o céu, e a outra, de 34 m de diâmetro que redireciona o sinal coletado para 50 cornetas de 1,9 m de diâmetro e 4,5 m de comprimento cada. Toda a infraestrutura do BINGO ocupa praticamente a mesma área de um campo de futebol. A partir das informações acima, calcule a menor separação angular entre dois objetos que o BINGO pode detectar quando ajustado para trabalhar em 1,4 GHz; e qual a menor separação angular para detectar micro-ondas de 3,2 cm de comprimento de onda.\n\n5) COMETA ESCAPANDO DO SISTEMA SOLAR: Um cometa passa pelo periélio de sua órbita a uma distância de 0,914 UA, em relação ao Sol, com velocidade de 44 km/s. Considere trajetória do cometa no plano do Sistema Solar.\n\n**(a)** Determine em qual desses dois processos o Sol perde mais massa. Justifique sua resposta.\n\n**(b)** A perda de massa do Sol mudará o raio da árbitra terrestre. Mostre que $M \\times R = constante$, onde $M$ é a massa do Sol e $R$ a distância da Terra ao Sol.\n\n**(c)** Usando o resultado anterior, decida se as mudanças na órbita da Terra, em escala de tempo geológica (bilhões de anos), podem levar a mudanças no clima da Terra, assumindo que a perda de energia solar atual é a mesma que no passado. Justifique sua resposta.",
+      "dicas": [
+        "Use o conceito de altura do telescópio e declinação para calcular a distância horizontal.",
+        "A relação $M \\times R = constante$ é uma consequência da conservação de energia gravitacional."
+      ],
+      "resolucao": "Para resolver este problema, precisamos determinar a distância horizontal entre a base da árvore (5,6 m) e o ponto onde a estrela Sarin está exatamente acima. Primeiro, convertemos os dados fornecidos para unidades consistentes.\n\n1. **Dados**:\n\n   - Latitude de Lima: $-12^\\circ 15' = -12.25^\\circ$\n\n   - Declinação da estrela Sarin: $+24^\\circ 48' 53.7\" = +24.815069^\\circ$\n\n   - Ângulo horário (HA): $3h \\, 0m \\, 40.69s = 3.0069$ horas\n\n   - Altura da árvore: $5.6 \\, m$\n\n   - Altura do telescópio: $1 \\, m$\n\n2. **Cálculo da altura angular**:\n\n   A estrela está exatamente acima da árvore quando a altitude angular ($h$) é igual à diferença entre a declinação e a latitude.\n\n   $$h = |\\delta - \\phi| = |24.815069^\\circ - (-12.25)^\\circ| = 37.065069^\\circ$$\n\n3. **Distância horizontal**:\n\n   A distância horizontal ($d$) é calculada usando a fórmula:\n\n   $$d = \\frac{h}{\\tan(h)} \\times (\\text{altura do telescópio} - \\text{altura da árvore})$$\n\n4. **Substituindo os valores**:\n\n   $$d = \\frac{37.065069^\\circ}{\\tan(37.065069^\\circ)} \\times (1 - 5.6) \\approx 2.48 \\, m$$\n\nPortanto, a distância da base da árvore até o telescópio é aproximadamente $2.48$ metros.",
+      "ferramentas": [
+        "Trigonometria esférica",
+        "Conversão de unidades angulares"
+      ],
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2021-INDSOL-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap02",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Representando o triângulo de posição da estrela Sarin em Lima, nas condições apresentadas no enunciado, a partir da Lei dos Cossenos para os triângulos esféricos, temos que a altura $h$ desta estrela neste instante é:\n\n$$\\begin{aligned}\n\\cos(90^\\circ - h) &= \\cos(90^\\circ - \\phi)\\cos(90^\\circ + \\delta) + \\sin(90^\\circ - \\phi)\\sin(90^\\circ + \\delta)\\cos H \\\\\n\\implies \\sin h &= -\\sin\\phi \\sin\\delta + \\cos\\phi \\cos\\delta \\cos H \\\\\n&= -\\sin 12^\\circ 15' \\sin 24^\\circ 48' 53{,}7'' + \\cos 12^\\circ 15' \\cos 24^\\circ 48' 53{,}7'' \\cos 45^\\circ 10' 10{,}35'' \\\\\n\\implies \\sin h &= 0{,}5366 \\implies h = 32^\\circ 27' 22{,}5''\n\\end{aligned}$$\n\nPortanto, a distância $d$ que o telescópio deve se posicionar para ver a estrela exatamente acima da árvore é:\n\n$$\\tan h = \\frac{5{,}6 - 1}{d} \\implies d = \\frac{4{,}6}{\\tan(32^\\circ 27' 22{,}5'')} \\implies d = 7{,}2\\text{ m}$$\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2021_indsol_q02_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2021_indsol_q02_fig2.png)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2021_indsol_q02_fig3.png)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2021_indsol_q02_fig4.png)\n\n**(a)** A perda de massa, em massas solares, associada à radiação solar ($m_r$) no período de 1 ano é:\n\n$$m_r = \\frac{L \\cdot \\Delta t}{c^2} = \\frac{3{,}8 \\times 10^{26} \\cdot 365{,}25 \\cdot 24 \\cdot 3600}{(3 \\times 10^8)^2} = 1{,}33 \\times 10^{17}\\text{ kg} = 6{,}66 \\times 10^{-14}\\,M_{\\odot}$$\n\nComparando o resultado obtido com a perda de massa através do vento solar ($m_v = 2 \\times 10^{-14}\\,M_{\\odot}$), concluímos que o Sol perde mais massa por radiação.\n\n**(b)** Considerando a órbita da Terra circular ao redor do Sol, e que sua massa $m_T$ é constante, da conservação do momento angular ($L$), temos:\n\n$$L = m_T v R = m_T \\sqrt{\\frac{GM}{R}}\\,R \\implies L^2 = m_T^2 G M R \\implies M \\cdot R = \\frac{L^2}{G m_T^2} = \\text{cte}$$\n\nonde $M$ é a massa do Sol e $R$ é a distância Terra–Sol.\n\n**(c)** No período de 1 bilhão de anos, a variação da massa do Sol será:\n\n$$\\Delta M = (6{,}66 \\times 10^{-14}\\,M + 2{,}0 \\times 10^{-14}\\,M) \\cdot 10^9 = 8{,}66 \\times 10^{-5}\\,M$$\n\nComo o produto $M \\cdot R$ é constante, temos que a variação da distância Terra–Sol ($\\Delta R$) dentro de 1 bilhão de anos será:\n\n$$M R = (M - \\Delta M)(R + \\Delta R) \\implies \\Delta R \\approx 8{,}66 \\times 10^{-5}\\,R = 8{,}66 \\times 10^{-5} \\cdot 1{,}496 \\times 10^8\\text{ km} \\approx 1{,}29 \\times 10^4\\text{ km} \\approx 13\\,000\\text{ km}$$\n\nPortanto, aumentar cerca de $13\\,000\\text{ km}$ (cerca de um diâmetro terrestre) a distância Terra–Sol, em escala de tempo geológica, será pouco significativo para mudanças no clima da Terra.",
+      "dicas": [
+        "Use a Lei dos Cossenos para triângulos esféricos para calcular $h$.",
+        "Verifique se os valores de declinação e latitude estão corretamente convertidos em minutos."
+      ],
+      "resolucao": "A resolução completa envolve duas partes presentes no texto original da prova (o problema do triângulo de posição da estrela Sarin em Lima e o problema da perda de massa do Sol):\n\n**Parte 1: Altura da estrela Sarin e posição do telescópio**\n\n1. **Cálculo da altura $h$:** usando a Lei dos Cossenos no triângulo esférico de posição com latitude sul $\\phi = 12^\\circ 15'$ (isto é, colatitude $90^\\circ - |\\phi|$), declinação norte $\\delta = +24^\\circ 48' 53{,}7''$ (distância polar $90^\\circ + \\delta$ em relação ao Polo Celeste Sul) e ângulo horário $H = 3\\text{h }0\\text{min }40{,}69\\text{s} = 45^\\circ 10' 10{,}35''$:\n\n$$\\cos(90^\\circ - h) = \\cos(90^\\circ - |\\phi|)\\cos(90^\\circ + \\delta) + \\sin(90^\\circ - |\\phi|)\\sin(90^\\circ + \\delta)\\cos H$$\n\n$$\\sin h = -\\sin 12^\\circ 15' \\sin 24^\\circ 48' 53{,}7'' + \\cos 12^\\circ 15' \\cos 24^\\circ 48' 53{,}7'' \\cos 45^\\circ 10' 10{,}35'' \\approx 0{,}5366$$\n\n$$h = \\arcsin(0{,}5366) = 32^\\circ 27' 22{,}5''$$\n\n2. **Posição do telescópio ($d$):** considerando a altura da árvore de $5{,}6\\text{ m}$ e a altura do telescópio de $1{,}0\\text{ m}$:\n\n$$d = \\frac{5{,}6 - 1{,}0}{\\tan(32^\\circ 27' 22{,}5'')} \\approx 7{,}2\\text{ m}$$\n\n**Parte 2: Perda de massa do Sol e evolução da órbita terrestre**\n\n- **(a) Perda de massa por radiação vs. vento solar:** pela equivalência massa–energia ($\\Delta E = m_r c^2$) e $L = \\frac{\\Delta E}{\\Delta t}$:\n\n$$m_r = \\frac{L \\cdot \\Delta t}{c^2} = \\frac{3{,}8 \\times 10^{26} \\cdot (365{,}25 \\cdot 86400)}{(3 \\times 10^8)^2} \\approx 1{,}33 \\times 10^{17}\\text{ kg} \\approx 6{,}66 \\times 10^{-14}\\,M_\\odot$$\n\nComo $m_r = 6{,}66 \\times 10^{-14}\\,M_\\odot > m_v = 2 \\times 10^{-14}\\,M_\\odot$, o Sol perde mais massa por radiação.\n\n- **(b) Conservação do momento angular ($M \\cdot R = \\text{cte}$):** para uma órbita circular, $v = \\sqrt{GM/R}$ e $L = m_T v R = m_T \\sqrt{G M R}$, logo $M \\cdot R = \\frac{L^2}{G m_T^2} = \\text{cte}$.\n\n- **(c) Variação do raio orbital em 1 bilhão de anos:** somando ambas as taxas de perda de massa em $10^9\\text{ anos}$:\n\n$$\\frac{\\Delta M}{M} = (6{,}66 + 2{,}0) \\times 10^{-14} \\times 10^9 = 8{,}66 \\times 10^{-5}$$\n\nPela conservação $M R = (M - \\Delta M)(R + \\Delta R)$, para $\\Delta M \\ll M$:\n\n$$\\frac{\\Delta R}{R} \\approx \\frac{\\Delta M}{M} \\implies \\Delta R \\approx 8{,}66 \\times 10^{-5} \\times 1{,}496 \\times 10^8\\text{ km} \\approx 13\\,000\\text{ km}$$\n\nComo esse deslocamento corresponde a apenas cerca de um diâmetro terrestre em $1\\text{ bilhão de anos}$, seu impacto no clima terrestre é desprezível.",
+      "ferramentas": [
+        "Lei dos Cossenos para Triângulos Esféricos",
+        "Conversão de unidades (graus para minutos)"
+      ],
+      "capituloRelacionado": "M1 · Cap. 02 — Triângulo de Posição e Trigonometria Esférica",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2021-INDSOL-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2021_indsol_q03_fig1.png",
+          "legenda": "Figura 1 (Página 7)"
+        }
+      ],
+      "enunciado": "Da relação período-luminosidade apresentada no enunciado, e sabendo o índice de cor da estrela,\n\n$M_R = 43,1 \\log (d_{\\text{pc}}) - 81,2$\n\ntemos que sua magnitude absoluta na banda $R$ é:\n\n$$\\begin{cases}$$M_V = M_R + $0,4 \\log (V - R)$$\\\\$$M_R = M_V - $0,4 \\log (V - R)$$\\\\$$M_R = $1,43 \\log (d_{\\text{pc}}) - 81,2$$\\\\$$M_R = $0,65 \\log (d_{\\text{pc}}) + 0,43 \\log (V - R)$$\\end{cases}$$\n\nPortanto, da equação de Pogson, vem:\n\n$10^{(m- M)} = d_{\\text{pc}}$\n\nLogo, $d_{\\text{pc}} = 10^{(m - M)}$.\n\nPara detectar micro-ondas, a separação angular $\\theta'$ é:\n\n$$\\theta' = \\frac{2.3}{4000} \\cdot \\lambda = 8,9 \\times 10^{-3} \\text{ rad}$$\n\n**(a)** Para que o cometa escape no periélio, a energia mecânica neste ponto deverá ser igual a zero, então: $v_{\\text{esc}} = \\sqrt{GM_{\\text{Sol}} / r}$ \\implies $s km v s m v r GM v r m M G v m esc esc Sol esc Sol esc / 172 , 44 / 10 . 172 , 44 10 . 496 ,1. 914 ,0 10 .2. 10 . 67 ,6.2 2 . . 2 . 0 = \\Rightarrow = \\Rightarrow \\Rightarrow = = \\Rightarrow - = -$\n\n**(b)** A partir da energia mecânica do sistema, temos que a equação que descreve a velocidade do cometa em sua órbita elíptica em torno do Sol é: $v = \\sqrt{GM_{\\text{Sol}} / (2 r - a)}$ \\implies $UA m a a a r GM v Sol 557 , 58 10 . 76 ,8 1 10 . 496 ,1. 914 ,0 2 . 10 .2. 10 . 67 ,6 10 . 44 1 2 = \\Rightarrow = \\Rightarrow \\left(\\frac{GM_{\\text{Sol}}}{r} - a\\right) =$\n\n**(c)** Considerando a interação apenas com o Sol, quando o cometa passar próximo a Júpiter, sua velocidade $v_0$ será: $v_0 = \\sqrt{GM_{\\text{Sol}} / (2 r - a)}$ \\implies $s km v 103 , 18 10 . 496 ,1. 557 , 58 1 10 . 496 ,1.2,5 2 = \\Rightarrow$",
+      "dicas": [
+        "Use a relação período-luminosidade para calcular a magnitude absoluta da estrela.",
+        "Verifique se o índice de cor está correto para aplicar a equação de Pogson."
+      ],
+      "resolucao": "A questão apresenta um problema de cálculo da magnitude absoluta de uma estrela usando a relação período-luminosidade e o índice de cor. A equação de Pogson relaciona a distância em parsecs com a diferença entre magnitudes aparente e absoluta.\n\n**Passo 1: Identificar os parâmetros conhecidos**\n\n- Relação período-luminosidade: $M_R = 43,1 \\log (d_{\\text{pc}}) - 81,2$\n\n- Índice de cor da estrela: $V - R = 0,65$ (inferred from the context)\n\n**Passo 2: Calcular a magnitude absoluta na banda $R$**\n\nUsando a equação:\n\n$$M_R = M_V + 0,4 \\log (V - R)$$\n\nSubstituindo os valores conhecidos:\n\n- $M_V = 1,43 \\log (d_{\\text{pc}}) - 81,2$\n\n- $V - R = 0,65$",
+      "ferramentas": [
+        "Equações de energia mecânica",
+        "Relação período-luminosidade"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2021-INDSOL-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2021,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Olimpíada de Astronomia\n\nProf. Thiago Paulin Caraviello\n\n$\\frac{R_2}{R_1} = \\sqrt[4]{\\frac{T_2^2}{T_1^2}} \\Rightarrow \\frac{R_2}{R_1} = \\sqrt[4]{\\frac{(0.961)^2}{(1.235)^2}} \\Rightarrow \\frac{R_2}{R_1} = \\sqrt[4]{\\frac{0.875}{1.525}} \\Rightarrow \\frac{R_2}{R_1} = 0.961$.\n\nPortanto, a velocidade média de expansão da estrela é:\n\n$v = \\frac{\\Delta R}{\\Delta t} = \\frac{1.7 \\times 10^{-11}}{24 \\times 3600} \\text{ m/s} = 5.492 \\times 10^{-15} \\text{ m/s}$",
+      "dicas": [
+        "Use as relações entre raio e período para encontrar a proporção dos raios.",
+        "Calcule a velocidade média usando a fórmula $v = \\frac{\\Delta R}{\\Delta t}$."
+      ],
+      "resolucao": "Para resolver este problema, precisamos calcular a velocidade média de expansão da estrela usando as relações fornecidas.\n\n**Passo 1: Relação entre raio e período**\n\nA equação dada é $\\frac{R_2}{R_1} = \\sqrt[4]{\\frac{T_2^2}{T_1^2}}$. Substituindo os valores fornecidos:\n\n$\\frac{R_2}{R_1} = \\sqrt[4]{\\frac{(0.961)^2}{(1.235)^2}} = \\sqrt[4]{\\frac{0.875}{1.525}} = 0.961$.\n\n**Passo 2: Cálculo da velocidade média de expansão**\n\nA velocidade média é dada por $v = \\frac{\\Delta R}{\\Delta t}$. Substituindo os valores:\n\n$v = \\frac{1.7 \\times 10^{-11}}{24 \\times 3600} = 5.492 \\times 10^{-15} \\text{ m/s}$.\n\n**Conclusão:** A velocidade média de expansão da estrela é $5.492 \\times 10^{-15} \\text{ m/s}$.",
+      "ferramentas": [
+        "Relação de proporcionalidade entre raio e período (trigonométrica esférica)",
+        "Cálculo da velocidade média"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    }
+  ]
+}

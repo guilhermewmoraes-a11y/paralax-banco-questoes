@@ -1,0 +1,215 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2022-2022L4GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q01_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        }
+      ],
+      "enunciado": "1. (Acreção estelar - 10 pontos) Considere um cenário hipotético no qual uma estrela está rodeada por uma enorme nuvem de poeira e gás, material o qual orbita a estrela hospedeira em trajetórias keplerianas circulares. Devido a efeitos dissipativos, o raio das órbitas das partículas é reduzido lentamente, até tornar-se eventualmente muito próximo do raio da estrela, fazendo com que a matéria seja acretada. Considere que, no processo de acreção, a energia cinética das partículas é totalmente assimilada à energia da estrela, e que esse processo ocorre de forma contínua.\n\n(a) (8 pontos) Se em um determinado momento a estrela é similar ao Sol, mostre que este sistema implica uma relação Massa-Raio para sua evolução temporal, do tipo M 9 R^α. Encontre o expoente α. Assuma que a estrela não rotaciona, e que sua distribuição de massa é homogênea, permanecendo assim durante todo o processo de acreção. Ignore, para as contas deste item, a produção/irradiação de energia no interior da estrela.\n\n(b) (2 pontos) Considerando a estrela atualmente semelhante ao Sol, posicione-a aproximadamente no Diagrama HR abaixo quando seu raio tornar-se 30 vezes maior. Mais perto de qual das principais regiões ela se encontrará? Considere, simplificadamente, que o aumento de massa inerentemente altera as propriedades evolutivas da estrela, e que ela sempre irradia como um corpo negro.\n\nDica: Consulte esta página caso precise utilizar alguma relação Massa-Luminosidade para o item (b).\n\nFigura 1: Diagrama HR.",
+      "dicas": [
+        "Consulte esta página caso precise utilizar alguma relação Massa-Luminosidade para o item (b)."
+      ],
+      "resolucao": "Solução:\n\n(a) As partículas que estão na iminência de serem acretadas se movimentam ao redor da estrela em órbitas circulares que tangenciam a superfície, com velocidade v $= \\frac{a}{GM/R}$, e possuem portanto energia cinética\n\nE_c $= \\frac{mv^2}{2} = \\frac{GMm}{2R}$\n\nsendo m a massa delas. Desprezamos a energia cinética associada ao movimento radial de queda da matéria, pois o raio da órbita das partículas é lentamente reduzido. Como essa energia, é, em módulo, acrescentada à energia total da estrela, o incremento de energia da estrela quando uma massa total $\\Delta M$ ! M é acretada será, desconsiderando fontes de produção ou liberação de energia:\n\n$\\Delta E = \\frac{GM\\Delta M}{2R}$\n\nNo entanto, devemos perceber que esse incremento de energia se manifesta de duas formas na estrela: ele se converte tanto em energia térmica (K) como em energia potencial gravitacional (U) do astro. Sabemos que\n\nE = U + K\n\nSendo U a auto-energia potencial gravitacional de uma esfera homogênea, dada por\n\nU = $-\\frac{3}{5}\\frac{GM^2}{R}$\n\nPrecisamos, no entanto, relacionar U e K. Como a estrela está sempre instantaneamente em equilíbrio, podemos fazer isso por meio do Teorema do Virial, em sua forma mais simples: -2K = U. Portanto, a relação entre E e U, e, correspondentemente, pequenas variações em E e U, é dada por\n\nE $= \\frac{U}{2} \\Rightarrow \\Delta E = \\frac{\\Delta U}{2}$\n\nPerceba agora, observando a expressão de U, que uma mudança $\\Delta U$ advém tanto de uma mudança $\\Delta M$ ! M na massa como também de uma variação $\\Delta R$ ! R no raio da estrela. Sendo assim, como a distribuição de massa permanece inalterada com o tempo, a variação $\\Delta U$ associada a um incremento $\\Delta M$ na massa $e \\Delta R$ no raio pode ser obtida da seguinte forma:\n\n$\\Delta U = -\\frac{3}{5}\\left(\\frac{(M + \\Delta M)^2}{R} \\right) - \\left(-\\frac{3}{5}\\frac{GM^2}{R}\\right)$\n\nManipulando algebricamente, temos:\n\n$\\Delta U = -\\frac{3GM^2}{5R}\\left(1 + \\frac{\\Delta M}{M}\\right)^2 \\left(1 + \\frac{\\Delta R}{R}\\right)$^{-1} $+ \\frac{3}{5}\\frac{GM^2}{R}$\n\nComo $\\Delta M$ ! M $e \\Delta R$ ! R, empregamos a aproximação binomial (1 + $x)^n \\approx 1 +$ nx, válida para |x| << 1. Logo:\n\n$\\Delta U = -\\frac{3GM^2}{5R}\\left(1 + 2\\frac{\\Delta M}{M}\\right) \\left(1 - \\frac{\\Delta R}{R}\\right) + \\frac{3}{5}\\frac{GM^2}{R}$\n\n$\\Delta U = -\\frac{3GM^2}{5R}\\left(1 + 2\\frac{\\Delta M}{M} - \\frac{\\Delta R}{R} - 2\\frac{\\Delta M\\Delta R}{MR}\\right) + \\frac{3}{5}\\frac{GM^2}{R}$\n\nAgora, desprezamos o termo com $\\Delta M\\Delta R$ por ser de segunda ordem. Portanto, temos:\n\n$\\Delta U = -\\frac{3}{5}\\frac{GM^2}{R}\\left(2\\frac{\\Delta M}{M} - \\frac{\\Delta R}{R}\\right)$\n\nAplicando o teorema do Virial e substituindo $\\Delta E$ obtido no início da resolução:\n\n$\\frac{GM\\Delta M}{R} = -\\frac{3}{5}\\frac{GM^2}{R}\\left(2\\frac{\\Delta M}{M} - \\frac{\\Delta R}{R}\\right)$\n\n$-\\frac{5\\Delta M}{3M} = 2\\frac{\\Delta M}{M} - \\frac{\\Delta R}{R}$\n\n$\\frac{\\Delta M}{M} = \\frac{3}{11}\\frac{\\Delta R}{R}$\n\nTomando $\\Delta R, \\Delta M$ \\to 0, utilizamos a notação diferencial (isso já poderia ter sido obtido de forma mais imediata caso o aluno optasse por tomar variações infinitesimais dU e dE desde o início, utilizando derivadas) e integramos de ambos os lados: da massa inicial M_d até M, e do raio inicial R_d até R:\n\n$\\frac{dM}{M} = \\frac{3}{11}\\frac{dR}{R} \\Rightarrow$ \\int_{M_d}^{M}$\\frac{dM}{M} = \\frac{3}{11}$\\int_{R_d}^{R}$\\frac{dR}{R}$\n\n$\\ln\\left(\\frac{M}{M_d}\\right) = \\frac{3}{11}\\ln\\left(\\frac{R}{R_d}\\right) = \\ln\\left(\\frac{R}{R_d}\\right)$^{3/11}\n\nNote que utilizamos o resultado da integral \\int_{x_2}^{x_1}$\\frac{dx}{x} = \\ln\\left(\\frac{x_2}{x_1}\\right)$. Por fim, observando os termos no interior dos logaritmos, a última equação obtida nos diz que\n\n$\\frac{M}{M_d} = \\left(\\frac{R}{R_d}\\right)$^{3/11} $\\Rightarrow M$ \\propto $R^{3/11}$\n\n$$Logo, \\alpha = 3/11.$$\n\n(b) Utilizando a relação massa-raio obtida, a massa M_1 quando o raio da estrela tornar-se 85 vezes maior será\n\nM_1 = (30)^{3/11} $M_d \\approx 2.53 M_d$\n\nComo 2 M_d < M < 55 M_d, consultando no site, vemos que a relação massa-luminosidade adequada a ser utilizada é L \\propto $1.4 \\times M^{3.5}$. Logo:\n\nL_1 = $1.4 \\times (2.53)$^{3.5} $\\approx 36 L_d$\n\nE, pela lei de Stefan Boltzmann, em unidades solares:\n\nL_1 = R_1^2 $T_1^4 \\Rightarrow T_1 = \\left(\\frac{36}{30^2}\\right)$^{1/4} $\\times 5800 K \\approx 2600 K$\n\nPortanto, munidos de sua luminosidade (coordenada vertical) e temperatura (coordenada horizontal), plotamos a posição aproximada da estrela no diagrama HR abaixo, na forma de um ponto laranja bem cheio assinalado com uma seta. Note que a escala não é linear, e sim logarítmica.\n\nFigura 2: Estrela plotada no diagrama HR.\n\nPercebemos então que a estrela se aproxima mais do ramo das Gigantes vermelhas.\n\n![Figura 2 (Página 6)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q01_fig2.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2022-2022L4GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. (Gravity Darkening - 10 pontos) Quando consideramos a rotação em estrelas, diversos efeitos aparecem nas suas evoluções. Em particular, durante a fase de queima de H e He, podemos considerar: 1. A mudança do equilíbrio hidrostático interno. 2. O transporte de momento angular e químico por circulação meridional e turbulência horizontal. 3. Os muitos efeitos na superfície da estrela, especialmente aqueles relacionados à taxa de perda de massa. Nessa questão, iremos abordar principalmente os efeitos 3.\n\n(a) (7 pontos) Assim, considerando a estrela um gás de fótons, ache a expressão do fluxo $F_{prq}$ em função da temperatura $T_{prq}$, da opacidade $\\kappa_{prq}$, da densidade $\\rho_{prq}$ e de constantes fundamentais.\n\n(b) (0,5 pontos) Considerando a equação do desequilíbrio térmico\n\n$$F = \\frac{1}{\\rho} \\dot{p}_{r}\\left(1 - \\frac{\\Phi^{2}}{2\\pi G \\rho_{m}}\\right)$$\n\nonde $\\Phi$ é a velocidade angular e $\\rho_m$ a densidade média na superfície considerada, calcule quanto vale $\\beta$ na relação a seguir, na qual $\\theta$ é uma dada colatitude na superfície da estrela:\n\n$$T_{eff}(\\theta) \\approx g \\beta^{eff}(\\theta)$$\n\nOu seja, a temperatura efetiva em uma estrela que rotaciona muda em cada latitude, efeito conhecido como Gravity Darkening.\n\n(c) (0,5 pontos) Agora, considerando $\\omega_0$ a máxima velocidade angular para uma estrela continuar existindo, calcule a razão da perda de massa no equador de duas estrelas semelhantes, mas uma possuindo velocidade de rotação nula e a outra tendo $\\omega = \\frac{\\omega_0}{2}$. Assuma que a massa delas vale $M$, o raio $R$ e desconsidere a perda de massa por ventos radioativos.\n\nPor fim, sabemos que o Fator de Eddington é dado pela razão entre a luminosidade da estrela e a Luminosidade de Eddington, definida como a máxima luminosidade que uma estrela pode ter e ainda permanecer em equilíbrio hidrostático.\n\n(d) (2 pontos) Portanto, calcule o módulo da Luminosidade e o fator de Eddington para uma estrela giratória em uma dada latitude $\\theta$, em função de valores já definidos na questão.",
+      "dicas": [
+        "Use a equação do fluxo de calor para gás de fótons",
+        "Relacione a aceleração centrípeta com a gravitacional para encontrar $\\omega_0$"
+      ],
+      "resolucao": "Solução:\n\n(a) Como a passagem de fótons pela estrela até sua superfície é um processo difusivo análogo ao da condutividade termal de elétrons livres em um metal, podemos utilizar a equação abaixo para descrever o fluxo de calor:\n\n$$F_{prq} = -\\kappa_f prq \\frac{dT}{dr}$$\n\nonde $\\kappa_f$ é a condutividade térmica do gás de fótons. Além disso, tratando um fóton como um gás clássico, pode-se utilizar que\n\n$$\\kappa_f prq = \\frac{1}{3} C l x_{cy}$$\n\nonde $C$ é a capacidade térmica do gás de fótons por unidade de volume, $l$ o livre caminho médio e $x_{cy}$ a velocidade média das partículas, que pode ser igualada à velocidade da luz. Como $u = \\frac{4\\sigma}{c} T^4$, podemos achar $C$ em função de $T$:\n\n$$C = \\frac{du}{dT} = \\frac{16\\sigma}{c} T^3$$\n\nAgora, devemos encontrar o livre caminho médio de um gás de fótons. Considerando um raio de luz de intensidade $I_\\lambda$ em um comprimento de onda $\\lambda$, a mudança de intensidade $dI_\\lambda$ desse raio à medida que viaja pelo material estelatar é proporcional à sua intensidade, à distância que viajou $ds$ e à densidade $\\rho$ do gás. Então,\n\n$$dI_\\lambda = -\\kappa_\\lambda \\rho I_\\lambda ds$$\n\nde onde l pode ser interpretado como o livre caminho médio.\n\nPortanto, a expressão para a condutividade térmica é:\n\n$$\\kappa_f prq = \\frac{16}{3} \\frac{\\sigma T^3}{\\kappa_prq \\rho_prq}$$\n\nSubstituindo na equação (1), obtemos que\n\n$$F_{prq} = -\\frac{16 \\sigma T^3}{3 \\kappa_prq \\rho_prq} \\frac{dT}{dr}$$\n\n(b) De acordo com a equação da hidrostática, $\\frac{1}{\\rho} \\frac{dp}{dr} = -g_{eff}$, então temos que $F = g_{eff}$, o que leva a $T_{eff} \\propto g^{1/4}_{eff}$. Portanto, $\\beta = 1/4$.\n\n(c) Para calcular $\\omega_0$, devemos igualar a força centrípeta com a gravitacional:\n\nm $\\omega^2_0 R = \\frac{G M m}{R^2}$, logo $\\omega_0 = \\sqrt{\\frac{G M}{R^3}}$.\n\nConsiderando um modelo simplificado, podemos aproximar a perda de massa no equador como $\\Delta M = -L / c^2$. Assim, como $L \\propto g_{eff}$, tem-se que a razão de perda de massa é:\n\n$$\\frac{\\Delta M_1}{\\Delta M_2} = \\frac{g - \\omega^2 R}{g} = 1 - \\frac{G M}{4 R^3} \\cdot \\frac{R}{G M / R^2} = 1 - \\frac{1}{4} = \\frac{3}{4}$$\n\n(d) Seja $\\vec{g}_{tot}$ a soma das acelerações centrífugas, gravitacionais e radiativas. Como $\\nabla = -\\frac{1}{\\rho} \\frac{dP_{rad}}{dr} = \\kappa F / c$, onde $\\kappa$ é a opacidade média, e $\\vec{g}_{eff} = \\vec{g}_{rot} + \\vec{g}_{grav}$ possuem a mesma direção (pode-se perceber isso por causa do $dp/dr$ nas duas expressões), e no limite de Eddington deve-se ter $\\vec{g}_{tot} = 0$, então:\n\n$$F_{lim} = c \\kappa g_{eff}$$\n\nPara uma dada latitude $\\theta$, realizando a soma vetorial da aceleração gravitacional e da aceleração centrípeta, temos que:\n\n$$L_{lim} = 4 \\pi R^2 c \\kappa \\sqrt{\\left(-\\frac{G M}{R^2} + \\omega^2 R cos^2 \\theta\\right)^2 + \\left(\\omega^4 R^2 sin^2 \\theta cos^2 \\theta\\right)}$$\n\nAlém disso, pela expressão fornecida no item (b), $F = \\frac{L}{4 \\pi G M} \\left(1 - \\frac{\\Phi^2}{2 \\pi G \\rho_m}\\right) g_{eff}$.\n\nLogo, o fator de Eddington é:\n\n$$\\Gamma_{edd} = \\frac{F}{F_{lim}} = \\frac{L \\kappa}{4 \\pi c G M} \\left(1 - \\frac{\\Phi^2}{2 \\pi G \\rho_m}\\right)$$",
+      "ferramentas": [
+        "Equações de hidrostática estelar",
+        "Relação entre velocidade angular e gravidade"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular a expressão do fluxo $F_{prq}$ em função da temperatura, opacidade e densidade",
+          "peso": 74
+        },
+        {
+          "id": "c2",
+          "etapa": "Relacionar a aceleração centrípeta com a gravitacional para encontrar $\\omega_0$",
+          "peso": 16
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular a razão de perda de massa no equador das estrelas rotativas",
+          "peso": 10
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "LTREIN-2022-2022L4GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "3. (Disco galáctico - 10 pontos) Considere que o disco de uma galáxia tenha uma espessura igual a $2H$, que é muito menor que o raio do disco. Sendo $h$ o módulo da altura de um ponto em relação ao plano central do disco galáctico, considere que a distribuição de massa do disco em qualquer instante é tal que a densidade $\\rho(h)$ nesse ponto com $h \\leq H$ é dada por:\n\n$$\\rho(h) = \\rho_0 \\left(1 - \\frac{h}{H}\\right)$$\n\nInicialmente, grandes nuvens de gás hidrogênio estão em uma altura $h_0 = 2,0 \\text{kpc}$. Em certo momento elas se colidem, dissipando energia, e começam a cair em direção ao plano central galáctico unicamente pela influência gravitacional do disco.\n\nConsiderando que a temperatura inicial do gás é desprezível, encontre a temperatura $T(h_0)$ do gás quando ele chegar no plano central galáctico em função de $h_0$, $\\rho_0$, $H$ e da massa $m_p$ das partículas do gás, além de constantes físicas. Após isso, substitua o valor de $h_0$ e encontre o valor numérico de $T$.",
+      "dicas": [
+        "Use a simetria cilíndrica para simplificar o cálculo do campo gravitacional.",
+        "Lembre-se que, se o gás estiver ionizado, há dois tipos de partículas (prótons e elétrons) por cada molécula de hidrogênio."
+      ],
+      "resolucao": "Primeiramente, precisamos encontrar o campo gravitacional em um ponto com altura $h$. Para isso, aproveitaremos a simetria cilíndrica do problema e utilizaremos uma superfície gaussiana cilíndrica:\n\n![Figura 1 (Página 10)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q03_fig1.png)\n\n$\\int \\vec{g} \\cdot d\\vec{A} = -4\\pi G M_{\\text{int}}$\n\nComo os vetores $\\vec{g}$ e $d\\vec{A}$ possuem sentidos opostos, então:\n\n$\\int \\vec{g} \\cdot d\\vec{A} = -g \\int dA = -2g A$\n\nPara calcularmos a massa interna a essa superfície:\n\n$dM = \\rho(h) dh \\Rightarrow M_{\\text{int}} = 2A \\int_0^h \\rho(h') dh'$\n\nEntão o módulo da gravidade $g(h)$ é:\n\n$g(h) = \\frac{4\\pi G}{M_{\\text{int}}} = \\frac{4\\pi G \\rho_0}{1} \\int_0^h \\left(1 - \\frac{h'}{H}\\right) dh' = 4\\pi G \\rho_0 \\left(h - \\frac{h^2}{2H}\\right)$\n\nA energia potencial em relação a $h = 0$ da nuvem de massa $m$ a uma altura $h_0$ é:\n\n$U(h_0) = \\int_{h=0}^{h=h_0} m g(h) dh = 4\\pi G m \\rho_0 \\int_0^{h_0} \\left(h - \\frac{h^2}{2H}\\right) dh = 2\\pi G m \\rho_0 h_0^2 \\left(1 - \\frac{h_0}{3H}\\right)$\n\nComo o enunciado diz que a temperatura inicial é desprezível, então pela conservação de energia:\n\n$U = K$\n\nComo o gás chegará em altas temperaturas (da ordem de $10^6 \\text{K}$), ele chegará completamente ionizado. Pode-se calcular que a energia de ionização é muito menor que a energia potencial $U$, então ela pode ser desconsiderada. Como o gás estará ionizado, ele estará formado por prótons e elétrons livres e não por moléculas de hidrogênio. Logo a energia interna da nuvem de gás será dada por:\n\n$K = \\frac{3}{2} N k_B T$, em que $N = \\frac{2m_p}{m_H}$, sendo $m_H$ a massa do átomo de hidrogênio. O fator 2 se justifica pois o elétron possui massa desprezível e para cada próton no gás haverá um elétron. Logo:\n\n$\\frac{3}{2} \\cdot \\frac{2m_H}{m_p} k_B T = 2\\pi G m_H \\rho_0 h_0^2 \\left(1 - \\frac{h_0}{3H}\\right)$\n\nResolvendo para $T$:\n\n$T(h_0) = \\frac{2\\pi G}{3 k_B} \\cdot \\frac{m_H}{\\rho_0 h_0^2} \\left(1 - \\frac{h_0}{3H}\\right)$\n\nSubstituindo os valores numéricos ($G = 6.674 \\times 10^{-11} \\text{m}^3 \\text{kg}^{-1} \\text{s}^{-2}$, $k_B = 1.38 \\times 10^{-23} \\text{J/K}$, $\\rho_0 = ?$, $h_0 = 2.0 \\text{kpc}$) obtemos:\n\n$T \\approx 1.6 \\times 10^6 \\text{K}$ (considerando ionização) ou $T \\approx 3.8 \\times 10^6 \\text{K}$ (sem considerar ionização).\n\n![Figura 2 (Página 12)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q03_fig2.png)\n\n![Figura 3 (Página 12)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q03_fig3.png)\n\n![Figura 4 (Página 12)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q03_fig4.png)\n\n![Figura 5 (Página 12)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q03_fig5.png)",
+      "ferramentas": [
+        "Lei de Gauss da gravitação",
+        "Conservação de energia"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 25
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "4",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "LTREIN-2022-2022L4GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m3-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q04_fig1.png",
+          "legenda": "Figura 1 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q04_fig2.png",
+          "legenda": "Figura 2 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q04_fig3.png",
+          "legenda": "Figura 3 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q04_fig4.png",
+          "legenda": "Figura 4 (Página 12)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q04_fig5.png",
+          "legenda": "Figura 5 (Página 15)"
+        }
+      ],
+      "enunciado": "4. (Reconexão magnética - 10 pontos) A reconexão magnética é um fenômeno que está presente em virtualmente todos os exemplos de plasmas na astrofísica. Ela é um evento em que a energia magnética, geralmente presa por meio da conservação do fluxo magnético, é liberada em forma de energia cinética, geralmente em escalas gigantescas. Acredita-se que o mecanismo possui papel fundamental em jatos astrofísicos (Figura 3a), erupções solares (Figuras 3b, 3c) e na magnetosfera terrestre.\n\n(a) Jato astrofísico de M87\n\n(b) Ejeção de massa coronal em erupção solar\n\n(c) Reconexão no corona solar\n\nFigura 3: Exemplos de reconexão magnética, créditos NASA\n\nNa reconexão magnética, linhas de campos magnéticos apontando em direções opostas reconectam (veja GIF), mudando a topologia do campo magnético, ou em outras palavras, quebrando a condição de conservação do fluxo magnético.\n\nNesse problema vamos estudar o modelo mais simplificado de reconexão magnética, o modelo de Sweet-Parker (Figura 4).\n\nFigura 4: Modelo de Sweet-Parker, créditos Harvard CfA\n\nNesse modelo, assumimos que a reconexão é 2D, quase-estática (não existe variação explícita no tempo) e acontece em uma \"lâmina de corrente\" retangular, com comprimento $2L$ e espessura $2\\delta \\ll 2L$. Existe um campo magnético de magnitude $B_{in}$ invertido no eixo maior, como na figura. O plasma tem densidade constante $\\rho$, entra pela dimensão maior em uma velocidade $v_{in}$ e sai pela dimensão menor com velocidade $v_{out}$.\n\n(a) (1 ponto) Por meio de um argumento de conservação de massa (a quantidade de massa que entra em um certo instante é igual a massa que sai), encontre a seguinte relação:\n\n$$\\frac{v_{in}}{\\delta} = \\frac{v_{out}}{L}$$",
+      "dicas": [
+        "A taxa de massa que entra na lâmina é aproximadamente $2L\\rho v_{in}$ onde $\\rho$ é a densidade de massa, e a taxa em que a massa sai é $2\\delta \\rho v_{out}$.",
+        "Igualando os dois, conseguimos $\\frac{v_{in}}{\\delta} = \\frac{v_{out}}{L}$."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [],
+      "semGabarito": true,
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2022-2022L4GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "5. (Uma Modesta Hipótese - 10 pontos) Suponha que você está hipoteticamente estudando duas galáxias pouco conhecidas e que deseja obter algumas informações a respeito delas.\n\nPrimeiramente, você tenta classificá-las: você observa que uma definitivamente faz parte da categoria \"Sa\" e, alternativamente, conclui que ambas as nomenclaturas \"E4\" e \"E5\" seriam razoáveis para a outra galáxia, dado que o método de classificação de Hubble indica que ela está exatamente entre essas duas categorias. Ao longo do processo, você também percebe que elas possuem o mesmo formato geométrico e que cada uma cobre $2.650\\text{ arcsec}^2$ do céu. Finalmente, suas pesquisas te levam a um site com vários dados sobre os objetos. Você se interessa principalmente por algumas informações a respeito da galáxia elíptica: a velocidade média de suas estrelas e sua distância à Terra, que são iguais a $164,5\\text{ km/s}$ e $32,70\\text{ Mpc}$, respectivamente.\n\nAdemais, lá você encontra um gráfico referente à galáxia espiral:\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q05_fig1.png)\n\nCom base nessas informações, calcule as temperaturas efetivas das galáxias, tomando como verdadeiras as hipóteses de que elas emitem como corpos negros ideais, de que elas têm espessuras desprezíveis em relação a seus raios, de que são formadas exclusivamente por estrelas idênticas ao Sol e de que a galáxia elíptica consiste em um sistema estacionário.",
+      "dicas": [
+        "Use a relação de Hubble para determinar o formato das galáxias.",
+        "Calcule a temperatura efetiva da galáxia espiral primeiro."
+      ],
+      "resolucao": "Primeiramente, calcula-se a temperatura efetiva da galáxia espiral (Sa).\n\nA princípio, analisa-se o gráfico proporcionado. Sabe-se que, nos espectros galácticos, a linha de emissão $\\text{H}\\alpha$ é bastante proeminente devido à abundante quantidade de poeira distribuída espacialmente dentro desse tipo de astro, de modo que seu comprimento de onda observado seria muito provavelmente um dos valores máximos de um espectro galáctico genérico. Além disso, nota-se que o ângulo sólido coberto pelo objeto é considerável, logo infere-se que sua distância à Terra é muito provavelmente não-relativística (senão o raio da galáxia teria que ser irrazoavelmente grande), e que, consequentemente, seu range de deslocamento do comprimento de onda decorrente do efeito Doppler é limitado. Os fatos acima, aliados à informação de que os picos representados consistem nos picos do espectro inteiro, indicam que eles correspondem à linha de emissão $\\text{H}\\alpha$, já que essa é a linha mais notável dentro da proximidade do range presente no eixo $x$.\n\nA partir disso, calcula-se que, pelo gráfico, o comprimento de onda na linha espectral $\\text{H}\\alpha$ apresenta o valor de $\\lambda_C \\approx 6661,8\\text{ \\AA}$ no ponto central e $\\lambda_{\\text{res}} \\approx 6668,9\\text{ \\AA}$ em um dos dois pontos mais distantes angularmente do centro do objeto. Já que $\\lambda_{\\text{res}} > \\lambda_C$, esse ponto pode ser definido como aquele em que a velocidade radial assume seu valor máximo dentre os pontos que tangenciam a galáxia.\n\n![Figura 2 (Página 16)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q05_fig2.png)\n\nJá que o formato geométrico das duas galáxias é o mesmo, é possível concluir que a inclinação da normal em relação à linha de visada da galáxia espiral é igual à da elíptica. Desse modo, é possível calculá-la por meio do método de Hubble, que consiste em aplicar a fórmula $n = 10\\left(1 - \\frac{b}{a}\\right)$, em que $a$ e $b$ são os semieixos maior e menor da projeção galáctica, respectivamente.\n\nJá que o método indica que a galáxia elíptica está categorizada exatamente entre E4 e E5,\n\ninfere-se que:\n\n$$n = \\frac{4 + 5}{2} = 4.5$$\n\nPortanto:\n\n$$4.5 = 10\\left(1 - \\frac{b}{a}\\right) \\Rightarrow \\frac{b}{a} = 0.55 \\Rightarrow b = 0.55a$$\n\nRepresentando a situação geometricamente, torna-se evidente que $\\cos i = \\frac{b}{a}$, de modo que\n\n$i = \\arccos\\left(\\frac{b}{a}\\right) \\approx 56.63^\\circ$.\n\nOutros fatores cujos cálculos são pertinentes se tratam da velocidade de recessão do centro galático (e consequentemente do resto da galáxia, já que suas dimensões não são significativas em relação a sua distância à Terra), assim como sua distância à Terra. Isso pode ser feito por meio do efeito Doppler e da lei de Hubble, respectivamente:\n\n$$\\frac{\\Delta \\lambda_C}{\\lambda_0} = \\frac{v_R}{c} \\Rightarrow v_R = c \\cdot \\frac{\\lambda_C - \\lambda_0}{\\lambda_0} \\approx 4.655 \\times 10^3\\text{ km/s}$$\n\n$$v_R = H_0 d_S \\Rightarrow d_S = \\frac{v_R}{H_0} \\approx 68.67\\text{ Mpc} = 2.119 \\times 10^{24}\\text{ m}$$\n\nRepresentando o diagrama de velocidades impostas sobre o ponto de maior velocidade radial que é tangente à galáxia, consegue-se a seguinte equação por meio da análise do eixo paralelo à linha de visada:\n\n$$v_{\\text{res}} = v_R + v_S \\cdot \\cos(90^\\circ - i) \\Rightarrow v_{\\text{res}} = v_R + v_S \\cdot \\sin i$$\n\nÉ possível calcular $v_{\\text{res}}$ pelo efeito Doppler e, por consequência, $v_S$:\n\n$$\\frac{\\lambda_{\\text{res}} - \\lambda_0}{\\lambda_0} c = v_R + v_S \\cdot \\sin i \\Rightarrow v_S = \\frac{\\frac{\\lambda_{\\text{res}} - \\lambda_0}{\\lambda_0} c - v_R}{\\sin i} \\approx 3.894 \\times 10^2\\text{ km/s}$$\n\nAgora, calcula-se o raio $R_S$ da galáxia. A área $A_1$ da elipse é calculada por $A_1 = \\pi a b$, logo:\n\n$$2650 = \\pi a b \\Rightarrow 2650 = 0.55 \\pi a^2 \\Rightarrow a = 39.16' \\approx 1.899 \\times 10^{-4}\\text{ rad}$$\n\nO raio angular pode ser definido como $a = \\tan(R_S / d_S)$ (para ângulos pequenos), logo $R_S = a d_S \\approx 4.024 \\times 10^{20}\\text{ m}$. Igualando a força centrípeta à força gravitacional, obtém-se a massa da galáxia:\n\n$$\\frac{G M_S m}{R_S^2} = \\frac{m v_S^2}{R_S} \\Rightarrow M_S = \\frac{v_S^2 R_S}{G} \\approx 9.148 \\times 10^{41}\\text{ kg} = 4.597 \\times 10^{11}\\,M_\\odot$$\n\nJá que o número de estrelas é constante e todas as estrelas são iguais ao Sol, infere-se que:\n\n$$\\frac{M_S}{M_\\odot} = \\frac{L_S}{L_\\odot} \\Rightarrow L_S = \\left(\\frac{M_S}{M_\\odot}\\right) L_\\odot \\approx 1.761 \\times 10^{38}\\text{ W}$$\n\nDevido à espessura negligenciável da galáxia, é possível concluir que sua área de emissão total é constituída por suas duas faces circulares. Assim, $A = 2\\pi R^2$. Aplicando a lei de Stefan-Boltzmann para corpos negros:\n\n$$L_S = A \\sigma T^4 \\Rightarrow T_S = \\left(\\frac{L_S}{2\\pi \\sigma R_S^2}\\right)^{1/4} \\approx 7.433\\text{ K}$$\n\nAgora, calcula-se a temperatura efetiva da galáxia elíptica (E4/E5):\n\nJá que o formato e as dimensões das duas galáxias são iguais, preserva-se o valor de $a = 39.16' \\approx 1.899 \\times 10^{-4}\\text{ rad}$. Desse modo, infere-se que $R_E = a d_E = 1.916 \\times 10^{20}\\text{ m}$. Pelo Teorema do Virial, é válido dizer, para um sistema estacionário com energias cinética $K$ e gravitacional $U$, que: $2K + U = 0$. Para uma galáxia, $U = -\\frac{G M_E^2}{2 R_E}$ e $K = \\frac{1}{2} M_E v_{\\text{est}}^2$, sendo $v_{\\text{est}}$ a velocidade média das estrelas da galáxia. Assim:\n\n$$2 \\cdot \\frac{1}{2} M_E v_{\\text{est}}^2 + \\left(-\\frac{G M_E^2}{2 R_E}\\right) = 0 \\Rightarrow M_E = \\frac{2 v_{\\text{est}}^2 R_E}{G} \\approx 1.555 \\times 10^{41}\\text{ kg} = 7.812 \\times 10^{10}\\,M_\\odot$$\n\nAnalogamente ao caso da galáxia espiral:\n\n$$\\frac{M_E}{M_\\odot} = \\frac{L_E}{L_\\odot} \\Rightarrow L_E = \\left(\\frac{M_E}{M_\\odot}\\right) L_\\odot \\approx 2.992 \\times 10^{37}\\text{ W}$$\n\n$$L_E = A \\sigma T^4 \\Rightarrow T_E = \\left(\\frac{L_E}{2 \\pi \\sigma R_E^2}\\right)^{1/4} \\approx 6.916\\text{ K}$$\n\n![Figura 3 (Página 17)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q05_fig3.png)\n\n![Figura 4 (Página 18)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q05_fig4.png)",
+      "ferramentas": [
+        "Galáxias & Cosmologia"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2022-2022L4GA-Q06-1",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "6. (Viagem ao Núcleo do Sol - 20 pontos) Cauan, um entusiasta do Sol, principalmente da ejeção de massa coronal de 28 de maio de 2021, decide estudar a estrutura interior da estrela, com o objetivo de determinar o raio de seu núcleo. Primeiramente, ele adotou a abordagem descrita abaixo.\n\n(a) (2,5 pontos) Considerando o Sol como uma esfera homogênea e isotrópica formada por gás ideal, determine o perﬁl de temperatura em função da distância ao centro, isto é, $T(r)$. Assuma que a composição do Sol consiste em 70% de Hidrogênio e 30% de Hélio.\n\nDados: Massa atômica do Hidrogênio: $1\\text{ u}$; Massa atômica do Hélio: $4\\text{ u}$.\n\n(b) (2,5 pontos) Após obter o perﬁl de temperatura $T(r)$, Cauan precisa determinar a tempeatura mínima para a qual a fusão de hidrogênio em hélio torna-se possível no interior do Sol, $T_f$. Para tanto, ele adota um modelo clássico no qual dois prótons inicialmente muito distantes entre si se movem em sentidos opostos, com velocidade quadrática média segundo a distribuição de Boltzmann. Para vencer a repulsão eletrostática, os prótons precisam se aproximar até distarem menos de $d = 10^{-15}\\text{ m}$ entre si, para que a força nuclear forte predomine e um deutério se forme. Determine, então, a temperatura mínima $T_f$, em K, para que a fusão torne-se possível.\n\n(c) (1 ponto) A partir do resultado anterior, encontre o raio do núcleo solar, $r_{\\text{nuc}}$, como uma fração do raio do sol. O seu valor possui sentido físico? Caso não, apresente de forma breve alguma(s) razão(ões) para isso.\n\nApós o resultado obtido, Cauan decide entrar em contato com a KAZA, que lhe recomenda contratar o extraterrestre habilidoso Koo Tam para ir até o Sol realizar algumas medições. O extraterrestre, ao retornar de sua viagem de trabalho, entrega para Cauan a tabela a seguir, que apresenta a temperatura do Sol em função da distância ao centro - ou melhor, da distância como uma fração do raio do Sol:\n\n$T\\ (10^6\\text{ K})$  $r/R_\\odot$\n\n15,7    0,00\n\n13,8    0,09\n\n12,8    0,12\n\n11,3    0,14\n\n10,1    0,19\n\n9,0     0,22\n\n8,1     0.24\n\n7,1     0,29\n\n3,9     0,46\n\n1,73   0,69\n\n0,66   0,89",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n(a) A massa contida internamente a uma superfície esférica de raio $r$ concêntrica à estrela é:\n\n$$M(r) = \\frac{4}{3}\\pi r^3 \\cdot \\rho \\quad (16)$$\n\n$$M(r) = \\frac{4}{3}\\pi r^3 \\cdot 3 \\cdot \\frac{M_\\odot}{4\\pi R_\\odot^3} \\quad (17)$$\n\n$$M(r) = M_\\odot \\cdot \\left(\\frac{r}{R_\\odot}\\right)^3 \\quad (18)$$\n\nA pressão nessa mesma superfície de raio $r$, pela lei de Stevin:\n\n$$P = \\int_{R_\\odot}^{r} \\rho(s) g s\\,ds \\quad (19)$$\n\n$$P = \\int_{R_\\odot}^{r} \\frac{\\rho G M_p}{s^2}\\,ds \\quad (20)$$\n\n$$P = \\int_{R_\\odot}^{r} \\frac{\\rho G M_\\odot}{R_\\odot^3} s^{-2}\\,ds \\quad (21)$$\n\n$$P = \\frac{\\rho G M_\\odot}{R_\\odot^3} \\int_{R_\\odot}^{r} s^{-2}\\,ds \\quad (22)$$\n\n$$P = \\frac{G M_\\odot \\rho}{R_\\odot^3} \\left[ -\\frac{s}{1}\\right]_{R_\\odot}^{r} \\quad (23)$$\n\n$$P = \\frac{G M_\\odot \\rho}{R_\\odot^3} \\left( R_\\odot^2 - r^2 \\right) \\quad (24)$$\n\nComo não foi explícito se os percentuais são em massa ou em quantidade de matéria, ambas as interpretações serão aceitas. Sejam $N$ o número de partículas, $m$ a massa total, e $\\mu$ a massa atômica.\n\nCaso os percentuais sejam em massa:\n\n$$N_\\odot = N_H + N_{He} \\quad (25)$$\n\n$$\\frac{m_\\odot}{\\mu_\\odot} = \\frac{m_H}{\\mu_H} + \\frac{m_{He}}{\\mu_{He}} \\quad (26)$$\n\n$$\\frac{m_\\odot}{\\mu_\\odot} = 0,7 \\cdot \\frac{m_\\odot}{\\mu_H} + 0,3 \\cdot \\frac{m_\\odot}{\\mu_{He}} \\quad (27)$$\n\n$$\\frac{1}{\\mu_\\odot} = \\frac{0,7}{\\mu_H} + \\frac{0,3}{\\mu_{He}} \\quad (28)$$\n\n$$\\mu_\\odot = 1,3\\text{ u} \\quad (29)$$\n\nCaso os percentuais sejam em quantidade de matéria:\n\n$$m_\\odot = m_H + m_{He} \\quad (30)$$\n\n$$n_\\odot \\cdot \\mu_\\odot = n_H \\cdot \\mu_H + n_{He} \\cdot \\mu_{He} \\quad (31)$$\n\n$$n_\\odot \\cdot \\mu_\\odot = 0,7 \\cdot n_\\odot \\cdot \\mu_H + 0,3 \\cdot n_\\odot \\cdot \\mu_{He} \\quad (32)$$\n\n$$\\mu_\\odot = 0,7 \\cdot \\mu_H + 0,3 \\cdot \\mu_{He} \\quad (33)$$\n\nUtilizando a lei de Clapeyron para gases ideais, relacionamos $P$ e $T$:\n\n$$T = T(r) = \\frac{P \\mu_\\odot}{k_B \\rho} \\quad (35)$$\n\n$$T(r) = \\frac{G M_\\odot \\mu_\\odot}{R_\\odot^3 k_B} (R_\\odot^2 - r^2) \\quad (36)$$\n\n(b) Utilizamos o princípio da conservação de energia para o sistema composto pelos dois prótons. A energia total do sistema é composta pela energia cinética dos prótons e a energia de interação eletrostática entre eles. Quando as partículas estão muito distantes, a energia vale\n\n$$E_i = 2 \\cdot m_p \\frac{v_q^2}{2} + \\frac{1}{4\\pi\\varepsilon_0} \\frac{e^2}{d_i} \\quad (37)$$\n\nOnde negligenciamos o último termo pois $d_i \\to \\infty$. A distância entre eles é mínima quando a velocidade é nula, e portanto a energia cinética do sistema vale zero. Logo, escrevemos a energia nesse momento como\n\n$$E_f = \\frac{1}{4\\pi\\varepsilon_0} \\frac{e^2}{d_{\\min}} \\quad (38)$$\n\nComo $E_i = E_f$:\n\n$$d_{\\min} = \\frac{1}{4\\pi\\varepsilon_0} \\frac{e^2}{m_p v_q^2} \\quad (39)$$\n\nPela teoria cinética dos gases:\n\n$$v_q^2 = \\frac{3 k_B T}{m_p} \\quad (40)$$\n\nOu seja:\n\n$$d_{\\min} = \\frac{1}{4\\pi\\varepsilon_0} \\frac{e^2}{3 k_B T} \\quad (41)$$\n\nA condição proposta no enunciado rege que:\n\n$$d_{\\min} \\le d \\quad (42)$$\n\n$$\\frac{1}{4\\pi\\varepsilon_0} \\frac{e^2}{3 k_B T} \\le d \\quad (43)$$\n\n$$T \\ge \\frac{e^2}{4\\pi\\varepsilon_0 \\cdot 3 k_B} \\times 10^{15} \\quad (44)$$\n\n(c) A partir do resultado anterior, encontre o raio do núcleo solar, $r_{\\text{nuc}}$, como uma fração do raio do sol. O seu valor possui sentido físico? Caso não, apresente de forma breve alguma(s) razão(ões) para isso.\n\n![Figura 1 (Página 25)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q06_fig1.png)\n\n![Figura 2 (Página 26)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q06_fig2.png)\n\n![Figura 3 (Página 27)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q06_fig3.png)\n\n![Figura 4 (Página 28)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l4ga_q06_fig4.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    }
+  ]
+}

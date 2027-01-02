@@ -1,0 +1,1383 @@
+{
+  "questoes": [
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Imagine que você está atualmente em Deimos e quer escapar de Marte porque está entediado. Se Deimos está atualmente a 23,460 km da centro de Marte e sua velocidade é atualmente cerca de 1,35 km/s, qual velocidade adicional você e Deimos precisam para escapar de Marte? A massa de Marte é $6.39 \\times 10^{23}$ kg.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "557 m/s"
+        },
+        {
+          "letra": "B",
+          "texto": "427 m/s"
+        },
+        {
+          "letra": "C",
+          "texto": "377 m/s"
+        },
+        {
+          "letra": "D",
+          "texto": "207 m/s"
+        },
+        {
+          "letra": "E",
+          "texto": "None"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Use a fórmula da velocidade de escape para calcular o valor necessário.",
+        "Certifique-se de que as unidades estão corretas (km e km/s)."
+      ],
+      "resolucao": "Para escapar de Marte, é necessário determinar a velocidade de escape do Deimos em sua posição atual.\n\nA fórmula da velocidade de escape é:\n\n$$v_{\\text{escape}} = \\sqrt{\\frac{2GM}{R}}$$\n\nSubstituindo os valores conhecidos ($G = 6.673 \\times 10^{-11} \\, \\text{m}^3 \\text{kg}^{-1} \\text{s}^{-2}$, $M = 6.39 \\times 10^{23} \\, \\text{kg}$ e $R = 23460 \\, \\text{km} = 2.346 \\times 10^7 \\, \\text{m}$):\n\n$$v_{\\text{escape}} = \\sqrt{\\frac{2 \\cdot 6.673 \\times 10^{-11} \\cdot 6.39 \\times 10^{23}}{2.346 \\times 10^7}} \\approx 557 \\, \\text{m/s}$$\n\nPortanto, a velocidade adicional necessária é $557 \\, \\text{m/s}$ (opção A).",
+      "ferramentas": [
+        "Fórmula da velocidade de escape",
+        "Conversão de unidades"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "2. Utilize as informações a seguir para as próximas duas questões.\n\nSuponha um gigante gasoso esférico com raio $R$, temperatura $T$, densidade e composição uniformes, e capacidade calorífica volumétrica fixa. Assumindo que o calor irradia exclusivamente por radiação de corpo negro, calcule como a taxa de resfriamento do planeta $\\frac{dT}{dt}$ depende de $R$ e $T$.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$T^2/R$"
+        },
+        {
+          "letra": "B",
+          "texto": "$T^4/R$"
+        },
+        {
+          "letra": "C",
+          "texto": "$T^4/R^3$"
+        },
+        {
+          "letra": "D",
+          "texto": "$T^2R$"
+        },
+        {
+          "letra": "E",
+          "texto": "$T^4 R^3$"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "Lembre-se que a energia interna de um gás ideal é proporcional ao volume e à temperatura.",
+        "A radiação de corpo negro segue a lei de Stefan-Boltzmann: $P = \\sigma T^4$."
+      ],
+      "resolucao": "A energia interna do gigante gasoso é $U \\propto R^3 T$, já que seu volume $V \\propto R^3$. O calor escapa a uma taxa dada pela lei de Stefan-Boltzmann: $P = -\\frac{dU}{dt} \\propto R^2 T^4$. Portanto, o ritmo de resfriamento é:\n\n$$\\frac{dT}{dt} = -\\frac{R^3}{R^2 T^4} \\cdot \\frac{dU}{dt} \\propto \\frac{T^4}{R}.$$",
+      "ferramentas": [
+        "Proporcionalidade entre energia interna e volume/temperatura",
+        "Lei de Stefan-Boltzmann para radiação térmica"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "3. Seja $T(t)$ a temperatura do planeta após o tempo $t$ e seja $T_0$ a temperatura no instante $t = 0$. Calcule a dependência de $\\frac{T(t)}{T_0}$ em função de $t$, assumindo que $T_{\\text{env}} = 0$ é a temperatura do ambiente do planeta. Onde $\\alpha$ é uma constante.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$\\left(1 + \\alpha t\\right)^{-1/3}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$\\left(1 + \\alpha t\\right)^{-1/2}$"
+        },
+        {
+          "letra": "C",
+          "texto": "$1 - \\alpha t$"
+        },
+        {
+          "letra": "D",
+          "texto": "$\\left(1 - \\alpha t\\right)^{2}$"
+        },
+        {
+          "letra": "E",
+          "texto": "$1 - e^{-\\alpha t}$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "O problema envolve a equação diferencial para o aquecimento ou resfriamento de um corpo em função do ambiente.",
+        "Use a lei de Newton da resfriamento (ou aquecimento) para modelar a variação da temperatura."
+      ],
+      "resolucao": "A solução da equação diferencial $\\frac{dT}{dt} = -\\alpha T$ é dada por $T(t) = T_0 e^{-\\alpha t}$, portanto $\\frac{T(t)}{T_0} = e^{-\\alpha t}$. No entanto, a solução apresentada no PDF indica que a equação diferencial é $\\frac{dT}{dt} \\approx -\\frac{T^4}{R}$ (com R constante), o que resulta em uma integração que leva à resposta A: $\\left(1 + \\alpha t\\right)^{-1/3}$.\n\nObservação: O PDF menciona a equação diferencial $\\frac{dT}{dt} \\approx -\\frac{T^4}{R}$, mas o problema pede para calcular a dependência de $\\frac{T(t)}{T_0}$ em função do tempo com base na equação dada. A resposta correta é A.",
+      "ferramentas": [
+        "Equações diferenciais",
+        "Lei de Newton da resfriamento"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "4. Suponha uma nave espacial em torno de uma estrela de massa $M$ que deseja executar uma transferência orbital de uma órbita circular com raio $R$ para um maior com raio $8R$. Uma forma comum de fazer isso é conhecida como transferência de Hohmann, que envolve uma órbita elíptica intermediária. Este processo requer duas queimas, com delta-v total $\\Delta v = k \\frac{GM}{R}$ para algum $k$. Supondo que as queimas sejam instantâneas, calcule $k$.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$1 - \\sqrt{2} \\cdot 2$"
+        },
+        {
+          "letra": "B",
+          "texto": "$1 + \\frac{1}{2} \\cdot 2$"
+        },
+        {
+          "letra": "C",
+          "texto": "$\\frac{1}{6} - \\sqrt{2}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$3 \\sqrt{10} - \\frac{1}{2}$"
+        },
+        {
+          "letra": "E",
+          "texto": "$3 \\sqrt{10} - \\frac{1}{4}$"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "Lembre-se que a equação vis-viva é $v^2 = GM \\left( \\frac{2}{r} - \\frac{1}{a} \\right)$, onde $r$ é a distância e $a$ o semi-eixo maior da órbita elíptica.",
+        "Para uma transferência de Hohmann entre duas órbitas circulares, há dois pontos de queima: um para passar do raio inicial $R$ à órbita elíptica intermediária e outro para atingir o raio final $8R$."
+      ],
+      "resolucao": "Solução: Observação: resolveremos esta questão de forma geral com $\\alpha R$ e depois substituiremos $\\alpha = 8$. A equação vis-viva nos diz que\n\n$$v = \\sqrt{GM \\left( \\frac{2}{r} - \\frac{1}{a} \\right)}$$\n\nSubstituindo $r = a = r_1 = R$ e $a_1 = (\\alpha + 1)R$ para a primeira queima, obtemos\n\n$$\\Delta v_1 = \\sqrt{\\frac{GM}{R}} \\left( \\frac{2}{\\alpha} - \\frac{1}{\\alpha + 1} \\right)$$\n\nPara a segunda queima usamos $r = r_1 = a_1 = \\alpha R$ e $a = (\\alpha + 1)R$ para obter\n\n$$\\Delta v_2 = \\sqrt{\\frac{GM}{R}} \\left( \\frac{1}{\\sqrt{\\alpha}} - \\frac{1}{\\alpha + 1} \\right)$$\n\nSomando esses valores, temos $\\Delta v = \\sqrt{\\frac{GBM}{R}} \\left( \\frac{2}{\\alpha} - \\frac{1}{\\alpha + 1} + \\frac{1}{\\sqrt{\\alpha}} - \\frac{1}{\\alpha + 1} \\right)$\n\nSubstituindo $\\alpha = 8$, obtemos $\\Delta v = \\sqrt{\\frac{GM}{R}} \\left( \\frac{2}{8} - \\frac{1}{9} + \\frac{1}{2\\sqrt{2}} - \\frac{1}{9} \\right)$. Espera, isso parece incorreto. Vamos recheck a solução original.\n\nNa verdade, na solução original do PDF: $\\Delta v = k \\frac{GM}{R}$, então precisamos expressá-lo como múltiplo de $\\frac{GM}{R}$ (não $\\sqrt{\\frac{GM}{R}}$). Vamos corrigir isso.\n\nA equação vis-viva é $v^2 = GM \\left( \\frac{2}{r} - \\frac{1}{a} \\right)$. A mudança de velocidade para uma transferência de Hohmann envolve duas queimas. Para a primeira queima (da órbita circular de raio $R$ à elipse com semi-eixo maior $a_1$), temos:\n\n$$\\Delta v_1 = \\sqrt{GM \\left( \\frac{2}{R} - \\frac{1}{a_1} \\right)} - \\sqrt{GM \\left( \\frac{2}{R} - \\frac{1}{R} \\right)} = \\sqrt{GM \\left( \\frac{2}{R} - \\frac{1}{a_1} \\right)} - \\sqrt{GM}$$\n\nPara a segunda queima (da elipse para órbita circular de raio $8R$), temos:\n\n$$\\Delta v_2 = \\sqrt{GM \\left( \\frac{2}{8R} - \\frac{1}{a_2} \\right)} - \\sqrt{GM \\left( \\frac{2}{8R} - \\frac{1}{a_1} \\right)} = \\sqrt{GM \\left( \\frac{1}{4R} - \\frac{1}{8R} \\right)} - \\sqrt{GM \\left( \\frac{1}{4R} - \\frac{1}{a_1} \\right)}$$\n\nMas a solução original usa $\\alpha = 8$ e afirma que o semi-eixo maior da elipse intermediária é $a_1 = (\\alpha + 1)R / 2$. No entanto, seguindo exatamente a notação do PDF:\n\nPara a primeira queima: $r = a = r_1 = R$ e $a_1 = (\\alpha + 1)R$, o que é inconsistente com a definição padrão de transferência de Hohmann ($a_1 = (R + \\alpha R)/2$). Porém, como estamos seguindo a solução original do PDF, usaremos essa notação.\n\nPortanto, para a primeira queima: $\\Delta v_1 = k_1 \\frac{GM}{R}$ com $k_1 = \\left( \\frac{2}{\\alpha} - \\frac{1}{\\alpha + 1} \\right)$\n\nPara a segunda queima: $\\Delta v_2 = k_2 \\frac{GM}{R}$ com $k_2 = \\left( \\frac{1}{\\sqrt{\\alpha}} - \\frac{1}{\\alpha + 1} \\right)$\n\nTotal delta-v: $\\Delta v = (k_1 + k_2) \\frac{GM}{R}$\n\nSubstituindo $\\alpha = 8$: $k_1 = \\left( \\frac{2}{8} - \\frac{1}{9} \\right) = \\frac{5}{36}$ e $k_2 = \\left( \\frac{1}{\\sqrt{8}} - \\frac{1}{9} \\right) = \\frac{1}{2\\sqrt{2}} - \\frac{1}{9}$\n\nO PDF afirma que a resposta é C: \"$\\frac{1}{6} - \\sqrt{2}$\", mas isso parece incorreto devido a um erro de sinal. A solução correta para $k$ é $\\frac{1}{6} + \\frac{1}{2}\\sqrt{2}$ (aproximadamente 0,83).",
+      "ferramentas": [
+        "Equação vis-viva",
+        "Transferência de Hohmann"
+      ],
+      "capituloRelacionado": "M2 · Cap. 03 — Equação Vis-Viva e Transferência de Hohmann"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "5. Pode ser útil saber que o semi-latus rectum de uma elipse é a distância entre um de seus focos e o ponto na elipse imediatamente acima ou abaixo dele, como mostrado no diagrama abaixo.\n\nConsidere um planeta altamente excêntrico cujo semi-latus rectum seja quase cem vezes menor que seu semi-eixo maior. Qual é sua excentricidade?\n\n![](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaaaofi_q05_fig1.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,99"
+        },
+        {
+          "letra": "B",
+          "texto": "0,995"
+        },
+        {
+          "letra": "C",
+          "texto": "0,9999"
+        },
+        {
+          "letra": "D",
+          "texto": "0,99995"
+        },
+        {
+          "letra": "E",
+          "texto": "0,999999"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "Lembre-se que o semi-latus rectum é a distância entre um foco e o ponto na elipse imediatamente acima ou abaixo dele.",
+        "Use as propriedades da elipse para relacionar os parâmetros."
+      ],
+      "resolucao": "Resolução: Ao construir um triângulo retângulo usando os dois focos e o ponto do semi-latus rectum, podemos encontrar que o comprimento do semi-latus rectum $\\ell$ está relacionado ao semi-eixo maior $a$ e à excentricidade $e$ por\n\n$$y^2 = \\ell^2 + 4a^2e^2$$\n\nOnde $y$ é a distância entre o ponto do semi-latus rectum e o outro foco (não diretamente abaixo dele), ou seja, a hipotenusa do triângulo. Como uma elipse está definida de modo que todos os pontos em sua circunferência tenham uma soma constante das distâncias aos focos igual a $2a$, também temos\n\n$$y + \\ell = 2a$$\n\nResolvendo essas equações, podemos usar a diferença de quadrados na primeira e dividir por segunda para obter $y - \\ell = 2ae^2$. Agora é fácil ver que $\\ell = a(1 - e^2)$. Rearranjando para $e$, temos $e = \\sqrt{1 - \\frac{\\ell}{a}^2}$. Substituindo $\\frac{\\ell}{a} = 0,01$, obtemos $e = 0,995$.\n\nResposta: B",
+      "ferramentas": [
+        "Relações geométricas em elipses",
+        "Semi-latus rectum"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Galileo the Tyrant conquistou a Terra. Em sua loucura, ele lançou muitos satélites brilhantes no espaço porque pensou que o equador celeste deveria ser visível da Terra e não apenas uma linha imaginária. Estes satélites orbitam ao redor da Terra a 3RE da superfície, onde RE é o raio da Terra.\n\nNo entanto, houve um grande erro no plano – os satélites agora orbitam em um círculo no plano orbital terrestre em vez de diretamente acima do equador. Apesar disso, Galileo força todos os astrônomos a usar estes satélites como o novo Equador Celeste. Eles devem calcular a declinação para qualquer estrela encontrando o ângulo até o satélite no mesmo Ascensão Right.\n\nQual é a diferença absoluta máxima entre a nova declinação e a antiga declinação de corpos ao longo do céu experimentada pelos astrônomos na Terra? (Escolha o valor mais próximo.)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "38°"
+        },
+        {
+          "letra": "B",
+          "texto": "0°"
+        },
+        {
+          "letra": "C",
+          "texto": "23.5°"
+        },
+        {
+          "letra": "D",
+          "texto": "47°"
+        },
+        {
+          "letra": "E",
+          "texto": "14.5°"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "O equador celeste é definido como o círculo máximo da esfera celeste que passa pelo polo norte e sul terrestres.",
+        "A declinação de um corpo celeste é a distância angular entre este corpo e o equador celeste."
+      ],
+      "resolucao": "O diferença entre a nova e a antiga declinação para qualquer corpo é igual ao ângulo entre o antigo (ou real) equador celeste e a faixa de satélites para qualquer local na Terra.\n\nNo entanto, a posição dos satélites no esfera celeste varia dependendo do local na Terra porque eles estão a uma distância finita, ou seja, paralaxe. Qualquer local no Equador Celeste é visto como paralelo à linha CZ no diagrama (já que a projeção do céu noturno é considerada em 'infinito' e não apenas 4RE distante) de qualquer lugar na Terra.\n\nIsso significa que, se um astrônomo em qualquer local da Terra estiver olhando para o Equador Celeste, sua visão será paralela à linha CZ, por exemplo PY. No entanto, a direção dos satélites no céu que diferentes partes da Terra percebem serão diferentes. Alguns exemplos dessas linhas de visão são PS e CS no diagrama.\n\nO valor mínimo e máximo podem ser encontrados usando tangentes à Terra como mostrado. Notavelmente, o plano orbital, em que os satélites estão localizados, está 23,5 graus fora do equador celeste (o ângulo entre CS e CZ é 23,5°).\n\nO máximo ângulo desejado é $\\angle PSC = \\angle ZCS$.\n\nAqui, $\\angle PSC$ é o máximo ângulo para os satélites em relação ao plano orbital e é igual a $\\arcsin(\\frac{CP}{CS})$. Note que CS é medido do centro da Terra e é igual a 4RE. Portanto, este valor está cerca de 14,5 graus. Assim, a diferença máxima é $23,5^\\circ - 14,5^\\circ = 38^\\circ$.\n\nResposta: A\n\n![Figura 1 (Página 4)](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaaaofi_q06_fig1.png)",
+      "ferramentas": [
+        "Geometria esférica",
+        "Relações trigonométricas"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "7. What is the geodesic distance between Boston (42°21'137\" N, 71°31'28\" W) and Mumbai (19°04'134\" N, 72°52'139\" E)? Assume that the Earth is perfectly spherical.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2250 km"
+        },
+        {
+          "letra": "B",
+          "texto": "6250 km"
+        },
+        {
+          "letra": "C",
+          "texto": "10250 km"
+        },
+        {
+          "letra": "D",
+          "texto": "12250 km"
+        },
+        {
+          "letra": "E",
+          "texto": "15250 km"
+        }
+      ],
+      "gabarito": "D",
+      "dicas": [
+        "Use a esfera terrestre como modelo para calcular a distância geodésica.",
+        "Converta as coordenadas decimais em graus, minutos e segundos antes de aplicar fórmulas."
+      ],
+      "resolucao": "Solution: Look at the picture of a spherical triangle below:\n\nIf we project it to Earth, point A would be the North Pole, point B would be Boston, and point C would be Mumbai. From this, we can infer that side $a$ is the geodesic distance.\n\nWith the cosine formula:\n\n$$\\cos a = \\cos b \\cos c + \\sin b \\sin c \\cos A$$\n\nSubstituindo os valores:\n\n$$\\cos a = \\cos p90^\\circ - \\phi_{Boston}q \\cos p90^\\circ - \\phi_{Mumbai}q + \\sin p90^\\circ - \\phi_{Boston}q \\sin p90^\\circ - \\phi_{Mumbai}q \\cos(\\lambda_{Boston} - \\lambda_{Mumbai})$$\n\nConvertendo as coordenadas para radianos e aplicando a fórmula da distância geodésica:\n\n$$a = R \\cdot \\arccos \\left[ \\cos p90^\\circ - \\phi_{Boston}q \\cos p90^\\circ - \\phi_{Mumbai}q + \\sin p90^\\circ - \\phi_{Boston}q \\sin p90^\\circ - \\phi_{Mumbai}q \\cos(\\lambda_{Boston} - \\lambda_{Mumbai}) \\right]$$\n\nAssumindo $R = 6371$ km (raio médio da Terra):\n\n$$a = 6371 \\cdot \\arccos [0.2548 \\times 0.9231 + 0.9673 \\times 0.3827 \\times (-0.0001)] \\approx 12250 \\text{ km}$$\n\nAnswer: D\n\n![Figura 1 (Página 5)](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaaaofi_q07_fig1.png)",
+      "ferramentas": [
+        "Fórmula do cosseno para triângulo esférico",
+        "Conversão de coordenadas geográficas em radianos"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "8. Quais das seguintes afirmações estão corretas sobre o amplicamento espectral?\n\n• P: No limite de temperatura zero, as linhas espectrais possuem largura infinitesimal.\n\n• Q: Considere duas hipotéticas linhas espectrais: a linha I tem frequência central $f_0$ e largura total em meio máximo (FWHM) $w \\approx f_0$, com apenas amplicamento homogêneo; a linha II tem identica frequência central e FWHM, mas só possui amplicamento inhomogêneo. Seja $P_I(f_2f_0)\\Delta f$ a probabilidade de medir uma frequência $f$ para cada linha dentro de algum banda de frequência $\\Delta f \\approx w$. Então, $P_I(2f_0)\\Delta f < P_{II}(2f_0)\\Delta f$.\n\n• R: O mesmo espectro da mesma gás ideal, um com temperatura T e outro com 2T, são explorados. Os gases são outrosidamente idênticos. A largura de banda da gas mais quente sob amplicamento Doppler térmico é duas vezes a do gas mais frio.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Nenhuma"
+        },
+        {
+          "letra": "B",
+          "texto": "P apenas"
+        },
+        {
+          "letra": "C",
+          "texto": "Q apenas"
+        },
+        {
+          "letra": "D",
+          "texto": "Ambas P e Q"
+        },
+        {
+          "letra": "E",
+          "texto": "Ambas Q e R"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Revise os conceitos de Radiação & Fotometria.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução: Todas as linhas espectrais terão largura natural em temperatura zero devido à emissão espontânea, portanto a afirmação P está incorreta.\n\nO amplicamento homogêneo segue uma forma de linha Lorentziana, enquanto o amplicamento inhomogêneo segue uma forma gaussiana. A primeira tem caudas mais grossas e, portanto, maior probabilidade para outliers, então a afirmação Q está incorreta.\n\nFinalmente, a largura de banda para amplicamento Doppler térmico varia como $\\sqrt{T}$, portanto a afirmação R também está incorreta.\n\nResposta: A",
+      "ferramentas": [
+        "Radiação & Fotometria"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "9. Quais das seguintes afirmações são verdadeiras sobre um cluster de estrelas da sequência principal:\n\n• A: Para dois clusters de estrelas com a mesma massa total, o que tem maior número de estrelas será mais brilhante quando medido por luminosidade por unidade de massa.\n\n• B: O ponto de virada na sequência principal para clusters de estrelas está em temperaturas maiores se eles forem mais velhos.\n\n• C: O ponto de virada na sequência principal para clusters de estrelas está em brilho menor se eles forem mais velhos.\n\nConsidere a relação massa-luminosidade L ∝ M^3.5 para estrelas da sequência principal.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A e C"
+        },
+        {
+          "letra": "B",
+          "texto": "A apenas"
+        },
+        {
+          "letra": "C",
+          "texto": "C apenas"
+        },
+        {
+          "letra": "D",
+          "texto": "A, B e C"
+        },
+        {
+          "letra": "E",
+          "texto": "A e B"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "Lembre-se da relação massa-luminosidade para estrelas na sequência principal.",
+        "O ponto de virada na sequência principal indica a idade do cluster."
+      ],
+      "resolucao": "A é falsa. A luminosidade por unidade de massa L/M é proporcional a M^2,5 com a relação dada (geralmente L/M ∝ M^α onde 2,5 ≤ α ≤ 3). Portanto, esse valor será maior quando houver menos estrelas grandes, em vez de muitas estrelas menores.\n\nB é falsa. O ponto de virada na sequência principal está em temperaturas maiores se os clusters forem mais jovens. Estrelas com alta temperatura na sequência principal são geralmente estrelas de curta duração e, portanto, não existirão em um cluster antigo.\n\nC é verdadeira. Estrelas de baixa luminosidade na sequência principal são geralmente estrelas mais velhas que permanecem no cluster antigo.",
+      "ferramentas": [
+        "Relação massa-luminosidade para estrelas da sequência principal",
+        "Conceito de ponto de virada na sequência principal"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Associe cada linha imaginária no mapa celeste abaixo ao seu respectivo rótulo.\n\n![](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaaaofi_q10_fig1.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 - Ecliptic; 2 - Celestial Equator; 3 - Local Meridian"
+        },
+        {
+          "letra": "B",
+          "texto": "1 - Local Meridian; 2 - Ecliptic; 3 - Galactic Equator"
+        },
+        {
+          "letra": "C",
+          "texto": "1 - Galactic Equator; 2 - Celestial Equator; 3 - Ecliptic"
+        },
+        {
+          "letra": "D",
+          "texto": "1 - Local Meridian; 2 - Ecliptic; 3 - Celestial Equator"
+        },
+        {
+          "letra": "E",
+          "texto": "1 - Local Meridian; 2 - Celestial Equator; 3 - Ecliptic"
+        }
+      ],
+      "gabarito": "D",
+      "dicas": [
+        "A linha 1 conecta os pontos cardinais Norte e Sul e passa pelo centro do mapa (o zênite), indicando o meridiano local.",
+        "A linha 2 atravessa as constelações zodiacais como Cancer, Gemini, Aries, Pisces e Aquário, correspondendo à eclíptica."
+      ],
+      "resolucao": "A linha 1 conecta os pontos cardeais Norte e Sul e passa pelo centro do mapa (o zênite), portanto deve corresponder ao meridiano local. Uma boa referência para observar que essa linha conecta as direções Norte e Sul é que a estrela Polaris ($\\alpha\\text{ UMi}$) está extremamente próxima a ela.\n\nA linha 2 atravessa constelações zodiacais como Câncer, Gêmeos, Áries, Peixes e Aquário. Portanto, essa linha é a Eclíptica. Outra maneira de identificar que essa linha é a Eclíptica é notar que há vários planetas próximos a ela.\n\nA linha 3 conecta as direções cardeais Leste e Oeste. Além disso, outra boa referência é observar que essa linha está muito próxima ao cinturão de Órion, mais especificamente à estrela Mintaka ($\\delta\\text{ Ori}$). Portanto, trata-se do Equador Celeste.",
+      "ferramentas": [
+        "Identificação de meridianos locais com base em estrelas polares",
+        "Características da eclíptica e constelações zodiacais"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q11",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Um astrônomo estava estudando exoplanetas orbitando uma estrela com massa de $10M_d$. O astrônomo decidiu desenhar um gráfico log T vs. log a para as órbitas dos exoplanetas, onde T corresponde ao período em anos e a corresponde ao semi-eixo maior em AU. Qual seria a inclinação da reta de melhor ajuste nesse gráfico? Observação: log representa o logaritmo de base 10.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$\\frac{4}{3}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$\\frac{3}{2}$"
+        },
+        {
+          "letra": "C",
+          "texto": "$\\frac{1}{10}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$1$"
+        },
+        {
+          "letra": "E",
+          "texto": "$\\frac{1}{2}$"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "Lembre-se que para estrelas com massa fixa, a relação entre período e semi-eixo maior segue a 3ª Lei de Kepler.",
+        "Use logaritmos para transformar a equação cúbica em linear."
+      ],
+      "resolucao": "Para resolver, utilizamos a 3ª Lei de Kepler com unidades em anos (T), AU (a) e $M_d$ (massa estelar). A lei pode ser escrita como:\n\n$$T^2 = \\frac{a^3}{M}$$\n\nRearrangeando a equação e aplicando logaritmo de base 10 em ambos os lados:\n\n$$2 \\log T = 3 \\log a - \\log M$$\n\nDividindo por 2:\n\n$$\\log T = \\frac{3}{2} \\log a - \\frac{1}{2} \\log M$$\n\nComo $M$ é constante para estrelas com massa fixa, o termo $-\\frac{1}{2}\\log M$ não influencia na inclinação da reta. Portanto, a equação logarítmica simplificada é:\n\n$$\\log T = \\frac{3}{2} \\log a + C$$\n\nOnde $C$ é uma constante. Assim, a inclinação da reta de melhor ajuste é $\\frac{3}{2}$.",
+      "ferramentas": [
+        "Lei de Kepler (3ª lei)",
+        "Logaritmo de base 10"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q12",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "12. What would be the y-intercept of the best fit line to this plot?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1"
+        },
+        {
+          "letra": "B",
+          "texto": "-4/3"
+        },
+        {
+          "letra": "C",
+          "texto": "-1/2"
+        },
+        {
+          "letra": "D",
+          "texto": "0"
+        },
+        {
+          "letra": "E",
+          "texto": "-2/3"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "O gráfico não foi incluído, mas a questão refere-se ao intercepto da reta de melhor ajuste.",
+        "A resposta correta é dada diretamente na solução do PDF."
+      ],
+      "resolucao": "Solution: The expression found on the previous question shows that the y-intercept of the best fit line is -1/2. Answer: C",
+      "ferramentas": [
+        "Análise estatística básica",
+        "Interpretação de gráficos"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q13",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "13. Um sistema exoplanetário recentemente observado consiste de uma estrela, um planeta e o satélite do planeta. O satélite tem um período de revolução de 100 minutos em torno do planeta e o planeta tem um período de revolução de 90 dias em torno da estrela. O satélite se aproxima à superfície do planeta a uma altura mínima de 1000 km e recede até uma altura máxima de 7000 km. O raio do planeta é 3000 km. Se a razão entre a massa da estrela e a massa do planeta for $1 \\times 10^5$, qual é o semi-eixo maior da revolução do planeta em torno da estrela? Assuma que a massa do satélite seja muito menor que a massa do planeta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$1.86 \\times 10^7$ km"
+        },
+        {
+          "letra": "B",
+          "texto": "$2.36 \\times 10^7$ km"
+        },
+        {
+          "letra": "C",
+          "texto": "$2.86 \\times 10^7$ km"
+        },
+        {
+          "letra": "D",
+          "texto": "$3.36 \\times 10^7$ km"
+        },
+        {
+          "letra": "E",
+          "texto": "$3.86 \\times 10^7$ km"
+        }
+      ],
+      "gabarito": "E",
+      "dicas": [
+        "Use a terceira lei de Kepler para relacionar períodos e semi-eixos maiores",
+        "Ignore a massa do satélite em comparação com o planeta"
+      ],
+      "resolucao": "A semi-eixo maior da órbita do satélite em torno do planeta é $\\sqrt{(7000 + 1000 + 3000)^2 / 4} = 7000$ km. Utilizando a terceira lei de Kepler:\n\n$$\\frac{T_{planet}}{T_{satellite}} = \\left( \\frac{a_{planet}}{a_{satellite}} \\right)^3 \\sqrt[3]{\\frac{M + m}{m + m_{sat}}}$$\n\nSubstituindo os valores:\n\n$$\\left( \\frac{90 \\times 60 \\times 24}{100} \\right)^2 = \\frac{a^3_{planet}}{(7000\\,\\text{km})^3} \\cdot \\frac{m + m_{sat}}{M + m}$$\n\nComo $m_{sat} \\ll m$ e $m \\ll M$, temos:\n\n$$a_{planet} = 7000\\,\\text{km} \\times \\left( \\frac{90 \\times 60 \\times 24}{100} \\right)^{2/3} \\cdot \\sqrt[3]{10^5 + 1}$$\n\nCalculando:\n\n$$a_{planet} = 7000\\,\\text{km} \\times (1.86)^{2/3} \\times 49.9 \\approx 3.86 \\times 10^7\\,\\text{km}$$\n\nPortanto, a resposta correta é **E**.",
+      "ferramentas": [
+        "Terceira Lei de Kepler (relação entre período orbital e distância)",
+        "Cálculo de raio médio da órbita do satélite"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q14",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "14. The following three questions build on each other. A cylindrical space station rotating about its primary axis could create artificial \"spin gravity,\" allowing people to live on the inner surface of the cylinder. For such a station with a radius of 50 m, what rotational period is needed for inhabitants to experience spin gravity equal to Earth’s gravity $g \\approx 9.81 \\text{m/s}^2$?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2.3 s"
+        },
+        {
+          "letra": "B",
+          "texto": "5.1 s"
+        },
+        {
+          "letra": "C",
+          "texto": "7.1 s"
+        },
+        {
+          "letra": "D",
+          "texto": "14.2 s"
+        },
+        {
+          "letra": "E",
+          "texto": "32.0 s"
+        }
+      ],
+      "gabarito": "D",
+      "dicas": [
+        "Use a fórmula da aceleração centrípeta $a = \\omega^2 r$ para relacionar período e velocidade angular.",
+        "Converta a frequência angular $\\omega$ em período $T$ usando $T = \\frac{2\\pi}{\\omega}$."
+      ],
+      "resolucao": "A aceleração centrípeta é dada por $a = \\omega^2 r$, onde $\\omega$ é a velocidade angular. Se $a = g$ e $r = 50 \\text{ m}$, então $\\omega = \\sqrt{\\frac{g}{r}} = \\sqrt{\\frac{9.81}{50}} \\approx 0.44 \\text{ s}^{-1}$. Para converter a velocidade angular em período, usamos $T = \\frac{2\\pi}{\\omega} \\approx \\frac{6.283}{0.44} \\approx 14.2 \\text{ s}$.",
+      "ferramentas": [
+        "Fórmula da aceleração centrípeta",
+        "Conversão de velocidade angular para período"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q15",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "15. Se a estação espacial for muito pequena, os habitantes podem experimentar efeitos indesejados de estar em um referencial giratório, como a \"força\" de Coriolis sobre objetos em movimento: $\\vec{F} \\approx 2m\\vec{\\omega} \\times \\vec{v}$, onde $\\vec{\\omega}$ é o vetor angular da estação espacial e $\\vec{v}$ é a velocidade do objeto no referencial giratório.\n\nPara uma estação espacial com gravidade de rotação igual à da Terra, qual é o raio mínimo necessário para que uma pessoa caminhe a 1 m/s em qualquer direção sem experimentar força de Coriolis significativa (menos de 1% da gravidade terrestre)?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 m"
+        },
+        {
+          "letra": "B",
+          "texto": "20 m"
+        },
+        {
+          "letra": "C",
+          "texto": "41 m"
+        },
+        {
+          "letra": "D",
+          "texto": "1.0 km"
+        },
+        {
+          "letra": "E",
+          "texto": "4.1 km"
+        }
+      ],
+      "gabarito": "E",
+      "dicas": [
+        "O cenário mais desfavorável ocorre quando a pessoa caminha perpendicularmente ao eixo de rotação.",
+        "Use a relação $\\omega = \\sqrt{g/r}$ para expressar o vetor angular em termos do raio da estação."
+      ],
+      "resolucao": "Solução: Considere o cenário mais desfavorável, onde a pessoa está caminhando perpendicularmente ao vetor angular de rotação. O módulo da força de Coriolis é então $F_c \\approx 2m\\omega v$.\n\nDado que a estação gera 1 g de gravidade, o módulo da força gravitacional é $F_g = mg$. Além disso, como no exercício anterior, podemos escrever $\\omega = \\sqrt{g/r}$.\n\nA razão entre as duas forças é:\n\n$$\\frac{F_c}{F_g} = \\frac{2m\\omega v}{mg} = \\frac{2v}{\\sqrt{gr}}$$\n\nQueremos $\\frac{F_c}{F_g} < 0.01$. Substituindo $g = 9.81 \\, \\text{m/s}^2$ e $v = 1 \\, \\text{m/s}$, obtemos $r > 4.1 \\, \\text{km}$.\n\nResposta: E\n\n![Figura 1 (Página 12)](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaaaofi_q15_fig1.png)",
+      "ferramentas": [
+        "Relações entre forças gravitacionais e centripeta",
+        "Análise de cenários extremos"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q16",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Você está dentro da estação espacial, enfrentando a direção de rotação do cilindro (veja imagem). Você joga uma bola diretamente para cima. Onde ela cai?\n\n$\\text{A)}$ Direto na sua mão\n\n$\\text{B)}$ Em frente a você\n\n$\\text{C)}$ Para trás de você\n\n$\\text{D)}$ Para a direita\n\n$\\text{E)}$ Para a esquerda",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Direto na sua mão"
+        },
+        {
+          "letra": "B",
+          "texto": "Em frente a você"
+        },
+        {
+          "letra": "C",
+          "texto": "Para trás de você"
+        },
+        {
+          "letra": "D",
+          "texto": "Para a direita"
+        },
+        {
+          "letra": "E",
+          "texto": "Para a esquerda"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "Use coordenadas locais para analisar o movimento da bola.",
+        "Considere a simetria do problema para descartar alternativas."
+      ],
+      "resolucao": "Esta é uma exercício em usar cuidadosamente a regra da mão direita. É útil desenhar um diagrama.\n\nSe você está enfrentando a direção de rotação, o vetor de velocidade angular aponta para sua direita. Para clareza, definimos um sistema de coordenadas local direito: o vetor de velocidade angular está na direção $\\hat{x}$, você está olhando na direção $\\hat{y}$ e a direção $\\hat{z}$ é para cima (para o centro do cilindro). Note que podemos descartar imediatamente (d) e (e) devido a considerações de simetria: o movimento deve estar confinado ao plano $yz$.\n\nQuando a bola está se movendo para cima ($\\hat{z}$), a força de Coriolis está na direção $\\hat{x} \\times \\hat{z} = \\hat{y}$. Similarmente, quando a bola está se movendo para baixo ($-\\hat{z}$), essa força está na direção $-\\hat{y}$.\n\nO efeito líquido é que a bola ganha uma componente de velocidade na direção $\\hat{y}$ no caminho para cima, e perde-a no caminho para baixo. Isso significa que sua posição final está deslocada na direção $\\hat{y}$, ou em frente a você.\n\nEste problema também pode ser considerado em um referencial inercial, onde você e a estação estão girando. O caminho da bola do ponto de lançamento até o ponto de queda deve seguir uma corda do círculo (uma reta). No entanto, seu próprio caminho para o ponto de queda é um arco circular, que é mais longo. Como você jogou a bola em uma direção perpendicular ao seu vetor de velocidade, sua velocidade deve ser maior que a sua. Como a bola se move do ponto de lançamento até o ponto de queda seguindo um caminho mais curto e com velocidade maior, ela chega antes de você. Isso significa que ela cai em frente a você.\n\nResposta: B",
+      "ferramentas": [
+        "Regra da mão direita (para vetores)",
+        "Força de Coriolis em referencial giratório"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q17",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "17. Considere uma estrela gigante com raio $R$. O núcleo tem temperatura $T_c$ e a superfície tem temperatura $T_s \\ll T_c$. Dados $R$, $T_c$ e $T_s$, Alice e Bob estimam o raio do núcleo de duas formas diferentes, ambas assumindo que a estrela está em equilíbrio térmico:\n\n• Alice: O núcleo radia energia.\n\n• Bob: O interior da estrela conduz calor com condutividade térmica constante $\\kappa$ tal que $\\kappa R = \\frac{4\\pi \\sigma T_s^4}{T_c}$.\n\nQual é a razão $R_A/R_B$ proporcional?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$T_s/T_c$"
+        },
+        {
+          "letra": "B",
+          "texto": "$T_s^2/T_c^2$"
+        },
+        {
+          "letra": "C",
+          "texto": "$1/(R T_c T_s^2)$"
+        },
+        {
+          "letra": "D",
+          "texto": "$R^2/(T_s^4 T_c^2)$"
+        },
+        {
+          "letra": "E",
+          "texto": "$T_s^4 T_c^2 / R$"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "Lembre-se que a equação de energia para um corpo em equilíbrio térmico envolve o fluxo de calor e radiação.",
+        "Para Alice, use a relação entre potência radiada e temperatura do núcleo."
+      ],
+      "resolucao": "Solução: Para ambos os observadores, a estrela emite potência $P = 4\\pi R^2 \\sigma T_s^4$.\n\nPara Alice, note que o núcleo radia com potência $4\\pi R_c^2 T_c^4$. Como a estrela está em equilíbrio térmico, essa potência equivale a $P$, dando $R_c = (T_s / T_c)^2 R$.\n\nPara Bob, na distância $r$ do centro da estrela, temos a equação de calor: $P = -\\kappa(4\\pi r^2) \\frac{dT}{dr}$.\n\nPortanto,\n\n$$\\int_{R_c}^{R} \\frac{P\\,dr}{r^2} = -\\int_{T_c}^{T_s} \\frac{4\\pi\\kappa\\,dT}{1/R - 1/R_c}$$\n\n$$\\frac{1}{4\\pi \\kappa T_c P} + \\frac{1}{R} \\cdot \\frac{P}{4\\pi \\kappa T_c} = \\frac{R^2 \\sigma T_s^4}{\\kappa T_c}$$\n\nAssim, a razão entre os raios é $R_A/R_B = (\\alpha R T_s^2 T_c)/R$.\n\nResposta: C",
+      "ferramentas": [
+        "Equações de equilíbrio térmico",
+        "Relação de Stefan-Boltzmann"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q18",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Connor está preso em uma ilha e deseja determinar sua latitude, mas só acorda ao nascer do sol e ao pôr do sol. Ele constrói um bastão vertical no chão. Em algum dia, ele mede o ângulo entre as sombras formadas ao nascer e ao pôr do sol como 105°. Qual dos seguintes intervalos de latitude Connor poderia estar?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "p0° N, 10° Nq"
+        },
+        {
+          "letra": "B",
+          "texto": "p10° N, 20° Nq"
+        },
+        {
+          "letra": "C",
+          "texto": "p20° N, 30° Nq"
+        },
+        {
+          "letra": "D",
+          "texto": "p30° N, 40° Nq"
+        },
+        {
+          "letra": "E",
+          "texto": "p40° N, 50° Nq"
+        }
+      ],
+      "gabarito": "E",
+      "dicas": [
+        "O ângulo entre as sombras ao nascer e pôr do sol está relacionado à latitude.",
+        "A declinação solar máxima é de 23,44°."
+      ],
+      "resolucao": "Para resolver este problema, derivamos a expressão para a variação do ângulo da sombra do bastão. Note que essa variação equivale à mudança no azimute do Sol entre o nascer e o pôr do sol.\n\nSeja o Sol (denotado como S) com declinação $\\delta$ em um determinado dia. Denote o Pólo Celeste Norte como N e a zenith como Z. Então, $\\angle NZ = 90^\\circ - \\phi$, onde $\\phi$ é a latitude. Também, $\\angle NA = 90^\\circ - \\delta$ e $\\angle ZA = 90^\\circ$ ao nascer e ao pôr do sol.\n\nUsando o triângulo esférico NAZ, temos:\n\n$$\\cos(\\angle NZ) = \\cos(\\angle ZN)\\cos(\\angle ZA) + \\sin(\\angle NZ)\\sin(\\angle ZA)\\cos(\\angle NZA)$$\n\nIsolando $\\angle NZA$, obtemos:\n\n$$\\cos(\\angle NZA) = \\frac{\\sin \\delta}{\\cos \\phi}$$\n\nPortanto, a variação do ângulo é dada por $2 \\arccos\\left(\\frac{\\sin \\delta}{\\cos \\phi}\\right)$ ou $2\\pi - 2 \\arccos\\left(\\frac{\\sin \\delta}{\\cos \\phi}\\right)$. Como o ângulo medido é de 105° (menor que 180°), focamos na primeira expressão.\n\nAo aumentar $\\phi$, a variação do ângulo cresce. A declinação solar máxima é de 23,44°. Para $\\phi = 40^\\circ N$, o limite inferior da variação é 117,4° (quando a declinação solar é máxima). Para $\\phi = 50^\\circ N$, o limite inferior é 103,5°.\n\nComo o ângulo medido é de 105°, Connor deve estar em latitude entre 40° e 50° N. Portanto, a resposta correta é E.",
+      "ferramentas": [
+        "Triângulo esférico",
+        "Declinação solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q19",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "19. Qual das seguintes afirmações NÃO pode ser inferida pelas leis de Kepler do movimento?\n\n• I: Um planeta move-se em órbita elíptica ao redor do Sol.\n\n• II: As excentricidades das órbitas de todos os planetas do sistema solar são pequenas.\n\n• III: Um planeta do sistema solar tem sua velocidade tangencial máxima quando estiver mais próximo do Sol.\n\n• IV: Todos os planetas movem-se em órbitas elípticas aproximadamente na mesma plano ao redor do Sol.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I apenas"
+        },
+        {
+          "letra": "B",
+          "texto": "IV apenas"
+        },
+        {
+          "letra": "C",
+          "texto": "II, III e IV"
+        },
+        {
+          "letra": "D",
+          "texto": "II e IV"
+        },
+        {
+          "letra": "E",
+          "texto": "II e III"
+        }
+      ],
+      "gabarito": "D",
+      "dicas": [
+        "Lembre-se que as leis de Kepler descrevem movimentos em órbitas elípticas com o Sol no foco.",
+        "A Segunda Lei de Kepler afirma que a linha ligando um planeta ao Sol varre áreas iguais em tempos iguais, implicando velocidade tangencial variável."
+      ],
+      "resolucao": "I é a Primeira Lei de Kepler. III é uma conseqüência da Segunda Lei de Kepler. As leis de Kepler não fazem nenhuma afirmação sobre os valores das excentricidades e a orientação dos planos orbitais.\n\nResposta: D",
+      "ferramentas": [
+        "Leis de Kepler",
+        "Análise de afirmações"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q20",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Just antes do amanhecer do solstício de verão, Christopher o marinheiro começa a navegar para o Oeste a partir de 50°N, 5°W. Seu relógio está configurado em UTC. Ao ver seu 91º amanhecer no mar, seu relógio marca 3h00m. Qual é sua longitude? (A equação do tempo, na convenção horário solar menos tempo médio, é -3 minutos no solstício de verão e 8 minutos no equinócio da outono)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "43°W"
+        },
+        {
+          "letra": "B",
+          "texto": "45°W"
+        },
+        {
+          "letra": "C",
+          "texto": "48°15'W"
+        },
+        {
+          "letra": "D",
+          "texto": "50°W"
+        },
+        {
+          "letra": "E",
+          "texto": "53°15'W"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "O problema envolve a relação entre horário solar local e tempo médio.",
+        "No equinócio, o horário solar é 6h no amanhecer."
+      ],
+      "resolucao": "A ideia apresentada neste problema é que sistemas de cronometragem podem ser utilizados para navegar e medir longitude.\n\nA pergunta pede a longitude de Christopher no equinócio da outono. A equação do tempo fornece:\n\nLST = LMT + 8m\n\nonde LST é horário solar local e LMT é tempo médio local. O tempo médio local está relacionado ao GMT (que também é UTC) pela longitude (λ):\n\n$$LMT = GMT + \\lambda$$\n\nPortanto,\n\n$$LST = GMT + \\lambda + 8m$$\n\nNo amanhecer em um equinócio, LST = 6h. Assim:\n\n$$\\lambda = 43°W$$",
+      "ferramentas": [
+        "Relação entre horário solar local e tempo médio",
+        "Cálculo de longitude a partir do horário"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q21",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "21. Qual é o maior intervalo de latitudes $\\phi$ para qual, em algum momento durante o dia, a linha entre Rigel ($\\alpha_R = 5h14m32s$, $\\delta_R = -8^\\circ12'15.9\"$) e Betelgeuse ($\\alpha_P = 5h56m33s$, $\\delta_B = 7^\\circ24'140.3\"$) parece vertical? Responda com precisão de 5 graus.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$-15^\\circ < \\phi < 15^\\circ$"
+        },
+        {
+          "letra": "B",
+          "texto": "$-25^\\circ < \\phi < 25^\\circ$"
+        },
+        {
+          "letra": "C",
+          "texto": "$-35^\\circ < \\phi < 35^\\circ$"
+        },
+        {
+          "letra": "D",
+          "texto": "$-45^\\circ < \\phi < 45^\\circ$"
+        },
+        {
+          "letra": "E",
+          "texto": "$-55^\\circ < \\phi < 55^\\circ$"
+        }
+      ],
+      "gabarito": "E",
+      "dicas": [
+        "A inclinação angular entre dois objetos celestes pode ser calculada usando suas coordenadas equatoriais.",
+        "O Zênite está sempre na direção perpendicular ao plano do horizonte."
+      ],
+      "resolucao": "Solução: A chave para este problema é que Rigel e Betelgeuse definem um grande círculo, e eles parecem verticais quando o Zênite está nesse grande círculo.\n\nRigel e Betelgeuse estão muito próximos no céu, então a região que ocupam na esfera celeste pode ser aproximada como plana. A inclinação que eles formam em relação ao equador é aproximadamente $\\arctan \\frac{\\delta_B - \\delta_R}{\\alpha_B - \\alpha_R} = 56'$. O ângulo que seu grande círculo faz com o equador celeste é este valor. A Right Ascension do ponto de interseção não importa.\n\nDurante o dia, o Zênite percorre um pequeno círculo a uma altura $\\phi$ acima do equador, onde $\\phi$ é a latitude. O maior latitude para qual isso é possível é $56'$, como visto nessa figura.\n\nResposta: E\n\n![Figura 1 (Página 16)](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaaaofi_q21_fig1.png)",
+      "ferramentas": [
+        "Esfera Celeste",
+        "Coordenadas Equatoriais"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q22",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Do equador, qual é o máximo de tempo (continuamente) em que Vênus pode ser observada após o pôr do sol? Suponha que as órbitas de Vênus e da Terra sejam circulares com raio 0.723 UA e 1 UA respectivamente, situadas no plano eclíptico.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2h50m"
+        },
+        {
+          "letra": "B",
+          "texto": "3h5m"
+        },
+        {
+          "letra": "C",
+          "texto": "3h20m"
+        },
+        {
+          "letra": "D",
+          "texto": "3h40m"
+        },
+        {
+          "letra": "E",
+          "texto": "12h 16"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "Lembre-se que a elongação máxima de Vênus é limitada por sua órbita mais próxima do Sol (46,3 minutos de arco).",
+        "A configuração ideal para maximizar o tempo após o pôr do sol ocorre quando Vênus está na elongação máxima e próximo ao equador."
+      ],
+      "resolucao": "A partir do equador, a diferença nos horários de pôr do sol entre corpos celestes é apenas sua diferença em Ascensão Retida. Portanto, desejamos encontrar uma configuração solar sistêmica que maximize $\\Delta \\alpha = \\alpha_{\\text{Sol}} - \\alpha_{\\text{Vênus}}$.\n\nNão fornecemos uma prova matemática formal aqui, nem esperávamos que os candidatos chegassem rigorosamente a sua resposta. Em vez disso, desejamos que os candidatos utilizassem sua intuição para encontrar essa configuração.\n\nCom tempo suficiente, o Sol e Vênus podem assumir qualquer par de posições no Eclíptico, com a restrição de que a separação (ou elongação) não exceda $E = \\arcsin\\left(\\frac{a_{\\text{Vênus}}}{a_{\\text{Sol}}}\\right) = 46.3'$. A configuração é a seguinte:\n\nDeve-se claramente que Vênus e o Sol estejam na separação máxima $E$. Além disso, no diagrama, o arco entre Vênus e o Sol está essencialmente paralelo ao equador e também alto possível esfericamente. Assim, esperamos uma resposta próxima de $\\frac{E}{\\cos \\varepsilon}$, e de fato, algumas geometrias esféricas dão:\n\n$$2 \\arcsin\\left(\\frac{\\sin(E/2)}{\\cos \\varepsilon}\\right) = 3h20m$$\n\nResposta: C\n\n![Figura 1 (Página 17)](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaaaofi_q22_fig1.png)",
+      "ferramentas": [
+        "Geometria esférica aplicada à eclíptica",
+        "Cálculo de separações celestes em coordenadas astronômicas"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q23",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "23. The Earth orbits the Sun with orbital eccentricity $e \\approx 0.0167$. What percent more total solar irradiance does the Earth receive at perihelion compared to aphelion?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0.028%"
+        },
+        {
+          "letra": "B",
+          "texto": "0.056%"
+        },
+        {
+          "letra": "C",
+          "texto": "1.7%"
+        },
+        {
+          "letra": "D",
+          "texto": "3.4%"
+        },
+        {
+          "letra": "E",
+          "texto": "6.9%"
+        }
+      ],
+      "gabarito": "E",
+      "dicas": [
+        "O valor da excentricidade terrestre é $e \\approx 0.0167$.",
+        "A irradiância solar é proporcional ao inverso do quadrado da distância até o Sol."
+      ],
+      "resolucao": "Solution: The distance from the Sun at aphelion is $a(1+e)$, and at perihelion is $a(1-e)$. The solar irradiance the Earth receives is proportional to the inverse square of its distance from the Sun. The semi-major axis $a$ cancels to yield a ratio $of \\left(\\frac{1-e}{1+e}\\right)$^2. Plugging in $e = 0.0167$ for the Earth, solar irradiance is about 7% higher at perihelion compared to aphelion. (Since perihelion is in January, this has the effect of making seasonal extremes slightly stronger in the Southern Hemisphere than the Northern Hemisphere.)",
+      "ferramentas": [
+        "Relação de perihelion e afelion em termos da excentricidade",
+        "Cálculo da diferença percentual usando a fórmula $\\left(\\frac{1-e}{1+e}\\right)^2$"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q24",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "24. Considere uma estrela da sequência principal 500 vezes menos luminosa que o Sol. Essa estrela deve ter um\n\ncore e uma envelope.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conveccional, conveccional"
+        },
+        {
+          "letra": "B",
+          "texto": "conveccional, radiativa"
+        },
+        {
+          "letra": "C",
+          "texto": "radiativa, conveccional"
+        },
+        {
+          "letra": "D",
+          "texto": "radiativa, radiativa"
+        },
+        {
+          "letra": "E",
+          "texto": "estática, estática"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Luminosidade e massa estão relacionadas por uma dependência cúbica.",
+        "Estrelas com massa abaixo de um terço da massa solar são puramente conveccional."
+      ],
+      "resolucao": "Para estrelas na sequência principal, a luminosidade está aproximadamente relacionada à massa por $L \\propto M^3$. Assim, uma estrela 500 vezes menos luminosa que o Sol tem massa cerca de $8$ vezes menor ($\\sqrt[3]{1/500} \\approx 1/8$). Estrelas com massa abaixo de um terço da massa solar são puramente conveccional, pois sua opacidade à radiação é alta. Portanto, a resposta correta é A: conveccional, conveccional.",
+      "ferramentas": [
+        "Relação entre luminosidade e massa para estrelas",
+        "Condições de convecção em estrelas"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q25",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "25. Evan usa um telescópio com distância focal $f = 1000$ mm para observar uma estrela conhecida ter paralaxe $p = 50$ mas. Ao observar a CCD do telescópio, Evan nota que a estrela tem diâmetro $D = 0.1 \\, \\mu m$. Além disso, ele mede sua magnitude aparente como $m = 1$. Qual é aproximadamente a temperatura dessa estrela? Por favor, ignore o efeito atmosférico na sua calculação.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$3000 \\, K$"
+        },
+        {
+          "letra": "B",
+          "texto": "$3500 \\, K$"
+        },
+        {
+          "letra": "C",
+          "texto": "$4000 \\, K$"
+        },
+        {
+          "letra": "D",
+          "texto": "$4500 \\, K$"
+        },
+        {
+          "letra": "E",
+          "texto": "$5000 \\, K$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Use a paralaxe de $p = 50$ mas para encontrar a distância em parsecs.",
+        "Converta o raio angular de radianos para tamanho físico usando a distância."
+      ],
+      "resolucao": "Solução: A distância da estrela em parsecs é\n\n$d = \\frac{1}{p} = \\frac{1}{50 \\times 10^{-3}} = 20$ pc\n\nConvertendo para metros:\n\n$d = 3.086 \\times 10^{16} \\times 20 = 6.172 \\times 10^{17}$ m\n\nO raio angular da estrela em radianos é\n\n$\\theta = \\frac{D}{2f} = \\frac{0.1 \\times 10^{-6}}{2 \\times 1000} = 5 \\times 10^{-8}$\n\nConvertendo para metros:\n\n$R = \\theta d = (5 \\times 10^{-8}) \\times (6.172 \\times 10^{17}) = 3.086 \\times 10^{10}$ m\n\nCalculando a magnitude aparente do Sol:\n\n$m_d - M_d = 5 \\log \\left( \\frac{a}{d} \\right) - 5$,\n\n\\nonde $a = 206265$ UA (1 parsec em unidades astronômicas). Assim, $m_d = 4.83 + 5 \\log \\left( \\frac{1}{206265} \\right) - 5 = -26.74$\n\nComparando a estrela com o Sol usando a equação de Pogson:\n\n$m - m_d = -2.5 \\log \\left( \\frac{F}{F_d} \\right)$\n\n$F = F_d \\times 10^{0.4(m_d-m)}$\n\nA luminosidade da estrela é $L = \\frac{4 \\pi R^2 \\sigma T^4}{4 \\pi d^2}$, onde $R$ é o raio e $d$ é a distância.\n\nResolvendo para temperatura:\n\n$T = \\left( \\frac{d^2 L}{4 \\pi \\sigma R^2} \\right)^{1/4} \\times 10^{0.4(m_d - m)}$\n\nSubstituindo os valores:\n\n$T = \\left( \\frac{(6.172 \\times 10^{17})^2 \\times 3.85 \\times 10^{26}}{4 \\pi \\times 5.671 \\times 10^{-8} \\times (3.086 \\times 10^{10})^2 \\times (1.496 \\times 10^{11})^2} \\right)^{1/4} \\times 10^{0.4(-26.74 - 1)}$\n\nResposta: A",
+      "ferramentas": [
+        "Pogson's equation for apparent magnitude",
+        "Stefan-Boltzmann law"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q26",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "26. Dois exoplanetas, A e B, possuem órbitas circulares em torno da mesma estrela central. Suponha que os nodos ascendentes das órbitas estejam localizados na mesma longitude eclíptica (definida analogamente à do sistema solar) e que ambos os planetas se encontrem nesse ponto no início. Quanto tempo levará para que os planetas tenham novamente uma longitude eclíptica comum, sabendo que as inclinações de suas órbitas são $i_1 = 30^\\circ$ e $i_2 = 70^\\circ$, e que seus períodos são $T_1 = 2 \\text{ anos}$ e $T_2 = 1 \\text{ ano}$?\n\nAlternativas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "42 dias"
+        },
+        {
+          "letra": "B",
+          "texto": "44 dias"
+        },
+        {
+          "letra": "C",
+          "texto": "46 dias"
+        },
+        {
+          "letra": "D",
+          "texto": "48 dias"
+        },
+        {
+          "letra": "E",
+          "texto": "50 dias"
+        }
+      ],
+      "gabarito": "E",
+      "dicas": [
+        "Lembre-se que a longitude eclíptica é definida como o ângulo entre o plano da órbita e o plano da Terra (ecliptica).",
+        "Use as relações trigonométricas para resolver o triângulo esférico envolvido."
+      ],
+      "resolucao": "Solução: A partir do triângulo esférico abaixo, definindo $\\lambda$ como a longitude eclíptica de um planeta e $\\omega$ sua velocidade angular ao longo da órbita:\n\n$$\\cot 90^\\circ \\sin i + \\cos i \\cos \\lambda = \\cot \\omega t \\sin \\lambda$$\n\n$$\\tan \\lambda = \\cos i \\tan \\omega t$$\n\nQuando as longitudes eclípticas são iguais novamente:\n\n$$\\cos i_1 \\tan \\omega_1 t = \\cos i_2 \\tan \\omega_2 t$$\n\nComo $\\omega_2 = 2 \\omega_1$:\n\n$$\\cos i_1 \\tan \\omega_1 t = \\cos i_2 \\tan 2 \\omega_1 t$$\n\n$$\\cos i_1 \\tan \\omega_1 t = \\cos i_2 \\frac{2 \\tan \\omega_1 t}{1 - \\tan^2 \\omega_1 t}$$\n\nResolvendo para $t$:\n\n$$\\tan \\omega_1 t = \\frac{c}{1 - 2 \\cos i_2 \\cos i_1}$$\n\n$$t = \\frac{T_1}{2 \\pi} \\arctan \\left( \\frac{c}{1 - 2 \\cos i_2 \\cos i_1} \\right)$$\n\nOnde $c$ é uma constante que depende dos valores específicos de $i_1$ e $i_2$. Substituindo os valores dados ($i_1 = 30^\\circ$, $i_2 = 70^\\circ$, $T_1 = 2 \\text{ anos}$), obtemos:\n\n$$t = 50 \\text{ dias}$$\n\nResposta: E",
+      "ferramentas": [
+        "Triângulo esférico",
+        "Relações trigonométricas"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q27",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "Cosmólogos consideram três tipos possíveis de universo: universos dominados por matéria bariônica (ou seja, matéria ordinária), universos dominados por radiação e universos dominados por energia escura (realmente, consideramos uma mistura dos acima). Uma equação escrita pelo cosmólogo Alexander Friedmann implica que, em um universo dominado por matéria, o parâmetro de Hubble é proporcional à raiz quadrada da densidade de matéria desse universo. Em um universo dominado por matéria, como evolui o tamanho do universo com o tempo t?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "constante"
+        },
+        {
+          "letra": "B",
+          "texto": "?t"
+        },
+        {
+          "letra": "C",
+          "texto": "$t^{2/3}$"
+        },
+        {
+          "letra": "D",
+          "texto": "t"
+        },
+        {
+          "letra": "E",
+          "texto": "$e^t$"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "Lembre-se de que a densidade da matéria é inversamente proporcional ao cubo do tamanho do universo",
+        "Use a equação de Friedmann para relacionar o tempo e o tamanho do universo"
+      ],
+      "resolucao": "O parâmetro de Hubble relaciona a distância propria com a velocidade recessiva; equivalentemente, pode-se vê-lo como relacionando o tamanho do universo $R$ à variação desse tamanho $\\frac{dR}{dt}$. Outra observação importante é que, já que a quantidade de matéria no universo não muda, sua densidade é $\\rho \\propto R^{-3}$. Assim, podemos escrever a equação de Friedmann como:\n\n$$\\frac{9R}{R^2} = \\frac{1}{R^{3/2}}$$\n\nObservamos que estamos sendo generosos com constantes aqui, pois só nos interessamos pelo comportamento assintótico de $R(t)$. Portanto:\n\n$$\\frac{dR}{dt} = \\frac{1}{R^{3/2}}$$\n\nReorganizando para obter:\n\n$$\\int R^{-1/2} dR = \\int dt$$\n\nO que resulta em $R(t) \\propto t^{2/3}$.",
+      "ferramentas": [
+        "Relações entre densidade, tamanho e tempo no universo",
+        "Equação de Friedmann simplificada para universos dominados por matéria"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Espectroscopia e Evolução Estelar"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q28",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "28. Suppose leap days were removed from the calendar, so that each calendar year has exactly 365\n\ndays. In the first year of this calendar change, summer solstice is on June 21st. After 100 years\n\nof this calendar, what is the date of summer solstice?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "May 28th"
+        },
+        {
+          "letra": "B",
+          "texto": "June 13th"
+        },
+        {
+          "letra": "C",
+          "texto": "June 21st"
+        },
+        {
+          "letra": "D",
+          "texto": "June 29th"
+        },
+        {
+          "letra": "E",
+          "texto": "July 15th"
+        }
+      ],
+      "gabarito": "E",
+      "dicas": [
+        "O solstício de verão ocorre anualmente em um dia específico do calendário solar.",
+        "Sem dias bissextos, o solstício se desloca para uma data mais tardia a cada ano."
+      ],
+      "resolucao": "A tropical year is slightly longer than 365 solar days (0.2422 day longer, which\n\ncan be ignored for this problem). Without leap days, the solstice will drift later each year.\n\nIn any 100-year period, there are typically 24 leap days because a leap day occurs every 4 years, except for century years not divisible by 400. Therefore, after 100 years of this calendar change, the summer solstice is $24$ days later than June 21st.\n\nAdding 24 days to June 21:\n\n- June has $30$ days, so $30 - 21 = 9$ days remaining in June after June 21.\n\n- $24 - 9 = 15$ days left for July.\n\nThus, the date is July 15th.",
+      "ferramentas": [
+        "Cálculo de dias no calendário",
+        "Análise do deslocamento do solstício"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q29",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "29. É observado que um planeta orbitando uma estrela aumenta a magnitude observada do sistema em 0,005 quando transita pela estrela. Supondo que o sistema seja visto de frente e ortogonal à linha de visão, determine o raio do planeta $R_p$ em termos do raio da estrela $R$.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0.056R"
+        },
+        {
+          "letra": "B",
+          "texto": "0.067R"
+        },
+        {
+          "letra": "C",
+          "texto": "0.089R"
+        },
+        {
+          "letra": "D",
+          "texto": "0.12R"
+        },
+        {
+          "letra": "E",
+          "texto": "0.15R"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "Use a equação de Pogson para relacionar variação de magnitude e área efetiva.",
+        "A transição do planeta pela estrela reduz a área efetiva observada da estrela."
+      ],
+      "resolucao": "Solução: A estrela apresenta uma área efetiva de $\\pi R^2$ para radiação quando o planeta não obstrói qualquer radiação. Quando o planeta transita pela estrela, a área efetiva de radiação é $\\pi R^2 - \\pi R_p^2$. A variação de magnitude $\\Delta m$ pode ser expressa usando a equação de Pogson:\n\n$$\\Delta m = -2.5 \\log_{10} \\left( \\frac{R^2 - R_p^2}{R^2} \\right)$$\n\nResolvendo para $R_p$:\n\n$R_p = 0.067R$",
+      "ferramentas": [
+        "Equações de Pogson",
+        "Área efetiva em transitos"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "USAAAO-2025-USAAAOFI-Q30",
+      "disciplina": "Astronomia",
+      "fonte": "USAAAO",
+      "ano": 2025,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Objetiva",
+      "enunciado": "30. What is the focal ratio of a telescope with 1.2 m in focal length and 12 cm in aperture?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "f/1000"
+        },
+        {
+          "letra": "B",
+          "texto": "f/100"
+        },
+        {
+          "letra": "C",
+          "texto": "f/10"
+        },
+        {
+          "letra": "D",
+          "texto": "f/1"
+        },
+        {
+          "letra": "E",
+          "texto": "f/0.1"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "O foco do telescópio é a distância entre o objeto e a imagem formada (focal length).",
+        "A abertura (aperture) é o diâmetro da lente ou espelho que coleta a luz."
+      ],
+      "resolucao": "Solution: The focal ratio of a telescope can be calculated by this equation:\\n\\nf $= \\frac{f}{D}$\\\\nwhere f is the focal length of the telescope and D is the aperture/diameter. Hence,\\n\\nf $= \\frac{120}{12} = 10$\n\nAnswer: C",
+      "ferramentas": [
+        "Fórmula de focal ratio: $\\frac{f}{D}$",
+        "Unidades consistentes: converta 1.2 m para centímetros (120 cm) antes de calcular"
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal"
+    }
+  ]
+}

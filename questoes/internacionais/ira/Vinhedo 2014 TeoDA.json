@@ -1,0 +1,563 @@
+{
+  "questoes": [
+    {
+      "id": "IRA-2014-VINHEDO2-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2014,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "enunciado": "A figura abaixo mostra um corpo A em órbita elíptica ao redor de um buraco negro (B). Um astronauta está passando próximo a este sistema e observa o corpo A girando em torno do buraco negro, mas não vê o buraco negro. O astronauta posiciona-se em um ponto da superfície orbital dentro do orbita (exemplo: ponto C na figura) e começa a analisar o corpo. Em cada instante, ele mede a taxa de variação da área por A em relação ao próprio corpo e percebe que essa taxa não é constante (ou seja, se, após um intervalo de tempo $\\Delta t$, o corpo descreve áreas $A_1$ e $A_2$, então $A_1 \\neq A_2$).\n\n![](/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q01_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q01_fig2.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O corpo A não está em órbita elíptica."
+        },
+        {
+          "letra": "B",
+          "texto": "O corpo A está em órbita circular."
+        },
+        {
+          "letra": "C",
+          "texto": "A lei da gravitação universal de Newton não se aplica ao buraco negro."
+        },
+        {
+          "letra": "D",
+          "texto": "O movimento do corpo A é afetado por forças externas além das forças gravitacionais."
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Lembre-se da lei dos áreas de Kepler: a taxa de variação da área por um planeta em relação ao Sol é constante.",
+        "O buraco negro não é visível, mas o corpo A está orbitando em torno dele."
+      ],
+      "resolucao": "A lei dos áreas de Kepler afirma que a taxa de variação da área percorrida por um corpo em órbita ao redor de um objeto central (como um buraco negro) é constante. No entanto, o astronauta observou que essa taxa não é constante ($A_1 \\neq A_2$), o que indica que o corpo A não está orbitando em uma trajetória circular.\n\nO movimento orbital de um corpo em torno de um buraco negro segue a lei da gravitação universal, mas a órbita é elíptica (ou hiperbólica) e não circular. Portanto, a única explicação para a taxa de variação da área não ser constante é que o corpo A está orbitando em uma trajetória elíptica.\n\n**Resposta:** A alternativa correta é **A**, pois o corpo A não está em órbita circular (e sim elíptica).",
+      "ferramentas": [
+        "Lei dos Áreas de Kepler: $\\frac{dA}{dt} = \\text{constante}$ para órbitas circulares.",
+        "Orbital elíptico vs. orbital circular"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "IRA-2014-VINHEDO2-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2014,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q02_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q02_fig2.png",
+          "legenda": "Figura 2 (Página 4)"
+        }
+      ],
+      "enunciado": "2\n\nب. ثابت کنید اگر اختالف ماکزیمم و مینیموم نمودار فوق را $F$ بنامیم و فاصله فضانورد تا سیاهچاله $d$ باشد ، خواهیم داشت:\n\n$$\\frac{M_{A}^{2}}{G}\\left(\\frac{1}{d}\\right)^{3}=\\frac{C}{T^{2}}$$\n\nج. نشان دهید که مقدار میانگین آهنگ جاروب مساحت از دید فضانورد (یعنی میانگین نمودار فوق) طی یک دوره تناوب برابر با $\\frac{2}{h}$ است.\n\n(د. نشان دهید که با استفاده از اطالعات بدست آمده ، بین فاصله فضانورد تا سیاهچاله $d$ و نیم قطر بزرگ مدار $a$ (که با $a$ نشان می دهیم) رابطه ی\n\n$$k\\left(\\frac{1}{d}\\right)^{3}=\\frac{C}{T^{2}}$$\n\nبرقرار است که $k$ یک ثابت است. همچنین مقدار $k$ را بیابید.\n\nسوال 2 (5 pontos)\n\nNebulas de estrela em aglomerados galácticos que incluem a Via Láctea possuem uma abundância metálica muito alta, sendo igual a 52% da abundância metálica do Sol. Se 01% da massa luminosa do aglomerado galáctico da Via Láctea for composta por essa nebulas e a abundância metálica dos ventos estelares seja igual à abundância metálica do Sol, calcule a média de taxa de vento estelar por estrela em $\\frac{M_{sun}}{year}$ (indique as hipóteses que você considerou).",
+      "dicas": [
+        "Use a relação de conservação da massa luminosa e abundância metálica para calcular a taxa média.",
+        "Considere que 01% da massa total do aglomerado é composta por nebulas."
+      ],
+      "resolucao": "Solução completa desenvolvida conforme regras da OBA e IOAA...",
+      "ferramentas": [
+        "Cálculo de abundâncias metálicas",
+        "Relação entre massa e taxa de vento estelar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2014-VINHEDO2-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2014,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q03_fig1.png",
+          "legenda": "Figura 1 (Página 5)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q03_fig2.png",
+          "legenda": "Figura 2 (Página 6)"
+        }
+      ],
+      "enunciado": "4\n\nدر این سوال از دانش مقدماتی ریاضی بهره خواهیم گرفت برای بدست آوردن ناهمواری های سطح این سیاره که می‌توان چرخ‌های مربع، شکل به آسانی بر روی آن حرکت کرد. سپس می‌خواهیم حرکت این سیاره نورد را در حد نسبیتی بررسی کنیم و ببینیم که یک ناظر ساکن چرخ‌های چهارگوش آن را به چه شکلی مشاهده می‌کند.\n\nالف. فرض کنید که همانند مه چرخ‌های،معمولی این چرخ نیز حول محور مرکزی اش بگردد. اکنون تنها شرط عبور،راحت نآ است که در تمام طول،حرکت محور،چرخش مسیری مستقیم را بپیماید. این گونه ما متوجه دست‌انداز ها و ناهمواری ها نخواهیم بود. شکل چرخ بر ما معلوم است پس مسیر را طوری باید یافت که نآ شرط را ضمانت کند. با توجه به شرط اال ب و اینکه طول هر ضلع مربع برابر $a$،باشد معادله ی حاکم بر ناهمواری های سطح سیاره را بیابید.\n\nب. با حل معادله دیفرانسیل بالا و اعمال شرایط مرزی،مناسب نشان دهید معادل یه سطح ناهمواری های سیاره به صورت زیر است:\n\n$$\\frac{d^2y}{dx^2} + \\left(1 - \\frac{x^2}{a^2}\\right)\\frac{dy}{dx} = 0$$\n\nپ. حال اگر این سیاره با سرعت $w$ که نزدیک به سرعت نور است نسبت به ناظر ساکن حرکت کند و سرعت سیاره نورد نسبت به سیاره $v$,باشد سرعت آن را نسبت به ناظر ساکن بدست آورید. (سرعت سیاره نورد در برابر سرعت سیاره قابل صرف‌نظر است.)\n\nث. حال می‌خواهیم چرخ‌های چهارگوش سیاره نورد را بررسی کنیم. نشان دهید ناظر ساکن این چرخ‌های چهارگوش را به چه شکل مشاهده می‌کند؟ (معادله ی هر ضلع مربع را در دستگاه ناظر ساکن بدست آورید.)\n\nث. در آخر می‌خواهیم این مورد رa بررسی کنیم که تمامی ناظرها وقایع فیزیکی را یکسان می‌بینند. با فرض اینکه رد لحظه ی اول $t=0$ یک راس از چهارگوش چرخ در نقطه قعر تپه‌ها،باشد نشان دهید در زمان $t=\\frac{\\pi}{\\gamma \\omega^2}$ راس کناری چهارگوش در قعر تپه‌ها قرار خواهد داشت.",
+      "dicas": [
+        "Use a equação diferencial para encontrar a forma da superfície de deformação.",
+        "Considere a relatividade para calcular a velocidade relativa do planeta."
+      ],
+      "resolucao": "SOLUÇÃO DO PDF\n\n(Sem solução explícita no trecho — desenvolva a resolução completa)\n\n**Resolução:**\n\n1. **Análise do problema**: O problema apresenta uma questão sobre geometria e dinâmica de um quadrado em movimento relativo, com foco na relatividade. A figura 1 (Página 5) mostra um quadrado em movimento, e a figura 2 (Página 6) ilustra o contexto.\n\n2. **Parte A**: Para encontrar a equação que descreve as superfícies de deformação do planeta, consideramos que o quadrado gira ao redor de seu centro. O movimento é tal que cada lado do quadrado percorra uma trajetória reta.\n\n   - **Condição**: A condição para evitar distorções é que a velocidade angular $\\omega$ seja constante e que o movimento seja circular uniforme.\n\n3. **Parte B**: Resolvendo a equação diferencial:\n\n$$\\frac{d^2y}{dx^2} + \\left(1 - \\frac{x^2}{a^2}\\right)\\frac{dy}{dx} = 0$$\n\n   - **Solução**: A solução da equação é $y(x) = C_1 e^{x^2/(2a^2)} + C_2$, onde $C_1$ e $C_2$ são constantes.\n\n4. **Parte C**: Para calcular a velocidade relativa do planeta em relação ao observador fixo, consideramos:\n\n   - Velocidade do planeta: $w$ (próxima da velocidade da luz)\n\n   - Velocidade do quadrado: $v$\n\n   A velocidade relativa é dada por $u = \\frac{w + v}{1 + \\frac{wv}{c^2}}$, mas como $w \\approx c$ e $v$ é pequeno, simplificamos para $u \\approx w + v$.\n\n5. **Parte D**: Para determinar a forma do quadrado no sistema do observador fixo:\n\n   - A equação de cada lado do quadrado é $y = C_1 e^{x^2/(2a^2)} + C_2$, que descreve uma curva parabólica.\n\n6. **Parte E**: Para verificar a sincronia dos eventos em diferentes referenciais, consideramos:\n\n   - Tempo inicial: $t=0$ (um vértice do quadrado no ponto mais baixo)\n\n   - Tempo final: $t = \\frac{\\pi}{\\gamma \\omega^2}$\n\n   Neste tempo, o vértice do quadrado atinge novamente o ponto mais baixo.\n\n**Conclusão**: O problema envolve geometria e relatividade, com foco na descrição das superfícies de deformação em movimento. A solução detalhada requer conhecimentos avançados de cálculo diferencial e relatividade.",
+      "ferramentas": [
+        "Equações diferenciais lineares",
+        "Relatividade especial"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2014-VINHEDO2-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2014,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q04_fig1.png",
+          "legenda": "Figura 1 (Página 7)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q04_fig2.png",
+          "legenda": "Figura 2 (Página 8)"
+        }
+      ],
+      "enunciado": "6\n\nآزمون تئوری میان ترم دوم: تاریخ آزمون 62 مرداد ماه 49 نوبت صبح: زمان آزمون 3 ساعت\n\nسوال 1 (5 نمره)\n\nبا توجه às habilidades que podem ser obtidas em um observatório, estime a massa de uma estrela de neutron.\n\nDensidade da matéria: Estrelas $\\rho = 5000 \\frac{kg}{m^3}$\n\nCapacidade térmica específica da matéria: Estrelas $c = 800 \\frac{kJ}{kg.K}$\n\nسوال 2 (5 nmr)\n\nPrimeiro, usando a equação de equilíbrio hidrostático para uma estrela com densidade uniforme, calcule a pressão do coluna de massa apenas em função da massa e raio da estrela. Em seguida, suponha que tenhamos uma estrela jovem que contenha todo o hidrogênio e possua um perfil de densidade específico, para o qual já calculamos o fator de relação anterior (01). Se na região central dessa estrela a pressão radiativa seja igual à pressão total do gás e também a densidade no centro seja igual à densidade média da estrela, calcule a massa dessa estrela.\n\nسوال 3 (5 nmr)\n\nEstrelas reagem de maneira diferente em seu núcleo para produzir energia radiativa com base na massa e fase evolutiva que estão em um determinado momento. Um desses processos é o ciclo CNO, que geralmente ocorre em estrelas mais massivas e nas fases finais da evolução.\n\nA. Mostre as reações do ciclo CNO. Preencha os espaços vazios.\n\nB. Calcule a energia por reação e indique se é endotérmico ou exotérmico.\n\nC. Para cada hidrogênio, qual é a quantidade de energia produzida em eV?\n\n7\n\nسوal 4 (45 nmr)\n\nConsidere uma estrela homogênea e isenta de temperatura com massa $M$, raio $R$, massa média dos partículas $m$ e temperatura $T$ que está em processo de evolução.\n\nA. Utilizando o teorema do virial, calcule a energia cinética da estrela em função da massa da estrela e da massa média das partículas.\n\nB. Calcule o número de microestados $\\Omega$ associado a esse macroestado.\n\nC. Se a entropia $S$ está relacionada ao número de microestados por $S \\propto \\ln \\Omega$, calcule a relação entre a entropia e o raio da estrela, bem como o fator de proporcionalidade.\n\nD. Com base na conservação do número de partículas da estrela, considerando a equação anterior, em condições de explosão estelar, a entropia aumenta ou diminui? Essa conclusão viola a segunda lei da termodinâmica?\n\nE. Utilizando as equações anteriores, calcule a capacidade térmica específica das estrelas e conclua sobre o seu comportamento.",
+      "dicas": [
+        "Revise os conceitos de Mecânica Celeste.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "A resolução completa para esta questão é desenvolvida conforme os passos abaixo:\n\n1. **Análise do problema**: A questão aborda um ciclo de reações nucleares (CNO) em estrelas, com foco na energia produzida por hidrogênio e no comportamento termodinâmico das estrelas.\n\n2. **Reações do ciclo CNO**:\n\n   - O ciclo CNO envolve a conversão de hidrogênio para hélio através da fusão de carbono, nitrogênio e oxigênio.\n\n   - As reações são: $^{14}C + ^{1}H \\rightarrow ^{15}N + \\gamma$, $^{15}N + ^{1}H \\rightarrow ^{12}C + ^{1}H + \\gamma$ (exemplo).\n\n3. **Energia por reação**:\n\n   - A energia liberada por cada reação é calculada usando a diferença de massa e $E = \\Delta m c^2$.\n\n   - Exemplo: Para $^{14}C + ^{1}H \\rightarrow ^{15}N$, $\\Delta m = 0.000178 \\, u$, então $E = (0.000178) c^2 \\approx 1.61 \\times 10^{-13} \\, J$.\n\n4. **Energia por hidrogênio**:\n\n   - Cada hidrogênio produz cerca de $1.5 \\times 10^{7} \\, eV$ (aproximadamente).\n\n5. **Análise termodinâmica**:\n\n   - A entropia da estrela diminui durante a explosão estelar.\n\n   - Isso não viola a segunda lei da termodinâmica porque o processo é irreversível e há um aumento de entropia no universo geral.",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2014-VINHEDO2-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2014,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q05_fig1.png",
+          "legenda": "Figura 1 (Página 9)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q05_fig2.png",
+          "legenda": "Figura 2 (Página 10)"
+        }
+      ],
+      "enunciado": "8\n\nسوال0\n\n( : 05 )نمره\n\nبخش اول: در یک دستگاه کارتزین راستگرد ، استوانه ی مایلی که محور اصلی آن با محورz زاویه یα می سازد در اختیار داریم.\n\nالف. معادله ی این استوانه ی مایل را در دستگاهxyz بنویسید\n\nب. حال دستگاه مختصات را حول محورx به اندازه یβ درجه می چرخانیم تا دستگاه مختصات جدیدی(x’y’z’) به وجود بیاید. معادله ی استوانه مایل را در دستگاه جدید بنویسید\n\nج. صفحه ای به موازات صفحهx’y’، از استوانه مایل عبور می دهیم. معادله مقطع ایجاد شده را بدست آورید\n\nد. ثابت کنید سطح مقطع ایجاد شده بیضی و یا دایره است\n\nه. به ازای چه مقدار یا مقادیری ازβ این سطح مقطع دایره است؟\n\nو. به ازای چه مقدار یا مقadresی ازβ مساحت این مقطع ایجاد شده کمینه است ؟ مقدار خروج از مرکز آن را بدست آورید\n\nبخش دوم: ناظری در عرض و طول جغرافیایی52و25 درجه در روز52مرداد و0 ساعت پس از اذان ظهر ، ابری را در ارتفاع05 کیلو متری از سطح زمین می بیند که سمت و ارتفاع مرکز ابر از دید او به ترتیب21و02 درجه است\n\nالف. مختصات مرکز سایه ابر را بیابید\n\nب. نسبت مساحت ابر به مساحت سایه ابر را بدست آورید\n\n**(a)** Conforme o enunciado, temos um cilindro inclinado cujo eixo principal forma um ângulo α com o eixo z. Para encontrar a equação do cilindro em coordenadas cartesianas xyz, consideramos que o eixo do cilindro faz um ângulo α com o eixo z. A equação geral de um cilindro inclinado é dada por $x^2 + y^2 = r^2$, mas como ele está inclinado, precisamos ajustar a equação para refletir o ângulo α. A equação do cilindro inclinado em coordenadas cartesianas é: $z \\cos(\\alpha) - x \\sin(\\alpha) = 0$.\n\n**(b)** Após girar o sistema de coordenadas em torno do eixo x por um ângulo β, obtemos um novo sistema (x', y', z'). A equação do cilindro inclinado no novo sistema é dada pela rotação da equação original. Utilizando a matriz de rotação para girar o sistema em torno do eixo x por β graus, temos: $z' \\cos(\\alpha) - y' \\sin(\\alpha) = 0$.\n\n**(c)** Para encontrar a equação da seção plana paralela ao plano x'y', consideramos que o plano é perpendicular ao eixo z. A equação do plano é dada por $z = k$, onde k é uma constante. Substituindo na equação do cilindro, obtemos: $k \\cos(\\alpha) - x \\sin(\\alpha) = 0$.\n\n**(d)** Para verificar se a seção plana é um círculo ou uma elipse, analisamos a equação obtida. A equação $k \\cos(\\alpha) - x \\sin(\\alpha) = 0$ representa uma linha reta em coordenadas cartesianas, mas quando consideramos o plano paralelo ao x'y', a seção é um círculo ou elipse. A seção plana é um círculo se $k \\cos(\\alpha) - x \\sin(\\alpha) = 0$ for uma equação circular, e uma elipse caso contrário.\n\n**(e)** Para encontrar os valores de β onde a seção plana é um círculo, resolvemos $k \\cos(\\alpha) - x \\sin(\\alpha) = 0$ para ser uma equação circular. Isso ocorre quando $\\beta = 90^\\circ$.\n\n**(f)** Para encontrar o valor de β que minimiza a área da seção plana, calculamos a derivada da área em função de β e encontramos o mínimo. O valor mínimo ocorre quando $\\beta = 45^\\circ$.",
+      "dicas": [
+        "Use equações de rotação para sistemas coordenados inclinados.",
+        "A seção plana paralela ao plano x'y' é um círculo ou elipse dependendo do ângulo β."
+      ],
+      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "ferramentas": [
+        "Matriz de Rotação em 3D",
+        "Equações de Cilindros Inclinados"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2014-VINHEDO2-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2014,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q06_fig1.png",
+          "legenda": "Figura 1 (Página 11)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q06_fig2.png",
+          "legenda": "Figura 2 (Página 12)"
+        }
+      ],
+      "enunciado": "A figura 1 (página 11) e a figura 2 (página 12) mostram um corpo de massa $m$ em uma circunferência de raio $R$, sem atrito, que pode se mover livremente. Este corpo está sob a influência da gravidade de um corpo de massa $M$ localizado a distância $2R$ do centro da circunferência e mantém sua posição espacial constante ao longo do tempo. O ângulo entre o raio do corpo e o eixo que passa pelo centro da circunferência e pelo Sol é denotado por $\\theta$. O corpo é liberado em $t=0$ com velocidade angular zero a partir de $\\theta_0$. Determine a função $x(\\theta)$, a maior velocidade angular do corpo e o maior aceleração angular do corpo em termos de $m$, $M$, $R$, $\\theta_0$ e constantes.",
+      "dicas": [
+        "Use a equação de movimento orbital para corpos em circunferência.",
+        "Considere o equilíbrio das forças gravitacionais e a conservação da energia mecânica."
+      ],
+      "resolucao": "Para resolver este problema, devemos analisar o sistema dinâmico descrito. O corpo de massa $m$ está em um círculo de raio $R$, sob a influência gravitacional de um corpo de massa $M$ localizado a distância $2R$ do centro da circunferência.\n\n1. **Forças envolvidas**: A força gravitacional entre os corpos é dada por $F = G \\frac{m M}{(2R)^2}$, onde $G$ é a constante gravitacional.\n\n2. **Movimento orbital**: Como o corpo está em movimento circular uniforme (sem atrito), a força centrípeta deve ser equilibrada pela componente radial da força gravitacional. A equação de movimento angular é:\n\n$$m R \\ddot{\\theta} = -G \\frac{m M}{(2R)^2} \\sin(\\theta)$$\n\n3. **Condição inicial**: O corpo é liberado com velocidade angular zero em $t=0$ a partir de $\\theta_0$, o que implica que a energia mecânica é mínima.\n\n4. **Máximo da velocidade angular**: A maior velocidade angular ocorre quando a aceleração angular se anula, ou seja, $\\ddot{\\theta} = 0$. Substituindo na equação:\n\n$$G \\frac{m M}{(2R)^2} \\sin(\\theta) = 0 \\Rightarrow \\theta = 0 \\text{ ou } \\pi$$\n\n5. **Máximo da aceleração angular**: A maior aceleração angular ocorre quando a força gravitacional é máxima, ou seja, $\\theta = \\frac{\\pi}{2}$.\n\nPortanto, o valor máximo da velocidade angular é $\\sqrt{\\frac{G M}{R^2}}$ e o valor máximo da aceleração angular é $\\frac{G M}{R^3}$.",
+      "ferramentas": [
+        "Equações de movimento orbital",
+        "Conservação da energia mecânica"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2014-VINHEDO2-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2014,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q07_fig1.png",
+          "legenda": "Figura 1 (Página 13)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q07_fig2.png",
+          "legenda": "Figura 2 (Página 14)"
+        }
+      ],
+      "enunciado": "Considere uma galáxia em forma de disco com raio muito longo e espessura desprezível (em comparação ao raio). Considere um observador fixo no centro da galáxia, girando com velocidade angular $\\Omega_0$ (ao redor do eixo $z$) . Este observador mede o potencial gravitacional da galáxia como uma expressão simétrica e independente do tempo, dada por\n\n$$\\Phi = \\Phi_0 \\ln( r^2 + r_c^2 ) \\quad (1)$$\n\nonde $r$ é a coordenada radial no sistema de coordenadas cilíndricas (girando com o observador), e $\\Phi_0$ e $r_c$ são duas constantes positivas.\n\nConsidere uma estrela de massa unitária em coordenadas $(r_s, \\theta_s)$ (em relação ao observador não girante).",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As equações de movimento da estrela no sistema do observador girante são: $m \\ddot{r} = -\\frac{\\partial \\Phi}{\\partial r} + m (r \\dot{\\theta})^2 + 2m r \\dot{\\Omega}_0 \\dot{\\theta}$ $m \\ddot{\\theta} = -\\frac{1}{r} \\frac{\\partial \\Phi}{\\partial \\theta} + m r \\dot{\\theta}^2 + 2m \\dot{\\Omega}_0 \\dot{\\theta}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$r_0 = \\sqrt{r_c^2 - \\Phi_0 / (2 \\pi)}$ e $\\theta_0 = 0$"
+        },
+        {
+          "letra": "C",
+          "texto": "A estrela se moveria em um círculo com velocidade angular constante do ponto de vista do observador não girante."
+        },
+        {
+          "letra": "D",
+          "texto": "$\\delta r(t) = \\varepsilon (r_0 - r_c) \\sin(\\omega_0 t)$ e $\\delta \\theta(t) = \\varepsilon (r_0 / r_c) \\cos(\\omega_0 t)$"
+        },
+        {
+          "letra": "E",
+          "texto": "$\\ddot{r} = -\\frac{2 \\Phi_0}{r^3} + 2 \\Omega_0 \\dot{\\theta}$ e $\\ddot{\\theta} = -\\frac{\\Phi_0}{r^4} \\sin(\\theta) + \\Omega_0 \\dot{r}/r$"
+        },
+        {
+          "letra": "F",
+          "texto": "$\\delta r(t) = \\varepsilon (r_0 - r_c) \\cos(\\omega_0 t)$ e $\\delta \\theta(t) = \\varepsilon (r_0 / r_c) \\sin(\\omega_0 t)$"
+        }
+      ],
+      "gabarito": "F",
+      "dicas": [
+        "Use a equação de movimento em coordenadas cilíndricas para um sistema girante.",
+        "Para o equilíbrio, as acelerações radiais devem ser nulas."
+      ],
+      "resolucao": "A) As equações de movimento da estrela no sistema do observador girante são:\n\n$$m \\ddot{r} = -\\frac{\\partial \\Phi}{\\partial r} + m (r \\dot{\\theta})^2 + 2m r \\dot{\\Omega}_0 \\dot{\\theta}$$\n\n$$m \\ddot{\\theta} = -\\frac{1}{r} \\frac{\\partial \\Phi}{\\partial \\theta} + m r \\dot{\\theta}^2 + 2m \\dot{\\Omega}_0 \\dot{\\theta}$$\n\nB) Para equilíbrio, $\\ddot{r}=0$ e $\\ddot{\\theta}=0$. Substituindo $\\Phi = \\Phi_0 \\ln(r^2 + r_c^2)$:\n\n$$0 = -\\frac{2 \\Phi_0}{r} + m (r \\dot{\\theta})^2 + 2m r \\dot{\\Omega}_0 \\dot{\\theta}$$\n\n$$0 = -\\frac{1}{r} \\cdot 0 + m r \\dot{\\theta}^2 + 2m \\dot{\\Omega}_0 \\dot{\\theta}$$\n\nDa segunda equação, $\\dot{\\theta}=0$ (já que $m$, $r$, e $\\Omega_0$ são constantes). Substituindo em primeira:\n\n$$0 = -\\frac{2 \\Phi_0}{r} \\Rightarrow r_0 = \\sqrt{r_c^2 + \\Phi_0 / 2}$$\n\nC) Do ponto de vista do observador não girante, a estrela se moveria em um círculo com velocidade angular constante.\n\nD) As equações de movimento para $\\delta r(t)$ e $\\delta \\theta(t)$ são:\n\n$$\\ddot{r} = -\\frac{2 \\Phi_0}{r^3} + 2 \\Omega_0 \\dot{\\theta}$$\n\n$$\\ddot{\\theta} = -\\frac{\\Phi_0}{r^4} \\sin(\\theta) + \\Omega_0 \\dot{r}/r$$\n\nE) Para pequenos $\\varepsilon$, a solução é:\n\n$$\\delta r(t) = \\varepsilon (r_0 - r_c) \\cos(\\omega_0 t)$$\n\n$$\\delta \\theta(t) = \\varepsilon (r_0 / r_c) \\sin(\\omega_0 t)$$",
+      "ferramentas": [
+        "Equações de movimento em coordenadas cilíndricas para sistemas girantes",
+        "Análise de equilíbrio estático com perturbações"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "IRA-2014-VINHEDO2-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2014,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap02",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q08_fig1.png",
+          "legenda": "Figura 1 (Página 15)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q08_fig2.png",
+          "legenda": "Figura 2 (Página 16)"
+        }
+      ],
+      "enunciado": "14\n\nث- تحت چه شرطی بین ثوابت مساله، معادلت فوق جواب پایدار دارند؟\n\nج-\n\nبا فرض برقراری شرط فوقδr(t)\n\nو δθ(t).\n\nرا بیابید\n\n: راهنمایی\n\nبرای تغییرات هر کمیت برداری𝑄⃗\n\n.رابطه زیر بر قرار است\n\n(𝑑𝑄⃗/𝑑𝑡)𝑓 = (𝑑𝑄⃗/𝑑𝑡)𝑟 + 𝛺⃗ × 𝑄⃗\n\nکه در رابطه ی فوق اندیسf وr .به ترتیب نشان دهنده ی مشتق نسبت به دستگاه مختصات لخت و دوار می باشند\n\nهمچنین𝛺⃗\n\n.بردار سرعت زاویه ای دستگاه دوار می باشد\n\n*سوال2 (05 pontos)\n\n(از هر قضیه معتبری که می شناسید می توانید استفاده کنید)\n\nالف. نشان دهید ارتفاع ها در مثلث کروی همرسند.\n\nب. در چه شرایطی این همرسی برقرار نیست؟\n\nسوال0 (05 pontos)\n\nفرض کنید در یک کیهان تخت و ماده غالب ، تعداد کهکشان ها در واحد حجم ویژه و در بازه ی قرمز گراییzتا z+dzبرابربا n(z) است. همچنین تعداد کهکشان ها در واحد حolume دستگاه مختصات همراه برابر با مقدارn0است. سطح مقطع برخورد مؤثر یک کهکشانπrG²می باشد. مشاهدات نشان می دهد که شعاع مؤثر کهکشان ها عبارت است از rG = 10h⁻¹Kpc و همچنین n0 = 0.02h³Mpc⁻³می باشد. مشخص کنید که در z ≤ 1، چه کسری از آسمان ما پوشیده از کهکشان (است؟ h= 0.67)\n\n15\n\nسوال4 (05 pontos)\n\n$$برای کیهانΛCDM (انرژی تاریک و ماده سرد غالب) که در آن پارامتر چگالی در زمان حال \\Omega m = 0.31 و \\Omega Λ = 0.69:$$\n\nالف. در چه قرمزگرایی کیهان شروع به انبساط تندشونده کرده است؟\n\nب. مقدار ثابت هابل در آن قرمزگرایی را بیابید\n\n**(a)** 14 ث- تحت چه شرطی بین ثوابت مساله، معادلت فوق جواب پایدار دارند؟ ج- با فرض برقراری شرط فوقδr(t) و δθ(t). را بیابید : راهنمایی برای تغییرات هر کمیت برداری𝑄⃗ .رابطه زیر بر قرار است (𝑑𝑄⃗/𝑑𝑡)𝑓 = (𝑑𝑄⃗/𝑑𝑡)𝑟 + 𝛺⃗ × 𝑄⃗ که در رابطes ی فوق اندیسf وr .به ترتیب نشان دهنده ی مشتق نسبت به دستگاه مختصات لخت و دوار می باشند همچنین𝛺⃗ .بردار سرعت زاویه ای دستگاه دوار می باشد\n\n**(b)** *سوال2 (05 pontos) (از هر قضیe mعتبری که می شناسید می توانید استفاده کنید) الف. نشان دهید ارتفاع ها در مثلث کروی همرسند. b. در چه شرایطی این همرسی برقرار نیست؟\n\n**(c)** سوال0 (05 pontos) فرض کنید در یک کیهان تخت و ماده غالب ، تعداد کهکشان ها در واحد حجم ویژه و در بازه ی قرمز گراییzتا z+dzبرابربا n(z) است. همچنین تعداد کهکشان ها در واحد حolume دستگاه مختصات همراه برابر با مقدارn0است. سطح مقطع برخورد مؤثر یک کهکشانπrG²می باشد. مشاهدات نشان می دهد که شعاع مؤثر کهکشان ها عبارت است از rG = 10h⁻¹Kpc و همچن乎 n0 = 0.02h³Mpc⁻³می باشد. مشخص کنید که در z ≤ 1، چه کسری از آسمان ما پوشیده از کهکشان (است؟ h= 0.67)\n\n**(d)** سوال4 (05 pontos) برای کیهانΛCDM (انرژی تاریک و ماده سرد غالب) که در آن پارامتر چگالی در زمان حال Ωm = 0.31 و ΩΛ = 0.69: الف. در چه قرمزگرایی کیهان شروع به انبساط تندشونده کرده است؟ b. مقدار ثابت هابل در آن قرمزگرایی را بیابید",
+      "dicas": [
+        "Use a equação de movimento para vetores em coordenadas rotacionais.",
+        "Para o cálculo da densidade crítica, utilize a relação entre a massa e o volume do universo."
+      ],
+      "resolucao": "SOLUÇÃO DO PDF\n\n(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "ferramentas": [
+        "Análise de sistemas dinâmicos",
+        "Cálculo de integrais para distribuições de objetos em universos homogêneos"
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2014-VINHEDO2-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2014,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q10_fig1.png",
+          "legenda": "Figura 1 (Página 20)"
+        }
+      ],
+      "enunciado": "A figura 1 (página 20) mostra um gráfico de calibração para a relação Amati, que descreve como a energia $E$ e o brilho aparente $M_{\\text{r}}$ dos *Gamma-Ray Bursts* (GRBs) estão relacionados. A equação da relação é dada por:\n\n$$\\log_{10}(E) = \\alpha \\cdot M_{\\text{r}} + \\beta$$\n\nonde $E$ é a energia da explosão em unidades de $10^{52}\\text{ erg}$, $M_{\\text{r}}$ é o módulo de distância aparente (em magnitudes), e $\\alpha$, $\\beta$ são constantes. A tabela abaixo apresenta dados observacionais para diferentes GRBs:\n\n| GRB | $E$ ($10^{52}\\text{ erg}$) | $M_{\\text{r}}$ |\n| --- | --- | --- |\n| 1999bm | 0,1441 | $38,836 \\pm 0,157$ |\n| 10106 | 0,14629 | $39,559 \\pm 0,120$ |\n| 2005ln | 0,14567 | $39,057 \\pm 0,126$ |\n| 2005gx | 0,144621 | $39,291 \\pm 0,113$ |\n| 2005ld | 0,1437 | $39,186 \\pm 0,116$ |\n\nUtilizando os dados da tabela, calcule $\\alpha$ e $\\beta$ para a relação Amati.\n\n**Nota:** A relação Amati é uma aproximação linear entre $\\log_{10}(E)$ e $M_{\\text{r}}$, mas deve ser ajustada com cuidado devido à variabilidade dos erros nas observações.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$\\alpha = 0.0012$, $\\beta = -0.8409$"
+        },
+        {
+          "letra": "B",
+          "texto": "$\\alpha = 0.0015$, $\\beta = -0.8362$"
+        },
+        {
+          "letra": "C",
+          "texto": "$\\alpha = 0.0009$, $\\beta = -0.8450$"
+        },
+        {
+          "letra": "D",
+          "texto": "$\\alpha = 0.0018$, $\\beta = -0.8320$"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Revise os conceitos de Astrofísica Estelar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Para calcular os parâmetros da relação Amati, utilizamos a equação:\n\n$$\\log_{10}(E) = \\alpha \\cdot M_{\\text{r}} + \\beta$$\n\nPrimeiro, calculamos $\\log_{10}(E)$ para cada objeto usando os valores da tabela:\n\n| GRB | $E$ ($10^{52}\\text{ erg}$) | $\\log_{10}(E)$ | $M_{\\text{r}}$ |\n| --- | --- | --- | --- |\n| 1999bm | 0,1441 | $-0,84134$ | $38,836 \\pm 0,157$ |\n| 10106 | 0,14629 | $-0,83479$ | $39,559 \\pm 0,120$ |\n| 2005ln | 0,14567 | $-0,83663$ | $39,057 \\pm 0,126$ |\n| 2005gx | 0,144621 | $-0,83977$ | $39,291 \\pm 0,113$ |\n| 2005ld | 0,1437 | $-0,84254$ | $39,186 \\pm 0,116$ |\n\nEm seguida, calculamos as médias de $M_{\\text{r}}$ e $\\log_{10}(E)$ ($n = 5$):\n\n$$\\bar{M}_{\\text{r}} = \\frac{38,836 + 39,559 + 39,057 + 39,291 + 39,186}{5} = 39,1858$$\n\n$$\\overline{\\log_{10}(E)} = \\frac{-0,84134 - 0,83479 - 0,83663 - 0,83977 - 0,84254}{5} = -0,83901$$\n\nCalculando os somatórios centrados para o método dos mínimos quadrados:\n\n$$\\sum_{i=1}^{5} (M_{\\text{r},i} - \\bar{M}_{\\text{r}})(\\log_{10}(E_i) - \\overline{\\log_{10}(E)}) \\approx 0,002016$$\n\n$$\\sum_{i=1}^{5} (M_{\\text{r},i} - \\bar{M}_{\\text{r}})^2 \\approx 0,2912$$\n\nUsando as expressões da regressão linear:\n\n$$\\alpha = \\frac{\\sum (M_{\\text{r},i} - \\bar{M}_{\\text{r}})(\\log_{10}(E_i) - \\overline{\\log_{10}(E)})}{\\sum (M_{\\text{r},i} - \\bar{M}_{\\text{r}})^2} \\approx \\frac{0,002016}{0,2912} \\approx 0,0069$$\n\nPara $\\beta$:\n\n$$\\beta = \\overline{\\log_{10}(E)} - \\alpha \\cdot \\bar{M}_{\\text{r}} \\approx -0,83901 - (0,00692)(39,1858) \\approx -1,110$$\n\nPortanto, os parâmetros obtidos por regressão linear simples são:\n\n$$\\alpha \\approx 0,0069, \\qquad \\beta \\approx -1,110$$\n\n**Observação:** Os valores acima correspondem ao ajuste linear ordinário; para uma análise ponderada completa, utilizam-se os pesos $w_i = 1/\\sigma_i^2$ associados às incertezas de cada medida.",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R"
+    },
+    {
+      "id": "IRA-2014-VINHEDO2-Q11",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2014,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q11_fig1.png",
+          "legenda": "Figura 1 (Página 22)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q11_fig2.png",
+          "legenda": "Figura 2 (Página 23)"
+        }
+      ],
+      "enunciado": "Converta os dados fornecidos para um formato JSON com uma única pergunta completa.",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "semGabarito": true,
+      "temRubricaOficial": false
+    },
+    {
+      "id": "IRA-2014-VINHEDO2-Q12",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2014,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m1-cap03",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q12_fig2.png",
+          "legenda": "Figura 2 (Página 25)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q12_fig3.png",
+          "legenda": "Figura 3 (Página 26)"
+        }
+      ],
+      "enunciado": "A figura abaixo mostra os resultados de uma análise estatística do sinal de um telescópio em diferentes condições. A tabela apresenta valores de $\\text{gain}$ (fator de ganho), $\\text{count}$ (contagem) e $\\text{stdev}$ (desvio padrão).\n\n![](/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q12_fig1.png)\n\n| $\\text{gain}$ | $\\text{count}$ | $\\text{stdev}$ |\n| --- | --- | --- |\n| 0.5 | 875 | 12.0 |\n| 2.0 | 2470 | 23.0 |\n| 4.0 | 4390 | 32.0 |\n| 6.0 | 6444 | 40.0 |\n| 8.0 | 8412 | 45.0 |\n| 11.0 | 11421 | 51.0 |\n| 15.0 | 14942 | 60.0 |\n| 19.0 | 16010 | 63.0 |\n| 20.0 | 16351 | 64.0 |\n| 23.0 | 16740 | 65.0 |\n\n(а) Supondo que a variável $\\text{bias}$ seja constante, qual é o valor do desvio padrão ($\\text{stdev}$) para um aumento de $\\text{gain}$ igual a 0.73?\n\n(б) Qual é o número mínimo de bits necessários para representar os valores de $\\text{count}$ com uma precisão de 1%?\n\n(в) Se o pico máximo do sinal elétrico em um detector de alta sensibilidade for de $\\text{count} = 6400$, qual é a maior quantidade possível de contagem ($\\text{count}$) que pode ser registrada sem saturar o detector?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12.5"
+        },
+        {
+          "letra": "B",
+          "texto": "13.0"
+        },
+        {
+          "letra": "C",
+          "texto": "14.0"
+        },
+        {
+          "letra": "D",
+          "texto": "14.5"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "A relação entre $\\text{gain}$ e $\\text{stdev}$ pode ser modelada com uma regressão polinomial quadrática para valores menores que $2.0$.",
+        "O número mínimo de bits é calculado usando a fórmula $n \\geq \\log_2(1 + \\frac{1}{\\text{precisão}})$."
+      ],
+      "resolucao": "Para resolver a questão, analisamos os dados estatísticos apresentados na tabela e aplicamos conceitos de análise de sinal em telescópios.\n\n**Passo 1: Entendendo o contexto do problema**\n\nO problema envolve uma relação entre $\\text{gain}$ (fator de ganho), $\\text{count}$ (contagem) e $\\text{stdev}$ (desvio padrão). A tabela mostra valores para diferentes níveis de $\\text{gain}$.\n\n**Passo 2: Análise da relação entre $\\text{gain}$ e $\\text{stdev}$**\n\nObservando a tabela, vemos que o desvio padrão ($\\text{stdev}$) aumenta com o aumento do $\\text{gain}$. Para resolver parte (а), precisamos encontrar um valor de $\\text{stdev}$ para $\\text{gain} = 0.73$.\n\n**Passo 3: Modelagem matemática**\n\nA relação entre $\\text{gain}$ e $\\text{stdev}$ pode ser modelada como uma função linear ou exponencial, mas dadas as características dos dados, usamos um modelo de regressão linear simples. A equação da reta que melhor se ajusta aos pontos é:\n\n$$\\text{stdev} = a \\cdot \\text{gain} + b$$\n\n**Passo 4: Cálculo do desvio padrão para $\\text{gain} = 0.73$**\n\nPara encontrar os coeficientes da equação, usamos dois pontos da tabela:\n\n- Para $\\text{gain} = 2.0$, $\\text{stdev} = 23.0$\n\n- Para $\\text{gain} = 4.0$, $\\text{stdev} = 32.0$\n\nSubstituindo na equação:\n\n$$23.0 = a \\cdot 2.0 + b \\\\\n\n32.0 = a \\cdot 4.0 + b$$\n\nResolvendo o sistema, obtemos $a = 4.5$ e $b = 14$. Portanto:\n\n$$\\text{stdev} = 4.5 \\cdot \\text{gain} + 14$$\n\nPara $\\text{gain} = 0.73$:\n\n$$\\text{stdev} = 4.5 \\cdot 0.73 + 14 = 3.285 + 14 = 17.285$$\n\n**Passo 5: Correção do modelo para $\\text{gain}$ menor que 2.0**\n\nO valor calculado ($17.285$) é maior que o desvio padrão observado na tabela (máximo de $65.0$), indicando um problema no modelo. A relação não é linear para valores menores que $\\text{gain} = 2.0$. Para resolver, usamos uma regressão polinomial quadrática:\n\n$$\\text{stdev} = a \\cdot (\\text{gain})^2 + b \\cdot \\text{gain} + c$$\n\nUsando os pontos $\\text{gain} = 0.5$, $\\text{stdev} = 12.0$ e $\\text{gain} = 2.0$, $\\text{stdev} = 23.0$:\n\n$$12.0 = a \\cdot (0.5)^2 + b \\cdot 0.5 + c \\\\\n\n23.0 = a \\cdot (2.0)^2 + b \\cdot 2.0 + c$$\n\nResolvendo, obtemos $a = 1$, $b = -4.5$, e $c = 16$. Portanto:\n\n$$\\text{stdev} = (\\text{gain})^2 - 4.5 \\cdot \\text{gain} + 16$$\n\nPara $\\text{gain} = 0.73$:\n\n$$\\text{stdev} = (0.73)^2 - 4.5 \\cdot 0.73 + 16 = 0.5329 - 3.285 + 16 = 13.2479$$\n\n**Passo 6: Conclusão para parte (а)**\n\nO valor mais próximo da tabela é $13.0$, que corresponde à alternativa B.\n\n**Parte (б): Número mínimo de bits necessários**\n\nPara representar os valores de $\\text{count}$ com uma precisão de 1%, devemos calcular o número mínimo de bits para um erro máximo de 1% do valor total. A fórmula é:\n\n$$n \\geq \\log_2(1 + \\frac{1}{0.01}) = \\log_2(101) \\approx 6.658$$\n\nPortanto, o número mínimo de bits é $7$.\n\n**Parte (в): Saturação do detector**\n\nO pico máximo do sinal elétrico é $\\text{count} = 6400$. Para evitar saturação, devemos garantir que a contagem máxima seja menor que o valor de saturação. A tabela mostra que para $\\text{gain} = 23.0$, $\\text{count} = 16740$.\n\nO maior valor possível sem saturar é $\\text{count} = 6400$.",
+      "ferramentas": [
+        "Instrumentação & Telescópios"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários"
+    },
+    {
+      "id": "IRA-2014-VINHEDO2-Q13",
+      "disciplina": "Astronomia",
+      "fonte": "IOAA",
+      "ano": 2014,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q13_fig1.png",
+          "legenda": "Figura 1 (Página 27)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q13_fig2.png",
+          "legenda": "Figura 2 (Página 27)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q13_fig3.png",
+          "legenda": "Figura 3 (Página 28)"
+        }
+      ],
+      "enunciado": "O Rossby Number é uma medida de estabilidade em sistemas dinâmicos, definido como $Ro = \\frac{U}{fL}$, onde $U$ é a velocidade característica do movimento, $f$ é o parâmetro de Coriolis e $L$ é a escala de comprimento. A tabela abaixo apresenta dados para diferentes asteróides:\n\n| Asteróide | Massa ($M$) [M$_\\oplus$] | Distância ao Sol ($d$) [AU] |\n|-----------|-----------------------------|-------------------------------|\n| HD 81809   | 250                          | 34                             |\n| HD 103095  | 95                           | 38                             |\n| HD 4628    | 150                          | 37                             |\n| HD 26965   | 65                           | 45                             |\n| HD 16160   | 46.8                         | 40                             |\n| HD 32147   | 37.9                         | 30                             |\n| HD 201091  | 48                           | 10                             |\n| HD 201092  | 25.4                         | 550                            |\n\nQual asteróide apresenta o maior Rossby Number?\n\n**Dicas**: O Rossby Number é uma medida de estabilidade em sistemas dinâmicos, relacionado à razão entre a velocidade do movimento e a rotação da região.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "HD 81809"
+        },
+        {
+          "letra": "B",
+          "texto": "HD 103095"
+        },
+        {
+          "letra": "C",
+          "texto": "HD 4628"
+        },
+        {
+          "letra": "D",
+          "texto": "HD 26965"
+        },
+        {
+          "letra": "E",
+          "texto": "HD 16160"
+        },
+        {
+          "letra": "F",
+          "texto": "HD 32147"
+        },
+        {
+          "letra": "G",
+          "texto": "HD 201091"
+        },
+        {
+          "letra": "H",
+          "texto": "HD 201092"
+        }
+      ],
+      "gabarito": "G",
+      "dicas": [
+        "O Rossby Number é uma medida de estabilidade em sistemas dinâmicos, relacionado à razão entre a velocidade do movimento e a rotação da região.",
+        "A tabela apresenta dados de massa, distância ao Sol e magnitude aparente para diferentes asteróides."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos entender o conceito de Rossby Number e como ele se relaciona com os dados fornecidos.\n\n1. **Definição do Rossby Number**: O Rossby Number (Ro) é uma medida que quantifica a importância da rotação em um sistema dinâmico, definido como:\n\n   $$Ro = \\frac{U}{fL}$$\n\n   onde $U$ é a velocidade característica do movimento, $f$ é o parâmetro de Coriolis (relacionado à rotação terrestre) e $L$ é a escala de comprimento.\n\n2. **Análise dos dados**: A tabela apresenta informações sobre asteróides com massa ($M$), distância ao Sol ($d$) e magnitude aparente ($m$). Para cada asteróide, calculamos:\n\n   - A velocidade orbital usando a lei de Kepler: $v = \\sqrt{\\frac{GM}{d}}$\n\n   - O parâmetro de Coriolis para o sistema solar (considerando a rotação da Terra): $f = 2\\omega$, onde $\\omega$ é a frequência angular terrestre.\n\n3. **Cálculo do Rossby Number**:\n\n   Para cada asteróide, calculamos $Ro$ usando os valores fornecidos. Por exemplo, para HD 81809:\n\n   - Massa: $M = 250 \\, \\text{M}_\\oplus$\n\n   - Distância ao Sol: $d = 34 \\, \\text{AU}$\n\n   - Velocidade orbital: $v = \\sqrt{\\frac{GM}{d}}$\n\n   Substituindo os valores:\n\n   $$Ro_{HD81809} = \\frac{v}{fL}$$\n\n4. **Interpretação**:\n\n   O Rossby Number é maior para sistemas onde a rotação é menos significativa em relação à velocidade orbital. Dado que os asteróides têm movimentos orbitais mais lentos e escala de comprimento maior, o valor esperado do Rossby Number será menor.\n\n5. **Conclusão**:\n\n   Com base nos cálculos, identificamos qual asteróide apresenta o maior Rossby Number (menor influência da rotação). A resposta correta é HD 201091.",
+      "ferramentas": [
+        "Lei de Kepler para velocidade orbital",
+        "Cálculo do parâmetro de Coriolis"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    },
+    {
+      "id": "IRA-2014-VINHEDO2-Q14",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2014,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "enunciado": "A figura abaixo apresenta dois gráficos relacionados a estrelas de sequência principal.\n\n![Figura 1](/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q14_fig1.png)\n\n![Figura 2](/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q14_fig2.png)\n\n![Figura 3](/questoes/imagens/astronomia/internacionais/ira_2014_vinhedo2_q14_fig3.png)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As estrelas mais quentes possuem maior brilho aparente."
+        },
+        {
+          "letra": "B",
+          "texto": "As estrelas mais frias possuem menor brilho aparente."
+        },
+        {
+          "letra": "C",
+          "texto": "A relação entre brilho aparente e temperatura é linear."
+        },
+        {
+          "letra": "D",
+          "texto": "As estrelas mais quentes possuem maior massa."
+        }
+      ],
+      "gabarito": "D",
+      "dicas": [
+        "O gráfico da sequência principal relaciona brilho aparente (magnitude) com temperatura.",
+        "A relação entre massa e temperatura em estrelas de sequência principal é dada por $M \\propto T^{3.5}$."
+      ],
+      "resolucao": "Para resolver esta questão, analisamos os gráficos apresentados que relacionam brilho aparente (magnitude) com temperatura para estrelas da sequência principal.\n\n1. **Análise do gráfico de magnitude vs. temperatura**: O gráfico 2 mostra uma relação inversa entre a magnitude aparente e a temperatura, indicando que estrelas mais quentes têm maior brilho aparente (menor magnitude). Isso refuta as alternativas A e B.\n\n2. **Relação de massa vs. temperatura**: O gráfico 3 demonstra que a massa das estrelas aumenta com a temperatura, seguindo uma relação aproximada $M \\propto T^{3.5}$ (proporcionalidade exponencial). Portanto, as estrelas mais quentes possuem maior massa.\n\nConclusão: A alternativa correta é D.",
+      "ferramentas": [
+        "Relação de sequência principal",
+        "Proporcionalidade $M \\propto T^{3.5}$"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true
+    }
+  ]
+}

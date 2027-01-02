@@ -1,0 +1,329 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2023-2023T1GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "CCD (10 pontos)\n\nJuventino possui uma placa CCD e a utiliza para observar uma estrela de magnitude 18,5 mag que cobre completamente 5 pixels do CCD. Nessa noite, os ruídos valem, em unidade de contagens,\n\n$\\sigma_1 = 10 \\cdot px$ e $\\sigma_2 = \\sqrt{5} \\cdot px \\cdot t$ (em que $px$ é o número de pixels, $t$ o tempo de integração, em segundos). Considerando que foi detectada uma taxa de 1 contagem/s para uma outra estrela de magnitude 21 mag, encontre qual deve ser o tempo de integração para, nessa observação, obter uma razão sinal-ruído de 5.\n\nDica: o ruído total é dado por\n\n$\\sigma_t = \\sqrt{\\sum_{i=1}^{f} \\sigma_i^2}$",
+      "dicas": [
+        "Use a relação de magnitude para fluxo: $F_1 = F_0 \\cdot 10^{(m_0 - m_1)/2.5}$",
+        "O ruído total é calculado como raiz quadrada da soma dos quadrados dos ruídos individuais"
+      ],
+      "resolucao": "Solução:\n\nPrimeiro, podemos encontrar qual o fluxo, em contagens/s, que chega no CCD da estrela sendo observada:\n\n$m_1 = -2.5 \\log_{10} \\left(\\frac{F_1}{F_0}\\right) + m_0$\n\nOnde $m_1 = 18,5$ e $F_1$ é a magnitude da estrela que observamos e seu fluxo, respectivamente, e $m_0 = 21$ e $F_0$ é a magnitude da estrela que usamos como referência e seu fluxo. Assim:\n\n$F_1 = 10^{-\\frac{18.5 - 21}{2.5}} \\cdot F_0 = 10 \\, \\text{contagens/s}$\n\nAgora, sabendo que a estrela cobre 5 pixels e que a razão sinal-ruído é dada por $\\mathrm{SNR} = \\frac{F \\cdot t}{\\sigma_t}$, teremos:\n\n$5 = \\frac{10t}{\\sqrt{(10 \\cdot 5)^2 + (5t \\cdot 5)^2}}$\n\nRearranjando e elevando ambos os lados ao quadrado:\n\n$10^2 t^2 = 6.25 \\cdot 10^4 + 6.25 \\cdot 10^2 t$",
+      "ferramentas": [
+        "Relação de magnitude e fluxo (escala fotométrica)",
+        "Cálculo de sinal-ruído para observações CCD"
+      ],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2023-2023T1GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "enunciado": "2. Poluição Atmosférica (10 pontos)\n\nSulistinha, um infeliz astrônomo do ano 3000, observava o céu de seu apartamento de 5m². As únicas estrelas visíveis eram Canopus, próxima ao zênite, e Sírius, a uma altura de 60°. Devido à poluição, Canopus estava duas vezes mais brilhante que Sírius. Sabendo disso, qual a fração aproximada da energia solar que chega à superfície, em relação à energia total que incide na alta atmosfera, quando o Sol está a pino?\n\nDados: Magnitudes de Canopus e Sírius, corrigidas pela absorção atmosférica, são, respectivamente, $m_C,0 = -0.74$ e $m_S,0 = -1.46$.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "$\\frac{1}{2} \\times 10^{-3}$"
+        },
+        {
+          "letra": "B",
+          "texto": "$\\frac{1}{5} \\times 10^{-4}$"
+        },
+        {
+          "letra": "C",
+          "texto": "$\\frac{1}{2} \\times 10^{-4}$"
+        },
+        {
+          "letra": "D",
+          "texto": "$\\frac{3}{5} \\times 10^{-4}$"
+        }
+      ],
+      "gabarito": "C",
+      "dicas": [
+        "Use a relação entre magnitude aparente e brilho para calcular a fração de energia solar que chega à superfície.",
+        "A diferença de altura das estrelas influencia o brilho através da absorção atmosférica."
+      ],
+      "resolucao": "Solução:\n\nA drástica diminuição do brilho dessas estrelas se dá pela absorção atmosférica somada a diferença de altura dos astros. Dessa forma, podemos escrever que\n\n$$m_C = m_{C,0} + k \\sec z_C$$\n\n$$m_S = m_{S,0} + k \\sec z_S$$\n\nSubtraindo as equações temos:\n\n$$m_C - m_S = m_{C,0} - m_{S,0} + k(\\sec z_C - \\sec z_S)$$\n\nPelo que foi dado no enunciado, podemos calcular a diferença entre as magnitudes observadas de Canopus e Sírius:\n\n$$m_C - m_S = -2.5 \\log_10 \\left( \\frac{F_C}{F_S} \\right)$$\n\nCom isso,\n\n$$-2.5 \\log_{10}(2) = m_{C,0} - m_{S,0} + k(\\sec z_C - \\sec z_S)$$\n\nPortanto, a fração de energia solar que de fato chega até a superfície é:\n\n$$F_d = F_{d,0} \\times 1.56 \\times 10^{-4}$$",
+      "ferramentas": [
+        "Relação entre magnitude aparente e brilho ($m = -2.5 \\log_10 (F) + c$)",
+        "Função secante para calcular a absorção atmosférica"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true
+    },
+    {
+      "id": "TREIN-2023-2023T1GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Instrumentação & Telescópios",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "3. Telescópio Misterioso (15 pontos)\n\nUm dia, Bruno estava caminhando pelas ruas de Munique e encontrou um telescópio muito interessante. Fascinado, ele quis saber a razão focal do telescópio. Contudo, não havia nenhuma marcação, e os únicos objetos disponíveis eram um cronômetro e uma ocular de 25 mm com campo de visão de 45°.\n\nBruno decidiu colocar sua ocular no telescópio e realizar os seguintes testes:\n\nI. Bruno apontou o telescópio para Enif (δ = 9,87°N; α = 21h44min) e determinou que a estrela demorava 4min20s para cruzar o campo de visão.\n\nII. Após apontar para vários objetos do céu profundo, Bruno concluiu que a maior magnitude que podia ser vista pelo telescópio era +12,15. Bruno optou por assumir que a eficiência de transmissão era de 100%.\n\nQual foi a razão focal obtida por Bruno? Considere que a magnitude limite do olho humano é igual a +6,0 e o diâmetro da pupila é igual a 6,0 mm.",
+      "dicas": [
+        "O campo de visão (FOV) é calculado como $\\text{FOV} = \\frac{t_{trânsito}}{23h56min}$ para estrelas fixas.",
+        "A magnitude limite do olho humano é +6,0 e a eficiência de transmissão é 100%."
+      ],
+      "resolucao": "Solução:\n\nCom base no primeiro teste deve ser utilizado para determinar o campo de visão do telescópio:\n\n$\\text{FOV}_{telescópio} = \\frac{t_{trânsito}}{23h56min} \\cdot \\cos(9.87^\\circ) \\cdot 360^\\circ$\n\n$\\text{FOV}_{telescópio} = \\frac{4m20s}{23h56min} \\cdot \\cos(9.87^\\circ) \\cdot 360^\\circ$\n\n$\\text{FOV}_{telescópio} = 1.07^\\circ$\n\nUtilizando o campo de visão da ocular, é possível calcular o aumento:\n\n$m = \\frac{\\text{FOV}_{ocular}}{\\text{FOV}_{telescópio}}$\n\n$m = \\frac{45^\\circ}{1.07^\\circ}$\n\n$m = 42.0$\n\nO próximo passo é determinar a distância focal da objetiva:\n\n$m = \\frac{f_{objetiva}}{f_{ocular}}$\n\n$f_{objetiva} = m \\cdot f_{ocular}$\n\n$f_{objetiva} = 42.0 \\cdot 25 \\times 10^{-3}$\n\n$f_{objetiva} = 1.05 \\, \\text{m}$\n\nCom base na magnitude limite, é possível determinar o diâmetro da objetiva:\n\n$m_{olho} - m_{obj} = -2.5 \\cdot \\log\\left(\\frac{d^2_{objetiva}}{d^2_{olho}}\\right)$\n\n$m_{olho} - m_{obj} = -5 \\cdot \\log\\left(\\frac{d_{objetiva}}{d_{olho}}\\right)$\n\n$d_{objetiva} = d_{olho} \\cdot 10^{\\frac{m_{obj}-m_{olho}}{5}}$\n\n$d_{objetiva} = 6 \\times 10^{-3} \\cdot 10^{\\frac{12.15-6.0}{5}}$\n\n$d_{objetiva} = 0.102 \\, \\text{m}$\n\nRazão focal:\n\n$\\frac{f}{D} = \\frac{1.05}{0.102}$",
+      "ferramentas": [
+        "Cálculo do campo de visão usando tempo de transição",
+        "Relação entre magnitudes e diâmetro (m = -2.5 log(d^2))",
+        "Fórmula da razão focal ($\\frac{f}{D}$)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Determinar o campo de visão do telescópio usando a transição da estrela Enif",
+          "peso": 40
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular o aumento do telescópio usando o campo de visão da ocular",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Determinar a distância focal da objetiva usando o aumento e a distância focal da ocular",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular o diâmetro da objetiva usando a magnitude limite",
+          "peso": 15
+        },
+        {
+          "id": "c5",
+          "etapa": "Calcular a razão focal usando os valores obtidos",
+          "peso": 5
+        }
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2023-2023T1GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Moonfall (15 pontos)\n\nConsidere um cenário (felizmente fictício) no qual um imenso asteroide colide frontalmente com a Lua de forma perfeitamente inelástica. Considere o asteroide uma esfera de diâmetro $D \\approx 750\\text{ km}$ composto por rocha de densidade $\\rho \\approx 2{,}70\\text{ g/cm}^3$. Despreze a atração gravitacional que a Terra e a Lua exercem no asteroide, considere que ambas as órbitas da Lua ao redor da Terra e da Terra ao redor do Sol são circulares e se dão no mesmo sentido; negligencie as massas da Lua e do asteroide em comparação com a massa da Terra.\n\n**(a)** (10 pontos) Seja $V$ o módulo da velocidade do asteroide em relação ao Sol. Determine o intervalo $[V_{\\min}, V_{\\max}]$ para $V$ de modo que, logo após a colisão, a Lua pare em relação à Terra. Considere que o raio orbital da Lua em torno da Terra é negligenciável em relação ao raio orbital da Terra em torno do Sol.\n\n**(b)** (5 pontos) Assumindo $V_{\\min} \\leq V \\leq V_{\\max}$, estime o tempo necessário, em dias, para a Lua se chocar com a Terra, contado a partir do impacto.",
+      "dicas": [
+        "Considere que a velocidade orbital da Terra em torno do Sol é constante e conhecida (29,787 km/s).",
+        "A colisão pode ocorrer em dois pontos diferentes na órbita terrestre: quando a Lua está entre o Sol e a Terra (L1) ou quando a Terra está entre o Sol e a Lua (L2)."
+      ],
+      "resolucao": "Solução:\n\n**(a)** Denote por $V_L$ a velocidade da Lua em sua órbita ao redor do nosso planeta e $M_L$ a sua massa. Seja $V_{\\text{rel}} = |\\vec{V}_{\\text{rel}}|$ o módulo da velocidade do asteroide em relação à Terra.\n\nConservando o momento linear do sistema Lua + asteroide logo antes e logo após a colisão, no referencial da Terra, vale que:\n\n$$p_{\\text{antes}} = p_{\\text{depois}}$$\n\nComo a Lua deve parar em relação à Terra após a colisão, $p_{\\text{depois}} = 0$. Logo:\n\n$$m V_{\\text{rel}} - M_L V_L = 0 \\implies m V_{\\text{rel}} = M_L V_L \\implies V_{\\text{rel}} = \\frac{M_L}{m} V_L$$\n\nSabendo que $m = \\rho \\cdot \\frac{4}{3}\\pi (D/2)^3$ e substituindo, temos:\n\n$$V_{\\text{rel}} = \\frac{6 M_L}{\\pi \\rho D^3} V_L$$\n\nSabemos que $V_L = \\sqrt{\\frac{G M_\\oplus}{a_L}}$, onde $M_\\oplus$ é a massa da Terra e $a_L$ é o raio orbital da Lua. Substituindo os valores numéricos:\n\n$$V_{\\text{rel}} = \\frac{6 \\cdot 7{,}35 \\times 10^{22}}{\\pi \\cdot 2{,}70 \\times 10^3 \\cdot (750 \\times 10^3)^3} \\sqrt{\\frac{6{,}67 \\times 10^{-11} \\cdot 5{,}98 \\times 10^{24}}{3{,}84 \\times 10^8}} \\approx 125{,}6\\text{ km/s}$$\n\nComo estamos interessados apenas no módulo $V_{\\text{rel}}$, já assumimos que as velocidades da Lua e do asteroide têm sentidos contrários ao escrever a conservação do momento.\n\nSabemos, então, que o sentido de $\\vec{V}_{\\text{rel}}$ é contrário ao de $\\vec{V}_L$. No entanto, a orientação exata da velocidade do asteroide em relação ao Sol pode variar, dependendo do ponto na órbita da Lua onde o impacto ocorre. Acompanhe o seguinte esquema:\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q04_fig1.png)\n\nNo esquema, $S$ é o Sol, $T$ a Terra e $L$ a Lua. O asteroide está em laranja:\n\n- Posição $L_1$: associada à configuração em que a Lua está entre o Sol e a Terra.\n- Posição $L_2$: associada à configuração em que a Terra está entre o Sol e a Lua.\n\nO sentido da velocidade angular da Terra em torno do Sol, $\\omega$, também está indicado na figura. Os vetores em azul correspondem às velocidades da Lua no referencial da Terra, enquanto os vetores laranja se referem às velocidades máxima e mínima do asteroide no referencial do Sol.\n\nConsiderando o raio orbital da Lua muito menor do que o da Terra ($a_L \\ll a_\\oplus$), na mudança de referencial, temos:\n\n$$\\vec{V}_{\\text{asteroide,Sol}} = \\vec{V}_{\\text{asteroide,Terra}} + \\vec{V}_\\oplus = \\vec{V}_{\\text{rel}} + \\vec{V}_\\oplus$$\n\nPara $V_{\\max}$: $\\vec{V}_{\\text{rel}}$ deve estar no mesmo sentido de $\\vec{V}_\\oplus$ (ou seja, $\\vec{V}_L$ contrário a $\\vec{V}_\\oplus$), o que corresponde à colisão ocorrendo em $L_1$. Sendo assim:\n\n$$V_{\\max} = V_{\\text{rel}} + V_\\oplus$$\n\nPara $V_{\\min}$: $\\vec{V}_{\\text{rel}}$ deve estar no sentido oposto de $\\vec{V}_\\oplus$ (ou seja, $\\vec{V}_L$ no mesmo sentido de $\\vec{V}_\\oplus$), o que corresponde à colisão ocorrendo em $L_2$. Sendo assim:\n\n$$V_{\\min} = V_{\\text{rel}} - V_\\oplus$$\n\nSabemos que $V_\\oplus = \\sqrt{\\frac{G M_\\odot}{a_\\oplus}} \\approx 29{,}787\\text{ km/s}$. Substituindo os valores numéricos:\n\n$$V_{\\max} \\approx 125{,}6 + 29{,}787 \\approx 155\\text{ km/s}$$\n\n$$V_{\\min} \\approx 125{,}6 - 29{,}787 \\approx 95{,}8\\text{ km/s}$$\n\nPortanto, o intervalo é $[95{,}8\\text{ km/s},\\; 155\\text{ km/s}]$.\n\n**(b)** Uma vez que $R_\\oplus, R_L \\ll a_L$, podemos considerar a trajetória em linha reta da Lua (mais precisamente, da Lua + asteroide) em sua queda como sendo uma elipse degenerada de eixo maior $2a = a_L$, com um dos focos na Terra (pois $M_\\oplus \\gg M_L + M_{\\text{asteroide}}$). Sendo $T$ o período de uma volta completa na elipse, temos, pela terceira lei de Kepler:\n\n$$\\frac{T^2}{a^3} = \\frac{4\\pi^2}{G M_\\oplus} \\implies T = 2\\pi \\sqrt{\\frac{(a_L/2)^3}{G M_\\oplus}} = \\pi \\sqrt{\\frac{a_L^3}{2 G M_\\oplus}}$$\n\nComo o tempo de queda equivale a meio período, temos:\n\n$$\\Delta t = \\frac{T}{2} = \\pi \\sqrt{\\frac{a_L^3}{8 G M_\\oplus}}$$\n\nSubstituindo os valores numéricos:\n\n$$\\Delta t = \\pi \\sqrt{\\frac{(3{,}84 \\times 10^8)^3}{8 \\cdot 6{,}67 \\times 10^{-11} \\cdot 5{,}98 \\times 10^{24}}} \\approx 4{,}18 \\times 10^5\\text{ s} \\approx 4{,}86\\text{ dias}$$",
+      "ferramentas": [
+        "Conservação do momento linear em colisões inelásticas",
+        "Terceira lei de Kepler (para órbitas circulares)",
+        "Cálculo da velocidade orbital para corpos em movimento circular"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2023-2023T1GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "5. Gigante Bismarck (20 pontos)\n\nDurante sua visita ao Telescópio do Polo Sul, a astrônoma reptiliana Giulia decidiu ir ao Polo Sul geográfico para observar o céu noturno. Ao chegar lá, se deparou com um pequeno gigante chamado Bismarck, que dizia ter centenas de milhares de anos e já ter visto todas as estrelas do céu, tanto do norte quanto do sul, apesar de nunca ter deixado o Polo Sul geográfico. Curiosa para saber se o gigante falava a verdade, Giulia calculou a menor altura que possibilitaria tal feito (enxergar todas as estrelas do céu sem sair do Polo Sul). Considere que a Terra é aproximadamente esférica.\n\n(a) (7 pontos) Qual foi a altura mínima $h_{\\text{min}}$ que ela encontrou?\n\nGiulia fica maravilhada com as redondezas, e, por ter uma vida muito mais longa que a de um terráqueo, decide ficar lá por centenas de milhares de anos. No entanto, ela faz questão de ver seu satélite favorito, Shojiro. Para essa questão, assuma que Shojiro orbita com inclinação orbital de $\\theta \\approx 10^\\circ$ (em relação ao equador terrestre atual) e altura de $h = 40000 \\text{ km}$ (em relação à superfície), e que a órbita de Shojiro é invariante com o tempo.\n\n(b) (13 pontos) Qual a altura angular máxima com que Giulia observará Shojiro?",
+      "dicas": [
+        "Use a relação entre o raio terrestre e a altura mínima para enxergar todas as estrelas do céu.",
+        "Calcule a distância angular máxima usando leis dos cossenos."
+      ],
+      "resolucao": "Solução:\n\n(a) Conforme o Polo Sul Geográfico (consequentemente Bismarck) gira entorno do Polo Sul Eclíptico, a linha do horizonte norte descreverá um cone de revolução:\n\n![Figura 1 (Página 10)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q05_fig1.png)\n\nPerceba que todas as direções internas ao ângulo sólido do vértice do cone não poderão ser enxergadas por Bismarck. O caso limite para que o gigante enxergue todas as estrelas do céu, incluindo aquelas no Polo Eclíptico Norte, é quando o cone se degenera em um cilindro:\n\nA altura $H$ dele, portanto, pode ser calculada por:\n\n$$\\sin p\\varepsilon q = \\frac{R'}{R' + H}$$\n\n$$H = R' \\left( \\frac{1}{\\sin p\\varepsilon q} - 1 \\right)$$\n\n$H = 9,65 \\times 10^6 \\text{ m}$\n\n(b) A situação de maximização da altura é a seguinte:\n\n![Figura 3 (Página 11)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q05_fig3.png)\n\nAplicando duas leis dos cossenos:\n\n$$d = \\sqrt{R'^2 + (R' + h)^2 - 2 \\cdot R' \\cdot (R' + h) \\cdot \\cos(90^\\circ - 2\\varepsilon - i)}$$\n\n$$d = 4,1 \\times 10^7 \\text{ m}$$\n\n$$\\cos(z) = \\frac{(R' + h)^2 - R'^2 - d^2}{2 \\cdot R' \\cdot d}$$\n\n$$\\cos(z) = 0,7885$$\n\n$z = 38^\\circ$\n\nA altura máxima, portanto, é $52^\\circ$.\n\n![Figura 2 (Página 11)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q05_fig2.png)",
+      "ferramentas": [
+        "Geometria esférica",
+        "Leis dos cossenos"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2023-2023T1GA-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Por volta das 19h00min do dia 12/04/2023, a Estação Espacial Internacional (EEI) passará próximo à cidade de Barra do Piraí (latitude $\\phi_B = 22^\\circ 28'1\"$ e longitude $\\lambda_B = 43^\\circ 50'1\"$), atingindo uma magnitude de até -3.2 mag. Quando observadores em Barra do Piraí veem a EEI em sua máxima altura angular, a estação estará sobrevoando um ponto P de coordenadas geográficas $\\phi_P = 20^\\circ 28'1\"$, $\\lambda_P = 41^\\circ 41'1\"$.\n\nPara os itens a seguir, despreze a rotação da Terra e considere que a órbita da EEI seja circular e de altitude constante igual a H = 408 km.\n\n**(a)** Qual é a distância angular $\\theta$, ao longo da superfície da Terra, entre a cidade de Barra do Piraí e o ponto P?\n\n**(b)** Calcule a máxima altura angular $h$ atingida nessa passagem pela EEI para os observadores em Barra do Piraí.\n\n**(c)** Calcule a separação angular $\\Delta A$ entre o ponto do nascer e do ocaso da EEI nessa passagem vista por observadores em Barra do Piraí.",
+      "dicas": [
+        "Use coordenadas geográficas para calcular distâncias angulares.",
+        "A altitude constante da EEI permite simplificar a geometria esférica."
+      ],
+      "resolucao": "Solução:\n\na) Aplicando a lei dos cossenos ao triângulo esférico cujos vértices são o ponto P, a cidade de Barra do Piraí e o Polo Norte, obtemos:\n\n$$cosp\\theta q = sinpϕ_B q sinpϕ_P q + cospϕ_B q cospϕ_P q cosp∆\\lambda q$$\n\nPortanto: θ = 2,83\".\n\nb) A seguir está um esquema da situação de máxima altura:\n\nAplicando a lei dos cossenos nesse triângulo:\n\n$$sinp\\theta q / (R + H) = sin(90° + h)$$\n\nLogo: h = 50,0\".\n\nc) Primeiramente, calcularemos a separação angular η entre Barra do Piraí e o ponto Q sobre o qual a EEI estará sobrevoando quando um observador em Barra ver a estação em seu horizonte. Por trigonometria básica, temos:\n\n![Figura 2 (Página 13)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q06_fig2.png)\n\ncospηq = R / (R + H)\n\nCom esse ângulo, podemos encontrar a separação ∆A através do triângulo esférico abaixo: (O plano verde acima é o plano do horizonte de Barra do Piraí). Pela lei dos quatro elementos:\n\n![Figura 3 (Página 14)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q06_fig3.png)\n\n$$cotpηq sinp\\theta q = cotp90°q sin(∆A/2) + cos(∆A/2) cosp\\theta q$$\n\nPortanto: ∆A = 2 arccos(tan θ / tan η).\n\n![Figura 1 (Página 13)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q06_fig1.png)",
+      "ferramentas": [
+        "Lei dos cossenos esférica",
+        "Geometria esférica para alturas angulares"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2023-2023T1GA-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap03",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "7. Boa janta! (30 pontos)\n\nApós se irritar com questionamentos sobre um uso diferenciado de anzóis, Jânio Bojânio decide tirar férias jantando no planeta KLFK. O planeta em questão possui uma lua que o orbita no mesmo plano de seu equador celeste e tem uma atmosfera muito espessa e densa, que funciona como uma grande casca esférica que envolve o planeta. Como Jânio achou a lua absurdamente bonita, a janta só será boa se ele puder observar o satélite natural durante toda a refeição, assim ajude Jânio a desfrutar de uma janta sem cálculos ou anzóis!\n\n**(a)** (4 pontos) Chegando no sistema de KLFK, Jânio nota que uma estrela de que gosta muito, Uapyle, tem magnitude aparente igual a 0 quando vista do espaço próximo do planeta. Entretanto, ao pousar no planeta, a estrela, a qual estava no zênite, teve sua magnitude aumentada para 4,34. Calcule a profundidade óptica no zênite da atmosfera de KLFK.\n\n**(b)** (14 pontos) Jânio obteve a informação de um habitante de KLFK, Bpizza, de que a lua tem magnitude igual a $m_z \\approx 2$ quando vista no zênite. Sabendo que a atmosfera de KLFK é homogênea e tem altura de $H \\approx 500\\text{ km}$, e que KLFK tem raio $R_p \\approx 5100\\text{ km}$, calcule qual a distância zenital máxima que ainda permite a observação lunar, tendo em vista que a atmosfera não apresenta refração atmosférica por alguma razão desconhecida. Considere que os olhos de Jânio funcionam em KLFK do mesmo jeito que na Terra; como Jânio gosta de precisão, nem pense em aproximar a atmosfera para um plano! Dica: a profundidade óptica é proporcional à distância percorrida pelos raios de luz em um meio com opacidade constante.\n\n**(c)** (12 pontos) O jantar está acontecendo no Pnamá, localizado no equador do planeta. Calcule qual é o intervalo de tempo em que Jânio consegue ver a lua nessas condições. Saiba que o planeta tem raio de $R_p \\approx 5100\\text{ km}$ e um dia sideral de 10 h; o raio da órbita circular da lua é $R_L \\approx 2.10^8\\text{ m}$, o período orbital da lua é de 175 h, e que a lua gira no mesmo sentido de rotação de KLFK. Lembre-se de que Jânio não está no centro da esfera celeste dada a proximidade da lua com o planeta.",
+      "dicas": [
+        "Revise os conceitos de Carta Celeste & Observação.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n(a) Se o fluxo da estrela no espaço perto de KLFK é $F_0$, então o fluxo visto no zênite na superfície do planeta é $F = F_0 e^{-\\tau_z}$. Por Pogson temos:\n\n$$m - m_0 = -2,5 \\log_{10}\\left(\\frac{F_0 e^{-\\tau_z}}{F_0}\\right)$$\n\n$$m - m_0 = -2,5 \\log_{10} (e^{-\\tau_z})$$\n\n$$m - m_0 = 2,5 \\tau_z \\log_{10}(e)$$\n\n$$\\tau_z = \\frac{m - m_0}{2,5 \\log_{10}(e)}$$\n\nEm que $m$ é a magnitude de Uapyle vista do planeta e $m_0$ é a magnitude de Uapyle vista do espaço.\n\nDaí concluímos que:\n\n$$\\tau_z = 4$$\n\n(b) Vamos começar analisando a situação por um esquema:\n\n![Figura 1 (Página 15)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q07_fig1.png)\n\nPara alguns ângulos ou distâncias demos nomes arbitrários, apenas note que $z_1 = 180^\\circ - z$. Agora, vamos isolar apenas um triângulo dessa figura:\n\nO fluxo vindo da lua no zênite é $F_z = F_0 e^{-\\tau_z}$. Já o fluxo que Jânio recebe é $F_{lim} = F_0 e^{-\\tau_{lim}}$. Por Pogson temos:\n\n$$m_z - m_{lim} = -2,5 \\log_{10}\\left(\\frac{F_z}{F_{lim}}\\right)$$\n\n$$m_z - m_{lim} = -2,5 \\log_{10}\\left(\\frac{F_0 e^{-\\tau_z}}{F_0 e^{-\\tau_{lim}}}\\right)$$\n\n$$m_z - m_{lim} = -2,5 \\log_{10}(e^{\\tau_{lim} - \\tau_z})$$\n\n$$m_z - m_{lim} = -2,5 (\\tau_{lim} - \\tau_z) \\log_{10}(e)$$\n\n$$\\tau_{lim} = \\tau_z + \\frac{m_z - m_{lim}}{2,5 \\log_{10}(e)}$$\n\nUsando o fato de que a profundidade óptica é proporcional à distância que a luz percorre se estivermos em um meio com opacidade constante podemos utilizar a seguinte relação (chamamos de $x$ a distância que queremos encontrar):\n\n$$\\frac{\\tau_z}{\\tau_{lim}} = \\frac{H}{x}$$\n\ndentro da atmosfera de KLFK.\n\nAplicando a lei dos cossenos temos:\n\n$$(R_p + H)^2 = R^2_p + x^2 - 2 R_p x \\cos z_1$$\n\n$$\\cos z_1 = \\frac{R^2_p + x^2 - (R_p + H)^2}{2 R_p x}$$\n\n$$z_1 = 116,9^\\circ$$n\n\nLogo,\n\n$z = 63,1^\\circ$\n\n(c) Agora vamos usar o outro triângulo do esquema do item anterior:\n\n![Figura 3 (Página 17)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q07_fig3.png)\n\nAplicando a lei dos senos temos:\n\n$$\\frac{\\sin z_1}{R_L} = \\frac{\\sin \\alpha}{R_p}$$\n\n$$\\alpha = 1,3^\\circ$$\n\nPela soma dos ângulos internos do triângulo:\n\n$180^\\circ - z_1 - \\alpha = \\theta$\n\n$\\theta = 61,8^\\circ$\n\nPerceba que o ângulo que encontramos é justamente o ângulo que a lua percorre na metade do tempo total de visibilidade dela, assim basta sabermos qual é a velocidade angular aparente dela no céu e poderemos encontrar o tempo procurado usando $t = \\frac{2\\theta}{\\omega_{ap}}$.\n\nComo KLFK rotaciona no mesmo sentido que a lua, podemos encontrar $\\omega_{ap}$ subtraindo a velocidade angular da lua da velocidade angular de KLFK, assim:\n\n$$\\omega_{ap} = \\frac{2\\pi}{P_{rot}} - \\frac{2\\pi}{P_{lua}}$$\n\nt $= \\frac{2\\theta}{\\omega_{ap}}$$t = $3,64\\text{ h}$$Assim, encontramos que Jãnio pode ter uma boa janta durante$$3,64\\text{ h}$$!$\n\n![Figura 2 (Página 16)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q07_fig2.png)",
+      "ferramentas": [
+        "Carta Celeste & Observação"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "origemCartaNaTeorica": true,
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2023-2023T1GA-Q08",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Da Terra ao Sol (45 pontos)\n\nCom o objetivo de estudar mais a fundo a fotosfera do Sol, um certo grupo de cientistas decide construir uma vela solar que ficaria estacionária, no espaço, 6,30 milhões de quilômetros acima da superfície da estrela. Como essa vela ficará submetida a uma temperatura de 4430 K em sua posição final, ela é feita de um material com alto ponto de fusão, coeficiente de dilatação superficial β ≈ 9,00 × 10⁻⁶ K⁻¹ e superfície perfeitamente refletora. Além disso, ela ficará sempre voltada para a estrela, de forma que a luz chegue perpendicularmente à sua superfície. Por fim, a maior parte da massa da vela está concentrada em um computador de 8 kg em seu centro. Para os cálculos abaixo, desconsidere o arrasto e a atração gravitacional dos planetas.\n\n**(a)** (10 pontos) Ajude esses cientistas e calcule com qual área essa vela precisa ser fabricada, considerando que a confecção será feita em um laboratório na Terra, a uma temperatura de 15°C. Devido a um erro em sua construção, a vela foi fabricada com aproximadamente 95% da área calculada no item anterior.\n\n**(b)** (15 pontos) Suponha que a vela parta do repouso na posição em que fora inicialmente projetada para se manter em equilíbrio. Considerando, a priori, que a temperatura não varia em função da distância à estrela, estime quanto tempo demoraria para que a vela chegue à fotosfera. Na verdade, uma análise mais detalhada deve considerar que a temperatura, de fato, varia em função da distância à estrela. Podemos considerar que, dentro de uma faixa, essa relação segue a função: T = T₁ - q · r² · (r - r₀). Em que T₁, q e r₀ são constantes, e r é a distância até o centro da estrela.\n\n**(c)** (13 pontos) Sabe-se que o movimento, nessa faixa, é um M.H.S. entorno da distância de 6,82 × 10⁹ m até o centro da estrela. Também é sabido que o ponto no qual a vela fora inicialmente projetada para repousar pertence a essa faixa. Visto isso, calcule T₁, q e r₀.\n\n**(d)** (7 pontos) Qual é o período desse M.H.S.?",
+      "dicas": [
+        "Use a equação da pressão de radiação para calcular a força exercida pela luz.",
+        "Considere a dilatação térmica do material para determinar a área real da vela.",
+        "Utilize as leis de Kepler para estimar o tempo de percurso da vela até a fotosfera."
+      ],
+      "resolucao": "Solução:\n\n(a) A pressão de radiação que age na vela e a força proveniente desta, dada que esta reflete toda a luz incidente, podem ser, respectivamente, calculadas por:\n\n$$Pr = 2 · L / (4\\pi c r²)$$\n\n$$Fr = L · A / (2\\pi c r²)$$\n\nPara que a vela fique estacionária no espaço, essa força deve se igual, em modulo, à força gravitacional exercida pelo Sol:\n\n$$L · A / (2\\pi c r²) = G M m / r²$$\n\n$$A = 2\\pi c G M m / L$$\n\nEntretanto, devido à dilatação térmica, a vela deve ser fabricada com uma área A₀ < A:\n\n$$\\Delta A = A - A₀ = A₀ · \\beta · \\Delta T$$\n\n$$A₀ = A / (1 + \\beta · \\Delta T)$$\n\n(b) Sabe-se que:\n\n$$A₁₀ = 0,95 · A₁₀ = 4,79 × 10^3 m^2$$\n\nA₁ = A₁₀\n\nComo A₁ < A a força da pressão de radiação será menor que a gravitacional (Fᵣ < Fg), portanto a resultante, F, pode ser calculada por:\n\n$$F = Fg - Fr = G M m / r² - L · A₁ / (2\\pi c r²) = m / r² · [G M - L · A₁ / (2\\pi c m)]$$\n\n$$F = k · m / r^2$$\n\nComo k é uma constante, chegamos em uma fórmula análoga à da força gravitacional. Portanto, são válidas as leis de Kepler:\n\n$$P² / a³ = 4\\pi ² / k$$\n\nc⁴ π² a³ / k\n\nA trajetória da vela pode ser considerada com uma elipse degenerada de excentricidade e = 1, semi-eixo maior a = ($R_\\odot$ + h)/2, e foco no centro do Sol, como na figura abaixo:\n\nDurante o trajeto, a vela vai percorrer a área azul, que pode ser aproximada para metade da área da elipse, já que a distância da vela ao foco é muito maior que o raio do Sol (o calculo exato dessa área pode ser encontrado no final dessa resolução). Assim, podemos utilizar a segunda lei de Kepler para encontrar quanto tempo vai demorar para a vela chegar em B.\n\n$$\\Delta t / P = A_azul / AT²$$\n\nSubstituindo P, a e k na fórmula acima, obtemos:\n\n$$\\Delta t = \\pi /2 · (d / (R_\\odot + h)³/²) · (G M - L · A₁ / (\\pi m c))$$\n\n(c) A partir da força resultante calculada no item (b), temos:\n\nm · $\\ddot{r} = -G M m / r$² + L · A / (2π c r²)\n\n$$Em que A = A₀ · (1 + \\beta · (T - T₀)) = A₀ · (1 + \\beta · (T₁ - T₀ - q · r² · (r - r₀)))$$\n\nm · $\\ddot{r} = -G M m / r$² + L · A₀ / (2π c r²) · (1 + β · (T₁ - T₀)) - L · A₀ / (2π c r²) · β · q · r² · (r - r₀)\n\nSeja x = r - r₀, temos que $\\ddot{x} = \\ddot{r}$\n\nm · $\\ddot{x} = -G M m / r$² + L · A₀ / (2π c r²) · (1 + β · (T₁ - T₀)) - L · A₀ / (2π c) · β · q · x\n\nPara que essa seja a equação de um oscilador harmônico:\n\n$$-G M m / r^2 = 0$$\n\n$$T₁ = 1 / (\\beta · [2\\pi c G M m / L - 1]) + T₀$$\n\nT₁ = 10.495 K\n\nA equação do M.H.S. fica:\n\nm · $\\ddot{x} = -L$ · A₀ · β · q · x\n\nPercebe-se que o ponto de equilíbrio (x = 0) equivale a r = r₀. Sendo assim:\n\nr₀ = 6,82 × 10⁹ m\n\nSubstituindo, por fim, a temperatura no outro ponto fornecido:\n\n$$4430 K = 10.495 K - q · (7 × 10^9 m)^2 · (7 × 10^9 m - 6,82 × 10^9 m)$$\n\n$$q = 6,9 × 10⁻^2^5 K m⁻^3$$\n\n(d) Um M.H.S. pode ser escrito na forma:\n\n$\\ddot{x} = -$ω² · x\n\nEm que ω é a frequência angular. Para o caso estudado:\n\n$$\\omega ² = L · A₀ · \\beta · q / (2\\pi c m)$$\n\n$$T = 2\\pi · √(m / (L · A₀ · \\beta · q))$$\n\nT = 2,29 × 10⁵ s ≈ 2 dias 15 h\n\n![Figura 1 (Página 19)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q08_fig1.png)\n\n![Figura 2 (Página 21)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q08_fig2.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2023-2023T1GA-Q09",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "9. A guerra das mecânicas (65 pontos)\n\nDurante os séculos XVII e XVIII, duas formas de enxergar a realidade física travaram uma verdadeira guerra por adeptos na comunidade científica: tratam-se das mecânicas cartesiana e newtoniana. Esta dispensa apresentações; aquela foi um modelo proposto por Descartes que visava, entre outras coisas, entender os fenômenos a partir de forças de contato. Por exemplo, ao girar uma colher em um copo d'água com partículas não solubilizadas, o movimento de rotação cria um vórtice, cujo fluxo arrasta as partículas, fazendo-as girar em torno da colher; similarmente, a rotação do Sol provocaria, no éter, um vórtice responsável pela translação dos planetas.\n\nUma das alternativas para comparar as mecânicas é deduzir os raios equatorial e polar da Terra. Segundo o modelo cartesiano, o vórtice gerado pela rotação terrestre reduziria o raio equatorial, como se estivesse sugando o Equador, enquanto a física de Newton prevê o contrário: o Equador, como se fosse empurrado pela força centrífuga, seria expandido. Outra alternativa é explorar como as mecânicas se relacionam com as leis do movimento planetário.\n\n**(a)** (3 pontos) Para um vórtice que gira em torno de um único ponto, é válida a conservação de momento angular específico ao longo de todo o fluido. Ou seja, se uma partícula acompanha o fluxo do fluido, a razão entre seu momento angular e sua massa depende apenas do vórtice a que está submetida. Visto isso, prove que a mecânica cartesiana não respeita a lei harmônica de Kepler.\n\n**(b)** (2 pontos) Prove que, para órbitas circulares, a mecânica newtoniana está de acordo com a lei harmônica de Kepler.\n\n**(c)** (15 pontos) Determine a latitude geocêntrica $\\varphi_G$ em função da latitude astronômica $\\varphi$ para um planeta de raio equatorial $R_e$ e raio polar $R_p$. Assuma que a secção transversal da Terra seja elíptica.\n\nDado: Latitude geocêntrica é o ângulo entre o Equador e o observador, com vértice no centro do planeta. Já latitude astronômica é a altura do polo elevado (considerando um horizonte idealmente plano).\n\n**(d)** (20 pontos) Encontre a distância $R$ de um ponto ao centro da Terra em função da latitude astronômica $\\varphi$, do raio equatorial $R_e$ e do raio polar $R_p$.\n\n**(e)** (8 pontos) Suponha que, na tentativa de comparar os raios, Jânio e Chefia fizeram algumas expedições. Em um dado instante, ambos observavam as estrelas Dubhe (ascensão reta: $11\\text{h }05\\text{min }08{,}9\\text{s}$; declinação: $61^\\circ 37' 40{,}2''$) e Merak (ascensão reta: $11\\text{h }03\\text{min }13{,}9\\text{s}$; declinação: $56^\\circ 15' 31{,}3''$). Jânio media distâncias zenitais iguais a $8^\\circ 22{,}3'$ e $13^\\circ 44{,}5'$, respectivamente, enquanto Chefia, acampando a uma distância $d = 55{,}5\\text{ km}$ do primeiro, media as distâncias zenitais $8^\\circ 52{,}3'$ e $14^\\circ 14{,}5'$, respectivamente. Sabendo disso, estime as latitudes astronômicas dos dois.\n\n**(f)** (8 pontos) Em outra expedição, em um dado momento, os dois observaram Mintaka (ascensão reta: $5\\text{h }32\\text{min }00{,}4\\text{s}$; declinação: $-0^\\circ 17' 56{,}7''$) no zênite. Eles então iniciaram imediatamente um deslocamento rumo ao Sul com velocidade de $100\\text{ km/h}$. Uma hora depois, a distância zenital de Mintaka era $15^\\circ 01{,}58'$. Sabendo disso, calcule os raios Equatorial e Polar da Terra. Utilize algarismos significativos até a casa da unidade de quilômetro.\n\n**(g)** (9 pontos) Em realidade, o raio equatorial da Terra é $6\\,371\\text{ km}$. A partir da mecânica newtoniana, encontre o raio polar do planeta.",
+      "dicas": [
+        "A lei harmônica afirma que o quadrado do período orbital é proporcional ao cubo do raio (T² ∝ R³).",
+        "Para um vórtice, a velocidade angular é constante e o momento angular é conservado."
+      ],
+      "resolucao": "Solução:\n\n**(a)** Seja $u$ a velocidade em um ponto do fluxo distando $a$ do vórtice; o momento angular específico pode ser escrito como:\n\n$$h = u \\cdot a$$\n\nJá $u$ pode ser escrito em função do raio de órbita $a$ e do período de órbita $T$:\n\n$$u = \\frac{2\\pi a}{T}$$\n\nAssim:\n\n$$\\frac{a^2}{T} = \\frac{h}{2\\pi} \\implies \\frac{a^4}{T^2} = \\frac{h^2}{4\\pi^2}$$\n\nO termo $h^2/(4\\pi^2)$ é constante. Portanto, o quadrado do período é proporcional à quarta potência do raio nesse modelo, o que contradiz a lei harmônica de Kepler, a qual afirma que essa proporção deve se dar com o cubo do raio.\n\n**(b)** Igualando a aceleração gravitacional e a aceleração centrípeta, temos:\n\n$$\\frac{GM}{a^2} = \\frac{u^2}{a}$$\n\n$$\\frac{GM}{a^2} = \\frac{4\\pi^2 a^2}{T^2 \\cdot a} \\implies \\frac{a^3}{T^2} = \\frac{GM}{4\\pi^2}$$\n\nO termo $GM/(4\\pi^2)$ é constante. Portanto, o quadrado do período é proporcional ao cubo do raio nesse modelo, assim como diz a lei harmônica.\n\n**(c)** Vamos partir de uma circunferência de raio $R_e$, na qual marcaremos o ângulo $\\theta$. Para transformá-la em uma elipse, basta aplicar a transformação linear nas coordenadas:\n\nPercebe-se que:\n\n$$\\tan(\\varphi_G) = \\frac{R_p \\sin(\\theta)}{R_e \\cos(\\theta)} \\implies \\tan(\\theta) = \\frac{R_e}{R_p} \\tan(\\varphi_G)$$\n\nTambém se conclui da geometria da normal à elipse (ou usando $\\bar{\\varphi} = 90^\\circ - \\varphi$):\n\n$$\\tan(\\theta) = \\frac{R_p}{R_e} \\tan(\\varphi)$$\n\nLogo:\n\n$$\\tan(\\varphi_G) = \\frac{R_p^2}{R_e^2} \\tan(\\varphi)$$\n\n*Solução por cálculo:*\n\nVamos definir um sistema de coordenadas cartesianas com origem no centro da elipse, cujo eixo $z$ aponta para o Polo Celeste Norte. Por simetria, a secção transversal do planeta é igual para qualquer plano que contenha o eixo $z$. Analisando o plano $xz$, o lugar geométrico da superfície terrestre é dado por:\n\n$$\\left(\\frac{x}{R_e}\\right)^2 + \\left(\\frac{z}{R_p}\\right)^2 = 1$$\n\nDerivando implicitamente a equação:\n\n$$2\\left(\\frac{x}{R_e}\\right)\\frac{1}{R_e} + 2\\left(\\frac{z}{R_p}\\right)\\frac{1}{R_p}\\frac{dz}{dx} = 0 \\implies \\frac{dz}{dx} = -\\frac{x}{z}\\frac{R_p^2}{R_e^2}$$\n\nPela definição da latitude geocêntrica, $\\frac{x}{z} = \\cot(\\varphi_G)$. Como a derivada da tangente à superfície fornece a inclinação do horizonte, $\\frac{dz}{dx} = \\tan(\\varphi + 90^\\circ) = -\\cot(\\varphi)$. Realizando as substituições:\n\n$$-\\cot(\\varphi) = -\\cot(\\varphi_G)\\frac{R_p^2}{R_e^2} \\implies \\tan(\\varphi_G) = \\frac{R_p^2}{R_e^2} \\tan(\\varphi)$$\n\n**(d)** No item anterior, encontramos que $\\tan(\\theta) = \\frac{R_p}{R_e}\\tan(\\varphi)$, de onde tiramos:\n\n$$\\sin(\\theta) = \\frac{(R_p/R_e)\\tan(\\varphi)}{\\sqrt{1 + [(R_p/R_e)\\tan(\\varphi)]^2}}, \\quad \\cos(\\theta) = \\frac{1}{\\sqrt{1 + [(R_p/R_e)\\tan(\\varphi)]^2}}$$\n\nLogo:\n\n$$R_p \\sin(\\theta) = \\frac{(R_p^2/R_e)\\tan(\\varphi)}{\\sqrt{1 + [(R_p/R_e)\\tan(\\varphi)]^2}}, \\quad R_e \\cos(\\theta) = \\frac{R_e}{\\sqrt{1 + [(R_p/R_e)\\tan(\\varphi)]^2}}$$\n\nCalculando $R^2 = (R_e\\cos\\theta)^2 + (R_p\\sin\\theta)^2$:\n\n$$R = \\sqrt{\\frac{R_e^4 + R_p^4 \\tan^2(\\varphi)}{R_e^2 + R_p^2 \\tan^2(\\varphi)}}$$\n\n*Solução por geometria analítica:* usando $x = R\\cos(\\varphi_G)$ e $z = R\\sin(\\varphi_G)$ na equação da elipse:\n\n$$R^2 \\left[\\left(\\frac{\\cos(\\varphi_G)}{R_e}\\right)^2 + \\left(\\frac{\\sin(\\varphi_G)}{R_p}\\right)^2\\right] = 1$$\n\nCom $\\cos^2(x) = \\frac{1}{1 + \\tan^2(x)}$ e $\\sin^2(x) = \\frac{\\tan^2(x)}{1 + \\tan^2(x)}$, e substituindo $\\tan^2(\\varphi_G) = \\tan^2(\\varphi)\\frac{R_p^4}{R_e^4}$:\n\n$$R^2 \\left[\\frac{R_e^2}{R_e^4 + R_p^4 \\tan^2(\\varphi)} + \\frac{R_p^2 \\tan^2(\\varphi)}{R_e^4 + R_p^4 \\tan^2(\\varphi)}\\right] = 1 \\implies R = \\sqrt{\\frac{R_e^4 + R_p^4 \\tan^2(\\varphi)}{R_e^2 + R_p^2 \\tan^2(\\varphi)}}$$\n\n**(e)** Percebe-se que as ascensões retas das duas estrelas são muito próximas. A distância angular entre as estrelas, portanto, é aproximadamente:\n\n$$\\theta_{\\text{Dubhe-Merak}} \\approx \\delta_{\\text{Dubhe}} - \\delta_{\\text{Merak}} = 5^\\circ 22{,}1'$$\n\nJá as diferenças de distância zenital são:\n\n$$\\Delta z_J = z_{\\text{Merak},J} - z_{\\text{Dubhe},J} = 5^\\circ 22{,}2'$$\n\n$$\\Delta z_C = z_{\\text{Merak},C} - z_{\\text{Dubhe},C} = 5^\\circ 22{,}2'$$\n\nSendo assim, podemos concluir que os dois observadores estão praticamente no mesmo meridiano das duas estrelas, mais próximos de Dubhe do que de Merak (ou seja, mais ao norte), e suas latitudes são:\n\n$$\\varphi_J = \\delta_{\\text{Dubhe}} + z_{\\text{Dubhe},J} = \\delta_{\\text{Merak}} + z_{\\text{Merak},J} \\implies \\varphi_J = 70^\\circ 00'$$\n\n$$\\varphi_C = \\delta_{\\text{Dubhe}} + z_{\\text{Dubhe},C} = \\delta_{\\text{Merak}} + z_{\\text{Merak},C} \\implies \\varphi_C = 70^\\circ 30'$$\n\n*Solução por transformação de coordenadas:* assumindo aproximadamente $H_D = H_M$:\n\n$$\\cos(z) = \\sin(\\varphi)\\sin(\\delta) + \\cos(\\varphi)\\cos(\\delta)\\cos(H) \\implies \\cos(H) = \\frac{\\cos(z) - \\sin(\\varphi)\\sin(\\delta)}{\\cos(\\varphi)\\cos(\\delta)}$$\n\nIgualando para Dubhe e Merak:\n\n$$\\sin(\\varphi) = \\frac{1}{\\tan(\\delta_D) - \\tan(\\delta_M)}\\left(\\frac{\\cos(z_D)}{\\cos(\\delta_D)} - \\frac{\\cos(z_M)}{\\cos(\\delta_M)}\\right)$$\n\nObtém-se $\\varphi_J = 70^\\circ 00{,}1'$ e $\\varphi_C = 70^\\circ 30{,}2'$.\n\n*Solução por triangulação exata (considerando $\\Delta\\alpha$):* pela lei dos cossenos, $\\cos(\\theta) = \\cos(\\bar{\\delta}_D)\\cos(\\bar{\\delta}_M) + \\sin(\\bar{\\delta}_D)\\sin(\\bar{\\delta}_M)\\cos(\\Delta\\alpha) = 0{,}99560 \\implies \\theta = 5^\\circ 22{,}5'$. Pelo mesmo triângulo, $\\cos(\\beta) = 0{,}99910 \\implies \\beta = 2^\\circ 25{,}9'$; e no triângulo zenital, $\\cos(\\gamma_J) = 0{,}99945 \\implies \\gamma_J = 1^\\circ 53{,}7'$ e $\\cos(\\gamma_C) = 0{,}99944 \\implies \\gamma_C = 1^\\circ 55{,}0'$. Por fim, $\\cos(\\bar{\\varphi}) = \\cos(z_M)\\cos(\\bar{\\delta}_M) + \\sin(z_M)\\sin(\\bar{\\delta}_M)\\cos(\\beta \\pm \\gamma)$ fornece:\n\n$$\\varphi_J = 70^\\circ 00{,}0' \\text{ ou } 69^\\circ 56{,}2'$$\n\n$$\\varphi_C = 70^\\circ 30{,}0' \\text{ ou } 70^\\circ 26{,}0'$$\n\n**(f)** Como a declinação de Mintaka é quase nula, o observador encontra-se próximo ao Equador. Em uma primeira aproximação, sendo $\\omega = 15^\\circ/\\text{h}$ a velocidade angular de rotação da Terra, pela lei dos cossenos no triângulo esférico retângulo:\n\n$$\\cos(z) = \\cos(\\omega t)\\cos\\left(\\frac{vt}{R_e}\\right) \\implies R_e = \\frac{v t}{\\arccos[\\cos(z)/\\cos(\\omega t)]} = 6\\,369\\text{ km}$$\n\nAvaliando agora o raio terrestre na latitude do acampamento do item anterior ($\\Delta\\varphi = 30'$, $d_S = 55{,}5\\text{ km}$):\n\n$$R = \\frac{d_S \\cos(\\varphi - \\varphi_G)}{d\\varphi_G} \\approx \\frac{d_S}{d\\varphi} = 6\\,360\\text{ km}$$\n\nPela equação desenvolvida no item (d):\n\n$$R^2 = \\frac{R_e^4 + R_p^4 \\tan^2(\\varphi)}{R_e^2 + R_p^2 \\tan^2(\\varphi)}$$\n\nSubstituindo $\\varphi \\approx 70^\\circ$ (ou $70{,}5^\\circ$) e resolvendo a equação biquadrada para $R_p$, encontramos $R_p = 6\\,359\\text{ km}$.\n\n*Solução sem aproximação (para $\\delta_M = -0^\\circ 17' 56{,}7''$):* pela lei dos senos, $\\sin(\\beta) = \\frac{\\sin(\\bar{\\delta}_M)\\sin(\\omega t)}{\\sin(z_M)} = 0{,}99827 \\implies \\beta = 86^\\circ 38{,}0'$. Combinando as leis dos cossenos para $\\bar{\\delta}_M + \\frac{vt}{R_e}$:\n\n$$\\frac{\\cos(z_M) - \\cos(\\bar{\\delta}_M)\\cos(\\bar{\\delta}_M + vt/R_e)}{\\sin(\\bar{\\delta}_M)\\cos(\\omega t)} = \\frac{\\cos(\\bar{\\delta}_M) - \\cos(z_M)\\cos(\\bar{\\delta}_M + vt/R_e)}{\\sin(z_M)\\cos(\\beta)}$$\n\nDonde $\\cos(\\bar{\\delta}_M + vt/R_e) = -0{,}02117 \\implies \\bar{\\delta}_M + \\frac{vt}{R_e} = 91^\\circ 12{,}8' \\implies \\frac{vt}{R_e} = 0{,}01594\\text{ rad} \\implies R_e = 6\\,271\\text{ km}$, e pela equação biquadrada resulta $R_p = 6\\,371\\text{ km}$. (Perceba que os erros de medida fariam a Terra parecer seguir a mecânica cartesiana, demonstrando a sensibilidade dessas medidas.)\n\n**(g)** No Equador, o potencial efetivo é igual ao potencial gravitacional mais o potencial centrífugo:\n\n$$U = -\\frac{GM}{R_e} - \\frac{\\omega^2 R_e^2}{2} \\approx -62{,}6\\text{ MJ/kg}$$\n\nPara que a Terra esteja em equilíbrio hidrostático, o potencial efetivo deve ser o mesmo nos polos:\n\n$$U = -\\frac{GM}{R_p} \\implies -\\frac{GM}{R_e} - \\frac{\\omega^2 R_e^2}{2} = -\\frac{GM}{R_p} \\implies R_p \\approx 6\\,360\\text{ km}$$",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Item (a): Para um vórtice que gira entorno de um único ponto, é válida a conservação de",
+          "peso": 5
+        },
+        {
+          "id": "c2",
+          "etapa": "Item (b): Prove que, para órbitas circulares, a mecânica newtoniana está de acordo com",
+          "peso": 5
+        },
+        {
+          "id": "c3",
+          "etapa": "Item (c): Determine a latitude geocêntrica φG em função da latitude astronômica φ para",
+          "peso": 27
+        },
+        {
+          "id": "c4",
+          "etapa": "Item (d): Encontre a distância R de um ponto ao centro da Terra em função da latitude",
+          "peso": 36
+        },
+        {
+          "id": "c5",
+          "etapa": "Item (e): Suponha que, na tentativa de comparar os raios, Jânio e Chefia fizeram al-",
+          "peso": 14
+        },
+        {
+          "id": "c6",
+          "etapa": "Item (f): Em outra expedição, em um dado momento, os dois observaram Mintaka (As-",
+          "peso": 13
+        }
+      ],
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2023-2023T1GA-Q10",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Lançando um míssil (65 pontos)\n\nBismarck, em seu projeto de finalização de curso para se tornar um engenheiro, decide construir um míssil e lançá-lo de presente a um de seus grandes amigos: Ualype, que passava suas férias tranquilamente em Fortaleza/CE. Em sua construção, o míssil é adaptado para possuir uma órbita de semi-eixo maior igual ao raio da Terra. Como objetivo da missão, o míssil sai de São José dos Campos pϕS, λSq com destino à Fortaleza pϕF , λF q. Na imagem abaixo, temos a posição inicial (F, S) e final (F’, S’) das cidades, representando, respectivamente, o momento de lançamento e o momento de chegada do míssil, cuja trajetória, por sua vez, é representada pelo arco esférico θ.\n\nTrajetória do míssil; {F, F’} e {S, S’} são, respectivamente, Fortaleza e São José dos Campos.\n\nDe modo a ajudar Bismarck em seu projeto, responda os itens a seguir. Desconsidere efeitos atmosféricos e lembre-se de considerar a rotação da Terra.\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q10_fig1.png)\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q10_fig2.png)\n\n**(a)** Encontre uma expressão para a excentricidade e da órbita do míssil como função do ângulo θ.\n\n**(b)** Encontre uma expressão para a duração da viagem do míssil tm como função do ângulo θ, da massa MT e do raio RT da Terra e da constante gravitacional G.\n\n**(c)** Encontre uma expressão para o ângulo θ em funções das coordenadas de São José dos Campos pϕS, λSq, das coordenadas de Fortaleza pϕF , λF q, da duração da viagem tm e da velocidade angular de rotação da Terra em torno de seu eixo, ω.\n\n**(d)** Sabendo que pϕF , λF q = (−30°44′12″, −38°03′21″) e pϕS, λSq = (−23°11′11″, −45°05′31″), encontre um valor numérico para o tempo de viagem do míssil tm, em segundos.\n\n**(e)** Encontre a intensidade da velocidade v0, em km/s, com a qual o míssil deve ser lançado, com relação à superfície da Terra, de modo a cumprir seu trajeto.\n\n**(f)** Por fim, ajude Bismarck a determinar o azimute A0, e a altura h0, em graus, com que ele deve lançar seu míssil. OBS: Pode ser útil utilizar a representação esquemática abaixo para se orientar com relação ao sistema de coordenadas utilizado: Norte Leste Zênite⃗ v0 A 90° − h Representação esquemática do sistema de coordenadas.",
+      "dicas": [
+        "Use a relação entre o ângulo θ e as coordenadas geográficas das cidades.",
+        "Considere a rotação da Terra ao calcular o tempo de viagem do míssil."
+      ],
+      "resolucao": "Solução:\n\n(a) Primeiramente, pode-se construir a figura abaixo da órbita do míssil:\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q10_fig3.png)\n\nTemos, a partir da figura:\n\n$$2ψ + \\theta = 2\\pi$$\n\n$$ψ = \\pi - \\theta /2$$\n\nUtilizando coordenadas polares para a elipse da trajetória, podemos correlacionar a coordenada de lançamento (ou chegada) pR, θ/2q com a excentricidade e semi-eixo maior da órbita. Assim, utilizando\n\n$$r = a(1 - e²)/(1 + e·cosψ) ⇒ R = a(1 - e²)/(1 + e·cos(\\pi - \\theta /2))$$\n\nIsolando e na equação acima, temos:\n\n$$e = cos(\\theta /2)$$\n\n(b) Nesse item, basta utilizarmos lei das áreas. Pela figura abaixo:\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q10_fig4.png)\n\nÁrea da elipse = (tm/T)·(Área do círculo de raio R + R²·sen(θ/2)·cos(θ/2))\n\nUtilizando que Área da elipse = πa·b = πR²√(1 - e²), temos:\n\n$$\\pi R²√(1 - e²) = (tm/T)·(\\pi R² + R²·sen(\\theta /2)·cos(\\theta /2))$$\n\nDo item anterior, temos que √(1 - e²) = sen(θ/2). Assim:\n\n$$tm = [\\pi + 2·cos(\\theta /2)] · (R³/(G·M·T))$$\n\nPela Terceira Lei de Kepler, podemos encontrar o período da órbita:\n\n$$R^3/T^2 = G·M·T$$\n\n$$⇒ T = 2\\pi ·R³/(G·M)$$\n\nAssim, substituindo na expressão para o tempo de duração da viagem, teremos a seguinte expressão final:\n\n$$tm = [\\pi + 2·cos(\\theta /2)] · (R³/(G·M))$$\n\n(c) Podemos, primeiramente, construir a seguinte figura representando o triângulo esférico da situação:\n\n![](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q10_fig5.png)\n\nPodemos como a Terra rotaciona em sentido anti-horário com velocidade angular ω, podemos representar o ângulo λ da figura acima da seguinte forma:\n\nλ = (λfinal - λinicial) + ω·tm = (λF - λS) + ω·tm\n\nAssim, da lei dos cossenos para o ângulo θ, teremos:\n\ncos(θ) = cos(90° - |ϕf|)·cos(90° - |ϕS|) + sen(90° - |ϕf|)·sen(90° - |ϕS|)·cos(λ)\n\n(d) Utilizando que sen²(θ/2) + cos²(θ/2) = 1 e cos(θ) = cos²(θ/2) - sen²(θ/2), podemos escrever:\n\n$$cos(\\theta ) = 2·cos²(\\theta /2) - 1$$\n\nAssim, do item b), teremos:\n\n$$tm = [\\pi + 2·cos(\\theta /2)] · (R³/(G·M))$$\n\nSubstituindo a expressão de cos(θ) encontrada no item c), teremos:\n\n$$tm = [\\pi + 2·cos(\\theta /2)] · (R³/(G·M))$$\n\n(e) Primeiramente, podemos começar definindo o vetor de velocidade orbital do míssil ainda no referencial do centro da Terra. Assim, utilizando a imagem utilizada, pode-se escrever:\n\n$$v = v₀·[cos(\\phi f)·cos(Af), cos(\\phi f)·sen(Af), sen(\\phi f)]$$\n\nOnde Af e φf são ainda as coordenadas considerando a velocidade de rotação da Terra. Para encontrarmos φf, basta sabermos que na posição do lançamento, o vetor velocidade é paralelo ao eixo maior da órbita. Isso ocorre pois a distância entre o corpo e o CM da Terra é R - o semi-eixo maior da órbita. Assim, o corpo se encontra no eixo-menor da órbita, que é normal ao eixo maior.\n\nAssim, de acordo com a figura acima, podemos escrever:\n\n$$\\theta /2 + 90° + \\phi f = 180° ⇒ \\phi f = 90° - \\theta /2$$\n\nCalculando o valor de θ = 30.5°, temos h = 74.8°. Ainda, para encontrar o azimute de lançamento A, pode-se escrever a seguinte lei dos senos:\n\nsen(180° - A)/sen(90° - |ϕF|) = sen(λ)/sen(θ)\n\nSubstituindo os dados, temos A = 54.5°. Ainda, precisamos encontrar a intensidade da velocidade v, que pode ser obtida a partir da equação vis-visa:\n\n$$v = √[G·M/(R - R)] · [2·(R) - 1/R] = √[G·M/R] · (R^3/(G·M))$$\n\nPara a velocidade da superfície terrestre no ponto de lançamento, teremos:\n\nvT = ω·R·[cos(|ϕS|), sin(φS)]\n\nAssim, temos, para a troca de referencial: v₀ = v - vT\n\n![Figura 6 (Página 38)](/questoes/imagens/astronomia/treinamentos/trein_2023_2023t1ga_q10_fig6.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2012-GRUP-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2012,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m3-cap02",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "enunciado": "1. Brillo de estrellas. Betelgeuse, también conocida como α Orionis, es la novena estrella más brillante de todo el cielo nocturno vista desde la Tierra, y de unas mil veces el radio del Sol. Calcular para esta estrella:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "El flujo total, si se sabe que tiene ∼1.2 × 105 veces la luminosidad solar."
+        },
+        {
+          "letra": "B",
+          "texto": "Su distancia es de 197 pc. ¿Cuál sería su flujo si estuviera a una centésima de esta distancia ?."
+        },
+        {
+          "letra": "C",
+          "texto": "La magnitud aparente, usando la magnitud del Sol y los flujos anteriormente calculados."
+        },
+        {
+          "letra": "D",
+          "texto": "La distancia en UA hasta la que se extendería, si estuviera en lugar del Sol en el Sistema Solar, y estime cual sería el primer planeta que sobreviviría quedando fuera del radio de la estrella. (Datos: L⊙= 3.8 × 1026 J/s, m⊙= −26, R⊙= 700 000 km)."
+        }
+      ],
+      "gabarito": "D",
+      "dicas": [
+        "Use a relação entre flujo e luminosidade para calcular o fluxo total.",
+        "Para a distância em parsecs, converta para unidades do Sistema Solar (UA) usando a definição de parsec."
+      ],
+      "resolucao": "Para resolver este problema, precisamos calcular diferentes propriedades da estrela Betelgeuse. Vamos abordar cada alternativa:\n\n**Alternativa A:**\n\nO fluxo total ($F$) é relacionado à luminosidade ($L$) pela fórmula $F = \\frac{L}{4\\pi d^2}$, onde $d$ é a distância. No entanto, para calcular o fluxo total da estrela, basta multiplicar a luminosidade solar por um fator dado.\n\nDado que Betelgeuse tem aproximadamente $1.2 \\times 10^5$ vezes a luminosidade solar ($L_\\odot = 3.8 \\times 10^{26} \\text{ J/s}$), o fluxo total é:\n\n$$F_{\\text{total}} = 1.2 \\times 10^5 \\cdot L_\\odot = 1.2 \\times 10^5 \\cdot 3.8 \\times 10^{26} \\text{ J/s} = 4.56 \\times 10^{31} \\text{ J/s}$$\n\n**Alternativa B:**\n\nA distância da estrela é $d = 197$ pc (parsecs). Para calcular o fluxo em uma distância de $\\frac{d}{100}$, usamos a relação:\n\n$$F' = F \\cdot \\left(\\frac{d}{d'}\\right)^2 = F \\cdot 10^4$$\n\nPortanto, se Betelgeuse estivesse a uma centésima da distância atual ($d/100$), seu fluxo seria $10^4$ vezes maior que o atual.\n\n**Alternativa C:**\n\nA magnitud aparente ($m$) é calculada usando a fórmula:\n\n$$m = m_\\odot + 2.5 \\log_{10} \\left(\\frac{F}{F_\\odot}\\right)$$\n\nSubstituindo os valores, obtemos $m \\approx -7.8$.\n\n**Alternativa D:**\n\nPara estimar a distância em UA até a qual se estenderia Betelgeuse (se estivesse no lugar do Sol), usamos o raio solar ($R_\\odot = 700 000 \\text{ km}$) e a relação $1 \\text{ UA} = 149.6 \\times 10^6 \\text{ km}$.\n\nA distância em UA é:\n\n$$d_{\\text{UA}} = \\frac{R_\\odot}{1 \\text{ UA}} = \\frac{700 000}{149.6 \\times 10^6} \\approx 0.00468 \\text{ UA}$$\n\nO primeiro planeta que sobreviveria fora do raio da estrela seria o Mercúrio, já que sua órbita é a mais próxima ao Sol.",
+      "ferramentas": [
+        "Relação entre flujo e luminosidade",
+        "Conversão de unidades (parsecs para UA)",
+        "Fórmula das magnitudes aparentes"
+      ],
+      "capituloRelacionado": "M3 · Cap. 02 — Extinção e Módulo de Distância"
+    },
+    {
+      "id": "OLAA-2012-GRUP-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2012,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. Gravitación.\n\nLa Tercera ley de Kepler se puede escribir de la forma $T^2 = C R^3 / M$, donde $C$ es una constante universal y $M$ es la masa del objeto central. La Luna orbita la Terra con un periodo $T=27.32$ dias a una distancia $R = 384 000$ km.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2012_grup_q02_fig1.png)\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2012_grup_q02_fig2.png)\n\n**(a)** Calcular el valor de la constante $C$.\n\n**(b)** La masa de Saturno es 95 veces la masa de la Tierra. Si una de las lunas de Saturno gira alrededor del planeta con un periodo de 234.01 dias, encuentre el radio de su órbita.\n\n**(c)** Si la masa de la Tierra fuera el triple de su valor real, calcule cual seria el periodo de la Luna si se mantiene la distancia real Terra-Luna. (Datos: $M_{\\text{Tierra}} = 6 \\times 10^{24}$ kg)\n\n**(d)** Determine la magnitud absoluta de la Galaxia asumiendo que la magnitud aparente es de 4.36",
+      "dicas": [
+        "Use a terceira lei de Kepler para calcular $C$ com os dados da Lua.",
+        "Verifique se o período e raio estão em unidades consistentes (conversão para metros ou segundos)."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Lei das três leis de Kepler",
+        "Conversão de unidades: dias a segundos, km a metros"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "semGabarito": true,
+      "temRubricaOficial": false
+    }
+  ]
+}

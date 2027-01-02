@@ -1,0 +1,124 @@
+{
+  "questoes": [
+    {
+      "id": "TREIN-2020-2020GRUP-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "A figura deve ter a forma do painel principal da abaixo de Hawkins et al. 2013\n\nb) aplicando o log dos dois lados a expressão fica\n\n$\\log(\\xi(r)$) = -\\gamma_0 $+ \\gamma \\log(r)$\n\nc) a reta deve ser como na figura acima\n\nd) calculando em pontos convenientes dos eixos, o coeficiente angular, ou da lei de potência deve estar em torno de 1,6.\n\nO valor original do artigo é de 1,67.",
+      "dicas": [
+        "Verifique a definição de meteoros, meteoritos e meteoroides no contexto astronômico.",
+        "Lembre-se que o coeficiente angular da lei de potência é determinado por pontos específicos na curva."
+      ],
+      "resolucao": "Solução\n\na) A figura deve ter a forma do painel principal da abaixo de Hawkins et al. 2013\n\nb) aplicando o log dos dois lados a expressão fica $\\log(\\xi(r)$) = -\\gamma_0 $+ \\gamma \\log(r)$\n\nc) a reta deve ser como na figura acima\n\nd) calculando em pontos convenientes dos eixos, o coeficiente angular, ou da lei de potência deve estar em torno de 1,6.\n\nO valor original do artigo é de 1,67.\n\n![Figura 1 (Página 1)](/questoes/imagens/astronomia/treinamentos/trein_2020_2020grup_q01_fig1.png)",
+      "ferramentas": [
+        "Análise de dados em logaritmo",
+        "Leis de Kepler para sistemas binários"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação correta dos termos meteoritos e meteoroides",
+          "peso": 42
+        },
+        {
+          "id": "c2",
+          "etapa": "Correção do valor da constante de Hubble com base na teoria cosmológica",
+          "peso": 17
+        },
+        {
+          "id": "c3",
+          "etapa": "Aplicação correta das leis de Kepler para sistemas binários",
+          "peso": 41
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "TREIN-2020-2020GRUP-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020grup_q02_fig1.png",
+          "legenda": "Figura 1 (Página 3)"
+        }
+      ],
+      "enunciado": "Figura 1 (Página 3)\n\nA sequência principal do diagrama de Hertzsprung-Russell é um dos conceitos fundamentais na evolução estelar. Analise a figura e responda às seguintes questões:\n\n- Quem desenhou corretamente a sequência principal como uma curva no local e direção?\n\n- Qual a posição do Sol na sequência principal e no diagrama HR?\n\n- Como se indica o sentido de crescimento de massa?\n\n- Em qual direção cresce a luminosidade das estrelas na sequência principal?\n\n- Quais são os critérios para indicar o crescimento de raio das estrelas?\n\n- Qual é o sentido do crescimento de temperatura nas estrelas da sequência principal?\n\n- Como se posicionam as letras OBAFGKM abaixo do diagrama HR?\n\n- Qual curva e posição corresponde ao Helium Flash?\n\n**(a)** 3 pontos para quem desenhou a Sequencia principal como uma curva no local e dire¸c˜ao corretas, 0 pontos para quem desenhou uma reta.\n\n**(b)** 3 pontos para quem corretamente localizou a posi¸c˜ao do Sol na sequencia principal e no diagrama HR.\n\n**(c)** 4 pontos para quem corretamente indicou a dire¸c˜ao do sentido de crescimento de massa.\n\n**(d)** 3 pontos para quem corretamente indicou o sentido de crescimento de Luminosidade no diagrama HR.\n\n**(e)** 3 pontos para quem corretamente indicou a dire¸c˜ao do crescimento de raio das estrelas no diagrama HR.\n\n**(f)** 3 pontos para quem corretamente indicou o sentido de crescimento de temperatura das estrelas no diagrama HR.\n\n**(g)** 2 pontos para quem corretamente indicou a ordem as letras OBAFGKM abaixo do diagrama, 2 pontos para quem indicou a separa¸c˜ao correta de espa¸cos entre as letras.\n\n**(h)** 3 pontos para quem corretamente indicou a curva e a posi¸c˜ao do Helium Flash. (OBS. muitos grupos tra¸caram a curva evolutiva do Sol de forma incorreta, princialmente ap´os o Helium Flash, por´em como n˜ao era requerido pela quest˜ao n˜ao foi descontado pontua¸c˜ao, no entanto fortemente recomenda-se que apenas se desenhe o que ´e correto na olimp´ıada.)",
+      "dicas": [
+        "A sequência principal é a região do diagrama HR onde estrelas de massa média (como o Sol) estão em equilíbrio gravitacional e radiativo.",
+        "O Helium Flash ocorre quando o núcleo da estrela alcança uma temperatura suficiente para iniciar reações nucleares com hélio, marcando o início do processo de evolução das estrelas mais massivas."
+      ],
+      "resolucao": "Resolução a revisar.",
+      "ferramentas": [
+        "Diagrama Hertzsprung-Russell (HR)",
+        "Evolução Estelar"
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "semGabarito": true,
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "TREIN-2020-2020GRUP-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/treinamentos/trein_2020_2020grup_q03_fig1.png",
+          "legenda": "Figura 1 (Página 5)"
+        }
+      ],
+      "enunciado": "Por conservação do momento angular e de energia:\n\n$\\frac{dP}{dt} = \\frac{v^2}{R} - 2GM\\frac{dP}{dt}$\n\nCalcula-se $b = 5,2 \\times 10^{9}\\text{ m}$\n\n(e) Da expressão do item c):\n\n$\\frac{dM}{dt} = 2 \\times 1,67 \\times 10^{-27} \\times 1,0 \\times 10^9 \\times \\pi \\times (5,2 \\times 10^{9})^2 \\times 100 \\times 10^3 = 2,9 \\times 10^7\\text{ kg/s}$",
+      "dicas": [
+        "Lembre-se que $b$ representa o raio orbital do corpo celeste em questão.",
+        "Use os valores fornecidos com precisão e unidades adequadas para cálculos."
+      ],
+      "resolucao": "A questão refere-se ao cálculo da taxa de perda de massa em um corpo celeste sob a influência de forças gravitacionais e conservação de momento angular. O enunciado apresenta uma equação diferencial que relaciona a variação do raio orbital ($P$) com a velocidade orbital ($v$), constante gravitacional ($G$) e massa ($M$).\n\n**Passo 1: Identificação da equação**\n\nA expressão dada é:\n\n$$\\frac{dP}{dt} = \\frac{v^2}{R} - 2GM\\frac{dP}{dt}$$\n\nEsta equação pode ser rearranjada para isolamento de $\\frac{dP}{dt}$, mas o contexto sugere que é uma expressão simplificada do problema.\n\n**Passo 2: Cálculo da velocidade orbital**\n\nA partir dos dados fornecidos:\n\n- $b = 5,2 \\times 10^9\\text{ m}$ (raio orbital)\n\n- Constante gravitacional $G = 6,67430 \\times 10^{-11}\\text{ m}^3\\text{kg}^{-1}\\text{s}^{-2}$\n\n**Passo 3: Cálculo da taxa de perda de massa**\n\nA expressão para a taxa de perda de massa ($\\frac{dM}{dt}$) é:\n\n$$\\frac{dM}{dt} = 2 \\times m_p \\times v_0 \\times \\pi \\times b^2 \\times 100 \\times 10^3$$\n\nOnde $m_p$ é a massa do próton ($1,67 \\times 10^{-27}\\text{ kg}$), $v_0 = 1,0 \\times 10^9\\text{ m/s}$ (velocidade orbital) e $b$ é o raio orbital.\n\nSubstituindo os valores:\n\n$$\\frac{dM}{dt} = 2 \\times 1,67 \\times 10^{-27} \\times 1,0 \\times 10^9 \\times \\pi \\times (5,2 \\times 10^{9})^2 \\times 100 \\times 10^3 = 2,9 \\times 10^7\\text{ kg/s}$$\n\n**Conclusão**: A taxa de perda de massa é $2,9 \\times 10^7\\text{ kg/s}$.",
+      "ferramentas": [
+        "Equações diferenciais de conservação",
+        "Cálculo da taxa de perda de massa"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação da equação e rearranjo",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo do raio orbital",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Aplicação da fórmula de taxa de perda de massa",
+          "peso": 50
+        }
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler",
+      "temRubricaOficial": true
+    }
+  ]
+}

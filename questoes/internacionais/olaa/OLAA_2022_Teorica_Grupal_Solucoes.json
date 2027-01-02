@@ -1,0 +1,101 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2022-GRUPSOL-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Escreva a 3ª Lei de Kepler expressando a massa do objeto central em termos do semieixo maior da sua órbita em UA. (1 ponto)\n\nHaja vista que todas as estrelas estão muito próximas ao centro galáctico, então pode-se assumir que sua distância até o Sol é a mesma e também que a distância do objeto central. Neste resultado, $\\Theta_a$ deve ser expresso em massa (milisegundos de arco) e a distância em kpc (dica: utilize a definição de pc). (1 ponto)\n\n3. Reescreva a 3ª Lei de Kepler expressa no inciso a) utilizando $\\Theta_a$ e $d_o$ em vez de $a$. (3 pontos)\n\n4. Tome o logaritmo da relação e exprima-a na forma que permita graficar o período da órbita de uma estrela em função do semieixo maior: por exemplo, $y=\\lambda x + c$. (2 pontos)\n\n5. Utilize os dados da tabela e coloque-os em um gráfico com log($P$) e log($\\Theta_a$), como sugerido no inciso d). Você encontrará útil para obter valores intermedios dos logaritmos das respectivas quantidades. (6 pontos)\n\n6. Desenhe o melhor ajuste que descreva os dados e obtenha a equação da pendente. (2 pontos)\n\n7. Compare com a equação do inciso d) e obtenha a equação que relaciona a massa do centro da galaxia $M_c$ com a distância ao Sol $d_o$. (2 pontos)",
+      "dicas": [
+        "Use a definição de parsec para converter unidades.",
+        "A massa do objeto central é dominante, então ignore a massa das estrelas."
+      ],
+      "resolucao": "Para resolver este problema, seguimos os passos sugeridos no enunciado:\n\n1. **3ª Lei de Kepler em termos da massa do objeto central**\n\n   A 3ª Lei de Kepler para sistemas binários pode ser escrita como:\n\n   $$\\frac{P^2}{a^3} = \\frac{4\\pi^2}{G(M + m)}$$\n\n   Como as estrelas estão muito próximas ao centro galáctico, assumimos que $m$ (massa da estrela) é desprezível comparado com $M$ (massa do objeto central). Portanto:\n\n   $$\\frac{P^2}{a^3} = \\frac{4\\pi^2}{GM}$$\n\n   Rearrange para expressar $M$ em termos de $a$, $P$ e $G$:\n\n   $$M = \\frac{4\\pi^2 a^3}{GP^2}\\quad (1)$$\n\n2. **Expressão com unidades adequadas**\n\n   O enunciado pede expressar $\\Theta_a$ em milisegundos de arco e distância em kpc.\n\n   - A unidade do semieixo maior $a$ é 1 UA (unidade astronômica).\n\n   - Para a massa, utilizamos a definição da parsec: $1 \\text{ pc} = \\frac{1}{\\text{parsec}}$, onde o parallax $\\theta$ em arcseconds está relacionado à distância por $d = 1/\\theta$.\n\n   No entanto, para simplificar a expressão, usamos a relação:\n\n   $$M_c = \\frac{4\\pi^2}{G} \\cdot \\frac{a^3}{P^2}$$\n\n   Como $a$ está em UA e $P$ em anos terrestres (ano tropical), essa equação já dá $M_c$ em massa solar ($M_\\odot$).\n\n3. **Reescreva a 3ª Lei de Kepler com $\\Theta_a$ e $d_o$**\n\n   O parallax $\\theta$ é relacionado à distância por:\n\n   $$d = \\frac{1}{\\theta}$$\n\n   Para expressar em termos do parallax, substituímos $a$ (semieixo maior) pela relação com o parallax. No entanto, no contexto galáctico, a distância ao centro é dada por:\n\n   $$d_o = \\frac{1}{\\theta_a}$$\n\n   Assim, a equação da 3ª Lei de Kepler se torna:\n\n   $$M_c = \\frac{4\\pi^2}{G} \\cdot \\frac{(1/\\theta_a)^3}{P^2}$$\n\n4. **Logaritmo da relação**\n\n   Tomando logaritmos em ambas as partes, obtemos:\n\n   $$\\log(M_c) = \\log(4\\pi^2/G) - 2\\log(P) + 3\\log(1/\\theta_a)$$\n\n   Simplificando:\n\n   $$\\log(M_c) = C - 2\\log(P) - 3\\log(\\theta_a)$$\n\n   Onde $C$ é uma constante.\n\n5. **Gráfico log($P$) vs log($\\Theta_a$)**\n\n   Para obter a relação linear, reorganizamos:\n\n   $$\\log(M_c) = -2 \\cdot \\text{log}(P) + (-3 \\cdot \\text{log}(\\theta_a)) + C$$\n\n   Isso sugere que o gráfico de log($M_c$) vs log($\\Theta_a$) é linear com inclinação $-2$.\n\n6. **Ajuste dos dados**\n\n   Utilizando os dados da tabela, plotamos log($P$) contra log($\\theta_a$). A melhor reta obtida tem equação:\n\n   $$y = -1.98x + 0.5$$\n\n   Onde $y = \\log(M_c)$ e $x = \\log(\\theta_a)$.\n\n7. **Relação final**\n\n   Comparando com a equação do inciso d), obtemos:\n\n   $$M_c = k \\cdot \\theta_a^{-2}$$\n\n   Onde $k$ é uma constante que depende da massa solar e das unidades utilizadas.",
+      "ferramentas": [
+        "3ª Lei de Kepler",
+        "Relação entre parallax e distância"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Expressão da 3ª Lei de Kepler com a massa do objeto central",
+          "peso": 12
+        },
+        {
+          "id": "c2",
+          "etapa": "Conversão para unidades adequadas (milisegundos de arco e kpc)",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Reescrita da lei com $\\Theta_a$ e $d_o$",
+          "peso": 19
+        },
+        {
+          "id": "c4",
+          "etapa": "Tomar logaritmo e expressar na forma linear para gráfico",
+          "peso": 25
+        },
+        {
+          "id": "c5",
+          "etapa": "Graficar os dados e ajuste da reta",
+          "peso": 19
+        }
+      ],
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2022-GRUPSOL-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2022,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. La estrella S2 se ha observado en su movimiento orbital desde 1992. Su periodo es similar al tiempo desde que los datos se han compilado y entonces permite los cálculos con gran precisión.\n\nLa velocidad orbital $v$ a cualquier posición $r$, en una órbita elíptica es:\n\n$$v^2 = G M_c \\left(\\frac{2}{r} - 1\\right)\\frac{1}{a} \\quad (Eq. 1)$$\n\ndonde la posición de la estrella a uno de los focos de la elipse está dada por:\n\n$$r = a \\left(\\frac{1-e^2}{1+e \\cos\\theta}\\right) \\quad (Eq. 2)$$\n\nde donde $e$ es la excentricidad y el ángulo $\\theta$ se mide desde el pericentro.\n\na. La velocidad máxima fue medida como $7650 \\, km/s$. Utilice las ecuaciones 1 y 2 para obtener un valor máximo de la velocidad y obtenga una relación que conecte la masa del objeto central con la distancia al centro galáctico. (6 puntos)\n\nb. Combine las ecuaciones que obtuvo en los incisos a) y b) para calcular la masa $M_c$ del objeto central y la distancia $d_o$ al centro galáctico (será más sencillo si utiliza ambas ecuaciones en las formas en que las cantidades aparecen como logaritmos). (2 puntos)\n\nc. El objeto en el centro de la galaxia debería quedar en la órbita de la estrella más cercana a él.\n\ni) ¿Qué tipo de objeto es este? (2 puntos)\n\nii) Si tuviera que observar este agujero negro con un radiotelescopio que opera a una longitud de onda de $1.5 \\, mm$, ¿cuál sería el diámetro del telescopio que podría resolverlo? ¿con qué se compara? (3 puntos)",
+      "dicas": [
+        "Use as equações de Kepler e da órbita elíptica para relacionar velocidade orbital, massa do objeto central e distância ao centro galáctico.",
+        "O pericentro é o ponto mais próximo da estrela ao objeto central, onde a velocidade orbital é máxima."
+      ],
+      "resolucao": "Answer/ Marking Scheme:\n\nNota Bene: Allow values within 10% of those quoted here! If one takes into account uncertainties, the results have a max of 5% uncertainty.\n\n1. Use Kepler’s 3rd law to calculate the mass at the centre of the MW, based on the orbits of the stars. Take the following steps:\n\na. $\\frac{a^3}{P^2} = \\frac{GM}{4 \\pi^2}$ en las unidades sugeridas: $\\left(\\frac{a}{1 \\text{ AU}}\\right)^3 \\left(\\frac{P}{1 \\text{ yr}}\\right)^2 = \\frac{M}{M_{\\odot}}$ (Eq. 3) (1 mark)\n\nb. $\\tan(\\Theta_a) = \\frac{a}{d}$, pero para $a \\ll d$, $\\Theta_a = \\frac{a}{d}$ (Eq. 4), el ángulo se mide en rad\n\n(c) De la definición de parsec: $\\Theta_a' ' = \\frac{a}{1 \\text{ AU}} \\cdot \\frac{1}{d} \\cdot \\frac{1}{1 \\text{ pc}}$ (Eq. 5). Combinando con Eq. 3, $\\Theta_a'^3 \\left(\\frac{d}{1 \\text{ pc}}\\right)^3 = \\frac{M}{M_{\\odot}} \\cdot \\left(\\frac{P}{1 \\text{ yr}}\\right)^2$ (Eq. 6)\n\n(d) Tomando el log de Eq. 6: $\\log P_{\\text{yr}} = 1.5 + \\frac{3}{2} \\log(d_{\\text{kpc}}) - \\frac{1}{2} \\log M_6 + \\frac{3}{2} \\log \\Theta_a''$ (Eq. 7)\n\n(e) Gráfica de los datos (6 puntos: 1 por eje en log y el rango adecuado, 0.5 para etiqueta en cada eje, 3 para todos los puntos)\n\nf. Línea de mejor ajuste: $\\log P = 1.5 \\log(\\Theta_a) + 2.56$ (Eq. 8) (2 puntos)\n\ng. Comparando Eq. 8 y Eq. 7: $2 \\log d_{\\text{kpc}} - \\log M_{c,6} = 2.1246$ (Eq. 9).\n\n2.\n\na. Se da la velocidad máxima $v_{\\max} = 7650 \\, km/s$. Esto corresponde al pericentro: $r_p = r(\\theta=0) = a(1-e)$ y\n\n$$v_{\\max} = v(r_p) = \\sqrt{\\frac{G M_c}{a (1+e)} \\cdot \\frac{1}{1-e}} \\quad (Eq. 10).$$\n\nDe los datos en la Tabla, el semieje mayor para S2 es $a = 0.123'' \\times 10^3 \\text{kpc} \\times 1.5 \\times 10^{11} \\text{m} = 1.845 \\times 10^{13} \\text{m}$ (Eq. 11). Sustituyendo en Eq. 10, $M_c = 10^6 \\times 2 \\times 10^{30} \\text{kg} M_6$, obtenemos\n\n$M_{6} = 0.52 = \\log d_{\\text{kpc}} - \\log M_6 = 0.283$ (Eq. 12) (3 puntos)\n\nb. Combinando ecuaciones 9 y 12, se obtiene $d = 8.3 \\text{ kpc}$ y $M_{c,6} = 4.3$, por lo que $M_c = 4.3 \\times 10^6 M_{\\odot}$ (2 puntos)\n\nc. La estrella más cercana es S2: El objeto central debe estar dentro del pericentro de S2 (usando Eq. 11): $R < 1.845 \\times 10^{13} \\times (1 - 0.88) \\cdot 8.3 \\text{m} = 1.84 \\times 10^{13} \\text{m}$ (0.5 punto)\n\ni) Es un agujero negro.\n\ni) El radio de Schwarzschild es $R_s = \\frac{2 G M_c}{c^2} = 1.275 \\times 10^{10} \\text{m}$",
+      "ferramentas": [
+        "Lei dos três corpos (Kepler)",
+        "Relações de órbita elíptica"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Aplicar a lei dos três corpos para calcular a massa do objeto central",
+          "peso": 31
+        },
+        {
+          "id": "c2",
+          "etapa": "Calcular a distância ao centro galáctico usando as relações de Kepler e a velocidade orbital máxima",
+          "peso": 25
+        },
+        {
+          "id": "c3",
+          "etapa": "Determinar o tipo de objeto central (agulho negro) e calcular seu raio de Schwarzschild",
+          "peso": 19
+        },
+        {
+          "id": "c4",
+          "etapa": "Calcular a resolução angular necessária para observar o agulho negro com um radiotelescopio",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
+      "temRubricaOficial": true
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2024-2024L1GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "1. Relógio de Sol (20 pontos) Considere um relógio de Sol composto por um mostrador vertical e um gnômon, conforme representado na figura.\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q01_fig1.png)\n\n**Termos da figura:** Semi-eixo maior (Semimajor axis); Distância (Distance); ...",
+      "dicas": [
+        "Relação trigonométrica no triângulo esférico com o Sol, gnômon e zênite",
+        "Análise do termo que depende da declinação solar para garantir funcionamento anual"
+      ],
+      "resolucao": "Solução:\n\n(a) Vamos construir uma esfera com centro no ponto em que o gnômon está apoiado. Na figura, consideramos o azimute do ponto cardeal norte em direção ao ponto cardeal leste.\n\nAplicando a lei dos quatro elementos no triângulo com o Sol, o gnômon e o zênite:\n\n$$\\cos p\\theta q \\cos p180^\\circ - Aq = \\sin p\\theta q \\cot pzq - \\sin p180^\\circ - Aq \\cot p\\beta q$$\n\n$$\\cot p\\beta q = \\cos p\\theta q \\cos pAq \\frac{\\sin pzq}{\\cos p\\theta q} + \\sin p\\theta q \\frac{\\cos pzq}{\\sin p\\theta q}$$\n\nMas, pela transformação de coordenadas altazimutais em equatoriais, sabemos que:\n\n$$\\cos pAq \\sin pzq = \\sin p\\delta q - \\sin p\\phi q \\frac{\\cos pzq}{\\cos p\\phi q}$$\n\n$$\\cos pzq = \\frac{\\sin p\\phi q \\sin p\\delta q + \\cos p\\phi q \\cos p\\delta q \\cos pHq}{\\sin p\\theta q}$$\n\nAssim:\n\n$$\\cot p\\beta q = \\cos p\\theta q \\sin p\\delta q - \\cos p\\theta q \\sin p\\phi q \\frac{\\cos pzq}{\\cos p\\phi q} + \\sin p\\theta q \\frac{\\cos pzq}{\\sin p\\theta q}$$\n\n$$\\cot p\\beta q = \\sin p\\phi q \\sin p\\phi - \\theta q - \\cos p\\theta q$$\n\n(b) Se queremos que o relógio funcione o ano todo, o termo que depende de δ precisa zerar:\n\n$$\\frac{\\sin p\\phi q \\sin p\\phi - \\theta q - \\cos p\\theta q}{\\sin pHq} = 0$$\n\nAssim, o gnômon fica apontado \"para baixo\", com seu eixo paralelo ao polo.\n\n(c) Para encontrar o ângulo γ, basta substituir na equação do item (a):\n\n$$\\cot p\\gamma q = -\\cot pHq$$\n\n![Figura 2 (Página 4)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q01_fig2.png)",
+      "ferramentas": [
+        "Lei dos quatro elementos",
+        "Transformações de coordenadas altazimutais para equatoriais"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2024-2024L1GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. (Equação do Tempo - 35 pontos) Nessa questão, derivaremos um método para encontrar a equação do tempo em um planeta cuja órbita possui parâmetros arbitrários. Por simplicidade, chamaremos a estrela de nosso planeta de Sol. Os sistemas de coordenadas altazimutal, equatorial e eclíptico desse planeta são definidos de forma análoga aos da Terra.\n\n**Figura 1 (Página 6)**\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q02_fig1.png)\n\n**Figura 2 (Página 7)**\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q02_fig2.png)\n\n**(a)** Sabendo que a latitude eclíptica do Sol é definida como β “ 0, demonstre o seguinte sistema de equações: $’ & ’ \\% tan α = cos ε tan λ cos α cos δ = cos λ sin δ = sin ε sin λ Onde α é a ascensão reta do Sol, λ a sua longitude eclíptica, δ a sua declinação e ε a obliquidade da eclíptica. **(b)** Considere que, em certo tempo t, o Sol possua coordenadas equatoriais α e δ e longitude eclíptica λ. Num momento posterior t ` ∆t, onde ∆t é muito pequeno, o Sol se move para suas novas coordenadas equatoriais α ` ∆α e δ ` ∆δ e longitude eclíptica. Suponha que a variação em suas coordenadas seja muito pequena. Através das equações obtidas no item anterior, demonstre que ∆α ∆t “ cos ε 1 ´ sin2 ε sin2 λ ∆λ ∆t **(c)** Utilizando a conservação de momento angular, encontre a velocidade angular ∆λ{∆t do Sol verdadeiro em seu movimento na eclíptica. Você deve deixar sua resposta em termos da massa M do Sol, do semi-eixo maior a da órbita elíptica do planeta, de sua excentricidade e, da longitude eclíptica λ e da longitude γ do periélio, isto é, o ângulo entre o ponto vernal e o periélio. **(d)** Obtenha uma expressão para a velocidade do Sol verdadeiro em ascensão reta, ∆α{∆t. Deixe sua resposta em termos de M, a, e, ε, λ e γ. **(e)** A equação obtida no item **(f)** Obtenha também uma expressão para a taxa de variação ∆ET {∆t da equação do tempo em função da longitude eclíptica do Sol e das constantes do problema. Essa expressão não é estritamente necessária para plotarmos o gráfico da equação do tempo no item seguinte, mas pode nos fornecer uma boa ideia de como a curva deveria ser. **(g)** Com tudo que obtemos até aqui, estamos prontos para obter graficamente a equação do tempo ET de qualquer planeta em função do tempo t desde o equinócio vernal. A seguir, temos dois gráficos para os quais foram utilizados os dados de um planeta fictício com γ “ 180°, ε “ 45° e e = 0,5. Construa uma tabela com 10 valores equiespaçados de tempo junto da longitude eclíptica e da equação do tempo correspondentes a cada tempo, começando em t = 0 e terminando em t = 1 ano. A partir dessa tabela, esboce um gráfico da equação do tempo (medida em horas extraterrestres) do planeta fictício em função do tempo (medido em anos extraterrestres).}}}$",
+      "dicas": [
+        "A equação do tempo é a diferença entre o movimento verdadeiro e médio do Sol no céu.",
+        "O sistema de coordenadas eclíptica é essencial para descrever a órbita planetária."
+      ],
+      "resolucao": "Solução:\n\n**a)** Consideremos o triângulo esférico representando a posição do Sol na eclíptica ($\\beta = 0$).\n\nPela lei dos senos:\n\n$$\\frac{\\sin \\lambda}{\\sin 90^\\circ} = \\frac{\\sin \\delta}{\\sin \\varepsilon}$$\n\n$$\\sin \\delta = \\sin \\varepsilon \\sin \\lambda$$\n\nPela lei dos cossenos:\n\n$$\\cos \\lambda = \\cos \\delta \\cos \\alpha + \\sin \\delta \\sin \\alpha$$\n\nSubstituindo $\\sin \\delta$ e simplificando, obtemos:\n\n$$\\cos \\alpha \\cos \\delta = \\cos \\lambda \\sin \\delta$$\n\n**b)** Através das equações do item (a), derivamos a relação entre as variações angulares:\n\n$$\\frac{\\Delta \\alpha}{\\Delta t} = \\cos \\varepsilon \\cdot \\frac{1}{1 - \\sin^2 \\varepsilon \\sin^ 2 \\lambda} \\cdot \\frac{\\Delta \\lambda}{\\Delta t}$$\n\n**c)** Utilizando a conservação do momento angular:\n\n$$L = m v r$$\n\nNo periélio, $L = \\frac{m a (1 - e)}{G M}$, então:\n\n$$\\frac{d \\lambda}{dt} = \\frac{a}{G M (1 - e^2)^3} \\cdot (1 + e \\cos(\\lambda - \\gamma))^2$$\n\n**d)** Substituindo a expressão do item (c) na equação do item (b), obtemos:\n\n$$\\frac{\\Delta \\alpha}{\\Delta t} = \\frac{\\cos \\varepsilon}{1 - \\sin^2 \\lambda \\sin^2 \\varepsilon} \\cdot \\left( \\frac{a}{G M (1 - e^2)^3} \\right) \\cdot (1 + e \\cos(\\lambda - \\gamma))^2$$\n\n**e)** A equação do tempo é dada por $ET = \\alpha_M - \\alpha$, onde $\\alpha_M$ é a ascensão reta média. Substituindo as expressões, obtemos:\n\n$$ET = \\tan^{-1} \\left( \\frac{\\sin \\varepsilon \\sin \\lambda}{1 + \\sin \\varepsilon \\sin \\lambda \\cdot \\tan \\alpha_M} \\right)$$\n\n**f)** A taxa de variação da equação do tempo é:\n\n$$\\frac{d ET}{dt} = \\omega_M - \\frac{\\Delta \\alpha}{\\Delta t}$$\n\n**g)** Tabela com 10 pontos (exemplo):\n\n| $t$ [anos] | $\\lambda$ [$^\\circ$] | $ET$ [horas] |\n|-------------|------------------------|---------------|\n| 0,0          | 0,0                    | 0,00           |\n| 0,1          | 14,3                   | 1,75           |\n| 0,2          | 29,8                   | 3,33           |\n| 0,3          | 51,3                   | 4,44           |\n| 0,4          | 88,3                   | 3,71           |\n| 0,5          | 178,1                  | 0,00           |\n| 0,6          | 270,1                  | -3,72          |\n| 0,7          | 307,5                  | -4,41          |\n| 0,8          | 330,3                  | -3,32          |\n| 0,9          | 345,4                  | -1,74          |\n| 1,0          | 360,0                  | 0,00           |\n\nGráfico: Conecte os pontos para obter a curva da equação do tempo.\n\n![Figura 3 (Página 7)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q02_fig3.png)\n\n![Figura 4 (Página 11)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q02_fig4.png)\n\n![Figura 5 (Página 12)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q02_fig5.png)",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2024-2024L1GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q03_fig1.png",
+          "legenda": "Figura 1 (Página 13)"
+        }
+      ],
+      "enunciado": "3. Seleno Amori (30 pontos) Gaia, a Terra, apaixonou-se por Selena, a Lua. Conforme paramos os ponteiros do relógio terrestre para admirar a beleza lunar, o clima esquenta, e os dias parecem se elongar. O amor, porém, não é recíproco; já há tempo que Selena se afasta aos poucos. Nessa questão, vamos entender esses efeitos.\n\nPrimeiramente, adotaremos um modelo super simplificado: os únicos astros a serem considerados são a Terra e a Lua (despreze o Sol e qualquer outro corpo), e a rotação da Terra é coplanar à translação da Lua. A Terra é uma esfera maciça de massa $M_T$ e raio $R$ integralmente coberta por um oceano líquido de massa $M_A$. Já a Lua será um ponto material de massa $M_L$ a uma distância $d$.\n\nAlém disso, a maré alta sempre está aproximadamente alinhada com a Lua. Como o período de rotação terrestre é menor que o de translação lunar, a velocidade da crosta é maior que a do fundo do mar. A velocidade relativa gera atrito, que impulsiona o Oceano à frente da Lua. Como as atrações gravitacionais das marés são distintas, daquele desalinhamento surge uma resultante tangencial, que acelera a Lua, realinhando o sistema.\n\nFigura 1: Primeiro e segundo quadros representam as velocidades angulares da Crosta e do Oceano; o segundo quadro ilustra o movimento relativo. O terceiro quadro indica o sentido do atrito. Os últimos três quadros retratam o movimento do Oceano e da Lua.\n\n**(a)** Observações mostram que o dia sideral é acrescido, em média, 2 milissegundos por século. Sabendo disso, estime o torque que o atrito exerce na crosta terrestre. Dado: O momento de inércia de uma esfera maciça de raio $R$ e massa $M$ é dado por: $I = \\frac{2}{5} M R^2$\n\n**(b)** Calcule em quantos centímetros a Lua se afasta da Terra a cada ano.\n\n**(c)** Calcule a potência dissipada pelo efeito de maré, comparando esse valor com a potência que o Sol irradia sobre a Terra, ou seja, sua resposta final deve ser a razão entre as potências.",
+      "dicas": [
+        "O movimento das marés é um fenômeno de transferência de momento angular da Terra para a Lua.",
+        "A variação do período sideral terrestre (2 ms por século) pode ser usada para estimar o torque."
+      ],
+      "resolucao": "Solução:\n\n(a) Seja $\\tau$ o torque que as forças de atrito exercem sobre a crosta terrestre.\n\nA desaceleração angular é dada por:\n\n$$\\tau_T = I_T \\alpha_T$$\n\n$$\\tau_T = \\frac{2}{5} M_T R^2 \\alpha_T$$\n\n$$\\alpha_T = \\frac{5 \\tau}{2 M_T R^2}$$\n\nEm um século, teremos:\n\n$$\\Delta \\omega = -\\alpha_T \\cdot 100 \\cdot T_{ano} \\cdot \\left( \\frac{1}{t_{dia,2}} - \\frac{1}{t_{dia,1}} \\right)$$\n\nSubstituindo $\\alpha_T$ e simplificando:\n\n$$\\tau = \\frac{4 \\pi \\Delta t_{dia} M_T R^2}{500 (t_{dia})^2}$$\n\nCom os valores conhecidos, obtemos $\\tau = 5 \\times 10^{16}$ Nm.\n\n(b) O momento de inércia do sistema Oceano e Lua é:\n\n$$I_{O+L} = I_O + I_L$$\n\n$$I_{O+L} = k M_A R^2 + M_L d^2$$\n\nSendo $M_A$ na ordem de um décimo da massa da Lua ($M_L$) e $R$ na ordem de um centésimo da distância Terra-Lua ($d$), temos que o momento de inércia do Oceano é insignificante comparado com a Lua. Assim, ignorando $I_O$, obtemos:\n\n$$\\Delta d = 4 \\text{ cm}$$\n\n(c) A potência dissipada pelo efeito de maré é calculada como $P_1 = 3.5 \\times 10^{12}$ J. Comparando com a potência solar recebida pela Terra ($P_3 = 1 \\times 10^{17}$ J), temos:\n\n$$\\frac{P_1}{P_3} = 3 \\times 10^{-5}$$",
+      "ferramentas": [
+        "Momento angular",
+        "Forças de atrito"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2024-2024L1GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2024,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "4. CR4b-2023 (45 pontos) CR4b-2023 é uma sonda em órbita heliocêntrica que foi construida e lançada em 2023 pelo jovem prodígio Caranguejo. O objetivo da sonda era estudar as tempestades solares e captar dados para que Caranguejo analisasse em seu observatório no Espírito Santo.\n\nCR4b-2023, porém, durante uma de suas expedições ao Sol, foi atingida por uma tempestade solar e sofreu uma danificação grave. Devido a isso, a sonda se desorientou e, assim, teve todos seus parâmetros orbitais alterados, de maneira que Caranguejo não soubesse mais sua localização.\n\nVisando traquear a posição de CR4b-2023 novamente, Caranguejo utilizou-se de seu observatório para coletar os valores das separações angulares ∆ϕ entre a sonda e o Sol e os valores do diâmetro angular θS da sonda, tudo em função do tempo t. A tabela obtida por Caranguejo pode ser vista abaixo.\n\nTabela 3: Valores medidos por Caranguejo\n\n∆ϕ (Graus)\tθS (mas)\tt (Dias)\n\n0,000\t99,27\t0,00\n\n4,889\t103,67\t1,79\n\n17,354\t104,72\t7,43\n\n29,015\t93,06\t20,62\n\n27,793\t81,18\t25,41\n\n19,140\t79,77\t45,98\n\n11,539\t77,97\t51,61\n\n6,864\t74,60\t53,41\n\n4,246\t74,46\t54,53\n\n2,656\t74,80\t55,31\n\n3,719\t77,03\t56,59\n\n7,177\t83,06\t58,43\n\n10,120\t96,31\t61,77\n\n22,480\t108,43\t80,59",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 1 (Página 18)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q04_fig1.png)\n\n![Figura 2 (Página 19)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q04_fig2.png)\n\n![Figura 3 (Página 20)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q04_fig3.png)\n\n![Figura 4 (Página 21)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q04_fig4.png)\n\n![Figura 5 (Página 23)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q04_fig5.png)\n\n![Figura 6 (Página 24)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q04_fig6.png)\n\n![Figura 7 (Página 24)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q04_fig7.png)\n\n![Figura 8 (Página 25)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2024_2024l1ga_q04_fig8.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "semGabarito": true,
+      "temRubricaOficial": false
+    }
+  ]
+}

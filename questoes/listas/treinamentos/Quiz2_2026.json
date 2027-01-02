@@ -1,0 +1,177 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2026-QUIZ2202-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Koi (10 pontos) Gustavinho estava sendo sugado pelo Instituto Tecnológico de Astrologia em seus estudos sobre anãs marrons...denso. Ele se deparou com uma protoestrela esfericamente simétrica, de massa total $M$ e raio $R$, em contração quase estática. Ele descobriu que sua densidade variava segundo a seguinte relação:\n\n$$\\rho(r) = \\rho_c \\left(1 - \\frac{r^2}{R^2}\\right)$$\n\nOnde $\\rho_c$ se refere à densidade no centro da protoestrela. Além disso, suas observações permitiram determinar que em seu centro a pressão é descrita pela seguinte equação de estado:\n\n$$P_c = \\rho_c k_B T_c / (\\mu m_H) + K \\rho_c^{5/3}$$ \\n\\nonde:\n\n$K = \\left(\\frac{3\\pi^2}{1}\\right)^{2/3} \\frac{\\hbar^2}{5m_e}$",
+      "dicas": [
+        "Use integrais para calcular a massa total e a densidade central.",
+        "Aplicar o equilíbrio hidrostático para encontrar a pressão no centro."
+      ],
+      "resolucao": "Solução:\n\n(a) A massa total da estrela pode ser encontrada a partir da expressão:\n\n$$M = \\int_0^R \\rho(r) 4\\pi r^2 dr = \\int_0^R \\rho_c \\left(1 - \\frac{r^2}{R^2}\\right) 4\\pi r^2 dr$$\n\nSeparando:\n\n$$M = 4\\pi \\rho_c \\left[ \\int_0^R r^2 dr - \\frac{1}{R^2} \\int_0^R r^4 dr \\right]$$\n\nCalculando as integrais:\n\n$$M = 4\\pi \\rho_c \\left( \\frac{R^3}{3} - \\frac{R^5}{5R^2} \\right) = 4\\pi \\rho_c \\cdot \\frac{2R^3}{15}$$\n\nLogo:\n\n$$\\rho_c = \\frac{15M}{8\\pi R^3}$$\n\nAgora usamos a expressão para o equilíbrio hidrostático:\n\n$$\\frac{dP}{dr} = -\\frac{GM(r) \\rho(r)}{r^2}$$\n\nPrimeiro, temos que:\n\n$$M(r) = 4\\pi \\rho_c \\left( \\frac{r^3}{3} - \\frac{r^5}{5R^2} \\right)$$\n\nSubstituindo:\n\n$$\\frac{dP}{dr} = -4\\pi G \\rho_c^2 \\left( r - \\frac{8r^3}{15R^2} + \\frac{r^5}{5R^4} \\right) \\left( 1 - \\frac{r^2}{R^2} \\right)$$\n\nIntegrando de $R$ a $0$:\n\n$$P_c - P_s = 4\\pi G \\rho_c^2 \\int_0^R \\left( r - \\frac{8r^3}{15R^2} + \\frac{r^5}{5R^4} \\right) \\left( 1 - \\frac{r^2}{R^2} \\right) dr$$\n\nComo $P_s = 0$, temos:\n\n$$P_c = 4\\pi G \\rho_c^2 \\cdot \\frac{R^2}{15}$$\n\nSubstituindo $\\rho_c$:\n\n$$P_c = \\frac{15GM^2}{16\\pi R^4}$$\n\n(b) No limite degenerado ($T_c = 0$), substituímos a temperatura na expressão da pressão no centro e igualamos com o resultado encontrado:\n\n$$\\frac{15GM^2}{16\\pi R^4} = K \\left( \\frac{15M}{8\\pi R^3} \\right)^{5/3}$$\n\nSimplificando a expressão:\n\n$$R = \\frac{2K}{G} \\left( \\frac{15}{8\\pi} \\right)^{2/3} M^{-1/3}$$",
+      "ferramentas": [
+        "Integração de funções polinômicas",
+        "Equações de estado para materiais degenerados"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2026-QUIZ2202-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Radiação & Fotometria",
+      "moduloId": "m3",
+      "capituloId": "m3-cap01",
+      "subtopico": "Radiação & Fotometria",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "2. Cinturão de Dududson (20 pontos) A civilização dos Duduzetes estava perto\n\nde sua extinção por falta de recursos energéticos e como última tentativa de salvar\n\ntodos, eles seguiram os ensinamentos de sua divindade Dududson e construíram\n\num cinturão de placas solares circulando sua estrela natal, a qual possui as mesmas\n\ncaracterísticas de temperatura e raio que o Sol, para obterem energia suficiente\n\npara realizar suas atividades e sobreviver. A estrela dos Duduzetes e o cinturão\n\npara captação de energia colocado nela estão retratados a seguir, onde o cinturão\n\nestá sendo representando como uma linha pela altura das placas ser muito menor\n\nque as dimensões da estrela:\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz2202_q02_fig1.png)\n\na) (12 pontos) Calcule a potência gerada pela estrela que é absorvida por um\n\nelemento infinitesimal dS de área do cinturão de painéis solares em função de\n\nTd, $R_\\odot$, r e dS. Considere que os painéis absorvem toda a energia que chega\n\naté eles.\n\nb) (8 pontos) Considerando que a temperatura do cinturão é homogênea e igual\n\na Td/16 , a distância r = $25\\,R_\\odot$ e que as placas emitem como um corpo negro\n\napenas para a direção contrária à estrela, sendo essa emissão a única fonte de\n\nperda de calor das placas. Encontre a porcentagem η da energia absorvida\n\npelas placas solares que é convertida em energia útil para os Duduzetes, ou\n\nseja a energia que fica armazenada nas placas e pode ser utilizada pelos\n\nDuduzetes.",
+      "dicas": [
+        "Lembre-se que a estrela emite como corpo negro isotropicamente, o que simplifica os cálculos.",
+        "Use a relação trigonométrica $\\sin \\alpha_0 = \\frac{R_d}{r}$ para encontrar o ângulo de abertura do cone."
+      ],
+      "resolucao": "Solução:\n\na) Para calcular a potência absorvida com máximo rigor radiométrico, devemos considerar a estrela como um emissor extenso e aplicar a Lei de Lambert. A intensidade específica $I$, que é a potência emitida por unidade de área projetada e por unidade de ângulo sólido, relaciona-se com a emitância estelar por:\n\n$$I = \\frac{\\sigma T_d^4}{\\pi}$$\n\nConsideremos um elemento de área $dA$ na superfície da estrela emitindo radiação em direção a um elemento infinitesimal de placa $dS$, situado a uma distância $x$. Seja $\\gamma$ o ângulo de emissão (entre a normal de $dA$ e o raio de luz) e $\\theta$ o ângulo de incidência (entre a normal de $dS$ e o mesmo raio de luz).\n\nA potência diferencial transferida de $dA$ para $dS$ é dada pelo produto da intensidade, da área emissora projetada $dA \\cos \\gamma$ e do ângulo sólido que a placa receptora subtende vista da estrela $d\\Omega_{placa}$:\n\n$$dP_{abs} = I \\cdot (dA \\cos \\gamma) \\cdot d\\Omega_{placa}$$\n\nSabendo que o ângulo sólido da placa é $d\\Omega_{placa} = \\frac{dS \\cos \\theta}{x^2}$, podemos substituir e reorganizar a equação geométrica da troca radiativa:\n\n$$dP_{abs} = I \\cdot dA \\cos \\gamma \\cdot \\frac{dS \\cos \\theta}{x^2} = I \\cdot \\left(\\frac{dA \\cos \\gamma}{x^2}\\right) \\cdot (dS \\cos \\theta)$$\n\nNotamos que o termo entre parênteses é a exata definição geométrica do ângulo sólido diferencial $d\\Omega$ que o próprio pedaço da estrela subtende quando visto a partir da placa solar. Ou seja, a dependência do ângulo de emissão $\\gamma$ fica intrinsecamente incorporada à definição do ângulo sólido da fonte:\n\n$$d\\Omega = \\frac{dA \\cos \\gamma}{x^2}$$\n\nSubstituindo na equação de potência, chegamos à expressão base para o cálculo da placa:\n\n$$dP_{abs} = I \\cdot (dS \\cos \\theta) \\cdot d\\Omega$$\n\nPara obter a potência total absorvida, integramos essa expressão sobre todo o disco visível da estrela. Visto a uma distância $r$, o astro subtende um cone de semiângulo de abertura $\\alpha_0$. Em coordenadas esféricas com origem na placa, o ângulo sólido diferencial é $d\\Omega = \\sin \\theta d\\theta d\\phi$. Substituindo na integral:\n\n$$P_{abs} = \\int_0^{2\\pi} \\int_0^{\\alpha_0} \\left(\\frac{\\sigma T_d^4}{\\pi}\\right) dS \\cos \\theta \\sin \\theta d\\theta d\\phi$$\n\nA integral no ângulo azimutal $\\phi$ é imediata e resulta em $2\\pi$:\n\n$$P_{abs} = 2\\pi \\cdot \\frac{\\sigma T_d^4}{\\pi} \\cdot dS \\int_0^{\\alpha_0} \\cos \\theta \\sin \\theta d\\theta$$\n\nPara resolver a integral restante em $\\theta$, podemos usar a substituição $u = \\sin \\theta$, o que nos dá $du = \\cos \\theta d\\theta$. Assim, a integral de $\\sin \\theta \\cos \\theta d\\theta$ torna-se $\\int u du = \\frac{u^2}{2} = \\frac{\\sin^2 \\theta}{2}$:\n\n$$P_{abs} = 2\\sigma T_d^4 dS \\cdot \\left[\\frac{\\sin^2 \\theta}{2}\\right]_0^{\\alpha_0} = \\sigma T_d^4 dS \\cdot \\sin^2 \\alpha_0$$\n\nO ângulo sólido de abertura do cone que tangencia a circunferência da estrela está representado na imagem a seguir:\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz2202_q02_fig2.png)\n\nPela geometria do triângulo retângulo formado na figura, temos que:\n\n$$\\sin \\alpha_0 = \\frac{R_d}{r}$$\n\nSubstituindo essa relação trigonométrica na expressão, chegamos ao resultado final:\n\n$$P_{abs} = \\sigma T_d^4 dS \\cdot \\left(\\frac{R_d}{r}\\right)^2$$\n\nb) A expressão para a conservação de energia nas placas solares do cinturão estabelece que a potência total absorvida deve ser a soma da potência reemitida como calor pela placa e a potência útil convertida para os Duduzetes:\n\n$$P_{abs} = P_{emitida} + \\eta P_{abs}$$\n\nComo a placa emite como um corpo negro apenas na direção contrária à estrela, a potência emitida pelo elemento de área é $P_{emitida} = \\sigma T_p^4 dS$. Substituindo isso e o resultado correto do item anterior na equação:\n\n$$\\sigma T_d^4 \\left(\\frac{R_d}{r}\\right)^2 dS = \\sigma T_p^4 dS + \\eta \\cdot \\sigma T_d^4 \\left(\\frac{R_d}{r}\\right)^2 dS$$\n\nPodemos simplificar $\\sigma$ e $dS$ de ambos os lados, restando apenas:\n\n$$T_p^4 = T_d^4 \\left(\\frac{R_d}{r}\\right)^2 (1 - \\eta)$$\n\nSubstituindo as informações dadas no enunciado ($T_p = \\frac{T_d}{16}$ e $r = 25 R_d$):\n\n$$\\left(\\frac{T_d}{16}\\right)^4 = T_d^4 \\left(\\frac{1}{25}\\right)^2 (1 - \\eta)$$\n\nSimplificando:\n\n$$\\frac{T_d^4}{65536} = \\frac{T_d^4}{625} (1 - \\eta)$$\n\nCancelando $T_d^4$ em ambos os lados e sabendo que $\\frac{1}{65536} = \\frac{1}{625}(1 - \\eta)$:\n\n$$1 - \\eta = \\frac{625}{65536}$$\n\nIsolando a porcentagem de energia convertida ($\\eta$):\n\n$$\\eta = 1 - \\frac{625}{65536} = \\frac{64911}{65536}$$\n\nPortanto, aproximadamente $99,05%$ da energia absorvida pelas placas solares é convertida em energia útil.",
+      "ferramentas": [
+        "Radiação & Fotometria"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M3 · Cap. 01 — Corpo Negro, Lei de Wien e Stefan-Boltzmann",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2026-QUIZ2202-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "3. Aproximações incomodam muito (30 pontos) Dr. Henri Lebesgue está de volta, e, mais uma vez, profundamente incomodado com o uso indiscriminado de aproximações em modelos atmosféricos usuais. Reconhecendo, no entanto, a complexidade intrínseca da natureza (e os limites que uma simples questão avaliativa possui), ele decide deliberadamente restringir sua análise ao regime de pequenos efeitos, onde aproximações controladas ainda permitem extrair fenômenos físicos relevantes.\n\nNesse espírito, ele propõe estudar um modelo simplificado para os efeitos de refracao atmosférica associados ao seeing.\n\nConsidere uma atmosfera plana e estratificada cujo índice de refração varia com a coordenada vertical z segundo\n\n$$npzq = n0(1 + \\beta z),$$\n\nβz << 1.\n\nUm feixe de luz proveniente de uma fonte distante entra na atmosfera em z = 0, com ângulo inicial θ0 em relação à vertical, como representado na imagem a seguir.\n\n![](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz2202_q03_fig1.png)\n\nAdote a aproximação paraxial (θ << 1) e caso necessário utilize:",
+      "dicas": [
+        "Use a aproximação paraxial para simplificar os cálculos.",
+        "Lembre-se que o índice de refração varia linearmente com z."
+      ],
+      "resolucao": "Solução:\n\n(a) A trajetória do raio luminoso pode ser descrita por uma curva x(z). Para um elemento infinitesimal de caminho ds, temos:\n\n$$tan \\theta = dx/dz.$$\n\n(b) Pela lei de Snell:\n\n$$npzq sin \\theta (z) = n0 sin \\theta 0$$\n\n$$\\theta (z) = \\theta 0$$\n\nLogo,\n\n$$dx/dz = \\theta 0(1 - \\beta z)$$\n\nIntegrando:\n\n$$xp(z) = x0 + \\theta 0 z - (1/2)\\theta 0\\beta z^2$$\n\nque é parabólica.\n\n(c) Impõe-se xp(H) = 0:\n\n$$0 = x0 + \\theta 0 H - (1/2)\\theta 0 \\beta H^2$$\n\nLogo,\n\n$$x0 = -\\theta 0 H [1 - (1/2)\\beta H]$$\n\n(d) O caminho óptico é\n\n$$\\tau = ∫(npzq ds) de 0 a H$$\n\nNa aproximação paraxial, ds ≈ dz / sqrt(1 + (dx/dz)^2), logo:\n\n$$\\tau = ∫(npzq / sqrt(1 + (dx/dz)^2)) dz$$\n\nSubstituindo npzq e dx/dz:\n\n$$\\tau p\\theta 0) = n0 [H (1 + (1/2)\\theta 0^2) + (1/2)\\beta H^2 (1 - (1/2)\\theta 0^2)]$$\n\nPara δθ << θ0, τpθ0+δθ) ≈ τpθ0) + n0 [H (θ0 δθ) + ...]\n\nPortanto, ∆τ = τpθ0+δθ) - τpθ0) = n0 H θ0 δθ + O(β^2).",
+      "ferramentas": [
+        "Lei de Snell",
+        "Aproximação paraxial"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Aplicação da lei de Snell para encontrar a relação entre ângulo e índice de refração",
+          "peso": 21
+        },
+        {
+          "id": "c2",
+          "etapa": "Integração da equação diferencial para obter a trajetória parabólica",
+          "peso": 29
+        },
+        {
+          "id": "c3",
+          "etapa": "Determinação da condição de alinhamento do detector com o raio refratado",
+          "peso": 21
+        },
+        {
+          "id": "c4",
+          "etapa": "Cálculo da diferença de caminho óptico até primeira ordem em β e δθ",
+          "peso": 29
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "LTREIN-2026-QUIZ2202-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Mecânica Celeste",
+      "moduloId": "m2",
+      "capituloId": "m1-cap03",
+      "subtopico": "Mecânica Celeste",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz2202_q04_fig1.png",
+          "legenda": "Figura 1 (Página 14)"
+        }
+      ],
+      "enunciado": "Laço cosmológico (40 pontos) Franklin, depois de ficar muito tempo sem ter o que fazer e escrever infinitas questões, ficou sem novas ideias. Então, ele resolveu mudar a quantidade de planetas no Sistema Solar para ter mais tipos de fenômenos para trabalhar em questões. Para isso, ele desenvolveu um laço diferente, que em vez de você ter que puxar, basta adicionar um determinado material em um compartimento que a partir de efeitos cosmológicos a corda começa a contrair e o planeta se aproxima mais rapidamente da Terra, o planeta que está sendo puxado entra em uma espécie de túnel cosmológico, com raio muito maior que seu comprimento e que o raio do planeta. A imagem a seguir mostra o planeta preso em uma bolha espacial formada pelo laço para movê-lo, o qual possui um material de densidade $\\rho$ e comprimento descrito pela equação: $l = d_0 a(t)$.\n\nOs itens a seguir irão analisar como o movimento do planeta irá funcionar dentro do laço cosmológico.",
+      "dicas": [
+        "Lembre-se que o campo gravitacional de um plano infinito é dado por $g = -2\\pi G \\sigma$.",
+        "A expansão adiabática implica que a variação de energia interna do sistema é igual à variação de trabalho realizado no sistema ($dU + dW = 0$).",
+        "Utilize a equação de estado para pressão $P = w \\rho c^2$ e as relações entre volume, densidade e fator de escala."
+      ],
+      "resolucao": "Solução:\n\na) Solução 1 ($g$ em função de $x$ dentro do laço):\n\nNo regime analisado com o raio do laço muito maior que seu comprimento e que as dimensões do planeta, a situação pode ser analisada como vários planos infinitos com mesma densidade de área $\\sigma$ justapostos, como representado na imagem a seguir:\n\nO campo gravitacional de um plano infinito, pode ser encontrado pela lei de Gauss para gravitação, resultando em:\n\n$$\\int \\vec{g} \\cdot \\vec{S} = -4\\pi G m_{in} t / 2\\,dg\\,A = -4\\pi G\\,d\\sigma\\,A$$\n\n$$dg = -2\\pi G\\,d\\sigma$$\n\nEm que o $dg$ e $d\\sigma$ foram utilizados para representar que cada plano, que possui massa $d\\sigma A$, irá contribuir com um campo $dg$ na situação analisada. Como o campo gravitacional de um plano infinito independe da distância ao plano, o campo dentro do laço que dista $x$ da superfície será a resultante líquida retirando um comprimento $x$ partindo de ambas as superfícies ao centro, como representado na imagem a seguir:\n\nOu seja, o campo resultante será apenas composto pelos planos infinitos dentro do espaço $l - 2x$:\n\n$$g = \\int_{l-x}^{x} dg = -2\\pi G \\int_{l-x}^{x} d\\sigma$$\n\nPode-se relacionar o $d\\sigma$ com a densidade $\\rho$, a partir da relação: $d\\sigma A = \\rho A\\,dx$.\n\nSubstituindo na expressão para o campo gravitacional:\n\n$$g(x) = -2\\pi G \\rho (l - 2x)$$\n\nSolução 2 ($g$ na superfície da bolha em função da posição $x$ dela):\n\nPartindo da expressão anterior, pode-se chegar que na superfície da bolha o campo gravitacional será:\n\n$$g(0) = -2\\pi G \\rho l$$\n\nEntão, considerando que a bolha se desloca uma distância $x$ no espaço, o novo comprimento do laço será $l = l_0 - x$. Portanto, o campo gravitacional após um deslocamento $x$ da bolha na direção do movimento será:\n\n$$g = -2\\pi G \\rho (l_0 - x)$$\n\nQue utilizando $l_0 - x = x_1$, resulta em $g = -2\\pi G \\rho x_1$.\n\nb) Utilizando a massa de prova, sua aceleração, ou $\\ddot{x} = \\dot{l}$, será igual ao campo gravitacional em $x = 0$, para a solução 1 ou $l = l_0 - x$ para a solução 2. Além disso, pode-se escrever a segunda derivada em função do tempo de $l$ como: $\\ddot{a} = \\frac{d^2 l}{dt^2}$. Dividindo as duas expressões mostradas entre si e substituindo $l$ por $x$: $\\frac{\\ddot{l}}{\\dot{a}} = \\frac{\\ddot{x}}{\\dot{a}} = \\frac{g(0)}{l} = -2\\pi G \\rho$, resultando em $\\ddot{a} = -2\\pi G \\rho$. A expressão encontrada evidencia que $C = 2\\pi G$.\n\nc) Pela 1ª Lei da Termodinâmica, tem-se a expressão: $dU = Q - W$. Analisando uma variação infinitesimal no sistema, temos que $dQ = 0$, uma vez que a expansão é adiabática: $dU + dW = 0$. Da expressão encontrada, ainda temos que $dU = d(\\rho V c^2)$ e $dW = P\\,dV$, onde $P$ é a pressão do componente analisado, $V$ é o volume do sistema e $\\rho c^2$ se refere a densidade de energia do sistema. Substituindo esses valores na expressão anterior, resulta-se:\n\n$$\\rho c^2 dV + V c^2 d\\rho + P\\,dV = 0$$\n\n$$\\frac{d\\rho}{\\rho} + \\left( \\frac{P}{\\rho c^2} + 1 \\right) dV = 0$$\n\nSubstituindo a pressão pela equação de estado mencionada no item: $P = w \\rho c^2$, temos:\n\n$$\\int_{\\rho_0}^{\\rho} \\frac{d\\rho}{\\rho} = -(w + 1) \\int_{V_0}^{V} \\frac{dV}{V}$$\n\n$$\\ln \\left( \\frac{\\rho}{\\rho_0} \\right) = \\ln \\left( \\frac{V}{V_0} \\right)^{-(w + 1)}$$\n\nSubstituindo $V = A l$ e elevando ambos os lados por $e$, obtemos:\n\n$$\\frac{\\rho}{\\rho_0} = \\left( \\frac{A a(t)}{A a(0)} \\right)^{-(w + 1)}$$\n\n$$\\rho = \\rho_0 \\left( \\frac{a(0)}{a(t)} \\right)^{w+1}$$\n\nd) Substituindo $w = 0$ na expressão encontrada no item anterior:\n\n$$\\rho = \\rho_0 \\frac{a(0)}{a(t)}$$\n\nUtilizando essa expressão de $\\rho$ na equação diferencial que relaciona $\\ddot{a}$ e $a$, encontra-se: $\\ddot{a} = -2\\pi G \\rho_0$. Conclui-se que a aceleração do fator de escala é constante. Possibilitando que se faça uma analogia com o MRUV, resultando nas seguintes expressões para $a$ e suas derivadas:\n\n$$a = a(0) + \\dot{a}(0)t + \\frac{\\ddot{a}}{2} t^2$$\n\n$$1 - \\pi G \\rho_0 t^2 = 1 - \\pi G \\rho_0 T^2$$\n\nCom as expressões para $a$, basta substituir nas equações que se relacionam com o comprimento $l$. Desse modo, o tempo total para o planeta ser puxado pode ser encontrado pela expressão:\n\n$$l = d_0 - \\pi G \\rho_0 t^2$$\n\n$$0 = d_0 - \\pi G \\rho_0 T^2$$\n\n$$T = \\frac{1}{\\sqrt{\\pi G \\rho_0}}$$\n\nE a velocidade se relaciona com o comprimento pela equação: $v = -\\dot{l} = -d_0 \\ddot{a}$. Portanto, a velocidade final será:\n\n$$v_f = 2 d_0 \\sqrt{\\pi G \\rho_0}$$\n\n![Figura 2 (Página 15)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz2202_q04_fig2.png)\n\n![Figura 3 (Página 15)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz2202_q04_fig3.png)",
+      "ferramentas": [
+        "Mecânica Celeste"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Análise correta das afirmativas e conceitos físicos",
+          "peso": 40
+        },
+        {
+          "id": "c2",
+          "etapa": "Justificativa técnica consistente de cada item",
+          "peso": 40
+        },
+        {
+          "id": "c3",
+          "etapa": "Classificação final correta (V/F) de todos os itens",
+          "peso": 20
+        }
+      ],
+      "temRubricaOficial": true
+    },
+    {
+      "id": "LTREIN-2026-QUIZ2202-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2026,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_quiz2202_q05_fig1.png",
+          "legenda": "Figura 1 (Página 19)"
+        }
+      ],
+      "enunciado": "Modela Aí: Termodinâmica relativística (50 pontos) A noção de temperatura, tão familiar na física clássica, torna-se surpreendentemente sutil quando consideramos sistemas relativísticos. Em particular, não é claro, a priori, como a temperatura de um sistema deve se transformar entre referenciais inerciais em movimento relativo.\n\nUma maneira operacional de contornar essa dificuldade é estudar diretamente a radiação emitida por um corpo negro. Como o espectro de corpo negro depende explicitamente da temperatura, podemos investigar como esse espectro se transforma sob transformações de Lorentz e, a partir disso, inferir como a temperatura deve ser percebida em diferentes referenciais.\n\nConsidere uma esfera que, em seu referencial próprio $S_1$, emite radiação isotrópica como um corpo negro à temperatura $T$. No referencial inercial $S$, essa esfera se move com velocidade constante $v$ ao longo do eixo $x$.\n\nSeja um fóton emitido no referencial $S_1$ com frequência $\\nu_1$ e formando um ângulo $\\theta_1$ com o eixo $x$. No referencial $S$, esse mesmo fóton possui frequência $\\nu$ e forma um ângulo $\\theta$ com o eixo $x$.\n\nAs transformações relativísticas de energia e momento são dadas por:\n\n$$E = \\gamma (E_1 + v p_{1x}),$$\n\n$$p_x = \\gamma (-p_{1x} + v E_1/c^2),$$\n\nonde $\\gamma = 1/\\sqrt{1-\\beta^2}$ e $\\beta = v/c$.\n\n(a) (12 pontos) Utilizando as transformações relativísticas dadas, prove que as transformações para a frequência e a direção de propagação do fóton entre os referenciais $S_1$ e $S$ podem ser escritas na forma:\n\n$$\\nu = \\gamma \\nu_1 (1 + \\beta \\cos\\theta_1),$$\n\n$$\\cos\\theta = \\frac{\\cos\\theta_1 + \\beta}{1 + \\beta \\cos\\theta_1}.$$\n\n(b) (14 pontos) O elemento de ângulo sólido é definido por $d\\Omega = \\sin\\theta\\,d\\theta\\,d\\phi$, onde $\\phi$ é o ângulo azimutal em torno do eixo $x$. Prove que a transformação de elemento de ângulo sólido pode ser escrita como:\n\n$$d\\Omega = \\frac{d\\Omega_1}{\\gamma^2(1 + \\beta \\cos\\theta_1)^2}.$$\n\n(c) (14 pontos) A intensidade espectral $I_\\nu$ da radiação é definida como a energia emitida por unidade de área transversal $dA$, tempo $dt$, frequência $d\\nu$ e ângulo sólido $d\\Omega$, ou seja:\n\n$$I_\\nu = \\frac{dE}{dA\\,dt\\,d\\nu\\,d\\Omega}.$$\n\nSabendo que o número total de fótons de um feixe é um invariante relativístico, prove que a quantidade $I_\\nu/\\nu^3$ é invariante sob transformações de Lorentz.\n\n(d) (6 pontos) No referencial próprio $S_1$, a radiação é descrita de forma isotrópica pela lei de Planck:\n\n$$B_{\\nu_1} = \\frac{2h\\nu_1^3}{c^2} \\left[\\frac{1}{e^{h\\nu_1/kT} - 1}\\right]$$\n\nMostre que, no referencial $S$, a radiação deixa de ser isotrópica e passa a ser interpretada como proveniente de uma temperatura efetiva que depende estritamente da direção de observação. Prove que a expressão dessa temperatura angular aparente é dada por:\n\n$$T_p(\\theta) = \\frac{T}{\\gamma(1 - \\beta \\cos\\theta)}.$$\n\n(e) (4 pontos) Com base na anisotropia térmica provada no item anterior, analise o corpo emissor em duas situações distintas: quando ele translada com velocidade inercial constante e quando ele rotação em torno de um eixo próprio. Justifique fisicamente quais são as consequências mecânicas e os efeitos dissipativos sobre o momento linear e o momento angular do sistema nos dois casos.",
+      "dicas": [
+        "Lembre-se da relação entre frequência e momento linear para fótons",
+        "O elemento de ângulo sólido é uma quantidade que deve ser conservada em transformações relativísticas",
+        "A temperatura efetiva aparente depende do movimento relativo ao observador"
+      ],
+      "resolucao": "Solução:\n\n(a) Para um fóton, temos:\n\n$$E = h\\nu,$$\n\n$$p = h\\nu / c.$$\n\nNo referencial $S_1$:\n\n$$p_{1x} = \\frac{h\\nu_1 \\cos\\theta_1}{c}.$$\n\nAplicando a transformação de energia:\n\n$$h\\nu = \\gamma (h\\nu_1 + v h\\nu_1 \\cos\\theta_1 / c),$$\n\nde onde segue:\n\n$$\\nu = \\gamma \\nu_1 (1 + \\beta \\cos\\theta_1).$$\n\nPara a direção, usamos:\n\n$$\\cos\\theta = \\frac{p_x}{E/c}.$$\n\nSubstituindo as transformações:\n\n$$\\cos\\theta = \\frac{\\cos\\theta_1 + \\beta}{1 + \\beta \\cos\\theta_1}.$$\n\n(b) Escrevemos:\n\n$$d\\Omega = d\\phi\\,d(\\cos\\theta).$$\n\nDerivando a relação obtida no item (a):\n\n$$\\frac{d(\\cos\\theta)}{d(\\cos\\theta_1)} = \\frac{1 - \\beta^2}{(1 + \\beta \\cos\\theta_1)^2} = \\frac{1}{\\gamma^2(1 + \\beta \\cos\\theta_1)^2}.$$\n\nA transformação de Lorentz não afeta as coordenadas perpendiculares ao eixo $x$, sendo assim $d\\phi = d\\phi_1$, implicando\n\n$$d\\Omega = \\frac{d\\Omega_1}{\\gamma^2(1 + \\beta \\cos\\theta_1)^2}.$$\n\n(c) A energia do feixe é $dE = N h \\nu$. Sendo o número de fótons $N$ invariante, temos que $dE = dE_1 (\\nu/\\nu_1)$. O tempo de passagem de um ciclo de onda é o seu período, que é inversamente proporcional à frequência $dt = T = 2\\pi / \\nu$. Resultando em $dt = dt_1 (\\nu_1/\\nu)$. A área transversal de captação $dA$ é perpendicular à direção de movimento do feixe; como a contração de Lorentz não afeta as direções ortogonais ao movimento relativo, a área é um invariante geométrico, ou seja, $dA = dA_1$. A banda de frequência transforma-se da mesma forma que a própria frequência, $d\\nu = d\\nu_1 (\\nu/\\nu_1)$. Do item (b), sabemos também que $d\\Omega = d\\Omega_1 (\\nu_1/\\nu)^2$.\n\nSubstituindo essas relações na definição da intensidade em $S$:\n\n$$I_\\nu = \\left[\\frac{dE}{dA\\,dt}\\right] \\cdot \\left[\\frac{1}{d\\nu\\,d\\Omega}\\right] = \\frac{N h \\nu}{dA\\,dt\\,d\\nu\\,d\\Omega}.$$\n\n(d) No referencial $S_1$, a radiação obedece à distribuição de Planck:\n\n$$I_{1,\\nu} = \\frac{2h\\nu_1^3}{c^2} \\left[\\frac{1}{e^{h\\nu_1/kT} - 1}\\right].$$\n\nAplicando a invariância ($I_\\nu = I_{1,\\nu} (\\nu/\\nu_1)^3$), a intensidade no referencial $S$ é:\n\n$$I_\\nu = \\frac{2h\\nu^3}{c^2} \\left[\\frac{1}{e^{h\\nu_1/kT} - 1}\\right].$$\n\nPara reescrever essa expressão em termos das coordenadas do observador em $S$, aplicamos a transformação inversa do Efeito Doppler relativístico (bastando inverter o sentido da velocidade, $\\beta \\to -\\beta$):\n\n$$\\nu_1 = \\gamma \\nu (1 - \\beta \\cos\\theta).$$\n\nSubstituindo $\\nu_1$ na exponencial térmica:\n\n$$I_\\nu = \\frac{2h\\nu^3}{c^2} \\left[\\frac{1}{e^{\\gamma h\\nu (1 - \\beta \\cos\\theta)/kT} - 1}\\right].$$\n\nPara que a equação recaia formalmente na estrutura clássica da radiação de um corpo negro, a temperatura efetiva aparente $T_p(\\theta)$ deve absorver as correções cinemáticas:\n\n$$T_p(\\theta) = \\frac{T}{\\gamma(1 - \\beta \\cos\\theta)}.$$\n\n(e) 1. Translação inercial constante: Para o observador estacionário, a temperatura da face frontal da esfera ($\\cos\\theta > 0$) é aumentada pelo blueshift térmico, enquanto a face traseira ($\\cos\\theta < 0$) sofre redshift e parece mais fria. Fisicamente, isso significa que a radiação ejetada para frente possui fótons com frequência muito maior e, consequentemente, muito mais momento linear. Haverá um fluxo líquido de momento linear sendo irradiado na direção do movimento. Pelo princípio da conservação do momento, a esfera deve sofrer um recuo na direção oposta, experimentando o que chamamos de freio de radiação. Esse é o princípio fundamental por trás do arrasto de Poynting-Robertson: a poeira interplanetária em órbita do Sol, ao absorver radiação radial e reemitir isotropicamente no seu referencial próprio, emite de forma anisotrópica no referencial do Sistema Solar, perdendo momento orbital e espiralando lentamente rumo à estrela.\n\n2. Rotação em torno do próprio eixo: Imagine que a esfera possua um eixo de rotação ortogonal à nossa linha de visada. Devido à rotação, o equador do corpo terá um hemisfério avançando velozmente em direção ao observador e um hemisfério recuando. A face que avança sofrerá o mesmo blueshift térmico, irradiando fótons mais energéticos e carregando maior quantidade de momento. A face que recua, por sua vez, irradia de maneira \"resfriada\", com menor momento. Essa profunda assimetria transversal na ejeção térmica impõe forças de recuo desiguais nas bordas opostas da esfera, criando um torque térmico dissipativo. Este processo é um dos pilares do Efeito YORP (Yarkovsky–O’Keefe–Radzievskii–Paddack), capaz de acelerar ou frear a rotação de asteroides minúsculos de forma eficiente, sendo o responsável por moldar o spin e ditar a evolução rotacional de inúmeros pequenos corpos espalhados pelo espaço.",
+      "ferramentas": [
+        "Astrofísica Estelar"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
+    }
+  ]
+}

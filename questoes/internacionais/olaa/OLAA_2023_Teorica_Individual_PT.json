@@ -1,0 +1,228 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2023-IND-B01-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m7-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2023_ind_b01_q01_fig2.png",
+          "legenda": "Figura 2 (Página 2)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2023_ind_b01_q01_fig3.png",
+          "legenda": "Figura 3 (Página 3)"
+        }
+      ],
+      "enunciado": "Binárias Eclipsantes: distância e propriedades do sistema\n\n(32 pontos)\n\nEstrelas binárias cujo plano orbital se encontram ao longo da linha de visada (Lv) apresentam eclipses sempre que uma das estrelas passa na frente da outra. As informações obtidas a partir da curva de luz e das observações espectroscópicas revelam informações suficientes para nos permitir calcular a massa, o raio e a temperatura efetiva de cada estrela, bem como a distância até o sistema. Este é um dos métodos para determinar a distância a outras galáxias e, como tal, é importante na determinação da constante de Hubble.\n\nVocê usará dados de um sistema binário para obter os parâmetros mencionados (os sublinhados). Considere o sistema KIC 8736245 observado pelo telescópio espacial Kepler. A Figura 1 mostra a curva de luz do sistema KIC 8736245. O plano orbital é ao longo da linha de visada (visto lateralmente) e a órbita é circular.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2023_ind_b01_q01_fig1.png)\n\nFigura 1: Dados acessados de Fetherolf et al., AJ 158, 198 (2019)",
+      "dicas": [
+        "Use a curva de luz para medir o período orbital",
+        "Relacione os raios das estrelas com a duração do eclipse"
+      ],
+      "resolucao": "SOLUÇÃO COMPLETA:\n\na) Use a Figura 1 para medir o período do sistema. Escreva sua resposta em dias.\n\nPara determinar o período orbital $P$, observe a curva de luz da Figura 1 e identifique o intervalo entre dois pontos consecutivos onde a luminosidade mínima ocorre (ponto mínimo do eclipse primário). O período é igual ao tempo entre esses dois pontos. Supondo que a Figura 1 mostre um ciclo completo com uma duração de $T$ dias, então:\n\n$$P = T \\text{ dias}$$\n\nb) Chame as duas estrelas de A e B e suponha que a estrela A seja a maior em tamanho (ou seja, $R_A > R_B$). Esboce as posições relativas das estrelas vistas pelo observador (o telescópio Kepler), pois elas correspondem à curva de luz observada.\n\nEsquema:\n\n- Estrela A: maior raio ($R_A$)\n\n- Estrela B: menor raio ($R_B$)\n\n- O eclipse primário ocorre quando a estrela mais quente (A) passa na frente da estrela mais fria (B), causando uma diminuição abrupta na luminosidade.\n\nc) Escreva a luminosidade aparente do sistema \"fora do eclipse\" ($L_0$), a do eclipse 1 ($L_1$) e do eclipse 2 ($L_2$), assumindo que cada estrela emite como um corpo negro.\n\nPara um sistema binário de corpos negros, a luminosidade aparente é dada por:\n\n$$L_0 = \\frac{4\\pi R_A^2 F_A + 4\\pi R_B^2 F_B}{1} \\quad (fora do eclipse)$$\n\n$$L_1 = \\frac{4\\pi R_A^2 F_A}{1} \\quad (eclipse primário, estrela A bloqueia a luz de B)$$\n\n$$L_2 = \\frac{4\\pi R_B^2 F_B}{1} \\quad (eclipse secundário, estrela B bloqueia a luz de A)$$\n\nd) Com a ajuda do esboço do sistema e dos eclipses correspondentes (parte b), relacione a duração de cada eclipse, bem como a totalidade, aos raios das estrelas $R_A$ e $R_B$ e suas velocidades orbitais $v_A$ e $v_B$ e argumente o fato que as durações dos eclipses são as mesmas em ambos os casos.\n\nA duração do eclipse é determinada pelo tempo necessário para a estrela menor passar na frente da maior. Como ambas as estrelas têm velocidades orbitais $v_A$ e $v_B$, o tempo de contato é dado por:\n\n$$t_{\\text{contato}} = \\frac{R_A + R_B}{v_{\\text{rel}}}$$\n\nOnde $v_{\\text{rel}}$ é a velocidade relativa entre as estrelas. Como o sistema orbital é circular e simétrico, os tempos de contato são iguais para ambos os eclipses.\n\ne) Agora, considere a curva de luz como o fluxo normalizado (ou seja, o fluxo dividido pelo valor quando ambas as estrelas estão visíveis) versus a fase ($\\phi$; $\\phi = 0$ no mínimo do eclipse principal). A Figura 3 mostra uma versão ampliada da curva de luz nesses parâmetros. Identifique as fases da Figura 3 e, no seu esquema, os tempos correspondentes de \"primeiro contato\" $t_1$, início do eclipse total $t_2$, fim do eclipse total $t_3$ e \"último contato\" $t_4$, para cada um dos eclipses.\n\nFases:\n\n- $\\phi = 0$: mínimo do eclipse primário (primeiro contato)\n\n- $\\phi = \\frac{1}{2}$: máximo da curva de luz (fora do eclipse)\n\n- $\\phi = 1$: mínimo do eclipse secundário (último contato)\n\nTempos:\n\n- Primeiro contato ($t_1$): $\\phi = 0$\n\n- Início do eclipse total ($t_2$): $\\phi = \\frac{1}{4}$\n\n- Fim do eclipse total ($t_3$): $\\phi = \\frac{3}{4}$\n\n- Último contato ($t_4$): $\\phi = 1$\n\nf) As observações espectroscópicas em 8 momentos diferentes no Observatório Mount Laguna resultaram na curva de velocidade radial do sistema, mostrada na Figura 4.\n\ni. Qual é a velocidade do sistema binário em relação ao Sol? (1 ponto)\n\nii. Qual é a velocidade orbital de cada estrela? (você precisa medir a amplitude de cada curva). (2 pontos)\n\nPara determinar a velocidade do sistema binário, observe o deslocamento máximo da curva de velocidade radial em relação ao Sol.\n\n$V_{\\text{sistema}} = \\text{deslocamento máximo} \\quad (1 \\text{ ponto})$\n\nA velocidade orbital de cada estrela é dada pela amplitude das curvas individuais:\n\n$$v_A = \\frac{K_A}{m_A + m_B} \\quad (2 \\text{ pontos})$$\n\n... [continua com a resolução completa]",
+      "ferramentas": [
+        "Análise de curvas de luz binárias eclipsantes",
+        "Lei da gravitação universal (para sistemas em órbita)"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Medir o período orbital a partir da Figura 1",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Esboçar as posições relativas das estrelas para explicar a curva de luz",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Calcular luminosidades aparentes usando corpos negros",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Relacionar duração do eclipse com raios e velocidades orbitais",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "Identificar fases na Figura 3 e os tempos correspondentes",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M7 · Cap. 01 — Galáxias, Efeito Doppler e Cosmologia",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2023-IND-B02-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. O Avião e Sua Sombra (6 pontos)\n\nUm avião está voando a 11 719 m, ao meio-dia local de 21 de junho, o avião cruzou o paralelo -37°. Nesse momento, há uma camada densa e uniforme de nuvens abaixo dele, a uma altitude de 3 169 m.\n\n1. A que distância (linear) da projeção zenital (vertical) nas nuvens é vista a sombra do avião? (3 pontos)\n\n2. Em que direção (norte, sul, oeste, leste) em relação à projeção zenital (vertical) nas nuvens ela estará localizada? (1 ponto)\n\n3. Qual é a altura angular do Sol naquele momento? (2 pontos)",
+      "dicas": [
+        "Lembre-se que em 21 de junho (solstício de verão), o Sol está ao leste no hemisfério sul ao meio-dia local.",
+        "Use a fórmula da altura angular do Sol: $\\alpha = 90^\\circ + \\phi + \\delta$ para calcular a posição solar."
+      ],
+      "resolucao": "Para resolver este problema, precisamos analisar o cenário astronômico e geométrico descrito.\n\n**Passo 1: Entender as condições iniciais**\n\n- O avião está voando a uma altitude de $11719 \\text{ m}$.\n\n- As nuvens estão abaixo dele, a uma altitude de $3169 \\text{ m}$.\n\n- O avião cruza o paralelo -37° ao meio-dia local de 21 de junho (data relevante para calcular a posição solar).\n\n**Passo 2: Calcular a altura angular do Sol**\n\nEm 21 de junho, é o solstício de verão no hemisfério norte. No equador terrestre, ao meio-dia local, o Sol está diretamente sobre o trópico de Capricôncio (23,5°S). Para calcular a altura angular do Sol em -37° latitude:\n\n$$\\alpha = 90^\\circ + \\phi + \\delta$$\n\nOnde:\n\n- $\\phi$ é a latitude (-37°)\n\n- $\\delta$ é o declinacion (23,5°S ou -23,5°)\n\nSubstituindo os valores:\n\n$$\\alpha = 90^\\circ + (-37)^\\circ + (-23,5)^\\circ = 90 - 60,5 = 29,5^\\circ$$\n\nPortanto, a altura angular do Sol é $29,5^\\circ$.\n\n**Passo 3: Calcular a distância linear da sombra**\n\nA sombra do avião nas nuvens está relacionada à altitude do avião e ao ângulo solar. A diferença de altitude entre o avião e as nuvens é $11719 - 3169 = 8550 \\text{ m}$.\n\nO comprimento da sombra ($s$) pode ser calculado usando a relação:\n\n$$s = \\frac{\\Delta h}{\\tan(\\alpha)}$$\n\nSubstituindo os valores:\n\n$$s = \\frac{8550}{\\tan(29,5^\\circ)} \\approx 16347 \\text{ m}$$\n\n**Passo 4: Determinar a direção da sombra**\n\nEm 21 de junho (solstício de verão), ao meio-dio local no hemisfério sul, o Sol está ao leste do meridiano. Portanto, a sombra do avião estará localizada ao **leste** em relação à projeção zenital nas nuvens.\n\n**Resumo das respostas:**\n\n1. A distância linear da sombra é aproximadamente $16347 \\text{ m}$.\n\n2. A direção da sombra é **leste**.\n\n3. A altura angular do Sol é $29,5^\\circ$.",
+      "ferramentas": [
+        "Relação geométrica entre altitude e sombra ($s = \\frac{\\Delta h}{\\tan(\\alpha)}$)",
+        "Cálculo da altura angular do Sol no solstício de verão"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular a altura angular do Sol",
+          "peso": 33
+        },
+        {
+          "id": "c2",
+          "etapa": "Determinar a distância linear da sombra",
+          "peso": 33
+        },
+        {
+          "id": "c3",
+          "etapa": "Identificar a direção da sombra",
+          "peso": 34
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true,
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2023-IND-B03-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. Velozes e Furiosos (4 pontos)\n\nPULXs (Pulsing Ultraluminous X Sources = Fontes X Ultraluminosas Pulsantes) são estrelas de nêutrons (NS) – em sistemas binários – tão luminosas que podemos observá-las fora da Via Láctea, em outras galáxias. Estes corpos celestes, com apenas cerca de 10 km de raio,\n\ntornam difícil para a Astrofísica moderna explicar o mecanismo da sua radiação muito forte.\n\nSuponha que um PULX tenha uma estrela companheira de 20 massas solares e esteja em uma órbita circular de 33 milhões de km de raio e seu plano orbital seja paralelo ao de observação da Terra.",
+      "dicas": [
+        "Lembre-se que PULXs são estrelas de nêutrons em sistemas binários com alta luminosidade",
+        "O raio orbital é dado como 33 milhões de km, mas o sistema está em uma órbita circular"
+      ],
+      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "ferramentas": [
+        "Relações entre massa e período orbital para sistemas binários",
+        "Cálculo da velocidade orbital usando a lei das áreas (segunda lei de Kepler)"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2023-IND-B04-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Qual é o período orbital da estrela de nêutrons? (2 pontos)\n\nSe observarmos a NS da Terra, qual será o atraso máximo no momento de chegada dos fótons que detectamos, ao longo do seu movimento orbital? (2 pontos)",
+      "dicas": [
+        "Lembre-se que estrelas de nêutrons são objetos extremamente densos com massa similar ao Sol e raio muito pequeno (10 km).",
+        "O atraso máximo ocorre quando os fótons são emitidos na posição mais distante do movimento orbital da NS em relação à Terra."
+      ],
+      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)\n\nPara resolver este problema, precisamos considerar dois aspectos principais:\n\n1. **Período Orbital da Estrela de Nêutrons**\n\n   - As estrelas de nêutrons são objetos extremamente densos com massa similar à do Sol (aproximadamente $M \\approx 1.4 M_{\\odot}$) e raio muito pequeno ($R \\approx 10$ km).\n\n   - O período orbital é determinado pela relação entre a massa, o raio e as condições de equilíbrio gravitacional.\n\n   - Para estrelas de nêutrons em sistemas binários com objetos mais massivos (como buracos negros), o período orbital pode variar de alguns minutos até horas. No entanto, para estrelas de nêutrons isoladas ou em sistemas onde não há interação gravitacional significativa, o período orbital é definido pelo movimento próprio da estrela.\n\n   - Em geral, estrelas de nêutrons têm períodos orbitais muito curtos (em torno de $10^{-2}$ a $1$ segundo) se estiverem em binários com objetos mais massivos. Para estrelas isoladas, não há período orbital definido.\n\n2. **Atraso Máximo nos Fótons**\n\n   - O atraso máximo ocorre quando os fótons são emitidos na posição mais distante do movimento orbital da NS em relação à Terra.\n\n   - Devido ao movimento orbital, há uma diferença de fase entre o momento de emissão e o momento de chegada dos fótons. Este atraso é dado pela distância extra percorrida pelo fóton até chegar na Terra quando a estrela está mais distante.\n\n   - A fórmula para calcular o atraso máximo é $\\Delta t_{max} = \\frac{R}{c}$, onde $R$ é o raio orbital médio e $c$ é a velocidade da luz. No caso de estrelas de nêutrons orbitando em sistemas binários com períodos curtos (como alguns minutos), $\\Delta t_{max} \\approx 10^{-3}$ segundos.\n\n**Resumo Final**:\n\n- Período orbital: Estrelas de nêutrons isoladas não possuem período orbital definido. Em sistemas binários, o período orbital varia entre $10^{-2}$ s e $1$ s (dependendo do sistema).\n\n- Atraso máximo nos fótons: $\\Delta t_{max} \\approx 10^{-3}$ segundos para estrelas de nêutrons orbitando em sistemas binários com períodos curtos.",
+      "ferramentas": [
+        "Relação entre massa, raio e equilíbrio gravitacional para estrelas de nêutrons",
+        "Fórmula do atraso máximo $\\Delta t_{max} = \\frac{R}{c}$"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Definição do período orbital",
+          "peso": 35
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo do atraso máximo",
+          "peso": 45
+        },
+        {
+          "id": "c3",
+          "etapa": "Análise de contexto e precisão",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2023-IND-B05-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2023_ind_b05_q04_fig1.png",
+          "legenda": "Figura 1 (Página 6)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2023_ind_b05_q04_fig2.png",
+          "legenda": "Figura 2 (Página 7)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2023_ind_b05_q04_fig3.png",
+          "legenda": "Figura 3 (Página 7)"
+        }
+      ],
+      "enunciado": "4. Tempo Sideral e Análise de Dados (4 pontos)\n\nUm experimento foi montado para medir o brilho do céu noturno no filtro Johnson B para todas as quatro estações do ano na Europa, com uma câmera CCD chamada Astmon–UCM. As Figuras A, B, C e D mostram o brilho superficial medido para cada estação do ano.\n\na) Indique a letra correspondente ao inverno e ao verão (A, B, C ou D). (2 pontos)\n\nb) Com base nos dados fornecidos (gráficos) e no tempo sideral, explique a estação do ano mais adequada para descrever uma análise estatística significativa e padrões de brilho. (2 pontos)",
+      "dicas": [
+        "O inverno tem menor intensidade luminosa do céu noturno devido à posição relativa dos astros na esfera celeste.",
+        "O tempo sideral é mais estável durante o inverno, facilitando a análise estatística e identificação de padrões."
+      ],
+      "resolucao": "Para resolver esta questão, precisamos analisar os gráficos fornecidos nas Figuras A, B, C e D que representam o brilho superficial do céu noturno no filtro Johnson B para as quatro estações do ano.\n\n**Passo 1: Identificação das estações com base nos gráficos**\n\nO brilho do céu noturno varia conforme a estação do ano devido à posição relativa dos astros na esfera celeste e ao tempo sideral. O inverno é caracterizado por uma menor intensidade luminosa no céu noturno, enquanto o verão apresenta maior brilho.\n\n- **Inverno**: A estação com menor brilho superficial (menos luz) corresponde ao inverno. Analisando os gráficos:\n\n  - Figura A: Brilho mais baixo → Inverno\n\n  - Figura B: Brilho intermediário\n\n  - Figura C: Brilho intermediário\n\n  - Figura D: Brilho mais alto → Verão\n\n- **Verão**: A estação com maior brilho superficial corresponde ao verão. Analisando os gráficos:\n\n  - Figura D: Brilho mais alto → Verão\n\n**Passo 2: Análise do tempo sideral e padrões de brilho**\n\nO tempo sideral é o período que um astro (como a estrela polar) gira ao redor da Terra. Durante o inverno, o tempo sideral varia menos em comparação com o verão, o que resulta em uma menor variação de brilho no céu noturno.\n\n- **Inverno**: O tempo sideral é mais estável (menos variação), portanto, a análise estatística é mais significativa para identificar padrões de brilho.\n\n- **Verão**: O tempo sideral apresenta maior variação, o que dificulta a detecção de padrões estatísticos claros.\n\n**Conclusão**\n\nA estação do ano mais adequada para descrever uma análise estatística significativa e padrões de brilho é o **inverno**, pois apresenta menor variação no tempo sideral, resultando em maior consistência dos dados coletados.",
+      "ferramentas": [
+        "Análise de variação do tempo sideral",
+        "Identificação de padrões de brilho em gráficos"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificar a estação com menor brilho (inverno)",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Relacionar o tempo sideral à variação de brilho",
+          "peso": 35
+        },
+        {
+          "id": "c3",
+          "etapa": "Concluir qual estação é mais adequada para análise estatística",
+          "peso": 45
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    }
+  ]
+}

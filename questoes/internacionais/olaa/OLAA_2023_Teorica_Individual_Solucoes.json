@@ -1,0 +1,121 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2023-INDSOL-B01-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "3. Rápidos y furiosos (4 puntos)\n\nLos PULX (Fuentes X pulsantes ultraluminosas, por sus siglas en inglés) son estrellas de neutrones (NS) – en sistemas binarios – tan luminosas que podemos observarlas fuera de la Vía Láctea, en otras galaxias. Estos cuerpos celestes, de apenas unos 10 km de radio ponen en dificultad a la astrofísica moderna para explicar el mecanismo de su fortísima radiación.\n\nSua órbita circular de 33 milhões de km de radio e seu plano orbital é paralelo ao de observação desde a Terra.",
+      "dicas": [
+        "PULX são estrelas de neutrons em sistemas binários que emitem radiação X intensa, detectáveis até outras galáxias.",
+        "O raio orbital de 33 milhões de km sugere uma distância próxima à Terra (aproximadamente 0.22 UA)."
+      ],
+      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)",
+      "ferramentas": [
+        "Conversão de unidades: 1 UA = 149,597,870,700 m",
+        "Relação entre raio orbital e período orbital para estrelas de neutrons binárias (Lema de Kepler)"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2023-INDSOL-B02-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Astrofísica Estelar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "¿Cuál es el periodo orbital de la estrella de neutrones? (2 puntos)\n\nSi observamos la NS desde la Tierra, ¿cuál será el retraso máximo del momento de llegada de los fotones que detectamos, a lo largo de su movimiento orbital? (2 puntos)",
+      "dicas": [
+        "Para resolver el problema, se debe considerar la relación entre el periodo orbital y las masas involucradas.",
+        "El retraso máximo de los fotones está relacionado con la velocidad orbital y el radio del sistema."
+      ],
+      "resolucao": "Solución:\n\n1.  $\\frac{P^2}{4\\pi^2} = \\frac{a^3}{G(M^* + M_{NS})}$  $\\approx 8.16 d$\n\nRango masas observadas (1.2 – 2.2 $M_\\odot$)\n\n8.0 – 8.2 d\n\n2. 220 s",
+      "ferramentas": [
+        "Ecuación de Kepler para sistemas binarios",
+        "Relaciones de masa y período en estrellas de neutrones"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2023-INDSOL-B03-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "2. El avión y su sombra (6 puntos)\n\nUn avión está volando a 11 719 m, al mediodía local del 21 de junio, el avión cruzó el paralelo -37°. En ese momento, debajo de él hay una capa densa y uniforme de nubes a una altura de 3 169 m\n\n1. ¿A qué distancia (lineal) desde la proyección cenital (vertical) en las nubes se ve la sombra del avión? (3 puntos)\n\n2. ¿En qué dirección (norte, sur, oeste, este) con respecto a la proyeção cenital (vertical) en las nubes estará ubicada? (1 pontos)",
+      "dicas": [
+        "Lembre-se de que a latitude negativa indica posição ao sul do equador.",
+        "No mediodia local, o Sol está diretamente acima no meridiano, então a altura angular do Sol é $90^\\circ + \\text{latitude}$."
+      ],
+      "resolucao": "(Sem solução explícita no trecho — desenvolva a resolução completa)\n\nResolução:\n\nPara resolver esta questão, precisamos analisar o problema de sombra do avião em relação às nuvens. Vamos considerar os seguintes pontos importantes:\n\n1. **Determinação da altura relativa e da posição geográfica**:\n\n   - O avião está a 11 719 m acima do nível do mar.\n\n   - As nuvens estão a 3 169 m acima do nível do mar, ou seja, há uma diferença de altitude de $\\Delta h = 11719 \\text{ m} - 3169 \\text{ m} = 8550 \\text{ m}$.\n\n   - O avião cruza o paralelo -37° no mediodía local do dia 21 de junio. Isso indica que a latitude é $-37^\\circ$ e a hora solar é 12h (mediodia).\n\n2. **Cálculo da distância linear da sombra**:\n\n   - A sombra do avião será projetada na nuvem devido à luz solar.\n\n   - Como o mediodia local corresponde ao sol diretamente acima no meridiano, a posição do sol é $0^\\circ$ em longitude e $90^\\circ$ em latitude (para o Sol no equador). No entanto, para este problema, devemos considerar que a sombra será projetada na direção oposta ao Sol.\n\n   - A distância linear da sombra pode ser calculada usando a geometria do triângulo de posição. Como o avião está a uma altura $h = 11719 \\text{ m}$ e as nuvens estão a $h_n = 3169 \\text{ m}$, a diferença de altitude é $\\Delta h = 8550 \\text{ m}$. A sombra será projetada na direção do Sol.\n\n   - No mediodia local, o sol está diretamente acima (latitude 0°), então a sombra do avião estará abaixo dele. Para calcular a distância linear da sombra em relação à projeção cenital nas nuvens:\n\n     $$d = \\frac{\\Delta h}{\\tan(\\theta)}$$\n\n   - Aqui, $\\theta$ é o ângulo de elevação do Sol no horizonte. No mediodia local, o sol está diretamente acima (latitude 0°), então a altura angular do Sol é $90^\\circ$, mas isso não se aplica aqui porque estamos em latitude -37°.\n\n   - Corrigindo: Em latitude $-37^\\circ$ no mediodia local, o ângulo de elevação do Sol é $90^\\circ + \\text{latitude} = 90^\\circ - 37^\\circ = 53^\\circ$. Isso significa que a sombra será projetada em um ângulo de $53^\\circ$ abaixo da vertical.\n\n   - Portanto, a distância linear é:\n\n     $$d = \\frac{8550}{\\tan(53^\\circ)}$$\n\n3. **Determinação da direção**:\n\n   - Como o mediodia local corresponde ao Sol diretamente acima no meridiano, a sombra do avião estará na direção oposta ao Sol.\n\n   - Em latitude negativa (-37°), o Sol está mais para o norte (pois a latitude é negativa). Portanto, a sombra estará localizada ao sul da projeção cenital nas nuvens.\n\nResumindo:\n\n- A distância linear da sombra em relação à projeção cenital nas nuvens é $d = \\frac{8550}{\\tan(53^\\circ)} \\approx 6127$ m (arredondado para três algarismos significativos).\n\n- A direção da sombra será ao sul da projeção cenital nas nuves.",
+      "ferramentas": [
+        "Geometria de triângulo de posição",
+        "Cálculo trigonométrico para ângulos em latitude"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Determinação da altura relativa e da posição geográfica",
+          "peso": 30
+        },
+        {
+          "id": "c2",
+          "etapa": "Cálculo da distância linear da sombra",
+          "peso": 50
+        },
+        {
+          "id": "c3",
+          "etapa": "Determinação da direção da sombra",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "origemCartaNaTeorica": true,
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2023-INDSOL-B04-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2023,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Qual é a altura angular do Sol nesse momento? (2 pontos)\n\nO Sol está no meridiano ao meio-dia (culminação superior) em 21 de junho, quando sua declinação é δ = 23.4°. A altura angular h pode ser calculada usando a fórmula:\n\n$$h = 90° − \\phi + \\delta$$\n\nCom φ = 35° (latitude do local), obtemos h = 63.4°.",
+      "dicas": [
+        "A altura angular do Sol no meridiano é calculada por h = 90° - φ + δ, onde φ é a latitude e δ a declinação solar.",
+        "No hemisfério sul, o Sol ao meio-dia está ao norte da vertical, então a sombra aponta para o sul."
+      ],
+      "resolucao": "![](/questoes/imagens/astronomia/internacionais/olaa_2023_indsol_b04_q03_fig1.png)\n\nPara resolver o problema, consideramos um triângulo retângulo com vértices no plano (A), sombra (S) e nadir nas nuvens (N). Os catetos do triângulo são:\n\n- AN = 8550 m (distância vertical entre o plano e o nadir)\n\n- NS = ? (distância horizontal buscada)\n\nO ângulo ∠NSA é igual à altura angular do Sol h = 63.4°, logo o ângulo ∠NAS = 90° - h = 26.6°.\n\nPortanto:\n\nNS = AN * tan(∠NAS) = 8550 m * tan(26.6°) ≈ 4281 m",
+      "ferramentas": [
+        "Fórmula de altura angular do Sol",
+        "Triângulo retângulo na geometria esférica"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    }
+  ]
+}

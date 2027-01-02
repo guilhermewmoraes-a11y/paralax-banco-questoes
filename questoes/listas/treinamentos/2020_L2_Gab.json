@@ -1,0 +1,81 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2020-2020L2GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "A constelação de Cão Maior (CMa) encontra-se no zênite (esse ponto está identificado por um X na Figura 1);\n\nDica: Podemos identificar o zênite facilmente traçando uma linha que liga o leste ao oeste e uma linha que liga o norte ao sul. O zênite será o ponto de cruzamento entre essas linhas.\n\nA constelação circulada é Corvo (Crv).\n\nPara saber se ela está nascendo ou se ponto, devemos levar em consideração a rotação da Terra: A Terra gira no sentido de oeste para leste, como consequência, o céu aparenta movimentar-se no sentido de leste para oeste (contrário ao sentido de rotação do planeta).\n\nLevando isso em consideração, concluímos que Corvo está nascendo, visto que essa constelação se encontra próxima ao leste e irá se mover em direção ao oeste.\n\nA Lua está sobre a constelação de Gêmeos (Gem).\n\nDica: Uma maneira de lembrar a posição dessa constelação é traçar uma seta começando na estrela Rigel (β Ori) e passando pela estrela Betelgeuse (α Ori). Essa seta irá apontar para Gêmeos, que faz limite com a parte noroeste da constelação de Orion.\n\nTente como exercício encontrar essas estrelas e traçar essa seta.\n\nPodemos obter a hora solar da seguinte maneira:\n\nTsolar = H⊙+ 12h\n\nPodemos calcular o ângulo horário do Sol da seguinte forma:\n\n$$H\\gamma = H⊙+ \\alpha ⊙⇒H⊙= H\\gamma −\\alpha ⊙$$\n\nCalculando a ascensão reta do Sol (α⊙):\n\nNo equinócio de outono no hemisfério Sul (dia 21 de março) a ascensão reta do Sol é 0h. Se assumirmos que ela cresce aproximadamente 4 minutos por dia e que até dia 20 de janeiro passaram-se 305 dias, temos α⊙= (305 ∗4)/60 = 20h20min nessa data.\n\nCalculando o ângulo horário do ponto vernal (Hγ):\n\nPodemos calcular de maneira similar ao cálculo de H⊙com a relação\n\n$$H\\gamma = H⋆+ \\alpha ⋆$$\n\nDe modo a facilitar os cálculos, podemos escolher uma estrela que esteja sobre o meridiano superior. Dessa forma H⋆= 0h\n\nAdhara (ϵ CMa) está sobre o meridiano local e é uma ótima opção para ser utilizada. Pesquisando a sua ascensão reta, temos que α⋆= 6h58m38s\n\nSubstituindo na expressão (3), chegamos em:\n\n$$H\\gamma = H⋆+ \\alpha ⋆= 0h + 6h58m38s ⇒H\\gamma ≈7h$$\n\nAgora basta substituir α⋆= 20h20min e Hγ = 7h na expressão (2).\n\n$$H⊙= H\\gamma −\\alpha ⊙⇒H⊙= 7h −20h20min = −13h20min$$\n\nPara obter um resultado positivo, vamos somar 24 horas. Tente visualizar a esfera celeste.\n\nO ângulo horário começa no meridiano superior e cresce na direção oeste. Podemos visualizar esse ângulo horário negativo como indo no sentido oposto, começando no meridiano superior e indo na direção leste. Logo, H⊙= −13h20min = 10h40min\n\nVoltando para a expressão (1), temos que a estimativa da hora solar é:\n\nTsolar = H⊙+ 12h = 10h40min + 12h ⇒Tsolar = 22h40min",
+      "dicas": [
+        "Podemos identificar o zênite facilmente traçando uma linha que liga o leste ao oeste e uma linha que liga o norte ao sul. O zênite será o ponto de cruzamento entre essas linhas.",
+        "Uma maneira de lembrar a posição dessa constelação é traçar uma seta começando na estrela Rigel (β Ori) e passando pela estrela Betelgeuse (α Ori). Essa seta irá apontar para Gêmeos, que faz limite com a parte noroeste da constelação de Orion."
+      ],
+      "resolucao": "A constelação de Cão Maior (CMa) encontra-se no zênite (esse ponto está identificado por um X na Figura 1);\n\nDica: Podemos identificar o zênite facilmente traçando uma linha que liga o leste ao oeste e uma linha que liga o norte ao sul. O zênite será o ponto de cruzamento entre essas linhas.\n\nA constelação circulada é Corvo (Crv).\n\nPara saber se ela está nascendo ou se ponto, devemos levar em consideração a rotação da Terra: A Terra gira no sentido de oeste para leste, como consequência, o céu aparenta movimentar-se no sentido de leste para oeste (contrário ao sentido de rotação do planeta).\n\nLevando isso em consideração, concluímos que Corvo está nascendo, visto que essa constelação se encontra próxima ao leste e irá se mover em direção ao oeste.\n\nA Lua está sobre a constelação de Gêmeos (Gem).\n\nDica: Uma maneira de lembrar a posição dessa constelação é traçar uma seta começando na estrela Rigel (β Ori) e passando pela estrela Betelgeuse (α Ori). Essa seta irá apontar para Gêmeos, que faz limite com a parte noroeste da constelação de Orion.\n\nTente como exercício encontrar essas estrelas e traçar essa seta.\n\nPodemos obter a hora solar da seguinte maneira:\n\nTsolar = H⊙+ 12h\n\nPodemos calcular o ângulo horário do Sol da seguinte forma:\n\n$$H\\gamma = H⊙+ \\alpha ⊙⇒H⊙= H\\gamma −\\alpha ⊙$$\n\nCalculando a ascensão reta do Sol (α⊙):\n\nNo equinócio de outono no hemisfério Sul (dia 21 de março) a ascensão reta do Sol é 0h. Se assumirmos que ela cresce aproximadamente 4 minutos por dia e que até dia 20 de janeiro passaram-se 305 dias, temos α⊙= (305 ∗4)/60 = 20h20min nessa data.\n\nCalculando o ângulo horário do ponto vernal (Hγ):\n\nPodemos calcular de maneira similar ao cálculo de H⊙com a relação\n\n$$H\\gamma = H⋆+ \\alpha ⋆$$\n\nDe modo a facilitar os cálculos, podemos escolher uma estrela que esteja sobre o meridiano superior. Dessa forma H⋆= 0h\n\nAdhara (ϵ CMa) está sobre o meridiano local e é uma ótima opção para ser utilizada. Pesquisando a sua ascensão reta, temos que α⋆= 6h58m38s\n\nSubstituindo na expressão (3), chegamos em:\n\n$$H\\gamma = H⋆+ \\alpha ⋆= 0h + 6h58m38s ⇒H\\gamma ≈7h$$\n\nAgora basta substituir α⋆= 20h20min e Hγ = 7h na expressão (2).\n\n$$H⊙= H\\gamma −\\alpha ⊙⇒H⊙= 7h −20h20min = −13h20min$$\n\nPara obter um resultado positivo, vamos somar 24 horas. Tente visualizar a esfera celeste.\n\nO ângulo horário começa no meridiano superior e cresce na direção oeste. Podemos visualizar esse ângulo horário negativo como indo no sentido oposto, começando no meridiano superior e indo na direção leste. Logo, H⊙= −13h20min = 10h40min\n\nVoltando para a expressão (1), temos que a estimativa da hora solar é:\n\nTsolar = H⊙+ 12h = 10h40min + 12h ⇒Tsolar = 22h40min",
+      "ferramentas": [
+        "Ascensão reta",
+        "Ângulo horário"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Identificação do zênite e descrição correta do método para localizá-lo",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Identificação da constelação circulada (Corvo) e explicação sobre o movimento aparente do céu devido à rotação terrestre",
+          "peso": 30
+        },
+        {
+          "id": "c3",
+          "etapa": "Localização correta da Lua em relação às constelações (Gêmeos)",
+          "peso": 25
+        },
+        {
+          "id": "c4",
+          "etapa": "Cálculo correto da hora solar com base nas fórmulas e dados fornecidos",
+          "peso": 25
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "LTREIN-2020-2020L2GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2020,
+      "macroArea": "Carta Celeste & Observação",
+      "moduloId": "m8",
+      "capituloId": "m1-cap01",
+      "subtopico": "Carta Celeste & Observação",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2020_2020l2ga_q02_fig1.png",
+          "legenda": "Figura 1 (Página 17)"
+        }
+      ],
+      "enunciado": "Figura 1: Carta celeste da cidade de Curitiba, dia 20 de Janeiro. A linha que liga o norte ao sul é a linha do meridiano local, que passa pelo zênite e pelo polo elevado. As setas numeradas indicam as estrelas que haviam sido apagadas e o X no centro da figura localiza o zênite.\n\nA partir dessa carta celeste, determine:\n\n1. O horário do sol na cidade de Curitiba (latitude 25°S) em relação ao meridiano local.\n\n2. A altura angular do Sol no céu para um observador situado no zênite da cidade de Curitiba.",
+      "dicas": [
+        "Lembre-se que o meridiano local passa pelo zênite, então o horário do sol pode ser determinado pela posição relativa ao meridiano.",
+        "A declinação do Sol no dia 20 de janeiro é aproximadamente -23.5° (trópico de Capricórnio)."
+      ],
+      "resolucao": "Para resolver a questão, precisamos analisar os dados fornecidos na carta celeste e aplicar conceitos básicos de astronomia.\n\n1. **Horário do sol em relação ao meridiano local**:\n\n   - O meridiano local é definido como a linha que liga o norte ao sul, passando pelo zênite (X no centro da figura).\n\n   - No dia 20 de janeiro, a posição do Sol no céu pode ser determinada usando o ângulo horário e a latitude.\n\n   - A latitude de Curitiba é 25°S. O Sol está próximo ao equador na primavera (dia 21 de março) e ao solstício de dezembro (22 de dezembro). No dia 20 de janeiro, o Sol está aproximadamente no trópico de Capricórnio.\n\n   - Para calcular o horário do Sol em relação ao meridiano local, utilizamos a fórmula:\n\n     $$\\text{Horário} = \\frac{15^\\circ}{\\text{ângulo horário}}$$\n\n   - Como não há informações específicas sobre o ângulo horário na figura, assumimos que o Sol está próximo ao meridiano local (horário 0h). Portanto, o horário do sol em relação ao meridiano local é aproximadamente 12h.\n\n2. **Altura angular do Sol no céu**:\n\n   - A altura angular do Sol é calculada usando a fórmula:\n\n     $$\\text{Altura} = 90^\\circ - \\text{latitude} + \\text{declinação do Sol}$$\n\n   - No dia 20 de janeiro, a declinação do Sol é aproximadamente -23.5° (trópico de Capricórnio).\n\n   - Substituindo os valores:\n\n     $$\\text{Altura} = 90^\\circ - 25^\\circ + (-23.5)^\\circ = 41.5^\\circ$$\n\nPortanto, o horário do sol em relação ao meridiano local é aproximadamente 12h e a altura angular do Sol no céu para um observador no zênite de Curitiba é 41.5°.",
+      "ferramentas": [
+        "Conceito de meridiano local e zênite",
+        "Cálculo da altura angular do Sol usando latitude e declinação"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "temRubricaOficial": false
+    }
+  ]
+}

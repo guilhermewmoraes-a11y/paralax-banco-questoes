@@ -1,0 +1,147 @@
+{
+  "questoes": [
+    {
+      "id": "LTREIN-2022-2022L2GA-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "enunciado": "Certo dia, Shell, viajante internacional, decide observar um de seus planetas favoritos no céu de Falun ($\\phi = 60^\\circ\\text{N}$, $\\lambda = 15^\\circ\\text{L}$). Ele nota que o tal planeta nasce com azimute de $A_n = -90^\\circ$ e se põe com azimute de $A_p = 90,4^\\circ$. Além disso ele percebe que o planeta demora um tempo $\\Delta t = 3,2\\text{ s}$ para se por. Baseado na tabela abaixo, descubra qual o planeta em questão e quando a observação ocorreu.\n\nDesconsidere efeitos atmosféricos.\n\n| Planeta | Semi-eixo maior (UA) | Raio do planeta (km) | Excentricidade |\n| ---|---|---|--- |\n| Mercúrio | 0,39 | 2440 | 0,206 |\n| Vênus | 0,72 | 6050 | 0,007 |\n| Júpiter | 5,20 | 69900 | 0,048 |\n| Saturno | 9,54 | 58200 | 0,056 |",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Mercúrio"
+        },
+        {
+          "letra": "B",
+          "texto": "Vênus"
+        },
+        {
+          "letra": "C",
+          "texto": "Júpiter"
+        },
+        {
+          "letra": "D",
+          "texto": "Saturno"
+        }
+      ],
+      "gabarito": "B",
+      "dicas": [
+        "Os valores de azimute mostram que o planeta está próximo ao Equador Celeste.",
+        "O tempo que o planeta fica visível é de 12h."
+      ],
+      "resolucao": "Solução: Os valores de azimute mostram que o planeta está próximo ao Equador Celeste.\n\nComo os planetas estão sempre próximos à eclíptica, tal observação foi feita perto de um dos equinócios. O tempo que o planeta fica visível é de 12h. Devido à diferença em azimute, inferimos que o planeta mudou de declinação durante o dia.\n\n![Figura 1 (Página 3)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q01_fig1.png)\n\nPodemos calcular tal mudança $\\Delta\\delta$ da seguinte forma:\n\n$$\\Delta\\delta = \\Delta A \\cos \\phi = 0,2^\\circ$$\n\nO deslocamento angular do planeta nas 12h em que ele está acima do horizonte é dado por:\n\n$$\\Delta\\theta = \\frac{\\Delta\\delta}{\\sin \\epsilon} = 0,5^\\circ$$\n\nA velocidade angular do planeta é a velocidade angular aparente do Sol, de 1 translação por dia. Nenhum planeta é capaz de alcançar isso com um movimento retrógrado, logo deduzimos que o planeta em questão é Mercúrio ou Vênus e tal observação ocorreu em um momento de máxima elongação do planeta.\n\nAssim, podemos utilizar o diâmetro angular do planeta para descobrir de qual astro se trata. Seja $\\lambda$ o deslocamento do planeta ao se por, obtemos $D$ da seguinte forma:\n\n$$\\lambda = \\omega\\,\\Delta t = 48''$$\n\n$$D = \\lambda \\cos \\phi = 24''$$\n\nAssim, dados os dados da tabela, o único planeta que apresenta tal diâmetro angular é Vênus.\n\n![Figura 2 (Página 5)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q01_fig2.png)\n\n![Figura 3 (Página 6)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q01_fig3.png)\n\n![Figura 4 (Página 7)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q01_fig4.png)\n\n![Figura 5 (Página 8)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q01_fig5.png)\n\n![Figura 6 (Página 9)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q01_fig6.png)",
+      "ferramentas": [
+        "Geometria esférica",
+        "Cálculo de deslocamento angular"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno"
+    },
+    {
+      "id": "LTREIN-2022-2022L2GA-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap01",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Banano, um ser que transcende as leis da Biologia, vive em Júpiter. Lá, ele presenciou um fenômeno extraordinário: a supernova Ia do sistema duplo Zírius, cujas coordenadas equatoriais geocêntricas são (αZ_C = 14 h 30 min; δZ_C = -24° 37'1) e cuja magnitude total aparente tornou-se mT = -21,79. Imediatamente, ele teve uma ideia exótica: captar o fluxo de Zírius usando um painel fotovoltaico (apelidado de painel Zótico, em homenagem à antiga nomeação egípcia do sistema), a fim de utilizar a potência obtida como fonte energética.\n\nCerto de que teve uma ótima ideia, ele começa a estudar a configuração astronômica da situação, para que consiga aproveitá-la ao máximo. Para fazer seus cálculos astronômicos, Banano utiliza alguns sistemas de coordenadas análogos aos usados na Terra:\n\n- Um sistema de localização, no qual um ponto sobre a superfície do planeta é definido por coordenadas (λ_J; φ_J), correspondentes à longitude e à latitude jovianas, respectivamente.\n\n- Um sistema equatorial celeste, no qual um ponto sobre a esfera celestial do planeta é definido por coordenadas (α_J; δ_J), correspondentes à ascensão reta e à declinação jovianas, respectivamente.\n\nPara todos os cálculos seguintes:\n\n- Desconsidere efeitos atmosféricos, ofuscações, ocultações, obstáculos físicos ou movimentos de precessão.\n\n- Considere que o painel Zótico absorve luz exclusivamente de Zírius, e que o sistema é uma fonte de luz pontual.\n\n- Considere que Júpiter e a Terra apresentam órbitas coplanares e circulares.\n\n- Considere que, para a notação de uma coordenada, o índice se refere a qual sistema de coordenadas está sendo utilizado, e o expoente, a qual astro está sendo observado.\n\n(a) (3,5 pontos) No Solstício de Inverno do Hemisfério Norte Terrestre, atestou-se que os eixos rotacionais da Terra e de Júpiter eram coplanares e concorrentes em um ponto com latitude eclíptica positiva. A partir dessas informações, calcule δZ_J , considerando que, nesse momento, δ@_J assumia seu valor mínimo.\n\n(b) (1,5 pontos) Levando em consideração a mesma situação descrita no item (a), calcule a latitude eclíptica heliocêntrica b_I do ponto I em que a intersecção dos eixos ocorreu.\n\n(c) (2 pontos) Tendo como base a Lei dos Cossenos para a Trigonometria Esférica, obtenha uma expressão para o tempo diário ∆t_Z_J (em segundos) durante o qual Zírius fica acima do horizonte em Júpiter, em função de φ_J e δZ_J , assim como seu valor.\n\nTendo essas informações, Banano fabricou um painel fotovoltaico de área A = 3,250 m². Entretanto, não satisfeito, ele cogitou usar, em associação ao dispositivo, um mecanismo articulável, que consiste em uma espécie de braço ao qual se acoplaria o painel Zótico. A máquina ajustaria constantemente sua inclinação e sua orientação, de modo que todo raio luminoso proveniente de Zírius incidisse perpendicularmente em relação à superfície do painel durante todo o movimento diurno do astro. Devido à semelhança desse movimento ao tropismo realizado pelos girassóis encontrados na Terra, Banano nomeou esse mecanismo de \"Girazírius\".\n\n(d) (0,5 ponto) Se Banano configurasse e utilizasse o painel Zótico e o Girazírius para captar o fluxo solar, a captação diária do painel fotovoltaico seria constante ou variável ao longo do ano? Compare a situação em que o painel Zótico realiza sua função original com a situação previamente mencionada, e justifique brevemente por que eles são semelhantes ou discrepantes em relação à constância da captação diária.\n\n(e) (2,5 pontos) Tomando t = 0 como o início de um nascer de Zírius, calcule o valor de t (em segundos) que Banano terá que esperar para que o painel, inicialmente descarregado, armazene ℱ = 1,334 kWh. Considere o albedo do painel a = 0,3500, a eficiência interna do processo de geração energética η = 0,8500 e que o Girazírius não requer alimentação energética.",
+      "dicas": [
+        "Inclinação do Eixo de Júpiter em relação à Eclíptica: ϵ_J = 3°05'1",
+        "Raio da Órbita de Júpiter: R_J = 5,200 UA",
+        "Período de Rotação de Júpiter: T_J = 10,00 h"
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 1 (Página 5)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q02_fig1.png)\n\n![Figura 2 (Página 6)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q02_fig2.png)\n\n![Figura 3 (Página 7)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q02_fig3.png)\n\n![Figura 4 (Página 8)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q02_fig4.png)\n\n![Figura 5 (Página 9)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q02_fig5.png)",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 01 — Esfera Celeste, Coordenadas e Movimento Diurno",
+      "criteriosPontuacao": [],
+      "semGabarito": true,
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2022-2022L2GA-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap02",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "Bruno decidiu alugar uma casa para passar as férias em Cuiabá (15,3° S, 56,1° O). Como um bom astrônomo, Bruno passava suas noites sentado em uma cadeira observando as estrelas por uma gigante porta voltada para o ponto cardeal sul. A porta tinha 4,00 metros de altura e 1,50 metros de largura. Bruno tinha o costume de sentar a 1,00 metro da porta perfeitamente alinhado com o seu centro na horizontal. Ou seja, o segmento de reta entre os olhos de Bruno e o ponto que está exatamente no meio da porta na horizontal e na altura dos olhos forma um ângulo de 90° com o plano da porta. Os olhos de Bruno ficam a 1,20 metros do chão quando ele está na cadeira.\n\nPara facilitar as suas observações, Bruno criou um sistema de coordenadas baseado na posição da porta onde ele via as estrelas a partir do local onde ele estava sentado, utilizando metros como unidade de referência. A origem do sistema está no canto inferior esquerdo. As coordenadas em x aumentam para a direita e as coordenadas em y aumentam para cima. Dessa forma, uma estrela vista a 1 metro do lado esquerdo da porta e 2 metros acima do chão seria representada pelas coordenadas (1, 2).\n\nBruno estava bastante interessado em Shaula (λ Sco, δ = -37,1° S). Determine as coordenadas de Shaula no instante em que a estrela se tornava visível para Bruno quando observada através da porta. Assuma que Shaula estava abaixo do horizonte quando Bruno começava a observar o céu.",
+      "dicas": [
+        "O azimute do lado esquerdo da porta é calculado usando o triângulo retângulo com hipotenusa 1,25 m",
+        "Shaula nasce a leste da porta, portanto x = 0 m"
+      ],
+      "resolucao": "O primeiro passo para determinar as coordenadas de Shaula é calcular o azimute do lado esquerdo (leste) da porta com base no seguinte triângulo, que corresponde ao sistema visto de cima:\n\n$\\text{A} = 180^\\circ - \\arctan(0.75/1.00)$\n\n$\\text{A} = 143.1^\\circ$\n\nVale notar que a hipotenusa desse triângulo corresponde a $\\sqrt{1.00^2 + 0.75^2} = 1.25 \\, \\text{m}$.\n\nExistem duas possibilidades para as coordenadas de Shaula. Caso o nascer de Shaula ocorra a leste da porta, Bruno começava a ver a estrela em algum ponto do lado esquerdo da porta. Do contrário, Bruno começava a ver Shaula a partir de algum ponto no horizonte.\n\nDessa forma, o próximo passo é calcular o azimute do nascer de Shaula. Para isso, é possível utilizar a fórmula do azimute para uma altura de 0°:\n\n$$cos(A) = (sen(\\delta ) - sen(\\phi )sen(h)) / (cos(\\phi )cos(h))$$\n\nSubstituindo h = 0°:\n\n$$cos(A) = sen(\\delta ) / cos(\\phi )$$\n\nPara Shaula (λ Sco, δ = -37.1° S), latitude φ = -15.3°:\n\ncos(A) = sen(-37.1°) / cos(-15.3°)\n\nA = arccos(sen(-37.1°)/cos(-15.3°))\n\nA = 128.7°\n\nComo Shaula nasce a leste da porta, Bruno conseguia começar a ver a estrela quando ela estava exatamente no lado esquerdo da porta. Dessa forma, a coordenada em x de Shaula corresponde à coordenada do lado esquerdo da porta (x = 0 m). O azimute de Shaula ao ser vista inicialmente por Bruno é de 143.1°.\n\nAgora a declinação e o azimute de Shaula são conhecidos, assim como a latitude do observador. Dessa forma, é possível utilizar o triângulo de posição para determinar a altura de Shaula:\n\n![Figura 2 (Página 13)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q03_fig2.png)\n\nUtilizando a lei dos cossenos:\n\ncos(90° - |δ|) = cos(90° - |φ|)cos(z) + sen(90° - |φ|)sen(z)cos(180° - A)\n\nsen(|δ|) = sen(|φ|)cos(z) - cos(|φ|)sen(z)cos(A)\n\nsen(z) = [sen(|φ|)cos(z) - sen(|δ|)] / [cos(|φ|)cos(A)]\n\nUtilizando a identidade trigonométrica fundamental:\n\n$$sin^2(z) + cos^2(z) = 1$$\n\n$\\left( \\frac{\\sin(15.3^\\circ)\\cos(z) - \\sin(37.1^\\circ)}{\\cos(15.3^\\circ)\\cos(143.1^\\circ)} \\right)^2 + \\cos^2(z) = 1$\n\nResolvendo:\n\ncos(z) = 0.8760 ou cos(z) = -0.3970\n\nComo Shaula está acima do horizonte, a distância zenital deve ter um cosseno positivo:\n\nz = arccos(0.8760)\n\nz = 28.8°\n\nA altura é o complemento da distância zenital:\n\nh = 90° - z\n\nh = 90° - 28.8°\n\nh = 61.2°\n\nCom base no seguinte triângulo retângulo, é possível calcular a diferença de altura entre os olhos de Bruno e a projeção de Shaula na porta:\n\n![Figura 3 (Página 15)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q03_fig3.png)\n\n$\\Delta H = 1.25 \\cdot \\tan(61.2^\\circ)$\n\n$\\Delta H = 2.27 \\, \\text{m}$\n\nAdicionando a altura dos olhos de Bruno, é possível obter a altura da projeção de Shaula na porta (coordenada em y da estrela):\n\n$H_{Shaula} = H_{olho} + \\Delta H$\n\n$H_{Shaula} = 1.20 + 2.27$\n\n$H_{Shaula} = 3.47 \\, \\text{m}$\n\nPortanto, no momento em que Bruno começava a ver Shaula durante a noite, a estrela estava no ponto (0, 3.47) no sistema de coordenadas da porta.\n\n![Figura 1 (Página 12)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q03_fig1.png)",
+      "ferramentas": [
+        "Triângulo de posição para cálculo de altura estelar",
+        "Lei dos cossenos no triângulo esférico"
+      ],
+      "capituloRelacionado": "M1 · Cap. 02 — Triângulo de Posição e Trigonometria Esférica",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2022-2022L2GA-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "4. (Analema Anormal - 10 pontos) Uma estrela distante contém um sistema planetário muito interessante. O único planeta desse sistema, habitado exclusivamente por Shell, possui obliquidade de 10° e uma impressionante excentricidade de 0,999999999999. O periastro do planeta coincide com o ponto em que a estrela está em sua máxima declinação ao norte e ocorre exatamente no início do primeiro dia do ano. Shell divide seus dias shellianos (equivalentes aos dias solares da Terra) em 24 horas. Cada ano shelliano possui exatamente 100 dias. Por ser um exímio astrônomo, em um determinado ano Shell decidiu tirar fotos de sua estrela todos os dias no mesmo horário para documentar o seu analema. Todas as fotos foram tiradas exatamente no início do dia.\n\nNão se preocupe com a possibilidade de a estrela estar abaixo do horizonte em algumas fotos. O planeta de Shell é composto por um material completamente transparente e com um índice de refração igual ao do vácuo, então Shell conseguia tirar as fotos mesmo assim.\n\nIgnore todas as limitações físicas que tornariam esse sistema impossível e considere que o tamanho da estrela é desprezível em relação à distância entre a estrela e o planeta em todos os pontos da órbita.\n\n**(a)** (a) (2 pontos) Estime o intervalo de valores que a equação de tempo assume no planeta de Shell.\n\n**(b)** (b) (2 pontos) Esboce o gráﬁco da equação tempo ao longo do ano no planeta de Shell.\n\n**(c)** (c) (2 pontos) Esboce o analema de Shell em um sistema de coordenadas com a declinação no eixo y e a equação do tempo no eixo x, incluindo todos os valores necessários nos eixos.\n\n**(d)** (d) (2 pontos) Esboce o analema de Shell em uma esfera.\n\n**(e)** (e) (2 pontos) Calcule a ângulo sólido Ωcompreendido por esse analema em esferorradianos.",
+      "dicas": [
+        "O sistema planetário de Shell tem uma excentricidade extremamente alta (0,999999999999), o que faz com que o periastro seja muito próximo da estrela e o apoastro muito distante.",
+        "A equação do tempo é definida como a diferença entre o ângulo horário do Sol médio e o ângulo horário do Sol verdadeiro."
+      ],
+      "resolucao": "Solução:\n\n(a) O planeta de Shell possui uma excentricidade extremamente alta. Uma consequência interessante disso é que o periastro é extremamente próximo da estrela e o apoastro é extremamente distante. Quanto mais próximo o planeta estiver da estrela, maior a sua velocidade. Dessa forma, conforme a excentricidade tende a 1, a velocidade no apoastro tende a zero e a velocidade no periastro tende ao infinito.\n\nPara resolver esse problema, basta compreender que o planeta de Shell é extremamente lento no apoastro e extremamente rápido no periastro. Agora, é importante considerar o conceito de Sol médio (ou nesse caso, estrela média). Basicamente, o Sol médio se movimenta com velocidade constante no Equador celeste do planeta ao longo do ano. A equação do tempo corresponde ao ângulo horário do Sol médio menos o ângulo horário do Sol verdadeiro.\n\nNesse caso, enquanto o Sol verdadeiro está quase parado com o planeta no apoastro, o Sol médio se aproxima da posição equivalente ao periastro na órbita elíptica. Como a velocidade do planeta no apoastro é extremamente baixa, o Sol médio quase chega na posição do periastro antes do Sol verdadeiro alcançá-lo. Dessa forma, eles atingem uma separação próxima de 12 horas. Assim que o planeta atinge o periastro, o Sol médio e o verdadeiro ficam na mesma posição.\n\nContudo, a velocidade do planeta é muito alta, então ele se aproxima do apoastro quase instantaneamente, enquanto o Sol médio permanece em uma posição próxima ao periastro. Dessa forma, a separação entre os dois é novamente próxima a 12 horas, mas na outra direção.\n\nDessa forma, uma aproximação razoável para o intervalo de valores da equação do tempo é [-12h,12h]. Os valores reais são um pouco menores que 12 e maiores que -12, mas essa aproximação é suficientemente boa para entender o analema de Shell.\n\n(b) Com base na resposta do item A, é possível obter o seguinte gráﬁco:\n\n![Figura 1 (Página 17)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q04_fig1.png)\n\n(c) Quando o planeta de Shell está praticamente parado no apoastro, a posição da estrela verdadeira varia aproximadamente de -12h a 12h se as fotos forem tiradas no mesmo horário (que é definido pela posição média da estrela). Contudo, a declinação da estrela não varia nesse período. Dessa forma, parte do analema é um arco com declinação de -10° que vai aproximadamente de -12h a 12h. Quando o planeta vai ao periastro brevemente, a declinação da estrela verdadeira passa a ser igual a 10°. Como o planeta volta rapidamente ao apoastro, a declinação logo volta a ser igual a -10°.\n\n![Figura 2 (Página 17)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q04_fig2.png)\n\nAlgumas observações importantes sobre esse analema:\n\n• Esse formato não é um triângulo esférico. O arco que vai de -12h a 12h em uma declinação de -10° é parte de um círculo menor, então esse não pode ser um triângulo esférico. Além disso, esse arco corresponde a quase 360°, o que não seria possível em um triângulo esférico.\n\n• Os arcos que correspondem à variação de declinação de -10° para 10° e vice-versa estão na Eclíptica do planeta de Shell.\n\n(d) O analema corresponde à metade de uma zona esférica:\n\n![Figura 3 (Página 19)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q04_fig3.png)\n\n(e) Utilizando a fórmula da área de uma zona esférica: $A = 2\\pi R^2 \\sin(10°)$\n\nConsiderando que o ângulo sólido corresponde à área dividida pelo quadrado do raio: $\\Phi = A / R^2 = 4\\pi \\sin(10°)$. Como o analema corresponde à metade da zona esférica, $\\Phi = (4\\pi \\sin(10°)) / 2 = 2\\pi \\sin(10°)$.\n\nComo calculado: $\\Phi = 2.2$ sr",
+      "ferramentas": [
+        "Análise de excentricidade em órbitas elípticas",
+        "Cálculo do ângulo sólido para uma zona esférica"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "temRubricaOficial": false
+    },
+    {
+      "id": "LTREIN-2022-2022L2GA-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "Vinhedo Teórica",
+      "ano": 2022,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Discursiva",
+      "enunciado": "5. (Eu preciso ver a Lua - 20 pontos) O desenvolvimento da astronomia de posição é intimamente correlacionado à geolocalização. Na ausência de um Sistema de Posicionamento Global (GPS), seja por sua inexistência anos atrás, seja por seu mal funcionamento modernamente, o céu noturno é uma alternativa para encontrar as coordenadas terrestres de um observador.\n\nEduardo já lhes foi apresentado na etapa passada deste processo seletivo.\n\nSuponha que, no anseio de avaliar as técnicas de astronavegação dos estudantes, o gêmeo maligno de Eduardo tenha abandonado você em alto-mar, apenas com um sextante, um almanaque astronômico e uma calculadora gráﬁca (agradeça por não ser uma atividade prática e por Vinhedo não ser costeira).\n\nPara essa questão, você não pode utilizar dados da folha de constantes, mas pode utilizar qualquer dado do almanaque, desde que explicite a página em que se encontra. Sua missão é simples: se não quiser passar o resto dos seus dias no Atlântico, terá de encontrar o caminho de volta ao porto de Santos (23°58'156,02\"S; 46°17'133,38\"O).\n\nLink para o almanaque astronômico: https://thenauticalalmanac.com/TNARegular/2022_Nautical_Almanac.pdf\n\nPara facilitar, organizamos algumas informações sobre a Lua e o Ponto Vernal - retiradas do Almanaque - nessas planilhas:\n\nhttps://drive.google.com/drive/folders/19sgNTXvpvLXP_NOHQOM1VAQc2ZVOtg2?usp=sharing (talvez sejam necessários outros dados do almanaque)\n\nDurante a noite do dia 13 de junho ou a madrugada do dia 14 (a priori, indistinguíveis), você pretendia usar seu sextante para medir a altura aparente de alguns astros, bem como o ângulo entre cada astro e a Lua. Como é difícil precisar o centro da Lua, você optou, como normalmente é feito, por medir a altura da borda inferior do disco lunar, bem como a distância entre a borda do disco lunar e cada astro.\n\n**(a)** (a) (3 pontos) Encontre a altura verdadeira das observações, isto é, remova o efeito da refração atmosférica.\n\n**(b)** (b) (3 pontos) A curta distância entre a Lua e a Terra cria a chamada \"paralaxe geocêntrica\", isto é, observadores em lugares distintos enxergam a Lua em posições distintas na Esfera Celeste. Para corrigir esse efeito, calcule qual seria a altura (limpada a refração) da Lua caso o astro estivesse infinitamente distante (mantendo seu centro na semirreta que parte do centro da Terra e chega ao centro verdadeiro da Lua).\n\n**(c)** (c) (3 pontos) No campo da astronavegação, a distância angular (com o efeito de refração já removido) entre a Lua (na condição do item anterior. isto é, corrigida para a paralaxe) e um dado astro é comumente chamada de \"distância lunar\" do astro. Calcule a distância lunar das estrelas apresentadas\n\n**(d)** (d) (4,5 pontos) A distância lunar de um dado astro varia em função do tempo. Comparando as medidas experimentais (item anterior) com a previsão teórica, encontre o horário (GMT) de observação.\n\n**(e)** (e) (4,5 pontos) Dado o horário de observação e a altura de determinado astro, existe um lugar geométrico contido na superfície terrestre (denominado \"linha de posição\") para o qual essa observação seria possível. Plote, em um gráﬁco de latitude por longitude, linhas de posição baseadas nas medidas fornecidas. Conclua, a partir disso, as coordenadas terrestres do observador. Use a convenção de que a longitude é positiva para Oeste.\n\n**(f)** (f) (2 pontos) Considerando que você queira navegar a mínima distância até o Porto de Santos (e desconsiderando qualquer tipo de corrente marítmica), calcule o azimute (do Sul em direção Oeste) para o qual você deve navegar, e calcule, em milhas náuticas (use a definição antiga de milha náutica), a distância que terá de ser percorrida.",
+      "dicas": [
+        "Revise os conceitos de Astronomia de Posição & Tempo.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Resolução a revisar.\n\n![Figura 1 (Página 22)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig1.png)\n\n![Figura 2 (Página 23)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig2.png)\n\n![Figura 3 (Página 24)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig3.png)\n\n![Figura 4 (Página 25)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig4.png)\n\n![Figura 5 (Página 26)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig5.png)\n\n![Figura 6 (Página 27)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig6.png)\n\n![Figura 7 (Página 27)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig7.png)\n\n![Figura 8 (Página 28)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig8.png)\n\n![Figura 9 (Página 29)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig9.png)\n\n![Figura 10 (Página 30)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig10.png)\n\n![Figura 11 (Página 31)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig11.png)\n\n![Figura 12 (Página 32)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig12.png)\n\n![Figura 13 (Página 33)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig13.png)\n\n![Figura 14 (Página 34)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig14.png)\n\n![Figura 15 (Página 35)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig15.png)\n\n![Figura 16 (Página 36)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig16.png)\n\n![Figura 17 (Página 37)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig17.png)\n\n![Figura 18 (Página 38)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2022_2022l2ga_q05_fig18.png)",
+      "ferramentas": [
+        "Astronomia de Posição & Tempo"
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "criteriosPontuacao": [],
+      "semGabarito": true,
+      "temRubricaOficial": false
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2025-IND-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Destruição por Maré (10 pontos)\n\nNo final da década de 1970, astrofísicos teorizaram que a passagem de uma estrela próxima a um Buraco Negro Supermassivo (BNS) resultaria em sua destruição pelas forças de maré, criando um fluxo de detritos que espiralariam em direção ao buraco negro. O consequente aquecimento deste material produziria um clarão luminoso de radiação, servindo como uma assinatura reveladora da presença do BNS, cuja detecção direta seria impossível.\n\nA distância na qual uma estrela que se aproxima começa a ser dilacerada pela maré de um BNS de massa $M_{\\text{BN}}$ é chamada de raio de ruptura de maré $R_{\\text{RM}}$, e que pode ser calculado, aproximadamente, através da seguinte fórmula:\n\n$$R_{\\text{RM}} = \\left( \\frac{M_{\\text{BN}}}{M_\\star} \\right)^{1/3} R_\\star$$\n\nOnde $R_\\star$ e $M_\\star$ são, respectivamente, o raio e a massa da estrela. Um esquema, fora de escala, é mostrado na imagem a seguir.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2025_ind_q01_fig1.png)\n\nFonte: M. J.Rees, Nature 333, 523 - 1988 (adaptado)",
+      "dicas": [
+        "Lembre-se que a massa do Sagittarius A* é $4,02 \\times 10^6 M_d$.",
+        "O raio orbital de Vênus é próximo de $0,74$ UA."
+      ],
+      "resolucao": "Solução:\n\n(a) Substituindo-se os valores na equação dada e lembrando que $M_\\star \\approx M_d$:\n\n$$R_{\\text{RM}} = \\left( \\frac{4,02 \\times 10^6 M_d}{M_d} \\right)^{1/3} R_d = (4,02 \\times 10^6)^{1/3} R_d$$\n\n$$\\approx 1,11 \\times 10^{11} \\text{ m}$$\n\nEm UA:\n\n$$\\frac{1,11 \\times 10^{11} \\text{ m}}{1,496 \\times 10^{11} \\text{ m/UA}} = 0,74 \\text{ UA}$$\n\nEssa é uma distância próxima do raio orbital de Vênus.\n\n(b) O valor mínimo procurado para a massa do BNS será aquele para qual $R_s = R_{\\text{RM}}$. Com $M_{\\text{BH}}$ expresso em termos de $M_d$ ($M_{\\text{BH}} = n M_d$), temos:\n\n$$\\frac{2 G n M_d}{c^2} = R_d \\left( \\frac{n M_d}{M_d} \\right)^{1/3}$$\n\nResolvendo para $n$:\n\n$$n^{1/3} = \\frac{2 G M_d}{c^2 R_d}$$\n\n$$n = \\left( \\frac{2 G M_d}{c^2 R_d} \\right)^3$$\n\nSubstituindo os valores numéricos:\n\n$$n = \\left( \\frac{2 \\times 6,67 \\times 10^{-11} \\times 2,00 \\times 10^{30}}{(3,00 \\times 10^8)^2 \\times 6,96 \\times 10^8} \\right)^3$$\n\n$$n = (4,26 \\times 10^{-6})^3$$\n\nPortanto, a massa mínima nesse caso seria $1,14 \\times 10^8 M_d$.",
+      "ferramentas": [
+        "Fórmula do raio de ruptura de maré",
+        "Relação entre o raio de Schwarzchild e a massa do buraco negro"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Calcular o raio de ruptura de maré para uma estrela semelhante ao Sol",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Identificar que o valor calculado é comparável com o raio orbital de Vênus",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Relacionar corretamente a expressão para o raio de Schwarzchild com a expressão fornecida no enunciado",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Obter uma expressão para $n$ (massa do BNS em termos de $M_d$)",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "Calcular o valor numérico correto da massa mínima",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2025-IND-Q02",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2025,
+      "macroArea": "Astrofísica Estelar",
+      "moduloId": "m5",
+      "capituloId": "m5-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Q2. Sistema Binário (10 pontos)\n\nUm sistema binário é composto por uma estrela de nêutrons de massa $M_1 = 1,4 M_d$ e raio $R_{NS} = 10 \\text{ km}$, orbitando em torno de uma estrela companheira de massa $M_2 = 1,0 M_d$. A órbita é aproximadamente circular, com período orbital $T = 0,5$ dias. O sistema está localizado a uma distância $d = 500 \\text{ pc}$ da Terra.\n\nSuponha que a estrela de nêutrons emite radiação como um corpo negro.\n\n(a) (2 pontos) Determine o semieixo maior $a$ da órbita do sistema binário, em metros.\n\n(b) (3 pontos) Determine a velocidade orbital da estrela de nêutrons em torno do centro de massa do sistema.\n\n(c) (3 pontos) Suponha que a radiação térmica detectada na Terra proveniente da estrela de nêutrons tem fluxo $F = 5,0 \\times 10^{-13} \\text{ W m}^{-2}$.\n\n(i) Calcule a luminosidade total $L$ da estrela de nêutrons.\n\n(ii) Determine sua temperatura efetiva $T_{eff}$ assumindo que ela se comporta como um corpo negro.\n\n(d) (2 pontos) Usando a temperatura obtida no item anterior, calcule o comprimento de onda $\\lambda_{max}$ correspondente ao pico da emissão da estrela de nêutrons. Em qual faixa do espectro eletromagnético (raios gama, raios X, ultravioleta, visível etc.) esse pico se localiza?",
+      "dicas": [
+        "Lembre-se que para sistemas binários, o centro de massa é calculado com base nas massas das estrelas.",
+        "A Lei de Kepler pode ser aplicada diretamente para encontrar o semieixo maior da órbita."
+      ],
+      "resolucao": "Solução:\n\n(a) Usando a terceira lei de Kepler:\n\n$$T^2 = \\frac{4\\pi^2 a^3}{G(M_1 + M_2)}$$\n\nConvertendo o período para segundos:\n\n$T = 0,5 \\text{ dias} = 0,5 \\times 86400 \\text{ s} = 43200 \\text{ s}$\n\nSubstituindo os valores:\n\n$M_1 + M_2 = (1,4 + 1,0) M_d = 2,4 \\times 2,0 \\times 10^{30} \\text{ kg} = 4,8 \\times 10^{30} \\text{ kg}$\n\n$a^3 = \\frac{G (M_1 + M_2) T^2}{4\\pi^2}$\n\n(b) A distância da estrela de nêutrons ao centro de massa é:\n\n$a_1 = a \\times \\frac{M_2}{M_1 + M_2} = 2,3 \\times 10^{9} \\text{ m} \\times \\frac{1,0}{2,4}$\n\nA velocidade orbital da estrela de nêutrons é:\n\n$v_{NS} = \\frac{2\\pi a_1}{T} = \\frac{2\\pi \\times 9,58 \\times 10^8}{43200} \\text{ m/s}$\n\n(c) (i) A luminosidade total emitida é:\n\n$L = 4\\pi R_{NS}^2 \\sigma T_4$\n\n(ii) Pela Lei de Stefan–Boltzmann:\n\n$T_{eff} = \\left( \\frac{L}{4\\pi R_{NS}^2 \\sigma} \\right)^{1/4}$\n\nSubstituindo os valores:\n\n$T_{eff} = \\left( \\frac{1,5 \\times 10^{27}}{4\\pi (1,0 \\times 10^4)^2 (5,67 \\times 10^{-8})} \\right)^{1/4}$\n\n(d) Pela Lei de Wien:\n\n$\\lambda_{max} = \\frac{2,90 \\times 10^{-3}}{T_{eff}} = \\frac{2,90 \\times 10^{-3}}{2,1 \\times 10^6}$\n\nEsse comprimento de onda está na faixa dos raios X moles, característico de objetos muito quentes como estrelas de nêutrons.",
+      "ferramentas": [
+        "Terceira lei de Kepler",
+        "Lei de Stefan–Boltzmann"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Usar corretamente a 3ª Lei de Kepler",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Encontrar a distância da estrela de nêutrons ao centro de massa",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Usar corretamente a equação da velocidade orbital $v_{NS}$",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Usar corretamente $L = 4\\pi d^2 F$",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "Usar corretamente a Lei de Stefan–Boltzmann",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 01 — Astrofísica Estelar e Diagrama H-R",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2025-IND-Q03",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2025,
+      "macroArea": "Galáxias & Cosmologia",
+      "moduloId": "m7",
+      "capituloId": "m5-cap02",
+      "subtopico": "Galáxias & Cosmologia",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Q3. NGC 6744 (10 pontos)\n\nO NGC 6744, localizado na constelação Pavo (Pavão), é a galáxia espiral mais próxima e mais brilhante do hemisfério Sul a possuir características morfológicas semelhantes às da Via Láctea. A figura abaixo mostra o espectro (fluxo vs. comprimento de onda em Å) desse objeto.\n\n![](/questoes/imagens/astronomia/internacionais/olaa_2025_ind_q03_fig1.png)\n\n(a) (3 pontos) A partir do gráfico, estime o redshift ($z$) da galáxia.\n\n(b) (3 pontos) Obtenha a distância até a galáxia, em megaparsecs (Mpc).\n\n(c) (4 pontos) Devido à expansão do universo, o redshift da galáxia muda lentamente com o passar do tempo, um efeito conhecido como redshift drift. Calcule a taxa de mudança temporal do redshift ($\\frac{\\Delta z}{\\Delta t}$) da galáxia atualmente, em ano$^{-1}$.",
+      "dicas": [
+        "Use a Lei de Hubble para relacionar velocidade de recessão e distância.",
+        "O redshift é definido como $z = \\frac{\\lambda_{obs} - \\lambda_{Hα}}{\\lambda_{Hα}}$."
+      ],
+      "resolucao": "Solução:\n\n(a) Analisando o gráfico, podemos inferir o comprimento de onda observado da linha de Balmer Hα é $\\lambda_{obs} = \\frac{6580 - 6563}{6563}$.\n\n(b) Para baixos redshifts, pela Lei de Hubble, podemos afirmar que a velocidade de recessão da galáxia se relaciona com sua distância por meio de $v_{rec} = cz = H_0 d$, em que $H_0 = 67.8 \\text{ km s}^{-1} \\text{ Mpc}^{-1}$ é a constante de Hubble. Logo:\n\n$$d = \\frac{cz}{H_0} = \\frac{2.998 \\times 10^8 \\times 0.0026}{67.8 \\times 10^3}\\text{ Mpc}$$\n\n(c) Novamente, a Lei de Hubble nos diz que $z = \\frac{H_0 d}{c}$.\n\nPara encontrar a taxa de variação do redshift, queremos:\n\n$$\\frac{\\Delta z}{\\Delta t} = \\frac{H_0}{c} \\frac{\\Delta d}{\\Delta t}$$\n\nAqui, notamos que a taxa de variação da distância $d$ equivale justamente à velocidade de recessão $v_{rec} = cz$. Portanto, em ano$^{-1}$:\n\n$$\\frac{\\Delta z}{\\Delta t} = H_0 z = \\frac{67.8}{3.086 \\times 10^{19} \\times 3.16 \\times 10^7 \\times 0.0026}\\text{ ano}^{-1}$$",
+      "ferramentas": [
+        "Lei de Hubble ($v_{rec} = cz = H_0 d$)",
+        "Cálculo da distância com base no redshift"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Estimar corretamente o comprimento de onda observado da linha Hα a partir do gráfico $\\lambda_{obs} = 6580 \\pm 8$ Å",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Utilizar corretamente a definição de redshift em termos de $\\lambda_{obs}$ e $\\lambda_{Hα}$",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Valor numérico correto para o redshift $z = 0.0026 \\pm 0.0012$",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Aplicar a Lei de Hubble $v_{rec} = H_0 d$",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "Utilizar o efeito Doppler para escrever $cz = H_0 d$ e isolar $d$",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M5 · Cap. 02 — Efeito Doppler, Lei de Hubble e Cosmologia",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2025-IND-Q04",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2025,
+      "macroArea": "Astronomia de Posição & Tempo",
+      "moduloId": "m1",
+      "capituloId": "m1-cap03",
+      "subtopico": "Astronomia de Posição & Tempo",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Q4. O Sol no Rio (15 pontos)\n\nUm observador no Rio de Janeiro (22°54'11\" S, 42°12'12\" E) notou que `as 11:00:00 (horário civil), o ângulo horário do Sol era igual a -0h58min51s. O fuso horário do Rio é GMT-3.\n\n(a) (6 pontos) Qual era a equação do tempo no momento dessa observação?\n\n(b) (9 pontos) Nesse mesmo dia, o Sol cruzou o meridiano local com uma distância zenital de z = 39°31'19\". Ignorando a excentricidade da órbita da Terra, estime o dia do ano em que essa observação ocorreu.",
+      "dicas": [
+        "O ângulo horário é calculado a partir da longitude do observador e do fuso horário.",
+        "A equação do tempo relaciona o ângulo horário verdadeiro com o médio."
+      ],
+      "resolucao": "Solução:\n\n(a) O centro do fuso GMT-3 corresponde a uma longitude de 45° E. `As 11:00:00, o ângulo horário do Sol médio no centro do fuso era igual a 11h - 12h = -1h.\n\nO Rio de Janeiro está 45°0102' - 42°12'12\" E = 2°47'13\" a leste do centro do fuso. Portanto, o ângulo horário do Sol verdadeiro é -1h + 11min = -49min.\n\nComo a equação do tempo (E) corresponde à diferença entre o ângulo horário do Sol verdadeiro e o ângulo horário do Sol médio:\n\nE = HdV - HdM\n\nE = -49min - (-58min51s)\n\nE = 9min51s\n\n(b) No momento em que o Sol passa pelo meridiano local, sua distância zenital é dada por: z = |ϕ| + δ, logo, a declinação do Sol no dia é δ = z - |ϕ| = 39°31'19\" - 22°54'11\" = 16°91'19\".\n\nExistem dois pontos possíveis em que o Sol tem essa declinação, um mais próximo do ponto vernal e o outro mais próximo do ponto anti-vernal.\n\nComo a equação do tempo tem sinal positivo,\n\nHdV > HdM e como H = TSL - α, temos αdV < αdM. Assim, o ponto correto é o mais próximo do ponto vernal.\n\nPela lei dos senos para triângulos esféricos:\n\n$$sin \\delta / sin ϵ = sin \\omega t / sin 90°$$\n\nOnde ω = 360° / 365,2422 é a velocidade angular do Sol.\n\nEncontramos t = 45 dias, assim, a data da observação é 4 de maio.\n\n![Figura 1 (Página 7)](/questoes/imagens/astronomia/internacionais/olaa_2025_ind_q04_fig1.png)",
+      "ferramentas": [
+        "Lei dos senos para triângulos esféricos",
+        "Cálculo da velocidade angular solar"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "Determinar o ângulo horário do Sol médio no centro do fuso às 11:00:00",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "Determinar o ângulo horário do Sol verdadeiro no Rio de Janeiro às 11:00:00",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "Utilizar a expressão correta para a equação do tempo",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "Determinar o valor da equação do tempo no momento da observação",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "Determinar a declinação do Sol",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2025-IND-Q05",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2025_ind_q05_fig1.png",
+          "legenda": "Figura 1 (Página 9)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2025_ind_q05_fig2.png",
+          "legenda": "Figura 2 (Página 9)"
+        }
+      ],
+      "enunciado": "Q5. Trajetória \"Free Return\" em Missões Lunares (15 pontos)\n\nEm missões lunares, uma trajetória do tipo *free return* proporciona um retorno à Terra sem quaisquer manobras adicionais após a propulsão inicial. Nesse tipo de trajetória, a espaçonave precisa apenas de uma propulsão inicial para colocá-la em curso até a Lua, e a partir daí move-se apenas sob a ação da gravidade mútua dos astros. Permanecendo em curso, ela contorna a Lua e eventualmente retorna à Terra. Esse tipo de trajetória foi utilizado em missões como a Apollo 8, 10 e 11 da NASA.\n\nDurante esse movimento de ida à Lua e volta à Terra, a espaçonave traça uma figura semelhante a um número 8, conforme ilustra o plano orbital da missão Apollo 8 abaixo.\n\nPlano orbital da Apollo 8. Fonte: NASA, Apollo 8 Press Kit, 1968, Release No. 68-208.\n\nNeste problema, adotamos um modelo simplificado em que a figura-8 é representada por duas elipses A e B conectadas em um ponto sobre a linha Terra–Lua, conforme ilustra o esquema abaixo.\n\nAs setas indicam o sentido de movimento da espaçonave. $T \\to$ Terra e $L \\to$ Lua.\n\nConsidere uma missão lunar hipotética em que a espaçonave encontra-se inicialmente em órbita circular geocêntrica, no plano da figura. No ponto P, ela é impulsionada para o perigeu da trajetória elíptica A, com foco na Terra. Durante o movimento em A, considere apenas a atração gravitacional da Terra. Em um certo momento, a espaçonave alcança o ponto de influência gravitacional dominante da Lua, definido como o ponto de conexão entre as duas elipses. Nesse instante, considere que a influência gravitacional sobre a espaçonave passa instantaneamente da Terra para a Lua. A espaçonave então, sem mudança no seu vetor velocidade, passa a se mover na trajetória elíptica B, com foco na Lua. Durante o movimento em B, considere apenas a atração gravitacional da Lua. Note que, nesse modelo, a energia mecânica da espaçonave não é conservada na transição de A para B.\n\nResolva o problema no referencial geocêntrico e despreze o movimento da Lua em relação à Terra durante o movimento da espaçonave na trajetória B.\n\n**(a)** (3 pontos) Considere que o foguete utilizado para levar a espaçonave até sua órbita circular inicial parte do repouso e possui um único estágio de queima de propelente. Ao final da queima, a velocidade do foguete é exatamente a velocidade orbital da espaçonave em sua órbita circular inicial. A Equação de Tsiolkovsky fornece a variação de velocidade $\\Delta v$ do foguete em função das massas iniciais e finais $m_i$ e $m_f$ do sistema e da velocidade de exaustão $v_e$ do propelente:\n\n$$\\Delta v = v_e \\ln\\left(\\frac{m_i}{m_f}\\right)$$\n\nDado que $m_i/m_f = 6{,}00$ e $v_e = 4{,}35\\text{ km/s}$, calcule a altitude da órbita, em $\\text{km}$.\n\n**(b)** (3 pontos) Sendo o ponto de conexão aquele em que a intensidade da força de atração gravitacional da Lua é $3{,}00$ vezes maior do que a atração da Terra, determine sua posição informando as distâncias ao centro da Terra e ao centro da Lua, em $\\text{km}$.\n\n**(c)** (9 pontos) Determine o tempo total de viagem até a Lua, ou seja, do perigeu da órbita A até o perilúnio da órbita B, em dias.",
+      "dicas": [
+        "Revise os conceitos de Sistema Solar.",
+        "Organize os dados fornecidos e verifique as unidades antes de calcular."
+      ],
+      "resolucao": "Solução:\n\n**(a)** Usando a Equação de Tsiolkovsky:\n\n$$\\Delta v = v_e \\ln\\left(\\frac{m_i}{m_f}\\right) = 4{,}35 \\ln(6{,}00) \\approx 7{,}7942\\text{ km/s}$$\n\nComo o foguete parte do repouso, a variação de velocidade já corresponde à velocidade na órbita circular. Além disso, a velocidade na órbita circular é dada por:\n\n$$v_{\\text{circ}} = \\sqrt{\\frac{G M_{\\text{Terra}}}{R_{\\text{Terra}} + h}}$$\n\nLogo, a altitude $h$ é:\n\n$$h = \\frac{G M_{\\text{Terra}}}{v_{\\text{circ}}^2} - R_{\\text{Terra}} = \\frac{6{,}674 \\times 10^{-11} \\times 5{,}972 \\times 10^{24}}{(7{,}7942 \\times 10^3)^2} - 6{,}371 \\times 10^6 \\approx 1{,}90 \\times 10^5\\text{ m}$$\n\nPortanto, $h \\approx 190\\text{ km}$.\n\n**(b)** Seja $D = 3{,}844 \\times 10^5\\text{ km}$ a distância Terra–Lua. Denote por $x$ a distância do ponto de conexão ao centro da Lua (logo, sua distância ao centro da Terra é $D - x$).\n\nPelo módulo da lei da gravitação, no ponto pedido vale:\n\n$$F_{\\text{Lua}} = 3 F_{\\text{Terra}} \\implies \\frac{G M_{\\text{Lua}}}{x^2} = 3 \\frac{G M_{\\text{Terra}}}{(D - x)^2}$$\n\nonde $M_{\\text{Terra}} = 5{,}972 \\times 10^{24}\\text{ kg}$ e $M_{\\text{Lua}} = 7{,}346 \\times 10^{22}\\text{ kg}$. Cancelando $G$ e isolando $x$:\n\n$$\\frac{(D - x)^2}{x^2} = 3\\frac{M_{\\text{Terra}}}{M_{\\text{Lua}}} \\implies \\frac{D - x}{x} = \\sqrt{3\\frac{M_{\\text{Terra}}}{M_{\\text{Lua}}}} \\implies x = \\frac{D}{1 + \\sqrt{3 M_{\\text{Terra}}/M_{\\text{Lua}}}}$$\n\nSubstituindo os valores numéricos:\n\n$$\\sqrt{3\\frac{M_{\\text{Terra}}}{M_{\\text{Lua}}}} = \\sqrt{\\frac{3 \\times 5{,}972 \\times 10^{24}}{7{,}346 \\times 10^{22}}} \\approx 15{,}62$$\n\n$$x \\approx \\frac{3{,}844 \\times 10^5}{1 + 15{,}62}\\text{ km} \\approx 2{,}313 \\times 10^4\\text{ km}$$\n\nPortanto:\n\n- Distância ao centro da Lua: $x \\approx 2{,}31 \\times 10^4\\text{ km}$\n- Distância ao centro da Terra: $D - x \\approx 3{,}61 \\times 10^5\\text{ km}$\n\n**(c)** O tempo total de ida até a Lua será a soma do tempo gasto em meia órbita na trajetória elíptica A (perigeu $\\to$ ponto de conexão) com meia órbita na trajetória elíptica B (apolúnio no ponto de conexão $\\to$ perilúnio).\n\n**(i) Tempo na trajetória elíptica A:**\n\nO semieixo maior da elipse A é dado por:\n\n$$a_A = \\frac{r_p^{(A)} + r_a^{(A)}}{2} = \\frac{6{,}561 \\times 10^3\\text{ km} + 3{,}613 \\times 10^5\\text{ km}}{2} = 1{,}8393 \\times 10^8\\text{ m}$$\n\ncom $r_p^{(A)} = R_{\\text{Terra}} + h = 6{,}561 \\times 10^3\\text{ km}$ e $r_a^{(A)} = D - x = 3{,}613 \\times 10^5\\text{ km}$. Pela 3ª Lei de Kepler, o tempo gasto durante meia órbita é:\n\n$$T_A = 2\\pi\\sqrt{\\frac{a_A^3}{G M_{\\text{Terra}}}} \\implies t_A = \\frac{T_A}{2} = \\pi\\sqrt{\\frac{a_A^3}{G M_{\\text{Terra}}}}$$\n\nNumericamente:\n\n$$t_A = \\pi\\sqrt{\\frac{(1{,}8393 \\times 10^8)^3}{6{,}674 \\times 10^{-11} \\times 5{,}972 \\times 10^{24}}} \\approx 3{,}9253 \\times 10^5\\text{ s} \\approx 4{,}54\\text{ dias}$$\n\n**(ii) Tempo na trajetória elíptica B:**\n\nA velocidade no ponto de conexão (tangencial) é a da elipse A no apogeu, igual à do apolúnio (apoastro lunar) de B. Usando a equação vis-viva, a velocidade da espaçonave no apogeu de A é:\n\n$$v_a^{(A)} = \\sqrt{G M_{\\text{Terra}}\\left(\\frac{2}{r_a^{(A)}} - \\frac{1}{a_A}\\right)} \\approx 1{,}9837 \\times 10^2\\text{ m/s}$$\n\nE no apoastro de B, temos analogamente:\n\n$$v_a^{(B)} = \\sqrt{G M_{\\text{Lua}}\\left(\\frac{2}{r_a^{(B)}} - \\frac{1}{a_B}\\right)} \\implies \\frac{1}{a_B} = \\frac{2}{r_a^{(B)}} - \\frac{(v_a^{(B)})^2}{G M_{\\text{Lua}}}$$\n\nNote que o apoastro de B é $r_a^{(B)} = x = 2{,}313 \\times 10^4\\text{ km}$, do item (b). Como o vetor velocidade no ponto de conexão não se altera na transição entre A e B, $v_a^{(A)} = v_a^{(B)}$:\n\n$$a_B = \\frac{1}{\\frac{2}{2{,}3130 \\times 10^7} - \\frac{(1{,}9837 \\times 10^2)^2}{6{,}674 \\times 10^{-11} \\times 7{,}346 \\times 10^{22}}} \\approx 1{,}2748 \\times 10^7\\text{ m}$$\n\nPela 3ª Lei de Kepler para a elipse B, o tempo gasto em meia órbita é:\n\n$$t_B = \\frac{T_B}{2} = \\pi\\sqrt{\\frac{a_B^3}{G M_{\\text{Lua}}}} = \\pi\\sqrt{\\frac{(1{,}2748 \\times 10^7)^3}{6{,}674 \\times 10^{-11} \\times 7{,}346 \\times 10^{22}}} \\approx 6{,}4579 \\times 10^4\\text{ s} \\approx 0{,}747\\text{ dias}$$\n\n**(iii) Tempo total até a Lua:**\n\n$$t_{\\text{total}} = t_A + t_B \\approx 4{,}54\\text{ dias} + 0{,}747\\text{ dias} \\approx 5{,}29\\text{ dias}$$",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    },
+    {
+      "id": "OLAA-2025-IND-Q06",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2025,
+      "macroArea": "Instrumentação & Telescópios",
+      "moduloId": "m4",
+      "capituloId": "m4-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2025_ind_q06_fig1.png",
+          "legenda": "Figura 1 (Página 13)"
+        }
+      ],
+      "enunciado": "Q6. Observação Solar (20 pontos)\n\nUm astrônomo amador na Terra, animado com a intensa atividade solar em 2025, instala um filtro H-alfa em seu telescópio para observar erupções e manchas solares. Seu telescópio conta também com um pequeno detector CCD.\n\nDados: Diâmetro da abertura do telescópio $D = 20$ cm.\n\nEsta questão é dividida em duas partes que podem ser independentemente resolvidas.\n\nParte 1 (13 pontos):\n\n(a) (2 pontos) A Radiância Espectral $B_{\\lambda, T}$, isto é, a potência emitida por unidade de área, por unidade de comprimento de onda, por unidade de ângulo sólido de um corpo negro é dada pela Lei de Planck:\n\n$$B_{\\lambda, T} = \\frac{2hc^2}{\\lambda^5} \\cdot \\frac{1}{e^{\\frac{hc}{\\lambda k_B T}} - 1}$$\n\nDado que a superfície do Sol se comporta aproximadamente como um corpo negro, calcule a Radiância Espectral do Sol no comprimento de onda H-alfa, em $W \\cdot m^{-2} \\cdot m^{-1} \\cdot sr^{-1}$.\n\n(b) (4 pontos) O Fluxo Espectral é a potência de luz recebida por unidade de área e por unidade de comprimento de onda, levando em conta todo o espaço que a fonte ocupa no céu. Nesse contexto, calcule o Fluxo Espectral do Sol em $\\lambda_{H_\\alpha}$ que atinge a Terra, em $W \\cdot m^{-2} \\cdot m^{-1}$ (despreze a absorção atmosférica). Dica: calcule o ângulo sólido subtendido pelo Sol visto da Terra.\n\n(c) (7 pontos) A curva de transmissão do filtro H-alfa usado pelo astrônomo é apresentada na figura abaixo.\n\nFigura 1: Curva de transmissão do filtro, centrado em $656,3$ nm, utilizado pelo astrônomo.\n\nO eixo Y do gráfico mostra a porcentagem de luz incidente que o filtro permite passar para cada comprimento de onda.\n\nO FWHM (Full Width at Half Maximum) representa simplesmente a faixa espectral $\\Delta \\lambda$ observada, que corresponde ao intervalo de comprimentos de onda transmitidos em torno da linha H-alfa.\n\nConsiderando que toda a luz coletada pelo telescópio atinge o CCD, calcule o número de fótons $N_f$ do comprimento de onda $\\lambda_{H_\\alpha}$ que atingem o CCD após uma exposição de $\\Delta t = 1$ segundo.\n\nParte 2 (7 pontos):\n\nO astrônomo consegue tirar uma foto de uma erupção solar usando seu telescópio refletor f/5. Ansioso para classificar a erupção solar vista, o astrônomo precisa calcular a área angular do evento, analisando os dados da imagem obtida por seu CCD. O CCD tem $1024 \\times 1024$ pixels, cada um com $15\\,\\mu m \\times 15\\,\\mu m$ de área.\n\n(d) (1,5 pontos) Calcule a resolução angular $\\theta$ em H-alfa do telescópio em segundos de arco (arcsec).\n\n(e) (3 pontos) Calcule sua escala de placa em segundos de arco por micrômetro (arcsec/µm).\n\n(f) (2,5 pontos) A erupção solar ocupa uma região quadrada de $20$ pixels $\\times 20$ pixels no CCD. Qual a área angular dela em arcsec²?",
+      "dicas": [
+        "Use a Lei de Planck para calcular a Radiância Espectral do Sol no comprimento de onda H-alfa.",
+        "Calcule o ângulo sólido subtendido pelo Sol visto da Terra para determinar o Fluxo Espectral."
+      ],
+      "resolucao": "Solução:\n\n(a) A Radiância Espectral do Sol é dada pela Lei de Planck:\n\n$$B_{\\lambda, T} = \\frac{2hc^2}{\\lambda^5} \\cdot \\frac{1}{e^{\\frac{hc}{\\lambda k_B T}} - 1}$$\n\nComo $T = T_S = 5772$ K e $\\lambda = 656,3$ nm:\n\n(b) Para calcular a fração dessa radiação que escapa da superfície solar e alcança a Terra, precisamos multiplicar $B_{\\lambda, T}$ pelo ângulo sólido subtendido pelo Sol na Terra:\n\n$$F_\\lambda = B_{\\lambda, T} \\cdot \\pi \\left( \\frac{R_S}{d_{Terra-Sol}} \\right)^2$$\n\n(c) O número de fótons para o comprimento de onda do H-alfa pode ser calculado por:\n\n$$n_f = \\frac{Energia\\ total}{Energia\\ do\\ f\\otôn}$$\n\nDa curva de transmissão, concluímos que a transmissão para $656,3$ nm é de $80\\%$ e que a faixa espectral observada é de $\\Delta \\lambda = 10$ nm (FWHM). Logo:\n\n$$n_f = 80\\% \\cdot F_\\lambda \\cdot \\frac{\\pi D^2}{4} \\cdot \\Delta \\lambda \\cdot \\Delta t$$\n\n(d) A resolução angular $\\theta$ do telescópio é dada pelo critério de Rayleigh:\n\n$$\\theta_{rad} = 1,22 \\cdot \\frac{\\lambda}{D}$$\n\nUma vez que $\\lambda_{H_\\alpha} = 656,3$ nm, $D = 20$ cm e $1$ rad $= 206265$ arcsec:\n\n$$\\theta = 1,22 \\cdot \\frac{656,3 \\times 10^{-9}}{20 \\times 10^{-2}} \\cdot 206265 \\text{ arcsec}$$\n\n(e) Como o telescópio é f/5 e o diâmetro é $D = 20$ cm, sua distância focal é:\n\nf = $5 \\cdot D = 100$\\,cm\n\nCom isso, a escala de placa $p$ do telescópio é dada por:\n\np $= \\frac{1}{f} = 0,01 \\text{ rad/cm} = 1 \\times 10^{-6} \\text{ rad/}\\mu m$\n\nUma vez que $1$ rad $= 206265$ arcsec, temos:\n\np = $0,206265 \\text{ arcsec}/\\mu m$\n\n(f) Como a área de cada pixel é $15\\,\\mu m \\times 15\\,\\mu m$, a área do céu coberta por cada pixel vale:\n\n$$(15 \\, \\mu m)^2 = 225 \\, \\mu m^2$$\n\nUma vez que a área ocupada pela erupção é de $20 \\times 20$, i.e. $400$ pixels, o tamanho angular da erupção é:\n\n\\theta_{total} = $400 \\cdot p = 400 \\cdot 0,206265 \\text{ arcsec}^2$",
+      "ferramentas": [
+        "Lei de Planck",
+        "Critério de Rayleigh"
+      ],
+      "criteriosPontuacao": [
+        {
+          "id": "c1",
+          "etapa": "1",
+          "peso": 20
+        },
+        {
+          "id": "c2",
+          "etapa": "2",
+          "peso": 20
+        },
+        {
+          "id": "c3",
+          "etapa": "3",
+          "peso": 20
+        },
+        {
+          "id": "c4",
+          "etapa": "4",
+          "peso": 20
+        },
+        {
+          "id": "c5",
+          "etapa": "5",
+          "peso": 20
+        }
+      ],
+      "capituloRelacionado": "M4 · Cap. 01 — Óptica de Telescópios e Razão Focal",
+      "temRubricaOficial": true
+    },
+    {
+      "id": "OLAA-2025-IND-Q07",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2025,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m1-cap03",
+      "subtopico": "Sistema Solar",
+      "nivel": "Seletivas / Barra",
+      "tipo": "Discursiva",
+      "enunciado": "Estrela Hiperveloz com o Perkin-Elmer (20 pontos)\n\nEstrelas hipervelozes s˜ao estrelas que se movem a velocidades t˜ao altas que podem escapar da gravidade da gal´axia de onde se originaram. Elas podem nos revelar muito sobre a dinˆamica de gal´axias e buracos negros supermassivos. Por exemplo, sugere-se que a estrela S5-HVS1, uma das mais velozes j´a registradas, fosse originalmente parte de um sistema bin´ario, do qual foi violentamente ejetada pelas for¸cas de mar´e do buraco negro supermassivo Sagittarius A* no centro da nossa gal´axia. Considere os seguintes dados de S5-HSV1:\n\n• Magnitude absoluta: $M = 1,4$.\n\n• Magnitude aparente: $m = 16,1$.\n\n• Movimento pr´oprio: $\\mu = 35,3 \\text{mas}^{-1}\\text{ano}$ (milissegundos de arco por ano).\n\n• M´odulo da velocidade espacial total: $V = 1,7 \\times 10^3 \\text{km/s}$.\n\nSuponha um cen´ario no qual astrˆonomos resolvam monitorar essa estrela utilizando o maior telesc´opio em solo brasileiro: o Perkin-Elmer, localizado no Observat´orio do Pico dos Dias (OPD), em Braz´opolis, Minas Gerais. O telesc´opio possui um diˆametro de $1,6 \\text{m}$.",
+      "dicas": [
+        "Use o módulo de distância para calcular $d_0$.",
+        "Converta o movimento próprio em velocidade tangencial usando $V_t = \\mu d_0$.",
+        "A velocidade radial é calculada por $V_r = \\sqrt{V^2 - V_t^2}$.",
+        "O limite de magnitude depende do diâmetro do telescópio: $\\Delta m = 5 \\log_{10}(D_\\text{tel}/D_\\text{olho})$."
+      ],
+      "resolucao": "Solu¸c˜ao:\n\n(a) (i) Pelo m´odulo de distˆancia (com $d_0$ em pc):\n\n$$m - M = 5 \\log_{10} d_0 - 5 \\quad \\Rightarrow \\quad d_0 = 10^{(m-M+5)/5} \\text{pc}.$$\n\nCom $m - M = 16,1 - 1,4 = 14,7$, temos:\n\n$$d_0 = 10^{(14,7 + 5)/5} \\text{pc}.$$\n\n(ii) Para achar a velocidade radial, primeiro convertemos o movimento pr´oprio total para radianos por segundo ($1 \\text{rad} = 206265''$ $\\Rightarrow$ $1'\\!' = 4,848 \\times 10^{-6}$ rad):\n\nA distˆancia ´e $d_0 = 8,7 \\text{kpc} = 2,69 \\times 10^{17} \\text{km}$, lembrando que $1 \\text{pc} = 3,086 \\times 10^{13} \\text{km}$. Logo, a velocidade tangencial ´e:\n\n$$V_t = \\mu d_0 = (35,3 \\text{mas}^{-1}\\text{ano}) \\cdot (2,69 \\times 10^{17} \\text{km}).$$\n\nComo a velocidade espacial total ´e dada pela soma pitag´orica entre a radial e a tangencial, a velocidade radial ´e dada por:\n\n$$V_r = \\sqrt{V^2 - V_t^2}.$$\n\n(b) O ganho em magnitude por diˆametro ´e dado por:\n\n$$\\Delta m = -2,5 \\log_{10}\\left(\\frac{D_\\text{tel}}{D_\\text{olho}}\\right)^2 = 5 \\log_{10}\\left(\\frac{D_\\text{tel}}{D_\\text{olho}}\\right).$$\n\nComo o olho vai at´e $m=6$ mag, o limite estimado pelo diˆametro do telesc´opio ´e:\n\n$$\\Delta m = 5 \\log_{10}\\left(\\frac{1600}{6}\\right) \\quad \\Rightarrow \\quad m_\\text{lim} = 6 + \\Delta m.$$\n\n(c) Esquema da geometria da situa¸c˜ao:\n\nConsidere o triˆangulo formado pelos trˆes segmentos: o lado $d_0$ (posi¸c˜ao inicial), o lado $V t$ (deslocamento da estrela) e o lado $d(t)$ (nova distˆancia at´e n´os). Pela Lei dos Cossenos aplicada ao triˆangulo acima no lado $d(t)$ oposto ao ˆangulo $90^\\circ + \\theta$, temos:\n\n$$d(t)^2 = d_0^2 + (V t)^2 - 2 d_0 (V t) \\cos(90^\\circ + \\theta).$$\n\nComo $\\cos(90^\\circ + \\theta) = -\\sin \\theta$, temos:\n\n$$d(t)^2 = d_0^2 + V^2 t^2 + 2 d_0 V_r t.$$\n\nA componente radial da velocidade ´e $V_r = V \\sin \\theta$; logo, a express˜ao literal para a distˆancia da estrela at´e n´os em fun¸c˜ao do tempo (sendo hoje $t=0$) ´e:\n\n$$d(t) = \\sqrt{d_0^2 + V^2 t^2 + 2 d_0 V_r t}.$$\n\n(d) A estrela est´a hoje em $m = 16,1$. Para sair do limite de observa¸c˜ao, sua magnitude precisa de um acr´escimo de $\\Delta m = m_{\\text{lim}} - m = 18,1 - 16,1 = 2,0$ mag.\n\nAgora, vamos encontrar a distˆancia que a estrela estar´a de n´os quando sua magnitude aumentar de $\\Delta m$; chame-a de $d$. Sendo $F_0 \\propto 1/d^2$ o fluxo observado da estrela no limite de observa¸c˜ao e $F_0 = 1/d_0^2$ seu fluxo hoje, temos:\n\n$$\\Delta m = -2,5 \\log_{10}\\left(\\frac{F}{F_0}\\right) = -5 \\log_{10}\\left(\\frac{d}{d_0}\\right).$$\n\nIsolando $d$:\n\n$$d = d_0 \\cdot 10^{-\\Delta m / 5}.$$\n\nAgora, queremos achar o tempo $t$ tal que a distˆancia ´e $d$. Usando o resultado do item (c):\n\n$$d^2 = d_0^2 + V^2 t^2 + 2 d_0 V_r t.$$\n\nSubstituindo os valores num´ericos para as distˆancias em km e as velocidades em $\\text{km/s}$, encontramos uma equa¸c˜ao do segundo grau:\n\n$$t^2 + 1,747 \\times 10^{14} t - 1,327 \\times 10^{29} = 0.$$\n\nResolvendo a equa¸c˜ao, as solu¸c˜oes s˜ao:\n\n$$t = \\frac{-1,747 \\times 10^{14} \\pm 7,493 \\times 10^{14}}{2} \\text{s}.$$\n\nComo contamos a partir de $t=0$, buscamos a raiz positiva:\n\n$$t =$$2,87 \\times 10^6 \\text{anos} \\approx 9 \\text{milh˜oes de anos}$$.$$\n\n![Figura 1 (Página 18)](/questoes/imagens/astronomia/internacionais/olaa_2025_ind_q07_fig1.png)",
+      "ferramentas": [
+        "Sistema Solar"
+      ],
+      "criteriosPontuacao": [],
+      "capituloRelacionado": "M1 · Cap. 03 — Tempo Sideral, Solar e Fusos Horários",
+      "temRubricaOficial": false
+    }
+  ]
+}

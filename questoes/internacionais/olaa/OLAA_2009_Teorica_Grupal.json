@@ -1,0 +1,72 @@
+{
+  "questoes": [
+    {
+      "id": "OLAA-2009-GRUP-Q01",
+      "disciplina": "Astronomia",
+      "fonte": "OLAA",
+      "ano": 2009,
+      "macroArea": "Sistema Solar",
+      "moduloId": "m6",
+      "capituloId": "m2-cap01",
+      "subtopico": "Sistema Solar",
+      "nivel": "Vinhedo / IOAA",
+      "tipo": "Objetiva",
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2009_grup_q01_fig1.png",
+          "legenda": "Figura 1 (Página 2)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2009_grup_q01_fig2.png",
+          "legenda": "Figura 2 (Página 3)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/internacionais/olaa_2009_grup_q01_fig3.png",
+          "legenda": "Figura 3 (Página 4)"
+        }
+      ],
+      "enunciado": "Considere que é meio-dia solar verdadeiro em La Paz (16º 32’ S, 68º 8’ W) no primeiro dia de Inverno no Hemisfério Norte. Considere as seguintes cidades:\n\nBrasília (15º 46’ S, 47º 55’ W)\n\nMontevidéu (34º 53’ S, 56º 10’ W)\n\nCidade do México (19º 20’ N, 98º 11’ W)\n\nSantiago (33º 26’ S, 70º 39’ W)\n\nAsuncion (25º 30’ S, 57º 27’ W)\n\nBogotá (4º 36’ N, 74º 08’ W)\n\na. Qual é a hora solar verdadeira em cada cidade, neste instante?\n\nb. E qual é a hora que os relógios estão marcando?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Estime a duração total do trânsito"
+        },
+        {
+          "letra": "B",
+          "texto": "o tempo de entrada ou saída"
+        },
+        {
+          "letra": "C",
+          "texto": "a profundidade da curva de luz"
+        },
+        {
+          "letra": "D",
+          "texto": "o raio orbital a"
+        },
+        {
+          "letra": "E",
+          "texto": "a inclinação i"
+        },
+        {
+          "letra": "F",
+          "texto": "o período orbital P"
+        },
+        {
+          "letra": "G",
+          "texto": "o raio do planeta r"
+        }
+      ],
+      "gabarito": "A",
+      "dicas": [
+        "Use a diferença de longitude para calcular as horas locais.",
+        "O meio-dia solar verdadeiro em La Paz é usado como referência."
+      ],
+      "resolucao": "Para resolver o problema, precisamos calcular a diferença horária entre La Paz e as cidades citadas.\n\n1. **Diferença de longitude**:\n\n   - A diferença horária é dada por $\\Delta \\text{longitude} = (\\text{longitude da cidade} - \\text{longitude de La Paz}) / 15$ horas, pois cada 15° corresponde a uma hora.\n\n2. **Cálculo para cada cidade**:\n\n   - **Brasília**: $\\Delta \\text{longitude} = (47^\\circ 55' - 68^\\circ 08') / 15 = (-20^\\circ 13') / 15 ≈ -1.342$ horas → **15:29 h**\n\n   - **Montevidéu**: $\\Delta \\text{longitude} = (56^\\circ 10' - 68^\\circ 08') / 15 = (-11^\\circ 58') / 15 ≈ -0.799$ horas → **14:23 h**\n\n   - **Cidade do México**: $\\Delta \\text{longitude} = (98^\\circ 11' - 68^\\circ 08') / 15 = 30^\\circ 03' / 15 ≈ +2.002$ horas → **14:01 h**\n\n   - **Santiago**: $\\Delta \\text{longitude} = (70^\\circ 39' - 68^\\circ 08') / 15 = 2^\\circ 31' / 15 ≈ +0.154$ horas → **14:09 h**\n\n   - **Asuncion**: $\\Delta \\text{longitude} = (57^\\circ 27' - 68^\\circ 08') / 15 = (-10^\\circ 41') / 15 ≈ -0.727$ horas → **13:49 h**\n\n   - **Bogotá**: $\\Delta \\text{longitude} = (74^\\circ 08' - 68^\\circ 08') / 15 = 6^\\circ / 15 = +0.4$ horas → **13:24 h**\n\n3. **Hora local do relógio**: Como o meio-dia solar verdadeiro em La Paz é a hora solar verdadeira, as cidades estão atrás de La Paz (longitude mais ao leste), então subtrai-se a diferença horária.\n\n   - Exemplo: Para Bogotá ($\\Delta = +0.4$ horas), a hora do relógio é $12 - 0.4 = 11:24$ h\n\n**Resposta final**:\n\n- Brasília: **15h29m**\n\n- Montevidéu: **14h23m**\n\n- Cidade do México: **14h01m**\n\n- Santiago: **14h09m**\n\n- Asuncion: **13h49m**\n\n- Bogotá: **13h24m**",
+      "ferramentas": [
+        "Cálculo de diferença horária (longitude)",
+        "Conversão de coordenadas geográficas"
+      ],
+      "capituloRelacionado": "M2 · Cap. 01 — Gravitação Universal e Leis de Kepler"
+    }
+  ]
+}
