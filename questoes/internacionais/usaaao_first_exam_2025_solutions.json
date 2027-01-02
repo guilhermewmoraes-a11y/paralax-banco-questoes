@@ -85,7 +85,7 @@
         "Lembre-se que a energia interna de um gás ideal é proporcional ao volume e à temperatura.",
         "A radiação de corpo negro segue a lei de Stefan-Boltzmann: $P = \\sigma T^4$."
       ],
-      "resolucao": "A energia interna do gigante gasoso é $U \\propto R^3 T$, já que seu volume $V \\propto R^3$. O calor escapa a uma taxa dada pela lei de Stefan-Boltzmann: $P = -\\frac{dU}{dt} \\propto R^2 T^4$. Portanto, o ritmo de resfriamento é:\\n$$\\frac{dT}{dt} = -\\frac{R^3}{R^2 T^4} \\cdot \\frac{dU}{dt} \\propto \\frac{T^4}{R}.$$",
+      "resolucao": "A energia interna do gigante gasoso é $U \\propto R^3 T$, já que seu volume $V \\propto R^3$. O calor escapa a uma taxa dada pela lei de Stefan-Boltzmann: $P = -\\frac{dU}{dt} \\propto R^2 T^4$. Portanto, o ritmo de resfriamento é:\n\n$$\\frac{dT}{dt} = -\\frac{R^3}{R^2 T^4} \\cdot \\frac{dU}{dt} \\propto \\frac{T^4}{R}.$$",
       "ferramentas": [
         "Proporcionalidade entre energia interna e volume/temperatura",
         "Lei de Stefan-Boltzmann para radiação térmica"
@@ -424,7 +424,7 @@
       "subtopico": "Astronomia de Posição & Tempo",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "Match each imaginary line in the sky map below to its label.\n\n7\n\n![](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaaaofi_q10_fig1.png)",
+      "enunciado": "Associe cada linha imaginária no mapa celeste abaixo ao seu respectivo rótulo.\n\n![](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaaaofi_q10_fig1.png)",
       "alternativas": [
         {
           "letra": "A",
@@ -452,7 +452,7 @@
         "A linha 1 conecta os pontos cardinais Norte e Sul e passa pelo centro do mapa (o zênite), indicando o meridiano local.",
         "A linha 2 atravessa as constelações zodiacais como Cancer, Gemini, Aries, Pisces e Aquário, correspondendo à eclíptica."
       ],
-      "resolucao": "Line 1 connects the North and the South cardinal directions and goes through the center of\n\nthe map (the zenith), so it must correspond to the local meridian. A good reference to use\n\nto observe that this line connects the North and South directions is that the star Polaris ($\\alpha$ UMi) is extremely close to this line.\n\nLine 2 goes through zodiac constellations such as Cancer, Gemini, Aries, Pisces, and Aquarius. Therefore, this line is the Ecliptic. Another way of identifying that this line is the\n\nEcliptic is to notice that there are several planets close to it.\n\nLine 3 connects the East and West cardinal directions. Moreover, another good reference is\n\nto observe that this line is very close to the Orion belt, more specifically to the star Mintaka ($\\delta$ Ori). Therefore, this is the Celestial Equator.",
+      "resolucao": "A linha 1 conecta os pontos cardeais Norte e Sul e passa pelo centro do mapa (o zênite), portanto deve corresponder ao meridiano local. Uma boa referência para observar que essa linha conecta as direções Norte e Sul é que a estrela Polaris ($\\alpha\\text{ UMi}$) está extremamente próxima a ela.\n\nA linha 2 atravessa constelações zodiacais como Câncer, Gêmeos, Áries, Peixes e Aquário. Portanto, essa linha é a Eclíptica. Outra maneira de identificar que essa linha é a Eclíptica é notar que há vários planetas próximos a ela.\n\nA linha 3 conecta as direções cardeais Leste e Oeste. Além disso, outra boa referência é observar que essa linha está muito próxima ao cinturão de Órion, mais especificamente à estrela Mintaka ($\\delta\\text{ Ori}$). Portanto, trata-se do Equador Celeste.",
       "ferramentas": [
         "Identificação de meridianos locais com base em estrelas polares",
         "Características da eclíptica e constelações zodiacais"
@@ -498,7 +498,7 @@
         "Lembre-se que para estrelas com massa fixa, a relação entre período e semi-eixo maior segue a 3ª Lei de Kepler.",
         "Use logaritmos para transformar a equação cúbica em linear."
       ],
-      "resolucao": "Para resolver, utilizamos a 3ª Lei de Kepler com unidades em anos (T), AU (a) e $M_d$ (massa estelar). A lei pode ser escrita como:\\n\\n$$T^2 = \\frac{a^3}{M}$$\n\nRearrangeando a equação e aplicando logaritmo de base 10 em ambos os lados:\\n\\n$$2 \\log T = 3 \\log a - \\log M$$\n\nDividindo por 2:\\n\\n$$\\log T = \\frac{3}{2} \\log a - \\frac{1}{2} \\log M$$\n\nComo $M$ é constante para estrelas com massa fixa, o termo $-\\frac{1}{2}\\log M$ não influencia na inclinação da reta. Portanto, a equação logarítmica simplificada é:\\n\\n$$\\log T = \\frac{3}{2} \\log a + C$$\n\nOnde $C$ é uma constante. Assim, a inclinação da reta de melhor ajuste é $\\frac{3}{2}$.",
+      "resolucao": "Para resolver, utilizamos a 3ª Lei de Kepler com unidades em anos (T), AU (a) e $M_d$ (massa estelar). A lei pode ser escrita como:\\n\n\n$$T^2 = \\frac{a^3}{M}$$\n\nRearrangeando a equação e aplicando logaritmo de base 10 em ambos os lados:\\n\n\n$$2 \\log T = 3 \\log a - \\log M$$\n\nDividindo por 2:\\n\n\n$$\\log T = \\frac{3}{2} \\log a - \\frac{1}{2} \\log M$$\n\nComo $M$ é constante para estrelas com massa fixa, o termo $-\\frac{1}{2}\\log M$ não influencia na inclinação da reta. Portanto, a equação logarítmica simplificada é:\\n\n\n$$\\log T = \\frac{3}{2} \\log a + C$$\n\nOnde $C$ é uma constante. Assim, a inclinação da reta de melhor ajuste é $\\frac{3}{2}$.",
       "ferramentas": [
         "Lei de Kepler (3ª lei)",
         "Logaritmo de base 10"
@@ -682,7 +682,7 @@
         "O cenário mais desfavorável ocorre quando a pessoa caminha perpendicularmente ao eixo de rotação.",
         "Use a relação $\\omega = \\sqrt{g/r}$ para expressar o vetor angular em termos do raio da estação."
       ],
-      "resolucao": "Solução: Considere o cenário mais desfavorável, onde a pessoa está caminhando perpendicularmente ao vetor angular de rotação. O módulo da força de Coriolis é então $F_c \\approx 2m\\omega v$.\n\nDado que a estação gera 1 g de gravidade, o módulo da força gravitacional é $F_g = mg$. Além disso, como no exercício anterior, podemos escrever $\\omega = \\sqrt{g/r}$.\n\nA razão entre as duas forças é:\\n$$\\frac{F_c}{F_g} = \\frac{2m\\omega v}{mg} = \\frac{2v}{\\sqrt{gr}}$$\n\nQueremos $\\frac{F_c}{F_g} < 0.01$. Substituindo $g = 9.81 \\, \\text{m/s}^2$ e $v = 1 \\, \\text{m/s}$, obtemos $r > 4.1 \\, \\text{km}$.\n\nResposta: E\n\n![Figura 1 (Página 12)](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaaaofi_q15_fig1.png)",
+      "resolucao": "Solução: Considere o cenário mais desfavorável, onde a pessoa está caminhando perpendicularmente ao vetor angular de rotação. O módulo da força de Coriolis é então $F_c \\approx 2m\\omega v$.\n\nDado que a estação gera 1 g de gravidade, o módulo da força gravitacional é $F_g = mg$. Além disso, como no exercício anterior, podemos escrever $\\omega = \\sqrt{g/r}$.\n\nA razão entre as duas forças é:\n\n$$\\frac{F_c}{F_g} = \\frac{2m\\omega v}{mg} = \\frac{2v}{\\sqrt{gr}}$$\n\nQueremos $\\frac{F_c}{F_g} < 0.01$. Substituindo $g = 9.81 \\, \\text{m/s}^2$ e $v = 1 \\, \\text{m/s}$, obtemos $r > 4.1 \\, \\text{km}$.\n\nResposta: E\n\n![Figura 1 (Página 12)](/questoes/imagens/astronomia/internacionais/usaaao_2025_usaaaofi_q15_fig1.png)",
       "ferramentas": [
         "Relações entre forças gravitacionais e centripeta",
         "Análise de cenários extremos"
@@ -746,27 +746,27 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Objetiva",
-      "enunciado": "17. Considere uma estrela gigante com raio R. O núcleo tem temperatura Tc e a superfície tem temperatura $Ts \\ll Tc$. Dados R, Tc e Ts, Alice e Bob estimam o raio do núcleo de duas formas diferentes, ambas assumindo que a estrela está em equilíbrio térmico:\n\n• Alice: O núcleo radia energia.\n\n• Bob: O interior da estrela conduz calor com condutividade térmica constante κ tal que $\\kappa R = \\frac{4\\pi \\sigma T_s^4}{T_c}$.\n\nQual é a razão RA/RB proporcional?",
+      "enunciado": "17. Considere uma estrela gigante com raio $R$. O núcleo tem temperatura $T_c$ e a superfície tem temperatura $T_s \\ll T_c$. Dados $R$, $T_c$ e $T_s$, Alice e Bob estimam o raio do núcleo de duas formas diferentes, ambas assumindo que a estrela está em equilíbrio térmico:\n\n• Alice: O núcleo radia energia.\n\n• Bob: O interior da estrela conduz calor com condutividade térmica constante $\\kappa$ tal que $\\kappa R = \\frac{4\\pi \\sigma T_s^4}{T_c}$.\n\nQual é a razão $R_A/R_B$ proporcional?",
       "alternativas": [
         {
           "letra": "A",
-          "texto": "Ts/Tc"
+          "texto": "$T_s/T_c$"
         },
         {
           "letra": "B",
-          "texto": "T 2 s /T 2 c"
+          "texto": "$T_s^2/T_c^2$"
         },
         {
           "letra": "C",
-          "texto": "1/RTcT 2 s"
+          "texto": "$1/(R T_c T_s^2)$"
         },
         {
           "letra": "D",
-          "texto": "R2/T 4 s T 2 c"
+          "texto": "$R^2/(T_s^4 T_c^2)$"
         },
         {
           "letra": "E",
-          "texto": "T 4 s T 2 c /R"
+          "texto": "$T_s^4 T_c^2 / R$"
         }
       ],
       "gabarito": "C",
@@ -774,7 +774,7 @@
         "Lembre-se que a equação de energia para um corpo em equilíbrio térmico envolve o fluxo de calor e radiação.",
         "Para Alice, use a relação entre potência radiada e temperatura do núcleo."
       ],
-      "resolucao": "Solução: Para ambos os observadores, a estrela emite potência P = 4πR²σT_s⁴.\n\nPara Alice, note que o núcleo radia com potência 4πR_c²T_c⁴. Como a estrela está em equilíbrio térmico, essa potência equivale a P, dando R_c = (T_s / T_c)² * R.\n\nPara Bob, na distância r do centro da estrela, temos a equação de calor: P = -κ(4πr²) dT/dr.\n\nPortanto,\n\n\\int_{Rc}^{R} $\\frac{P dr}{r^2} = -$ \\int_{T_c}^{T_s} $\\frac{4πκ dT}{1/R - 1/R_c}$\n\n$$1/(4\\pi κ T_c P) + 1/R * P/(4\\pi κ T_c) = R² \\sigma T_s⁴ / κ T_c$$\n\n$$Assim, a razão entre os raios é RA/RB = (\\alpha RT_s² T_c)/R.$$\n\nResposta: C",
+      "resolucao": "Solução: Para ambos os observadores, a estrela emite potência $P = 4\\pi R^2 \\sigma T_s^4$.\n\nPara Alice, note que o núcleo radia com potência $4\\pi R_c^2 T_c^4$. Como a estrela está em equilíbrio térmico, essa potência equivale a $P$, dando $R_c = (T_s / T_c)^2 R$.\n\nPara Bob, na distância $r$ do centro da estrela, temos a equação de calor: $P = -\\kappa(4\\pi r^2) \\frac{dT}{dr}$.\n\nPortanto,\n\n$$\\int_{R_c}^{R} \\frac{P\\,dr}{r^2} = -\\int_{T_c}^{T_s} \\frac{4\\pi\\kappa\\,dT}{1/R - 1/R_c}$$\n\n$$\\frac{1}{4\\pi \\kappa T_c P} + \\frac{1}{R} \\cdot \\frac{P}{4\\pi \\kappa T_c} = \\frac{R^2 \\sigma T_s^4}{\\kappa T_c}$$\n\nAssim, a razão entre os raios é $R_A/R_B = (\\alpha R T_s^2 T_c)/R$.\n\nResposta: C",
       "ferramentas": [
         "Equações de equilíbrio térmico",
         "Relação de Stefan-Boltzmann"
@@ -1142,7 +1142,7 @@
         "Use a paralaxe de $p = 50$ mas para encontrar a distância em parsecs.",
         "Converta o raio angular de radianos para tamanho físico usando a distância."
       ],
-      "resolucao": "Solução: A distância da estrela em parsecs é\n\n\\n$d = \\frac{1}{p} = \\frac{1}{50 \\times 10^{-3}} = 20$ pc\n\nConvertendo para metros:\n\n\\n$d = 3.086 \\times 10^{16} \\times 20 = 6.172 \\times 10^{17}$ m\n\nO raio angular da estrela em radianos é\n\n\\n$\\theta = \\frac{D}{2f} = \\frac{0.1 \\times 10^{-6}}{2 \\times 1000} = 5 \\times 10^{-8}$\n\nConvertendo para metros:\n\n\\n$R = \\theta d = (5 \\times 10^{-8}) \\times (6.172 \\times 10^{17}) = 3.086 \\times 10^{10}$ m\n\nCalculando a magnitude aparente do Sol:\n\n\\n$m_d - M_d = 5 \\log \\left( \\frac{a}{d} \\right) - 5$,\n\n\\nonde $a = 206265$ UA (1 parsec em unidades astronômicas). Assim, $m_d = 4.83 + 5 \\log \\left( \\frac{1}{206265} \\right) - 5 = -26.74$\n\nComparando a estrela com o Sol usando a equação de Pogson:\n\n\\n$m - m_d = -2.5 \\log \\left( \\frac{F}{F_d} \\right)$\n\n\\n$F = F_d \\times 10^{0.4(m_d-m)}$\n\nA luminosidade da estrela é $L = \\frac{4 \\pi R^2 \\sigma T^4}{4 \\pi d^2}$, onde $R$ é o raio e $d$ é a distância.\n\nResolvendo para temperatura:\n\n\\n$T = \\left( \\frac{d^2 L}{4 \\pi \\sigma R^2} \\right)^{1/4} \\times 10^{0.4(m_d - m)}$\n\nSubstituindo os valores:\n\n\\n$T = \\left( \\frac{(6.172 \\times 10^{17})^2 \\times 3.85 \\times 10^{26}}{4 \\pi \\times 5.671 \\times 10^{-8} \\times (3.086 \\times 10^{10})^2 \\times (1.496 \\times 10^{11})^2} \\right)^{1/4} \\times 10^{0.4(-26.74 - 1)}$\n\nResposta: A",
+      "resolucao": "Solução: A distância da estrela em parsecs é\n\n$d = \\frac{1}{p} = \\frac{1}{50 \\times 10^{-3}} = 20$ pc\n\nConvertendo para metros:\n\n$d = 3.086 \\times 10^{16} \\times 20 = 6.172 \\times 10^{17}$ m\n\nO raio angular da estrela em radianos é\n\n$\\theta = \\frac{D}{2f} = \\frac{0.1 \\times 10^{-6}}{2 \\times 1000} = 5 \\times 10^{-8}$\n\nConvertendo para metros:\n\n$R = \\theta d = (5 \\times 10^{-8}) \\times (6.172 \\times 10^{17}) = 3.086 \\times 10^{10}$ m\n\nCalculando a magnitude aparente do Sol:\n\n$m_d - M_d = 5 \\log \\left( \\frac{a}{d} \\right) - 5$,\n\n\\nonde $a = 206265$ UA (1 parsec em unidades astronômicas). Assim, $m_d = 4.83 + 5 \\log \\left( \\frac{1}{206265} \\right) - 5 = -26.74$\n\nComparando a estrela com o Sol usando a equação de Pogson:\n\n$m - m_d = -2.5 \\log \\left( \\frac{F}{F_d} \\right)$\n\n$F = F_d \\times 10^{0.4(m_d-m)}$\n\nA luminosidade da estrela é $L = \\frac{4 \\pi R^2 \\sigma T^4}{4 \\pi d^2}$, onde $R$ é o raio e $d$ é a distância.\n\nResolvendo para temperatura:\n\n$T = \\left( \\frac{d^2 L}{4 \\pi \\sigma R^2} \\right)^{1/4} \\times 10^{0.4(m_d - m)}$\n\nSubstituindo os valores:\n\n$T = \\left( \\frac{(6.172 \\times 10^{17})^2 \\times 3.85 \\times 10^{26}}{4 \\pi \\times 5.671 \\times 10^{-8} \\times (3.086 \\times 10^{10})^2 \\times (1.496 \\times 10^{11})^2} \\right)^{1/4} \\times 10^{0.4(-26.74 - 1)}$\n\nResposta: A",
       "ferramentas": [
         "Pogson's equation for apparent magnitude",
         "Stefan-Boltzmann law"
@@ -1234,7 +1234,7 @@
         "Lembre-se de que a densidade da matéria é inversamente proporcional ao cubo do tamanho do universo",
         "Use a equação de Friedmann para relacionar o tempo e o tamanho do universo"
       ],
-      "resolucao": "O parâmetro de Hubble relaciona a distância propria com a velocidade recessiva; equivalentemente, pode-se vê-lo como relacionando o tamanho do universo $R$ à variação desse tamanho $\\frac{dR}{dt}$. Outra observação importante é que, já que a quantidade de matéria no universo não muda, sua densidade é $\\rho \\propto R^{-3}$. Assim, podemos escrever a equação de Friedmann como:\\n\\n$$\\frac{9R}{R^2} = \\frac{1}{R^{3/2}}$$\n\nObservamos que estamos sendo generosos com constantes aqui, pois só nos interessamos pelo comportamento assintótico de $R(t)$. Portanto:\\n\\n$$\\frac{dR}{dt} = \\frac{1}{R^{3/2}}$$\n\nReorganizando para obter:\\n\\n$$\\int R^{-1/2} dR = \\int dt$$\n\nO que resulta em $R(t) \\propto t^{2/3}$.",
+      "resolucao": "O parâmetro de Hubble relaciona a distância propria com a velocidade recessiva; equivalentemente, pode-se vê-lo como relacionando o tamanho do universo $R$ à variação desse tamanho $\\frac{dR}{dt}$. Outra observação importante é que, já que a quantidade de matéria no universo não muda, sua densidade é $\\rho \\propto R^{-3}$. Assim, podemos escrever a equação de Friedmann como:\\n\n\n$$\\frac{9R}{R^2} = \\frac{1}{R^{3/2}}$$\n\nObservamos que estamos sendo generosos com constantes aqui, pois só nos interessamos pelo comportamento assintótico de $R(t)$. Portanto:\\n\n\n$$\\frac{dR}{dt} = \\frac{1}{R^{3/2}}$$\n\nReorganizando para obter:\\n\n\n$$\\int R^{-1/2} dR = \\int dt$$\n\nO que resulta em $R(t) \\propto t^{2/3}$.",
       "ferramentas": [
         "Relações entre densidade, tamanho e tempo no universo",
         "Equação de Friedmann simplificada para universos dominados por matéria"

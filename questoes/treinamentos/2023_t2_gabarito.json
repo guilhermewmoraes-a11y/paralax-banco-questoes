@@ -343,7 +343,7 @@
         "Revise os conceitos de Mecânica Celeste.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
       ],
-      "resolucao": "Resolução a revisar.",
+      "resolucao": "Solução:\n\n(a) A energia cinética K será a soma da energia cinética média de cada molécula diatômica\n\nde gás. Lembrando que cada grau de liberdade da molécula está associado a uma energia\n\nkBT/2:\n\nK “ N ¨ i\n\n2 ¨ kBT\n\nEm um gás diatômico, a molécula possui i = 5 graus de liberdade (desconsiderando o\n\nvibracional) Portanto, vale que:\n\nK = 5\n\n2NkBT\n\nPodemos escrever o número de moléculas N “ M/m. Com isso, aplicando a condição\n\ndo enunciado:\n\n2K ` U ă 0\n\n5 ¨ M\n\nm ¨ kBT ă 3\n\n5\n\nGM 2\n\nR\n\nPor fim:\n\nM ą MJ = 25\n\n3\n\nRkBT\n\nGm\n\nPara descobrir se a nuvem de gás hidrogênio (H2) de M “ $100\\,M_\\odot$, T = 10 K e\n\nR = 10 pc poderá colapsar e formar estrelas, calculemos qual deveria ser a sua massa\n\nmínima para o colapso, dada a sua temperatura e raio:\n\nMJ = 25\n\n3 ¨ 10 ¨ 3,086 ¨ 1016 ¨ 1,38 ¨ 10´23 ¨ 10\n\n6,67 ¨ 10´11 ¨ 2 ¨ 1,67 ¨ 10´27\n\nkg\n\n« $800\\,M_\\odot$\n\nNote então que a massa da nuvem M “ $100\\,M_\\odot$ ă MJ. Sendo assim, concluímos que\n\né pouco provável que a nuvem colapse para formar estrelas .\n\n(b) Imagine uma pequena porção de material estelar de seção reta ∆A a qual se estende de\n\num raio r até r`∆r. A massa da porção é ∆m “ ρ(r)¨∆A¨∆r. No regime de equilíbrio\n\nhidrostático, a força resultante da diferença de pressões entre suas extremidades deve\n\nbalancear a atração gravitacional. Ou seja:\n\nP(r)∆A ´ rPprq ` ∆Ps∆A “ ∆m ¨ g(r)\n\n´∆P “ ρ(r)g(r) ¨ ∆r\n\nSabem-se que a aceleração da gravidade g(r) a um raio r depende somente da massa\n\ninterna m(r). Então:\n\nPágina 28\n\ng(r) “ Gm(r)\n\nr2\n\nLogo:\n\n∆P\n\n∆r “ ´Gm(r)ρ(r)\n\nr2\n\nComo queríamos demonstrar.\n\n(c) Temos que:\n\n∆T\n\n∆r 9 pκ ¨ rqα ¨ pρ ¨ Lqβ ¨ pr ¨ Tqγ ¨ pσqδ\n\nO que implica a igualdade dos dimensionais:\n\nL´1 ¨ Θ “\n\n`\n\nM ´1 ¨ L3˘α ¨\n\n`\n\nM 2 ¨ L´1 ¨ T ´3˘β ¨ pL ¨ Θqγ ¨\n\n`\n\nM ¨ T ´3 ¨ Θ´4˘δ\n\nPela igualdade entre cada uma das dimensões fundamentais, podemos escrever equações\n\npara M, L, T e Θ:\n\n0 “ ´α ` 2β ` δ\n\n´1 “ 3α ´ β ` γ\n\n0 “ ´3β ´ 3δ\n\n1 “ γ ´ 4δ\n\nDe onde se conclui:\n\n$$\\alpha = 1$$\n\nβ “ 1\n\nγ “ ´3\n\n$$\\delta = ´1$$\n\n(d) Primeiramente, note que, utilizando o resultado do item passado, podemos afirmar que:\n\n∆T\n\n∆r 9 κ ¨ ρ ¨ L ¨ r´2 ¨ T ´3\n\nPerceba que não incluímos σ por ser uma constante e não um parâmetro físico da estrela.\n\nSegundo a aproximação fornecida na dica, tomamos ∆T/∆r « T/R “ T ¨ R´1. Como\n\nforma de estimativa, podemos também tomar r Ñ R e a densidade ρ como a densidade\n\nmédia; isto é, ρ 9 M ¨ R´3. Logo:\n\nT ¨ R´1 9 κ ¨ M ¨ R´3 ¨ L ¨ R´2 ¨ T ´3\n\nPágina 29\n\nL 9 T 4 ¨ R4 ¨ κ´1 ¨ M ´1\n\n(1)\n\nNote que, para obtermos uma dependência entre L, R e M, somente, devemos primeiramente achar uma dependência entre T, R, e M. Para isso, utilizamos a lei dos gases\n\nideais em conjunto com a equação do equilíbrio hidrostático. Note que, da lei dos gases\n\nideais, temos:\n\nP “ ρkBT\n\nEntão, podemos escrever que:\n\nP 9 ρT 9 M ¨ R´3 ¨ T\n\n(2)\n\nAgora, da equação que rege o equilíbrio hidrostático, podemos dizer que:\n\n∆P\n\n∆r 9 mprqρ(r)\n\nr2\n\nSegundo a observação, tomamos ∆P/∆r « P/R “ P ¨ R´1. Em luz da aproximação\n\nutilizada, fazemos também m(r) Ñ m(R) “ M, ρ(r) Ñ ρ 9 M ¨ R´3, e r Ñ R. Assim:\n\nP ¨ R´1 9 M ¨ ρ ¨ R´2\n\nP ¨ R´1 9 M ¨ M ¨ R´3 ¨ R´2\n\nP 9 M 2 ¨ R´4\n\n(3)\n\nEliminamos a dependência de P a partir de (2) e (3), de forma que:\n\nP 9 M ¨ R´3 ¨ T 9 ¨ M 2 ¨ R´4\n\nT 9 M ¨ R´1\n\nSubstituindo o resultado de T em (1):\n\nL 9 M 4 ¨ R´4 ¨ R4 ¨ κ´1 ¨ M ´1\n\nL 9 M 3 ¨ κ´1\n\nA partir dessa expressão generalizada, particularizamos para os casos solicitados.\n\n(i) Para κ 9 ρT ´3,5:\n\nL 9 M 3 ¨ pM ¨ R´3q´1 ¨ pM ¨ R´1q3,5\n\nL 9 M 5,5 ¨ R´0,5\n\n$$Ou seja, \\theta = 5,5 e ϵ “ ´0,5.$$\n\nPágina 30\n\n(ii) Para κ « constante:\n\nL 9 M 3\n\n$$Ou seja, \\theta = 3 e ϵ “ 0.$$\n\n(e) Note que, de ambas as relações anteriores, encontramos algo do tipo\n\nL 9 M α\n\nCom α ą 1. O tempo de vida é proporcional à massa e inversamente proporcional à\n\nluminosidade, de forma que\n\nt 9 M\n\nL 9 M 1´α\n\nNote que, como 1 ´ α ă 0, t diminui à medida que M aumenta, e então concluímos o\n\nraciocínio de que estrelas mais massivas possuem um menor tempo de vida.\n\n(f) A massa disponível para fusão nuclear é:\n\nM = 8 ¨ 10´3 ¨ $M_\\odot$\n\nO que corresponde a uma energia de:\n\nE “ M ¨ c2 = 8 ¨ 10´3 ¨ $M_\\odot$ ¨ c2\n\nO tempo nuclear é calculado como:\n\ntN “ E\n\n$L_\\odot$\n\n“ 8 ¨ 10´3 ¨ $M_\\odot$ ¨ c$2\\,L_\\odot$\n\ntN « 100 Gyr\n\n(g) Como foi anteriormente deduzido, a energia potencial da estrela, assumida homogênea,\n\né:\n\nU “ ´3GM 2\n\nd\n\n$5\\,R_\\odot$\n\nJá a energia interna, pelo teorema do Virial, é dada por:\n\nΩ“ 1\n\n2U\n\nΩ“ ´3GM 2\n\nd\n\n$10\\,R_\\odot$\n\nSe não houver conversão de massa em energia, |Ω| é toda a energia passível de ser\n\ntransformada em radiação, em primeira aproximação. Assim:\n\ntT “ ´Ω\n\n$L_\\odot$\n\n“\n\n3GM 2\n\nd\n\n$10\\,R_\\odot$ ¨ $L_\\odot$\n\ntT = 10 Myr\n\nPágina 31\n\n(h) Nesse caso, a estrela colapsa somente sob sua própria gravidade. Assim, uma massa de\n\nteste na superfície do Sol percorreria metade de uma elipse degenerada, com semi-eixo\n\nmaior a “ $R_\\odot${2. O período, portanto:\n\n$$P = 2 ¨ t = 2 ¨ \\pi ¨$$\n\nd\n\npRd/2q3\n\nGMd\n\nt “ π\n\n2 ¨\n\nd\n\nR3\n\nd\n\n2GMd\n\nt « 0,5 h",
       "ferramentas": [
         "Mecânica Celeste"
       ],
@@ -351,21 +351,35 @@
       "criteriosPontuacao": [
         {
           "id": "c1",
-          "etapa": "Identificação correta do modelo físico e equações",
-          "peso": 30
+          "etapa": "Item (a): Determine a massa mínima MJ (Massa de Jeans) para que uma nuvem de gás",
+          "peso": 17
         },
         {
           "id": "c2",
-          "etapa": "Desenvolvimento algébrico e substituições corretas",
-          "peso": 40
+          "etapa": "Item (b): Considere uma estrela esférica, na qual a densidade depende da distância r ao",
+          "peso": 15
         },
         {
           "id": "c3",
-          "etapa": "Resultado final com unidades e interpretação",
-          "peso": 30
+          "etapa": "Item (c): No regime radiativo, o gradiente de temperatura no interior da estrela segue",
+          "peso": 13
+        },
+        {
+          "id": "c4",
+          "etapa": "Item (d): Utilizando as equações obtidas nos itens (c) e (d) e a lei dos gases ideais,",
+          "peso": 38
+        },
+        {
+          "id": "c5",
+          "etapa": "Item (e): Baseando-se nos resultados do item anterior, responda: por que estrelas mais",
+          "peso": 9
+        },
+        {
+          "id": "c6",
+          "etapa": "Item (f): Surpreendentemente, apenas uma pequena fração da massa total de uma estrela",
+          "peso": 8
         }
-      ],
-      "semGabarito": true
+      ]
     }
   ]
 }

@@ -199,7 +199,8 @@
           "peso": 30
         }
       ],
-      "origemCartaNaTeorica": true
+      "origemCartaNaTeorica": true,
+      "modoPrancheta": true
     }
   ]
 }

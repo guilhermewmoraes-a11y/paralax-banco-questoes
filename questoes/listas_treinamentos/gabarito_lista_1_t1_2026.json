@@ -55,7 +55,7 @@
         "Revise os conceitos de Carta Celeste & Observação.",
         "Organize os dados fornecidos e verifique as unidades antes de calcular."
       ],
-      "resolucao": "Resolução a revisar.\n\n![Figura 1 (Página 41)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_gabarito_q05_fig1.png)\n\n![Figura 2 (Página 42)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_gabarito_q05_fig2.png)\n\n![Figura 3 (Página 43)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_gabarito_q05_fig3.png)\n\n![Figura 4 (Página 44)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_gabarito_q05_fig4.png)\n\n![Figura 5 (Página 45)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_gabarito_q05_fig5.png)\n\n![Figura 6 (Página 46)](/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_gabarito_q05_fig6.png)",
+      "resolucao": "Resolução a revisar.",
       "ferramentas": [
         "Carta Celeste & Observação"
       ],
@@ -78,7 +78,34 @@
         }
       ],
       "origemCartaNaTeorica": true,
-      "semGabarito": true
+      "semGabarito": true,
+      "imagens": [
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_gabarito_q05_fig1.png",
+          "legenda": "Figura 1 (Página 41)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_gabarito_q05_fig2.png",
+          "legenda": "Figura 2 (Página 42)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_gabarito_q05_fig3.png",
+          "legenda": "Figura 3 (Página 43)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_gabarito_q05_fig4.png",
+          "legenda": "Figura 4 (Página 44)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_gabarito_q05_fig5.png",
+          "legenda": "Figura 5 (Página 45)"
+        },
+        {
+          "src": "/questoes/imagens/astronomia/listas_treinamentos/ltrein_2026_gabarito_q05_fig6.png",
+          "legenda": "Figura 6 (Página 46)"
+        }
+      ],
+      "modoPrancheta": true
     }
   ]
 }

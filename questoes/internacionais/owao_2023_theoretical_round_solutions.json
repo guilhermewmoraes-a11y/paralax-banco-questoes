@@ -263,12 +263,12 @@
       "subtopico": "Sistema Solar",
       "nivel": "Seletivas / Barra",
       "tipo": "Discursiva",
-      "enunciado": "magnitudes: $M_V$ \" $m_V$ = 5 $+ \\log d$\\\\ d = 10^{0.2(m_V - M_V)} + 5; \\\\ d_1 = 10^{0.2(-1.46 - 1.5 + 5)} = $2.6 \\text{ pc}$, \\\\ d_2 = 10^{0.2(3.82 + 2.3 + 5)} = $168 \\text{ pc}$.\\\\\n\nThe obtained values are not very accurate due to the approximations made.\\\\\n\nFinally, the distance between stars is \\\n\n$d = \\sqrt{d_1^2 + d_2^2}$.",
+      "enunciado": "magnitudes:\n\n$$M_V - m_V = 5 + \\log d$$\n\n$$d = 10^{0.2(m_V - M_V)} + 5;$$\n\n$$d_1 = 10^{0.2(-1.46 - 1.5 + 5)} = 2.6\\text{ pc},$$\n\n$$d_2 = 10^{0.2(3.82 + 2.3 + 5)} = 168\\text{ pc}.$$\n\nThe obtained values are not very accurate due to the approximations made.\n\nFinally, the distance between stars is\n\n$$d = \\sqrt{d_1^2 + d_2^2}.$$",
       "dicas": [
         "Use a spherical triangle for coordinates.",
         "Account for Earth's rotation in the solution."
       ],
-      "resolucao": "Solution: a) Let the origin point be the ascending node of the satellite’s orbit — in this problem it coincides with perigee ($\\omega = 0^\\circ$). For the respective spherical triangle:\n\nT, $\\pi$\\\n\nS\\\n\nS_K\\\\ni\\\n\n$\\lambda$\\\n\n$\\nu$\\\n\n$\\phi$\\\\nsin $\\phi$\\\\nsin i = sin $\\nu$ \\\\nsin $90^\\circ$\\\\nsin $\\phi =$ sin $i \\sin \\nu$, \\\\ncos i = tan $\\lambda$ \\\\ntan $\\nu$ \\\\ntan $\\lambda =$ cos $i \\tan \\nu$.\\\n\nTaking into account the rotation of the Earth, we may put down the geographical coordinates of the satellite:\n\n$\\phi_1 = \\phi = \\arcsin(\\sin i \\sin \\nu)$,\n\n$\\lambda_1 = \\lambda - W t \\int_{0}^{t} dt$.\n\n![Figura 1 (Página 18)](/questoes/imagens/astronomia/internacionais/owao_2023_owao2023_q09_fig1.png)",
+      "resolucao": "Solution: a) Let the origin point be the ascending node of the satellite’s orbit — in this problem it coincides with perigee ($\\omega = 0^\\circ$). For the respective spherical triangle:\n\n$T, \\pi$, $S$, $S_K$, $i$, $\\lambda$, $\\nu$, $\\phi$\n\n$$\\frac{\\sin\\phi}{\\sin i} = \\frac{\\sin\\nu}{\\sin 90^\\circ} \\implies \\sin\\phi = \\sin i \\sin\\nu,$$\n\n$$\\cos i = \\frac{\\tan\\lambda}{\\tan\\nu} \\implies \\tan\\lambda = \\cos i \\tan\\nu.$$\n\nTaking into account the rotation of the Earth, we may put down the geographical coordinates of the satellite:\n\n$$\\phi_1 = \\phi = \\arcsin(\\sin i \\sin\\nu),$$\n\n$$\\lambda_1 = \\lambda - W t \\int_{0}^{t} dt.$$\n\n![Figura 1 (Página 18)](/questoes/imagens/astronomia/internacionais/owao_2023_owao2023_q09_fig1.png)",
       "ferramentas": [
         "Spherical trigonometry",
         "Coordinate transformations"

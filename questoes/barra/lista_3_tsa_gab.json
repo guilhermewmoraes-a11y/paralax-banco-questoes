@@ -172,7 +172,8 @@
           "peso": 30
         }
       ],
-      "origemCartaNaTeorica": true
+      "origemCartaNaTeorica": true,
+      "modoPrancheta": true
     },
     {
       "id": "TSA-2026-LISTA3TS-Q06",

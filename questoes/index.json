@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-31 20:39:34",
+  "atualizadoEm": "2027-01-01 22:35:01",
   "totalQuestoes": 847,
   "totalProvas": 137,
-  "totalSemGabarito": 50,
+  "totalSemGabarito": 45,
   "provas": [
     {
       "arquivo": "questoes/internacionais/baao_r2_2024_solutions.json",
@@ -106,7 +106,7 @@
       "fonte": "Barra Teórica",
       "ano": 2023,
       "totalQuestoes": 3,
-      "semGabarito": 1
+      "semGabarito": 0
     },
     {
       "arquivo": "questoes/barra/2022_th_gabarito.json",
@@ -802,7 +802,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2024,
       "totalQuestoes": 3,
-      "semGabarito": 1
+      "semGabarito": 0
     },
     {
       "arquivo": "questoes/listas_treinamentos/2024_l4_gab.json",
@@ -858,7 +858,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2023,
       "totalQuestoes": 4,
-      "semGabarito": 1
+      "semGabarito": 0
     },
     {
       "arquivo": "questoes/listas_treinamentos/2023_l3_gab.json",
@@ -882,7 +882,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2023,
       "totalQuestoes": 10,
-      "semGabarito": 1
+      "semGabarito": 0
     },
     {
       "arquivo": "questoes/treinamentos/2023_t2_gabarito.json",
@@ -890,7 +890,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2023,
       "totalQuestoes": 9,
-      "semGabarito": 1
+      "semGabarito": 0
     },
     {
       "arquivo": "questoes/treinamentos/2023_t3_gabarito.json",
