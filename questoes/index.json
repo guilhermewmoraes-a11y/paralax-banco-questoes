@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2027-01-01 22:54:19",
+  "atualizadoEm": "2027-01-02 01:09:26",
   "totalQuestoes": 847,
   "totalProvas": 137,
-  "totalSemGabarito": 45,
+  "totalSemGabarito": 42,
   "provas": [
     {
       "arquivo": "questoes/internacionais/baao_r2_2024_solutions.json",
@@ -682,7 +682,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2026,
       "totalQuestoes": 4,
-      "semGabarito": 1
+      "semGabarito": 0
     },
     {
       "arquivo": "questoes/listas_treinamentos/quiz1_2026.json",
@@ -946,7 +946,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2022,
       "totalQuestoes": 4,
-      "semGabarito": 2
+      "semGabarito": 1
     },
     {
       "arquivo": "questoes/treinamentos/2022_p1_gabarito.json",
@@ -1098,7 +1098,7 @@
       "fonte": "Vinhedo Teórica",
       "ano": 2020,
       "totalQuestoes": 5,
-      "semGabarito": 1
+      "semGabarito": 0
     }
   ]
 }
